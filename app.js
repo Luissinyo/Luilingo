@@ -12,7 +12,7 @@ const state = {
   notebookTab: "vocab",
   notebookSearch: "",
   aiKey: localStorage.getItem("lc_gemini_key") || "",
-  aiModel: localStorage.getItem("lc_gemini_model") || "gemini-2.5-flash",
+  aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
   completedNodes: JSON.parse(localStorage.getItem("lc_completed") || "[]"),
   notebook: JSON.parse(localStorage.getItem("lc_notebook") || "[]"),
   vocabList: JSON.parse(localStorage.getItem("lc_vocab") || "[]"),
