@@ -317,13 +317,12 @@ FORMATO JSON EXACTO (devuelve SOLO JSON válido, sin comentarios):
       "icono": "🌱",
       "tipo": "ejercicios",
       "ejercicios": [
-        {{ "tipo": "intro_concepto", "icono": "✨", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "genero": "", "plural": "", "nota_fonetica": "...", "ejemplo": "...", "ejemplo_es": "..." }},
-        {{ "tipo": "oido_concepto", "audio_texto": "...", "ipa": "/.../", "aprox": "...", "prompt": "Escucha y elige el significado:", "opciones": [{{"icono":"🎯","etiqueta":"...","correcta":true}},{{"icono":"🔹","etiqueta":"...","correcta":false}},{{"icono":"🔹","etiqueta":"...","correcta":false}}], "explicacion_error": "..." }},
-        {{ "tipo": "hueco_activo", "prompt": "Completa: '...'", "frase_con_hueco": "... ___ ...", "palabra_objetivo": "...", "solucion": "...", "ipa": "/.../", "aprox": "...", "nota_gramatical": "...", "version_nativa": "..." }},
-        {{ "tipo": "traduccion_lectura", "frase_objetivo": "...", "solucion": "...", "soluciones_alternativas": [], "nota_gramatical": "...", "version_nativa": "..." }},
-        {{ "tipo": "pronunciacion", "audio_texto": "...", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." }}
+        {{ "tipo": "intro_concepto", "icono": "✨", "palabra": "palabra EN {cfg['nombre']}", "traduccion": "en español", "ipa": "/.../", "aprox": "...", "categoria": "...", "genero": "", "plural": "", "nota_fonetica": "en español", "ejemplo": "frase EN {cfg['nombre']} (NUNCA en español)", "ejemplo_es": "traducción AL ESPAÑOL" }},
+        {{ "tipo": "oido_concepto", "audio_texto": "texto EN {cfg['nombre']}", "ipa": "/.../", "aprox": "...", "prompt": "Escucha y elige el significado:", "opciones": [{{"icono":"🎯","etiqueta":"en español","correcta":true}},{{"icono":"🔹","etiqueta":"en español","correcta":false}},{{"icono":"🔹","etiqueta":"en español","correcta":false}}], "explicacion_error": "en español" }},
+        {{ "tipo": "hueco_activo", "prompt": "Completa en {cfg['nombre']}: 'traducción en español'", "frase_con_hueco": "frase EN {cfg['nombre']} con ___", "palabra_objetivo": "palabra EN {cfg['nombre']}", "solucion": "frase completa EN {cfg['nombre']}", "ipa": "/.../", "aprox": "...", "nota_gramatical": "en español", "version_nativa": "en {cfg['nombre']}" }},
+        {{ "tipo": "traduccion_lectura", "frase_objetivo": "frase EN {cfg['nombre']} (NUNCA en español)", "solucion": "traducción natural AL ESPAÑOL", "soluciones_alternativas": ["otra traducción válida AL ESPAÑOL"], "nota_gramatical": "en español", "version_nativa": "variante más natural EN {cfg['nombre']}" }},
+        {{ "tipo": "pronunciacion", "audio_texto": "frase EN {cfg['nombre']}", "solucion": "misma frase EN {cfg['nombre']}", "nota_gramatical": "en español", "version_nativa": "en {cfg['nombre']}" }}
       ]
-    }}
   ]
 }}
 
@@ -332,7 +331,48 @@ Tipos permitidos en "ejercicios": intro_concepto, oido_concepto, hueco_activo, t
 Asegúrate de incluir entre 10 y 15 palabras NUEVAS en "vocabulario"."""
 
 
-def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, etapa: int, titulo: str) -> dict:
+SPANISH_HINTS = {
+    "hola", "adios", "adiós", "gracias", "por", "favor", "buenos", "buenas", "dias", "días",
+    "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "tu", "él",
+    "ella", "nosotros", "ellos", "soy", "eres", "es", "estoy", "estás", "está", "son",
+    "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "el", "la", "los", "las", "un",
+    "una", "unos", "unas", "de", "del", "en", "con", "sin", "para", "que", "qué", "cómo",
+    "como", "muy", "bien", "mal", "agua", "café", "cafe", "tiempo", "tengo", "quiero",
+    "necesito", "mi", "mis", "su", "sus", "pero", "porque", "aunque", "hoy", "mañana",
+    "ayer", "frío", "frio", "calor", "cansado", "cansada", "feliz", "grande", "pequeño",
+    "pequeña", "nuevo", "nueva", "viejo", "vieja", "bueno", "buena", "malo", "mala",
+    "hasta", "luego", "muchas", "mucho", "nada", "todo", "donde", "dónde", "quién"
+}
+
+
+def puntaje_espanol(texto: str) -> int:
+    if not texto:
+        return 0
+    score = 3 if re.search(r"[áéíóúñ¿¡]", texto.lower()) else 0
+    for p in re.findall(r"[a-záéíóúñü]+", texto.lower()):
+        if p in SPANISH_HINTS:
+            score += 2
+    return score
+
+
+def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
+    if not texto:
+        return 0
+    palabras = re.findall(r"[a-zA-ZÀ-ÿ']+", texto.lower())
+    return sum(2 for p in palabras if p in vocab_objetivo)
+
+
+def esta_invertido(texto_objetivo: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
+    if not texto_objetivo or not texto_es:
+        return False
+    es_en_obj = puntaje_espanol(texto_objetivo)
+    es_en_es = puntaje_espanol(texto_es)
+    obj_en_obj = puntaje_objetivo(texto_objetivo, vocab_objetivo)
+    obj_en_es = puntaje_objetivo(texto_es, vocab_objetivo)
+    return (es_en_obj > es_en_es and obj_en_es >= obj_en_obj) or (obj_en_es > obj_en_obj and es_en_obj >= es_en_es)
+
+
+def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, etapa: int, titulo: str, vocab_extra: set[str] | None = None) -> tuple[dict, int]:
     etapa_titulo, color = ETAPAS_META[etapa]
     data["id"] = f"{cfg['id']}-u{num}"
     data["etapa_num"] = etapa
@@ -349,7 +389,19 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, etapa: int, titulo:
     if not isinstance(nodos, list) or len(nodos) < 2:
         raise ValueError("La unidad tiene menos de 2 nodos.")
 
-    # Normalizar IDs de nodos y verificar ejercicios
+    vocab_objetivo = set(vocab_extra or set())
+    for v in vocab:
+        for tok in re.findall(r"[a-zA-ZÀ-ÿ']+", (v.get("palabra") or "").lower()):
+            vocab_objetivo.add(tok)
+
+    reparados = 0
+
+    # Comprobar dirección en vocabulario (ejemplo = idioma objetivo, ejemplo_es = español)
+    for v in vocab:
+        if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo):
+            v["ejemplo"], v["ejemplo_es"] = v["ejemplo_es"], v["ejemplo"]
+            reparados += 1
+
     for idx, nodo in enumerate(nodos, start=1):
         nodo["id"] = f"{cfg['id']}-u{num}-n{idx}"
         nodo.setdefault("icono", "💬" if nodo.get("tipo") == "conversacion" else ["🌱", "🧩", "⚡", "🎯"][(idx - 1) % 4])
@@ -362,8 +414,21 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, etapa: int, titulo:
             if not isinstance(nodo.get("ejercicios"), list) or not nodo["ejercicios"]:
                 raise ValueError(f"Nodo {nodo['id']} sin ejercicios.")
 
+            for ej in nodo["ejercicios"]:
+                tipo = ej.get("tipo")
+                if tipo == "traduccion_lectura":
+                    if esta_invertido(ej.get("frase_objetivo", ""), ej.get("solucion", ""), vocab_objetivo):
+                        ej["frase_objetivo"], ej["solucion"] = ej["solucion"], ej["frase_objetivo"]
+                        ej["soluciones_alternativas"] = []
+                        ej.pop("glosario", None)
+                        reparados += 1
+                elif tipo == "intro_concepto":
+                    if esta_invertido(ej.get("ejemplo", ""), ej.get("ejemplo_es", ""), vocab_objetivo):
+                        ej["ejemplo"], ej["ejemplo_es"] = ej["ejemplo_es"], ej["ejemplo"]
+                        reparados += 1
+
     data.setdefault("transformaciones", [])
-    return data
+    return data, reparados
 
 
 def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
@@ -448,6 +513,33 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
     print(f"\n✅ index.json actualizado ({len(archivos)} unidades, {len(glosario_base)} palabras en glosario offline).")
 
 
+def reparar_unidades_existentes(cfg: dict, lang_dir: Path):
+    archivos = sorted(
+        lang_dir.glob("u*.json"),
+        key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1))
+    )
+    vocab_global = set()
+    for ufile in archivos:
+        u = json.loads(ufile.read_text(encoding="utf-8"))
+        for v in u.get("vocabulario", []):
+            for tok in re.findall(r"[a-zA-ZÀ-ÿ']+", (v.get("palabra") or "").lower()):
+                vocab_global.add(tok)
+
+    total_reparados = 0
+    for ufile in archivos:
+        num = int(re.search(r"u(\d+)\.json$", ufile.name).group(1))
+        u = json.loads(ufile.read_text(encoding="utf-8"))
+        etapa = int(u.get("etapa_num", 1))
+        u_saneada, rep = validar_y_sanear_unidad(u, cfg, num, etapa, u.get("titulo", ""), vocab_global)
+        if rep > 0:
+            ufile.write_text(json.dumps(u_saneada, ensure_ascii=False, indent=2), encoding="utf-8")
+            print(f"🔧 {ufile.name}: {rep} campo(s) invertido(s) corregido(s).")
+            total_reparados += rep
+
+    reconstruir_indice_y_catalogo(cfg, lang_dir)
+    print(f"✨ Revisión terminada. Total corregidos: {total_reparados}.")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generador modular de unidades LinguaCore")
     parser.add_argument("--idioma", default="en", choices=list(IDIOMAS_CONFIG.keys()), help="Código del idioma (ej. en)")
@@ -455,18 +547,23 @@ def main():
     parser.add_argument("--hasta", type=int, default=8, help="Unidad final (1..100)")
     parser.add_argument("--modelo", default="gemini-3.5-flash-lite", help="Modelo de Gemini API")
     parser.add_argument("--forzar", action="store_true", help="Sobrescribe unidades ya existentes")
+    parser.add_argument("--reparar", action="store_true", help="Corrige ejercicios invertidos en unidades existentes sin usar API")
     parser.add_argument("--pausa", type=float, default=2.5, help="Segundos de pausa entre llamadas")
     args = parser.parse_args()
+
+    cfg = IDIOMAS_CONFIG[args.idioma]
+    lang_dir = IDIOMAS_DIR / cfg["id"]
+    lang_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.reparar:
+        reparar_unidades_existentes(cfg, lang_dir)
+        return
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         print("❌ Falta la variable de entorno GEMINI_API_KEY.")
         print('   En PowerShell ejecútalo así: $env:GEMINI_API_KEY="TU_CLAVE_AQUI"')
         sys.exit(1)
-
-    cfg = IDIOMAS_CONFIG[args.idioma]
-    lang_dir = IDIOMAS_DIR / cfg["id"]
-    lang_dir.mkdir(parents=True, exist_ok=True)
 
     objetivos = [u for u in TEMARIO_100 if args.desde <= u[0] <= args.hasta]
     if not objetivos:
@@ -489,9 +586,10 @@ def main():
             try:
                 print(f"⚙️  U{num:02d} (Etapa {etapa}): {titulo} [intento {intento}]...", end=" ", flush=True)
                 raw = llamar_gemini(api_key, args.modelo, prompt)
-                unidad = validar_y_sanear_unidad(raw, cfg, num, etapa, titulo)
+                unidad, rep = validar_y_sanear_unidad(raw, cfg, num, etapa, titulo)
                 ufile.write_text(json.dumps(unidad, ensure_ascii=False, indent=2), encoding="utf-8")
-                print(f"OK ({len(unidad['vocabulario'])} palabras, {len(unidad['nodos'])} nodos)")
+                nota_rep = f" [auto-corregidos: {rep}]" if rep else ""
+                print(f"OK ({len(unidad['vocabulario'])} palabras, {len(unidad['nodos'])} nodos){nota_rep}")
                 exito = True
                 break
             except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError) as err:
@@ -499,7 +597,7 @@ def main():
                 time.sleep(3)
 
         if not exito:
-            print(f"❌ No se pudo generar u{num}.json tras 3 intentos. Se continúa con el resto.")
+            print(f"❌ No se pudo generar u{num}.json tras 3 intentos.")
 
         time.sleep(args.pausa)
 
