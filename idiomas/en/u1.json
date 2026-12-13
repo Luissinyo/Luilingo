@@ -6,33 +6,33 @@
   "descripcion": "Aprende los saludos básicos, la cortesía esencial y a responder sí o no en inglés.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El inglés utiliza fórmulas fijas para los saludos y la cortesía. El sujeto siempre se expresa claramente y las respuestas de sí o no son directas.",
+    "regla_clave": "El inglés requiere sujeto obligatorio en las frases y no tiene género en los sustantivos. Recuerda que el verbo 'to be' significa tanto 'ser' como 'estar'.",
     "tabla_verbo": {
-      "infinitivo": "Fórmulas de cortesía",
-      "raiz": "",
+      "infinitivo": "to be (ser / estar)",
+      "raiz": "be",
       "conjugaciones": [
         {
-          "persona": "Afirmación",
-          "terminacion": "Yes",
-          "ejemplo": "Yes, please."
+          "persona": "I",
+          "terminacion": "am",
+          "ejemplo": "I am fine."
         },
         {
-          "persona": "Negación",
-          "terminacion": "No",
-          "ejemplo": "No, thanks."
+          "persona": "you",
+          "terminacion": "are",
+          "ejemplo": "You are well."
         }
       ]
     },
     "conectores": [
       {
-        "palabra": "please",
-        "funcion": "por favor",
-        "uso": "Yes, please."
+        "palabra": "yes",
+        "funcion": "Afirmación",
+        "uso": "Yes, thank you."
       },
       {
-        "palabra": "thanks",
-        "funcion": "gracias",
-        "uso": "No, thanks."
+        "palabra": "no",
+        "funcion": "Negación",
+        "uso": "No, sorry."
       }
     ]
   },
@@ -45,10 +45,10 @@
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 100,
-      "nota_fonetica": "La 'h' inicial suena aspirada como una suave 'j'.",
-      "ejemplo": "Hello, please.",
-      "ejemplo_es": "Hola, por favor."
+      "frecuencia": 20,
+      "nota_fonetica": "La 'h' inicial se pronuncia aspirada, como una suave 'j'.",
+      "ejemplo": "Hello, thank you.",
+      "ejemplo_es": "Hola, gracias."
     },
     {
       "palabra": "hi",
@@ -58,49 +58,23 @@
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "Suena como un 'jai' rápido y directo.",
-      "ejemplo": "Hi, thanks.",
-      "ejemplo_es": "Hola, gracias."
+      "frecuencia": 20,
+      "nota_fonetica": "Sonido corto similar al diptongo 'ai' en español.",
+      "ejemplo": "Hi, I am fine.",
+      "ejemplo_es": "Hola, estoy bien."
     },
     {
-      "palabra": "yes",
-      "traduccion": "sí",
-      "ipa": "/jes/",
-      "aprox": "yes",
+      "palabra": "bye",
+      "traduccion": "adiós",
+      "ipa": "/baɪ/",
+      "aprox": "bai",
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 98,
-      "nota_fonetica": "Idéntico al español pero con la 'e' un poco más abierta.",
-      "ejemplo": "Yes, hello.",
-      "ejemplo_es": "Sí, hola."
-    },
-    {
-      "palabra": "no",
-      "traduccion": "no",
-      "ipa": "/nəʊ/",
-      "aprox": "nou",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 97,
-      "nota_fonetica": "Tiene un leve deslizamiento hacia la 'u' al final.",
-      "ejemplo": "No, hi.",
-      "ejemplo_es": "No, hola."
-    },
-    {
-      "palabra": "please",
-      "traduccion": "por favor",
-      "ipa": "/pliːz/",
-      "aprox": "pliiz",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "La 's' final suena como 'z' sonora.",
-      "ejemplo": "Hello, please.",
-      "ejemplo_es": "Hola, por favor."
+      "frecuencia": 18,
+      "nota_fonetica": "Vocal abierta seguida de un sonido i.",
+      "ejemplo": "Bye, sorry.",
+      "ejemplo_es": "Adiós, lo siento."
     },
     {
       "palabra": "thanks",
@@ -110,10 +84,62 @@
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 92,
-      "nota_fonetica": "El sonido 'th' inicial se hace con la lengua entre los dientes.",
+      "frecuencia": 20,
+      "nota_fonetica": "El sonido 'th' requiere poner la lengua entre los dientes.",
+      "ejemplo": "Hello, thanks.",
+      "ejemplo_es": "Hola, gracias."
+    },
+    {
+      "palabra": "please",
+      "traduccion": "por favor",
+      "ipa": "/pliːz/",
+      "aprox": "pliis",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 19,
+      "nota_fonetica": "La 's' final suena como una 'z' sonora.",
+      "ejemplo": "Yes, please.",
+      "ejemplo_es": "Sí, por favor."
+    },
+    {
+      "palabra": "yes",
+      "traduccion": "sí",
+      "ipa": "/jes/",
+      "aprox": "yes",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 20,
+      "nota_fonetica": "Se pronuncia de forma muy similar al español.",
+      "ejemplo": "Yes, I am fine.",
+      "ejemplo_es": "Sí, estoy bien."
+    },
+    {
+      "palabra": "no",
+      "traduccion": "no",
+      "ipa": "/nəʊ/",
+      "aprox": "nou",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 20,
+      "nota_fonetica": "Desliza la voz hacia un sonido u ligero al final.",
       "ejemplo": "No, thanks.",
       "ejemplo_es": "No, gracias."
+    },
+    {
+      "palabra": "sorry",
+      "traduccion": "lo siento",
+      "ipa": "/ˈsɒri/",
+      "aprox": "sori",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 18,
+      "nota_fonetica": "Doble erre corta y acento en la primera sílaba.",
+      "ejemplo": "No, sorry.",
+      "ejemplo_es": "No, lo siento."
     },
     {
       "palabra": "goodbye",
@@ -123,75 +149,49 @@
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "Acento fuerte en la segunda sílaba (bai).",
+      "frecuencia": 17,
+      "nota_fonetica": "Unión de 'good' y 'bye' con acento fuerte en la última parte.",
       "ejemplo": "Goodbye, thanks.",
       "ejemplo_es": "Adiós, gracias."
     },
     {
-      "palabra": "bye",
-      "traduccion": "chao / adiós",
-      "ipa": "/baɪ/",
-      "aprox": "bai",
-      "categoria": "Expresión",
+      "palabra": "fine",
+      "traduccion": "bien",
+      "ipa": "/faɪn/",
+      "aprox": "fain",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 88,
-      "nota_fonetica": "Versión corta y coloquial de goodbye.",
-      "ejemplo": "Bye, please.",
-      "ejemplo_es": "Adiós, por favor."
+      "frecuencia": 19,
+      "nota_fonetica": "La 'n' final es alveolar y clara.",
+      "ejemplo": "I am fine.",
+      "ejemplo_es": "Estoy bien."
     },
     {
-      "palabra": "sorry",
-      "traduccion": "lo siento / perdón",
-      "ipa": "/ˈsɒri/",
-      "aprox": "sori",
-      "categoria": "Expresión",
+      "palabra": "good",
+      "traduccion": "bueno",
+      "ipa": "/ɡʊd/",
+      "aprox": "gud",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 89,
-      "nota_fonetica": "Doble erre corta al estilo británico.",
-      "ejemplo": "Sorry, hello.",
-      "ejemplo_es": "Lo siento, hola."
+      "frecuencia": 20,
+      "nota_fonetica": "Vocal corta intermedia entre u y o.",
+      "ejemplo": "Yes, good.",
+      "ejemplo_es": "Sí, bien."
     },
     {
       "palabra": "ok",
-      "traduccion": "de acuerdo / bien",
+      "traduccion": "de acuerdo",
       "ipa": "/əʊˈkeɪ/",
       "aprox": "oukei",
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "frecuencia": 94,
-      "nota_fonetica": "La 'o' inicial suena como un 'ou' suave.",
+      "frecuencia": 20,
+      "nota_fonetica": "Acento principal en la segunda sílaba.",
       "ejemplo": "Ok, thanks.",
       "ejemplo_es": "De acuerdo, gracias."
-    },
-    {
-      "palabra": "thanks",
-      "traduccion": "gracias",
-      "ipa": "/θæŋks/",
-      "aprox": "zanks",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 92,
-      "nota_fonetica": "Ya introducida, clave para la cortesía.",
-      "ejemplo": "Yes, thanks.",
-      "ejemplo_es": "Sí, gracias."
-    },
-    {
-      "palabra": "hello",
-      "traduccion": "hola",
-      "ipa": "/həˈləʊ/",
-      "aprox": "jelou",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 100,
-      "nota_fonetica": "Repaso de saludo fundamental.",
-      "ejemplo": "Hello, hi.",
-      "ejemplo_es": "Hola, hola."
     }
   ],
   "transformaciones": [
@@ -200,9 +200,11 @@
       "orden": "Cambia la afirmación por negación.",
       "etiqueta": "Afirmativo → Negativo",
       "solucion": "No, please.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Sustitución directa de 'yes' por 'no'.",
-      "version_nativa": "No, please."
+      "soluciones_alternativas": [
+        "No, thanks."
+      ],
+      "nota_gramatical": "Sustituye 'yes' por 'no' para negar.",
+      "version_nativa": "No, thanks."
     }
   ],
   "nodos": [
@@ -222,66 +224,144 @@
           "categoria": "Expresión",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "La 'h' suena aspirada.",
-          "ejemplo": "Hello, please.",
-          "ejemplo_es": "Hola, por favor."
+          "nota_fonetica": "La h inicial se pronuncia aspirada.",
+          "ejemplo": "Hello, thanks.",
+          "ejemplo_es": "Hola, gracias."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "hi",
-          "ipa": "/haɪ/",
-          "aprox": "jai",
+          "audio_texto": "Hello",
+          "ipa": "/həˈləʊ/",
+          "aprox": "jelou",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🎯",
+              "icono": "",
               "etiqueta": "hola",
               "correcta": true
             },
             {
-              "icono": "🔹",
+              "icono": "",
               "etiqueta": "adiós",
               "correcta": false
             },
             {
-              "icono": "🔹",
+              "icono": "",
               "etiqueta": "gracias",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Hi' es un saludo informal que significa hola."
+          "explicacion_error": "'Hello' es el saludo estándar en inglés."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa el saludo:",
-          "frase_con_hueco": "___ , thanks.",
-          "palabra_objetivo": "Hello",
-          "solucion": "Hello",
+          "prompt": "Completa en Inglés: 'Hola, gracias'",
+          "frase_con_hueco": "___, thanks.",
+          "palabra_objetivo": "hello",
+          "solucion": "Hello, thanks.",
           "ipa": "/həˈləʊ/",
           "aprox": "jelou",
-          "nota_gramatical": "Se usa al inicio de una interacción.",
+          "nota_gramatical": "Usa hello para saludar al inicio.",
           "version_nativa": "Hello, thanks."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Hello, please.",
-          "solucion": "Hola, por favor.",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Combina saludo y la palabra de cortesía.",
-          "version_nativa": "Hello, please."
+          "frase_objetivo": "Hello, hi.",
+          "solucion": "Hola, hola.",
+          "soluciones_alternativas": [
+            "Hola."
+          ],
+          "nota_gramatical": "Combinación de dos saludos comunes.",
+          "version_nativa": "Hello!"
         },
         {
           "tipo": "pronunciacion",
           "audio_texto": "Hello, hi.",
           "solucion": "Hello, hi.",
-          "nota_gramatical": "Practica la fluidez en saludos básicos.",
+          "nota_gramatical": "Practica la entonación de ambos saludos.",
           "version_nativa": "Hello, hi."
         }
       ]
     },
     {
       "id": "en-u1-n2",
-      "titulo": "Sí, No y Cortesía",
+      "titulo": "Cortesía esencial",
+      "icono": "🤝",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "thanks",
+          "traduccion": "gracias",
+          "ipa": "/θæŋks/",
+          "aprox": "zanks",
+          "categoria": "Expresión",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Coloca la lengua entre los dientes para la th.",
+          "ejemplo": "Yes, thanks.",
+          "ejemplo_es": "Sí, gracias."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "Thanks",
+          "ipa": "/θæŋks/",
+          "aprox": "zanks",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "",
+              "etiqueta": "gracias",
+              "correcta": true
+            },
+            {
+              "icono": "",
+              "etiqueta": "por favor",
+              "correcta": false
+            },
+            {
+              "icono": "",
+              "etiqueta": "lo siento",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'Thanks' significa gracias en contextos cotidianos."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa en Inglés: 'por favor'",
+          "frase_con_hueco": "Yes, ___.",
+          "palabra_objetivo": "please",
+          "solucion": "Yes, please.",
+          "ipa": "/pliːz/",
+          "aprox": "pliis",
+          "nota_gramatical": "Se añade 'please' para pedir algo educadamente.",
+          "version_nativa": "Yes, please."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "No, sorry.",
+          "solucion": "No, lo siento.",
+          "soluciones_alternativas": [
+            "No, disculpa.",
+            "No, perdón."
+          ],
+          "nota_gramatical": "'Sorry' expresa disculpa.",
+          "version_nativa": "No, sorry."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "Yes, please.",
+          "solucion": "Yes, please.",
+          "nota_gramatical": "Mantén la fluidez entre ambas palabras.",
+          "version_nativa": "Yes, please."
+        }
+      ]
+    },
+    {
+      "id": "en-u1-n3",
+      "titulo": "Sí, No y Bien",
       "icono": "💬",
       "tipo": "ejercicios",
       "ejercicios": [
@@ -292,136 +372,66 @@
           "traduccion": "sí",
           "ipa": "/jes/",
           "aprox": "yes",
-          "categoria": "Expresión",
+          "categoria": "Conector",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Sonido claro y directo.",
-          "ejemplo": "Yes, please.",
-          "ejemplo_es": "Sí, por favor."
+          "nota_fonetica": "Sonido directo y claro.",
+          "ejemplo": "Yes, I am fine.",
+          "ejemplo_es": "Sí, estoy bien."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "no",
-          "ipa": "/nəʊ/",
-          "aprox": "nou",
+          "audio_texto": "I am fine",
+          "ipa": "/aɪ əm faɪn/",
+          "aprox": "ai am fain",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🎯",
-              "etiqueta": "no",
+              "icono": "",
+              "etiqueta": "estoy bien",
               "correcta": true
             },
             {
-              "icono": "🔹",
-              "etiqueta": "sí",
+              "icono": "",
+              "etiqueta": "lo siento",
               "correcta": false
             },
             {
-              "icono": "🔹",
+              "icono": "",
               "etiqueta": "adiós",
               "correcta": false
             }
           ],
-          "explicacion_error": "'No' es la negación básica."
+          "explicacion_error": "'I am fine' significa que estás bien."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con cortesía:",
-          "frase_con_hueco": "Yes, ___ .",
-          "palabra_objetivo": "please",
-          "solucion": "please",
-          "ipa": "/pliːz/",
-          "aprox": "pliiz",
-          "nota_gramatical": "Acompaña a las peticiones educadas.",
-          "version_nativa": "Yes, please."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "No, thanks.",
-          "solucion": "No, gracias.",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Negación directa seguida de agradecimiento.",
+          "prompt": "Completa en Inglés: 'No, gracias'",
+          "frase_con_hueco": "___, thanks.",
+          "palabra_objetivo": "no",
+          "solucion": "No, thanks.",
+          "ipa": "/nəʊ/",
+          "aprox": "nou",
+          "nota_gramatical": "Usa 'no' para negar.",
           "version_nativa": "No, thanks."
         },
         {
-          "tipo": "pronunciacion",
-          "audio_texto": "Yes, please.",
-          "solucion": "Yes, please.",
-          "nota_gramatical": "Entona con amabilidad.",
-          "version_nativa": "Yes, please."
-        }
-      ]
-    },
-    {
-      "id": "en-u1-n3",
-      "titulo": "Despedidas y perdón",
-      "icono": "👋",
-      "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "goodbye",
-          "traduccion": "adiós",
-          "ipa": "/ˌɡʊdˈbaɪ/",
-          "aprox": "gudbai",
-          "categoria": "Expresión",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Dos partes bien marcadas.",
-          "ejemplo": "Goodbye, thanks.",
-          "ejemplo_es": "Adiós, gracias."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "sorry",
-          "ipa": "/ˈsɒri/",
-          "aprox": "sori",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "lo siento",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "hola",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "de acuerdo",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Sorry' se utiliza para disculparse."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa la despedida corta:",
-          "frase_con_hueco": "___ , thanks.",
-          "palabra_objetivo": "Bye",
-          "solucion": "Bye",
-          "ipa": "/baɪ/",
-          "aprox": "bai",
-          "nota_gramatical": "Forma informal de adiós.",
-          "version_nativa": "Bye, thanks."
-        },
-        {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Sorry, hello.",
-          "solucion": "Lo siento, hola.",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Disculpa seguida de saludo.",
-          "version_nativa": "Sorry, hello."
+          "frase_objetivo": "Ok, goodbye.",
+          "solucion": "De acuerdo, adiós.",
+          "soluciones_alternativas": [
+            "Vale, adiós.",
+            "Bien, adiós."
+          ],
+          "nota_gramatical": "'Ok' y 'goodbye' combinan acuerdo y despedida.",
+          "version_nativa": "Okay, goodbye."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "Ok, goodbye.",
-          "solucion": "Ok, goodbye.",
-          "nota_gramatical": "Cierre natural de conversación.",
-          "version_nativa": "Ok, goodbye."
+          "audio_texto": "I am fine.",
+          "solucion": "I am fine.",
+          "nota_gramatical": "Recuerda que 'am' sirve para el verbo ser o estar.",
+          "version_nativa": "I'm fine."
         }
       ]
     }

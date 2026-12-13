@@ -3,10 +3,10 @@
   "etapa_num": 1,
   "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
   "titulo": "Unidad 2: Yo, tú y el verbo ser/estar",
-  "descripcion": "Aprende los pronombres básicos y el verbo ser o estar para presentarte.",
+  "descripcion": "Aprende los pronombres y el verbo to be para presentarte.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "En inglés el sujeto es obligatorio; siempre debes decir quién realiza la acción. El verbo 'to be' cambia según la persona: 'I am' (yo soy/estoy) y 'you are' (tú eres/estás).",
+    "regla_clave": "En inglés el sujeto es obligatorio. El verbo to be significa tanto ser como estar.",
     "tabla_verbo": {
       "infinitivo": "to be",
       "raiz": "be",
@@ -14,20 +14,20 @@
         {
           "persona": "I",
           "terminacion": "am",
-          "ejemplo": "I am"
+          "ejemplo": "I am fine."
         },
         {
           "persona": "you",
           "terminacion": "are",
-          "ejemplo": "you are"
+          "ejemplo": "You are good."
         }
       ]
     },
     "conectores": [
       {
-        "palabra": "from",
-        "funcion": "indicar origen o procedencia",
-        "uso": "I am from Spain"
+        "palabra": "I",
+        "funcion": "yo",
+        "uso": "I am fine."
       }
     ]
   },
@@ -40,23 +40,10 @@
       "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "frecuencia": 50,
-      "nota_fonetica": "Se pronuncia igual que la letra 'i' en inglés.",
-      "ejemplo": "I am ok",
-      "ejemplo_es": "Yo estoy bien"
-    },
-    {
-      "palabra": "you",
-      "traduccion": "tú / usted / ustedes",
-      "ipa": "/juː/",
-      "aprox": "iú",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 50,
-      "nota_fonetica": "Sonido 'iu' alargado.",
-      "ejemplo": "You are hello",
-      "ejemplo_es": "Tú saludas"
+      "frecuencia": 100,
+      "nota_fonetica": "Suena como la letra i en inglés.",
+      "ejemplo": "I am fine.",
+      "ejemplo_es": "Estoy bien."
     },
     {
       "palabra": "am",
@@ -66,10 +53,23 @@
       "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 50,
-      "nota_fonetica": "Abre bien la boca para la 'a'.",
-      "ejemplo": "I am sorry",
-      "ejemplo_es": "Yo lo siento"
+      "frecuencia": 95,
+      "nota_fonetica": "Vocal abierta entre a y e.",
+      "ejemplo": "I am okay.",
+      "ejemplo_es": "Estoy bien."
+    },
+    {
+      "palabra": "you",
+      "traduccion": "tú / usted",
+      "ipa": "/juː/",
+      "aprox": "yú",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 95,
+      "nota_fonetica": "Sonido u alargado.",
+      "ejemplo": "You are good.",
+      "ejemplo_es": "Tú eres bueno."
     },
     {
       "palabra": "are",
@@ -79,141 +79,132 @@
       "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 50,
-      "nota_fonetica": "La 'r' final es muy suave o muda.",
-      "ejemplo": "You are ok",
-      "ejemplo_es": "Tú estás bien"
+      "frecuencia": 90,
+      "nota_fonetica": "La r final es suave.",
+      "ejemplo": "You are fine.",
+      "ejemplo_es": "Estás bien."
     },
     {
       "palabra": "name",
       "traduccion": "nombre",
       "ipa": "/neɪm/",
-      "aprox": "neim",
+      "aprox": "néim",
       "categoria": "Sustantivo",
       "genero": "m.",
       "plural": "names",
-      "frecuencia": 40,
-      "nota_fonetica": "Diptongo 'ei' claro.",
-      "ejemplo": "I am name",
-      "ejemplo_es": "Mi nombre soy (primitivo)"
+      "frecuencia": 80,
+      "nota_fonetica": "Diptongo ei claro.",
+      "ejemplo": "My name is...",
+      "ejemplo_es": "Mi nombre es..."
+    },
+    {
+      "palabra": "my",
+      "traduccion": "mi",
+      "ipa": "/maɪ/",
+      "aprox": "mái",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 85,
+      "nota_fonetica": "Similar a la vocal de I.",
+      "ejemplo": "My hello.",
+      "ejemplo_es": "Mi saludo."
+    },
+    {
+      "palabra": "is",
+      "traduccion": "es / está",
+      "ipa": "/ɪz/",
+      "aprox": "is",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 95,
+      "nota_fonetica": "La s final suena como z suave.",
+      "ejemplo": "It is good.",
+      "ejemplo_es": "Es bueno."
     },
     {
       "palabra": "from",
-      "traduccion": "de / desde (origen)",
+      "traduccion": "de / desde",
       "ipa": "/frɒm/",
       "aprox": "from",
       "categoria": "Preposición",
       "genero": "",
       "plural": "",
-      "frecuencia": 45,
-      "nota_fonetica": "Pronunciación corta y rápida.",
-      "ejemplo": "I am from",
-      "ejemplo_es": "Yo soy de"
+      "frecuencia": 85,
+      "nota_fonetica": "O corta y breve.",
+      "ejemplo": "I am from...",
+      "ejemplo_es": "Soy de..."
     },
     {
       "palabra": "Spain",
       "traduccion": "España",
       "ipa": "/speɪn/",
-      "aprox": "spein",
+      "aprox": "spéin",
       "categoria": "Sustantivo",
       "genero": "f.",
       "plural": "",
-      "frecuencia": 30,
-      "nota_fonetica": "No añadas 'e' al principio (evita 'espein').",
-      "ejemplo": "I am from Spain",
-      "ejemplo_es": "Yo soy de España"
+      "frecuencia": 70,
+      "nota_fonetica": "S inicial sin vocal previa.",
+      "ejemplo": "I am from Spain.",
+      "ejemplo_es": "Soy de España."
     },
     {
-      "palabra": "man",
-      "traduccion": "hombre",
-      "ipa": "/mæn/",
-      "aprox": "man",
+      "palabra": "Mexico",
+      "traduccion": "México",
+      "ipa": "/ˈmɛksɪkoʊ/",
+      "aprox": "méksico",
       "categoria": "Sustantivo",
       "genero": "m.",
-      "plural": "men",
-      "frecuencia": 35,
-      "nota_fonetica": "Sonido 'a' abierta entre la 'a' y la 'e'.",
-      "ejemplo": "You are a man",
-      "ejemplo_es": "Tú eres un hombre"
+      "plural": "",
+      "frecuencia": 70,
+      "nota_fonetica": "Acento en la primera sílaba.",
+      "ejemplo": "You are from Mexico.",
+      "ejemplo_es": "Eres de México."
     },
     {
-      "palabra": "woman",
-      "traduccion": "mujer",
-      "ipa": "/ˈwʊmən/",
-      "aprox": "wúman",
+      "palabra": "colleague",
+      "traduccion": "colega",
+      "ipa": "/ˈkɒliːɡ/",
+      "aprox": "cólig",
       "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "women",
-      "frecuencia": 35,
-      "nota_fonetica": "La primera sílaba suena como 'wu'.",
-      "ejemplo": "You are a woman",
-      "ejemplo_es": "Tú eres una mujer"
+      "genero": "m./f.",
+      "plural": "colleagues",
+      "frecuencia": 60,
+      "nota_fonetica": "Doble e larga.",
+      "ejemplo": "You are good colleague.",
+      "ejemplo_es": "Eres buen colega."
     },
     {
       "palabra": "friend",
-      "traduccion": "amigo / amiga",
-      "ipa": "/frend/",
+      "traduccion": "amigo",
+      "ipa": "/frɛnd/",
       "aprox": "frend",
       "categoria": "Sustantivo",
-      "genero": "m./f.",
+      "genero": "m.",
       "plural": "friends",
-      "frecuencia": 40,
-      "nota_fonetica": "Vocal corta 'e'.",
-      "ejemplo": "Hello, friend",
-      "ejemplo_es": "Hola, amigo"
-    },
-    {
-      "palabra": "good",
-      "traduccion": "bueno / bien",
-      "ipa": "/ɡʊd/",
-      "aprox": "gud",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 45,
-      "nota_fonetica": "Doble 'o' suena como u breve.",
-      "ejemplo": "I am good",
-      "ejemplo_es": "Yo estoy bien"
-    },
-    {
-      "palabra": "not",
-      "traduccion": "no",
-      "ipa": "/nɒt/",
-      "aprox": "not",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 50,
-      "nota_fonetica": "O corta y seca.",
-      "ejemplo": "I am not",
-      "ejemplo_es": "Yo no soy / no estoy"
+      "frecuencia": 75,
+      "nota_fonetica": "E corta.",
+      "ejemplo": "I am a friend.",
+      "ejemplo_es": "Soy un amigo."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am good",
-      "orden": "Hazla negativa añadiendo 'not'",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "I am not good",
+      "base": "I am fine.",
+      "orden": "Cambia el pronombre a tú",
+      "etiqueta": "I → You",
+      "solucion": "You are fine.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca 'not' inmediatamente después del verbo 'am'.",
-      "version_nativa": "I'm not good"
-    },
-    {
-      "base": "You are good",
-      "orden": "Hazla negativa añadiendo 'not'",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "You are not good",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca 'not' después de 'are'.",
-      "version_nativa": "You're not good"
+      "nota_gramatical": "El verbo am cambia a are con el pronombre you.",
+      "version_nativa": "You're fine."
     }
   ],
   "nodos": [
     {
       "id": "en-u2-n1",
-      "titulo": "Pronombres y el verbo ser",
-      "icono": "👤",
+      "titulo": "Los pronombres yo y tú",
+      "icono": "🌱",
       "tipo": "ejercicios",
       "ejercicios": [
         {
@@ -226,206 +217,341 @@
           "categoria": "Pronombre",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Suena como la vocal 'i'.",
-          "ejemplo": "I am ok",
-          "ejemplo_es": "Yo estoy bien"
+          "nota_fonetica": "Suena como la letra i.",
+          "ejemplo": "I am fine.",
+          "ejemplo_es": "Estoy bien."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "am",
+          "traduccion": "soy / estoy",
+          "ipa": "/æm/",
+          "aprox": "am",
+          "categoria": "Verbo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Vocal abierta.",
+          "ejemplo": "I am okay.",
+          "ejemplo_es": "Estoy bien."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "you",
+          "traduccion": "tú / usted",
+          "ipa": "/juː/",
+          "aprox": "yú",
+          "categoria": "Pronombre",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "U alargada.",
+          "ejemplo": "You are good.",
+          "ejemplo_es": "Tú eres bueno."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "are",
+          "traduccion": "eres / estás",
+          "ipa": "/ɑːr/",
+          "aprox": "ar",
+          "categoria": "Verbo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "R suave.",
+          "ejemplo": "You are fine.",
+          "ejemplo_es": "Estás bien."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "You",
-          "ipa": "/juː/",
-          "aprox": "iú",
+          "audio_texto": "I am fine.",
+          "ipa": "/aɪ æm faɪn/",
+          "aprox": "ái am fáin",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🎯",
-              "etiqueta": "tú",
+              "icono": "",
+              "etiqueta": "Estoy bien",
               "correcta": true
             },
             {
-              "icono": "🔹",
-              "etiqueta": "yo",
+              "icono": "",
+              "etiqueta": "Hola, adiós",
               "correcta": false
             },
             {
-              "icono": "🔹",
-              "etiqueta": "sí",
+              "icono": "",
+              "etiqueta": "Gracias",
               "correcta": false
             }
           ],
-          "explicacion_error": "'You' significa tú, usted o ustedes."
+          "explicacion_error": "I am significa yo soy o yo estoy."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con el pronombre correcto:",
-          "frase_con_hueco": "___ am sorry",
+          "prompt": "Completa en Inglés: 'Yo estoy bien'",
+          "frase_con_hueco": "___ am fine.",
           "palabra_objetivo": "I",
-          "solucion": "I",
-          "ipa": "/aɪ/",
-          "aprox": "ái",
-          "nota_gramatical": "El pronombre 'I' siempre va con 'am'.",
-          "version_nativa": "I am sorry"
+          "solucion": "I am fine.",
+          "ipa": "/aɪ æm faɪn/",
+          "aprox": "ái am fáin",
+          "nota_gramatical": "El sujeto I siempre va al inicio.",
+          "version_nativa": "I'm fine."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are good",
-          "solucion": "Tú estás bien",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Usa 'you' para tú y 'are' para el verbo estar.",
-          "version_nativa": "You're good"
+          "frase_objetivo": "You are good.",
+          "solucion": "Tú eres bueno.",
+          "soluciones_alternativas": [
+            "Usted es bueno",
+            "Eres bueno"
+          ],
+          "nota_gramatical": "You sirve tanto para tú como para usted.",
+          "version_nativa": "You're good."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "I am good",
-          "solucion": "I am good",
-          "nota_gramatical": "Pronuncia cada palabra con claridad.",
-          "version_nativa": "I'm good"
+          "audio_texto": "I am okay.",
+          "solucion": "I am okay.",
+          "nota_gramatical": "Mantén la fluidez entre am y okay.",
+          "version_nativa": "I'm okay."
         }
       ]
     },
     {
       "id": "en-u2-n2",
-      "titulo": "Nombres y origen",
+      "titulo": "Nombres y presentaciones",
+      "icono": "🌿",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "name",
+          "traduccion": "nombre",
+          "ipa": "/neɪm/",
+          "aprox": "néim",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "names",
+          "nota_fonetica": "Diptongo ei.",
+          "ejemplo": "My name.",
+          "ejemplo_es": "Mi nombre."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "my",
+          "traduccion": "mi",
+          "ipa": "/maɪ/",
+          "aprox": "mái",
+          "categoria": "Pronombre",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Vocal abierta.",
+          "ejemplo": "My friend.",
+          "ejemplo_es": "Mi amigo."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "is",
+          "traduccion": "es / está",
+          "ipa": "/ɪz/",
+          "aprox": "is",
+          "categoria": "Verbo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Z final suave.",
+          "ejemplo": "It is good.",
+          "ejemplo_es": "Es bueno."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "friend",
+          "traduccion": "amigo",
+          "ipa": "/frɛnd/",
+          "aprox": "frend",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "friends",
+          "nota_fonetica": "E corta.",
+          "ejemplo": "You are a friend.",
+          "ejemplo_es": "Eres un amigo."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "My name is.",
+          "ipa": "/maɪ neɪm ɪz/",
+          "aprox": "mái néim is",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "",
+              "etiqueta": "Mi nombre es",
+              "correcta": true
+            },
+            {
+              "icono": "",
+              "etiqueta": "Gracias por favor",
+              "correcta": false
+            },
+            {
+              "icono": "",
+              "etiqueta": "Hola amigo",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "My name significa mi nombre."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa en Inglés: 'Mi nombre'",
+          "frase_con_hueco": "___ name.",
+          "palabra_objetivo": "My",
+          "solucion": "My name.",
+          "ipa": "/maɪ neɪm/",
+          "aprox": "mái néim",
+          "nota_gramatical": "My indica posesión.",
+          "version_nativa": "My name."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "You are a friend.",
+          "solucion": "Tú eres un amigo.",
+          "soluciones_alternativas": [
+            "Eres un amigo",
+            "Usted es un amigo"
+          ],
+          "nota_gramatical": "Se usa a antes de sustantivos contables singulares.",
+          "version_nativa": "You're a friend."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "My name is fine.",
+          "solucion": "My name is fine.",
+          "nota_gramatical": "Pronuncia cada palabra con claridad.",
+          "version_nativa": "My name is fine."
+        }
+      ]
+    },
+    {
+      "id": "en-u2-n3",
+      "titulo": "Origen y procedencia",
       "icono": "🌍",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
-          "palabra": "Spain",
-          "traduccion": "España",
-          "ipa": "/speɪn/",
-          "aprox": "spein",
-          "categoria": "Sustantivo",
-          "genero": "f.",
+          "palabra": "from",
+          "traduccion": "de / desde",
+          "ipa": "/frɒm/",
+          "aprox": "from",
+          "categoria": "Preposición",
+          "genero": "",
           "plural": "",
-          "nota_fonetica": "Empieza directamente con 's', sin vocal antes.",
-          "ejemplo": "I am from Spain",
-          "ejemplo_es": "Yo soy de España"
+          "nota_fonetica": "O breve.",
+          "ejemplo": "I am from.",
+          "ejemplo_es": "Soy de."
         },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "from",
-          "ipa": "/frɒm/",
-          "aprox": "from",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "de / desde",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "nombre",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "bueno",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'from' indica origen o procedencia."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa la frase de origen:",
-          "frase_con_hueco": "I am ___ Spain",
-          "palabra_objetivo": "from",
-          "solucion": "from",
-          "ipa": "/frɒm/",
-          "aprox": "from",
-          "nota_gramatical": "Usamos 'from' para decir de dónde somos.",
-          "version_nativa": "I'm from Spain"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "I am from Spain",
-          "solucion": "Yo soy de España",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Estructura: Sujeto + am + from + país.",
-          "version_nativa": "I'm from Spain"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am from Spain",
-          "solucion": "I am from Spain",
-          "nota_gramatical": "Conecta suavemente 'am' con 'from'.",
-          "version_nativa": "I'm from Spain"
-        }
-      ]
-    },
-    {
-      "id": "en-u2-n3",
-      "titulo": "Personas y amigos",
-      "icono": "👥",
-      "tipo": "ejercicios",
-      "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
-          "palabra": "friend",
-          "traduccion": "amigo",
-          "ipa": "/frend/",
-          "aprox": "frend",
+          "palabra": "Spain",
+          "traduccion": "España",
+          "ipa": "/speɪn/",
+          "aprox": "spéin",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "",
+          "nota_fonetica": "S líquida inicial.",
+          "ejemplo": "From Spain.",
+          "ejemplo_es": "De España."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "Mexico",
+          "traduccion": "México",
+          "ipa": "/ˈmɛksɪkoʊ/",
+          "aprox": "méksico",
           "categoria": "Sustantivo",
           "genero": "m.",
-          "plural": "friends",
-          "nota_fonetica": "Vocal corta y directa.",
-          "ejemplo": "Hello, friend",
-          "ejemplo_es": "Hola, amigo"
+          "plural": "",
+          "nota_fonetica": "Acento inicial.",
+          "ejemplo": "From Mexico.",
+          "ejemplo_es": "De México."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "colleague",
+          "traduccion": "colega",
+          "ipa": "/ˈkɒliːɡ/",
+          "aprox": "cólig",
+          "categoria": "Sustantivo",
+          "genero": "m./f.",
+          "plural": "colleagues",
+          "nota_fonetica": "E larga.",
+          "ejemplo": "Good colleague.",
+          "ejemplo_es": "Buen colega."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "woman",
-          "ipa": "/ˈwʊmən/",
-          "aprox": "wúman",
+          "audio_texto": "I am from Spain.",
+          "ipa": "/aɪ æm frɒm speɪn/",
+          "aprox": "ái am from spéin",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🎯",
-              "etiqueta": "mujer",
+              "icono": "",
+              "etiqueta": "Soy de España",
               "correcta": true
             },
             {
-              "icono": "🔹",
-              "etiqueta": "hombre",
+              "icono": "",
+              "etiqueta": "Tú eres de México",
               "correcta": false
             },
             {
-              "icono": "🔹",
-              "etiqueta": "amigo",
+              "icono": "",
+              "etiqueta": "Hola amigo",
               "correcta": false
             }
           ],
-          "explicacion_error": "'woman' es mujer, su plural irregular es 'women'."
+          "explicacion_error": "I am from Spain indica origen."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con la palabra faltante:",
-          "frase_con_hueco": "You are a ___",
-          "palabra_objetivo": "man",
-          "solucion": "man",
-          "ipa": "/mæn/",
-          "aprox": "man",
-          "nota_gramatical": "'man' significa hombre.",
-          "version_nativa": "You're a man"
+          "prompt": "Completa en Inglés: 'Soy de México'",
+          "frase_con_hueco": "I am ___ Mexico.",
+          "palabra_objetivo": "from",
+          "solucion": "I am from Mexico.",
+          "ipa": "/aɪ æm frɒm ˈmɛksɪkoʊ/",
+          "aprox": "ái am from méksico",
+          "nota_gramatical": "From indica procedencia.",
+          "version_nativa": "I'm from Mexico."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are a friend",
-          "solucion": "Tú eres un amigo",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "En inglés se usa el artículo 'a' antes de sustantivos contables singulares.",
-          "version_nativa": "You're a friend"
+          "frase_objetivo": "You are from Spain.",
+          "solucion": "Tú eres de España.",
+          "soluciones_alternativas": [
+            "Eres de España",
+            "Usted es de España"
+          ],
+          "nota_gramatical": "Estructura fija para decir el origen.",
+          "version_nativa": "You're from Spain."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "Hello, friend",
-          "solucion": "Hello, friend",
-          "nota_gramatical": "Mantén un tono amigable y cercano.",
-          "version_nativa": "Hi, friend"
+          "audio_texto": "I am from Spain.",
+          "solucion": "I am from Spain.",
+          "nota_gramatical": "Une am y from suavemente.",
+          "version_nativa": "I'm from Spain."
         }
       ]
     }

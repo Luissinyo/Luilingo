@@ -3,16 +3,16 @@
   "etapa_num": 1,
   "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
   "titulo": "Unidad 6: Clima, momento y ambiente",
-  "descripcion": "Expresa tiempo atmosférico básico y momentos con el verbo to be.",
+  "descripcion": "Aprende a expresar el clima básico y los momentos del día con el verbo ser y estar.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para hablar del clima y del ambiente usamos 'It is' (está / hace). Recuerda que el sujeto es obligatorio en inglés.",
+    "regla_clave": "El sujeto en inglés es obligatorio. Usamos 'it is' para describir el clima, el tiempo y el ambiente de forma natural.",
     "tabla_verbo": {
-      "infinitivo": "to be (clima / ambiente)",
+      "infinitivo": "to be",
       "raiz": "is",
       "conjugaciones": [
         {
-          "persona": "It",
+          "persona": "it",
           "terminacion": "is",
           "ejemplo": "It is cold."
         }
@@ -20,9 +20,9 @@
     },
     "conectores": [
       {
-        "palabra": "It",
-        "funcion": "Sujeto obligatorio para clima y cosas",
-        "uso": "It is hot."
+        "palabra": "it",
+        "funcion": "pronombre impersonal para clima y ambiente",
+        "uso": "It is hot today."
       }
     ]
   },
@@ -31,25 +31,25 @@
       "palabra": "rain",
       "traduccion": "lluvia",
       "ipa": "/reɪn/",
-      "aprox": "réin",
+      "aprox": "rein",
       "categoria": "Sustantivo",
       "genero": "f.",
       "plural": "rains",
-      "frecuencia": 90,
-      "nota_fonetica": "La 'ai' suena como una 'ei' alargada.",
-      "ejemplo": "It is rain here.",
-      "ejemplo_es": "Aquí hay lluvia."
+      "frecuencia": 95,
+      "nota_fonetica": "diptongo 'ei' bien marcado",
+      "ejemplo": "The rain is here.",
+      "ejemplo_es": "La lluvia está aquí."
     },
     {
       "palabra": "sun",
       "traduccion": "sol",
       "ipa": "/sʌn/",
-      "aprox": "sán",
+      "aprox": "san",
       "categoria": "Sustantivo",
       "genero": "m.",
       "plural": "suns",
-      "frecuencia": 92,
-      "nota_fonetica": "La 'u' suena como una 'a' corta y abierta.",
+      "frecuencia": 95,
+      "nota_fonetica": "vocal corta 'a' parecida a la española",
       "ejemplo": "The sun is hot.",
       "ejemplo_es": "El sol está caliente."
     },
@@ -57,367 +57,495 @@
       "palabra": "day",
       "traduccion": "día",
       "ipa": "/deɪ/",
-      "aprox": "déi",
+      "aprox": "dei",
       "categoria": "Sustantivo",
       "genero": "m.",
       "plural": "days",
-      "frecuencia": 95,
-      "nota_fonetica": "Termina con sonido vocal 'ei'.",
-      "ejemplo": "The day is good.",
-      "ejemplo_es": "El día está bueno."
+      "frecuencia": 98,
+      "nota_fonetica": "termina en sonido 'i'",
+      "ejemplo": "It is a good day.",
+      "ejemplo_es": "Es un buen día."
     },
     {
       "palabra": "night",
       "traduccion": "noche",
       "ipa": "/naɪt/",
-      "aprox": "náit",
+      "aprox": "nait",
       "categoria": "Sustantivo",
       "genero": "f.",
       "plural": "nights",
-      "frecuencia": 94,
-      "nota_fonetica": "La 'gh' es muda.",
-      "ejemplo": "It is cold night.",
-      "ejemplo_es": "Es una noche fría."
+      "frecuencia": 95,
+      "nota_fonetica": "la 'gh' es muda",
+      "ejemplo": "It is cold at night.",
+      "ejemplo_es": "Hace frío por la noche."
+    },
+    {
+      "palabra": "weather",
+      "traduccion": "clima",
+      "ipa": "/ˈweð.ər/",
+      "aprox": "wédher",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "weathers",
+      "frecuencia": 90,
+      "nota_fonetica": "la 'th' vibra entre los dientes",
+      "ejemplo": "The weather is fine.",
+      "ejemplo_es": "El clima está bien."
     },
     {
       "palabra": "wind",
       "traduccion": "viento",
       "ipa": "/wɪnd/",
-      "aprox": "wínd",
+      "aprox": "wind",
       "categoria": "Sustantivo",
       "genero": "m.",
       "plural": "winds",
       "frecuencia": 88,
-      "nota_fonetica": "La 'i' es corta y rápida.",
-      "ejemplo": "It is cold wind.",
-      "ejemplo_es": "Hay viento frío."
+      "nota_fonetica": "vocal corta 'i'",
+      "ejemplo": "The wind is cold.",
+      "ejemplo_es": "El viento es frío."
     },
     {
-      "palabra": "snow",
-      "traduccion": "nieve",
-      "ipa": "/snəʊ/",
-      "aprox": "snóu",
+      "palabra": "morning",
+      "traduccion": "mañana",
+      "ipa": "/ˈmɔː.nɪŋ/",
+      "aprox": "móoning",
       "categoria": "Sustantivo",
       "genero": "f.",
-      "plural": "snows",
-      "frecuencia": 85,
-      "nota_fonetica": "Sonido final redondeado 'ou'.",
-      "ejemplo": "The snow is cold.",
-      "ejemplo_es": "La nieve está fría."
+      "plural": "mornings",
+      "frecuencia": 95,
+      "nota_fonetica": "vocal abierta en 'mor'",
+      "ejemplo": "It is a good morning.",
+      "ejemplo_es": "Es una buena mañana."
     },
     {
-      "palabra": "sky",
-      "traduccion": "cielo",
-      "ipa": "/skaɪ/",
-      "aprox": "skái",
+      "palabra": "evening",
+      "traduccion": "tarde / noche",
+      "ipa": "/ˈiːv.nɪŋ/",
+      "aprox": "ívning",
       "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "skies",
-      "frecuencia": 89,
-      "nota_fonetica": "Diptongo fuerte 'ai'.",
-      "ejemplo": "The sky is big.",
-      "ejemplo_es": "El cielo es grande."
+      "genero": "f.",
+      "plural": "evenings",
+      "frecuencia": 90,
+      "nota_fonetica": "'ee' alargada al inicio",
+      "ejemplo": "The evening is quiet.",
+      "ejemplo_es": "La tarde está tranquila."
     },
     {
-      "palabra": "air",
-      "traduccion": "aire",
-      "ipa": "/eə(r)/",
-      "aprox": "éer",
+      "palabra": "time",
+      "traduccion": "tiempo",
+      "ipa": "/taɪm/",
+      "aprox": "taim",
       "categoria": "Sustantivo",
       "genero": "m.",
-      "plural": "airs",
-      "frecuencia": 91,
-      "nota_fonetica": "Vocal abierta seguida de r suave.",
-      "ejemplo": "The air is clean.",
-      "ejemplo_es": "El aire está limpio."
+      "plural": "times",
+      "frecuencia": 99,
+      "nota_fonetica": "diptongo 'ai' fuerte",
+      "ejemplo": "It is time.",
+      "ejemplo_es": "Es tiempo."
+    },
+    {
+      "palabra": "today",
+      "traduccion": "hoy",
+      "ipa": "/təˈdeɪ/",
+      "aprox": "tudei",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 97,
+      "nota_fonetica": "la primera sílaba suena muy débil",
+      "ejemplo": "It is hot today.",
+      "ejemplo_es": "Hace calor hoy."
+    },
+    {
+      "palabra": "now",
+      "traduccion": "ahora",
+      "ipa": "/naʊ/",
+      "aprox": "nau",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 96,
+      "nota_fonetica": "diptongo 'au'",
+      "ejemplo": "I am ready now.",
+      "ejemplo_es": "Estoy listo ahora."
     },
     {
       "palabra": "dark",
       "traduccion": "oscuro",
       "ipa": "/dɑːk/",
-      "aprox": "dák",
+      "aprox": "daak",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 87,
-      "nota_fonetica": "La 'a' es larga y profunda.",
-      "ejemplo": "It is dark here.",
-      "ejemplo_es": "Aquí está oscuro."
-    },
-    {
-      "palabra": "light",
-      "traduccion": "luz",
-      "ipa": "/laɪt/",
-      "aprox": "láit",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "lights",
-      "frecuencia": 93,
-      "nota_fonetica": "Sonido 'l' inicial claro.",
-      "ejemplo": "The light is good.",
-      "ejemplo_es": "La luz es buena."
-    },
-    {
-      "palabra": "warm",
-      "traduccion": "cálido / tibio",
-      "ipa": "/wɔːm/",
-      "aprox": "uóm",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 86,
-      "nota_fonetica": "Labios redondeados al empezar.",
-      "ejemplo": "It is warm today.",
-      "ejemplo_es": "Está cálido hoy."
-    },
-    {
-      "palabra": "cool",
-      "traduccion": "fresco",
-      "ipa": "/kuːl/",
-      "aprox": "kul",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 88,
-      "nota_fonetica": "Doble 'o' suena como u alargada.",
-      "ejemplo": "It is cool air.",
-      "ejemplo_es": "Es aire fresco."
+      "frecuencia": 89,
+      "nota_fonetica": "a larga",
+      "ejemplo": "It is dark now.",
+      "ejemplo_es": "Está oscuro ahora."
     }
   ],
   "transformaciones": [
     {
-      "base": "It is cold.",
-      "orden": "Cambia a afirmativo con calor",
-      "etiqueta": "Frío → Calor",
-      "solucion": "It is hot.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Mantiene el sujeto 'It' cambiando el adjetivo.",
-      "version_nativa": "It is hot."
+      "base": "It is hot.",
+      "orden": "Cambia a negativo añadiendo 'not'",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "It is not hot.",
+      "soluciones_alternativas": [
+        "It isn't hot."
+      ],
+      "nota_gramatical": "El adverbio 'not' va siempre después del verbo 'to be'.",
+      "version_nativa": "It isn't hot."
     }
   ],
   "nodos": [
     {
       "id": "en-u6-n1",
-      "titulo": "Clima y elementos básicos",
-      "icono": "🌦️",
+      "titulo": "Clima básico",
+      "icono": "☀️",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
-          "icono": "🌧️",
+          "icono": "✨",
           "palabra": "rain",
           "traduccion": "lluvia",
           "ipa": "/reɪn/",
-          "aprox": "réin",
+          "aprox": "rein",
           "categoria": "Sustantivo",
           "genero": "f.",
           "plural": "rains",
-          "nota_fonetica": "La 'ai' suena como una 'ei' alargada.",
-          "ejemplo": "It is rain here.",
-          "ejemplo_es": "Aquí hay lluvia."
+          "nota_fonetica": "diptongo 'ei'",
+          "ejemplo": "The rain is here.",
+          "ejemplo_es": "La lluvia está aquí."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "sun",
+          "traduccion": "sol",
+          "ipa": "/sʌn/",
+          "aprox": "san",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "suns",
+          "nota_fonetica": "vocal corta",
+          "ejemplo": "The sun is hot.",
+          "ejemplo_es": "El sol está caliente."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "weather",
+          "traduccion": "clima",
+          "ipa": "/ˈweð.ər/",
+          "aprox": "wédher",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "weathers",
+          "nota_fonetica": "th sonora",
+          "ejemplo": "The weather is fine.",
+          "ejemplo_es": "El clima está bien."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "wind",
+          "traduccion": "viento",
+          "ipa": "/wɪnd/",
+          "aprox": "wind",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "winds",
+          "nota_fonetica": "i corta",
+          "ejemplo": "The wind is cold.",
+          "ejemplo_es": "El viento es frío."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "sun",
+          "audio_texto": "The sun is hot.",
           "ipa": "/sʌn/",
-          "aprox": "sán",
+          "aprox": "san",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "☀️",
-              "etiqueta": "sol",
+              "icono": "🎯",
+              "etiqueta": "El sol está caliente.",
               "correcta": true
             },
             {
-              "icono": "🌧️",
-              "etiqueta": "lluvia",
+              "icono": "🔹",
+              "etiqueta": "La lluvia está aquí.",
               "correcta": false
             },
             {
-              "icono": "❄️",
-              "etiqueta": "nieve",
+              "icono": "🔹",
+              "etiqueta": "El clima está bien.",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Sun' es sol."
+          "explicacion_error": "Sun significa sol y hot significa caliente."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa la frase con la palabra para día:",
-          "frase_con_hueco": "The ___ is good.",
-          "palabra_objetivo": "day",
-          "solucion": "day",
-          "ipa": "/deɪ/",
-          "aprox": "déi",
-          "nota_gramatical": "Sustantivo singular.",
-          "version_nativa": "The day is good."
+          "prompt": "Completa en Inglés: 'El clima está bien.'",
+          "frase_con_hueco": "The ___ is fine.",
+          "palabra_objetivo": "weather",
+          "solucion": "The weather is fine.",
+          "ipa": "/ˈweð.ər/",
+          "aprox": "wédher",
+          "nota_gramatical": "weather se refiere al estado del tiempo atmosférico.",
+          "version_nativa": "The weather is fine."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is cold night.",
-          "solucion": "Es una noche fría.",
+          "frase_objetivo": "The wind is cold.",
+          "solucion": "El viento es frío.",
           "soluciones_alternativas": [
-            "Es noche fría."
+            "El viento está frío."
           ],
-          "nota_gramatical": "Uso de 'It is' para describir momentos.",
-          "version_nativa": "It is a cold night."
+          "nota_gramatical": "Recuerda que el verbo to be sirve tanto para ser como para estar.",
+          "version_nativa": "The wind is cold."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "It is wind.",
-          "solucion": "It is wind.",
-          "nota_gramatical": "Práctica de la W inicial.",
-          "version_nativa": "It's windy."
+          "audio_texto": "The rain is here.",
+          "solucion": "The rain is here.",
+          "nota_gramatical": "Practica el sonido claro de la lluvia.",
+          "version_nativa": "The rain is here."
         }
       ]
     },
     {
       "id": "en-u6-n2",
-      "titulo": "Cielo, aire y elementos",
-      "icono": "☁️",
+      "titulo": "Momentos del día",
+      "icono": "🌙",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
-          "icono": "❄️",
-          "palabra": "snow",
-          "traduccion": "nieve",
-          "ipa": "/snəʊ/",
-          "aprox": "snóu",
+          "icono": "✨",
+          "palabra": "day",
+          "traduccion": "día",
+          "ipa": "/deɪ/",
+          "aprox": "dei",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "days",
+          "nota_fonetica": "termina en i",
+          "ejemplo": "It is a good day.",
+          "ejemplo_es": "Es un buen día."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "night",
+          "traduccion": "noche",
+          "ipa": "/naɪt/",
+          "aprox": "nait",
           "categoria": "Sustantivo",
           "genero": "f.",
-          "plural": "snows",
-          "nota_fonetica": "Sonido final redondeado 'ou'.",
-          "ejemplo": "The snow is cold.",
-          "ejemplo_es": "La nieve está fría."
+          "plural": "nights",
+          "nota_fonetica": "gh muda",
+          "ejemplo": "It is cold at night.",
+          "ejemplo_es": "Hace frío por la noche."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "morning",
+          "traduccion": "mañana",
+          "ipa": "/ˈmɔː.nɪŋ/",
+          "aprox": "móoning",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "mornings",
+          "nota_fonetica": "o alargada",
+          "ejemplo": "It is a good morning.",
+          "ejemplo_es": "Es una buena mañana."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "evening",
+          "traduccion": "tarde / noche",
+          "ipa": "/ˈiːv.nɪŋ/",
+          "aprox": "ívning",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "evenings",
+          "nota_fonetica": "ee inicial",
+          "ejemplo": "The evening is quiet.",
+          "ejemplo_es": "La tarde está tranquila."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "sky",
-          "ipa": "/skaɪ/",
-          "aprox": "skái",
+          "audio_texto": "It is a good day.",
+          "ipa": "/deɪ/",
+          "aprox": "dei",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🌌",
-              "etiqueta": "cielo",
+              "icono": "🎯",
+              "etiqueta": "Es un buen día.",
               "correcta": true
             },
             {
-              "icono": "💨",
-              "etiqueta": "viento",
+              "icono": "🔹",
+              "etiqueta": "Es una buena mañana.",
               "correcta": false
             },
             {
-              "icono": "☀️",
-              "etiqueta": "sol",
+              "icono": "🔹",
+              "etiqueta": "Hace frío por la noche.",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Sky' significa cielo."
+          "explicacion_error": "Day significa día."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con la palabra aire:",
-          "frase_con_hueco": "The ___ is clean.",
-          "palabra_objetivo": "air",
-          "solucion": "air",
-          "ipa": "/eə(r)/",
-          "aprox": "éer",
-          "nota_gramatical": "Sustantivo singular con artículo definido.",
-          "version_nativa": "The air is clean."
+          "prompt": "Completa en Inglés: 'Es un buen día.'",
+          "frase_con_hueco": "It is a good ___.",
+          "palabra_objetivo": "day",
+          "solucion": "It is a good day.",
+          "ipa": "/deɪ/",
+          "aprox": "dei",
+          "nota_gramatical": "Utilizamos 'a' antes de sustantivos contables singulares.",
+          "version_nativa": "It's a good day."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "The snow is cold.",
-          "solucion": "La nieve está fría.",
+          "frase_objetivo": "It is cold at night.",
+          "solucion": "Hace frío por la noche.",
           "soluciones_alternativas": [
-            "La nieve es fría."
+            "Es frío por la noche."
           ],
-          "nota_gramatical": "Descripción de estado físico.",
-          "version_nativa": "The snow is cold."
+          "nota_gramatical": "En inglés se usa 'at night' para referirse al periodo nocturno.",
+          "version_nativa": "It's cold at night."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "The sky is big.",
-          "solucion": "The sky is big.",
-          "nota_gramatical": "Ritmo básico de sujeto y verbo.",
-          "version_nativa": "The sky is big."
+          "audio_texto": "It is a good morning.",
+          "solucion": "It is a good morning.",
+          "nota_gramatical": "Enlaza las palabras con naturalidad.",
+          "version_nativa": "It's a good morning."
         }
       ]
     },
     {
       "id": "en-u6-n3",
-      "titulo": "Ambiente, luz y temperatura",
-      "icono": "🌡️",
+      "titulo": "Ambiente y tiempo",
+      "icono": "⏱️",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
-          "icono": "💡",
-          "palabra": "light",
-          "traduccion": "luz",
-          "ipa": "/laɪt/",
-          "aprox": "láit",
+          "icono": "✨",
+          "palabra": "time",
+          "traduccion": "tiempo",
+          "ipa": "/taɪm/",
+          "aprox": "taim",
           "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "lights",
-          "nota_fonetica": "Sonido 'l' inicial claro.",
-          "ejemplo": "The light is good.",
-          "ejemplo_es": "La luz es buena."
+          "genero": "m.",
+          "plural": "times",
+          "nota_fonetica": "ai fuerte",
+          "ejemplo": "It is time.",
+          "ejemplo_es": "Es tiempo."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "today",
+          "traduccion": "hoy",
+          "ipa": "/təˈdeɪ/",
+          "aprox": "tudei",
+          "categoria": "Adverbio",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "tudei",
+          "ejemplo": "It is hot today.",
+          "ejemplo_es": "Hace calor hoy."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "now",
+          "traduccion": "ahora",
+          "ipa": "/naʊ/",
+          "aprox": "nau",
+          "categoria": "Adverbio",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "au",
+          "ejemplo": "I am ready now.",
+          "ejemplo_es": "Estoy listo ahora."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "dark",
+          "traduccion": "oscuro",
+          "ipa": "/dɑːk/",
+          "aprox": "daak",
+          "categoria": "Adjetivo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "a larga",
+          "ejemplo": "It is dark now.",
+          "ejemplo_es": "Está oscuro ahora."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "dark",
-          "ipa": "/dɑːk/",
-          "aprox": "dák",
+          "audio_texto": "It is hot today.",
+          "ipa": "/təˈdeɪ/",
+          "aprox": "tudei",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
-              "icono": "🌑",
-              "etiqueta": "oscuro",
+              "icono": "🎯",
+              "etiqueta": "Hace calor hoy.",
               "correcta": true
             },
             {
-              "icono": "💡",
-              "etiqueta": "luz",
+              "icono": "🔹",
+              "etiqueta": "Estoy listo ahora.",
               "correcta": false
             },
             {
-              "icono": "☀️",
-              "etiqueta": "cálido",
+              "icono": "🔹",
+              "etiqueta": "Está oscuro ahora.",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Dark' significa oscuro."
+          "explicacion_error": "Today significa hoy."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con la palabra cálido:",
-          "frase_con_hueco": "It is ___ today.",
-          "palabra_objetivo": "warm",
-          "solucion": "warm",
-          "ipa": "/wɔːm/",
-          "aprox": "uóm",
-          "nota_gramatical": "Adjetivo de temperatura.",
-          "version_nativa": "It is warm today."
+          "prompt": "Completa en Inglés: 'Estoy listo ahora.'",
+          "frase_con_hueco": "I am ready ___.",
+          "palabra_objetivo": "now",
+          "solucion": "I am ready now.",
+          "ipa": "/naʊ/",
+          "aprox": "nau",
+          "nota_gramatical": "Now indica el momento presente.",
+          "version_nativa": "I'm ready now."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is dark here.",
-          "solucion": "Aquí está oscuro.",
+          "frase_objetivo": "It is dark now.",
+          "solucion": "Está oscuro ahora.",
           "soluciones_alternativas": [
-            "Está oscuro aquí."
+            "Es oscuro ahora."
           ],
-          "nota_gramatical": "Uso de 'here' con 'It is'.",
-          "version_nativa": "It is dark here."
+          "nota_gramatical": "Usamos el verbo to be con adjetivos de ambiente.",
+          "version_nativa": "It's dark now."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "It is cool air.",
-          "solucion": "It is cool air.",
-          "nota_gramatical": "Secuencia de adjetivo y sustantivo.",
-          "version_nativa": "It is cool air."
+          "audio_texto": "It is hot today.",
+          "solucion": "It is hot today.",
+          "nota_gramatical": "Pronuncia con claridad la vocal en hot.",
+          "version_nativa": "It's hot today."
         }
       ]
     }

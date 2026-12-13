@@ -3,41 +3,41 @@
   "etapa_num": 1,
   "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
   "titulo": "Unidad 8: Preguntar con ser/estar",
-  "descripcion": "Aprende a formular preguntas simples invirtiendo el orden con el verbo ser/estar.",
+  "descripcion": "Aprende a formular preguntas simples de sí o no invirtiendo el orden con el verbo ser y estar.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para hacer una pregunta simple con el verbo ser/estar, coloca el verbo (am, is, are) antes del sujeto (I, he, you...).",
+    "regla_clave": "Para hacer preguntas con el verbo ser y estar (am, is, are), colocas el verbo antes del sujeto en lugar de después. Recuerda que este verbo significa tanto ser como estar.",
     "tabla_verbo": {
       "infinitivo": "to be (ser / estar)",
       "raiz": "be",
       "conjugaciones": [
         {
-          "persona": "you",
-          "terminacion": "Are",
-          "ejemplo": "Are you ready?"
+          "persona": "tú / usted",
+          "terminacion": "Are you...?",
+          "ejemplo": "Are you tired?"
         },
         {
-          "persona": "he",
-          "terminacion": "Is",
-          "ejemplo": "Is he fine?"
+          "persona": "él / ella",
+          "terminacion": "Is he/she...?",
+          "ejemplo": "Is he ready?"
         },
         {
-          "persona": "she",
-          "terminacion": "Is",
-          "ejemplo": "Is she here?"
+          "persona": "ello / esto",
+          "terminacion": "Is it...?",
+          "ejemplo": "Is it big?"
         }
       ]
     },
     "conectores": [
       {
         "palabra": "Yes",
-        "funcion": "Afirmación en respuesta corta",
+        "funcion": "Afirmación en respuestas cortas",
         "uso": "Yes, I am."
       },
       {
         "palabra": "No",
-        "funcion": "Negación en respuesta corta",
-        "uso": "No, you are not."
+        "funcion": "Negación en respuestas cortas",
+        "uso": "No, it is not."
       }
     ]
   },
@@ -46,105 +46,27 @@
       "palabra": "question",
       "traduccion": "pregunta",
       "ipa": "/ˈkwɛstʃən/",
-      "aprox": "kuest-chon",
+      "aprox": "kués-chon",
       "categoria": "Sustantivo",
       "genero": "f.",
       "plural": "questions",
-      "frecuencia": 150,
-      "nota_fonetica": "El sonido 'qu' suena como 'kw'.",
-      "ejemplo": "This is a question.",
-      "ejemplo_es": "Esto es una pregunta."
+      "frecuencia": 200,
+      "nota_fonetica": "La 'ti' suena como 'ch' suave.",
+      "ejemplo": "Is it a good question?",
+      "ejemplo_es": "¿Es una buena pregunta?"
     },
     {
       "palabra": "answer",
       "traduccion": "respuesta",
       "ipa": "/ˈɑːnsə/",
-      "aprox": "an-ser",
+      "aprox": "án-ser",
       "categoria": "Sustantivo",
       "genero": "f.",
       "plural": "answers",
-      "frecuencia": 140,
-      "nota_fonetica": "La 'w' final no se pronuncia fuerte.",
-      "ejemplo": "Good answer.",
-      "ejemplo_es": "Buena respuesta."
-    },
-    {
-      "palabra": "who",
-      "traduccion": "quién",
-      "ipa": "/huː/",
-      "aprox": "ju",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 160,
-      "nota_fonetica": "La 'wh' suena como 'j' suave.",
-      "ejemplo": "Who is he?",
-      "ejemplo_es": "¿Quién es él?"
-    },
-    {
-      "palabra": "what",
-      "traduccion": "qué",
-      "ipa": "/wɒt/",
-      "aprox": "uot",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 180,
-      "nota_fonetica": "Sonido 'w' muy redondo.",
-      "ejemplo": "What is this?",
-      "ejemplo_es": "¿Qué es esto?"
-    },
-    {
-      "palabra": "where",
-      "traduccion": "dónde",
-      "ipa": "/wɛə/",
-      "aprox": "uer",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 170,
-      "nota_fonetica": "Sonido 'wh' seguido de vocal abierta.",
-      "ejemplo": "Where are you?",
-      "ejemplo_es": "¿Dónde estás?"
-    },
-    {
-      "palabra": "when",
-      "traduccion": "cuándo",
-      "ipa": "/wɛn/",
-      "aprox": "uen",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 155,
-      "nota_fonetica": "Corta y directa.",
-      "ejemplo": "Is it now?",
-      "ejemplo_es": "¿Es ahora?"
-    },
-    {
-      "palabra": "how",
-      "traduccion": "cómo",
-      "ipa": "/haʊ/",
-      "aprox": "jau",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
       "frecuencia": 190,
-      "nota_fonetica": "Empieza con sonido aspirado.",
-      "ejemplo": "How are you?",
-      "ejemplo_es": "¿Cómo estás?"
-    },
-    {
-      "palabra": "why",
-      "traduccion": "por qué",
-      "ipa": "/waɪ/",
-      "aprox": "uai",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 145,
-      "nota_fonetica": "Diptongo final claro.",
-      "ejemplo": "Why is she sad?",
-      "ejemplo_es": "¿Por qué está triste ella?"
+      "nota_fonetica": "La 'w' es muda.",
+      "ejemplo": "The answer is right.",
+      "ejemplo_es": "La respuesta es correcta."
     },
     {
       "palabra": "sure",
@@ -152,78 +74,156 @@
       "ipa": "/ʃʊə/",
       "aprox": "shur",
       "categoria": "Adjetivo",
-      "genero": "m.",
-      "plural": "sure",
-      "frecuencia": 135,
+      "genero": "",
+      "plural": "",
+      "frecuencia": 180,
       "nota_fonetica": "Empieza con sonido 'sh'.",
       "ejemplo": "Are you sure?",
       "ejemplo_es": "¿Estás seguro?"
     },
     {
-      "palabra": "right",
-      "traduccion": "correcto",
-      "ipa": "/raɪt/",
-      "aprox": "rait",
-      "categoria": "Adjetivo",
-      "genero": "m.",
-      "plural": "rights",
-      "frecuencia": 165,
-      "nota_fonetica": "La 'gh' es muda.",
-      "ejemplo": "Is this right?",
-      "ejemplo_es": "¿Es esto correcto?"
-    },
-    {
-      "palabra": "wrong",
-      "traduccion": "incorrecto",
-      "ipa": "/rɒŋ/",
-      "aprox": "rong",
-      "categoria": "Adjetivo",
-      "genero": "m.",
-      "plural": "wrong",
-      "frecuencia": 125,
-      "nota_fonetica": "La 'w' inicial suena redonda.",
-      "ejemplo": "Is that wrong?",
-      "ejemplo_es": "¿Es eso incorrecto?"
-    },
-    {
       "palabra": "ready",
       "traduccion": "listo",
       "ipa": "/ˈrɛdi/",
-      "aprox": "re-di",
+      "aprox": "ré-di",
       "categoria": "Adjetivo",
-      "genero": "m.",
-      "plural": "ready",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 175,
+      "nota_fonetica": "La 'r' inglesa es suave.",
+      "ejemplo": "Is she ready?",
+      "ejemplo_es": "¿Está ella lista?"
+    },
+    {
+      "palabra": "happy",
+      "traduccion": "feliz",
+      "ipa": "/ˈhæpi/",
+      "aprox": "há-pi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 170,
+      "nota_fonetica": "La 'h' suena como J aspirada suave.",
+      "ejemplo": "Are you happy?",
+      "ejemplo_es": "¿Estás feliz?"
+    },
+    {
+      "palabra": "sad",
+      "traduccion": "triste",
+      "ipa": "/sæd/",
+      "aprox": "sæd",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 165,
+      "nota_fonetica": "Vocal 'æ' abierta.",
+      "ejemplo": "Is he sad?",
+      "ejemplo_es": "¿Está él triste?"
+    },
+    {
+      "palabra": "cold",
+      "traduccion": "frío",
+      "ipa": "/kəʊld/",
+      "aprox": "kóuld",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 160,
+      "nota_fonetica": "Diptongo en la o.",
+      "ejemplo": "Is it cold?",
+      "ejemplo_es": "¿Hace frío? / ¿Está frío?"
+    },
+    {
+      "palabra": "hot",
+      "traduccion": "caliente",
+      "ipa": "/hɒt/",
+      "aprox": "hot",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 155,
+      "nota_fonetica": "O breve y abierta.",
+      "ejemplo": "Is the water hot?",
+      "ejemplo_es": "¿Está caliente el agua?"
+    },
+    {
+      "palabra": "tired",
+      "traduccion": "cansado",
+      "ipa": "/ˈtaɪəd/",
+      "aprox": "tái-erd",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
       "frecuencia": 150,
-      "nota_fonetica": "La 'd' intervocálica es suave.",
-      "ejemplo": "Are you ready?",
-      "ejemplo_es": "¿Estás listo?"
+      "nota_fonetica": "Dos sílabas claras.",
+      "ejemplo": "Are you tired?",
+      "ejemplo_es": "¿Estás cansado?"
+    },
+    {
+      "palabra": "busy",
+      "traduccion": "ocupado",
+      "ipa": "/ˈbɪzi/",
+      "aprox": "bí-si",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 145,
+      "nota_fonetica": "Se escribe con u pero suena como i.",
+      "ejemplo": "Is she busy?",
+      "ejemplo_es": "¿Está ella ocupada?"
+    },
+    {
+      "palabra": "sick",
+      "traduccion": "enfermo",
+      "ipa": "/sɪk/",
+      "aprox": "sik",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 140,
+      "nota_fonetica": "I corta y directa.",
+      "ejemplo": "Is he sick?",
+      "ejemplo_es": "¿Está él enfermo?"
+    },
+    {
+      "palabra": "late",
+      "traduccion": "tarde",
+      "ipa": "/leɪt/",
+      "aprox": "léit",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 135,
+      "nota_fonetica": "E larga con diptongo.",
+      "ejemplo": "Am I late?",
+      "ejemplo_es": "¿Llego tarde?"
     }
   ],
   "transformaciones": [
     {
       "base": "You are ready.",
-      "orden": "Convierte en pregunta",
+      "orden": "Convierte la afirmación en pregunta invirtiendo el sujeto y el verbo.",
       "etiqueta": "Afirmativo → Pregunta",
       "solucion": "Are you ready?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Invierte el verbo 'are' y el sujeto 'you'.",
+      "nota_gramatical": "El verbo 'are' pasa al inicio de la oración.",
       "version_nativa": "Are you ready?"
     },
     {
-      "base": "She is fine.",
-      "orden": "Convierte en pregunta",
+      "base": "She is busy.",
+      "orden": "Transforma esta frase afirmativa en una pregunta.",
       "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Is she fine?",
+      "solucion": "Is she busy?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Coloca 'Is' al principio.",
-      "version_nativa": "Is she fine?"
+      "nota_gramatical": "Se coloca 'is' antes del pronombre 'she'.",
+      "version_nativa": "Is she busy?"
     }
   ],
   "nodos": [
     {
       "id": "en-u8-n1",
-      "titulo": "Preguntas básicas",
-      "icono": "❓",
+      "titulo": "Preguntas con tú y usted",
+      "icono": "🌱",
       "tipo": "ejercicios",
       "ejercicios": [
         {
@@ -232,210 +232,218 @@
           "palabra": "question",
           "traduccion": "pregunta",
           "ipa": "/ˈkwɛstʃən/",
-          "aprox": "kuest-chon",
+          "aprox": "kués-chon",
           "categoria": "Sustantivo",
           "genero": "f.",
           "plural": "questions",
-          "nota_fonetica": "El sonido 'qu' suena como 'kw'.",
-          "ejemplo": "This is a question.",
-          "ejemplo_es": "Esto es una pregunta."
+          "nota_fonetica": "La 'ti' suena como 'ch'.",
+          "ejemplo": "Is it a good question?",
+          "ejemplo_es": "¿Es una buena pregunta?"
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "question",
-          "ipa": "/ˈkwɛstʃən/",
-          "aprox": "kuest-chon",
+          "audio_texto": "Are you ready?",
+          "ipa": "/ɑː juː ˈrɛdi?/",
+          "aprox": "ar iu rédi?",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
               "icono": "🎯",
-              "etiqueta": "pregunta",
+              "etiqueta": "¿Estás listo?",
               "correcta": true
             },
             {
               "icono": "🔹",
-              "etiqueta": "respuesta",
+              "etiqueta": "¿Eres tú?",
               "correcta": false
             },
             {
               "icono": "🔹",
-              "etiqueta": "libro",
+              "etiqueta": "¿Estás bien?",
               "correcta": false
             }
           ],
-          "explicacion_error": "'question' significa pregunta."
+          "explicacion_error": "'Are you ready?' significa literalmente ¿Estás listo?"
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa la pregunta:",
-          "frase_con_hueco": "___ you ready?",
+          "prompt": "Completa en Inglés: '¿Estás cansado?'",
+          "frase_con_hueco": "___ you tired?",
           "palabra_objetivo": "Are",
-          "solucion": "Are",
-          "ipa": "/ɑː/",
-          "aprox": "ar",
-          "nota_gramatical": "Usamos 'Are' para el sujeto 'you'.",
-          "version_nativa": "Are you ready?"
+          "solucion": "Are you tired?",
+          "ipa": "/ɑː juː ˈtaɪəd?/",
+          "aprox": "ar iu táierd?",
+          "nota_gramatical": "Usamos 'Are' al principio para preguntar a la segunda persona.",
+          "version_nativa": "Are you tired?"
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Are you ready?",
-          "solucion": "¿Estás listo?",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Inversión de sujeto y verbo para preguntar.",
-          "version_nativa": "Are you ready?"
+          "frase_objetivo": "Are you happy?",
+          "solucion": "¿Estás feliz?",
+          "soluciones_alternativas": [
+            "¿Estás contento?",
+            "¿Eres feliz?"
+          ],
+          "nota_gramatical": "El verbo 'to be' abarca tanto ser como estar.",
+          "version_nativa": "Are you happy?"
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "Are you ready?",
-          "solucion": "Are you ready?",
-          "nota_gramatical": "Entonación ascendente al final de la pregunta.",
-          "version_nativa": "Are you ready?"
+          "audio_texto": "Are you sure?",
+          "solucion": "Are you sure?",
+          "nota_gramatical": "Practica la entonación ascendente de la pregunta.",
+          "version_nativa": "Are you sure?"
         }
       ]
     },
     {
       "id": "en-u8-n2",
-      "titulo": "Quién y Qué",
-      "icono": "🔍",
+      "titulo": "Preguntas con él y ella",
+      "icono": "🌿",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
-          "palabra": "who",
-          "traduccion": "quién",
-          "ipa": "/huː/",
-          "aprox": "ju",
-          "categoria": "Pronombre",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "La 'wh' suena como 'j' suave.",
-          "ejemplo": "Who is he?",
-          "ejemplo_es": "¿Quién es él?"
+          "palabra": "answer",
+          "traduccion": "respuesta",
+          "ipa": "/ˈɑːnsə/",
+          "aprox": "án-ser",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "answers",
+          "nota_fonetica": "La w es muda.",
+          "ejemplo": "Is the answer right?",
+          "ejemplo_es": "¿Es correcta la respuesta?"
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "who",
-          "ipa": "/huː/",
-          "aprox": "ju",
+          "audio_texto": "Is he busy?",
+          "ipa": "/ɪz hiː ˈbɪzi?/",
+          "aprox": "is ji bí-si?",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
               "icono": "🎯",
-              "etiqueta": "quién",
+              "etiqueta": "¿Está él ocupado?",
               "correcta": true
             },
             {
               "icono": "🔹",
-              "etiqueta": "qué",
+              "etiqueta": "¿Es él?",
               "correcta": false
             },
             {
               "icono": "🔹",
-              "etiqueta": "dónde",
+              "etiqueta": "¿Está él cansado?",
               "correcta": false
             }
           ],
-          "explicacion_error": "'who' significa quién."
+          "explicacion_error": "'Busy' significa ocupado."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa:",
-          "frase_con_hueco": "___ is this?",
-          "palabra_objetivo": "What",
-          "solucion": "What",
-          "ipa": "/wɒt/",
-          "aprox": "uot",
-          "nota_gramatical": "'What' se usa para cosas.",
-          "version_nativa": "What is this?"
+          "prompt": "Completa en Inglés: '¿Está ella enferma?'",
+          "frase_con_hueco": "___ she sick?",
+          "palabra_objetivo": "Is",
+          "solucion": "Is she sick?",
+          "ipa": "/ɪz ʃiː sɪk?/",
+          "aprox": "is shi sik?",
+          "nota_gramatical": "Usamos 'Is' para la tercera persona singular (he, she, it).",
+          "version_nativa": "Is she sick?"
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Who is he?",
-          "solucion": "¿Quién es él?",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Palabra interrogativa al inicio.",
-          "version_nativa": "Who is he?"
+          "frase_objetivo": "Is he sad?",
+          "solucion": "¿Está triste?",
+          "soluciones_alternativas": [
+            "¿Está él triste?"
+          ],
+          "nota_gramatical": "El sujeto 'he' puede omitirse en la traducción si el contexto es claro.",
+          "version_nativa": "Is he sad?"
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "What is this?",
-          "solucion": "What is this?",
-          "nota_gramatical": "Enlace natural entre palabras.",
-          "version_nativa": "What is this?"
+          "audio_texto": "Is she ready?",
+          "solucion": "Is she ready?",
+          "nota_gramatical": "Une el sonido de 'Is' con 'she'.",
+          "version_nativa": "Is she ready?"
         }
       ]
     },
     {
       "id": "en-u8-n3",
-      "titulo": "Dónde y Cuándo",
-      "icono": "📍",
+      "titulo": "Preguntas sobre cosas y estados",
+      "icono": "🌳",
       "tipo": "ejercicios",
       "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
-          "palabra": "where",
-          "traduccion": "dónde",
-          "ipa": "/wɛə/",
-          "aprox": "uer",
-          "categoria": "Adverbio",
+          "palabra": "sure",
+          "traduccion": "seguro",
+          "ipa": "/ʃʊə/",
+          "aprox": "shur",
+          "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Sonido 'wh' seguido de vocal.",
-          "ejemplo": "Where are you?",
-          "ejemplo_es": "¿Dónde estás?"
+          "nota_fonetica": "Empieza con sonido 'sh'.",
+          "ejemplo": "Am I sure?",
+          "ejemplo_es": "¿Estoy seguro?"
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "where",
-          "ipa": "/wɛə/",
-          "aprox": "uer",
+          "audio_texto": "Is it cold?",
+          "ipa": "/ɪz ɪt kəʊld?/",
+          "aprox": "is it kóuld?",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
               "icono": "🎯",
-              "etiqueta": "dónde",
+              "etiqueta": "¿Hace frío? / ¿Está frío?",
               "correcta": true
             },
             {
               "icono": "🔹",
-              "etiqueta": "cuándo",
+              "etiqueta": "¿Está caliente?",
               "correcta": false
             },
             {
               "icono": "🔹",
-              "etiqueta": "cómo",
+              "etiqueta": "¿Es nuevo?",
               "correcta": false
             }
           ],
-          "explicacion_error": "'where' significa dónde."
+          "explicacion_error": "'Cold' significa frío."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa:",
-          "frase_con_hueco": "___ are you?",
-          "palabra_objetivo": "Where",
-          "solucion": "Where",
-          "ipa": "/wɛə/",
-          "aprox": "uer",
-          "nota_gramatical": "Uso de 'where' para ubicación.",
-          "version_nativa": "Where are you?"
+          "prompt": "Completa en Inglés: '¿Está caliente el agua?'",
+          "frase_con_hueco": "Is the water ___?",
+          "palabra_objetivo": "hot",
+          "solucion": "Is the water hot?",
+          "ipa": "/ɪz ðə ˈwɔːtə hɒt?/",
+          "aprox": "is de wó-ter hot?",
+          "nota_gramatical": "El adjetivo va al final de la pregunta con el verbo to be.",
+          "version_nativa": "Is the water hot?"
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Where are you?",
-          "solucion": "¿Dónde estás?",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Inversión tras la partícula interrogativa.",
-          "version_nativa": "Where are you?"
+          "frase_objetivo": "Am I late?",
+          "solucion": "¿Llego tarde?",
+          "soluciones_alternativas": [
+            "¿Estoy tarde?",
+            "¿Voy tarde?"
+          ],
+          "nota_gramatical": "Para hablar de uno mismo se usa 'Am I...?'",
+          "version_nativa": "Am I late?"
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "Where are you?",
-          "solucion": "Where are you?",
-          "nota_gramatical": "Pronuncia la 'r' suavemente.",
-          "version_nativa": "Where are you?"
+          "audio_texto": "Is it hot?",
+          "solucion": "Is it hot?",
+          "nota_gramatical": "Pronuncia clara la 't' final de hot.",
+          "version_nativa": "Is it hot?"
         }
       ]
     }

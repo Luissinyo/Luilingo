@@ -3,40 +3,92 @@
   "etapa_num": 1,
   "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
   "titulo": "Unidad 7: Negar con ser/estar",
-  "descripcion": "Aprende a decir 'no soy', 'no estás' y 'no es' combinando el verbo to be con not.",
+  "descripcion": "Aprende a decir 'no soy', 'no estás' y 'no es' añadiendo 'not' al verbo ser o estar.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para negar con el verbo 'ser/estar' en inglés, simplemente añade 'not' después del verbo (am not, are not, is not). El sujeto es siempre obligatorio.",
+    "regla_clave": "Para negar con el verbo ser o estar, simplemente coloca 'not' justo después de 'am', 'is' o 'are'. Recuerda que el verbo to be significa tanto ser como estar.",
     "tabla_verbo": {
-      "infinitivo": "to be (negativo)",
-      "raiz": "be",
+      "infinitivo": "to be (ser / estar) - Negativo",
+      "raiz": "am / is / are + not",
       "conjugaciones": [
         {
-          "persona": "I",
+          "persona": "Yo",
           "terminacion": "am not",
-          "ejemplo": "I am not tired"
+          "ejemplo": "I am not tired."
         },
         {
-          "persona": "you",
+          "persona": "Tú / Usted",
           "terminacion": "are not",
-          "ejemplo": "You are not busy"
+          "ejemplo": "You are not busy."
         },
         {
-          "persona": "he / she / it",
+          "persona": "Él / Ella / Ello",
           "terminacion": "is not",
-          "ejemplo": "It is not big"
+          "ejemplo": "It is not cold."
         }
       ]
     },
     "conectores": [
       {
         "palabra": "not",
-        "funcion": "Niega la acción o estado",
-        "uso": "I am not sad"
+        "funcion": "niega la cualidad del verbo ser o estar",
+        "uso": "I am not late."
       }
     ]
   },
   "vocabulario": [
+    {
+      "palabra": "not",
+      "traduccion": "no",
+      "ipa": "/nɒt/",
+      "aprox": "not",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 120,
+      "nota_fonetica": "vocal corta y abierta, terminando en t limpia.",
+      "ejemplo": "I am not tired.",
+      "ejemplo_es": "No estoy cansado."
+    },
+    {
+      "palabra": "student",
+      "traduccion": "estudiante",
+      "ipa": "/ˈstjuːdnt/",
+      "aprox": "stiudent",
+      "categoria": "Sustantivo",
+      "genero": "m./f.",
+      "plural": "students",
+      "frecuencia": 110,
+      "nota_fonetica": "la s inicial va pegada a la t sin vocal antes.",
+      "ejemplo": "You are a student.",
+      "ejemplo_es": "Tú eres estudiante."
+    },
+    {
+      "palabra": "teacher",
+      "traduccion": "profesor",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "aprox": "tíicha",
+      "categoria": "Sustantivo",
+      "genero": "m./f.",
+      "plural": "teachers",
+      "frecuencia": 108,
+      "nota_fonetica": "ch suave como en chocolate.",
+      "ejemplo": "I am not a teacher.",
+      "ejemplo_es": "No soy profesor."
+    },
+    {
+      "palabra": "person",
+      "traduccion": "persona",
+      "ipa": "/ˈpɜːsn/",
+      "aprox": "pérsn",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "people",
+      "frecuencia": 105,
+      "nota_fonetica": "la er suena alargada y gutural.",
+      "ejemplo": "This is a good person.",
+      "ejemplo_es": "Esta es una buena persona."
+    },
     {
       "palabra": "tall",
       "traduccion": "alto",
@@ -45,23 +97,23 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 120,
-      "nota_fonetica": "La 'a' suena como una 'o' abierta y alargada.",
-      "ejemplo": "He is tall",
-      "ejemplo_es": "Él es alto"
+      "frecuencia": 102,
+      "nota_fonetica": "la a suena abierta hacia la o.",
+      "ejemplo": "He is tall.",
+      "ejemplo_es": "Él es alto."
     },
     {
       "palabra": "short",
-      "traduccion": "bajo / corto",
+      "traduccion": "bajo",
       "ipa": "/ʃɔːt/",
-      "aprox": "short",
+      "aprox": "ʃort",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 125,
-      "nota_fonetica": "Sonido 'sh' inicial suave y 'o' abierta.",
-      "ejemplo": "She is not short",
-      "ejemplo_es": "Ella no es baja"
+      "frecuencia": 100,
+      "nota_fonetica": "sh inicial como en shampoo.",
+      "ejemplo": "It is not short.",
+      "ejemplo_es": "No es bajo."
     },
     {
       "palabra": "young",
@@ -71,10 +123,10 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 130,
-      "nota_fonetica": "La 'u' suena como una 'a' corta y la 'ng' nasal al final.",
-      "ejemplo": "I am young",
-      "ejemplo_es": "Yo soy joven"
+      "frecuencia": 98,
+      "nota_fonetica": "la u suena como una a corta y la ng es nasal.",
+      "ejemplo": "You are young.",
+      "ejemplo_es": "Tú eres joven."
     },
     {
       "palabra": "strong",
@@ -84,10 +136,10 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 135,
-      "nota_fonetica": "Pronuncia la 'str' unida con energía.",
-      "ejemplo": "You are strong",
-      "ejemplo_es": "Tú eres fuerte"
+      "frecuencia": 95,
+      "nota_fonetica": "grupo consonántico str firme al inicio.",
+      "ejemplo": "He is strong.",
+      "ejemplo_es": "Él es fuerte."
     },
     {
       "palabra": "weak",
@@ -97,139 +149,200 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 140,
-      "nota_fonetica": "Doble 'ee' suena como una 'i' larga.",
-      "ejemplo": "It is not weak",
-      "ejemplo_es": "No es débil"
-    },
-    {
-      "palabra": "clean",
-      "traduccion": "limpio",
-      "ipa": "/kliːn/",
-      "aprox": "kliin",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 145,
-      "nota_fonetica": "Sonido inicial 'cl' bien marcado.",
-      "ejemplo": "The house is clean",
-      "ejemplo_es": "La casa está limpia"
-    },
-    {
-      "palabra": "rich",
-      "traduccion": "rico",
-      "ipa": "/rɪtʃ/",
-      "aprox": "rich",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 150,
-      "nota_fonetica": "La 'i' es corta y 'ch' como en chocolate.",
-      "ejemplo": "He is not rich",
-      "ejemplo_es": "Él no es rico"
-    },
-    {
-      "palabra": "poor",
-      "traduccion": "pobre",
-      "ipa": "/pɔːr/",
-      "aprox": "por",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 155,
-      "nota_fonetica": "Vocal abierta seguida de 'r' suave.",
-      "ejemplo": "You are not poor",
-      "ejemplo_es": "Tú no eres pobre"
-    },
-    {
-      "palabra": "safe",
-      "traduccion": "seguro",
-      "ipa": "/seɪf/",
-      "aprox": "seif",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 160,
-      "nota_fonetica": "Diptongo 'ei' fluido.",
-      "ejemplo": "It is safe here",
-      "ejemplo_es": "Aquí es seguro"
+      "frecuencia": 90,
+      "nota_fonetica": "i larga y estirada.",
+      "ejemplo": "I am not weak.",
+      "ejemplo_es": "No soy débil."
     },
     {
       "palabra": "right",
-      "traduccion": "correcto / derecho",
+      "traduccion": "correcto",
       "ipa": "/raɪt/",
       "aprox": "rait",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 165,
-      "nota_fonetica": "La 'gh' es muda; diptongo 'ai' claro.",
-      "ejemplo": "You are right",
-      "ejemplo_es": "Tienes razón / Estás en lo correcto"
+      "frecuencia": 115,
+      "nota_fonetica": "diptongo ai muy claro.",
+      "ejemplo": "You are right.",
+      "ejemplo_es": "Tienes razón."
     },
     {
       "palabra": "wrong",
-      "traduccion": "incorrecto / equivocado",
+      "traduccion": "incorrecto",
       "ipa": "/rɒŋ/",
       "aprox": "rong",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 170,
-      "nota_fonetica": "La 'w' inicial es muda.",
-      "ejemplo": "I am not wrong",
-      "ejemplo_es": "Yo no estoy equivocado"
+      "frecuencia": 110,
+      "nota_fonetica": "w muda inicial antes de r, r suave.",
+      "ejemplo": "It is not wrong.",
+      "ejemplo_es": "No es incorrecto."
     },
     {
-      "palabra": "ready",
-      "traduccion": "listo / preparada",
-      "ipa": "/ˈredi/",
-      "aprox": "redi",
+      "palabra": "sure",
+      "traduccion": "seguro",
+      "ipa": "/ʃʊə(r)/",
+      "aprox": "ʃur",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 175,
-      "nota_fonetica": "Acento en la primera sílaba.",
-      "ejemplo": "She is ready",
-      "ejemplo_es": "Ella está lista"
+      "frecuencia": 108,
+      "nota_fonetica": "sh inicial con vocal breve hacia u.",
+      "ejemplo": "I am not sure.",
+      "ejemplo_es": "No estoy seguro."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am tired",
-      "orden": "Pasa la frase a negativo",
+      "base": "I am tired.",
+      "orden": "Pasa la frase a negativa.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "I am not tired",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Añade 'not' después de 'am'.",
-      "version_nativa": "I am not tired"
+      "solucion": "I am not tired.",
+      "soluciones_alternativas": [
+        "I'm not tired."
+      ],
+      "nota_gramatical": "Añade 'not' después del verbo am.",
+      "version_nativa": "I am not tired."
     },
     {
-      "base": "You are busy",
-      "orden": "Pasa la frase a negativo",
+      "base": "You are busy.",
+      "orden": "Pasa la frase a negativa.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "You are not busy",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Añade 'not' después de 'are'.",
-      "version_nativa": "You are not busy"
-    },
-    {
-      "base": "He is tall",
-      "orden": "Pasa la frase a negativo",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "He is not tall",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Añade 'not' después de 'is'.",
-      "version_nativa": "He is not tall"
+      "solucion": "You are not busy.",
+      "soluciones_alternativas": [
+        "You aren't busy."
+      ],
+      "nota_gramatical": "Añade 'not' después del verbo are.",
+      "version_nativa": "You are not busy."
     }
   ],
   "nodos": [
     {
       "id": "en-u7-n1",
-      "titulo": "Primer bloque de vocabulario",
+      "titulo": "Negar cualidades básicas",
       "icono": "🌱",
       "tipo": "ejercicios",
       "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "not",
+          "traduccion": "no",
+          "ipa": "/nɒt/",
+          "aprox": "not",
+          "categoria": "Conector",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "vocal corta y abierta.",
+          "ejemplo": "I am not tired.",
+          "ejemplo_es": "No estoy cansado."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "I am not tired.",
+          "ipa": "/aɪ æm nɒt ˈtaɪəd/",
+          "aprox": "ai am not taiad",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "No estoy cansado.",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Estoy muy cansado.",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "No soy cansado.",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "I am not significa no soy o no estoy."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa en Inglés: 'No estoy ocupado.'",
+          "frase_con_hueco": "I am ___ busy.",
+          "palabra_objetivo": "not",
+          "solucion": "I am not busy.",
+          "ipa": "/nɒt/",
+          "aprox": "not",
+          "nota_gramatical": "Coloca 'not' tras am para negar.",
+          "version_nativa": "I am not busy."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "You are not late.",
+          "solucion": "No llegas tarde.",
+          "soluciones_alternativas": [
+            "No estás tarde.",
+            "No vas tarde."
+          ],
+          "nota_gramatical": "El verbo are combinado con not niega la condición.",
+          "version_nativa": "You are not late."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "It is not cold.",
+          "solucion": "It is not cold.",
+          "nota_gramatical": "Prueba tu pronunciación con la negación simple.",
+          "version_nativa": "It is not cold."
+        }
+      ]
+    },
+    {
+      "id": "en-u7-n2",
+      "titulo": "Profesiones y personas",
+      "icono": "👤",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "student",
+          "traduccion": "estudiante",
+          "ipa": "/ˈstjuːdnt/",
+          "aprox": "stiudent",
+          "categoria": "Sustantivo",
+          "genero": "m./f.",
+          "plural": "students",
+          "nota_fonetica": "s inicial unida a la t.",
+          "ejemplo": "You are a student.",
+          "ejemplo_es": "Tú eres estudiante."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "teacher",
+          "traduccion": "profesor",
+          "ipa": "/ˈtiːtʃə(r)/",
+          "aprox": "tíicha",
+          "categoria": "Sustantivo",
+          "genero": "m./f.",
+          "plural": "teachers",
+          "nota_fonetica": "ch suave.",
+          "ejemplo": "I am not a teacher.",
+          "ejemplo_es": "No soy profesor."
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "person",
+          "traduccion": "persona",
+          "ipa": "/ˈpɜːsn/",
+          "aprox": "pérsn",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "people",
+          "nota_fonetica": "er alargada.",
+          "ejemplo": "This is a good person.",
+          "ejemplo_es": "Esta es una buena persona."
+        },
         {
           "tipo": "intro_concepto",
           "icono": "✨",
@@ -240,23 +353,84 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "La 'a' suena abierta como 'o'.",
-          "ejemplo": "He is tall",
-          "ejemplo_es": "Él es alto"
+          "nota_fonetica": "a abierta hacia o.",
+          "ejemplo": "He is tall.",
+          "ejemplo_es": "Él es alto."
         },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "I am not a teacher.",
+          "ipa": "/aɪ æm nɒt ə ˈtiːtʃə(r)/",
+          "aprox": "ai am not a tíicha",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "No soy profesor.",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "No soy estudiante.",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Soy un profesor.",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "Teacher significa profesor y am not niega el verbo ser."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa en Inglés: 'No soy estudiante.'",
+          "frase_con_hueco": "I am not a ___.",
+          "palabra_objetivo": "student",
+          "solucion": "I am not a student.",
+          "ipa": "/ˈstjuːdnt/",
+          "aprox": "stiudent",
+          "nota_gramatical": "Usa 'a' antes de sustantivos singulares.",
+          "version_nativa": "I am not a student."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "He is not tall.",
+          "solucion": "Él no es alto.",
+          "soluciones_alternativas": [
+            "No es alto."
+          ],
+          "nota_gramatical": "Is not niega la cualidad de altura.",
+          "version_nativa": "He is not tall."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "This is a good person.",
+          "solucion": "This is a good person.",
+          "nota_gramatical": "Practica la fluidez con esta frase.",
+          "version_nativa": "This is a good person."
+        }
+      ]
+    },
+    {
+      "id": "en-u7-n3",
+      "titulo": "Adjetivos físicos y estados",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
           "palabra": "short",
-          "traduccion": "bajo / corto",
+          "traduccion": "bajo",
           "ipa": "/ʃɔːt/",
-          "aprox": "short",
+          "aprox": "ʃort",
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Sonido 'sh' inicial suave.",
-          "ejemplo": "She is not short",
-          "ejemplo_es": "Ella no es baja"
+          "nota_fonetica": "sh inicial.",
+          "ejemplo": "It is not short.",
+          "ejemplo_es": "No es bajo."
         },
         {
           "tipo": "intro_concepto",
@@ -268,9 +442,9 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "La 'u' suena como 'a' corta.",
-          "ejemplo": "I am young",
-          "ejemplo_es": "Yo soy joven"
+          "nota_fonetica": "u como a corta.",
+          "ejemplo": "You are young.",
+          "ejemplo_es": "Tú eres joven."
         },
         {
           "tipo": "intro_concepto",
@@ -282,69 +456,10 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Pronuncia 'str' con energía.",
-          "ejemplo": "You are strong",
-          "ejemplo_es": "Tú eres fuerte"
+          "nota_fonetica": "str firme.",
+          "ejemplo": "He is strong.",
+          "ejemplo_es": "Él es fuerte."
         },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "tall",
-          "ipa": "/tɔːl/",
-          "aprox": "tol",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "alto",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "bajo",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "joven",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Tall' significa alto."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa la frase con 'not':",
-          "frase_con_hueco": "I am ___ tall",
-          "palabra_objetivo": "not",
-          "solucion": "not",
-          "ipa": "/nɒt/",
-          "aprox": "not",
-          "nota_gramatical": "Coloca 'not' después de 'am' para negar.",
-          "version_nativa": "I am not tall"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "I am not short",
-          "solucion": "Yo no soy bajo",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Usa 'I am not' + adjetivo.",
-          "version_nativa": "I am not short"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "He is not tall",
-          "solucion": "He is not tall",
-          "nota_gramatical": "Practica la negación con 'is not'.",
-          "version_nativa": "He is not tall"
-        }
-      ]
-    },
-    {
-      "id": "en-u7-n2",
-      "titulo": "Segundo bloque de vocabulario",
-      "icono": "🌿",
-      "tipo": "ejercicios",
-      "ejercicios": [
         {
           "tipo": "intro_concepto",
           "icono": "✨",
@@ -355,125 +470,71 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Doble 'ee' suena como 'i' larga.",
-          "ejemplo": "It is not weak",
-          "ejemplo_es": "No es débil"
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "clean",
-          "traduccion": "limpio",
-          "ipa": "/kliːn/",
-          "aprox": "kliin",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Sonido inicial 'cl' bien marcado.",
-          "ejemplo": "The house is clean",
-          "ejemplo_es": "La casa está limpia"
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "rich",
-          "traduccion": "rico",
-          "ipa": "/rɪtʃ/",
-          "aprox": "rich",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "La 'i' es corta y 'ch' suave.",
-          "ejemplo": "He is not rich",
-          "ejemplo_es": "Él no es rico"
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "poor",
-          "traduccion": "pobre",
-          "ipa": "/pɔːr/",
-          "aprox": "por",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Vocal abierta seguida de 'r'.",
-          "ejemplo": "You are not poor",
-          "ejemplo_es": "Tú no eres pobre"
+          "nota_fonetica": "i larga.",
+          "ejemplo": "I am not weak.",
+          "ejemplo_es": "No soy débil."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "clean",
-          "ipa": "/kliːn/",
-          "aprox": "kliin",
+          "audio_texto": "I am not weak.",
+          "ipa": "/aɪ æm nɒt wiːk/",
+          "aprox": "ai am not wiik",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
               "icono": "🎯",
-              "etiqueta": "limpio",
+              "etiqueta": "No soy débil.",
               "correcta": true
             },
             {
               "icono": "🔹",
-              "etiqueta": "débil",
+              "etiqueta": "No soy fuerte.",
               "correcta": false
             },
             {
               "icono": "🔹",
-              "etiqueta": "rico",
+              "etiqueta": "Soy débil.",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Clean' significa limpio."
+          "explicacion_error": "Weak significa débil y la negación indica lo contrario."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con la negación correcta:",
-          "frase_con_hueco": "You ___ not poor",
-          "palabra_objetivo": "are",
-          "solucion": "are",
-          "ipa": "/ɑːr/",
-          "aprox": "ar",
-          "nota_gramatical": "El sujeto 'you' usa 'are'.",
-          "version_nativa": "You are not poor"
+          "prompt": "Completa en Inglés: 'Él no es joven.'",
+          "frase_con_hueco": "He is not ___.",
+          "palabra_objetivo": "young",
+          "solucion": "He is not young.",
+          "ipa": "/jʌŋ/",
+          "aprox": "iang",
+          "nota_gramatical": "Young es el adjetivo para joven.",
+          "version_nativa": "He is not young."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "She is not weak",
-          "solucion": "Ella no es débil",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Usa 'She is not' + adjetivo.",
-          "version_nativa": "She is not weak"
+          "frase_objetivo": "She is not short.",
+          "solucion": "Ella no es baja.",
+          "soluciones_alternativas": [
+            "No es baja."
+          ],
+          "nota_gramatical": "Usa 'not' después del verbo is.",
+          "version_nativa": "She is not short."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "She is not weak",
-          "solucion": "She is not weak",
-          "nota_gramatical": "Pronuncia con claridad cada palabra.",
-          "version_nativa": "She is not weak"
+          "audio_texto": "He is strong.",
+          "solucion": "He is strong.",
+          "nota_gramatical": "Pronuncia con claridad el adjetivo fuerte.",
+          "version_nativa": "He is strong."
         }
       ]
     },
     {
-      "id": "en-u7-n3",
-      "titulo": "Tercer bloque de vocabulario",
-      "icono": "🌳",
+      "id": "en-u7-n4",
+      "titulo": "Certeza y corrección",
+      "icono": "🔍",
       "tipo": "ejercicios",
       "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "safe",
-          "traduccion": "seguro",
-          "ipa": "/seɪf/",
-          "aprox": "seif",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Diptongo 'ei' fluido.",
-          "ejemplo": "It is safe here",
-          "ejemplo_es": "Aquí es seguro"
-        },
         {
           "tipo": "intro_concepto",
           "icono": "✨",
@@ -484,9 +545,9 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "La 'gh' es muda; diptongo 'ai'.",
-          "ejemplo": "You are right",
-          "ejemplo_es": "Estás en lo correcto"
+          "nota_fonetica": "diptongo ai claro.",
+          "ejemplo": "You are right.",
+          "ejemplo_es": "Tienes razón."
         },
         {
           "tipo": "intro_concepto",
@@ -498,74 +559,77 @@
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "La 'w' inicial es muda.",
-          "ejemplo": "I am not wrong",
-          "ejemplo_es": "Yo no estoy equivocado"
+          "nota_fonetica": "r suave inicial.",
+          "ejemplo": "It is not wrong.",
+          "ejemplo_es": "No es incorrecto."
         },
         {
           "tipo": "intro_concepto",
           "icono": "✨",
-          "palabra": "ready",
-          "traduccion": "listo",
-          "ipa": "/ˈredi/",
-          "aprox": "redi",
+          "palabra": "sure",
+          "traduccion": "seguro",
+          "ipa": "/ʃʊə(r)/",
+          "aprox": "ʃur",
           "categoria": "Adjetivo",
           "genero": "",
           "plural": "",
-          "nota_fonetica": "Acento en la primera sílaba.",
-          "ejemplo": "She is ready",
-          "ejemplo_es": "Ella está lista"
+          "nota_fonetica": "sh inicial.",
+          "ejemplo": "I am not sure.",
+          "ejemplo_es": "No estoy seguro."
         },
         {
           "tipo": "oido_concepto",
-          "audio_texto": "safe",
-          "ipa": "/seɪf/",
-          "aprox": "seif",
+          "audio_texto": "I am not sure.",
+          "ipa": "/aɪ æm nɒt ʃʊə(r)/",
+          "aprox": "ai am not ʃur",
           "prompt": "Escucha y elige el significado:",
           "opciones": [
             {
               "icono": "🎯",
-              "etiqueta": "seguro",
+              "etiqueta": "No estoy seguro.",
               "correcta": true
             },
             {
               "icono": "🔹",
-              "etiqueta": "correcto",
+              "etiqueta": "Estoy muy seguro.",
               "correcta": false
             },
             {
               "icono": "🔹",
-              "etiqueta": "listo",
+              "etiqueta": "No soy correcto.",
               "correcta": false
             }
           ],
-          "explicacion_error": "'Safe' significa seguro."
+          "explicacion_error": "Sure significa seguro y am not niega el estado."
         },
         {
           "tipo": "hueco_activo",
-          "prompt": "Completa con el verbo correcto:",
-          "frase_con_hueco": "He ___ not wrong",
-          "palabra_objetivo": "is",
-          "solucion": "is",
-          "ipa": "/ɪz/",
-          "aprox": "is",
-          "nota_gramatical": "El sujeto 'he' usa 'is'.",
-          "version_nativa": "He is not wrong"
+          "prompt": "Completa en Inglés: 'No es incorrecto.'",
+          "frase_con_hueco": "It is not ___.",
+          "palabra_objetivo": "wrong",
+          "solucion": "It is not wrong.",
+          "ipa": "/rɒŋ/",
+          "aprox": "rong",
+          "nota_gramatical": "Wrong se traduce como incorrecto o equivocado.",
+          "version_nativa": "It is not wrong."
         },
         {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "I am not ready",
-          "solucion": "No estoy listo",
-          "soluciones_alternativas": [],
-          "nota_gramatical": "Usa 'I am not' + ready.",
-          "version_nativa": "I am not ready"
+          "frase_objetivo": "You are right.",
+          "solucion": "Estás en lo cierto.",
+          "soluciones_alternativas": [
+            "Tienes razón.",
+            "Eres correcto."
+          ],
+          "nota_gramatical": "Expresión frecuente para indicar acierto.",
+          "version_nativa": "You are right."
         },
         {
           "tipo": "pronunciacion",
-          "audio_texto": "I am not ready",
-          "solucion": "I am not ready",
-          "nota_gramatical": "Enlaza suavemente las palabras.",
-          "version_nativa": "I am not ready"
+          "audio_texto": "I am not sure.",
+          "solucion": "I am not sure.",
+          "nota_gramatical": "Practica esta frase de alta utilidad diaria.",
+          "version_nativa": "I am not sure."
         }
       ]
     }

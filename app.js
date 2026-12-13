@@ -1068,16 +1068,16 @@ function makeOidoFromVocab(v, allVocab) {
   while (distractors.length < 2) distractors.push(fallbacks[distractors.length]);
 
   const opciones = shuffle([
-    { icono: "🎯", etiqueta: v.traduccion, correcta: true },
-    ...distractors.map(d => ({ icono: "🔹", etiqueta: d.traduccion, correcta: false }))
+    { icono: "", etiqueta: v.traduccion, correcta: true },
+    ...distractors.map(d => ({ icono: "", etiqueta: d.traduccion, correcta: false }))
   ]);
 
   return {
     tipo: "oido_concepto",
-    audio_texto: v.ejemplo || v.palabra,
+    audio_texto: v.palabra,
     ipa: v.ipa || "",
     aprox: v.aprox || "",
-    prompt: v.ejemplo ? "Escucha la frase e identifica la palabra clave:" : "Escucha y elige su significado:",
+    prompt: "Escucha y elige su significado:",
     opciones,
     explicacion_error: `'${v.palabra}' (${v.ipa || ""}) significa '${v.traduccion}'.`
   };
@@ -1460,9 +1460,14 @@ function renderCurrentExercise() {
 
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    el.exerciseTypeBadge.textContent = state.sessionMode === "placement" ? "Prueba · Oído" : "Oído";
-    el.exercisePrompt.textContent = rawEx.prompt;
-    el.btnCheckAnswer.classList.add("hidden");
+    el.audioChoiceArea.classList.remove("hidden");
+    const hasSpoilerIcons = rawEx.opciones.some(op => op.icono === "🎯" || op.icono === "🔹");
+    el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
+      <button class="choice-card" data-idx="${idx}">
+        ${(!hasSpoilerIcons && op.icono) ? `<span class="choice-emoji">${op.icono}</span>` : ""}
+        <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
+      </button>
+    `).join("");
 
     if (state.cantListenMode) {
       el.moldBox.innerHTML = `🔇 <strong>${escapeHtml(rawEx.audio_texto)}</strong> (${escapeHtml(rawEx.ipa || "")})`;
@@ -1485,12 +1490,16 @@ function renderCurrentExercise() {
       btn.addEventListener("click", () => handleAudioChoice(rawEx, Number(btn.dataset.idx)));
     });
   } else if (rawEx.tipo === "hueco_activo") {
+    } else if (rawEx.tipo === "hueco_activo") {
     el.exerciseTypeBadge.textContent = "Completar";
     el.exercisePrompt.textContent = rawEx.prompt;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
-    el.clozeSentence.innerHTML = escapeHtml(rawEx.frase_con_hueco).replace("___", `<span class="cloze-blank">____</span>`);
+    el.clozeSentence.innerHTML = escapeHtml(rawEx.frase_con_hueco)
+      .replace(/___/g, `<span class="cloze-blank">&nbsp;</span>`)
+      .replace(/\s+([.,!?;:])/g, "$1");
     el.textInputArea.classList.remove("hidden");
+    el.userAnswer.setAttribute("autocapitalize", rawEx.frase_con_hueco.trim().startsWith("___") ? "sentences" : "off");
     el.userAnswer.placeholder = "Escribe la palabra que falta...";
     el.userAnswer.focus();
   } else if (rawEx.tipo === "transformacion") {
@@ -1980,30 +1989,52 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
 
 async function evaluateWithGeminiAI(rawInput, ex) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+  const isToSpanish = ex.tipo === "traduccion_lectura";
+  const isCloze = ex.tipo === "hueco_activo";
 
-  const systemPrompt = `Eres un tutor de idiomas claro y conciso. Evalúa la respuesta de un estudiante de ${state.course.idioma_nombre} (idioma base: español).
-Si es correcta y cumple la intención o transformación pedida (aunque use sinónimos válidos), marca "veredicto": "correcto".
-Si solo hay 1 errata leve de escritura, marca "veredicto": "casi".
-Si hay fallos, marca "veredicto": "incorrecto" y explica en español qué escribió, por qué está mal y cómo debe ser.
+  let extraRules = "";
+  if (isCloze) {
+    const filled = ex.frase_con_hueco
+      ? ex.frase_con_hueco.replace("___", rawInput.trim()).replace(/\s+([.,!?;:])/g, "$1")
+      : rawInput;
+    extraRules = `EJERCICIO DE HUECO (CLOZE):
+El alumno SOLO debe rellenar el hueco "___" (NUNCA la frase completa).
+Frase con hueco: "${ex.frase_con_hueco}"
+Frase resultante con la respuesta real del alumno: "${filled}"
+Palabra orientativa del modelo: "${ex.palabra_objetivo || ex.solucion}"
+REGLA CRÍTICA: Si la palabra o expresión del alumno encaja de forma gramaticalmente correcta y natural en el hueco cumpliendo el sentido pedido (por ejemplo "thank you" por "thanks", "bye" por "goodbye", "hi" por "hello"), marca SIEMPRE "veredicto": "correcto". NUNCA rechaces un sinónimo válido solo porque el modelo usaba otra palabra.`;
+  } else if (isToSpanish) {
+    extraRules = `TRADUCCIÓN AL ESPAÑOL (lengua materna del alumno):
+Si la respuesta refleja el significado real de la frase en ${state.course.idioma_nombre}, marca "veredicto": "correcto".
+NO penalices tildes menores en español ("El" vs "Él"), puntuación ni sinónimos válidos ("esto/este", "eso/ese", "ahí/allí", "bolígrafo/boli", "eres/estás").
+Devuelve SIEMPRE "version_nativa": "" (cadena vacía).`;
+  }
+
+  const systemPrompt = `Eres un tutor de idiomas práctico y directo. Evalúa ÚNICAMENTE la "Respuesta del alumno" (nunca la confundas con el "Modelo de referencia") para un estudiante hispanohablante de ${state.course.idioma_nombre}.
+Habla SIEMPRE en segunda persona ("Has escrito...", "Falta..."), NUNCA en tercera persona ("El alumno...", "El estudiante...").
+${extraRules}
+Si es válida y natural, marca "veredicto": "correcto".
+Si solo hay 1 errata leve de escritura en ${state.course.idioma_nombre}, marca "veredicto": "casi".
+Si hay un error real, marca "veredicto": "incorrecto" y explica brevemente por qué.
 Responde SOLO en JSON:
 {
   "veredicto": "correcto" | "casi" | "incorrecto",
-  "errores": [{ "categoria": "Tiempo verbal | Plural/Género | Vocabulario | Gramática | Ortografía", "explicacion": "1 frase directa en español" }],
-  "correccion": "Frase corregida",
-  "version_nativa": "Cómo lo diría un nativo"
+  "errores": [{ "categoria": "Tiempo verbal | Plural/Género | Vocabulario | Gramática | Ortografía", "explicacion": "1 frase directa en español en 2ª persona" }],
+  "correccion": "Frase completa corregida",
+  "version_nativa": "${isToSpanish ? "" : `Variante más natural en ${state.course.idioma_nombre} (o cadena vacía si ya es totalmente natural)`}"
 }`;
 
   const userPayload = `Tipo: ${ex.tipo}
 Consigna: ${ex.orden ? `${ex.orden} (Base: ${ex.base})` : (ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || "")}
-Modelo: ${ex.solucion}
-Alumno: ${rawInput}`;
+Modelo de referencia: ${ex.solucion}
+Respuesta del alumno: ${rawInput}`;
 
   const res = await fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
       contents: [{ role: "user", parts: [{ text: `${systemPrompt}\n\n${userPayload}` }] }],
-      generationConfig: { responseMimeType: "application/json", temperature: 0.2 }
+      generationConfig: { responseMimeType: "application/json", temperature: 0.15 }
     })
   });
 
@@ -2022,16 +2053,22 @@ async function checkAnswer() {
 
   if (!rawInput.trim()) return alert("Responde antes de comprobar.");
 
-  const candidates = [ex.solucion, ...(ex.soluciones_alternativas || [])];
+  const isToSpanish = ex.tipo === "traduccion_lectura";
+  const displaySol = (ex.tipo === "hueco_activo" && ex.frase_con_hueco && ex.solucion.trim().split(/\s+/).length === 1)
+    ? buildClozeFilledSentence(ex, ex.solucion)
+    : ex.solucion;
+
+  const candidates = [displaySol, ex.solucion, ...(ex.soluciones_alternativas || [])];
   if (ex.tipo === "hueco_activo" && ex.palabra_objetivo) {
     candidates.unshift(ex.palabra_objetivo);
   }
 
   const userNorm = normalize(rawInput);
-  const matchedCandidate = candidates.find(cand => normalize(cand) === userNorm);
-  const answerLang = ex.tipo === "traduccion_lectura" ? "es-ES" : state.course.idioma_codigo;
+  const matchedCandidate = candidates.find(cand => cand && normalize(cand) === userNorm);
+  const answerLang = isToSpanish ? "es-ES" : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
+  el.speechInputArea.classList.add("hidden");
   el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
 
   const generalRule = ex.nota_gramatical || ex.explicacion_error;
@@ -2043,10 +2080,10 @@ async function checkAnswer() {
     state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ ¡Exacto!";
-    el.diffOutput.innerHTML = renderSolAudioRow(ex.solucion, answerLang);
+    el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToSpanish);
     el.feedbackExplanation.innerHTML = ruleHtml;
-    if (answerLang !== "es-ES") speakText(ex.solucion, 0.95);
-    renderNativeBox(ex.version_nativa);
+    if (!isToSpanish) speakText(displaySol, 0.95);
+    renderNativeBox(isToSpanish ? "" : (ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol) ? ex.version_nativa : ""));
     return;
   }
 
@@ -2071,19 +2108,23 @@ async function checkAnswer() {
 
       if (ai.veredicto === "correcto") {
         state.sessionHits++;
+        const okDisplay = (ex.tipo === "hueco_activo" && ex.frase_con_hueco && rawInput.trim().split(/\s+/).length <= 3)
+          ? buildClozeFilledSentence(ex, rawInput)
+          : rawInput;
         el.feedbackTitle.textContent = "✅ ¡Correcto!";
-        el.diffOutput.innerHTML = renderSolAudioRow(rawInput, answerLang);
+        el.diffOutput.innerHTML = renderSolAudioRow(okDisplay, answerLang, isToSpanish);
         el.feedbackExplanation.innerHTML = ruleHtml;
-        if (answerLang !== "es-ES") speakText(rawInput, 0.95);
+        if (!isToSpanish) speakText(okDisplay, 0.95);
       } else {
         if (ai.veredicto === "casi") state.sessionHits++;
         else state.sessionErrors++;
 
-        const finalSol = ai.correccion || ex.solucion;
+        const finalSol = ai.correccion || displaySol;
+        const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
         el.feedbackTitle.textContent = ai.veredicto === "casi" ? "⚠️ ¡Casi!" : "❌ Revisa estos puntos";
         el.diffOutput.innerHTML = `
-          <div>${localEval.userDiffHtml}</div>
-          ${renderSolAudioRow(finalSol, answerLang)}
+          <div>${aiDiff.userDiffHtml}</div>
+          ${renderSolAudioRow(finalSol, answerLang, isToSpanish)}
         `;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
@@ -2092,7 +2133,8 @@ async function checkAnswer() {
         if (ai.veredicto === "incorrecto" && state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
       }
 
-      renderNativeBox(ai.version_nativa || ex.version_nativa);
+      const nativeFinal = isToSpanish ? "" : (ai.version_nativa || ex.version_nativa || "");
+      renderNativeBox(nativeFinal && normalize(nativeFinal) !== normalize(displaySol) ? nativeFinal : "");
       return;
     } catch (err) {
       console.warn("Fallback offline local:", err);
@@ -2112,17 +2154,20 @@ async function checkAnswer() {
 
   el.diffOutput.innerHTML = `
     <div>${localEval.userDiffHtml}</div>
-    ${renderSolAudioRow(ex.solucion, answerLang)}
+    ${renderSolAudioRow(displaySol, answerLang, isToSpanish)}
   `;
   el.feedbackExplanation.innerHTML = `
     <ul class="diag-list">${localEval.items.map(it => `<li>${it}</li>`).join("")}</ul>
     ${ruleHtml}
   `;
 
-  renderNativeBox(ex.version_nativa);
+  renderNativeBox(isToSpanish ? "" : (ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol) ? ex.version_nativa : ""));
 }
 
-function renderSolAudioRow(text, langCode) {
+function renderSolAudioRow(text, langCode, hideAudio = false) {
+  if (hideAudio) {
+    return `<div class="sol-audio-row"><span class="word-ok">${escapeHtml(text)}</span></div>`;
+  }
   return `
     <div class="sol-audio-row">
       <span class="word-ok">${escapeHtml(text)}</span>

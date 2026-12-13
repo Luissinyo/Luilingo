@@ -259,6 +259,10 @@ CONTEXTO DE LA UNIDAD:
 
 REGLAS ESTRICTAS DE ESTA ETAPA:
 {chr(10).join(reglas_etapa)}
+- NATURALIDAD OBLIGATORIA: Todas las frases en {cfg['nombre']} deben ser 100 % gramaticales y reales (PROHIBIDO inventar "I am name", "No, hi.", "Yes, hello." o "Hello, please."). Si hace falta una palabra puente mínima ("my", "a", "is") para que el ejemplo sea natural, úsala.
+- NUNCA escribas notas meta entre paréntesis en las traducciones al español (como "(primitivo)" o "(literal)").
+- Cuando expliques el verbo "to be" (am/is/are), indica siempre que significa tanto "ser" como "estar", nunca solo uno de los dos.
+- En "oido_concepto", deja siempre "icono": "" en todas las opciones. En "traduccion_lectura", deja "version_nativa": "" y añade 2-3 "soluciones_alternativas" en español. En "hueco_activo", incluye sinónimos naturales en "soluciones_alternativas" (ej. "thank you" si el objetivo es "thanks") y pon la frase completa en "solucion".
 - Regla de oro: UNA sola fricción gramatical nueva en esta unidad. Nada de vocabulario decorativo inútil; prioriza palabras de altísima frecuencia combinables entre sí.
 - Doble fonética OBLIGATORIA en cada palabra de "vocabulario" y en cada "intro_concepto": "ipa" (transcripción AFI entre barras) y "aprox" (aproximación legible de cómo suena para un hispanohablante).
 - Toda explicación, consigna y traducción debe estar en español natural y conciso.
@@ -428,6 +432,18 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, etapa: int, titulo:
                         reparados += 1
 
     data.setdefault("transformaciones", [])
+    patrones_rotos = [
+        r"\bi am name\b",
+        r"\bno,\s*hi\b",
+        r"\byes,\s*hello\b",
+        r"\bhello,\s*please\b",
+        r"\(primitivo\)",
+        r"\(literal\)"
+    ]
+    blob = json.dumps(data, ensure_ascii=False).lower()
+    for pat in patrones_rotos:
+        if re.search(pat, blob):
+            raise ValueError(f"Ejemplo artificial o metadato detectado ({pat}); reintentando generación.")
     return data, reparados
 
 

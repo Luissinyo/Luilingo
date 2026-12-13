@@ -50,49 +50,51 @@
   "glosario_base": {
     "hello": "hola",
     "hi": "hola",
+    "bye": "adiós",
+    "thanks": "gracias",
+    "please": "por favor",
     "yes": "sí",
     "no": "no",
-    "please": "por favor",
-    "thanks": "gracias",
+    "sorry": "lo siento",
     "goodbye": "adiós",
-    "bye": "chao / adiós",
-    "sorry": "lo siento / perdón",
-    "ok": "de acuerdo / bien",
+    "fine": "bien",
+    "good": "bueno",
+    "ok": "de acuerdo",
     "i": "yo",
-    "you": "tú / usted / ustedes",
     "am": "soy / estoy",
+    "you": "tú / usted",
     "are": "eres / estás / son / están",
     "name": "nombre",
-    "from": "de / desde (origen)",
+    "my": "mi",
+    "is": "es / está",
+    "from": "de / desde",
     "spain": "España",
-    "man": "hombre",
-    "woman": "mujer",
-    "friend": "amigo / amiga",
-    "good": "bueno / bien",
-    "not": "no",
-    "this": "esto / este / esta",
-    "that": "eso / ese / esa",
+    "mexico": "México",
+    "colleague": "colega",
+    "friend": "amigo",
+    "this": "esto / este",
+    "that": "eso / ese / aquel",
     "here": "aquí",
     "there": "allí / allá",
-    "is": "es / está",
-    "he": "él",
-    "she": "ella",
-    "it": "ello / esto",
+    "it": "ello / eso",
     "book": "libro",
-    "pen": "bolígrafo / pluma",
+    "pen": "bolígrafo",
+    "table": "mesa",
+    "chair": "silla",
     "water": "agua",
     "house": "casa",
-    "tired": "cansado / cansada",
-    "fine": "bien",
-    "busy": "ocupado / ocupada",
-    "ready": "listo / lista",
+    "car": "coche",
+    "tired": "cansado",
+    "well": "bien",
+    "busy": "ocupado",
+    "ready": "listo",
     "happy": "feliz",
-    "sick": "enfermo / enferma",
+    "sick": "enfermo",
     "sad": "triste",
     "cold": "frío",
-    "hot": "caliente / calor",
-    "hungry": "hambriento / con hambre",
-    "thirsty": "sediento / con sed",
+    "hot": "caliente",
+    "hungry": "hambriento",
+    "thirsty": "sediento",
     "late": "tarde",
     "big": "grande",
     "small": "pequeño",
@@ -109,33 +111,28 @@
     "sun": "sol",
     "day": "día",
     "night": "noche",
+    "weather": "clima",
     "wind": "viento",
-    "snow": "nieve",
-    "sky": "cielo",
-    "air": "aire",
+    "morning": "mañana",
+    "evening": "tarde / noche",
+    "time": "tiempo",
+    "today": "hoy",
+    "now": "ahora",
     "dark": "oscuro",
-    "light": "luz",
-    "warm": "cálido / tibio",
-    "cool": "fresco",
+    "not": "no",
+    "student": "estudiante",
+    "teacher": "profesor",
+    "person": "persona",
     "tall": "alto",
-    "short": "bajo / corto",
+    "short": "bajo",
     "young": "joven",
     "strong": "fuerte",
     "weak": "débil",
-    "rich": "rico",
-    "poor": "pobre",
-    "safe": "seguro",
-    "right": "correcto / derecho",
-    "wrong": "incorrecto / equivocado",
+    "right": "correcto",
+    "wrong": "incorrecto",
+    "sure": "seguro",
     "question": "pregunta",
-    "answer": "respuesta",
-    "who": "quién",
-    "what": "qué",
-    "where": "dónde",
-    "when": "cuándo",
-    "how": "cómo",
-    "why": "por qué",
-    "sure": "seguro"
+    "answer": "respuesta"
   },
   "secciones": [
     {
@@ -157,14 +154,14 @@
             },
             {
               "id": "en-u1-n2",
-              "titulo": "Sí, No y Cortesía",
-              "icono": "💬",
+              "titulo": "Cortesía esencial",
+              "icono": "🤝",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u1-n3",
-              "titulo": "Despedidas y perdón",
-              "icono": "👋",
+              "titulo": "Sí, No y Bien",
+              "icono": "💬",
               "tipo": "ejercicios"
             }
           ]
@@ -172,26 +169,26 @@
         {
           "id": "en-u2",
           "titulo": "Unidad 2: Yo, tú y el verbo ser/estar",
-          "descripcion": "Aprende los pronombres básicos y el verbo ser o estar para presentarte.",
+          "descripcion": "Aprende los pronombres y el verbo to be para presentarte.",
           "color": "#8b5cf6",
           "archivo": "u2.json",
           "nodos": [
             {
               "id": "en-u2-n1",
-              "titulo": "Pronombres y el verbo ser",
-              "icono": "👤",
+              "titulo": "Los pronombres yo y tú",
+              "icono": "🌱",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u2-n2",
-              "titulo": "Nombres y origen",
-              "icono": "🌍",
+              "titulo": "Nombres y presentaciones",
+              "icono": "🌿",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u2-n3",
-              "titulo": "Personas y amigos",
-              "icono": "👥",
+              "titulo": "Origen y procedencia",
+              "icono": "🌍",
               "tipo": "ejercicios"
             }
           ]
@@ -199,26 +196,26 @@
         {
           "id": "en-u3",
           "titulo": "Unidad 3: Esto, eso, aquí y allí",
-          "descripcion": "Aprende a señalar objetos cercanos o lejanos con this, that, here y there.",
+          "descripcion": "Aprende a señalar objetos cercanos y lejanos con el verbo ser y estar.",
           "color": "#8b5cf6",
           "archivo": "u3.json",
           "nodos": [
             {
               "id": "en-u3-n1",
-              "titulo": "Señaladores: This y That",
-              "icono": "👉",
+              "titulo": "Señalando objetos cercanos",
+              "icono": "🌱",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u3-n2",
-              "titulo": "Ubicaciones: Aquí y Allí",
-              "icono": "📍",
+              "titulo": "Señalando objetos lejanos",
+              "icono": "🌿",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u3-n3",
-              "titulo": "Objetos y Lugares Cotidianos",
-              "icono": "🏠",
+              "titulo": "Ubicación: aquí y allí",
+              "icono": "📍",
               "tipo": "ejercicios"
             }
           ]
@@ -226,26 +223,26 @@
         {
           "id": "en-u4",
           "titulo": "Unidad 4: Estados y sensaciones",
-          "descripcion": "Aprende a expresar estados físicos y emocionales básicos en inglés.",
+          "descripcion": "Aprende adjetivos básicos para expresar estados físicos y emocionales.",
           "color": "#8b5cf6",
           "archivo": "u4.json",
           "nodos": [
             {
               "id": "en-u4-n1",
-              "titulo": "Estados físicos y ánimo",
+              "titulo": "Estados básicos",
               "icono": "🌱",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u4-n2",
-              "titulo": "Sensaciones y temperatura",
-              "icono": "🔥",
+              "titulo": "Bien y ocupado",
+              "icono": "⚡",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u4-n3",
-              "titulo": "Hambre, sed y tiempo",
-              "icono": "💧",
+              "titulo": "Listo y feliz",
+              "icono": "🎯",
               "tipo": "ejercicios"
             }
           ]
@@ -253,25 +250,25 @@
         {
           "id": "en-u5",
           "titulo": "Unidad 5: Cualidades cotidianas",
-          "descripcion": "Aprende pares de adjetivos frecuentes para describir objetos y situaciones.",
+          "descripcion": "Aprende pares de adjetivos frecuentes para describir personas y cosas.",
           "color": "#8b5cf6",
           "archivo": "u5.json",
           "nodos": [
             {
               "id": "en-u5-n1",
-              "titulo": "Tamaños y Estado",
-              "icono": "📏",
+              "titulo": "Tamaño y estado",
+              "icono": "🏡",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u5-n2",
-              "titulo": "Valor y Dificultad",
-              "icono": "⭐",
+              "titulo": "Juicio y dificultad",
+              "icono": "⚖️",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u5-n3",
-              "titulo": "Velocidad y Limpieza",
+              "titulo": "Velocidad y limpieza",
               "icono": "⚡",
               "tipo": "ejercicios"
             }
@@ -280,26 +277,26 @@
         {
           "id": "en-u6",
           "titulo": "Unidad 6: Clima, momento y ambiente",
-          "descripcion": "Expresa tiempo atmosférico básico y momentos con el verbo to be.",
+          "descripcion": "Aprende a expresar el clima básico y los momentos del día con el verbo ser y estar.",
           "color": "#8b5cf6",
           "archivo": "u6.json",
           "nodos": [
             {
               "id": "en-u6-n1",
-              "titulo": "Clima y elementos básicos",
-              "icono": "🌦️",
+              "titulo": "Clima básico",
+              "icono": "☀️",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u6-n2",
-              "titulo": "Cielo, aire y elementos",
-              "icono": "☁️",
+              "titulo": "Momentos del día",
+              "icono": "🌙",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u6-n3",
-              "titulo": "Ambiente, luz y temperatura",
-              "icono": "🌡️",
+              "titulo": "Ambiente y tiempo",
+              "icono": "⏱️",
               "tipo": "ejercicios"
             }
           ]
@@ -307,26 +304,32 @@
         {
           "id": "en-u7",
           "titulo": "Unidad 7: Negar con ser/estar",
-          "descripcion": "Aprende a decir 'no soy', 'no estás' y 'no es' combinando el verbo to be con not.",
+          "descripcion": "Aprende a decir 'no soy', 'no estás' y 'no es' añadiendo 'not' al verbo ser o estar.",
           "color": "#8b5cf6",
           "archivo": "u7.json",
           "nodos": [
             {
               "id": "en-u7-n1",
-              "titulo": "Primer bloque de vocabulario",
+              "titulo": "Negar cualidades básicas",
               "icono": "🌱",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u7-n2",
-              "titulo": "Segundo bloque de vocabulario",
-              "icono": "🌿",
+              "titulo": "Profesiones y personas",
+              "icono": "👤",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u7-n3",
-              "titulo": "Tercer bloque de vocabulario",
-              "icono": "🌳",
+              "titulo": "Adjetivos físicos y estados",
+              "icono": "⚡",
+              "tipo": "ejercicios"
+            },
+            {
+              "id": "en-u7-n4",
+              "titulo": "Certeza y corrección",
+              "icono": "🔍",
               "tipo": "ejercicios"
             }
           ]
@@ -334,26 +337,26 @@
         {
           "id": "en-u8",
           "titulo": "Unidad 8: Preguntar con ser/estar",
-          "descripcion": "Aprende a formular preguntas simples invirtiendo el orden con el verbo ser/estar.",
+          "descripcion": "Aprende a formular preguntas simples de sí o no invirtiendo el orden con el verbo ser y estar.",
           "color": "#8b5cf6",
           "archivo": "u8.json",
           "nodos": [
             {
               "id": "en-u8-n1",
-              "titulo": "Preguntas básicas",
-              "icono": "❓",
+              "titulo": "Preguntas con tú y usted",
+              "icono": "🌱",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u8-n2",
-              "titulo": "Quién y Qué",
-              "icono": "🔍",
+              "titulo": "Preguntas con él y ella",
+              "icono": "🌿",
               "tipo": "ejercicios"
             },
             {
               "id": "en-u8-n3",
-              "titulo": "Dónde y Cuándo",
-              "icono": "📍",
+              "titulo": "Preguntas sobre cosas y estados",
+              "icono": "🌳",
               "tipo": "ejercicios"
             }
           ]
