@@ -1,451 +1,675 @@
 {
   "id": "en-u8",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 8: Preguntar con ser/estar",
-  "descripcion": "Aprende a formular preguntas simples de sí o no invirtiendo el orden con el verbo ser y estar.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 8: Hacer, trabajar y estudiar",
+  "descripcion": "Domina verbos de acción cotidiana, hábitos diarios y partes del día.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para hacer preguntas con el verbo ser y estar (am, is, are), colocas el verbo antes del sujeto en lugar de después. Recuerda que este verbo significa tanto ser como estar.",
-    "tabla_verbo": {
-      "infinitivo": "to be (ser / estar)",
-      "raiz": "be",
-      "conjugaciones": [
-        {
-          "persona": "tú / usted",
-          "terminacion": "Are you...?",
-          "ejemplo": "Are you tired?"
-        },
-        {
-          "persona": "él / ella",
-          "terminacion": "Is he/she...?",
-          "ejemplo": "Is he ready?"
-        },
-        {
-          "persona": "ello / esto",
-          "terminacion": "Is it...?",
-          "ejemplo": "Is it big?"
-        }
-      ]
-    },
+    "regla_clave": "Usamos 'do' para hacer actividades generales y tareas. Recuerda que para las terceras personas del singular (he, she, it) en presente afirmativo agregamos 'es' a 'do' (becomes 'does') o 's' a otros verbos, mientras que para negar y preguntar usamos 'do' o 'does'.",
     "conectores": [
       {
-        "palabra": "Yes",
-        "funcion": "Afirmación en respuestas cortas",
-        "uso": "Yes, I am."
+        "palabra": "then",
+        "funcion": "luego / entonces",
+        "uso": "I work in the morning, then I study."
       },
       {
-        "palabra": "No",
-        "funcion": "Negación en respuestas cortas",
-        "uso": "No, it is not."
+        "palabra": "after",
+        "funcion": "después de",
+        "uso": "After work, I go home."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to do",
+      "traduccion": "hacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "do",
+          "ejemplo": "I do my work every day.",
+          "ejemplo_es": "Hago mi trabajo todos los días."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "do",
+          "ejemplo": "You do a good job.",
+          "ejemplo_es": "Haces un buen trabajo."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "does",
+          "ejemplo": "She does her homework at night.",
+          "ejemplo_es": "Ella hace su tarea por la noche."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "do",
+          "ejemplo": "We do this together.",
+          "ejemplo_es": "Hacemos esto juntos."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "do",
+          "ejemplo": "They do business here.",
+          "ejemplo_es": "Ellos hacen negocios aquí."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to study",
+      "traduccion": "estudiar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "study",
+          "ejemplo": "I study English every morning.",
+          "ejemplo_es": "Estudio inglés todas las mañanas."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "study",
+          "ejemplo": "You study at the university.",
+          "ejemplo_es": "Estudias en la universidad."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "studies",
+          "ejemplo": "He studies in the room.",
+          "ejemplo_es": "Él estudia en la habitación."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "study",
+          "ejemplo": "We study hard today.",
+          "ejemplo_es": "Estudiamos duro hoy."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "study",
+          "ejemplo": "They study books at night.",
+          "ejemplo_es": "Ellos estudian libros por la noche."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "question",
-      "traduccion": "pregunta",
-      "ipa": "/ˈkwɛstʃən/",
-      "aprox": "kués-chon",
+      "palabra": "morning",
+      "traduccion": "mañana",
+      "ipa": "/ˈmɔːrnɪŋ/",
+      "aprox": "morning",
       "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "questions",
-      "frecuencia": 200,
-      "nota_fonetica": "La 'ti' suena como 'ch' suave.",
-      "ejemplo": "Is it a good question?",
-      "ejemplo_es": "¿Es una buena pregunta?"
+      "genero": "femenino",
+      "plural": "mornings",
+      "ejemplo": "I drink coffee in the morning.",
+      "ejemplo_es": "Bebo café por la mañana."
     },
     {
-      "palabra": "answer",
-      "traduccion": "respuesta",
-      "ipa": "/ˈɑːnsə/",
-      "aprox": "án-ser",
+      "palabra": "afternoon",
+      "traduccion": "tarde",
+      "ipa": "/ˌɑːftərˈnuːn/",
+      "aprox": "afternun",
       "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "answers",
-      "frecuencia": 190,
-      "nota_fonetica": "La 'w' es muda.",
-      "ejemplo": "The answer is right.",
-      "ejemplo_es": "La respuesta es correcta."
+      "genero": "femenino",
+      "plural": "afternoons",
+      "ejemplo": "We work in the afternoon.",
+      "ejemplo_es": "Trabajamos por la tarde."
     },
     {
-      "palabra": "sure",
-      "traduccion": "seguro",
-      "ipa": "/ʃʊə/",
-      "aprox": "shur",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 180,
-      "nota_fonetica": "Empieza con sonido 'sh'.",
-      "ejemplo": "Are you sure?",
-      "ejemplo_es": "¿Estás seguro?"
+      "palabra": "evening",
+      "traduccion": "tarde / noche",
+      "ipa": "/ˈiːvnɪŋ/",
+      "aprox": "ívning",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "evenings",
+      "ejemplo": "She reads a book in the evening.",
+      "ejemplo_es": "Ella lee un libro por la tarde-noche."
     },
     {
-      "palabra": "ready",
-      "traduccion": "listo",
-      "ipa": "/ˈrɛdi/",
-      "aprox": "ré-di",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 175,
-      "nota_fonetica": "La 'r' inglesa es suave.",
-      "ejemplo": "Is she ready?",
-      "ejemplo_es": "¿Está ella lista?"
+      "palabra": "week",
+      "traduccion": "semana",
+      "ipa": "/wiːk/",
+      "aprox": "wiik",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "weeks",
+      "ejemplo": "This week is very busy.",
+      "ejemplo_es": "Esta semana está muy ocupada."
     },
     {
-      "palabra": "happy",
-      "traduccion": "feliz",
-      "ipa": "/ˈhæpi/",
-      "aprox": "há-pi",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 170,
-      "nota_fonetica": "La 'h' suena como J aspirada suave.",
-      "ejemplo": "Are you happy?",
-      "ejemplo_es": "¿Estás feliz?"
+      "palabra": "Monday",
+      "traduccion": "lunes",
+      "ipa": "/ˈmʌndeɪ/",
+      "aprox": "móndei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Mondays",
+      "ejemplo": "I work on Monday.",
+      "ejemplo_es": "Trabajo el lunes."
     },
     {
-      "palabra": "sad",
-      "traduccion": "triste",
-      "ipa": "/sæd/",
-      "aprox": "sæd",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 165,
-      "nota_fonetica": "Vocal 'æ' abierta.",
-      "ejemplo": "Is he sad?",
-      "ejemplo_es": "¿Está él triste?"
+      "palabra": "Tuesday",
+      "traduccion": "martes",
+      "ipa": "/ˈtuːzdeɪ/",
+      "aprox": "túsdei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Tuesdays",
+      "ejemplo": "She studies on Tuesday.",
+      "ejemplo_es": "Ella estudia el martes."
     },
     {
-      "palabra": "cold",
-      "traduccion": "frío",
-      "ipa": "/kəʊld/",
-      "aprox": "kóuld",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 160,
-      "nota_fonetica": "Diptongo en la o.",
-      "ejemplo": "Is it cold?",
-      "ejemplo_es": "¿Hace frío? / ¿Está frío?"
+      "palabra": "Wednesday",
+      "traduccion": "miércoles",
+      "ipa": "/ˈwenzdeɪ/",
+      "aprox": "uénsdei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Wednesdays",
+      "ejemplo": "We have a meeting on Wednesday.",
+      "ejemplo_es": "Tenemos una reunión el miércoles."
     },
     {
-      "palabra": "hot",
-      "traduccion": "caliente",
-      "ipa": "/hɒt/",
-      "aprox": "hot",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 155,
-      "nota_fonetica": "O breve y abierta.",
-      "ejemplo": "Is the water hot?",
-      "ejemplo_es": "¿Está caliente el agua?"
+      "palabra": "Thursday",
+      "traduccion": "jueves",
+      "ipa": "/ˈθɜːrzdeɪ/",
+      "aprox": "zérsdei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Thursdays",
+      "ejemplo": "They work on Thursday.",
+      "ejemplo_es": "Ellos trabajan el jueves."
     },
     {
-      "palabra": "tired",
-      "traduccion": "cansado",
-      "ipa": "/ˈtaɪəd/",
-      "aprox": "tái-erd",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 150,
-      "nota_fonetica": "Dos sílabas claras.",
-      "ejemplo": "Are you tired?",
-      "ejemplo_es": "¿Estás cansado?"
+      "palabra": "Friday",
+      "traduccion": "viernes",
+      "ipa": "/ˈfraɪdeɪ/",
+      "aprox": "fráidei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Fridays",
+      "ejemplo": "Friday is a good day.",
+      "ejemplo_es": "El viernes es un buen día."
+    },
+    {
+      "palabra": "Saturday",
+      "traduccion": "sábado",
+      "ipa": "/ˈsætərddeɪ/",
+      "aprox": "sátardei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Saturdays",
+      "ejemplo": "I stay at home on Saturday.",
+      "ejemplo_es": "Me quedo en casa el sábado."
+    },
+    {
+      "palabra": "Sunday",
+      "traduccion": "domingo",
+      "ipa": "/ˈsʌndeɪ/",
+      "aprox": "sóndei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "Sundays",
+      "ejemplo": "We drink tea on Sunday.",
+      "ejemplo_es": "Tomamos té el domingo."
+    },
+    {
+      "palabra": "job",
+      "traduccion": "empleo / trabajo",
+      "ipa": "/dʒɒb/",
+      "aprox": "yob",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "jobs",
+      "ejemplo": "He has a new job.",
+      "ejemplo_es": "Él tiene un trabajo nuevo."
+    },
+    {
+      "palabra": "task",
+      "traduccion": "tarea",
+      "ipa": "/tɑːsk/",
+      "aprox": "task",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tasks",
+      "ejemplo": "This task is very hard.",
+      "ejemplo_es": "Esta tarea es muy difícil."
+    },
+    {
+      "palabra": "lesson",
+      "traduccion": "lección",
+      "ipa": "/ˈlesən/",
+      "aprox": "lésen",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lessons",
+      "ejemplo": "The English lesson is good.",
+      "ejemplo_es": "La lección de inglés es buena."
+    },
+    {
+      "palabra": "desk",
+      "traduccion": "escritorio",
+      "ipa": "/desk/",
+      "aprox": "desk",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "desks",
+      "ejemplo": "My phone is on the desk.",
+      "ejemplo_es": "Mi teléfono está en el escritorio."
+    },
+    {
+      "palabra": "computer",
+      "traduccion": "ordenador / computadora",
+      "ipa": "/kəmˈpjuːtər/",
+      "aprox": "kampyúter",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "computers",
+      "ejemplo": "I use the computer to work.",
+      "ejemplo_es": "Uso el ordenador para trabajar."
     },
     {
       "palabra": "busy",
       "traduccion": "ocupado",
       "ipa": "/ˈbɪzi/",
-      "aprox": "bí-si",
+      "aprox": "bizi",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 145,
-      "nota_fonetica": "Se escribe con u pero suena como i.",
-      "ejemplo": "Is she busy?",
-      "ejemplo_es": "¿Está ella ocupada?"
+      "ejemplo": "I am busy today.",
+      "ejemplo_es": "Estoy ocupado hoy."
     },
     {
-      "palabra": "sick",
-      "traduccion": "enfermo",
-      "ipa": "/sɪk/",
-      "aprox": "sik",
+      "palabra": "early",
+      "traduccion": "temprano",
+      "ipa": "/ˈɜːrli/",
+      "aprox": "érli",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 140,
-      "nota_fonetica": "I corta y directa.",
-      "ejemplo": "Is he sick?",
-      "ejemplo_es": "¿Está él enfermo?"
+      "ejemplo": "She wakes up early.",
+      "ejemplo_es": "Ella se despierta temprano."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I work in the office every morning.",
+      "es": "Trabajo en la oficina todas las mañanas.",
+      "es_alt": [
+        "Trabajo en la oficina cada mañana."
+      ],
+      "nota": "Uso de 'every morning' para rutinas.",
+      "nativa": ""
     },
     {
-      "palabra": "late",
-      "traduccion": "tarde",
-      "ipa": "/leɪt/",
-      "aprox": "léit",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 135,
-      "nota_fonetica": "E larga con diptongo.",
-      "ejemplo": "Am I late?",
-      "ejemplo_es": "¿Llego tarde?"
+      "objetivo": "You study English at the university on Monday.",
+      "es": "Estudias inglés en la universidad el lunes.",
+      "es_alt": [
+        "Tú estudias inglés en la universidad el lunes."
+      ],
+      "nota": "Preposición 'on' antes de los días de la semana.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "She does her homework in the evening.",
+      "es": "Ella hace sus deberes por la tarde.",
+      "es_alt": [
+        "Ella hace su tarea por la noche."
+      ],
+      "nota": "Uso de 'does' para tercera persona con 'to do'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We work hard from Monday to Friday.",
+      "es": "Trabajamos duro de lunes a viernes.",
+      "es_alt": [
+        "Trabajamos fuertemente de lunes a viernes."
+      ],
+      "nota": "Estructura 'from... to...' para rangos de tiempo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "They do not study on Saturday and Sunday.",
+      "es": "Ellos no estudian el sábado y el domingo.",
+      "es_alt": [
+        "No estudian los fines de semana."
+      ],
+      "nota": "Negación en presente con 'do not'.",
+      "nativa": "They don't study on weekends."
+    },
+    {
+      "objetivo": "Do you work on the computer in the morning?",
+      "es": "¿Trabajas en el ordenador por la mañana?",
+      "es_alt": [
+        "¿Trabajas en la computadora por la mañana?"
+      ],
+      "nota": "Pregunta en presente con auxiliar 'Do'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "My friend has a new job in the city.",
+      "es": "Mi amigo tiene un nuevo trabajo en la ciudad.",
+      "es_alt": [
+        "Mi amiga tiene un empleo nuevo en la ciudad."
+      ],
+      "nota": "Combinación de vocabulario previo y nuevo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "He drinks hot coffee at his desk.",
+      "es": "Él bebe café caliente en su escritorio.",
+      "es_alt": [
+        "Él toma café caliente en su escritorio."
+      ],
+      "nota": "Adjetivo antes del sustantivo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We are very busy this week.",
+      "es": "Estamos muy ocupados esta semana.",
+      "es_alt": [
+        "Estamos muy ocupados esta semana."
+      ],
+      "nota": "Verbo 'to be' con adjetivo calificativo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "She goes to the university on Tuesday.",
+      "es": "Ella va a la universidad el martes.",
+      "es_alt": [
+        "Ella va a la universidad los martes."
+      ],
+      "nota": "Verbo 'to go' combinado con día de la semana.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I do my tasks in the afternoon.",
+      "es": "Hago mis tareas por la tarde.",
+      "es_alt": [
+        "Realizo mis deberes por la tarde."
+      ],
+      "nota": "Uso correcto del verbo 'to do' con 'tasks'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "The English lesson is very good.",
+      "es": "La lección de inglés es muy buena.",
+      "es_alt": [
+        "La clase de inglés está muy bien."
+      ],
+      "nota": "Estructura básica de sujeto, verbo y atributo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Do they study books in the room?",
+      "es": "¿Estudian libros en la habitación?",
+      "es_alt": [
+        "¿Ellos estudian libros en la habitación?"
+      ],
+      "nota": "Pregunta plural con 'Do'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "He does not work on Wednesday.",
+      "es": "Él no trabaja el miércoles.",
+      "es_alt": [
+        "Él no labora el miércoles."
+      ],
+      "nota": "Negación con tercera persona 'does not'.",
+      "nativa": "He doesn't work on Wednesday."
+    },
+    {
+      "objetivo": "You speak English very well today.",
+      "es": "Hablas inglés muy bien hoy.",
+      "es_alt": [
+        "Tú hablas muy bien inglés hoy."
+      ],
+      "nota": "Adverbio de modo al final de la frase.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We want more coffee in the office.",
+      "es": "Queremos más café en la oficina.",
+      "es_alt": [
+        "Queremos más café dentro de la oficina."
+      ],
+      "nota": "Mezcla de deseos y ubicación.",
+      "nativa": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' ('yo')",
+      "frase_con_hueco": "I ___ my homework every day.",
+      "infinitivo": "to do",
+      "palabra_objetivo": "do",
+      "solucion": "I do my homework every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular usa 'do'."
+    },
+    {
+      "prompt": "Conjuga para 'she' ('ella')",
+      "frase_con_hueco": "She ___ English on Monday.",
+      "infinitivo": "to study",
+      "palabra_objetivo": "studies",
+      "solucion": "She studies English on Monday.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona cambia 'y' por 'ies'."
+    },
+    {
+      "prompt": "Conjuga para 'he' ('él')",
+      "frase_con_hueco": "He ___ his job in the office.",
+      "infinitivo": "to do",
+      "palabra_objetivo": "does",
+      "solucion": "He does his job in the office.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona de 'to do' es 'does'."
+    },
+    {
+      "prompt": "Conjuga para 'we' ('nosotros')",
+      "frase_con_hueco": "We ___ at the university.",
+      "infinitivo": "to study",
+      "palabra_objetivo": "study",
+      "solucion": "We study at the university.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural mantiene la forma base."
+    },
+    {
+      "prompt": "Conjuga para 'they' ('ellos')",
+      "frase_con_hueco": "They ___ their tasks on Tuesday.",
+      "infinitivo": "to do",
+      "palabra_objetivo": "do",
+      "solucion": "They do their tasks on Tuesday.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del plural usa 'do'."
     }
   ],
   "transformaciones": [
     {
-      "base": "You are ready.",
-      "orden": "Convierte la afirmación en pregunta invirtiendo el sujeto y el verbo.",
-      "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Are you ready?",
+      "base": "I work in the office.",
+      "orden": "Cambia el sujeto a 'She'.",
+      "etiqueta": "I → She",
+      "solucion": "She works in the office.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo 'are' pasa al inicio de la oración.",
-      "version_nativa": "Are you ready?"
+      "nota_gramatical": "Añade 's' al verbo en tercera persona.",
+      "version_nativa": ""
     },
     {
-      "base": "She is busy.",
-      "orden": "Transforma esta frase afirmativa en una pregunta.",
+      "base": "You study English.",
+      "orden": "Conviértela en negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "You do not study English.",
+      "soluciones_alternativas": [
+        "You don't study English."
+      ],
+      "nota_gramatical": "Usa 'do not' antes del verbo principal.",
+      "version_nativa": "You don't study English."
+    },
+    {
+      "base": "He does his homework.",
+      "orden": "Conviértela en pregunta.",
       "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Is she busy?",
+      "solucion": "Does he do his homework?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca 'is' antes del pronombre 'she'.",
-      "version_nativa": "Is she busy?"
+      "nota_gramatical": "Auxiliar 'Does' al inicio y verbo principal en forma base.",
+      "version_nativa": ""
+    },
+    {
+      "base": "We work on Monday.",
+      "orden": "Cambia el día a 'Friday'.",
+      "etiqueta": "Monday → Friday",
+      "solucion": "We work on Friday.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de complemento temporal manteniendo la estructura.",
+      "version_nativa": ""
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo trabajo los lunes",
+          "pista_es": "Afirmativo (I)",
+          "solucion": "I work on Monday",
+          "soluciones_alternativas": [
+            "I work on Mondays"
+          ],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "Ella trabaja los lunes",
+          "pista_es": "Tercera persona (She)",
+          "solucion": "She works on Monday",
+          "soluciones_alternativas": [
+            "She works on Mondays"
+          ],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "Ella no trabaja los lunes",
+          "pista_es": "Negativo",
+          "solucion": "She does not work on Monday",
+          "soluciones_alternativas": [
+            "She doesn't work on Monday"
+          ],
+          "version_nativa": "She doesn't work on Monday"
+        },
+        {
+          "prompt_es": "¿Trabaja ella los lunes?",
+          "pista_es": "Pregunta",
+          "solucion": "Does she work on Monday?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero sobre tu rutina de trabajo y estudio semanal.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona qué días trabajas.",
+        "keywords": [
+          "work",
+          "Monday",
+          "Friday"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que estudias inglés en la universidad.",
+        "keywords": [
+          "study",
+          "English",
+          "university"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hello! Do you work or study today?",
+    "turnos_locales": [
+      "I work in the office on Monday and Tuesday.",
+      "Then I study English at the university on Wednesday.",
+      "Have a great week! Goodbye!"
+    ],
+    "ejemplo_nativo": "Hi! I work in the office from Monday to Friday, and I study English on Saturday."
+  },
   "nodos": [
     {
       "id": "en-u8-n1",
-      "titulo": "Preguntas con tú y usted",
-      "icono": "🌱",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "question",
-          "traduccion": "pregunta",
-          "ipa": "/ˈkwɛstʃən/",
-          "aprox": "kués-chon",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "questions",
-          "nota_fonetica": "La 'ti' suena como 'ch'.",
-          "ejemplo": "Is it a good question?",
-          "ejemplo_es": "¿Es una buena pregunta?"
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "Are you ready?",
-          "ipa": "/ɑː juː ˈrɛdi?/",
-          "aprox": "ar iu rédi?",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "¿Estás listo?",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Eres tú?",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Estás bien?",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Are you ready?' significa literalmente ¿Estás listo?"
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: '¿Estás cansado?'",
-          "frase_con_hueco": "___ you tired?",
-          "palabra_objetivo": "Are",
-          "solucion": "Are you tired?",
-          "ipa": "/ɑː juː ˈtaɪəd?/",
-          "aprox": "ar iu táierd?",
-          "nota_gramatical": "Usamos 'Are' al principio para preguntar a la segunda persona.",
-          "version_nativa": "Are you tired?"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "Are you happy?",
-          "solucion": "¿Estás feliz?",
-          "soluciones_alternativas": [
-            "¿Estás contento?",
-            "¿Eres feliz?"
-          ],
-          "nota_gramatical": "El verbo 'to be' abarca tanto ser como estar.",
-          "version_nativa": "Are you happy?"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "Are you sure?",
-          "solucion": "Are you sure?",
-          "nota_gramatical": "Practica la entonación ascendente de la pregunta.",
-          "version_nativa": "Are you sure?"
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u8-n2",
-      "titulo": "Preguntas con él y ella",
-      "icono": "🌿",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "answer",
-          "traduccion": "respuesta",
-          "ipa": "/ˈɑːnsə/",
-          "aprox": "án-ser",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "answers",
-          "nota_fonetica": "La w es muda.",
-          "ejemplo": "Is the answer right?",
-          "ejemplo_es": "¿Es correcta la respuesta?"
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "Is he busy?",
-          "ipa": "/ɪz hiː ˈbɪzi?/",
-          "aprox": "is ji bí-si?",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "¿Está él ocupado?",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Es él?",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Está él cansado?",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Busy' significa ocupado."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: '¿Está ella enferma?'",
-          "frase_con_hueco": "___ she sick?",
-          "palabra_objetivo": "Is",
-          "solucion": "Is she sick?",
-          "ipa": "/ɪz ʃiː sɪk?/",
-          "aprox": "is shi sik?",
-          "nota_gramatical": "Usamos 'Is' para la tercera persona singular (he, she, it).",
-          "version_nativa": "Is she sick?"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "Is he sad?",
-          "solucion": "¿Está triste?",
-          "soluciones_alternativas": [
-            "¿Está él triste?"
-          ],
-          "nota_gramatical": "El sujeto 'he' puede omitirse en la traducción si el contexto es claro.",
-          "version_nativa": "Is he sad?"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "Is she ready?",
-          "solucion": "Is she ready?",
-          "nota_gramatical": "Une el sonido de 'Is' con 'she'.",
-          "version_nativa": "Is she ready?"
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u8-n3",
-      "titulo": "Preguntas sobre cosas y estados",
-      "icono": "🌳",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "sure",
-          "traduccion": "seguro",
-          "ipa": "/ʃʊə/",
-          "aprox": "shur",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Empieza con sonido 'sh'.",
-          "ejemplo": "Am I sure?",
-          "ejemplo_es": "¿Estoy seguro?"
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "Is it cold?",
-          "ipa": "/ɪz ɪt kəʊld?/",
-          "aprox": "is it kóuld?",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "¿Hace frío? / ¿Está frío?",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Está caliente?",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "¿Es nuevo?",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Cold' significa frío."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: '¿Está caliente el agua?'",
-          "frase_con_hueco": "Is the water ___?",
-          "palabra_objetivo": "hot",
-          "solucion": "Is the water hot?",
-          "ipa": "/ɪz ðə ˈwɔːtə hɒt?/",
-          "aprox": "is de wó-ter hot?",
-          "nota_gramatical": "El adjetivo va al final de la pregunta con el verbo to be.",
-          "version_nativa": "Is the water hot?"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "Am I late?",
-          "solucion": "¿Llego tarde?",
-          "soluciones_alternativas": [
-            "¿Estoy tarde?",
-            "¿Voy tarde?"
-          ],
-          "nota_gramatical": "Para hablar de uno mismo se usa 'Am I...?'",
-          "version_nativa": "Am I late?"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "Is it hot?",
-          "solucion": "Is it hot?",
-          "nota_gramatical": "Pronuncia clara la 't' final de hot.",
-          "version_nativa": "Is it hot?"
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u8-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u8-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero sobre tu rutina de trabajo y estudio semanal.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona qué días trabajas.",
+            "keywords": [
+              "work",
+              "Monday",
+              "Friday"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que estudias inglés en la universidad.",
+            "keywords": [
+              "study",
+              "English",
+              "university"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hello! Do you work or study today?",
+        "turnos_locales": [
+          "I work in the office on Monday and Tuesday.",
+          "Then I study English at the university on Wednesday.",
+          "Have a great week! Goodbye!"
+        ],
+        "ejemplo_nativo": "Hi! I work in the office from Monday to Friday, and I study English on Saturday."
+      }
     }
   ]
 }

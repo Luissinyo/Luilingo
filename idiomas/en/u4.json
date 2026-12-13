@@ -1,435 +1,657 @@
 {
   "id": "en-u4",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 4: Estados y sensaciones",
-  "descripcion": "Aprende adjetivos básicos para expresar estados físicos y emocionales.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 4: Tener, posesión y cantidad básica",
+  "descripcion": "Aprende a expresar posesión con to have y la existencia con there is y there are.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El verbo to be (am / is / are) significa tanto 'ser' como 'estar' en español. Los adjetivos van después del verbo y no cambian de género ni de número.",
-    "tabla_verbo": {
-      "infinitivo": "to be (ser / estar)",
-      "raiz": "be",
-      "conjugaciones": [
-        {
-          "persona": "I",
-          "terminacion": "am",
-          "ejemplo": "I am fine."
-        },
-        {
-          "persona": "you",
-          "terminacion": "are",
-          "ejemplo": "You are good."
-        },
-        {
-          "persona": "it",
-          "terminacion": "is",
-          "ejemplo": "It is ok."
-        }
-      ]
-    },
+    "regla_clave": "Utiliza 'to have' para indicar lo que posees y 'there is / there are' para señalar lo que hay en un lugar (singular y plural respectivamente). Recuerda que 'to be' significa tanto ser como estar.",
     "conectores": [
       {
-        "palabra": "very",
-        "funcion": "intensifica un adjetivo (muy)",
-        "uso": "I am very fine."
+        "palabra": "there is",
+        "funcion": "indica existencia en singular",
+        "uso": "There is a coffee on the table."
+      },
+      {
+        "palabra": "there are",
+        "funcion": "indica existencia en plural",
+        "uso": "There are three books here."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to have",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "have",
+          "ejemplo": "I have a new car.",
+          "ejemplo_es": "Tengo un coche nuevo."
+        },
+        {
+          "persona": "You (tú / usted)",
+          "forma": "have",
+          "ejemplo": "You have a good friend.",
+          "ejemplo_es": "Tienes un buen amigo."
+        },
+        {
+          "persona": "He / She / It (él / ella / ello)",
+          "forma": "has",
+          "ejemplo": "She has a small house.",
+          "ejemplo_es": "Ella tiene una casa pequeña."
+        },
+        {
+          "persona": "We (nosotros / nosotras)",
+          "forma": "have",
+          "ejemplo": "We have more time today.",
+          "ejemplo_es": "Tenemos más tiempo hoy."
+        },
+        {
+          "persona": "They (ellos / ellas)",
+          "forma": "have",
+          "ejemplo": "They have cold water.",
+          "ejemplo_es": "Ellos tienen agua fría."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to be (there is / there are)",
+      "traduccion": "haber (existencia)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Singular (hay)",
+          "forma": "there is",
+          "ejemplo": "There is hot coffee.",
+          "ejemplo_es": "Hay café caliente."
+        },
+        {
+          "persona": "Plural (hay)",
+          "forma": "there are",
+          "ejemplo": "There are two books.",
+          "ejemplo_es": "Hay dos libros."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "tired",
-      "traduccion": "cansado",
-      "ipa": "/ˈtaɪərd/",
-      "aprox": "tái-erd",
-      "categoria": "Adjetivo",
+      "palabra": "one",
+      "traduccion": "uno",
+      "ipa": "/wʌn/",
+      "aprox": "wán",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "La 'r' final es suave.",
-      "ejemplo": "I am tired.",
-      "ejemplo_es": "Estoy cansado."
+      "ejemplo": "I have one car.",
+      "ejemplo_es": "Tengo un coche."
     },
     {
-      "palabra": "well",
-      "traduccion": "bien",
-      "ipa": "/wel/",
-      "aprox": "uel",
-      "categoria": "Adjetivo",
+      "palabra": "two",
+      "traduccion": "dos",
+      "ipa": "/tuː/",
+      "aprox": "tú",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "Sonido 'w' inicial como en uis",
-      "ejemplo": "You are well.",
-      "ejemplo_es": "Estás bien."
+      "ejemplo": "There are two books.",
+      "ejemplo_es": "Hay dos libros."
     },
     {
-      "palabra": "busy",
-      "traduccion": "ocupado",
-      "ipa": "/ˈbɪzi/",
-      "aprox": "bisi",
-      "categoria": "Adjetivo",
+      "palabra": "three",
+      "traduccion": "tres",
+      "ipa": "/θriː/",
+      "aprox": "zrii",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "La 's' suena como 'z'.",
-      "ejemplo": "I am busy.",
-      "ejemplo_es": "Estoy ocupado."
+      "ejemplo": "We have three friends.",
+      "ejemplo_es": "Tenemos tres amigos."
     },
     {
-      "palabra": "ready",
-      "traduccion": "listo",
-      "ipa": "/ˈredi/",
-      "aprox": "redi",
-      "categoria": "Adjetivo",
+      "palabra": "four",
+      "traduccion": "cuatro",
+      "ipa": "/fɔːr/",
+      "aprox": "foor",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "La 'd' es suave.",
-      "ejemplo": "You are ready.",
-      "ejemplo_es": "Estás listo."
+      "ejemplo": "She has four days.",
+      "ejemplo_es": "Ella tiene cuatro días."
     },
     {
-      "palabra": "happy",
-      "traduccion": "feliz",
-      "ipa": "/ˈhæpi/",
-      "aprox": "hpi",
-      "categoria": "Adjetivo",
+      "palabra": "five",
+      "traduccion": "cinco",
+      "ipa": "/faɪv/",
+      "aprox": "fáiv",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "La 'h' es aspirada.",
-      "ejemplo": "I am happy.",
-      "ejemplo_es": "Estoy feliz."
+      "ejemplo": "There are five phones.",
+      "ejemplo_es": "Hay cinco teléfonos."
     },
     {
-      "palabra": "sick",
-      "traduccion": "enfermo",
-      "ipa": "/sɪk/",
-      "aprox": "sik",
-      "categoria": "Adjetivo",
+      "palabra": "six",
+      "traduccion": "seis",
+      "ipa": "/sɪks/",
+      "aprox": "siks",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 80,
-      "nota_fonetica": "Vocal corta.",
-      "ejemplo": "You are sick.",
-      "ejemplo_es": "Estás enfermo."
+      "ejemplo": "I have six books.",
+      "ejemplo_es": "Tengo seis libros."
     },
     {
-      "palabra": "sad",
-      "traduccion": "triste",
-      "ipa": "/sæd/",
-      "aprox": "sad",
-      "categoria": "Adjetivo",
+      "palabra": "seven",
+      "traduccion": "siete",
+      "ipa": "/ˈsɛvən/",
+      "aprox": "sévən",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 80,
-      "nota_fonetica": "Vocal abierta.",
-      "ejemplo": "I am sad.",
-      "ejemplo_es": "Estoy triste."
+      "ejemplo": "There are seven cars.",
+      "ejemplo_es": "Hay siete coches."
     },
     {
-      "palabra": "cold",
-      "traduccion": "frío",
-      "ipa": "/koʊld/",
-      "aprox": "kóuld",
-      "categoria": "Adjetivo",
+      "palabra": "eight",
+      "traduccion": "ocho",
+      "ipa": "/eɪt/",
+      "aprox": "eit",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "Diptongo en la o.",
-      "ejemplo": "It is cold.",
-      "ejemplo_es": "Hace frío."
+      "ejemplo": "She has eight friends.",
+      "ejemplo_es": "Ella tiene ocho amigos."
     },
     {
-      "palabra": "hot",
-      "traduccion": "caliente",
-      "ipa": "/hɒt/",
-      "aprox": "hot",
-      "categoria": "Adjetivo",
+      "palabra": "nine",
+      "traduccion": "nueve",
+      "ipa": "/naɪn/",
+      "aprox": "náin",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "Sonido entre a y o.",
-      "ejemplo": "It is hot.",
-      "ejemplo_es": "Hace calor."
+      "ejemplo": "We have nine days.",
+      "ejemplo_es": "Tenemos nueve días."
     },
     {
-      "palabra": "hungry",
-      "traduccion": "hambriento",
-      "ipa": "/ˈhʌŋɡri/",
-      "aprox": "hángri",
-      "categoria": "Adjetivo",
+      "palabra": "ten",
+      "traduccion": "diez",
+      "ipa": "/tɛn/",
+      "aprox": "ten",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 80,
-      "nota_fonetica": "Nasal en la penúltima sílaba.",
-      "ejemplo": "I am hungry.",
-      "ejemplo_es": "Tengo hambre."
+      "ejemplo": "There are ten men.",
+      "ejemplo_es": "Hay diez hombres."
     },
     {
-      "palabra": "thirsty",
-      "traduccion": "sediento",
-      "ipa": "/ˈθɜːrsti/",
-      "aprox": "thérsti",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 75,
-      "nota_fonetica": "Sonido 'th' interdental.",
-      "ejemplo": "I am thirsty.",
-      "ejemplo_es": "Tengo sed."
+      "palabra": "apple",
+      "traduccion": "manzana",
+      "ipa": "/ˈæpəl/",
+      "aprox": "ápel",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "apples",
+      "ejemplo": "I have a red apple.",
+      "ejemplo_es": "Tengo una manzana roja."
     },
     {
-      "palabra": "late",
-      "traduccion": "tarde",
-      "ipa": "/leɪt/",
-      "aprox": "léit",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "E final muda.",
-      "ejemplo": "You are late.",
-      "ejemplo_es": "Llegas tarde."
+      "palabra": "dog",
+      "traduccion": "perro",
+      "ipa": "/dɒɡ/",
+      "aprox": "dog",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dogs",
+      "ejemplo": "She has a big dog.",
+      "ejemplo_es": "Ella tiene un perro grande."
+    },
+    {
+      "palabra": "cat",
+      "traduccion": "gato",
+      "ipa": "/kæt/",
+      "aprox": "kát",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cats",
+      "ejemplo": "You have a small cat.",
+      "ejemplo_es": "Tienes un gato pequeño."
+    },
+    {
+      "palabra": "room",
+      "traduccion": "habitación",
+      "ipa": "/ruːm/",
+      "aprox": "rum",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "rooms",
+      "ejemplo": "There is a room here.",
+      "ejemplo_es": "Hay una habitación aquí."
+    },
+    {
+      "palabra": "table",
+      "traduccion": "mesa",
+      "ipa": "/ˈteɪbəl/",
+      "aprox": "téibel",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tables",
+      "ejemplo": "There is bread on the table.",
+      "ejemplo_es": "Hay pan en la mesa."
+    },
+    {
+      "palabra": "pen",
+      "traduccion": "bolígrafo",
+      "ipa": "/pɛn/",
+      "aprox": "pen",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pens",
+      "ejemplo": "I have a new pen.",
+      "ejemplo_es": "Tengo un bolígrafo nuevo."
+    },
+    {
+      "palabra": "bag",
+      "traduccion": "bolso / bolsa",
+      "ipa": "/bæɡ/",
+      "aprox": "bág",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bags",
+      "ejemplo": "She has my bag.",
+      "ejemplo_es": "Ella tiene mi bolso."
+    },
+    {
+      "palabra": "store",
+      "traduccion": "tienda",
+      "ipa": "/stɔːr/",
+      "aprox": "stoor",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "stores",
+      "ejemplo": "There is a big store there.",
+      "ejemplo_es": "Hay una tienda grande allí."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I have a new car.",
+      "es": "Tengo un coche nuevo.",
+      "es_alt": [
+        "Yo tengo un auto nuevo."
+      ],
+      "nota": "Uso básico de 'to have' con sujeto I.",
+      "nativa": "I've got a new car."
+    },
+    {
+      "objetivo": "She has a small dog.",
+      "es": "Ella tiene un perro pequeño.",
+      "es_alt": [
+        "Tiene un perrito."
+      ],
+      "nota": "Tercera persona del singular usa 'has'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "There is a cat in the room.",
+      "es": "Hay un gato en la habitación.",
+      "es_alt": [
+        "Existe un gato en el cuarto."
+      ],
+      "nota": "Uso de 'there is' para singular.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "There are three books on the table.",
+      "es": "Hay tres libros en la mesa.",
+      "es_alt": [
+        "Existen tres libros sobre la mesa."
+      ],
+      "nota": "Uso de 'there are' para plural.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We have more time today.",
+      "es": "Tenemos más tiempo hoy.",
+      "es_alt": [
+        "Hoy tenemos más tiempo."
+      ],
+      "nota": "Combinación con vocabulario previo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "You have a good friend.",
+      "es": "Tienes un buen amigo.",
+      "es_alt": [
+        "Usted tiene un buen amigo."
+      ],
+      "nota": "Posesión dirigida a la segunda persona.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "They have cold water.",
+      "es": "Ellos tienen agua fría.",
+      "es_alt": [
+        "Ellas tienen agua fría."
+      ],
+      "nota": "Plural con 'have'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "There is hot coffee here.",
+      "es": "Hay café caliente aquí.",
+      "es_alt": [
+        "Aquí hay café caliente."
+      ],
+      "nota": "Afirmación de existencia con adjetivo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I have four pens and a book.",
+      "es": "Tengo cuatro bolígrafos y un libro.",
+      "es_alt": [
+        "Tengo cuatro lapiceros y un libro."
+      ],
+      "nota": "Uso de números con objetos.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "He has a big house.",
+      "es": "Él tiene una casa grande.",
+      "es_alt": [
+        "Tiene una gran casa."
+      ],
+      "nota": "Uso de 'has' con él.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "There are five dogs in the street.",
+      "es": "Hay cinco perros en la calle.",
+      "es_alt": [
+        "Existen cinco perros en la calle."
+      ],
+      "nota": "Plural con sustantivos.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "She has my bag.",
+      "es": "Ella tiene mi bolso.",
+      "es_alt": [
+        "Ella tiene mi bolsa."
+      ],
+      "nota": "Combinación de posesivo y verbo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We have ten apples.",
+      "es": "Tenemos diez manzanas.",
+      "es_alt": [
+        "Nosotros tenemos diez manzanas."
+      ],
+      "nota": "Cantidad exacta con 'we'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "There is a new store there.",
+      "es": "Hay una tienda nueva allí.",
+      "es_alt": [
+        "Allí hay una tienda nueva."
+      ],
+      "nota": "Existencia singular con lugar.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "You have six days.",
+      "es": "Tienes seis días.",
+      "es_alt": [
+        "Ustedes tienen seis días."
+      ],
+      "nota": "Tiempo y cantidad.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I have money for food.",
+      "es": "Tengo dinero para comida.",
+      "es_alt": [
+        "Tengo pasta para comer."
+      ],
+      "nota": "Uso con vocabulario de la unidad previa.",
+      "nativa": "I've got money for food."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para I ('yo')",
+      "frase_con_hueco": "I ___ a new car.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "have",
+      "solucion": "I have a new car.",
+      "soluciones_alternativas": [
+        "I've got a new car."
+      ],
+      "nota_gramatical": "El sujeto 'I' utiliza la forma base 'have'."
+    },
+    {
+      "prompt": "Conjuga para she ('ella')",
+      "frase_con_hueco": "She ___ a small dog.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "has",
+      "solucion": "She has a small dog.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La tercera persona del singular (she) cambia 'have' por 'has'."
+    },
+    {
+      "prompt": "Indica existencia en singular ('hay')",
+      "frase_con_hueco": "___ a cat in the room.",
+      "infinitivo": "there be",
+      "palabra_objetivo": "There is",
+      "solucion": "There is a cat in the room.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa 'There is' para sustantivos contables singulares o incontables."
+    },
+    {
+      "prompt": "Indica existencia en plural ('hay')",
+      "frase_con_hueco": "___ three books on the table.",
+      "infinitivo": "there be",
+      "palabra_objetivo": "There are",
+      "solucion": "There are three books on the table.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa 'There are' para sustantivos en plural."
+    },
+    {
+      "prompt": "Conjuga para we ('nosotros')",
+      "frase_con_hueco": "We ___ more time today.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "have",
+      "solucion": "We have more time today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El sujeto plural 'We' utiliza 'have'."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am tired.",
-      "orden": "Cambia el pronombre a you",
-      "etiqueta": "Sustitución de sujeto",
-      "solucion": "You are tired.",
+      "base": "I have a new car.",
+      "orden": "Cambia el sujeto de 'I' a 'She'.",
+      "etiqueta": "I → She",
+      "solucion": "She has a new car.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo to be cambia de am a are con you.",
-      "version_nativa": "You're tired."
+      "nota_gramatical": "El verbo 'have' cambia automáticamente a 'has' con la tercera persona del singular.",
+      "version_nativa": "She's got a new car."
+    },
+    {
+      "base": "There is a cat in the room.",
+      "orden": "Pásalo a plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "There are cats in the room.",
+      "soluciones_alternativas": [
+        "There are some cats in the room."
+      ],
+      "nota_gramatical": "Cambia 'There is' por 'There are' y el sustantivo a su forma plural.",
+      "version_nativa": ""
+    },
+    {
+      "base": "You have a good friend.",
+      "orden": "Conviértelo en negativo usando 'do not'.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "You do not have a good friend.",
+      "soluciones_alternativas": [
+        "You don't have a good friend."
+      ],
+      "nota_gramatical": "Se añade el auxiliar 'do not' (don't) antes del verbo principal.",
+      "version_nativa": "You don't have a good friend."
+    },
+    {
+      "base": "We have more time.",
+      "orden": "Conviértelo en pregunta.",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Do we have more time?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se coloca el auxiliar 'Do' al principio de la oración.",
+      "version_nativa": ""
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Tengo un coche nuevo.",
+          "pista_es": "I...",
+          "solucion": "I have a new car.",
+          "soluciones_alternativas": [],
+          "version_nativa": "I've got a new car."
+        },
+        {
+          "prompt_es": "Ella tiene un coche nuevo.",
+          "pista_es": "She...",
+          "solucion": "She has a new car.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She's got a new car."
+        },
+        {
+          "prompt_es": "Ella no tiene un coche nuevo.",
+          "pista_es": "Negativo con doesn't",
+          "solucion": "She does not have a new car.",
+          "soluciones_alternativas": [
+            "She doesn't have a new car."
+          ],
+          "version_nativa": "She doesn't have a new car."
+        },
+        {
+          "prompt_es": "¿Tiene ella un coche nuevo?",
+          "pista_es": "Pregunta con Does",
+          "solucion": "Does she have a new car?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás organizando tus cosas en una habitación y comentas lo que tienes y lo que hay allí.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que tienes un bolígrafo y un libro.",
+        "keywords": [
+          "have",
+          "book",
+          "pen"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que hay agua fría en la mesa.",
+        "keywords": [
+          "There is",
+          "water",
+          "table"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hello! What do you have in the room?",
+    "turnos_locales": [
+      "I have a book and a pen here.",
+      "Great! And what is on the table?",
+      "There is cold water on the table."
+    ],
+    "ejemplo_nativo": "Hi! I have a book, a pen, and there is cold water on the table."
+  },
   "nodos": [
     {
       "id": "en-u4-n1",
-      "titulo": "Estados básicos",
-      "icono": "🌱",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "tired",
-          "traduccion": "cansado",
-          "ipa": "/ˈtaɪərd/",
-          "aprox": "tái-erd",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "La 'r' final es suave.",
-          "ejemplo": "I am tired.",
-          "ejemplo_es": "Estoy cansado."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am tired.",
-          "ipa": "/aɪ æm ˈtaɪərd/",
-          "aprox": "ái am tái-erd",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Estoy cansado.",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estoy bien.",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estoy ocupado.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Tired significa cansado."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Estoy cansado.'",
-          "frase_con_hueco": "I am ___",
-          "palabra_objetivo": "tired",
-          "solucion": "I am tired.",
-          "ipa": "/aɪ æm ˈtaɪərd/",
-          "aprox": "ái am tái-erd",
-          "nota_gramatical": "Usa el adjetivo después del verbo am.",
-          "version_nativa": "I'm tired."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "I am tired.",
-          "solucion": "Estoy cansado.",
-          "soluciones_alternativas": [
-            "Me siento cansado."
-          ],
-          "nota_gramatical": "I am expresa estados físicos.",
-          "version_nativa": "I'm tired."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am tired.",
-          "solucion": "I am tired.",
-          "nota_gramatical": "Pronuncia cada palabra con claridad.",
-          "version_nativa": "I'm tired."
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u4-n2",
-      "titulo": "Bien y ocupado",
+      "titulo": "Gimnasio de Verbos",
       "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "well",
-          "traduccion": "bien",
-          "ipa": "/wel/",
-          "aprox": "uel",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Sonido 'w' inicial.",
-          "ejemplo": "You are well.",
-          "ejemplo_es": "Estás bien."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "You are well.",
-          "ipa": "/juː ɑːr wel/",
-          "aprox": "iú ar uel",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Estás bien.",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estás triste.",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estás cansado.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Well significa bien."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Estás bien.'",
-          "frase_con_hueco": "You are ___",
-          "palabra_objetivo": "well",
-          "solucion": "You are well.",
-          "ipa": "/juː ɑːr wel/",
-          "aprox": "iú ar uel",
-          "nota_gramatical": "Usa well para indicar un estado de salud o ánimo positivo.",
-          "version_nativa": "You're well."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are well.",
-          "solucion": "Estás bien.",
-          "soluciones_alternativas": [
-            "Te encuentras bien."
-          ],
-          "nota_gramatical": "You are se usa para la segunda persona.",
-          "version_nativa": "You're well."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "You are well.",
-          "solucion": "You are well.",
-          "nota_gramatical": "Mantén la vocal corta en well.",
-          "version_nativa": "You're well."
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u4-n3",
-      "titulo": "Listo y feliz",
-      "icono": "🎯",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "happy",
-          "traduccion": "feliz",
-          "ipa": "/ˈhæpi/",
-          "aprox": "hpi",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "La 'h' es aspirada.",
-          "ejemplo": "I am happy.",
-          "ejemplo_es": "Estoy feliz."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am happy.",
-          "ipa": "/aɪ æm ˈhæpi/",
-          "aprox": "ái am hpi",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Estoy feliz.",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estoy enfermo.",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Estoy listo.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Happy significa feliz."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Estoy feliz.'",
-          "frase_con_hueco": "I am ___",
-          "palabra_objetivo": "happy",
-          "solucion": "I am happy.",
-          "ipa": "/aɪ æm ˈhæpi/",
-          "aprox": "ái am hpi",
-          "nota_gramatical": "Combina el pronombre I con am y el adjetivo.",
-          "version_nativa": "I'm happy."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "I am happy.",
-          "solucion": "Estoy feliz.",
-          "soluciones_alternativas": [
-            "Me siento feliz."
-          ],
-          "nota_gramatical": "Expresión básica de estado emocional.",
-          "version_nativa": "I'm happy."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am happy.",
-          "solucion": "I am happy.",
-          "nota_gramatical": "Aspira suavemente la h en happy.",
-          "version_nativa": "I'm happy."
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u4-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u4-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás organizando tus cosas en una habitación y comentas lo que tienes y lo que hay allí.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que tienes un bolígrafo y un libro.",
+            "keywords": [
+              "have",
+              "book",
+              "pen"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que hay agua fría en la mesa.",
+            "keywords": [
+              "There is",
+              "water",
+              "table"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hello! What do you have in the room?",
+        "turnos_locales": [
+          "I have a book and a pen here.",
+          "Great! And what is on the table?",
+          "There is cold water on the table."
+        ],
+        "ejemplo_nativo": "Hi! I have a book, a pen, and there is cold water on the table."
+      }
     }
   ]
 }

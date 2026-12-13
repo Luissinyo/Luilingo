@@ -3,13 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
   <title>LinguaCore</title>
   <meta name="theme-color" content="#0b0f19" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
 <body>
   <header class="topbar">
@@ -31,7 +28,7 @@
   </nav>
 
   <main class="container">
-    <!-- PESTAÑA 1: RUTA INFINITA CONTINUA -->
+    <!-- PESTAÑA 1: RUTA CONTINUA -->
     <section id="path-view" class="tab-content active">
       <div id="roadmap-container"></div>
     </section>
@@ -46,12 +43,14 @@
         <span id="lesson-step-label" class="step-label">1/10</span>
       </div>
 
-      <!-- ESTADO DE CARGA -->
+      <!-- CARGA -->
       <div id="lesson-loading" class="intro-card hidden">
         <div style="font-size:2rem; margin-bottom:0.5rem;">✨</div>
-        <p id="lesson-loading-text" style="font-weight:600;">Generando siguiente unidad...</p>
-        <p class="modal-desc" style="margin-top:0.35rem; margin-bottom:0;">Adaptando vocabulario, verbos, transformaciones y charla a tu progreso.</p>
+        <p id="lesson-loading-text" style="font-weight:600;">Cargando lección...</p>
       </div>
+
+      <!-- BRIEFING RÁPIDO DE NUEVAS PALABRAS / VERBOS (NO CONSUME PASOS) -->
+      <div id="phase-briefing" class="briefing-card hidden"></div>
 
       <!-- FASE: EJERCICIOS -->
       <div id="phase-exercise" class="lesson-stage hidden">
@@ -66,13 +65,16 @@
 
         <p id="exercise-prompt" class="prompt-text"></p>
 
-        <!-- TARJETA DE ANCLAJE SENSORIAL -->
+        <!-- TARJETA LEGACY INTRO -->
         <div id="intro-card-area" class="intro-card hidden"></div>
+
+        <!-- TABLERO DE EMPAREJAR (TEXTO O AUDIO) -->
+        <div id="match-box" class="match-board hidden"></div>
 
         <!-- DISCRIMINACIÓN AUDITIVA -->
         <div id="audio-choice-area" class="choice-grid hidden"></div>
 
-        <!-- HUECO ACTIVO (CLOZE) -->
+        <!-- HUECO ACTIVO / CONJUGACIÓN VERBAL -->
         <div id="cloze-box" class="cloze-box hidden">
           <div id="cloze-sentence" class="cloze-sentence"></div>
           <div class="cloze-hint-row">
@@ -87,7 +89,7 @@
           <div id="transform-base" class="transform-base"></div>
         </div>
 
-        <!-- RÁFAGA DE RECOMBINACIÓN -->
+        <!-- RÁFAGA DE RECOMBINACIÓN / VERBOS -->
         <div id="rafaga-box" class="rafaga-box hidden">
           <div class="rafaga-header">
             <span id="rafaga-step-label" class="rafaga-step-label">Paso 1 de 3</span>
@@ -100,7 +102,7 @@
         <!-- FRASE INTERACTIVA (GLOSARIO TÁCTIL) -->
         <div id="target-sentence-box" class="target-sentence-box hidden"></div>
 
-        <!-- CONTROLES DE AUDIO COMPACTOS -->
+        <!-- CONTROLES DE AUDIO -->
         <div id="audio-controls" class="audio-bar hidden">
           <button id="btn-play-normal" class="pill-btn">🔊 Escuchar</button>
           <button id="btn-play-slow" class="pill-btn">🐢 Lento</button>
@@ -144,7 +146,7 @@
         </div>
       </div>
 
-      <!-- FASE: RESULTADO DE PRUEBA DE SALTO -->
+      <!-- FASE: RESUMEN -->
       <div id="phase-summary" class="intro-card hidden"></div>
 
       <!-- FASE: CONVERSACIÓN POR MISIONES -->
@@ -162,11 +164,11 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 2: CUADERNO VIVO MINIMALISTA -->
+    <!-- PESTAÑA 2: CUADERNO VIVO -->
     <section id="notebook-view" class="tab-content">
       <div class="nb-subtabs">
         <button class="nb-tab-btn active" data-nbtab="vocab">Vocabulario</button>
-        <button class="nb-tab-btn" data-nbtab="grammar">Gramática</button>
+        <button class="nb-tab-btn" data-nbtab="grammar">Verbos y Reglas</button>
         <button class="nb-tab-btn" data-nbtab="connectors">Conectores</button>
       </div>
 
@@ -181,16 +183,15 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 3: ENTRENADOR SRS -->
+    <!-- PESTAÑA 3: REPASO SRS -->
     <section id="review-view" class="tab-content">
       <div id="review-session-area"></div>
     </section>
   </main>
 
-  <!-- TOOLTIP FLOTANTE PALABRA POR PALABRA -->
   <div id="word-tooltip" class="word-tooltip hidden" role="tooltip"></div>
 
-  <!-- MODAL DE GUÍA DE UNIDAD -->
+  <!-- MODAL DE GUÍA -->
   <div id="guide-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
@@ -201,7 +202,7 @@
     </div>
   </div>
 
-  <!-- MODAL DE AJUSTES (VOZ TTS + TUTOR IA) -->
+  <!-- MODAL DE AJUSTES -->
   <div id="ai-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
@@ -215,9 +216,9 @@
         <button id="btn-test-voice" class="pill-btn" title="Probar voz">🔊</button>
       </div>
 
-      <label class="modal-label">🤖 Tutor IA (Google AI Studio)</label>
+      <label class="modal-label">🤖 Tutor IA (Opcional · Google AI Studio)</label>
       <p class="modal-desc">
-        Genera nuevas unidades infinitas en tu Ruta adaptadas a tu Cuaderno, evalúa frases libres y sostiene charlas abiertas. Se guarda solo en este dispositivo.
+        Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.
       </p>
       <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.65rem;" />
       <select id="ai-model-select" style="width:100%; margin-bottom:0.75rem;">
@@ -233,6 +234,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=15s"></script>
+  <script src="app.js?v=16"></script>
 </body>
 </html>

@@ -1,637 +1,683 @@
 {
   "id": "en-u7",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 7: Negar con ser/estar",
-  "descripcion": "Aprende a decir 'no soy', 'no estás' y 'no es' añadiendo 'not' al verbo ser o estar.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 7: Ir, venir y moverse",
+  "descripcion": "Domina los verbos ir y venir, muévete por la ciudad y usa preposiciones clave.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para negar con el verbo ser o estar, simplemente coloca 'not' justo después de 'am', 'is' o 'are'. Recuerda que el verbo to be significa tanto ser como estar.",
-    "tabla_verbo": {
-      "infinitivo": "to be (ser / estar) - Negativo",
-      "raiz": "am / is / are + not",
-      "conjugaciones": [
-        {
-          "persona": "Yo",
-          "terminacion": "am not",
-          "ejemplo": "I am not tired."
-        },
-        {
-          "persona": "Tú / Usted",
-          "terminacion": "are not",
-          "ejemplo": "You are not busy."
-        },
-        {
-          "persona": "Él / Ella / Ello",
-          "terminacion": "is not",
-          "ejemplo": "It is not cold."
-        }
-      ]
-    },
+    "regla_clave": "Usa 'to' para indicar movimiento hacia un lugar (go to the store). Usa 'at' para ubicarte en un punto y 'in' para espacios cerrados.",
     "conectores": [
       {
-        "palabra": "not",
-        "funcion": "niega la cualidad del verbo ser o estar",
-        "uso": "I am not late."
+        "palabra": "to",
+        "funcion": "hacia / a",
+        "uso": "I go to work every day."
+      },
+      {
+        "palabra": "from",
+        "funcion": "desde / de",
+        "uso": "She comes from the city."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to go",
+      "traduccion": "ir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "go",
+          "ejemplo": "I go to the store.",
+          "ejemplo_es": "Voy a la tienda."
+        },
+        {
+          "persona": "You (tú / usted)",
+          "forma": "go",
+          "ejemplo": "You go to work.",
+          "ejemplo_es": "Vas a trabajar."
+        },
+        {
+          "persona": "He / She / It (él / ella / ello)",
+          "forma": "goes",
+          "ejemplo": "He goes to the university.",
+          "ejemplo_es": "Él va a la universidad."
+        },
+        {
+          "persona": "We (nosotros)",
+          "forma": "go",
+          "ejemplo": "We go home.",
+          "ejemplo_es": "Nosotros vamos a casa."
+        },
+        {
+          "persona": "They (ellos)",
+          "forma": "go",
+          "ejemplo": "They go there.",
+          "ejemplo_es": "Ellos van allí."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to come",
+      "traduccion": "venir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "come",
+          "ejemplo": "I come here now.",
+          "ejemplo_es": "Vengo aquí ahora."
+        },
+        {
+          "persona": "You (tú / usted)",
+          "forma": "come",
+          "ejemplo": "You come with me.",
+          "ejemplo_es": "Vienes conmigo."
+        },
+        {
+          "persona": "He / She / It (él / ella / ello)",
+          "forma": "comes",
+          "ejemplo": "She comes from the store.",
+          "ejemplo_es": "Ella viene de la tienda."
+        },
+        {
+          "persona": "We (nosotros)",
+          "forma": "come",
+          "ejemplo": "We come home.",
+          "ejemplo_es": "Venimos a casa."
+        },
+        {
+          "persona": "They (ellos)",
+          "forma": "come",
+          "ejemplo": "They come back.",
+          "ejemplo_es": "Ellos vuelven."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "not",
-      "traduccion": "no",
-      "ipa": "/nɒt/",
-      "aprox": "not",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 120,
-      "nota_fonetica": "vocal corta y abierta, terminando en t limpia.",
-      "ejemplo": "I am not tired.",
-      "ejemplo_es": "No estoy cansado."
-    },
-    {
-      "palabra": "student",
-      "traduccion": "estudiante",
-      "ipa": "/ˈstjuːdnt/",
-      "aprox": "stiudent",
+      "palabra": "home",
+      "traduccion": "casa / hogar",
+      "ipa": "/həʊm/",
+      "aprox": "jóum",
       "categoria": "Sustantivo",
-      "genero": "m./f.",
-      "plural": "students",
-      "frecuencia": 110,
-      "nota_fonetica": "la s inicial va pegada a la t sin vocal antes.",
-      "ejemplo": "You are a student.",
-      "ejemplo_es": "Tú eres estudiante."
+      "genero": "",
+      "plural": "homes",
+      "ejemplo": "I go home now.",
+      "ejemplo_es": "Voy a casa ahora."
     },
     {
-      "palabra": "teacher",
-      "traduccion": "profesor",
-      "ipa": "/ˈtiːtʃə(r)/",
-      "aprox": "tíicha",
+      "palabra": "university",
+      "traduccion": "universidad",
+      "ipa": "/ˌjuːnɪˈvɜːsəti/",
+      "aprox": "iunivérsati",
       "categoria": "Sustantivo",
-      "genero": "m./f.",
-      "plural": "teachers",
-      "frecuencia": 108,
-      "nota_fonetica": "ch suave como en chocolate.",
-      "ejemplo": "I am not a teacher.",
-      "ejemplo_es": "No soy profesor."
+      "genero": "",
+      "plural": "universities",
+      "ejemplo": "She goes to the university.",
+      "ejemplo_es": "Ella va a la universidad."
     },
     {
-      "palabra": "person",
-      "traduccion": "persona",
-      "ipa": "/ˈpɜːsn/",
-      "aprox": "pérsn",
+      "palabra": "station",
+      "traduccion": "estación",
+      "ipa": "/ˈsteɪʃn/",
+      "aprox": "stéishon",
       "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "people",
-      "frecuencia": 105,
-      "nota_fonetica": "la er suena alargada y gutural.",
-      "ejemplo": "This is a good person.",
-      "ejemplo_es": "Esta es una buena persona."
+      "genero": "",
+      "plural": "stations",
+      "ejemplo": "The big station is there.",
+      "ejemplo_es": "La estación grande está allí."
     },
     {
-      "palabra": "tall",
-      "traduccion": "alto",
-      "ipa": "/tɔːl/",
-      "aprox": "tol",
+      "palabra": "street",
+      "traduccion": "calle",
+      "ipa": "/striːt/",
+      "aprox": "stríit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "streets",
+      "ejemplo": "This street is old.",
+      "ejemplo_es": "Esta calle es vieja."
+    },
+    {
+      "palabra": "park",
+      "traduccion": "parque",
+      "ipa": "/pɑːk/",
+      "aprox": "paark",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "parks",
+      "ejemplo": "We go to the park.",
+      "ejemplo_es": "Vamos al parque."
+    },
+    {
+      "palabra": "office",
+      "traduccion": "oficina",
+      "ipa": "/ˈɒfɪs/",
+      "aprox": "ófis",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "offices",
+      "ejemplo": "My office is big.",
+      "ejemplo_es": "Mi oficina es grande."
+    },
+    {
+      "palabra": "door",
+      "traduccion": "puerta",
+      "ipa": "/dɔː/",
+      "aprox": "dor",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "doors",
+      "ejemplo": "Open that door, please.",
+      "ejemplo_es": "Abre esa puerta, por favor."
+    },
+    {
+      "palabra": "window",
+      "traduccion": "ventana",
+      "ipa": "/ˈwɪndəʊ/",
+      "aprox": "wíndou",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "windows",
+      "ejemplo": "The window is cold.",
+      "ejemplo_es": "La ventana está fría."
+    },
+    {
+      "palabra": "bed",
+      "traduccion": "cama",
+      "ipa": "/bed/",
+      "aprox": "bed",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "beds",
+      "ejemplo": "I am tired, I need a bed.",
+      "ejemplo_es": "Estoy cansado, necesito una cama."
+    },
+    {
+      "palabra": "table",
+      "traduccion": "mesa",
+      "ipa": "/ˈteɪbl/",
+      "aprox": "téibl",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "tables",
+      "ejemplo": "The food is on the table.",
+      "ejemplo_es": "La comida está en la mesa."
+    },
+    {
+      "palabra": "from",
+      "traduccion": "desde / de",
+      "ipa": "/frɒm/",
+      "aprox": "from",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I come from the city.",
+      "ejemplo_es": "Vengo de la ciudad."
+    },
+    {
+      "palabra": "at",
+      "traduccion": "en / a",
+      "ipa": "/æt/",
+      "aprox": "at",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She is at work.",
+      "ejemplo_es": "Ella está en el trabajo."
+    },
+    {
+      "palabra": "in",
+      "traduccion": "en / dentro de",
+      "ipa": "/ɪn/",
+      "aprox": "in",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The water is in the car.",
+      "ejemplo_es": "El agua está en el coche."
+    },
+    {
+      "palabra": "on",
+      "traduccion": "sobre / en",
+      "ipa": "/ɒn/",
+      "aprox": "on",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The book is on the table.",
+      "ejemplo_es": "El libro está sobre la mesa."
+    },
+    {
+      "palabra": "with",
+      "traduccion": "con",
+      "ipa": "/wɪð/",
+      "aprox": "wiz",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I go with my friend.",
+      "ejemplo_es": "Voy con mi amigo."
+    },
+    {
+      "palabra": "without",
+      "traduccion": "sin",
+      "ipa": "/wɪðˈaʊt/",
+      "aprox": "wizáut",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Coffee without milk, please.",
+      "ejemplo_es": "Café sin leche, por favor."
+    },
+    {
+      "palabra": "fast",
+      "traduccion": "rápido",
+      "ipa": "/fɑːst/",
+      "aprox": "faast",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 102,
-      "nota_fonetica": "la a suena abierta hacia la o.",
-      "ejemplo": "He is tall.",
-      "ejemplo_es": "Él es alto."
+      "ejemplo": "That car is fast.",
+      "ejemplo_es": "Ese coche es rápido."
     },
     {
-      "palabra": "short",
-      "traduccion": "bajo",
-      "ipa": "/ʃɔːt/",
-      "aprox": "ʃort",
+      "palabra": "slow",
+      "traduccion": "lento",
+      "ipa": "/sləʊ/",
+      "aprox": "slóu",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 100,
-      "nota_fonetica": "sh inicial como en shampoo.",
-      "ejemplo": "It is not short.",
-      "ejemplo_es": "No es bajo."
+      "ejemplo": "The man is slow.",
+      "ejemplo_es": "El hombre es lento."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I go to the store with my friend.",
+      "es": "Voy a la tienda con mi amigo.",
+      "es_alt": [
+        "Voy al supermercado con mi amigo."
+      ],
+      "nota": "Uso de 'go to' para indicar destino.",
+      "nativa": ""
     },
     {
-      "palabra": "young",
-      "traduccion": "joven",
-      "ipa": "/jʌŋ/",
-      "aprox": "iang",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 98,
-      "nota_fonetica": "la u suena como una a corta y la ng es nasal.",
-      "ejemplo": "You are young.",
-      "ejemplo_es": "Tú eres joven."
+      "objetivo": "She comes from the university now.",
+      "es": "Ella viene de la universidad ahora.",
+      "es_alt": [
+        "Ella ya viene de la universidad."
+      ],
+      "nota": "Uso de 'come from' para procedencia.",
+      "nativa": ""
     },
     {
-      "palabra": "strong",
-      "traduccion": "fuerte",
-      "ipa": "/strɒŋ/",
-      "aprox": "strong",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "grupo consonántico str firme al inicio.",
-      "ejemplo": "He is strong.",
-      "ejemplo_es": "Él es fuerte."
+      "objetivo": "We go to work in that big car.",
+      "es": "Vamos a trabajar en ese coche grande.",
+      "es_alt": [
+        "Nosotros vamos al trabajo en ese auto grande."
+      ],
+      "nota": "Preposición 'in' para vehículos cerrados.",
+      "nativa": ""
     },
     {
-      "palabra": "weak",
-      "traduccion": "débil",
-      "ipa": "/wiːk/",
-      "aprox": "wiik",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "i larga y estirada.",
-      "ejemplo": "I am not weak.",
-      "ejemplo_es": "No soy débil."
+      "objetivo": "Do you want to go to the station?",
+      "es": "¿Quieres ir a la estación?",
+      "es_alt": [
+        "¿Deseas ir a la estación?"
+      ],
+      "nota": "Pregunta con auxiliar 'do' y verbo seguido de infinitivo.",
+      "nativa": "Wanna go to the station?"
     },
     {
-      "palabra": "right",
-      "traduccion": "correcto",
-      "ipa": "/raɪt/",
-      "aprox": "rait",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 115,
-      "nota_fonetica": "diptongo ai muy claro.",
-      "ejemplo": "You are right.",
-      "ejemplo_es": "Tienes razón."
+      "objetivo": "He does not come to the office today.",
+      "es": "Él no viene a la oficina hoy.",
+      "es_alt": [
+        "Él no va a la oficina hoy."
+      ],
+      "nota": "Negación en tercera persona con 'does not'.",
+      "nativa": "He doesn't come to the office today."
     },
     {
-      "palabra": "wrong",
-      "traduccion": "incorrecto",
-      "ipa": "/rɒŋ/",
-      "aprox": "rong",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 110,
-      "nota_fonetica": "w muda inicial antes de r, r suave.",
-      "ejemplo": "It is not wrong.",
-      "ejemplo_es": "No es incorrecto."
+      "objetivo": "The book is on the table in my room.",
+      "es": "El libro está sobre la mesa en mi habitación.",
+      "es_alt": [
+        "El libro está en la mesa de mi cuarto."
+      ],
+      "nota": "Combinación de 'on' y 'in'.",
+      "nativa": ""
     },
     {
-      "palabra": "sure",
-      "traduccion": "seguro",
-      "ipa": "/ʃʊə(r)/",
-      "aprox": "ʃur",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 108,
-      "nota_fonetica": "sh inicial con vocal breve hacia u.",
-      "ejemplo": "I am not sure.",
-      "ejemplo_es": "No estoy seguro."
+      "objetivo": "I live in a big city with my family.",
+      "es": "Vivo en una ciudad grande con mi familia.",
+      "es_alt": [
+        "Resido en una gran ciudad con mi familia."
+      ],
+      "nota": "Repaso del verbo 'live' y conectores.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "They go to the park because it is hot.",
+      "es": "Ellos van al parque porque hace calor.",
+      "es_alt": [
+        "Ellos van al parque porque el clima está caluroso."
+      ],
+      "nota": "Uso del conector 'because' y adjetivo 'hot'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Can you speak slowly, please?",
+      "es": "¿Puedes hablar despacio, por favor?",
+      "es_alt": [
+        "¿Podrías hablar más lento, por favor?"
+      ],
+      "nota": "Petición educada con 'can'.",
+      "nativa": "Could you speak slower, please?"
+    },
+    {
+      "objetivo": "I drink water without ice today.",
+      "es": "Bebo agua sin hielo hoy.",
+      "es_alt": [
+        "Hoy tomo agua sin hielo."
+      ],
+      "nota": "Uso de 'without' y 'today'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "My old friend comes to my house.",
+      "es": "Mi viejo amigo viene a mi casa.",
+      "es_alt": [
+        "Un viejo amigo mío viene a mi casa."
+      ],
+      "nota": "Estructura directa sujeto-verbo.",
+      "nativa": "An old friend of mine is coming over."
+    },
+    {
+      "objetivo": "Where do you go now?",
+      "es": "¿A dónde vas ahora?",
+      "es_alt": [
+        "¿Hacia dónde te diriges ahora?"
+      ],
+      "nota": "Pregunta con partícula interrogativa 'Where'.",
+      "nativa": "Where are you headed?"
+    },
+    {
+      "objetivo": "She works at the store in the city.",
+      "es": "Ella trabaja en la tienda de la ciudad.",
+      "es_alt": [
+        "Ella labora en el establecimiento de la ciudad."
+      ],
+      "nota": "Preposición 'at' para lugares de trabajo específicos.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We need more time and more money.",
+      "es": "Necesitamos más tiempo y más dinero.",
+      "es_alt": [
+        "Nos hace falta más tiempo y dinero."
+      ],
+      "nota": "Uso repetido del adverbio 'more'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "That small dog runs fast in the street.",
+      "es": "Ese perro pequeño corre rápido en la calle.",
+      "es_alt": [
+        "Aquel perrito corre veloz por la calle."
+      ],
+      "nota": "Adjetivos y adverbios de velocidad.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Good night, see you tomorrow at the station.",
+      "es": "Buenas noches, nos vemos mañana en la estación.",
+      "es_alt": [
+        "Hasta mañana, nos vemos en la estación."
+      ],
+      "nota": "Despedida natural combinando vocabulario previo.",
+      "nativa": "Night, catch you tomorrow at the station."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' ('yo')",
+      "frase_con_hueco": "I ___ to the store.",
+      "infinitivo": "to go",
+      "palabra_objetivo": "go",
+      "solucion": "I go to the store.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con la primera persona del singular se usa la forma base 'go'."
+    },
+    {
+      "prompt": "Conjuga para 'She' ('ella')",
+      "frase_con_hueco": "She ___ to the university.",
+      "infinitivo": "to go",
+      "palabra_objetivo": "goes",
+      "solucion": "She goes to the university.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En la tercera persona del singular (he/she/it), el verbo 'go' añade '-es'."
+    },
+    {
+      "prompt": "Conjuga para 'They' ('ellos')",
+      "frase_con_hueco": "They ___ from the city.",
+      "infinitivo": "to come",
+      "palabra_objetivo": "come",
+      "solucion": "They come from the city.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con el plural 'they', se mantiene la forma base 'come'."
+    },
+    {
+      "prompt": "Conjuga en negativo para 'He' ('él')",
+      "frase_con_hueco": "He ___ not come to work.",
+      "infinitivo": "to come",
+      "palabra_objetivo": "does",
+      "solucion": "He does not come to work.",
+      "soluciones_alternativas": [
+        "He doesn't come to work."
+      ],
+      "nota_gramatical": "Para negar en tercera persona singular se utiliza 'does not'."
+    },
+    {
+      "prompt": "Conjuga en pregunta para 'You' ('tú')",
+      "frase_con_hueco": "___ you go home now?",
+      "infinitivo": "to go",
+      "palabra_objetivo": "Do",
+      "solucion": "Do you go home now?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Las preguntas en presente con pronombres personales usan el auxiliar 'Do'."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am tired.",
-      "orden": "Pasa la frase a negativa.",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "I am not tired.",
-      "soluciones_alternativas": [
-        "I'm not tired."
-      ],
-      "nota_gramatical": "Añade 'not' después del verbo am.",
-      "version_nativa": "I am not tired."
+      "base": "I go to work every day.",
+      "orden": "Cambia 'I' por 'She'",
+      "etiqueta": "I → She",
+      "solucion": "She goes to work every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Recuerda cambiar 'go' por 'goes' con la tercera persona singular.",
+      "version_nativa": ""
     },
     {
-      "base": "You are busy.",
-      "orden": "Pasa la frase a negativa.",
+      "base": "She comes from the store.",
+      "orden": "Conviértelo en negativo",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "You are not busy.",
+      "solucion": "She does not come from the store.",
       "soluciones_alternativas": [
-        "You aren't busy."
+        "She doesn't come from the store."
       ],
-      "nota_gramatical": "Añade 'not' después del verbo are.",
-      "version_nativa": "You are not busy."
+      "nota_gramatical": "Se añade 'does not' y el verbo principal vuelve a su forma base ('come').",
+      "version_nativa": "She doesn't come from the store."
+    },
+    {
+      "base": "You go to the park.",
+      "orden": "Conviértelo en pregunta",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Do you go to the park?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se coloca el auxiliar 'Do' al principio de la oración.",
+      "version_nativa": ""
+    },
+    {
+      "base": "He goes to the station.",
+      "orden": "Cambia 'He' por 'We'",
+      "etiqueta": "He → We",
+      "solucion": "We go to the station.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con 'we' el verbo recupera su forma base 'go' sin '-es'.",
+      "version_nativa": ""
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo voy a la tienda.",
+          "pista_es": "I...",
+          "solucion": "I go to the store.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "Ella va a la tienda.",
+          "pista_es": "She...",
+          "solucion": "She goes to the store.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "¿Ella va a la tienda?",
+          "pista_es": "Does...",
+          "solucion": "Does she go to the store?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "Ella no va a la tienda.",
+          "pista_es": "She doesn't...",
+          "solucion": "She does not go to the store.",
+          "soluciones_alternativas": [
+            "She doesn't go to the store."
+          ],
+          "version_nativa": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un amigo sobre a dónde vais hoy en la ciudad.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica a dónde vas hoy.",
+        "keywords": [
+          "go",
+          "to"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona de dónde vienes.",
+        "keywords": [
+          "come",
+          "from"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Desídete y di que vas a casa.",
+        "keywords": [
+          "home"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hi! Where do you go today?",
+    "turnos_locales": [
+      "I go to the university.",
+      "Ah, and do you come from the station?",
+      "Okay, goodbye and see you!"
+    ],
+    "ejemplo_nativo": "Hi! I go to the store and then I go home."
+  },
   "nodos": [
     {
       "id": "en-u7-n1",
-      "titulo": "Negar cualidades básicas",
-      "icono": "🌱",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "not",
-          "traduccion": "no",
-          "ipa": "/nɒt/",
-          "aprox": "not",
-          "categoria": "Conector",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "vocal corta y abierta.",
-          "ejemplo": "I am not tired.",
-          "ejemplo_es": "No estoy cansado."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am not tired.",
-          "ipa": "/aɪ æm nɒt ˈtaɪəd/",
-          "aprox": "ai am not taiad",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "No estoy cansado.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Estoy muy cansado.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "No soy cansado.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "I am not significa no soy o no estoy."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'No estoy ocupado.'",
-          "frase_con_hueco": "I am ___ busy.",
-          "palabra_objetivo": "not",
-          "solucion": "I am not busy.",
-          "ipa": "/nɒt/",
-          "aprox": "not",
-          "nota_gramatical": "Coloca 'not' tras am para negar.",
-          "version_nativa": "I am not busy."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are not late.",
-          "solucion": "No llegas tarde.",
-          "soluciones_alternativas": [
-            "No estás tarde.",
-            "No vas tarde."
-          ],
-          "nota_gramatical": "El verbo are combinado con not niega la condición.",
-          "version_nativa": "You are not late."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "It is not cold.",
-          "solucion": "It is not cold.",
-          "nota_gramatical": "Prueba tu pronunciación con la negación simple.",
-          "version_nativa": "It is not cold."
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u7-n2",
-      "titulo": "Profesiones y personas",
-      "icono": "👤",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "student",
-          "traduccion": "estudiante",
-          "ipa": "/ˈstjuːdnt/",
-          "aprox": "stiudent",
-          "categoria": "Sustantivo",
-          "genero": "m./f.",
-          "plural": "students",
-          "nota_fonetica": "s inicial unida a la t.",
-          "ejemplo": "You are a student.",
-          "ejemplo_es": "Tú eres estudiante."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "teacher",
-          "traduccion": "profesor",
-          "ipa": "/ˈtiːtʃə(r)/",
-          "aprox": "tíicha",
-          "categoria": "Sustantivo",
-          "genero": "m./f.",
-          "plural": "teachers",
-          "nota_fonetica": "ch suave.",
-          "ejemplo": "I am not a teacher.",
-          "ejemplo_es": "No soy profesor."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "person",
-          "traduccion": "persona",
-          "ipa": "/ˈpɜːsn/",
-          "aprox": "pérsn",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "people",
-          "nota_fonetica": "er alargada.",
-          "ejemplo": "This is a good person.",
-          "ejemplo_es": "Esta es una buena persona."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "tall",
-          "traduccion": "alto",
-          "ipa": "/tɔːl/",
-          "aprox": "tol",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "a abierta hacia o.",
-          "ejemplo": "He is tall.",
-          "ejemplo_es": "Él es alto."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am not a teacher.",
-          "ipa": "/aɪ æm nɒt ə ˈtiːtʃə(r)/",
-          "aprox": "ai am not a tíicha",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "No soy profesor.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "No soy estudiante.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Soy un profesor.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Teacher significa profesor y am not niega el verbo ser."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'No soy estudiante.'",
-          "frase_con_hueco": "I am not a ___.",
-          "palabra_objetivo": "student",
-          "solucion": "I am not a student.",
-          "ipa": "/ˈstjuːdnt/",
-          "aprox": "stiudent",
-          "nota_gramatical": "Usa 'a' antes de sustantivos singulares.",
-          "version_nativa": "I am not a student."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "He is not tall.",
-          "solucion": "Él no es alto.",
-          "soluciones_alternativas": [
-            "No es alto."
-          ],
-          "nota_gramatical": "Is not niega la cualidad de altura.",
-          "version_nativa": "He is not tall."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "This is a good person.",
-          "solucion": "This is a good person.",
-          "nota_gramatical": "Practica la fluidez con esta frase.",
-          "version_nativa": "This is a good person."
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u7-n3",
-      "titulo": "Adjetivos físicos y estados",
-      "icono": "⚡",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "short",
-          "traduccion": "bajo",
-          "ipa": "/ʃɔːt/",
-          "aprox": "ʃort",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "sh inicial.",
-          "ejemplo": "It is not short.",
-          "ejemplo_es": "No es bajo."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "young",
-          "traduccion": "joven",
-          "ipa": "/jʌŋ/",
-          "aprox": "iang",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "u como a corta.",
-          "ejemplo": "You are young.",
-          "ejemplo_es": "Tú eres joven."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "strong",
-          "traduccion": "fuerte",
-          "ipa": "/strɒŋ/",
-          "aprox": "strong",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "str firme.",
-          "ejemplo": "He is strong.",
-          "ejemplo_es": "Él es fuerte."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "weak",
-          "traduccion": "débil",
-          "ipa": "/wiːk/",
-          "aprox": "wiik",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "i larga.",
-          "ejemplo": "I am not weak.",
-          "ejemplo_es": "No soy débil."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am not weak.",
-          "ipa": "/aɪ æm nɒt wiːk/",
-          "aprox": "ai am not wiik",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "No soy débil.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "No soy fuerte.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Soy débil.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Weak significa débil y la negación indica lo contrario."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Él no es joven.'",
-          "frase_con_hueco": "He is not ___.",
-          "palabra_objetivo": "young",
-          "solucion": "He is not young.",
-          "ipa": "/jʌŋ/",
-          "aprox": "iang",
-          "nota_gramatical": "Young es el adjetivo para joven.",
-          "version_nativa": "He is not young."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "She is not short.",
-          "solucion": "Ella no es baja.",
-          "soluciones_alternativas": [
-            "No es baja."
-          ],
-          "nota_gramatical": "Usa 'not' después del verbo is.",
-          "version_nativa": "She is not short."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "He is strong.",
-          "solucion": "He is strong.",
-          "nota_gramatical": "Pronuncia con claridad el adjetivo fuerte.",
-          "version_nativa": "He is strong."
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
     },
     {
       "id": "en-u7-n4",
-      "titulo": "Certeza y corrección",
-      "icono": "🔍",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "right",
-          "traduccion": "correcto",
-          "ipa": "/raɪt/",
-          "aprox": "rait",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "diptongo ai claro.",
-          "ejemplo": "You are right.",
-          "ejemplo_es": "Tienes razón."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "wrong",
-          "traduccion": "incorrecto",
-          "ipa": "/rɒŋ/",
-          "aprox": "rong",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "r suave inicial.",
-          "ejemplo": "It is not wrong.",
-          "ejemplo_es": "No es incorrecto."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "sure",
-          "traduccion": "seguro",
-          "ipa": "/ʃʊə(r)/",
-          "aprox": "ʃur",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "sh inicial.",
-          "ejemplo": "I am not sure.",
-          "ejemplo_es": "No estoy seguro."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am not sure.",
-          "ipa": "/aɪ æm nɒt ʃʊə(r)/",
-          "aprox": "ai am not ʃur",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "No estoy seguro.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Estoy muy seguro.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "No soy correcto.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Sure significa seguro y am not niega el estado."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'No es incorrecto.'",
-          "frase_con_hueco": "It is not ___.",
-          "palabra_objetivo": "wrong",
-          "solucion": "It is not wrong.",
-          "ipa": "/rɒŋ/",
-          "aprox": "rong",
-          "nota_gramatical": "Wrong se traduce como incorrecto o equivocado.",
-          "version_nativa": "It is not wrong."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are right.",
-          "solucion": "Estás en lo cierto.",
-          "soluciones_alternativas": [
-            "Tienes razón.",
-            "Eres correcto."
-          ],
-          "nota_gramatical": "Expresión frecuente para indicar acierto.",
-          "version_nativa": "You are right."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am not sure.",
-          "solucion": "I am not sure.",
-          "nota_gramatical": "Practica esta frase de alta utilidad diaria.",
-          "version_nativa": "I am not sure."
-        }
-      ]
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u7-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un amigo sobre a dónde vais hoy en la ciudad.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica a dónde vas hoy.",
+            "keywords": [
+              "go",
+              "to"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona de dónde vienes.",
+            "keywords": [
+              "come",
+              "from"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Desídete y di que vas a casa.",
+            "keywords": [
+              "home"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hi! Where do you go today?",
+        "turnos_locales": [
+          "I go to the university.",
+          "Ah, and do you come from the station?",
+          "Okay, goodbye and see you!"
+        ],
+        "ejemplo_nativo": "Hi! I go to the store and then I go home."
+      }
     }
   ]
 }

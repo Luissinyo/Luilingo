@@ -1,559 +1,674 @@
 {
   "id": "en-u2",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 2: Yo, tú y el verbo ser/estar",
-  "descripcion": "Aprende los pronombres y el verbo to be para presentarte.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 2: Esto, eso, negar y preguntar con ser/estar",
+  "descripcion": "Domina los demostrativos, preguntas y negaciones con el verbo ser y estar.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "En inglés el sujeto es obligatorio. El verbo to be significa tanto ser como estar.",
-    "tabla_verbo": {
-      "infinitivo": "to be",
-      "raiz": "be",
-      "conjugaciones": [
-        {
-          "persona": "I",
-          "terminacion": "am",
-          "ejemplo": "I am fine."
-        },
-        {
-          "persona": "you",
-          "terminacion": "are",
-          "ejemplo": "You are good."
-        }
-      ]
-    },
+    "regla_clave": "El verbo 'to be' significa tanto ser como estar. Para negar, añade 'not' después del verbo (ej. 'is not' o la contracción 'isn't'). Para preguntar, invierte el orden colocando el verbo antes del sujeto (ej. 'Is it?').",
     "conectores": [
       {
-        "palabra": "I",
-        "funcion": "yo",
-        "uso": "I am fine."
+        "palabra": "this",
+        "funcion": "esto / este / esta (cercanía física)",
+        "uso": "This is good."
+      },
+      {
+        "palabra": "that",
+        "funcion": "eso / ese / esa (lejanía física)",
+        "uso": "That is bad."
+      },
+      {
+        "palabra": "not",
+        "funcion": "no (negación)",
+        "uso": "I am not tired."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to be",
+      "traduccion": "ser / estar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "am / am not",
+          "ejemplo": "I am happy today.",
+          "ejemplo_es": "Estoy feliz hoy."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "are / are not",
+          "ejemplo": "You are a good friend.",
+          "ejemplo_es": "Eres un buen amigo."
+        },
+        {
+          "persona": "he / she / it (él / ella / eso)",
+          "forma": "is / is not",
+          "ejemplo": "It is new here.",
+          "ejemplo_es": "Esto es nuevo aquí."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "are / are not",
+          "ejemplo": "We are tired.",
+          "ejemplo_es": "Estamos cansados."
+        },
+        {
+          "persona": "they (ellos / ellas)",
+          "forma": "are / are not",
+          "ejemplo": "They are there.",
+          "ejemplo_es": "Ellos están allí."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to have",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "have",
+          "ejemplo": "I have a new friend.",
+          "ejemplo_es": "Tengo un amigo nuevo."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "have",
+          "ejemplo": "You have a good name.",
+          "ejemplo_es": "Tienes un buen nombre."
+        },
+        {
+          "persona": "he / she / it (él / ella / eso)",
+          "forma": "has",
+          "ejemplo": "She has a old man.",
+          "ejemplo_es": "Ella tiene un hombre viejo."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "I",
-      "traduccion": "yo",
-      "ipa": "/aɪ/",
-      "aprox": "ái",
+      "palabra": "this",
+      "traduccion": "esto / este / esta",
+      "ipa": "/ðɪs/",
+      "aprox": "zis",
       "categoria": "Pronombre",
       "genero": "",
-      "plural": "",
-      "frecuencia": 100,
-      "nota_fonetica": "Suena como la letra i en inglés.",
-      "ejemplo": "I am fine.",
-      "ejemplo_es": "Estoy bien."
+      "plural": "these",
+      "ejemplo": "This is a new car.",
+      "ejemplo_es": "Este es un coche nuevo."
     },
     {
-      "palabra": "am",
-      "traduccion": "soy / estoy",
-      "ipa": "/æm/",
-      "aprox": "am",
-      "categoria": "Verbo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "Vocal abierta entre a y e.",
-      "ejemplo": "I am okay.",
-      "ejemplo_es": "Estoy bien."
-    },
-    {
-      "palabra": "you",
-      "traduccion": "tú / usted",
-      "ipa": "/juː/",
-      "aprox": "yú",
+      "palabra": "that",
+      "traduccion": "eso / ese / esa",
+      "ipa": "/ðæt/",
+      "aprox": "zat",
       "categoria": "Pronombre",
       "genero": "",
-      "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "Sonido u alargado.",
-      "ejemplo": "You are good.",
-      "ejemplo_es": "Tú eres bueno."
+      "plural": "those",
+      "ejemplo": "That is bad.",
+      "ejemplo_es": "Eso es malo."
     },
     {
-      "palabra": "are",
-      "traduccion": "eres / estás / son / están",
-      "ipa": "/ɑːr/",
-      "aprox": "ar",
-      "categoria": "Verbo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "La r final es suave.",
-      "ejemplo": "You are fine.",
-      "ejemplo_es": "Estás bien."
-    },
-    {
-      "palabra": "name",
-      "traduccion": "nombre",
-      "ipa": "/neɪm/",
-      "aprox": "néim",
-      "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "names",
-      "frecuencia": 80,
-      "nota_fonetica": "Diptongo ei claro.",
-      "ejemplo": "My name is...",
-      "ejemplo_es": "Mi nombre es..."
-    },
-    {
-      "palabra": "my",
-      "traduccion": "mi",
-      "ipa": "/maɪ/",
-      "aprox": "mái",
+      "palabra": "it",
+      "traduccion": "ello / eso",
+      "ipa": "/ɪt/",
+      "aprox": "it",
       "categoria": "Pronombre",
       "genero": "",
-      "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "Similar a la vocal de I.",
-      "ejemplo": "My hello.",
-      "ejemplo_es": "Mi saludo."
-    },
-    {
-      "palabra": "is",
-      "traduccion": "es / está",
-      "ipa": "/ɪz/",
-      "aprox": "is",
-      "categoria": "Verbo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "La s final suena como z suave.",
+      "plural": "they",
       "ejemplo": "It is good.",
-      "ejemplo_es": "Es bueno."
+      "ejemplo_es": "Está bien."
     },
     {
-      "palabra": "from",
-      "traduccion": "de / desde",
-      "ipa": "/frɒm/",
-      "aprox": "from",
-      "categoria": "Preposición",
+      "palabra": "he",
+      "traduccion": "él",
+      "ipa": "/hiː/",
+      "aprox": "ji",
+      "categoria": "Pronombre",
+      "genero": "masculino",
+      "plural": "they",
+      "ejemplo": "He is a good man.",
+      "ejemplo_es": "Él es un buen hombre."
+    },
+    {
+      "palabra": "she",
+      "traduccion": "ella",
+      "ipa": "/ʃiː/",
+      "aprox": "shi",
+      "categoria": "Pronombre",
+      "genero": "femenino",
+      "plural": "they",
+      "ejemplo": "She is a happy woman.",
+      "ejemplo_es": "Ella es una mujer feliz."
+    },
+    {
+      "palabra": "we",
+      "traduccion": "nosotros / nosotras",
+      "ipa": "/wiː/",
+      "aprox": "wi",
+      "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "O corta y breve.",
-      "ejemplo": "I am from...",
-      "ejemplo_es": "Soy de..."
+      "ejemplo": "We are friends.",
+      "ejemplo_es": "Nosotros somos amigos."
     },
     {
-      "palabra": "Spain",
-      "traduccion": "España",
-      "ipa": "/speɪn/",
-      "aprox": "spéin",
-      "categoria": "Sustantivo",
-      "genero": "f.",
+      "palabra": "they",
+      "traduccion": "ellos / ellas",
+      "ipa": "/ðeɪ/",
+      "aprox": "zēi",
+      "categoria": "Pronombre",
+      "genero": "",
       "plural": "",
-      "frecuencia": 70,
-      "nota_fonetica": "S inicial sin vocal previa.",
-      "ejemplo": "I am from Spain.",
-      "ejemplo_es": "Soy de España."
+      "ejemplo": "They are there.",
+      "ejemplo_es": "Ellos están allí."
     },
     {
-      "palabra": "Mexico",
-      "traduccion": "México",
-      "ipa": "/ˈmɛksɪkoʊ/",
-      "aprox": "méksico",
-      "categoria": "Sustantivo",
-      "genero": "m.",
+      "palabra": "not",
+      "traduccion": "no",
+      "ipa": "/nɒt/",
+      "aprox": "not",
+      "categoria": "Conector",
+      "genero": "",
       "plural": "",
-      "frecuencia": 70,
-      "nota_fonetica": "Acento en la primera sílaba.",
-      "ejemplo": "You are from Mexico.",
-      "ejemplo_es": "Eres de México."
+      "ejemplo": "I am not tired.",
+      "ejemplo_es": "No estoy cansado."
     },
     {
-      "palabra": "colleague",
-      "traduccion": "colega",
-      "ipa": "/ˈkɒliːɡ/",
-      "aprox": "cólig",
-      "categoria": "Sustantivo",
-      "genero": "m./f.",
-      "plural": "colleagues",
-      "frecuencia": 60,
-      "nota_fonetica": "Doble e larga.",
-      "ejemplo": "You are good colleague.",
-      "ejemplo_es": "Eres buen colega."
+      "palabra": "yes",
+      "traduccion": "sí",
+      "ipa": "/jɛs/",
+      "aprox": "iés",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Yes, this is good.",
+      "ejemplo_es": "Sí, esto es bueno."
     },
     {
-      "palabra": "friend",
-      "traduccion": "amigo",
-      "ipa": "/frɛnd/",
-      "aprox": "frend",
+      "palabra": "no",
+      "traduccion": "no",
+      "ipa": "/nəʊ/",
+      "aprox": "nóu",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No, that is bad.",
+      "ejemplo_es": "No, eso es malo."
+    },
+    {
+      "palabra": "big",
+      "traduccion": "grande",
+      "ipa": "/bɪɡ/",
+      "aprox": "big",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "This is a big house.",
+      "ejemplo_es": "Esta es una casa grande."
+    },
+    {
+      "palabra": "small",
+      "traduccion": "pequeño / pequeña",
+      "ipa": "/smɔːl/",
+      "aprox": "smol",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "That is a small room.",
+      "ejemplo_es": "Esa es una habitación pequeña."
+    },
+    {
+      "palabra": "hot",
+      "traduccion": "caliente / caluroso",
+      "ipa": "/hɒt/",
+      "aprox": "jot",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Today is hot.",
+      "ejemplo_es": "Hoy hace calor."
+    },
+    {
+      "palabra": "cold",
+      "traduccion": "frío",
+      "ipa": "/kəʊld/",
+      "aprox": "kóuld",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "It is cold here.",
+      "ejemplo_es": "Hace frío aquí."
+    },
+    {
+      "palabra": "water",
+      "traduccion": "agua",
+      "ipa": "/ˈwɔːtə/",
+      "aprox": "wóta",
       "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "friends",
-      "frecuencia": 75,
-      "nota_fonetica": "E corta.",
-      "ejemplo": "I am a friend.",
-      "ejemplo_es": "Soy un amigo."
+      "genero": "",
+      "plural": "waters",
+      "ejemplo": "The water is cold.",
+      "ejemplo_es": "El agua está fría."
+    },
+    {
+      "palabra": "house",
+      "traduccion": "casa",
+      "ipa": "/haʊs/",
+      "aprox": "jaus",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "houses",
+      "ejemplo": "This house is old.",
+      "ejemplo_es": "Esta casa es vieja."
+    },
+    {
+      "palabra": "car",
+      "traduccion": "coche / auto",
+      "ipa": "/kɑː/",
+      "aprox": "kár",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "cars",
+      "ejemplo": "That car is new.",
+      "ejemplo_es": "Ese coche es nuevo."
+    },
+    {
+      "palabra": "food",
+      "traduccion": "comida",
+      "ipa": "/fuːd/",
+      "aprox": "fúd",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "foods",
+      "ejemplo": "This food is good.",
+      "ejemplo_es": "Esta comida es buena."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "This is a good house.",
+      "es": "Esta es una buena casa.",
+      "es_alt": [
+        "Ésta es una casa buena."
+      ],
+      "nota": "Uso de 'this' para señalar algo cercano.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "That is a bad car.",
+      "es": "Ese es un mal coche.",
+      "es_alt": [
+        "Aquel es un coche malo."
+      ],
+      "nota": "Uso de 'that' para señalar algo distante.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I am not tired today.",
+      "es": "No estoy cansado hoy.",
+      "es_alt": [
+        "Hoy no estoy cansado."
+      ],
+      "nota": "Negación con el verbo to be usando 'not'.",
+      "nativa": "I'm not tired today."
+    },
+    {
+      "objetivo": "Is this new here?",
+      "es": "¿Esto es nuevo aquí?",
+      "es_alt": [
+        "¿Es esto nuevo aquí?"
+      ],
+      "nota": "Pregunta invirtiendo el verbo y el sujeto.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "He is a very happy man.",
+      "es": "Él es un hombre muy feliz.",
+      "es_alt": [
+        "Es un hombre muy feliz."
+      ],
+      "nota": "Uso del pronombre 'he' con adjetivo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "She is not sad.",
+      "es": "Ella no está triste.",
+      "es_alt": [
+        "No está triste."
+      ],
+      "nota": "Oración negativa con sujeto femenino.",
+      "nativa": "She isn't sad."
+    },
+    {
+      "objetivo": "Are you a friend?",
+      "es": "¿Eres un amigo?",
+      "es_alt": [
+        "¿Eres amigo?"
+      ],
+      "nota": "Pregunta directa con 'you'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "The water is cold.",
+      "es": "El agua está fría.",
+      "es_alt": [
+        "Está fría el agua."
+      ],
+      "nota": "Uso de 'the' y el adjetivo 'cold'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "They are there today.",
+      "es": "Ellos están allí hoy.",
+      "es_alt": [
+        "Hoy están allí."
+      ],
+      "nota": "Uso del plural 'they' y 'there'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Is that woman a friend?",
+      "es": "¿Es esa mujer una amiga?",
+      "es_alt": [
+        "¿Aquella mujer es amiga?"
+      ],
+      "nota": "Pregunta combinando 'that' y vocabulario de U1.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We are not bad.",
+      "es": "Nosotros no somos malos.",
+      "es_alt": [
+        "No somos malos."
+      ],
+      "nota": "Negación en plural con 'we'.",
+      "nativa": "We aren't bad."
+    },
+    {
+      "objetivo": "This food is hot.",
+      "es": "Esta comida está caliente.",
+      "es_alt": [
+        "Este alimento está caliente."
+      ],
+      "nota": "Combinación de demostrativo y adjetivo nuevo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Is it small?",
+      "es": "¿Es pequeño?",
+      "es_alt": [
+        "¿Está pequeño?"
+      ],
+      "nota": "Pregunta corta usando el pronombre neutro 'it'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "You are not old.",
+      "es": "Tú no eres viejo.",
+      "es_alt": [
+        "Usted no es viejo."
+      ],
+      "nota": "Negación dirigida a la segunda persona.",
+      "nativa": "You aren't old."
+    },
+    {
+      "objetivo": "That house is big.",
+      "es": "Esa casa es grande.",
+      "es_alt": [
+        "Aquella casa es grande."
+      ],
+      "nota": "Demostrativo de lejanía con adjetivo de tamaño.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Hello, is this new?",
+      "es": "Hola, ¿esto es nuevo?",
+      "es_alt": [
+        "Hola, ¿es esto nuevo?"
+      ],
+      "nota": "Mezcla de saludo de U1 con pregunta de U2.",
+      "nativa": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para I ('yo') en negativo",
+      "frase_con_hueco": "I ___ tired today.",
+      "infinitivo": "to be",
+      "palabra_objetivo": "am not",
+      "solucion": "I am not tired today.",
+      "soluciones_alternativas": [
+        "I'm not tired today."
+      ],
+      "nota_gramatical": "El verbo 'to be' en primera persona con negación."
+    },
+    {
+      "prompt": "Forma la pregunta para You ('tú')",
+      "frase_con_hueco": "___ you a friend?",
+      "infinitivo": "to be",
+      "palabra_objetivo": "Are",
+      "solucion": "Are you a friend?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión de sujeto y verbo para formar preguntas."
+    },
+    {
+      "prompt": "Conjuga para He ('él') en afirmativo",
+      "frase_con_hueco": "He ___ a good man.",
+      "infinitivo": "to be",
+      "palabra_objetivo": "is",
+      "solucion": "He is a good man.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular usa 'is'."
+    },
+    {
+      "prompt": "Forma la negación para It ('eso')",
+      "frase_con_hueco": "It ___ bad.",
+      "infinitivo": "to be",
+      "palabra_objetivo": "is not",
+      "solucion": "It is not bad.",
+      "soluciones_alternativas": [
+        "It isn't bad."
+      ],
+      "nota_gramatical": "Tercera persona singular en negativo usa 'is not' o 'isn't'."
+    },
+    {
+      "prompt": "Forma la pregunta para This ('esto')",
+      "frase_con_hueco": "___ this new?",
+      "infinitivo": "to be",
+      "palabra_objetivo": "Is",
+      "solucion": "Is this new?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los demostrativos singulares usan 'is' al formular preguntas."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am fine.",
-      "orden": "Cambia el pronombre a tú",
-      "etiqueta": "I → You",
-      "solucion": "You are fine.",
+      "base": "This is good.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "This is not good.",
+      "soluciones_alternativas": [
+        "This isn't good."
+      ],
+      "nota_gramatical": "Se añade 'not' después del verbo is.",
+      "version_nativa": "This isn't good."
+    },
+    {
+      "base": "You are tired.",
+      "orden": "Convierte en pregunta",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Are you tired?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo am cambia a are con el pronombre you.",
-      "version_nativa": "You're fine."
+      "nota_gramatical": "Se invierte el orden del sujeto y el verbo.",
+      "version_nativa": ""
+    },
+    {
+      "base": "He is sad today.",
+      "orden": "Cambia el sujeto a 'She'",
+      "etiqueta": "He → She",
+      "solucion": "She is sad today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo 'is' se mantiene al ser ambos tercera persona singular.",
+      "version_nativa": ""
+    },
+    {
+      "base": "That car is new.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "That car is not new.",
+      "soluciones_alternativas": [
+        "That car isn't new."
+      ],
+      "nota_gramatical": "Negación directa añadiendo 'not'.",
+      "version_nativa": "That car isn't new."
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Estoy feliz hoy.",
+          "pista_es": "afirmativo I",
+          "solucion": "I am happy today.",
+          "soluciones_alternativas": [
+            "I'm happy today."
+          ],
+          "version_nativa": "I'm happy today."
+        },
+        {
+          "prompt_es": "¿Estoy feliz hoy?",
+          "pista_es": "pregunta I",
+          "solucion": "Am I happy today?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "No estoy feliz hoy.",
+          "pista_es": "negativo I",
+          "solucion": "I am not happy today.",
+          "soluciones_alternativas": [
+            "I'm not happy today."
+          ],
+          "version_nativa": "I'm not happy today."
+        },
+        {
+          "prompt_es": "Él no está feliz hoy.",
+          "pista_es": "negativo He",
+          "solucion": "He is not happy today.",
+          "soluciones_alternativas": [
+            "He isn't happy today."
+          ],
+          "version_nativa": "He isn't happy today."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás con un amigo evaluando cosas nuevas y viejas a tu alrededor.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta si algo cercano es nuevo",
+        "keywords": [
+          "Is",
+          "this",
+          "new"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Niega que algo lejano sea malo",
+        "keywords": [
+          "That",
+          "not",
+          "bad"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hello! Is this house new?",
+    "turnos_locales": [
+      "Yes, it is new.",
+      "And what about that car?",
+      "No, that car is not bad, it is good."
+    ],
+    "ejemplo_nativo": "Hello! Is this house new? Yes, it is new. And what about that car? No, that car is not bad, it is good."
+  },
   "nodos": [
     {
       "id": "en-u2-n1",
-      "titulo": "Los pronombres yo y tú",
-      "icono": "🌱",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "I",
-          "traduccion": "yo",
-          "ipa": "/aɪ/",
-          "aprox": "ái",
-          "categoria": "Pronombre",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Suena como la letra i.",
-          "ejemplo": "I am fine.",
-          "ejemplo_es": "Estoy bien."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "am",
-          "traduccion": "soy / estoy",
-          "ipa": "/æm/",
-          "aprox": "am",
-          "categoria": "Verbo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Vocal abierta.",
-          "ejemplo": "I am okay.",
-          "ejemplo_es": "Estoy bien."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "you",
-          "traduccion": "tú / usted",
-          "ipa": "/juː/",
-          "aprox": "yú",
-          "categoria": "Pronombre",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "U alargada.",
-          "ejemplo": "You are good.",
-          "ejemplo_es": "Tú eres bueno."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "are",
-          "traduccion": "eres / estás",
-          "ipa": "/ɑːr/",
-          "aprox": "ar",
-          "categoria": "Verbo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "R suave.",
-          "ejemplo": "You are fine.",
-          "ejemplo_es": "Estás bien."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am fine.",
-          "ipa": "/aɪ æm faɪn/",
-          "aprox": "ái am fáin",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Estoy bien",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Hola, adiós",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Gracias",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "I am significa yo soy o yo estoy."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Yo estoy bien'",
-          "frase_con_hueco": "___ am fine.",
-          "palabra_objetivo": "I",
-          "solucion": "I am fine.",
-          "ipa": "/aɪ æm faɪn/",
-          "aprox": "ái am fáin",
-          "nota_gramatical": "El sujeto I siempre va al inicio.",
-          "version_nativa": "I'm fine."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are good.",
-          "solucion": "Tú eres bueno.",
-          "soluciones_alternativas": [
-            "Usted es bueno",
-            "Eres bueno"
-          ],
-          "nota_gramatical": "You sirve tanto para tú como para usted.",
-          "version_nativa": "You're good."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am okay.",
-          "solucion": "I am okay.",
-          "nota_gramatical": "Mantén la fluidez entre am y okay.",
-          "version_nativa": "I'm okay."
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u2-n2",
-      "titulo": "Nombres y presentaciones",
-      "icono": "🌿",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "name",
-          "traduccion": "nombre",
-          "ipa": "/neɪm/",
-          "aprox": "néim",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "names",
-          "nota_fonetica": "Diptongo ei.",
-          "ejemplo": "My name.",
-          "ejemplo_es": "Mi nombre."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "my",
-          "traduccion": "mi",
-          "ipa": "/maɪ/",
-          "aprox": "mái",
-          "categoria": "Pronombre",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Vocal abierta.",
-          "ejemplo": "My friend.",
-          "ejemplo_es": "Mi amigo."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "is",
-          "traduccion": "es / está",
-          "ipa": "/ɪz/",
-          "aprox": "is",
-          "categoria": "Verbo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Z final suave.",
-          "ejemplo": "It is good.",
-          "ejemplo_es": "Es bueno."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "friend",
-          "traduccion": "amigo",
-          "ipa": "/frɛnd/",
-          "aprox": "frend",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "friends",
-          "nota_fonetica": "E corta.",
-          "ejemplo": "You are a friend.",
-          "ejemplo_es": "Eres un amigo."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "My name is.",
-          "ipa": "/maɪ neɪm ɪz/",
-          "aprox": "mái néim is",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Mi nombre es",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Gracias por favor",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Hola amigo",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "My name significa mi nombre."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Mi nombre'",
-          "frase_con_hueco": "___ name.",
-          "palabra_objetivo": "My",
-          "solucion": "My name.",
-          "ipa": "/maɪ neɪm/",
-          "aprox": "mái néim",
-          "nota_gramatical": "My indica posesión.",
-          "version_nativa": "My name."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are a friend.",
-          "solucion": "Tú eres un amigo.",
-          "soluciones_alternativas": [
-            "Eres un amigo",
-            "Usted es un amigo"
-          ],
-          "nota_gramatical": "Se usa a antes de sustantivos contables singulares.",
-          "version_nativa": "You're a friend."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "My name is fine.",
-          "solucion": "My name is fine.",
-          "nota_gramatical": "Pronuncia cada palabra con claridad.",
-          "version_nativa": "My name is fine."
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u2-n3",
-      "titulo": "Origen y procedencia",
-      "icono": "🌍",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "from",
-          "traduccion": "de / desde",
-          "ipa": "/frɒm/",
-          "aprox": "from",
-          "categoria": "Preposición",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "O breve.",
-          "ejemplo": "I am from.",
-          "ejemplo_es": "Soy de."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "Spain",
-          "traduccion": "España",
-          "ipa": "/speɪn/",
-          "aprox": "spéin",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "",
-          "nota_fonetica": "S líquida inicial.",
-          "ejemplo": "From Spain.",
-          "ejemplo_es": "De España."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "Mexico",
-          "traduccion": "México",
-          "ipa": "/ˈmɛksɪkoʊ/",
-          "aprox": "méksico",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "",
-          "nota_fonetica": "Acento inicial.",
-          "ejemplo": "From Mexico.",
-          "ejemplo_es": "De México."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "colleague",
-          "traduccion": "colega",
-          "ipa": "/ˈkɒliːɡ/",
-          "aprox": "cólig",
-          "categoria": "Sustantivo",
-          "genero": "m./f.",
-          "plural": "colleagues",
-          "nota_fonetica": "E larga.",
-          "ejemplo": "Good colleague.",
-          "ejemplo_es": "Buen colega."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "I am from Spain.",
-          "ipa": "/aɪ æm frɒm speɪn/",
-          "aprox": "ái am from spéin",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "",
-              "etiqueta": "Soy de España",
-              "correcta": true
-            },
-            {
-              "icono": "",
-              "etiqueta": "Tú eres de México",
-              "correcta": false
-            },
-            {
-              "icono": "",
-              "etiqueta": "Hola amigo",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "I am from Spain indica origen."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Soy de México'",
-          "frase_con_hueco": "I am ___ Mexico.",
-          "palabra_objetivo": "from",
-          "solucion": "I am from Mexico.",
-          "ipa": "/aɪ æm frɒm ˈmɛksɪkoʊ/",
-          "aprox": "ái am from méksico",
-          "nota_gramatical": "From indica procedencia.",
-          "version_nativa": "I'm from Mexico."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "You are from Spain.",
-          "solucion": "Tú eres de España.",
-          "soluciones_alternativas": [
-            "Eres de España",
-            "Usted es de España"
-          ],
-          "nota_gramatical": "Estructura fija para decir el origen.",
-          "version_nativa": "You're from Spain."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "I am from Spain.",
-          "solucion": "I am from Spain.",
-          "nota_gramatical": "Une am y from suavemente.",
-          "version_nativa": "I'm from Spain."
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u2-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u2-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás con un amigo evaluando cosas nuevas y viejas a tu alrededor.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta si algo cercano es nuevo",
+            "keywords": [
+              "Is",
+              "this",
+              "new"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Niega que algo lejano sea malo",
+            "keywords": [
+              "That",
+              "not",
+              "bad"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hello! Is this house new?",
+        "turnos_locales": [
+          "Yes, it is new.",
+          "And what about that car?",
+          "No, that car is not bad, it is good."
+        ],
+        "ejemplo_nativo": "Hello! Is this house new? Yes, it is new. And what about that car? No, that car is not bad, it is good."
+      }
     }
   ]
 }

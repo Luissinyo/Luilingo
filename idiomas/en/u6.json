@@ -1,553 +1,695 @@
 {
   "id": "en-u6",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 6: Clima, momento y ambiente",
-  "descripcion": "Aprende a expresar el clima básico y los momentos del día con el verbo ser y estar.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 6: Gustos, preferencias y conectores",
+  "descripcion": "Expresa tus gustos y conecta ideas con porque, y, pero.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El sujeto en inglés es obligatorio. Usamos 'it is' para describir el clima, el tiempo y el ambiente de forma natural.",
-    "tabla_verbo": {
-      "infinitivo": "to be",
-      "raiz": "is",
-      "conjugaciones": [
-        {
-          "persona": "it",
-          "terminacion": "is",
-          "ejemplo": "It is cold."
-        }
-      ]
-    },
+    "regla_clave": "Para expresar gustos usas 'like' y preferencias 'prefer'. Recuerda que en inglés el sujeto es siempre obligatorio y los conectores unen tus pensamientos de forma natural.",
     "conectores": [
       {
-        "palabra": "it",
-        "funcion": "pronombre impersonal para clima y ambiente",
-        "uso": "It is hot today."
+        "palabra": "and",
+        "funcion": "unir ideas afines",
+        "uso": "I like water and tea."
+      },
+      {
+        "palabra": "or",
+        "funcion": "presentar alternativas",
+        "uso": "Do you want coffee or tea?"
+      },
+      {
+        "palabra": "but",
+        "funcion": "contrastar ideas",
+        "uso": "I like the house, but it is old."
+      },
+      {
+        "palabra": "because",
+        "funcion": "dar la razón o el motivo",
+        "uso": "I drink water because I am hot."
       }
     ]
   },
-  "vocabulario": [
+  "verbos": [
     {
-      "palabra": "rain",
-      "traduccion": "lluvia",
-      "ipa": "/reɪn/",
-      "aprox": "rein",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "rains",
-      "frecuencia": 95,
-      "nota_fonetica": "diptongo 'ei' bien marcado",
-      "ejemplo": "The rain is here.",
-      "ejemplo_es": "La lluvia está aquí."
+      "infinitivo": "to like",
+      "traduccion": "gustar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "like",
+          "ejemplo": "I like this coffee.",
+          "ejemplo_es": "Me gusta este café."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "like",
+          "ejemplo": "You like the new car.",
+          "ejemplo_es": "Te gusta el coche nuevo."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "likes",
+          "ejemplo": "She likes big dogs.",
+          "ejemplo_es": "A ella le gustan los perros grandes."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "like",
+          "ejemplo": "We like good food.",
+          "ejemplo_es": "Nos gusta la buena comida."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "like",
+          "ejemplo": "They like the old house.",
+          "ejemplo_es": "Les gusta la casa vieja."
+        }
+      ]
     },
     {
-      "palabra": "sun",
-      "traduccion": "sol",
-      "ipa": "/sʌn/",
-      "aprox": "san",
+      "infinitivo": "to prefer",
+      "traduccion": "preferir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "prefer",
+          "ejemplo": "I prefer tea.",
+          "ejemplo_es": "Prefiero el té."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "prefer",
+          "ejemplo": "You prefer this book.",
+          "ejemplo_es": " Prefieres este libro."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "prefers",
+          "ejemplo": "He prefers milk.",
+          "ejemplo_es": "Él prefiere la leche."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "prefer",
+          "ejemplo": "We prefer small cars.",
+          "ejemplo_es": "Preferimos coches pequeños."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "prefer",
+          "ejemplo": "They prefer water.",
+          "ejemplo_es": "Ellos prefieren agua."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "apple",
+      "traduccion": "manzana",
+      "ipa": "/ˈæp.əl/",
+      "aprox": "ápol",
       "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "suns",
-      "frecuencia": 95,
-      "nota_fonetica": "vocal corta 'a' parecida a la española",
-      "ejemplo": "The sun is hot.",
-      "ejemplo_es": "El sol está caliente."
+      "genero": "femenino",
+      "plural": "apples",
+      "ejemplo": "I like this apple.",
+      "ejemplo_es": "Me gusta esta manzana."
+    },
+    {
+      "palabra": "dog",
+      "traduccion": "perro",
+      "ipa": "/dɒɡ/",
+      "aprox": "dog",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dogs",
+      "ejemplo": "My dog is big.",
+      "ejemplo_es": "Mi perro es grande."
+    },
+    {
+      "palabra": "cat",
+      "traduccion": "gato",
+      "ipa": "/kæt/",
+      "aprox": "cat",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cats",
+      "ejemplo": "The cat is small.",
+      "ejemplo_es": "El gato es pequeño."
+    },
+    {
+      "palabra": "room",
+      "traduccion": "habitación",
+      "ipa": "/ruːm/",
+      "aprox": "rum",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "rooms",
+      "ejemplo": "This room is big.",
+      "ejemplo_es": "Esta habitación es grande."
+    },
+    {
+      "palabra": "table",
+      "traduccion": "mesa",
+      "ipa": "/ˈteɪ.bəl/",
+      "aprox": "téibol",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tables",
+      "ejemplo": "The table is old.",
+      "ejemplo_es": "La mesa es vieja."
+    },
+    {
+      "palabra": "pen",
+      "traduccion": "bolígrafo",
+      "ipa": "/pen/",
+      "aprox": "pen",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pens",
+      "ejemplo": "I have a new pen.",
+      "ejemplo_es": "Tengo un bolígrafo nuevo."
+    },
+    {
+      "palabra": "bag",
+      "traduccion": "bolso",
+      "ipa": "/bæɡ/",
+      "aprox": "bag",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bags",
+      "ejemplo": "Your bag is here.",
+      "ejemplo_es": "Tu bolso está aquí."
+    },
+    {
+      "palabra": "store",
+      "traduccion": "tienda",
+      "ipa": "/stɔːr/",
+      "aprox": "stor",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "stores",
+      "ejemplo": "The store is open.",
+      "ejemplo_es": "La tienda está abierta."
+    },
+    {
+      "palabra": "and",
+      "traduccion": "y",
+      "ipa": "/ænd/",
+      "aprox": "and",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I like coffee and tea.",
+      "ejemplo_es": "Me gusta el café y el té."
+    },
+    {
+      "palabra": "or",
+      "traduccion": "o",
+      "ipa": "/ɔːr/",
+      "aprox": "or",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Do you want coffee or tea?",
+      "ejemplo_es": "¿Quieres café o té?"
+    },
+    {
+      "palabra": "but",
+      "traduccion": "pero",
+      "ipa": "/bʌt/",
+      "aprox": "bat",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am tired, but I work.",
+      "ejemplo_es": "Estoy cansado, pero trabajo."
+    },
+    {
+      "palabra": "because",
+      "traduccion": "porque",
+      "ipa": "/bɪˈkɒz/",
+      "aprox": "bikós",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I drink water because I am hot.",
+      "ejemplo_es": "Bebo agua porque tengo calor."
+    },
+    {
+      "palabra": "family",
+      "traduccion": "familia",
+      "ipa": "/ˈfæm.ɪ.li/",
+      "aprox": "fámili",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "families",
+      "ejemplo": "My family is here.",
+      "ejemplo_es": "Mi familia está aquí."
+    },
+    {
+      "palabra": "friend",
+      "traduccion": "amigo",
+      "ipa": "/frend/",
+      "aprox": "frend",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "friends",
+      "ejemplo": "You are my friend.",
+      "ejemplo_es": "Eres mi amigo."
+    },
+    {
+      "palabra": "music",
+      "traduccion": "música",
+      "ipa": "/ˈmjuː.zɪk/",
+      "aprox": "miúsik",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "I like this music.",
+      "ejemplo_es": "Me gusta esta música."
     },
     {
       "palabra": "day",
       "traduccion": "día",
       "ipa": "/deɪ/",
-      "aprox": "dei",
+      "aprox": "déi",
       "categoria": "Sustantivo",
-      "genero": "m.",
+      "genero": "masculino",
       "plural": "days",
-      "frecuencia": 98,
-      "nota_fonetica": "termina en sonido 'i'",
-      "ejemplo": "It is a good day.",
-      "ejemplo_es": "Es un buen día."
+      "ejemplo": "Today is a good day.",
+      "ejemplo_es": "Hoy es un buen día."
     },
     {
       "palabra": "night",
       "traduccion": "noche",
       "ipa": "/naɪt/",
-      "aprox": "nait",
+      "aprox": "náit",
       "categoria": "Sustantivo",
-      "genero": "f.",
+      "genero": "femenino",
       "plural": "nights",
-      "frecuencia": 95,
-      "nota_fonetica": "la 'gh' es muda",
-      "ejemplo": "It is cold at night.",
-      "ejemplo_es": "Hace frío por la noche."
+      "ejemplo": "The night is cold.",
+      "ejemplo_es": "La noche está fría."
     },
     {
-      "palabra": "weather",
-      "traduccion": "clima",
-      "ipa": "/ˈweð.ər/",
-      "aprox": "wédher",
+      "palabra": "city",
+      "traduccion": "ciudad",
+      "ipa": "/ˈsɪt.i/",
+      "aprox": "siti",
       "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "weathers",
-      "frecuencia": 90,
-      "nota_fonetica": "la 'th' vibra entre los dientes",
-      "ejemplo": "The weather is fine.",
-      "ejemplo_es": "El clima está bien."
+      "genero": "femenino",
+      "plural": "cities",
+      "ejemplo": "This city is big.",
+      "ejemplo_es": "Esta ciudad es grande."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I like coffee and tea.",
+      "es": "Me gusta el café y el té.",
+      "es_alt": [
+        "A mí me gusta el café y el té."
+      ],
+      "nota": "Uso del conector 'and' para sumar gustos.",
+      "nativa": ""
     },
     {
-      "palabra": "wind",
-      "traduccion": "viento",
-      "ipa": "/wɪnd/",
-      "aprox": "wind",
-      "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "winds",
-      "frecuencia": 88,
-      "nota_fonetica": "vocal corta 'i'",
-      "ejemplo": "The wind is cold.",
-      "ejemplo_es": "El viento es frío."
+      "objetivo": "You prefer water because you are hot.",
+      "es": "Prefieres agua porque tienes calor.",
+      "es_alt": [
+        "Prefieres el agua porque tienes calor."
+      ],
+      "nota": "Uso de 'because' para explicar el motivo.",
+      "nativa": ""
     },
     {
-      "palabra": "morning",
-      "traduccion": "mañana",
-      "ipa": "/ˈmɔː.nɪŋ/",
-      "aprox": "móoning",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "mornings",
-      "frecuencia": 95,
-      "nota_fonetica": "vocal abierta en 'mor'",
-      "ejemplo": "It is a good morning.",
-      "ejemplo_es": "Es una buena mañana."
+      "objetivo": "She likes this small cat, but she has a big dog.",
+      "es": "A ella le gusta este gato pequeño, pero tiene un perro grande.",
+      "es_alt": [
+        "Le gusta este gato pequeño, pero tiene un perro grande."
+      ],
+      "nota": "Combina 'likes', 'but' y posesión.",
+      "nativa": ""
     },
     {
-      "palabra": "evening",
-      "traduccion": "tarde / noche",
-      "ipa": "/ˈiːv.nɪŋ/",
-      "aprox": "ívning",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "evenings",
-      "frecuencia": 90,
-      "nota_fonetica": "'ee' alargada al inicio",
-      "ejemplo": "The evening is quiet.",
-      "ejemplo_es": "La tarde está tranquila."
+      "objetivo": "Do you want an apple or a banana?",
+      "es": "¿Quieres una manzana o un plátano?",
+      "es_alt": [
+        "¿Deseas una manzana o un plátano?"
+      ],
+      "nota": "Uso de 'or' para ofrecer opciones.",
+      "nativa": "Would you like an apple or a banana?"
     },
     {
-      "palabra": "time",
-      "traduccion": "tiempo",
-      "ipa": "/taɪm/",
-      "aprox": "taim",
-      "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "times",
-      "frecuencia": 99,
-      "nota_fonetica": "diptongo 'ai' fuerte",
-      "ejemplo": "It is time.",
-      "ejemplo_es": "Es tiempo."
+      "objetivo": "We like this store because it has good food.",
+      "es": "Nos gusta esta tienda porque tiene buena comida.",
+      "es_alt": [
+        "Nos gusta esta tienda porque hay buena comida."
+      ],
+      "nota": "Unión de gustos con el verbo 'have'.",
+      "nativa": ""
     },
     {
-      "palabra": "today",
-      "traduccion": "hoy",
-      "ipa": "/təˈdeɪ/",
-      "aprox": "tudei",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 97,
-      "nota_fonetica": "la primera sílaba suena muy débil",
-      "ejemplo": "It is hot today.",
-      "ejemplo_es": "Hace calor hoy."
+      "objetivo": "They prefer tea, but I prefer coffee.",
+      "es": "Ellos prefieren té, pero yo prefiero café.",
+      "es_alt": [
+        "Prefieren el té, pero yo prefiero el café."
+      ],
+      "nota": "Contraste de preferencias con 'but'.",
+      "nativa": ""
     },
     {
-      "palabra": "now",
-      "traduccion": "ahora",
-      "ipa": "/naʊ/",
-      "aprox": "nau",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 96,
-      "nota_fonetica": "diptongo 'au'",
-      "ejemplo": "I am ready now.",
-      "ejemplo_es": "Estoy listo ahora."
+      "objetivo": "He likes my old car, but he wants a new car.",
+      "es": "A él le gusta mi coche viejo, pero quiere un coche nuevo.",
+      "es_alt": [
+        "Le gusta mi auto viejo, pero quiere uno nuevo."
+      ],
+      "nota": "Mezcla de 'like' y 'want'.",
+      "nativa": ""
     },
     {
-      "palabra": "dark",
-      "traduccion": "oscuro",
-      "ipa": "/dɑːk/",
-      "aprox": "daak",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 89,
-      "nota_fonetica": "a larga",
-      "ejemplo": "It is dark now.",
-      "ejemplo_es": "Está oscuro ahora."
+      "objetivo": "I am tired, so I want to go home.",
+      "es": "Estoy cansado, así que quiero ir a casa.",
+      "es_alt": [
+        "Tengo cansancio, por eso quiero ir a casa."
+      ],
+      "nota": "Expresando cansancio y deseo de ir a casa.",
+      "nativa": "I'm beat, so I wanna head home."
+    },
+    {
+      "objetivo": "This room is old, but it is big.",
+      "es": "Esta habitación es vieja, pero es grande.",
+      "es_alt": [
+        "Este cuarto es viejo, pero grande."
+      ],
+      "nota": "Contrastando dos adjetivos.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Do you know my friend John?",
+      "es": "¿Conoces a mi amigo John?",
+      "es_alt": [
+        "¿Sabes quién es mi amigo John?"
+      ],
+      "nota": "Uso de 'know' con personas.",
+      "nativa": "Do you know my buddy John?"
+    },
+    {
+      "objetivo": "She speaks English and Spanish.",
+      "es": "Ella habla inglés y español.",
+      "es_alt": [
+        "Ella habla inglés y castellano."
+      ],
+      "nota": "Idiomas con 'speak' y conector 'and'.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We live in this big city today.",
+      "es": "Vivimos en esta gran ciudad hoy.",
+      "es_alt": [
+        "Hoy vivimos en esta ciudad grande."
+      ],
+      "nota": "Ubicación temporal y espacial.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I see a cat on the table.",
+      "es": "Veo un gato en la mesa.",
+      "es_alt": [
+        "Alcancé a ver un gato sobre la mesa."
+      ],
+      "nota": "Uso de preposiciones básicas y vocabulario conocido.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "You have a nice bag and a new pen.",
+      "es": "Tienes un bolso bonito y un bolígrafo nuevo.",
+      "es_alt": [
+        "Tienes una bolsa bonita y una pluma nueva."
+      ],
+      "nota": "Describiendo posesiones.",
+      "nativa": "You've got a nice bag and a new pen."
+    },
+    {
+      "objetivo": "They like music because it is happy.",
+      "es": "Les gusta la música porque es alegre.",
+      "es_alt": [
+        "A ellos les gusta la música porque es feliz."
+      ],
+      "nota": "Gustos musicales y adjetivo emocional.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Please give me some water.",
+      "es": "Por favor, dame un poco de agua.",
+      "es_alt": [
+        "Regálame un poco de agua, por favor."
+      ],
+      "nota": "Petición educada combinada con vocabulario base.",
+      "nativa": "Can I get some water, please?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para I ('yo')",
+      "frase_con_hueco": "I ___ coffee.",
+      "infinitivo": "to like",
+      "palabra_objetivo": "like",
+      "solucion": "I like coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con el pronombre 'I', el verbo 'like' no cambia."
+    },
+    {
+      "prompt": "Conjuga para she ('ella')",
+      "frase_con_hueco": "She ___ tea.",
+      "infinitivo": "to prefer",
+      "palabra_objetivo": "prefers",
+      "solucion": "She prefers tea.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En tercera persona del singular (he/she/it), se añade -s al final."
+    },
+    {
+      "prompt": "Conjuga para we ('nosotros')",
+      "frase_con_hueco": "We ___ this big house.",
+      "infinitivo": "to like",
+      "palabra_objetivo": "like",
+      "solucion": "We like this big house.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los pronombres plurales usan la forma base del verbo."
+    },
+    {
+      "prompt": "Conjuga para he ('él')",
+      "frase_con_hueco": "He ___ new cars.",
+      "infinitivo": "to like",
+      "palabra_objetivo": "likes",
+      "solucion": "He likes new cars.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular requiere 'likes'."
+    },
+    {
+      "prompt": "Conjuga para they ('ellos')",
+      "frase_con_hueco": "They ___ water.",
+      "infinitivo": "to prefer",
+      "palabra_objetivo": "prefer",
+      "solucion": "They prefer water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre 'they' mantiene el verbo en su forma base."
     }
   ],
   "transformaciones": [
     {
-      "base": "It is hot.",
-      "orden": "Cambia a negativo añadiendo 'not'",
+      "base": "I like coffee.",
+      "orden": "Cambia el sujeto a 'she'.",
+      "etiqueta": "I → She",
+      "solucion": "She likes coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Al cambiar a tercera persona, el verbo añade 's'.",
+      "version_nativa": ""
+    },
+    {
+      "base": "You prefer tea.",
+      "orden": "Pasa la frase a negativa.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "It is not hot.",
+      "solucion": "You do not prefer tea.",
       "soluciones_alternativas": [
-        "It isn't hot."
+        "You don't prefer tea."
       ],
-      "nota_gramatical": "El adverbio 'not' va siempre después del verbo 'to be'.",
-      "version_nativa": "It isn't hot."
+      "nota_gramatical": "Se usa el auxiliar 'do not' (don't) para negar en presente.",
+      "version_nativa": "You don't prefer tea."
+    },
+    {
+      "base": "He likes the dog.",
+      "orden": "Convierte la frase en pregunta.",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Does he like the dog?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar 'Does' pasa al inicio y el verbo pierde la 's'.",
+      "version_nativa": ""
+    },
+    {
+      "base": "We like the apple.",
+      "orden": "Cambia el objeto al plural 'apples'.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "We like the apples.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El sustantivo adquiere la terminación plural sin modificar el verbo.",
+      "version_nativa": ""
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad:",
+      "pasos": [
+        {
+          "prompt_es": "Me gusta el café.",
+          "pista_es": "Afirmativo (I)",
+          "solucion": "I like coffee.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "A ella le gusta el café.",
+          "pista_es": "Tercera persona (She)",
+          "solucion": "She likes coffee.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "A ella no le gusta el café.",
+          "pista_es": "Negativo (She)",
+          "solucion": "She does not like coffee.",
+          "soluciones_alternativas": [
+            "She doesn't like coffee."
+          ],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "¿Le gusta el café a ella?",
+          "pista_es": "Pregunta (She)",
+          "solucion": "Does she like coffee?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una cafetería hablando con un amigo sobre tus gustos y preferencias de bebidas y comida.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona qué te gusta beber usando 'like'",
+        "keywords": [
+          "like",
+          "coffee",
+          "tea"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica una preferencia usando 'prefer' y 'because'",
+        "keywords": [
+          "prefer",
+          "because"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Usa un conector como 'and' o 'but' para añadir detalles",
+        "keywords": [
+          "and",
+          "but"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hi! Do you like coffee or tea today?",
+    "turnos_locales": [
+      "I prefer coffee because I am tired.",
+      "This store has good food, but it is small.",
+      "See you later, my friend!"
+    ],
+    "ejemplo_nativo": "I like coffee and tea, but today I prefer coffee because I am very tired. Do you want something to eat?"
+  },
   "nodos": [
     {
       "id": "en-u6-n1",
-      "titulo": "Clima básico",
-      "icono": "☀️",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "rain",
-          "traduccion": "lluvia",
-          "ipa": "/reɪn/",
-          "aprox": "rein",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "rains",
-          "nota_fonetica": "diptongo 'ei'",
-          "ejemplo": "The rain is here.",
-          "ejemplo_es": "La lluvia está aquí."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "sun",
-          "traduccion": "sol",
-          "ipa": "/sʌn/",
-          "aprox": "san",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "suns",
-          "nota_fonetica": "vocal corta",
-          "ejemplo": "The sun is hot.",
-          "ejemplo_es": "El sol está caliente."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "weather",
-          "traduccion": "clima",
-          "ipa": "/ˈweð.ər/",
-          "aprox": "wédher",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "weathers",
-          "nota_fonetica": "th sonora",
-          "ejemplo": "The weather is fine.",
-          "ejemplo_es": "El clima está bien."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "wind",
-          "traduccion": "viento",
-          "ipa": "/wɪnd/",
-          "aprox": "wind",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "winds",
-          "nota_fonetica": "i corta",
-          "ejemplo": "The wind is cold.",
-          "ejemplo_es": "El viento es frío."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "The sun is hot.",
-          "ipa": "/sʌn/",
-          "aprox": "san",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "El sol está caliente.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "La lluvia está aquí.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "El clima está bien.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Sun significa sol y hot significa caliente."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'El clima está bien.'",
-          "frase_con_hueco": "The ___ is fine.",
-          "palabra_objetivo": "weather",
-          "solucion": "The weather is fine.",
-          "ipa": "/ˈweð.ər/",
-          "aprox": "wédher",
-          "nota_gramatical": "weather se refiere al estado del tiempo atmosférico.",
-          "version_nativa": "The weather is fine."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "The wind is cold.",
-          "solucion": "El viento es frío.",
-          "soluciones_alternativas": [
-            "El viento está frío."
-          ],
-          "nota_gramatical": "Recuerda que el verbo to be sirve tanto para ser como para estar.",
-          "version_nativa": "The wind is cold."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "The rain is here.",
-          "solucion": "The rain is here.",
-          "nota_gramatical": "Practica el sonido claro de la lluvia.",
-          "version_nativa": "The rain is here."
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u6-n2",
-      "titulo": "Momentos del día",
-      "icono": "🌙",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "day",
-          "traduccion": "día",
-          "ipa": "/deɪ/",
-          "aprox": "dei",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "days",
-          "nota_fonetica": "termina en i",
-          "ejemplo": "It is a good day.",
-          "ejemplo_es": "Es un buen día."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "night",
-          "traduccion": "noche",
-          "ipa": "/naɪt/",
-          "aprox": "nait",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "nights",
-          "nota_fonetica": "gh muda",
-          "ejemplo": "It is cold at night.",
-          "ejemplo_es": "Hace frío por la noche."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "morning",
-          "traduccion": "mañana",
-          "ipa": "/ˈmɔː.nɪŋ/",
-          "aprox": "móoning",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "mornings",
-          "nota_fonetica": "o alargada",
-          "ejemplo": "It is a good morning.",
-          "ejemplo_es": "Es una buena mañana."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "evening",
-          "traduccion": "tarde / noche",
-          "ipa": "/ˈiːv.nɪŋ/",
-          "aprox": "ívning",
-          "categoria": "Sustantivo",
-          "genero": "f.",
-          "plural": "evenings",
-          "nota_fonetica": "ee inicial",
-          "ejemplo": "The evening is quiet.",
-          "ejemplo_es": "La tarde está tranquila."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "It is a good day.",
-          "ipa": "/deɪ/",
-          "aprox": "dei",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Es un buen día.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Es una buena mañana.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Hace frío por la noche.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Day significa día."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Es un buen día.'",
-          "frase_con_hueco": "It is a good ___.",
-          "palabra_objetivo": "day",
-          "solucion": "It is a good day.",
-          "ipa": "/deɪ/",
-          "aprox": "dei",
-          "nota_gramatical": "Utilizamos 'a' antes de sustantivos contables singulares.",
-          "version_nativa": "It's a good day."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is cold at night.",
-          "solucion": "Hace frío por la noche.",
-          "soluciones_alternativas": [
-            "Es frío por la noche."
-          ],
-          "nota_gramatical": "En inglés se usa 'at night' para referirse al periodo nocturno.",
-          "version_nativa": "It's cold at night."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "It is a good morning.",
-          "solucion": "It is a good morning.",
-          "nota_gramatical": "Enlaza las palabras con naturalidad.",
-          "version_nativa": "It's a good morning."
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u6-n3",
-      "titulo": "Ambiente y tiempo",
-      "icono": "⏱️",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "time",
-          "traduccion": "tiempo",
-          "ipa": "/taɪm/",
-          "aprox": "taim",
-          "categoria": "Sustantivo",
-          "genero": "m.",
-          "plural": "times",
-          "nota_fonetica": "ai fuerte",
-          "ejemplo": "It is time.",
-          "ejemplo_es": "Es tiempo."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "today",
-          "traduccion": "hoy",
-          "ipa": "/təˈdeɪ/",
-          "aprox": "tudei",
-          "categoria": "Adverbio",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "tudei",
-          "ejemplo": "It is hot today.",
-          "ejemplo_es": "Hace calor hoy."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "now",
-          "traduccion": "ahora",
-          "ipa": "/naʊ/",
-          "aprox": "nau",
-          "categoria": "Adverbio",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "au",
-          "ejemplo": "I am ready now.",
-          "ejemplo_es": "Estoy listo ahora."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "dark",
-          "traduccion": "oscuro",
-          "ipa": "/dɑːk/",
-          "aprox": "daak",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "a larga",
-          "ejemplo": "It is dark now.",
-          "ejemplo_es": "Está oscuro ahora."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "It is hot today.",
-          "ipa": "/təˈdeɪ/",
-          "aprox": "tudei",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Hace calor hoy.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Estoy listo ahora.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Está oscuro ahora.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Today significa hoy."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Estoy listo ahora.'",
-          "frase_con_hueco": "I am ready ___.",
-          "palabra_objetivo": "now",
-          "solucion": "I am ready now.",
-          "ipa": "/naʊ/",
-          "aprox": "nau",
-          "nota_gramatical": "Now indica el momento presente.",
-          "version_nativa": "I'm ready now."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is dark now.",
-          "solucion": "Está oscuro ahora.",
-          "soluciones_alternativas": [
-            "Es oscuro ahora."
-          ],
-          "nota_gramatical": "Usamos el verbo to be con adjetivos de ambiente.",
-          "version_nativa": "It's dark now."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "It is hot today.",
-          "solucion": "It is hot today.",
-          "nota_gramatical": "Pronuncia con claridad la vocal en hot.",
-          "version_nativa": "It's hot today."
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u6-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u6-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una cafetería hablando con un amigo sobre tus gustos y preferencias de bebidas y comida.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona qué te gusta beber usando 'like'",
+            "keywords": [
+              "like",
+              "coffee",
+              "tea"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica una preferencia usando 'prefer' y 'because'",
+            "keywords": [
+              "prefer",
+              "because"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Usa un conector como 'and' o 'but' para añadir detalles",
+            "keywords": [
+              "and",
+              "but"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hi! Do you like coffee or tea today?",
+        "turnos_locales": [
+          "I prefer coffee because I am tired.",
+          "This store has good food, but it is small.",
+          "See you later, my friend!"
+        ],
+        "ejemplo_nativo": "I like coffee and tea, but today I prefer coffee because I am very tired. Do you want something to eat?"
+      }
     }
   ]
 }

@@ -1,101 +1,244 @@
 {
   "id": "en-u3",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 3: Esto, eso, aquí y allí",
-  "descripcion": "Aprende a señalar objetos cercanos y lejanos con el verbo ser y estar.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 3: Querer y necesitar en el día a día",
+  "descripcion": "Aprende a pedir café, agua y ayuda expresando deseos y necesidades básicas.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Usa 'this' para lo que está cerca y 'that' para lo que está lejos. El verbo 'is' significa tanto 'es' como 'está'.",
-    "tabla_verbo": {
-      "infinitivo": "to be (ser / estar)",
-      "raiz": "is",
-      "conjugaciones": [
-        {
-          "persona": "it (3ª persona singular)",
-          "terminacion": "is",
-          "ejemplo": "This is good."
-        }
-      ]
-    },
+    "regla_clave": "Los verbos 'want' (querer) y 'need' (necesitar) no cambian en casi ninguna persona, excepto en la tercera persona del singular (he, she, it), donde añaden una 's' al final (wants, needs). El sujeto en inglés es siempre obligatorio.",
     "conectores": [
       {
-        "palabra": "here",
-        "funcion": "indicar cercanía (aquí)",
-        "uso": "It is here."
+        "palabra": "please",
+        "funcion": "por favor (para pedir cosas educadamente)",
+        "uso": "I need water, please."
       },
       {
-        "palabra": "there",
-        "funcion": "indicar lejanía (allí)",
-        "uso": "It is there."
+        "palabra": "now",
+        "funcion": "ahora (para indicar urgencia o momento)",
+        "uso": "I want coffee now."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to want",
+      "traduccion": "querer",
+      "tiempo": "Presente simple",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "want",
+          "ejemplo": "I want water.",
+          "ejemplo_es": "Yo quiero agua."
+        },
+        {
+          "persona": "You (tú / usted)",
+          "forma": "want",
+          "ejemplo": "You want coffee.",
+          "ejemplo_es": "Tú quieres café."
+        },
+        {
+          "persona": "He / She / It (él / ella / ello)",
+          "forma": "wants",
+          "ejemplo": "He wants food.",
+          "ejemplo_es": "Él quiere comida."
+        },
+        {
+          "persona": "We (nosotros)",
+          "forma": "want",
+          "ejemplo": "We want a new car.",
+          "ejemplo_es": "Nosotros queremos un coche nuevo."
+        },
+        {
+          "persona": "They (ellos)",
+          "forma": "want",
+          "ejemplo": "They want a big house.",
+          "ejemplo_es": "Ellos quieren una casa grande."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to need",
+      "traduccion": "necesitar",
+      "tiempo": "Presente simple",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "need",
+          "ejemplo": "I need help.",
+          "ejemplo_es": "Yo necesito ayuda."
+        },
+        {
+          "persona": "You (tú / usted)",
+          "forma": "need",
+          "ejemplo": "You need time.",
+          "ejemplo_es": "Tú necesitas tiempo."
+        },
+        {
+          "persona": "He / She / It (él / ella / ello)",
+          "forma": "needs",
+          "ejemplo": "She needs water.",
+          "ejemplo_es": "Ella necesita agua."
+        },
+        {
+          "persona": "We (nosotros)",
+          "forma": "need",
+          "ejemplo": "We need food.",
+          "ejemplo_es": "Nosotros necesitamos comida."
+        },
+        {
+          "persona": "They (ellos)",
+          "forma": "need",
+          "ejemplo": "They need a friend.",
+          "ejemplo_es": "Ellos necesitan un amigo."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "this",
-      "traduccion": "esto / este",
-      "ipa": "/ðɪs/",
-      "aprox": "zis",
-      "categoria": "Pronombre",
-      "genero": "n.",
-      "plural": "these",
-      "frecuencia": 95,
-      "nota_fonetica": "La 'th' inicial suena como una 'd' suave o z dental.",
-      "ejemplo": "This is fine.",
-      "ejemplo_es": "Esto está bien."
+      "palabra": "coffee",
+      "traduccion": "café",
+      "ipa": "/ˈkɒfi/",
+      "aprox": "kófi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "coffees",
+      "ejemplo": "I want coffee, please.",
+      "ejemplo_es": "Quiero café, por favor."
     },
     {
-      "palabra": "that",
-      "traduccion": "eso / ese / aquel",
-      "ipa": "/ðæt/",
-      "aprox": "zat",
-      "categoria": "Pronombre",
-      "genero": "n.",
-      "plural": "those",
-      "frecuencia": 92,
-      "nota_fonetica": "Vocal abierta y 'th' sorda inicial.",
-      "ejemplo": "That is good.",
-      "ejemplo_es": "Eso es bueno."
+      "palabra": "tea",
+      "traduccion": "té",
+      "ipa": "/tiː/",
+      "aprox": "tí",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "teas",
+      "ejemplo": "She wants hot tea.",
+      "ejemplo_es": "Ella quiere té caliente."
     },
     {
-      "palabra": "here",
-      "traduccion": "aquí",
-      "ipa": "/hɪə/",
-      "aprox": "jiar",
-      "categoria": "Adverbio",
+      "palabra": "milk",
+      "traduccion": "leche",
+      "ipa": "/mɪlk/",
+      "aprox": "milk",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "I need cold milk.",
+      "ejemplo_es": "Necesito leche fría."
+    },
+    {
+      "palabra": "bread",
+      "traduccion": "pan",
+      "ipa": "/brɛd/",
+      "aprox": "bred",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "We need bread.",
+      "ejemplo_es": "Necesitamos pan."
+    },
+    {
+      "palabra": "money",
+      "traduccion": "dinero",
+      "ipa": "/ˈmʌni/",
+      "aprox": "mani",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "I need money today.",
+      "ejemplo_es": "Necesito dinero hoy."
+    },
+    {
+      "palabra": "time",
+      "traduccion": "tiempo",
+      "ipa": "/taɪm/",
+      "aprox": "taim",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "times",
+      "ejemplo": "You need time.",
+      "ejemplo_es": "Necesitas tiempo."
+    },
+    {
+      "palabra": "help",
+      "traduccion": "ayuda",
+      "ipa": "/hɛlp/",
+      "aprox": "help",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "She needs help here.",
+      "ejemplo_es": "Ella necesita ayuda aquí."
+    },
+    {
+      "palabra": "now",
+      "traduccion": "ahora",
+      "ipa": "/naʊ/",
+      "aprox": "náu",
+      "categoria": "Conector",
       "genero": "",
       "plural": "",
-      "frecuencia": 88,
-      "nota_fonetica": "La 'h' inicial se pronuncia aspirada como una jota suave.",
+      "ejemplo": "I want water now.",
+      "ejemplo_es": "Quiero agua ahora."
+    },
+    {
+      "palabra": "more",
+      "traduccion": "más",
+      "ipa": "/mɔː/",
+      "aprox": "mor",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We want more food.",
+      "ejemplo_es": "Queremos más comida."
+    },
+    {
+      "palabra": "a",
+      "traduccion": "un / una",
+      "ipa": "/ə/",
+      "aprox": "a",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need a car.",
+      "ejemplo_es": "Necesito un coche."
+    },
+    {
+      "palabra": "an",
+      "traduccion": "un / una (ante vocal)",
+      "ipa": "/æn/",
+      "aprox": "an",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She wants an old house.",
+      "ejemplo_es": "Ella quiere una casa vieja."
+    },
+    {
+      "palabra": "my",
+      "traduccion": "mi",
+      "ipa": "/maɪ/",
+      "aprox": "mai",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
       "ejemplo": "My friend is here.",
       "ejemplo_es": "Mi amigo está aquí."
     },
     {
-      "palabra": "there",
-      "traduccion": "allí / allá",
-      "ipa": "/ðeə/",
-      "aprox": "sear",
-      "categoria": "Adverbio",
+      "palabra": "your",
+      "traduccion": "tu / su",
+      "ipa": "/jɔː/",
+      "aprox": "yor",
+      "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "Empieza con sonido 'th' y termina en vocal abierta.",
-      "ejemplo": "You are there.",
-      "ejemplo_es": "Tú estás allí."
-    },
-    {
-      "palabra": "it",
-      "traduccion": "ello / eso",
-      "ipa": "/ɪt/",
-      "aprox": "it",
-      "categoria": "Pronombre",
-      "genero": "n.",
-      "plural": "they",
-      "frecuencia": 99,
-      "nota_fonetica": "Vocal corta y cerrada.",
-      "ejemplo": "It is fine.",
-      "ejemplo_es": "Está bien."
+      "ejemplo": "Your car is big.",
+      "ejemplo_es": "Tu coche es grande."
     },
     {
       "palabra": "book",
@@ -103,353 +246,422 @@
       "ipa": "/bʊk/",
       "aprox": "buk",
       "categoria": "Sustantivo",
-      "genero": "m.",
+      "genero": "masculino",
       "plural": "books",
-      "frecuencia": 75,
-      "nota_fonetica": "Doble o corta, labios redondeados.",
-      "ejemplo": "This is a book.",
-      "ejemplo_es": "Esto es un libro."
+      "ejemplo": "I want a new book.",
+      "ejemplo_es": "Quiero un libro nuevo."
     },
     {
-      "palabra": "pen",
-      "traduccion": "bolígrafo",
-      "ipa": "/pɛn/",
-      "aprox": "pen",
+      "palabra": "phone",
+      "traduccion": "teléfono",
+      "ipa": "/fəʊn/",
+      "aprox": "foun",
       "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "pens",
-      "frecuencia": 70,
-      "nota_fonetica": "Sonido similar al español.",
-      "ejemplo": "That is a pen.",
-      "ejemplo_es": "Eso es un bolígrafo."
+      "genero": "masculino",
+      "plural": "phones",
+      "ejemplo": "You need a phone.",
+      "ejemplo_es": "Necesitas un teléfono."
     },
     {
-      "palabra": "table",
-      "traduccion": "mesa",
-      "ipa": "/ˈteɪbl/",
-      "aprox": "téibol",
+      "palabra": "day",
+      "traduccion": "día",
+      "ipa": "/deɪ/",
+      "aprox": "déi",
       "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "tables",
-      "frecuencia": 72,
-      "nota_fonetica": "Acento en la primera sílaba.",
-      "ejemplo": "The table is here.",
-      "ejemplo_es": "La mesa está aquí."
+      "genero": "masculino",
+      "plural": "days",
+      "ejemplo": "Today is a good day.",
+      "ejemplo_es": "Hoy es un buen día."
     },
     {
-      "palabra": "chair",
-      "traduccion": "silla",
-      "ipa": "/tʃeə/",
-      "aprox": "chér",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "chairs",
-      "frecuencia": 68,
-      "nota_fonetica": "Empieza con el sonido 'ch' en inglés.",
-      "ejemplo": "That is a chair.",
-      "ejemplo_es": "Aquello es una silla."
+      "palabra": "to",
+      "traduccion": "a / hacia",
+      "ipa": "/tuː/",
+      "aprox": "tú",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need to go.",
+      "ejemplo_es": "Necesito ir."
     },
     {
-      "palabra": "water",
-      "traduccion": "agua",
-      "ipa": "/ˈwɔːtə/",
-      "aprox": "wóta",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "waters",
-      "frecuencia": 90,
-      "nota_fonetica": "La 't' intervocálica suena suave como una 'd'.",
-      "ejemplo": "This is water.",
-      "ejemplo_es": "Esto es agua."
+      "palabra": "goodbye",
+      "traduccion": "adiós",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "aprox": "gudbai",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Goodbye, my friend.",
+      "ejemplo_es": "Adiós, mi amigo."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I want coffee now, please.",
+      "es": "Quiero café ahora, por favor.",
+      "es_alt": [
+        "Quiero café ya, por favor."
+      ],
+      "nota": "Uso de 'now' para inmediatez y 'please' por educación.",
+      "nativa": "I could really use some coffee right now."
     },
     {
-      "palabra": "house",
-      "traduccion": "casa",
-      "ipa": "/haʊs/",
-      "aprox": "haus",
-      "categoria": "Sustantivo",
-      "genero": "f.",
-      "plural": "houses",
-      "frecuencia": 82,
-      "nota_fonetica": "El diptongo 'ou' suena como 'au'.",
-      "ejemplo": "The house is there.",
-      "ejemplo_es": "La casa está allí."
+      "objetivo": "You need water today.",
+      "es": "Tú necesitas agua hoy.",
+      "es_alt": [
+        "Necesitas agua hoy."
+      ],
+      "nota": "El sujeto 'you' puede omitirse en español, pero en inglés es obligatorio.",
+      "nativa": "You should drink some water today."
     },
     {
-      "palabra": "car",
-      "traduccion": "coche",
-      "ipa": "/kɑː/",
-      "aprox": "kar",
-      "categoria": "Sustantivo",
-      "genero": "m.",
-      "plural": "cars",
-      "frecuencia": 80,
-      "nota_fonetica": "La 'r' final no se pronuncia fuerte.",
-      "ejemplo": "My car is here.",
-      "ejemplo_es": "Mi coche está aquí."
+      "objetivo": "She wants a big house.",
+      "es": "Ella quiere una casa grande.",
+      "es_alt": [
+        "Ella desea una casa grande."
+      ],
+      "nota": "Con he/she/it, el verbo añade 's' (wants).",
+      "nativa": "She's looking for a big house."
+    },
+    {
+      "objetivo": "He needs help here.",
+      "es": "Él necesita ayuda aquí.",
+      "es_alt": [
+        "Él precisa ayuda aquí."
+      ],
+      "nota": "El verbo 'need' también añade 's' en tercera persona.",
+      "nativa": "He needs a hand here."
+    },
+    {
+      "objetivo": "We want more food.",
+      "es": "Nosotros queremos más comida.",
+      "es_alt": [
+        "Queremos más comida."
+      ],
+      "nota": "Combinación de pronombre plural con 'want'.",
+      "nativa": "We could use some more food."
+    },
+    {
+      "objetivo": "They need money today.",
+      "es": "Ellos necesitan dinero hoy.",
+      "es_alt": [
+        "Ellas necesitan dinero hoy."
+      ],
+      "nota": "'They' sirve tanto para ellos como para ellas.",
+      "nativa": "They need some cash today."
+    },
+    {
+      "objetivo": "I need a new phone.",
+      "es": "Necesito un teléfono nuevo.",
+      "es_alt": [
+        "Yo necesito un teléfono nuevo."
+      ],
+      "nota": "El adjetivo 'new' va antes del sustantivo 'phone'.",
+      "nativa": "I'm due for a new phone."
+    },
+    {
+      "objetivo": "You want hot tea.",
+      "es": "Tú quieres té caliente.",
+      "es_alt": [
+        "Quieres té caliente."
+      ],
+      "nota": "Adjetivo 'hot' antes del sustantivo 'tea'.",
+      "nativa": "You'd probably like some hot tea."
+    },
+    {
+      "objetivo": "She needs cold milk.",
+      "es": "Ella necesita leche fría.",
+      "es_alt": [
+        "Ella precisa leche fría."
+      ],
+      "nota": "Tercera persona del verbo need con el adjetivo cold.",
+      "nativa": "She needs some chilled milk."
+    },
+    {
+      "objetivo": "My friend wants a new car.",
+      "es": "Mi amigo quiere un coche nuevo.",
+      "es_alt": [
+        "Mi amiga quiere un coche nuevo."
+      ],
+      "nota": "'My friend' equivale a he o she, por eso usa 'wants'.",
+      "nativa": "My buddy wants a brand new car."
+    },
+    {
+      "objetivo": "Your house is old.",
+      "es": "Tu casa es vieja.",
+      "es_alt": [
+        "Su casa es vieja."
+      ],
+      "nota": "Repaso del verbo 'to be' (is) junto con posesivo.",
+      "nativa": "Your place is a bit old."
+    },
+    {
+      "objetivo": "I want a good book.",
+      "es": "Quiero un buen libro.",
+      "es_alt": [
+        "Yo quiero un buen libro."
+      ],
+      "nota": "Uso del artículo 'a' antes de consonante.",
+      "nativa": "I'm looking for a good read."
+    },
+    {
+      "objetivo": "We need time now.",
+      "es": "Necesitamos tiempo ahora.",
+      "es_alt": [
+        "Nosotros necesitamos tiempo ahora."
+      ],
+      "nota": "Frase directa combinando necesidad y tiempo.",
+      "nativa": "We need some time right now."
+    },
+    {
+      "objetivo": "He wants an old car.",
+      "es": "Él quiere un coche viejo.",
+      "es_alt": [
+        "Él desea un coche viejo."
+      ],
+      "nota": "Se usa 'an' porque 'old' empieza por vocal.",
+      "nativa": "He's into vintage cars."
+    },
+    {
+      "objetivo": "They want bread, please.",
+      "es": "Ellos quieren pan, por favor.",
+      "es_alt": [
+        "Ellas quieren pan, por favor."
+      ],
+      "nota": "Petición educada en plural.",
+      "nativa": "They'd like some bread, please."
+    },
+    {
+      "objetivo": "Today is a good day.",
+      "es": "Hoy es un buen día.",
+      "es_alt": [
+        "Es un buen día hoy."
+      ],
+      "nota": "Combinación natural con vocabulario conocido y nuevo.",
+      "nativa": "It's a lovely day today."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para I ('yo') con el verbo querer",
+      "frase_con_hueco": "I ___ coffee, please.",
+      "infinitivo": "to want",
+      "palabra_objetivo": "want",
+      "solucion": "I want coffee, please.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con I se usa la forma base 'want'."
+    },
+    {
+      "prompt": "Conjuga para She ('ella') con el verbo necesitar",
+      "frase_con_hueco": "She ___ help here.",
+      "infinitivo": "to need",
+      "palabra_objetivo": "needs",
+      "solucion": "She needs help here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En tercera persona singular (she), el verbo añade 's'."
+    },
+    {
+      "prompt": "Conjuga para We ('nosotros') con el verbo querer",
+      "frase_con_hueco": "We ___ a new car.",
+      "infinitivo": "to want",
+      "palabra_objetivo": "want",
+      "solucion": "We want a new car.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con el plural 'we', el verbo no lleva 's'."
+    },
+    {
+      "prompt": "Conjuga para He ('él') con el verbo querer",
+      "frase_con_hueco": "He ___ a big house.",
+      "infinitivo": "to want",
+      "palabra_objetivo": "wants",
+      "solucion": "He wants a big house.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "He es tercera persona singular, por lo que requiere 'wants'."
+    },
+    {
+      "prompt": "Conjuga para They ('ellos') con el verbo necesitar",
+      "frase_con_hueco": "They ___ money today.",
+      "infinitivo": "to need",
+      "palabra_objetivo": "need",
+      "solucion": "They need money today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con 'they' se mantiene la forma base 'need'."
     }
   ],
   "transformaciones": [
     {
-      "base": "This is a book.",
-      "orden": "Cambia 'this' por 'that' para indicar lejanía.",
-      "etiqueta": "Cercanía → Lejanía",
-      "solucion": "That is a book.",
-      "soluciones_alternativas": [
-        "That's a book."
-      ],
-      "nota_gramatical": "'That' se usa para señalar algo que está lejos.",
-      "version_nativa": "That's a book."
+      "base": "I want coffee.",
+      "orden": "Cambia el sujeto de 'I' a 'She'.",
+      "etiqueta": "I → She",
+      "solucion": "She wants coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Al cambiar a 'she', el verbo pasa de 'want' a 'wants'.",
+      "version_nativa": "She would like some coffee."
     },
     {
-      "base": "The pen is here.",
-      "orden": "Cambia 'here' por 'there' para indicar ubicación lejana.",
-      "etiqueta": "Aquí → Allí",
-      "solucion": "The pen is there.",
+      "base": "You need help.",
+      "orden": "Cambia el sujeto de 'You' a 'He'.",
+      "etiqueta": "You → He",
+      "solucion": "He needs help.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "'There' indica que el objeto está en un lugar distante.",
-      "version_nativa": "The pen is there."
+      "nota_gramatical": "El sujeto masculino singular requiere la 's' final en el verbo.",
+      "version_nativa": "He needs a hand."
+    },
+    {
+      "base": "We want water.",
+      "orden": "Cambia el sujeto de 'We' a 'I'.",
+      "etiqueta": "We → I",
+      "solucion": "I want water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pasa de plural a la primera persona singular, manteniendo la forma base.",
+      "version_nativa": "I'd like some water."
+    },
+    {
+      "base": "She needs time.",
+      "orden": "Cambia el sujeto de 'She' a 'They'.",
+      "etiqueta": "She → They",
+      "solucion": "They need time.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Al pasar a plural ('they'), el verbo pierde la 's' final.",
+      "version_nativa": "They need some time."
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y el verbo:",
+      "pasos": [
+        {
+          "prompt_es": "Quiero agua.",
+          "pista_es": "Yo / querer / agua",
+          "solucion": "I want water.",
+          "soluciones_alternativas": [],
+          "version_nativa": "I'd like some water."
+        },
+        {
+          "prompt_es": "Tú quieres café.",
+          "pista_es": "Tú / querer / café",
+          "solucion": "You want coffee.",
+          "soluciones_alternativas": [],
+          "version_nativa": "You'd like some coffee."
+        },
+        {
+          "prompt_es": "Ella quiere té.",
+          "pista_es": "Ella / querer / té",
+          "solucion": "She wants tea.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She'd like some tea."
+        },
+        {
+          "prompt_es": "Ella necesita ayuda.",
+          "pista_es": "Ella / necesitar / ayuda",
+          "solucion": "She needs help.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She needs a hand."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una cafetería local pidiendo una bebida y algo de comer.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide café y agua.",
+        "keywords": [
+          "want",
+          "coffee",
+          "water"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que necesitas pan ahora.",
+        "keywords": [
+          "need",
+          "bread",
+          "now"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hello! What do you want today?",
+    "turnos_locales": [
+      "Here is your coffee.",
+      "Do you need anything else?",
+      "Goodbye, have a good day!"
+    ],
+    "ejemplo_nativo": "I want coffee and water, please. I need bread now. Thanks, goodbye!"
+  },
   "nodos": [
     {
       "id": "en-u3-n1",
-      "titulo": "Señalando objetos cercanos",
-      "icono": "🌱",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "this",
-          "traduccion": "esto / este",
-          "ipa": "/ðɪs/",
-          "aprox": "zis",
-          "categoria": "Pronombre",
-          "genero": "n.",
-          "plural": "these",
-          "nota_fonetica": "La 'th' inicial suena suave.",
-          "ejemplo": "This is a book.",
-          "ejemplo_es": "Esto es un libro."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "This is fine.",
-          "ipa": "/ðɪs ɪz faɪn/",
-          "aprox": "zis iz fain",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Esto está bien.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Eso está bien.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Mi amigo está bien.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'This' se traduce como esto o este por estar cerca."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Esto es un bolígrafo.'",
-          "frase_con_hueco": "___ is a pen.",
-          "palabra_objetivo": "This",
-          "solucion": "This is a pen.",
-          "ipa": "/ðɪs ɪz ə pɛn/",
-          "aprox": "zis iz a pen",
-          "nota_gramatical": "Usa 'this' para referirte a algo que tienes cerca.",
-          "version_nativa": "This is a pen."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "This is my friend.",
-          "solucion": "Este es mi amigo.",
-          "soluciones_alternativas": [
-            "Esta es mi amiga."
-          ],
-          "nota_gramatical": "Combinamos el demostrativo con vocabulario anterior.",
-          "version_nativa": "This is my friend."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "This is water.",
-          "solucion": "This is water.",
-          "nota_gramatical": "Practica la fluidez al unir las palabras.",
-          "version_nativa": "This is water."
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u3-n2",
-      "titulo": "Señalando objetos lejanos",
-      "icono": "🌿",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "that",
-          "traduccion": "eso / ese",
-          "ipa": "/ðæt/",
-          "aprox": "zat",
-          "categoria": "Pronombre",
-          "genero": "n.",
-          "plural": "those",
-          "nota_fonetica": "Vocal abierta y clara.",
-          "ejemplo": "That is a chair.",
-          "ejemplo_es": "Eso es una silla."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "That is a house.",
-          "ipa": "/ðæt ɪz ə haʊs/",
-          "aprox": "zat iz a haus",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Aquello es una casa.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Esto es una casa.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "La casa está aquí.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'That' se usa para referirse a algo que está lejos."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Eso es un coche.'",
-          "frase_con_hueco": "___ is a car.",
-          "palabra_objetivo": "That",
-          "solucion": "That is a car.",
-          "ipa": "/ðæt ɪz ə kɑː/",
-          "aprox": "zat iz a kar",
-          "nota_gramatical": "Usa 'that' para señalar algo distante.",
-          "version_nativa": "That's a car."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "That is a good table.",
-          "solucion": "Esa es una buena mesa.",
-          "soluciones_alternativas": [
-            "Aquella es una buena mesa."
-          ],
-          "nota_gramatical": "El adjetivo 'good' va antes del sustantivo.",
-          "version_nativa": "That's a good table."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "That is fine.",
-          "solucion": "That is fine.",
-          "nota_gramatical": "Mantén la vocal abierta en 'that'.",
-          "version_nativa": "That's fine."
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u3-n3",
-      "titulo": "Ubicación: aquí y allí",
-      "icono": "📍",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "here",
-          "traduccion": "aquí",
-          "ipa": "/hɪə/",
-          "aprox": "jiar",
-          "categoria": "Adverbio",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Aspira la 'h' inicial.",
-          "ejemplo": "My car is here.",
-          "ejemplo_es": "Mi coche está aquí."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "there",
-          "traduccion": "allí",
-          "ipa": "/ðeə/",
-          "aprox": "sear",
-          "categoria": "Adverbio",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "Empieza con sonido 'th'.",
-          "ejemplo": "The house is there.",
-          "ejemplo_es": "La casa está allí."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "My friend is here.",
-          "ipa": "/maɪ frɛnd ɪz hɪə/",
-          "aprox": "mai frend iz jiar",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Mi amigo está aquí.",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Mi amigo está allí.",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Mi colega es bueno.",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "'Here' significa en este lugar (aquí)."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'El libro está allí.'",
-          "frase_con_hueco": "The book is ___.",
-          "palabra_objetivo": "there",
-          "solucion": "The book is there.",
-          "ipa": "/ðə bʊk ɪz ðeə/",
-          "aprox": "ze buk iz sear",
-          "nota_gramatical": "Usa 'there' para indicar que algo está en un sitio lejano.",
-          "version_nativa": "The book's there."
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "Water is here.",
-          "solucion": "El agua está aquí.",
-          "soluciones_alternativas": [
-            "Agua está aquí."
-          ],
-          "nota_gramatical": "El verbo 'is' funciona como 'está' en este contexto.",
-          "version_nativa": "Water is here."
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "The chair is there.",
-          "solucion": "The chair is there.",
-          "nota_gramatical": "Presta atención al contraste entre 'here' y 'there'.",
-          "version_nativa": "The chair's there."
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u3-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u3-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una cafetería local pidiendo una bebida y algo de comer.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide café y agua.",
+            "keywords": [
+              "want",
+              "coffee",
+              "water"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que necesitas pan ahora.",
+            "keywords": [
+              "need",
+              "bread",
+              "now"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hello! What do you want today?",
+        "turnos_locales": [
+          "Here is your coffee.",
+          "Do you need anything else?",
+          "Goodbye, have a good day!"
+        ],
+        "ejemplo_nativo": "I want coffee and water, please. I need bread now. Thanks, goodbye!"
+      }
     }
   ]
 }

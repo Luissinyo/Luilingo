@@ -1,98 +1,243 @@
 {
   "id": "en-u5",
   "etapa_num": 1,
-  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
-  "titulo": "Unidad 5: Cualidades cotidianas",
-  "descripcion": "Aprende pares de adjetivos frecuentes para describir personas y cosas.",
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 5: Negar y preguntar con verbos",
+  "descripcion": "Domina la negación y las preguntas directas usando los auxiliares do y does.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El verbo to be significa tanto ser como estar. Los adjetivos van antes del sustantivo (big house) o detrás del verbo to be (the house is big).",
-    "tabla_verbo": {
-      "infinitivo": "to be (ser / estar)",
-      "raiz": "be",
-      "conjugaciones": [
-        {
-          "persona": "I",
-          "terminacion": "am",
-          "ejemplo": "I am big"
-        },
-        {
-          "persona": "you / we / they",
-          "terminacion": "are",
-          "ejemplo": "You are good"
-        },
-        {
-          "persona": "he / she / it",
-          "terminacion": "is",
-          "ejemplo": "It is new"
-        }
-      ]
-    },
+    "regla_clave": "Para negar verbos de acción en presente, usamos 'don't' (o 'doesn't' para he/she/it) antes del verbo. Para hacer preguntas, colocamos 'Do' o 'Does' al principio de la oración.",
     "conectores": [
       {
-        "palabra": "very",
-        "funcion": "muy",
-        "uso": "It is very big"
+        "palabra": "do",
+        "funcion": "Auxiliar para formar preguntas en presente",
+        "uso": "Do you want water?"
       },
       {
-        "palabra": "not",
-        "funcion": "no",
-        "uso": "It is not old"
+        "palabra": "don't",
+        "funcion": "Auxiliar para negar verbos en presente",
+        "uso": "I don't like coffee."
       }
     ]
   },
+  "verbos": [
+    {
+      "infinitivo": "to want",
+      "traduccion": "querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "want",
+          "ejemplo": "I want more water.",
+          "ejemplo_es": "Quiero más agua."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "want",
+          "ejemplo": "You want a book.",
+          "ejemplo_es": "Tú quieres un libro."
+        },
+        {
+          "persona": "he / she / it (él / ella / eso)",
+          "forma": "wants",
+          "ejemplo": "She wants coffee.",
+          "ejemplo_es": "Ella quiere café."
+        },
+        {
+          "persona": "we / they (nosotros / ellos)",
+          "forma": "want",
+          "ejemplo": "They want food.",
+          "ejemplo_es": "Ellos quieren comida."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to have",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "have",
+          "ejemplo": "I have a car.",
+          "ejemplo_es": "Tengo un coche."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "have",
+          "ejemplo": "You have money.",
+          "ejemplo_es": "Tienes dinero."
+        },
+        {
+          "persona": "he / she / it (él / ella / eso)",
+          "forma": "has",
+          "ejemplo": "He has a dog.",
+          "ejemplo_es": "Él tiene un perro."
+        },
+        {
+          "persona": "we / they (nosotros / ellos)",
+          "forma": "have",
+          "ejemplo": "We have time.",
+          "ejemplo_es": "Tenemos tiempo."
+        }
+      ]
+    }
+  ],
   "vocabulario": [
     {
-      "palabra": "big",
-      "traduccion": "grande",
-      "ipa": "/bɪɡ/",
-      "aprox": "big",
-      "categoria": "Adjetivo",
+      "palabra": "want",
+      "traduccion": "querer",
+      "ipa": "/wɒnt/",
+      "aprox": "wónt",
+      "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 95,
-      "nota_fonetica": "vocal corta y cerrada.",
-      "ejemplo": "The house is big.",
-      "ejemplo_es": "La casa es grande."
+      "ejemplo": "I want water.",
+      "ejemplo_es": "Quiero agua."
     },
     {
-      "palabra": "small",
-      "traduccion": "pequeño",
-      "ipa": "/smɔːl/",
-      "aprox": "smol",
-      "categoria": "Adjetivo",
+      "palabra": "have",
+      "traduccion": "tener",
+      "ipa": "/hæv/",
+      "aprox": "jáv",
+      "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 90,
-      "nota_fonetica": "la a suena redondeada.",
-      "ejemplo": "It is a small car.",
-      "ejemplo_es": "Es un coche pequeño."
+      "ejemplo": "I have a car.",
+      "ejemplo_es": "Tengo un coche."
     },
     {
-      "palabra": "new",
-      "traduccion": "nuevo",
-      "ipa": "/njuː/",
-      "aprox": "niu",
-      "categoria": "Adjetivo",
+      "palabra": "like",
+      "traduccion": "gustar",
+      "ipa": "/laɪk/",
+      "aprox": "láik",
+      "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 88,
-      "nota_fonetica": "empieza con sonido i breve.",
-      "ejemplo": "The book is new.",
-      "ejemplo_es": "El libro es nuevo."
+      "ejemplo": "I like coffee.",
+      "ejemplo_es": "Me gusta el café."
     },
     {
-      "palabra": "old",
-      "traduccion": "viejo",
-      "ipa": "/əʊld/",
-      "aprox": "óuld",
-      "categoria": "Adjetivo",
+      "palabra": "know",
+      "traduccion": "saber / conocer",
+      "ipa": "/noʊ/",
+      "aprox": "nóu",
+      "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "frecuencia": 85,
-      "nota_fonetica": "diptongo o-u suave.",
-      "ejemplo": "The chair is old.",
-      "ejemplo_es": "La silla es vieja."
+      "ejemplo": "I know you.",
+      "ejemplo_es": "Te conozco."
+    },
+    {
+      "palabra": "see",
+      "traduccion": "ver",
+      "ipa": "/siː/",
+      "aprox": "sí",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I see a dog.",
+      "ejemplo_es": "Veo un perro."
+    },
+    {
+      "palabra": "go",
+      "traduccion": "ir",
+      "ipa": "/ɡoʊ/",
+      "aprox": "góu",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I go there.",
+      "ejemplo_es": "Voy allí."
+    },
+    {
+      "palabra": "work",
+      "traduccion": "trabajar",
+      "ipa": "/wɜːrk/",
+      "aprox": "wörk",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You work today.",
+      "ejemplo_es": "Trabajas hoy."
+    },
+    {
+      "palabra": "eat",
+      "traduccion": "comer",
+      "ipa": "/iːt/",
+      "aprox": "ít",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We eat food.",
+      "ejemplo_es": "Comemos comida."
+    },
+    {
+      "palabra": "drink",
+      "traduccion": "beber",
+      "ipa": "/drɪŋk/",
+      "aprox": "drink",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They drink milk.",
+      "ejemplo_es": "Beben leche."
+    },
+    {
+      "palabra": "speak",
+      "traduccion": "hablar",
+      "ipa": "/spiːk/",
+      "aprox": "spík",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I speak English.",
+      "ejemplo_es": "Hablo inglés."
+    },
+    {
+      "palabra": "live",
+      "traduccion": "vivir",
+      "ipa": "/lɪv/",
+      "aprox": "liv",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I live here.",
+      "ejemplo_es": "Vivo aquí."
+    },
+    {
+      "palabra": "say",
+      "traduccion": "decir",
+      "ipa": "/seɪ/",
+      "aprox": "séy",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Say yes.",
+      "ejemplo_es": "Di que sí."
+    },
+    {
+      "palabra": "make",
+      "traduccion": "hacer / crear",
+      "ipa": "/meɪk/",
+      "aprox": "méik",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You make food.",
+      "ejemplo_es": "Haces comida."
+    },
+    {
+      "palabra": "take",
+      "traduccion": "tomar / llevar",
+      "ipa": "/teɪk/",
+      "aprox": "téik",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Take this.",
+      "ejemplo_es": "Toma esto."
     },
     {
       "palabra": "good",
@@ -102,467 +247,422 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 99,
-      "nota_fonetica": "u breve.",
-      "ejemplo": "You are good.",
-      "ejemplo_es": "Tú eres bueno."
+      "ejemplo": "It is good.",
+      "ejemplo_es": "Es bueno."
     },
     {
       "palabra": "bad",
       "traduccion": "malo",
       "ipa": "/bæd/",
-      "aprox": "bad",
+      "aprox": "bád",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 80,
-      "nota_fonetica": "a abierta.",
-      "ejemplo": "It is not bad.",
-      "ejemplo_es": "No es malo."
+      "ejemplo": "That is bad.",
+      "ejemplo_es": "Eso es malo."
     },
     {
-      "palabra": "easy",
-      "traduccion": "fácil",
-      "ipa": "/ˈiːzi/",
-      "aprox": "ísi",
+      "palabra": "happy",
+      "traduccion": "feliz",
+      "ipa": "/ˈhæpi/",
+      "aprox": "japi",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 78,
-      "nota_fonetica": "i larga inicial.",
-      "ejemplo": "It is easy.",
-      "ejemplo_es": "Es fácil."
+      "ejemplo": "I am happy.",
+      "ejemplo_es": "Estoy feliz."
     },
     {
-      "palabra": "difficult",
-      "traduccion": "difícil",
-      "ipa": "/ˈdɪfɪkəlt/",
-      "aprox": "dífikalt",
+      "palabra": "sad",
+      "traduccion": "triste",
+      "ipa": "/sæd/",
+      "aprox": "sád",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "frecuencia": 75,
-      "nota_fonetica": "acento en la primera sílaba.",
-      "ejemplo": "The book is difficult.",
-      "ejemplo_es": "El libro es difícil."
+      "ejemplo": "She is sad.",
+      "ejemplo_es": "Ella está triste."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "I don't want coffee.",
+      "es": "No quiero café.",
+      "es_alt": [
+        "No deseo café."
+      ],
+      "nota": "Uso de don't para negar el verbo want en primera persona.",
+      "nativa": ""
     },
     {
-      "palabra": "fast",
-      "traduccion": "rápido",
-      "ipa": "/fɑːst/",
-      "aprox": "fast",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 70,
-      "nota_fonetica": "a amplia.",
-      "ejemplo": "The car is fast.",
-      "ejemplo_es": "El coche es rápido."
+      "objetivo": "Do you want water?",
+      "es": "¿Quieres agua?",
+      "es_alt": [
+        "¿Deseas agua?"
+      ],
+      "nota": "Pregunta directa con el auxiliar Do.",
+      "nativa": ""
     },
     {
-      "palabra": "slow",
-      "traduccion": "lento",
-      "ipa": "/sləʊ/",
-      "aprox": "slóu",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 68,
-      "nota_fonetica": "sl inicial marcado.",
-      "ejemplo": "It is slow.",
-      "ejemplo_es": "Es lento."
+      "objetivo": "I don't have money.",
+      "es": "No tengo dinero.",
+      "es_alt": [
+        "No cuento con dinero."
+      ],
+      "nota": "Negación común con el verbo have.",
+      "nativa": "I'm broke."
     },
     {
-      "palabra": "clean",
-      "traduccion": "limpio",
-      "ipa": "/kliːn/",
-      "aprox": "kliin",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 72,
-      "nota_fonetica": "i larga.",
-      "ejemplo": "The table is clean.",
-      "ejemplo_es": "La mesa está limpia."
+      "objetivo": "Do you have a car?",
+      "es": "¿Tienes coche?",
+      "es_alt": [
+        "¿Tienes carro?",
+        "¿Tiene un automóvil?"
+      ],
+      "nota": "Pregunta sobre posesión.",
+      "nativa": ""
     },
     {
-      "palabra": "dirty",
-      "traduccion": "sucio",
-      "ipa": "/ˈdɜːti/",
-      "aprox": "dérti",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "frecuencia": 65,
-      "nota_fonetica": "er suave.",
-      "ejemplo": "It is dirty.",
-      "ejemplo_es": "Está sucio."
+      "objetivo": "She doesn't like tea.",
+      "es": "A ella no le gusta el té.",
+      "es_alt": [
+        "No le gusta el té a ella."
+      ],
+      "nota": "Uso de doesn't para la tercera persona del singular (she).",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Does he work here?",
+      "es": "¿Trabaja él aquí?",
+      "es_alt": [
+        "¿Él trabaja aquí?"
+      ],
+      "nota": "Pregunta en tercera persona con Does.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I don't know.",
+      "es": "No lo sé.",
+      "es_alt": [
+        "No sé."
+      ],
+      "nota": "Frase ultra frecuente con don't.",
+      "nativa": "Beats me."
+    },
+    {
+      "objetivo": "Do you speak English?",
+      "es": "¿Hablas inglés?",
+      "es_alt": [
+        "¿Habla usted inglés?"
+      ],
+      "nota": "Pregunta esencial para viajeros.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "We don't eat meat.",
+      "es": "Nosotros no comemos carne.",
+      "es_alt": [
+        "No comemos carne."
+      ],
+      "nota": "Negación en plural con don't.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Do they live in that house?",
+      "es": "¿Viven ellos en esa casa?",
+      "es_alt": [
+        "¿Viven en esa casa?"
+      ],
+      "nota": "Combinación de pregunta con demostrativo y sustantivo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "I don't see the dog.",
+      "es": "No veo al perro.",
+      "es_alt": [
+        "No veo el perro."
+      ],
+      "nota": "Negación con el verbo see y artículo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Does she have a cat?",
+      "es": "¿Tiene ella un gato?",
+      "es_alt": [
+        "¿Tiene un gato?"
+      ],
+      "nota": "Pregunta de posesión en tercera persona femenina.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "You don't understand.",
+      "es": "No entiendes.",
+      "es_alt": [
+        "No comprende."
+      ],
+      "nota": "Negación directa con pronombre tú/usted.",
+      "nativa": "You've got it wrong."
+    },
+    {
+      "objetivo": "Do you need help?",
+      "es": "¿Necesitas ayuda?",
+      "es_alt": [
+        "¿Necesita ayuda?"
+      ],
+      "nota": "Pregunta de cortesía muy útil.",
+      "nativa": "You right there?"
+    },
+    {
+      "objetivo": "I don't like this food.",
+      "es": "No me gusta esta comida.",
+      "es_alt": [
+        "Esta comida no me gusta."
+      ],
+      "nota": "Negación combinada con demostrativo y sustantivo.",
+      "nativa": ""
+    },
+    {
+      "objetivo": "Do we have time today?",
+      "es": "¿Tenemos tiempo hoy?",
+      "es_alt": [
+        "¿Hay tiempo hoy?"
+      ],
+      "nota": "Pregunta sobre disponibilidad.",
+      "nativa": "Got time today?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para negar con I ('No quiero café')",
+      "frase_con_hueco": "I ___ want coffee.",
+      "infinitivo": "to want",
+      "palabra_objetivo": "don't",
+      "solucion": "I don't want coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa don't para negar verbos de acción en primera persona."
+    },
+    {
+      "prompt": "Conjuga la pregunta para you ('¿Tienes un coche?')",
+      "frase_con_hueco": "___ you have a car?",
+      "infinitivo": "to have",
+      "palabra_objetivo": "Do",
+      "solucion": "Do you have a car?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa Do al inicio para formar preguntas con you."
+    },
+    {
+      "prompt": "Conjuga para negar con she ('A ella no le gusta')",
+      "frase_con_hueco": "She ___ like tea.",
+      "infinitivo": "to like",
+      "palabra_objetivo": "doesn't",
+      "solucion": "She doesn't like tea.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En tercera persona singular (she), el auxiliar negativo es doesn't."
+    },
+    {
+      "prompt": "Conjuga la pregunta para he ('¿Trabaja él aquí?')",
+      "frase_con_hueco": "___ he work here?",
+      "infinitivo": "to work",
+      "palabra_objetivo": "Does",
+      "solucion": "Does he work here?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Para preguntar con he, she o it, usamos Does."
+    },
+    {
+      "prompt": "Conjuga para negar con we ('No sabemos')",
+      "frase_con_hueco": "We ___ know.",
+      "infinitivo": "to know",
+      "palabra_objetivo": "don't",
+      "solucion": "We don't know.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El plural we utiliza don't para la negación."
     }
   ],
   "transformaciones": [
     {
-      "base": "The house is big",
-      "orden": "Pasa la frase a negativa",
+      "base": "I want water.",
+      "orden": "Cambia a negativo",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "The house is not big",
-      "soluciones_alternativas": [
-        "The house isn't big"
-      ],
-      "nota_gramatical": "Añade 'not' después del verbo to be.",
-      "version_nativa": "The house isn't big"
+      "solucion": "I don't want water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade don't antes del verbo principal.",
+      "version_nativa": ""
+    },
+    {
+      "base": "You have a dog.",
+      "orden": "Convierte en pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Do you have a dog?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se coloca Do al inicio de la oración.",
+      "version_nativa": ""
+    },
+    {
+      "base": "She likes coffee.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "She doesn't like coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa doesn't y el verbo principal vuelve a su forma base.",
+      "version_nativa": ""
+    },
+    {
+      "base": "They speak English.",
+      "orden": "Convierte en pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Do they speak English?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone Do para formar la pregunta con they.",
+      "version_nativa": ""
     }
   ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Quiero agua.",
+          "pista_es": "Afirmativo I",
+          "solucion": "I want water.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "No quiero agua.",
+          "pista_es": "Negativo I",
+          "solucion": "I don't want water.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "¿Quieres agua?",
+          "pista_es": "Pregunta you",
+          "solucion": "Do you want water?",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "Ella quiere agua.",
+          "pista_es": "Afirmativo she",
+          "solucion": "She wants water.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una cafetería y conversas con otra persona sobre lo que quieren pedir.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda y di lo que quieres",
+        "keywords": [
+          "want",
+          "coffee"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si la otra persona tiene dinero o necesita algo",
+        "keywords": [
+          "have",
+          "money"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Despídete amablemente",
+        "keywords": [
+          "goodbye",
+          "thanks"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hello! Do you want coffee today?",
+    "turnos_locales": [
+      "I don't want coffee, thanks.",
+      "Do you have money for water?",
+      "Goodbye, my friend!"
+    ],
+    "ejemplo_nativo": "Hi! Yes, I want coffee, but I don't have much time. Thanks, goodbye!"
+  },
   "nodos": [
     {
       "id": "en-u5-n1",
-      "titulo": "Tamaño y estado",
-      "icono": "🏡",
+      "titulo": "Vocabulario A",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "big",
-          "traduccion": "grande",
-          "ipa": "/bɪɡ/",
-          "aprox": "big",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "vocal corta.",
-          "ejemplo": "The house is big.",
-          "ejemplo_es": "La casa es grande."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "small",
-          "traduccion": "pequeño",
-          "ipa": "/smɔːl/",
-          "aprox": "smol",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "a redondeada.",
-          "ejemplo": "It is a small car.",
-          "ejemplo_es": "Es un coche pequeño."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "new",
-          "traduccion": "nuevo",
-          "ipa": "/njuː/",
-          "aprox": "niu",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "i breve inicial.",
-          "ejemplo": "The book is new.",
-          "ejemplo_es": "El libro es nuevo."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "old",
-          "traduccion": "viejo",
-          "ipa": "/əʊld/",
-          "aprox": "óuld",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "diptongo suave.",
-          "ejemplo": "The chair is old.",
-          "ejemplo_es": "La silla es vieja."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "The house is big",
-          "ipa": "/ðə haʊs ɪz bɪɡ/",
-          "aprox": "de jaus iz big",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "La casa es grande",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "La casa es pequeña",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "La casa es nueva",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Big significa grande."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'El libro es nuevo'",
-          "frase_con_hueco": "The book is ___",
-          "palabra_objetivo": "new",
-          "solucion": "The book is new",
-          "ipa": "/ðə bʊk ɪz njuː/",
-          "aprox": "de buk iz niu",
-          "nota_gramatical": "Coloca el adjetivo después del verbo is.",
-          "version_nativa": "The book is new"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is a small car",
-          "solucion": "Es un coche pequeño",
-          "soluciones_alternativas": [
-            "Es un auto pequeño"
-          ],
-          "nota_gramatical": "El artículo 'a' va antes del adjetivo y el sustantivo.",
-          "version_nativa": "It's a small car"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "The chair is old",
-          "solucion": "The chair is old",
-          "nota_gramatical": "Pronuncia 'old' alargando la o.",
-          "version_nativa": "The chair is old"
-        }
-      ]
+      "rol": "vocab_a",
+      "rondas": 3
     },
     {
       "id": "en-u5-n2",
-      "titulo": "Juicio y dificultad",
-      "icono": "⚖️",
+      "titulo": "Gimnasio de Verbos",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "good",
-          "traduccion": "bueno",
-          "ipa": "/ɡʊd/",
-          "aprox": "gud",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "u breve.",
-          "ejemplo": "You are good.",
-          "ejemplo_es": "Tú eres bueno."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "bad",
-          "traduccion": "malo",
-          "ipa": "/bæd/",
-          "aprox": "bad",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "a abierta.",
-          "ejemplo": "It is not bad.",
-          "ejemplo_es": "No es malo."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "easy",
-          "traduccion": "fácil",
-          "ipa": "/ˈiːzi/",
-          "aprox": "ísi",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "i larga.",
-          "ejemplo": "It is easy.",
-          "ejemplo_es": "Es fácil."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "difficult",
-          "traduccion": "difícil",
-          "ipa": "/ˈdɪfɪkəlt/",
-          "aprox": "dífikalt",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "acento al inicio.",
-          "ejemplo": "The book is difficult.",
-          "ejemplo_es": "El libro es difícil."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "It is easy",
-          "ipa": "/ɪt ɪz ˈiːzi/",
-          "aprox": "it iz ísi",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "Es fácil",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Es difícil",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "Es bueno",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Easy significa fácil."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'Tú eres bueno'",
-          "frase_con_hueco": "You are ___",
-          "palabra_objetivo": "good",
-          "solucion": "You are good",
-          "ipa": "/juː ɑːr ɡʊd/",
-          "aprox": "iu ar gud",
-          "nota_gramatical": "Usa 'are' con el pronombre you.",
-          "version_nativa": "You're good"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is not bad",
-          "solucion": "No es malo",
-          "soluciones_alternativas": [
-            "No está mal"
-          ],
-          "nota_gramatical": "La negación 'not' se coloca justo detrás de 'is'.",
-          "version_nativa": "It isn't bad"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "The book is difficult",
-          "solucion": "The book is difficult",
-          "nota_gramatical": "Marca bien las consonantes de difficult.",
-          "version_nativa": "The book's difficult"
-        }
-      ]
+      "rol": "verbos",
+      "rondas": 3
     },
     {
       "id": "en-u5-n3",
-      "titulo": "Velocidad y limpieza",
-      "icono": "⚡",
+      "titulo": "Vocabulario B",
+      "icono": "🧱",
       "tipo": "ejercicios",
-      "ejercicios": [
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "fast",
-          "traduccion": "rápido",
-          "ipa": "/fɑːst/",
-          "aprox": "fast",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "a amplia.",
-          "ejemplo": "The car is fast.",
-          "ejemplo_es": "El coche es rápido."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "slow",
-          "traduccion": "lento",
-          "ipa": "/sləʊ/",
-          "aprox": "slóu",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "sl inicial.",
-          "ejemplo": "It is slow.",
-          "ejemplo_es": "Es lento."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "clean",
-          "traduccion": "limpio",
-          "ipa": "/kliːn/",
-          "aprox": "kliin",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "i larga.",
-          "ejemplo": "The table is clean.",
-          "ejemplo_es": "La mesa está limpia."
-        },
-        {
-          "tipo": "intro_concepto",
-          "icono": "✨",
-          "palabra": "dirty",
-          "traduccion": "sucio",
-          "ipa": "/ˈdɜːti/",
-          "aprox": "dérti",
-          "categoria": "Adjetivo",
-          "genero": "",
-          "plural": "",
-          "nota_fonetica": "er suave.",
-          "ejemplo": "It is dirty.",
-          "ejemplo_es": "Está sucio."
-        },
-        {
-          "tipo": "oido_concepto",
-          "audio_texto": "The car is fast",
-          "ipa": "/ðə kɑːr ɪz fɑːst/",
-          "aprox": "de car iz fast",
-          "prompt": "Escucha y elige el significado:",
-          "opciones": [
-            {
-              "icono": "🎯",
-              "etiqueta": "El coche es rápido",
-              "correcta": true
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "El coche es lento",
-              "correcta": false
-            },
-            {
-              "icono": "🔹",
-              "etiqueta": "El coche está limpio",
-              "correcta": false
-            }
-          ],
-          "explicacion_error": "Fast significa rápido."
-        },
-        {
-          "tipo": "hueco_activo",
-          "prompt": "Completa en Inglés: 'La mesa está limpia'",
-          "frase_con_hueco": "The table is ___",
-          "palabra_objetivo": "clean",
-          "solucion": "The table is clean",
-          "ipa": "/ðə ˈteɪbl ɪz kliːn/",
-          "aprox": "de teibl iz kliin",
-          "nota_gramatical": "Recuerda que to be sirve para ser o estar.",
-          "version_nativa": "The table's clean"
-        },
-        {
-          "tipo": "traduccion_lectura",
-          "frase_objetivo": "It is dirty",
-          "solucion": "Está sucio",
-          "soluciones_alternativas": [
-            "Es sucio"
-          ],
-          "nota_gramatical": "Utiliza 'It' como sujeto para objetos o conceptos.",
-          "version_nativa": "It's dirty"
-        },
-        {
-          "tipo": "pronunciacion",
-          "audio_texto": "The car is fast",
-          "solucion": "The car is fast",
-          "nota_gramatical": "Conecta la r de car con el sonido siguiente.",
-          "version_nativa": "The car is fast"
-        }
-      ]
+      "rol": "vocab_b",
+      "rondas": 3
+    },
+    {
+      "id": "en-u5-n4",
+      "titulo": "Contexto y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u5-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una cafetería y conversas con otra persona sobre lo que quieren pedir.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda y di lo que quieres",
+            "keywords": [
+              "want",
+              "coffee"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si la otra persona tiene dinero o necesita algo",
+            "keywords": [
+              "have",
+              "money"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Despídete amablemente",
+            "keywords": [
+              "goodbye",
+              "thanks"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hello! Do you want coffee today?",
+        "turnos_locales": [
+          "I don't want coffee, thanks.",
+          "Do you have money for water?",
+          "Goodbye, my friend!"
+        ],
+        "ejemplo_nativo": "Hi! Yes, I want coffee, but I don't have much time. Thanks, goodbye!"
+      }
     }
   ]
 }
