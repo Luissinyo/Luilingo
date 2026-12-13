@@ -338,17 +338,7 @@ function setupTabs() {
   });
 }
 
-async function loadCourse(path) {
-  try {
-    const sep = path.includes("?") ? "&" : "?";
-    const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
-    state.course = await res.json();
-    populateVoiceSelector();
-    renderRoadmap();
-  } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el idioma.</p>`;
-  }
-}
+
 
 // === GLOSARIO INTERACTIVO PALABRA POR PALABRA ===
 function renderInteractiveSentence(container, sentence, glosario = {}) {
@@ -1778,17 +1768,43 @@ function handleSRSResult(card, isOk) {
 }
 
 // === CUADERNO VIVO MINIMALISTA (ACORDEÓN) ===
+function isEntryForActiveCourse(entry) {
+  if (!state.course) return true;
+  const activeBase = state.course.idioma_codigo.slice(0, 2).toLowerCase();
+  if (entry.langCode) {
+    return entry.langCode.slice(0, 2).toLowerCase() === activeBase;
+  }
+  const name = (entry.idioma || "").toLowerCase();
+  if (name.startsWith("español")) return activeBase === "es";
+  if (name.startsWith("inglés") || name.startsWith("ingles")) return activeBase === "en";
+  return true;
+}
+
+async function loadCourse(path) {
+  try {
+    const sep = path.includes("?") ? "&" : "?";
+    const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
+    state.course = await res.json();
+    populateVoiceSelector();
+    updateBadges();
+    renderNotebook();
+    renderRoadmap();
+  } catch (e) {
+    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el idioma.</p>`;
+  }
+}
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v =>
-      !query ||
-      v.palabra.toLowerCase().includes(query) ||
-      v.traduccion.toLowerCase().includes(query)
+      isEntryForActiveCourse(v) &&
+      (!query ||
+        v.palabra.toLowerCase().includes(query) ||
+        v.traduccion.toLowerCase().includes(query))
     );
 
     if (!filtered.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${query ? "Sin resultados." : "Las palabras nuevas que aprendas aparecerán aquí."}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${query ? "Sin resultados." : "Las palabras nuevas de este idioma aparecerán aquí."}</p>`;
       return;
     }
 
@@ -1826,11 +1842,12 @@ function renderNotebook() {
   }
 
   if (state.notebookTab === "grammar") {
-    if (!state.notebook.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">Las reglas y verbos de cada unidad aparecerán aquí.</p>`;
+    const filteredGrammar = state.notebook.filter(isEntryForActiveCourse);
+    if (!filteredGrammar.length) {
+      el.notebookEntries.innerHTML = `<p class="empty-state">Las reglas y verbos de este idioma aparecerán aquí.</p>`;
       return;
     }
-    el.notebookEntries.innerHTML = state.notebook.map(entry => `
+    el.notebookEntries.innerHTML = filteredGrammar.map(entry => `
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group">
@@ -1862,12 +1879,13 @@ function renderNotebook() {
 
   if (state.notebookTab === "connectors") {
     const allConnectors = [];
-    state.notebook.forEach(entry => {
-      (entry.teoria.conectores || []).forEach(c => allConnectors.push({ ...c, langCode: entry.langCode || "en-GB" }));
+    state.notebook.filter(isEntryForActiveCourse).forEach(entry => {
+      const resolvedLang = entry.langCode || ((entry.idioma || "").toLowerCase().startsWith("español") ? "es-ES" : state.course.idioma_codigo);
+      (entry.teoria.conectores || []).forEach(c => allConnectors.push({ ...c, langCode: resolvedLang }));
     });
 
     if (!allConnectors.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">Aún no has desbloqueado conectores.</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">Aún no has desbloqueado conectores en este idioma.</p>`;
       return;
     }
 
@@ -1895,7 +1913,9 @@ function renderNotebook() {
 }
 
 function updateBadges() {
-  el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
+  const activeVocab = state.vocabList.filter(isEntryForActiveCourse).length;
+  const activeGrammar = state.notebook.filter(isEntryForActiveCourse).length;
+  el.notebookCount.textContent = activeVocab + activeGrammar;
   const dueCount = state.srsCards.filter(c => c.dueAt <= Date.now()).length;
   el.reviewCount.textContent = dueCount;
 }
