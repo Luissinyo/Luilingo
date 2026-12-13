@@ -1,0 +1,109 @@
+{
+  "id": "en-u2",
+  "titulo": "Unidad 2: Plurales y 3ª persona (he / she)",
+  "descripcion": "Domina plurales regulares/irregulares (person/people), '-s', 'has' y 'doesn't'.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Los sustantivos en inglés forman el plural con '-s', salvo irregulares frecuentes (person -> people). Con he/she/it el verbo añade '-s' (wants, needs), 'have' cambia a 'has' y la negación usa 'doesn't' + verbo base.",
+    "tabla_verbo": {
+      "infinitivo": "3ª persona (he / she)",
+      "raiz": "want / have",
+      "conjugaciones": [
+        { "persona": "He / She (regular)", "terminacion": "s (wants / needs)", "ejemplo": "She wants two books." },
+        { "persona": "He / She (have)", "terminacion": " -> has", "ejemplo": "He has many friends." },
+        { "persona": "Negativo (he/she)", "terminacion": "doesn't + base", "ejemplo": "She doesn't need coffee." }
+      ]
+    },
+    "conectores": [
+      { "palabra": "also", "funcion": "También", "uso": "She also has two books." },
+      { "palabra": "with", "funcion": "Con (compañía)", "uso": "I work with good people." }
+    ]
+  },
+  "vocabulario": [
+    { "palabra": "she", "traduccion": "ella", "ipa": "/ʃiː/", "aprox": "shi", "categoria": "Pronombre", "genero": "f.", "frecuencia": 11, "ejemplo": "She wants water.", "ejemplo_es": "Ella quiere agua." },
+    { "palabra": "he", "traduccion": "él", "ipa": "/hiː/", "aprox": "ji", "categoria": "Pronombre", "genero": "m.", "frecuencia": 12, "ejemplo": "He has time.", "ejemplo_es": "Él tiene tiempo." },
+    { "palabra": "person", "traduccion": "persona", "ipa": "/ˈpɜː.sən/", "aprox": "pér-son", "categoria": "Sustantivo", "plural": "people", "frecuencia": 13, "ejemplo": "One person needs help.", "ejemplo_es": "Una persona necesita ayuda." },
+    { "palabra": "people", "traduccion": "personas / gente", "ipa": "/ˈpiː.pəl/", "aprox": "pí-pol", "categoria": "Sustantivo (plural)", "plural": "people (siempre plural)", "frecuencia": 14, "ejemplo": "Many people want coffee.", "ejemplo_es": "Mucha gente quiere café." },
+    { "palabra": "book", "traduccion": "libro", "ipa": "/bʊk/", "aprox": "buk", "categoria": "Sustantivo", "plural": "books", "frecuencia": 15, "ejemplo": "She has two books.", "ejemplo_es": "Ella tiene dos libros." },
+    { "palabra": "friend", "traduccion": "amigo / amiga", "ipa": "/frend/", "aprox": "frend", "categoria": "Sustantivo", "plural": "friends", "frecuencia": 16, "ejemplo": "He has two friends.", "ejemplo_es": "Él tiene dos amigos." },
+    { "palabra": "doesn't", "traduccion": "no (3ª persona)", "ipa": "/ˈdʌz.ənt/", "aprox": "dá-sent", "categoria": "Negación", "frecuencia": 17, "ejemplo": "She doesn't want coffee.", "ejemplo_es": "Ella no quiere café." }
+  ],
+  "transformaciones": [
+    {
+      "base": "I have one book.",
+      "orden": "Pasa el sustantivo a plural usando 'two' (dos)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "I have two books.",
+      "nota_gramatical": "El plural regular añade '-s' al sustantivo ('book' -> 'books').",
+      "version_nativa": "I've got two books."
+    },
+    {
+      "base": "I want coffee.",
+      "orden": "Cambia el sujeto a 3ª persona femenino ('She')",
+      "etiqueta": "I → She",
+      "solucion": "She wants coffee.",
+      "nota_gramatical": "Con 'he / she / it' el verbo en presente lleva '-s'.",
+      "version_nativa": "She'd love a coffee."
+    },
+    {
+      "base": "She wants water.",
+      "orden": "Pasa esta frase de 3ª persona a negativo",
+      "etiqueta": "Negativo (3ª pers.)",
+      "solucion": "She doesn't want water.",
+      "soluciones_alternativas": ["She does not want water."],
+      "nota_gramatical": "'Doesn't' absorbe la '-s' y el verbo principal vuelve a su forma base ('want').",
+      "version_nativa": "She doesn't want any water."
+    }
+  ],
+  "nodos": [
+    {
+      "id": "en-u2-n1",
+      "titulo": "Plurales y género",
+      "icono": "👥",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        { "tipo": "intro_concepto", "icono": "🧑", "palabra": "person", "traduccion": "persona (plural: people)", "ipa": "/ˈpɜː.sən/", "aprox": "pér-son", "categoria": "Sustantivo", "plural": "people", "nota_fonetica": "Su plural habitual es 'people' (/ˈpiː.pəl/).", "ejemplo": "Many people need time.", "ejemplo_es": "Mucha gente necesita tiempo." },
+        { "tipo": "intro_concepto", "icono": "📚", "palabra": "book", "traduccion": "libro (plural: books)", "ipa": "/bʊk/", "aprox": "buk", "categoria": "Sustantivo", "plural": "books", "nota_fonetica": "Vocal corta y cerrada; plural regular añadiendo '-s'.", "ejemplo": "I have two books.", "ejemplo_es": "Tengo dos libros." },
+        { "tipo": "intro_concepto", "icono": "👩", "palabra": "she", "traduccion": "ella", "ipa": "/ʃiː/", "aprox": "shi", "categoria": "Pronombre", "genero": "f.", "nota_fonetica": "Suena como pedir silencio ('shh') seguido de 'i' larga.", "ejemplo": "She wants two books.", "ejemplo_es": "Ella quiere dos libros." },
+        {
+          "tipo": "transformacion",
+          "base": "I have one book.",
+          "orden": "Pasa a plural usando 'two' (dos)",
+          "etiqueta": "Singular → Plural",
+          "solucion": "I have two books.",
+          "nota_gramatical": "Los sustantivos regulares añaden '-s' en plural.",
+          "version_nativa": "I've got two books."
+        }
+      ]
+    },
+    {
+      "id": "en-u2-n2",
+      "titulo": "Has, doesn't y gente",
+      "icono": "🔄",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        { "tipo": "intro_concepto", "icono": "👥", "palabra": "people", "traduccion": "personas / gente (siempre plural)", "ipa": "/ˈpiː.pəl/", "aprox": "pí-pol", "categoria": "Sustantivo (plural)", "plural": "people", "nota_fonetica": "En inglés 'people' siempre lleva verbo en plural ('people want').", "ejemplo": "Many people want coffee.", "ejemplo_es": "Mucha gente quiere café." },
+        { "tipo": "intro_concepto", "icono": "🚫", "palabra": "doesn't", "traduccion": "no (auxiliar 3ª persona)", "ipa": "/ˈdʌz.ənt/", "aprox": "dá-sent", "categoria": "Negación", "nota_fonetica": "Se usa solo con he / she / it; el verbo siguiente va SIN '-s'.", "ejemplo": "She doesn't have time.", "ejemplo_es": "Ella no tiene tiempo." },
+        {
+          "tipo": "transformacion",
+          "base": "She wants water.",
+          "orden": "Pasa esta frase a negativo (3ª persona)",
+          "etiqueta": "Negativo (3ª pers.)",
+          "solucion": "She doesn't want water.",
+          "soluciones_alternativas": ["She does not want water."],
+          "nota_gramatical": "Usa 'doesn't' y quita la '-s' del verbo principal.",
+          "version_nativa": "She doesn't feel like water."
+        },
+        {
+          "tipo": "transformacion",
+          "base": "I have a friend.",
+          "orden": "Cambia el sujeto a 'He' y pasa 'friend' a plural con 'two'",
+          "etiqueta": "3ª persona + Plural",
+          "solucion": "He has two friends.",
+          "nota_gramatical": "'Have' es irregular en 3ª persona ('has') y 'friend' añade '-s'.",
+          "version_nativa": "He's got two friends."
+        }
+      ]
+    }
+  ]
+}

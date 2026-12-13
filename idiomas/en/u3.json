@@ -1,0 +1,103 @@
+{
+  "id": "en-u3",
+  "titulo": "Unidad 3: Conectores de contraste y causa",
+  "descripcion": "Enlaza frases fluidas con 'although', 'because' y 'so' y ponlo a prueba en charla.",
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Usa 'although' para contraste, 'because' para causa y 'so' para consecuencia directa. Mantén siempre el sujeto en cada cláusula.",
+    "tabla_verbo": {
+      "infinitivo": "to work (trabajar)",
+      "raiz": "work",
+      "conjugaciones": [
+        { "persona": "I / You", "terminacion": " (work)", "ejemplo": "I work every morning." },
+        { "persona": "He / She / It", "terminacion": "s", "ejemplo": "She works from home." },
+        { "persona": "We / They", "terminacion": " (work)", "ejemplo": "They work together." }
+      ]
+    },
+    "conectores": [
+      { "palabra": "although", "funcion": "Contraste (aunque)", "uso": "Although I am tired, I work." },
+      { "palabra": "so", "funcion": "Consecuencia (así que)", "uso": "I am busy, so I don't have time." },
+      { "palabra": "because", "funcion": "Causa (porque)", "uso": "I need coffee because I am tired." }
+    ]
+  },
+  "vocabulario": [
+    { "palabra": "although", "traduccion": "aunque", "ipa": "/ɔːlˈðəʊ/", "aprox": "ol-zóu", "categoria": "Conector", "frecuencia": 18, "ejemplo": "Although I am tired, I work today.", "ejemplo_es": "Aunque estoy cansado, trabajo hoy." },
+    { "palabra": "work", "traduccion": "trabajar / trabajo", "ipa": "/wɜːk/", "aprox": "uerk", "categoria": "Verbo motor", "frecuencia": 19, "ejemplo": "She works every day.", "ejemplo_es": "Ella trabaja cada día." },
+    { "palabra": "busy", "traduccion": "ocupado/a", "ipa": "/ˈbɪz.i/", "aprox": "bí-si", "categoria": "Adjetivo", "frecuencia": 20, "ejemplo": "I am busy today.", "ejemplo_es": "Estoy ocupado hoy." },
+    { "palabra": "because", "traduccion": "porque", "ipa": "/bɪˈkɒz/", "aprox": "bi-kós", "categoria": "Conector", "frecuencia": 21, "ejemplo": "I need coffee because I work late.", "ejemplo_es": "Necesito café porque trabajo tarde." },
+    { "palabra": "so", "traduccion": "así que / por tanto", "ipa": "/səʊ/", "aprox": "sou", "categoria": "Conector", "frecuencia": 22, "ejemplo": "I am busy, so I don't have time.", "ejemplo_es": "Estoy ocupado, así que no tengo tiempo." }
+  ],
+  "transformaciones": [
+    {
+      "base": "I work every day.",
+      "orden": "Cambia el sujeto a 'She' (3ª persona)",
+      "etiqueta": "I → She",
+      "solucion": "She works every day.",
+      "nota_gramatical": "Añade '-s' al verbo en 3ª persona singular ('works').",
+      "version_nativa": "She works every single day."
+    },
+    {
+      "base": "He works late.",
+      "orden": "Pasa esta frase a negativo",
+      "etiqueta": "Negativo (3ª pers.)",
+      "solucion": "He doesn't work late.",
+      "soluciones_alternativas": ["He does not work late."],
+      "nota_gramatical": "Usa 'doesn't' y quita la '-s' final de 'work'.",
+      "version_nativa": "He doesn't usually stay late at work."
+    }
+  ],
+  "nodos": [
+    {
+      "id": "en-u3-n1",
+      "titulo": "Lectura, dictado y molde",
+      "icono": "📖",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "Although it is raining, she walks to work every day.",
+          "solucion": "Aunque está lloviendo, ella camina al trabajo cada día.",
+          "soluciones_alternativas": ["Aunque esta lloviendo ella camina al trabajo todos los dias", "Aunque llueve ella camina al trabajo cada dia"],
+          "nota_gramatical": "El clima lleva sujeto 'it' ('it is raining') y la 3ª persona añade '-s' ('she walks').",
+          "version_nativa": "Even though it's pouring, she walks to work every single day."
+        },
+        {
+          "tipo": "dictado",
+          "audio_texto": "I am busy today, so I don't have time.",
+          "solucion": "I am busy today, so I don't have time.",
+          "nota_gramatical": "Une la situación con la consecuencia usando 'so'.",
+          "version_nativa": "I'm swamped today, so I haven't got any time."
+        },
+        {
+          "tipo": "molde",
+          "prompt": "Traduce: 'Aunque estoy cansado, trabajo hoy.'",
+          "molde": "[Although] + [I am] + tired, [I work] + today.",
+          "solucion": "Although I am tired, I work today.",
+          "nota_gramatical": "Mantén el sujeto 'I' en ambas partes de la oración.",
+          "version_nativa": "Even though I'm exhausted, I'm working today."
+        }
+      ]
+    },
+    {
+      "id": "en-u3-n2",
+      "titulo": "Charla por misiones",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "conversacion": {
+        "contexto_es": "Un compañero te invita a tomar algo hoy. Sostén una mini-charla de 3 turnos cumpliendo las misiones:",
+        "misiones": [
+          { "id": "m1", "texto": "Di si quieres o no café/agua", "keywords": ["want", "coffee", "water"] },
+          { "id": "m2", "texto": "Explica tu motivo con 'because', 'so' o 'but'", "keywords": ["because", "so", "but", "although"] },
+          { "id": "m3", "texto": "Menciona si tienes tiempo o trabajo", "keywords": ["time", "work", "busy", "tomorrow"] }
+        ],
+        "pregunta_inicial": "Hey! Do you want to grab a coffee today?",
+        "turnos_locales": [
+          "Oh, I see! Are you busy with work today, or do you have some time?",
+          "Makes sense! What about tomorrow morning — do you have time then?",
+          "Sounds good! Have a great day and see you soon."
+        ],
+        "ejemplo_nativo": "I want coffee, but I don't have time today because I work late, so maybe tomorrow!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "idioma_base": "es-ES",
+  "idioma_codigo": "en-GB",
+  "idioma_nombre": "Inglés",
+  "objetivo_palabras": 1500,
+  "reglas_motor": {
+    "sujeto_obligatorio": true,
+    "detectar_tiempos_en": true,
+    "contracciones": {
+      "i'm": "i am",
+      "you're": "you are",
+      "he's": "he is",
+      "she's": "she is",
+      "it's": "it is",
+      "we're": "we are",
+      "they're": "they are",
+      "don't": "do not",
+      "doesn't": "does not",
+      "didn't": "did not",
+      "can't": "cannot",
+      "won't": "will not",
+      "isn't": "is not",
+      "aren't": "are not"
+    },
+    "pronombres": ["i", "you", "he", "she", "it", "we", "they"],
+    "articulos": ["a", "an", "the"],
+    "preposiciones": ["to", "in", "on", "at", "for", "of", "with", "from"]
+  },
+  "glosario_base": {
+    "i": "yo", "you": "tú / vosotros", "he": "él", "she": "ella", "it": "ello / esto",
+    "we": "nosotros", "they": "ellos", "want": "querer", "wants": "quiere (3ª pers.)",
+    "need": "necesitar", "needs": "necesita", "work": "trabajar / trabajo", "works": "trabaja (3ª pers.)",
+    "have": "tener", "has": "tiene (3ª pers.)", "walk": "caminar", "walks": "camina (3ª pers.)",
+    "water": "agua", "coffee": "café", "time": "tiempo", "today": "hoy", "tomorrow": "mañana",
+    "every": "cada", "day": "día", "busy": "ocupado/a", "tired": "cansado/a", "late": "tarde",
+    "although": "aunque", "because": "porque", "so": "así que", "but": "pero",
+    "and": "y", "or": "o", "not": "no", "no": "no", "don't": "no (auxiliar presente)",
+    "doesn't": "no (auxiliar 3ª pers.)", "am": "soy / estoy", "is": "es / está", "are": "eres / estás / son",
+    "do": "(auxiliar pregunta)", "does": "(auxiliar 3ª pers.)", "person": "persona",
+    "people": "personas / gente", "book": "libro", "books": "libros", "friend": "amigo/a",
+    "friends": "amigos/as", "one": "uno", "two": "dos", "many": "muchos/as", "please": "por favor"
+  },
+  "secciones": [
+    {
+      "id": "en-etapa-1",
+      "titulo": "Etapa 1: Motores básicos y comunicación directa",
+      "unidades": [
+        {
+          "id": "en-u1",
+          "titulo": "Unidad 1: Querer, tener, negar y preguntar",
+          "descripcion": "Domina los verbos motor base, la negación con 'don't' y preguntas con 'Do you...?'.",
+          "color": "#8b5cf6",
+          "archivo": "u1.json",
+          "nodos": [
+            { "id": "en-u1-n1", "titulo": "Anclaje y oído", "icono": "🌱", "tipo": "ejercicios" },
+            { "id": "en-u1-n2", "titulo": "Negación y ráfaga", "icono": "🧩", "tipo": "ejercicios" },
+            { "id": "en-u1-n3", "titulo": "Tener, necesitar y preguntar", "icono": "⚡", "tipo": "ejercicios" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-etapa-2",
+      "titulo": "Etapa 2: Personas, plurales y cantidades",
+      "unidades": [
+        {
+          "id": "en-u2",
+          "titulo": "Unidad 2: Plurales y 3ª persona (he / she)",
+          "descripcion": "Domina plurales regulares/irregulares (person/people), '-s', 'has' y 'doesn't'.",
+          "color": "#10b981",
+          "archivo": "u2.json",
+          "nodos": [
+            { "id": "en-u2-n1", "titulo": "Plurales y género", "icono": "👥", "tipo": "ejercicios" },
+            { "id": "en-u2-n2", "titulo": "Has, doesn't y gente", "icono": "🔄", "tipo": "ejercicios" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-etapa-3",
+      "titulo": "Etapa 3: Rutina, cohesión y conversación real",
+      "unidades": [
+        {
+          "id": "en-u3",
+          "titulo": "Unidad 3: Conectores de contraste y causa",
+          "descripcion": "Enlaza frases fluidas con 'although', 'because' y 'so' y ponlo a prueba en charla.",
+          "color": "#3b82f6",
+          "archivo": "u3.json",
+          "nodos": [
+            { "id": "en-u3-n1", "titulo": "Lectura, dictado y molde", "icono": "📖", "tipo": "ejercicios" },
+            { "id": "en-u3-n2", "titulo": "Charla por misiones", "icono": "💬", "tipo": "conversacion" }
+          ]
+        }
+      ]
+    }
+  ]
+}
