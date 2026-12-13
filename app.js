@@ -7,6 +7,7 @@ const SRS_INTERVALS_MS = {
 
 const state = {
   course: null,
+  activeLangKey: "",
   activeUnit: null,
   activeNode: null,
   currentExerciseIndex: 0,
@@ -29,10 +30,11 @@ const state = {
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
   selectedVoicesByLang: JSON.parse(localStorage.getItem("lc_voices_by_lang") || "{}"),
-  completedNodes: JSON.parse(localStorage.getItem("lc_completed") || "[]"),
-  notebook: JSON.parse(localStorage.getItem("lc_notebook") || "[]"),
-  vocabList: JSON.parse(localStorage.getItem("lc_vocab") || "[]"),
-  srsCards: JSON.parse(localStorage.getItem("lc_srs") || "[]")
+  // Estado aislado del idioma activo (se carga dinámicamente al elegir curso)
+  completedNodes: [],
+  notebook: [],
+  vocabList: [],
+  srsCards: []
 };
 
 const CORE_GLOSSARY = {
@@ -112,6 +114,7 @@ const el = {
   nbSearchWrapper: document.getElementById("nb-search-wrapper"),
   nbSearch: document.getElementById("nb-search"),
   notebookEntries: document.getElementById("notebook-entries"),
+  btnClearData: document.getElementById("btn-clear-data"),
   reviewSessionArea: document.getElementById("review-session-area"),
   wordTooltip: document.getElementById("word-tooltip"),
   guideModal: document.getElementById("guide-modal"),
@@ -143,33 +146,147 @@ document.addEventListener("DOMContentLoaded", () => {
     window.speechSynthesis.onvoiceschanged = populateVoiceSelector;
   }
 
-  migrateLegacyReviews();
+  migrateToIsolatedLanguages();
   setupTabs();
   setupEventListeners();
   updateAiButtonUI();
-  updateBadges();
-  renderNotebook();
-  renderSRSView();
+
+  // Restaurar el último curso seleccionado si existe en el selector
+  const savedCoursePath = localStorage.getItem("lc_active_course");
+  if (savedCoursePath && Array.from(el.langSelector.options).some(opt => opt.value === savedCoursePath)) {
+    el.langSelector.value = savedCoursePath;
+  }
+
   loadCourse(el.langSelector.value);
 });
 
-function migrateLegacyReviews() {
-  const legacy = JSON.parse(localStorage.getItem("lc_reviews") || "[]");
-  if (legacy.length && !state.srsCards.length) {
-    legacy.forEach(item => {
-      upsertSRSCard({
-        id: `phrase::${item.solucion.toLowerCase()}`,
+// =========================================================================
+// ALMACENAMIENTO AISLADO POR IDIOMA
+// =========================================================================
+
+function getLangBucketKey(langCode) {
+  return `lc_progress_${langCode}`;
+}
+
+function readLangBucket(langCode) {
+  try {
+    const raw = localStorage.getItem(getLangBucketKey(langCode));
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        completedNodes: Array.isArray(parsed.completedNodes) ? parsed.completedNodes : [],
+        notebook: Array.isArray(parsed.notebook) ? parsed.notebook : [],
+        vocabList: Array.isArray(parsed.vocabList) ? parsed.vocabList : [],
+        srsCards: Array.isArray(parsed.srsCards) ? parsed.srsCards : []
+      };
+    }
+  } catch (e) {}
+  return { completedNodes: [], notebook: [], vocabList: [], srsCards: [] };
+}
+
+function writeLangBucket(langCode, bucket) {
+  if (!langCode) return;
+  localStorage.setItem(getLangBucketKey(langCode), JSON.stringify(bucket));
+}
+
+function loadLanguageState(langCode) {
+  state.activeLangKey = langCode;
+  const bucket = readLangBucket(langCode);
+  state.completedNodes = bucket.completedNodes;
+  state.notebook = bucket.notebook;
+  state.vocabList = bucket.vocabList;
+  state.srsCards = bucket.srsCards;
+}
+
+function saveLanguageState() {
+  if (!state.activeLangKey) return;
+  writeLangBucket(state.activeLangKey, {
+    completedNodes: state.completedNodes,
+    notebook: state.notebook,
+    vocabList: state.vocabList,
+    srsCards: state.srsCards
+  });
+}
+
+// Migración única desde el almacenamiento compartido antiguo hacia contenedores por idioma
+function migrateToIsolatedLanguages() {
+  const oldCompleted = JSON.parse(localStorage.getItem("lc_completed") || "[]");
+  const oldNotebook = JSON.parse(localStorage.getItem("lc_notebook") || "[]");
+  const oldVocab = JSON.parse(localStorage.getItem("lc_vocab") || "[]");
+  const oldSrs = JSON.parse(localStorage.getItem("lc_srs") || "[]");
+  const oldReviews = JSON.parse(localStorage.getItem("lc_reviews") || "[]");
+
+  const hasLegacy = oldCompleted.length || oldNotebook.length || oldVocab.length || oldSrs.length || oldReviews.length;
+  if (!hasLegacy) return;
+
+  const inferLang = (item, fallbackId = "") => {
+    if (item && item.langCode) return item.langCode;
+    const name = (item?.idioma || "").toLowerCase();
+    if (name.startsWith("español") || fallbackId.startsWith("es-") || fallbackId.startsWith("es-ES::")) return "es-ES";
+    return "en-GB";
+  };
+
+  const buckets = {};
+  const ensureBucket = (code) => {
+    if (!buckets[code]) buckets[code] = readLangBucket(code);
+    return buckets[code];
+  };
+
+  oldCompleted.forEach(nodeId => {
+    const code = nodeId.startsWith("es-") ? "es-ES" : "en-GB";
+    const b = ensureBucket(code);
+    if (!b.completedNodes.includes(nodeId)) b.completedNodes.push(nodeId);
+  });
+
+  oldNotebook.forEach(entry => {
+    const code = inferLang(entry, entry.id);
+    const b = ensureBucket(code);
+    if (!b.notebook.some(x => x.id === entry.id)) {
+      b.notebook.push({ ...entry, langCode: code });
+    }
+  });
+
+  oldVocab.forEach(v => {
+    const code = inferLang(v, v.key);
+    const b = ensureBucket(code);
+    if (!b.vocabList.some(x => x.key === v.key)) {
+      b.vocabList.push({ ...v, langCode: code });
+    }
+  });
+
+  oldSrs.forEach(c => {
+    const code = inferLang(c, c.id);
+    const b = ensureBucket(code);
+    if (!b.srsCards.some(x => x.id === c.id)) {
+      b.srsCards.push({ ...c, langCode: code });
+    }
+  });
+
+  oldReviews.forEach(rev => {
+    const b = ensureBucket("en-GB");
+    const id = `phrase::${rev.solucion.toLowerCase()}`;
+    if (!b.srsCards.some(x => x.id === id)) {
+      b.srsCards.push({
+        id,
         tipo: "frase",
-        target: item.solucion,
-        spanish: item.prompt,
-        ejemplo: item.solucion,
-        ejemplo_es: item.prompt,
+        langCode: "en-GB",
+        target: rev.solucion,
+        spanish: rev.prompt,
+        ejemplo: rev.solucion,
+        ejemplo_es: rev.prompt,
         box: 1,
-        dueNow: true
+        dueAt: Date.now()
       });
-    });
-    localStorage.removeItem("lc_reviews");
-  }
+    }
+  });
+
+  Object.entries(buckets).forEach(([code, data]) => writeLangBucket(code, data));
+
+  localStorage.removeItem("lc_completed");
+  localStorage.removeItem("lc_notebook");
+  localStorage.removeItem("lc_vocab");
+  localStorage.removeItem("lc_srs");
+  localStorage.removeItem("lc_reviews");
 }
 
 function escapeHtml(str = "") {
@@ -233,7 +350,7 @@ function populateVoiceSelector() {
   const base = langCode.slice(0, 2).toLowerCase();
   const voices = getVoicesForLang(langCode);
 
-  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Nativa del móvil)</option>` +
+  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Nativa del dispositivo)</option>` +
     voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
   el.ttsVoiceSelect.value = state.selectedVoicesByLang[base] || "";
 }
@@ -257,53 +374,6 @@ function speakCustom(text, langCode, rate = 0.92) {
   } else {
     runSpeak();
   }
-}
-
-function speakText(text, rate = 1.0) {
-  if (state.cantListenMode) return;
-  speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate);
-}
-
-function getBestVoice(langCode) {
-  const voices = getAvailableVoicesForLang(langCode);
-  if (!voices.length) return null;
-
-  if (state.selectedVoicesByLang) {
-    const manual = voices.find(v => v.voiceURI === state.selectedVoicesByLang);
-    if (manual) return manual;
-  }
-
-  let best = voices[0];
-  let bestScore = -99;
-  voices.forEach(v => {
-    let score = 0;
-    if (v.lang.toLowerCase() === (langCode || "").toLowerCase()) score += 10;
-    if (/google|natural|neural|enhanced|premium|daniel|libby|sonia|ryan/i.test(v.name)) score += 8;
-    if (/espeak|compact/i.test(v.name)) score -= 6;
-    if (score > bestScore) { bestScore = score; best = v; }
-  });
-  return best;
-}
-
-function populateVoiceSelector() {
-  if (!el.ttsVoiceSelect) return;
-  const langCode = state.course ? state.course.idioma_codigo : "en-GB";
-  const voices = getAvailableVoicesForLang(langCode);
-  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Mejor disponible)</option>` +
-    voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
-  el.ttsVoiceSelect.value = state.selectedVoicesByLang;
-}
-
-function speakCustom(text, langCode, rate = 0.92) {
-  if (!("speechSynthesis" in window) || !text) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
-  u.lang = targetLang;
-  const voice = getBestVoice(targetLang);
-  if (voice) u.voice = voice;
-  u.rate = rate;
-  window.speechSynthesis.speak(u);
 }
 
 function speakText(text, rate = 1.0) {
@@ -338,7 +408,44 @@ function setupTabs() {
   });
 }
 
+async function loadCourse(path) {
+  localStorage.setItem("lc_active_course", path);
+  try {
+    const sep = path.includes("?") ? "&" : "?";
+    const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
+    state.course = await res.json();
 
+    const langKey = state.course.idioma_codigo || path;
+    loadLanguageState(langKey);
+
+    // Resetear filtros y vistas temporales al cambiar de idioma
+    state.notebookSearch = "";
+    if (el.nbSearch) el.nbSearch.value = "";
+    state.srsPracticeAll = false;
+    state.srsIndex = 0;
+
+    if (el.btnClearData) {
+      el.btnClearData.textContent = `Reiniciar progreso de ${state.course.idioma_nombre}`;
+    }
+
+    // Si estaba dentro de una lección, volver a la ruta del nuevo idioma
+    if (!el.activeLessonView.classList.contains("hidden")) {
+      stopSpeechRecognition();
+      window.speechSynthesis.cancel();
+      el.activeLessonView.classList.add("hidden");
+      el.mainTabs.classList.remove("hidden");
+      document.getElementById("path-view").classList.add("active");
+    }
+
+    populateVoiceSelector();
+    updateBadges();
+    renderNotebook();
+    renderSRSView();
+    renderRoadmap();
+  } catch (e) {
+    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el idioma.</p>`;
+  }
+}
 
 // === GLOSARIO INTERACTIVO PALABRA POR PALABRA ===
 function renderInteractiveSentence(container, sentence, glosario = {}) {
@@ -499,9 +606,9 @@ function openUnitGuide(unit) {
   el.guideModal.classList.remove("hidden");
 }
 
-// === GUARDADO EN CUADERNO Y EN SISTEMA SRS ===
+// === GUARDADO EN CUADERNO Y EN SISTEMA SRS (AISLADOS POR IDIOMA) ===
 function saveUnitToNotebook(unit) {
-  const exists = state.notebook.some(item => item.id === unit.id && item.idioma === state.course.idioma_nombre);
+  const exists = state.notebook.some(item => item.id === unit.id);
   if (!exists) {
     state.notebook.push({
       id: unit.id,
@@ -510,25 +617,26 @@ function saveUnitToNotebook(unit) {
       titulo: unit.titulo,
       teoria: unit.teoria
     });
-    localStorage.setItem("lc_notebook", JSON.stringify(state.notebook));
   }
 
   if (Array.isArray(unit.vocabulario)) {
-    unit.vocabulario.forEach(v => saveVocabItem(v));
+    unit.vocabulario.forEach(v => saveVocabItem(v, false));
   }
+
+  saveLanguageState();
   updateBadges();
   renderNotebook();
 }
 
-function saveVocabItem(item) {
+function saveVocabItem(item, shouldPersist = true) {
   if (!item || !item.palabra) return;
-  const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+  const langCode = state.course ? state.course.idioma_codigo : state.activeLangKey;
   const key = `${langCode}::${item.palabra.toLowerCase()}`;
   const exists = state.vocabList.some(v => v.key === key);
   if (!exists) {
     state.vocabList.unshift({
       key,
-      idioma: state.course ? state.course.idioma_nombre : "Inglés",
+      idioma: state.course ? state.course.idioma_nombre : "",
       langCode,
       palabra: item.palabra,
       traduccion: item.traduccion || "",
@@ -538,10 +646,8 @@ function saveVocabItem(item) {
       ejemplo: item.ejemplo || "",
       ejemplo_es: item.ejemplo_es || ""
     });
-    localStorage.setItem("lc_vocab", JSON.stringify(state.vocabList));
   }
 
-  // Registrar también en el SRS (Caja 1, listo para repasar tras 12h o en repaso adelantado)
   upsertSRSCard({
     id: key,
     tipo: "vocab",
@@ -554,13 +660,16 @@ function saveVocabItem(item) {
     ejemplo_es: item.ejemplo_es || "",
     box: 1,
     dueNow: false
-  });
+  }, false, false);
 
-  updateBadges();
-  renderNotebook();
+  if (shouldPersist) {
+    saveLanguageState();
+    updateBadges();
+    renderNotebook();
+  }
 }
 
-function upsertSRSCard(cardData, resetToBox1 = false) {
+function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
   const idx = state.srsCards.findIndex(c => c.id === cardData.id);
   if (idx >= 0) {
     if (resetToBox1) {
@@ -574,8 +683,10 @@ function upsertSRSCard(cardData, resetToBox1 = false) {
       dueAt: cardData.dueNow ? Date.now() : Date.now() + 12 * 3600 * 1000
     });
   }
-  localStorage.setItem("lc_srs", JSON.stringify(state.srsCards));
-  updateBadges();
+  if (shouldPersist) {
+    saveLanguageState();
+    updateBadges();
+  }
 }
 
 // === INICIO Y FLUJO DE LECCIÓN ===
@@ -646,7 +757,6 @@ function renderCurrentExercise() {
   state.spokenText = "";
   el.speechTranscript.textContent = "Pulsa el micrófono para pronunciar";
 
-  // Ocultar bloques previos
   el.introCardArea.classList.add("hidden");
   el.audioChoiceArea.classList.add("hidden");
   el.clozeBox.classList.add("hidden");
@@ -874,7 +984,7 @@ function getCurrentAudioText(ex) {
   return ex.audio_texto || ex.frase_objetivo || ex.palabra || ex.solucion;
 }
 
-// === MICRÓFONO (LECCIÓN Y CHAT) ===
+// === MICRÓFONO ===
 function toggleSpeechRecognition() {
   if (state.isRecording) { stopSpeechRecognition(); return; }
   startRecognitionInstance((text) => {
@@ -1481,7 +1591,6 @@ async function handleChatSubmit() {
   const misiones = conv.misiones || [];
   const normMsg = normalize(msg);
 
-  // Detección local de keywords por misión
   misiones.forEach(m => {
     if (!state.completedMissions.includes(m.id)) {
       const hit = (m.keywords || []).some(kw => normMsg.includes(normalize(kw)));
@@ -1539,7 +1648,6 @@ Responde SOLO en JSON:
     }
   }
 
-  // Modo Local de 3 turnos
   const localReplies = conv.turnos_locales || [conv.respuesta_bot || "Got it! Tell me more.", "Thanks! See you soon."];
   const botReply = localReplies[Math.min(state.localChatTurn, localReplies.length - 1)];
   state.localChatTurn++;
@@ -1573,13 +1681,13 @@ function finishChatSession(summaryEs, nativeExample) {
 function completeCurrentNode() {
   if (!state.completedNodes.includes(state.activeNode.id)) {
     state.completedNodes.push(state.activeNode.id);
-    localStorage.setItem("lc_completed", JSON.stringify(state.completedNodes));
+    saveLanguageState();
   }
   exitLesson();
 }
 
 // =========================================================================
-// ENTRENADOR SRS (REPASO ESPACIADO CON ESCALADA DE DIFICULTAD)
+// ENTRENADOR SRS (AISLADO POR IDIOMA)
 // =========================================================================
 
 function getDueSRSCards() {
@@ -1592,7 +1700,7 @@ function renderSRSView() {
   const total = state.srsCards.length;
 
   if (!total) {
-    el.reviewSessionArea.innerHTML = `<p class="empty-state">Aún no tienes palabras en tu cola de repaso. Completa el primer nodo de la ruta para empezar.</p>`;
+    el.reviewSessionArea.innerHTML = `<p class="empty-state">Aún no tienes palabras en tu cola de repaso para este idioma. Completa el primer nodo de la ruta para empezar.</p>`;
     return;
   }
 
@@ -1601,7 +1709,7 @@ function renderSRSView() {
       <div class="intro-card" style="text-align:center;">
         <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
         <h3 style="margin-bottom:0.35rem;">Estás al día</h3>
-        <p class="modal-desc">Tienes ${total} elementos programados en tu memoria a largo plazo.</p>
+        <p class="modal-desc">Tienes ${total} elementos programados en ${escapeHtml(state.course ? state.course.idioma_nombre : "este idioma")}.</p>
         <button id="btn-srs-practice-all" class="pill-btn">⚡ Repasar adelantado (${total})</button>
       </div>
     `;
@@ -1616,13 +1724,9 @@ function renderSRSView() {
   if (state.srsIndex >= due.length) state.srsIndex = 0;
   const card = due[state.srsIndex];
   const box = card.box || 1;
-
-  // Nivel de exigencia según Caja de Leitner:
-  // Caja 1: Oído (reconocimiento) | Caja 2: Hueco en contexto | Caja 3+: Producción desde español
   const modeLabel = box === 1 ? "Caja 1 · Oído" : box === 2 ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
 
   if (box === 1) {
-    // Generar 2 distractores desde vocabList / CORE_GLOSSARY
     const pool = state.vocabList
       .filter(v => v.traduccion && v.traduccion.toLowerCase() !== card.spanish.toLowerCase())
       .map(v => v.traduccion);
@@ -1700,13 +1804,12 @@ function renderSRSView() {
       handleSRSResult(card, isOk);
     });
   } else {
-    // Caja 3+ (o frases): Producción activa desde español
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta">
         <span class="pill-tag">${modeLabel}</span>
         <span class="step-label">${state.srsIndex + 1} / ${due.length}</span>
       </div>
-      <p class="prompt-text">Produce en ${escapeHtml(state.course ? state.course.idioma_nombre : "inglés")}:</p>
+      <p class="prompt-text">Produce en ${escapeHtml(state.course ? state.course.idioma_nombre : "este idioma")}:</p>
       <div class="rafaga-box">
         <div class="rafaga-prompt">${escapeHtml(card.spanish)}</div>
       </div>
@@ -1740,7 +1843,7 @@ function handleSRSResult(card, isOk) {
       state.srsCards[realIdx].box = 1;
       state.srsCards[realIdx].dueAt = Date.now();
     }
-    localStorage.setItem("lc_srs", JSON.stringify(state.srsCards));
+    saveLanguageState();
     updateBadges();
   }
 
@@ -1767,40 +1870,14 @@ function handleSRSResult(card, isOk) {
   });
 }
 
-// === CUADERNO VIVO MINIMALISTA (ACORDEÓN) ===
-function isEntryForActiveCourse(entry) {
-  if (!state.course) return true;
-  const activeBase = state.course.idioma_codigo.slice(0, 2).toLowerCase();
-  if (entry.langCode) {
-    return entry.langCode.slice(0, 2).toLowerCase() === activeBase;
-  }
-  const name = (entry.idioma || "").toLowerCase();
-  if (name.startsWith("español")) return activeBase === "es";
-  if (name.startsWith("inglés") || name.startsWith("ingles")) return activeBase === "en";
-  return true;
-}
-
-async function loadCourse(path) {
-  try {
-    const sep = path.includes("?") ? "&" : "?";
-    const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
-    state.course = await res.json();
-    populateVoiceSelector();
-    updateBadges();
-    renderNotebook();
-    renderRoadmap();
-  } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el idioma.</p>`;
-  }
-}
+// === CUADERNO VIVO MINIMALISTA (AISLADO POR IDIOMA) ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v =>
-      isEntryForActiveCourse(v) &&
-      (!query ||
-        v.palabra.toLowerCase().includes(query) ||
-        v.traduccion.toLowerCase().includes(query))
+      !query ||
+      v.palabra.toLowerCase().includes(query) ||
+      v.traduccion.toLowerCase().includes(query)
     );
 
     if (!filtered.length) {
@@ -1842,12 +1919,11 @@ function renderNotebook() {
   }
 
   if (state.notebookTab === "grammar") {
-    const filteredGrammar = state.notebook.filter(isEntryForActiveCourse);
-    if (!filteredGrammar.length) {
+    if (!state.notebook.length) {
       el.notebookEntries.innerHTML = `<p class="empty-state">Las reglas y verbos de este idioma aparecerán aquí.</p>`;
       return;
     }
-    el.notebookEntries.innerHTML = filteredGrammar.map(entry => `
+    el.notebookEntries.innerHTML = state.notebook.map(entry => `
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group">
@@ -1879,9 +1955,9 @@ function renderNotebook() {
 
   if (state.notebookTab === "connectors") {
     const allConnectors = [];
-    state.notebook.filter(isEntryForActiveCourse).forEach(entry => {
-      const resolvedLang = entry.langCode || ((entry.idioma || "").toLowerCase().startsWith("español") ? "es-ES" : state.course.idioma_codigo);
-      (entry.teoria.conectores || []).forEach(c => allConnectors.push({ ...c, langCode: resolvedLang }));
+    state.notebook.forEach(entry => {
+      const langCode = entry.langCode || (state.course ? state.course.idioma_codigo : "en-GB");
+      (entry.teoria.conectores || []).forEach(c => allConnectors.push({ ...c, langCode }));
     });
 
     if (!allConnectors.length) {
@@ -1913,14 +1989,12 @@ function renderNotebook() {
 }
 
 function updateBadges() {
-  const activeVocab = state.vocabList.filter(isEntryForActiveCourse).length;
-  const activeGrammar = state.notebook.filter(isEntryForActiveCourse).length;
-  el.notebookCount.textContent = activeVocab + activeGrammar;
+  el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
   const dueCount = state.srsCards.filter(c => c.dueAt <= Date.now()).length;
   el.reviewCount.textContent = dueCount;
 }
 
-// === EVENT LISTENERS Y AGILIDAD CON TECLADO ===
+// === EVENT LISTENERS ===
 function setupEventListeners() {
   document.addEventListener("click", (e) => {
     const speakBtn = e.target.closest("[data-speak]");
@@ -1946,7 +2020,6 @@ function setupEventListeners() {
     hideWordTooltip();
   });
 
-  // Enviar respuesta con Enter y avanzar al siguiente ejercicio con Enter
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
@@ -1994,15 +2067,15 @@ function setupEventListeners() {
     el.aiModal.classList.remove("hidden");
   });
 
-    document.getElementById("btn-test-voice")?.addEventListener("click", () => {
-      const langCode = state.course ? state.course.idioma_codigo : "en-GB";
-      const base = langCode.slice(0, 2).toLowerCase();
-      state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
-      const sample = base === "es"
-        ? "Hola, así suena esta voz en español."
-        : "Hello, this is how this voice sounds.";
-      speakText(sample, 0.95);
-    });
+  document.getElementById("btn-test-voice")?.addEventListener("click", () => {
+    const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+    const base = langCode.slice(0, 2).toLowerCase();
+    state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
+    const sample = base === "es"
+      ? "Hola, así suena esta voz en español."
+      : "Hello, this is how this voice sounds.";
+    speakText(sample, 0.95);
+  });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
 
@@ -2056,19 +2129,17 @@ function setupEventListeners() {
   document.getElementById("btn-toggle-notebook-peek").addEventListener("click", () => openUnitGuide(state.activeUnit));
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
-  document.getElementById("btn-clear-data").addEventListener("click", () => {
-    if (confirm("¿Reiniciar progreso, SRS y cuaderno? (Tu clave IA y voz se conservarán).")) {
-      const savedKey = state.aiKey;
-      const savedModel = state.aiModel;
-      const savedVoice = state.selectedVoicesByLang;
-      localStorage.clear();
-      if (savedKey) localStorage.setItem("lc_gemini_key", savedKey);
-      if (savedModel) localStorage.setItem("lc_gemini_model", savedModel);
-      if (savedVoice) localStorage.setItem("lc_voices_by_lang", savedVoice);
+  // Reinicio aislado: borra únicamente el progreso del idioma activo
+  el.btnClearData?.addEventListener("click", () => {
+    const langName = state.course ? state.course.idioma_nombre : "este idioma";
+    if (confirm(`¿Reiniciar progreso, cuaderno y repaso solo de ${langName}? Los demás idiomas no se tocarán.`)) {
       state.completedNodes = [];
       state.notebook = [];
       state.vocabList = [];
       state.srsCards = [];
+      state.srsPracticeAll = false;
+      state.srsIndex = 0;
+      saveLanguageState();
       updateBadges();
       renderNotebook();
       renderSRSView();
