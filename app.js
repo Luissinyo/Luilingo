@@ -28,7 +28,7 @@ const state = {
   srsPracticeAll: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
-  selectedVoiceURI: localStorage.getItem("lc_voice_uri") || "",
+  selectedVoicesByLang: JSON.parse(localStorage.getItem("lc_voices_by_lang") || "{}"),
   completedNodes: JSON.parse(localStorage.getItem("lc_completed") || "[]"),
   notebook: JSON.parse(localStorage.getItem("lc_notebook") || "[]"),
   vocabList: JSON.parse(localStorage.getItem("lc_vocab") || "[]"),
@@ -191,21 +191,85 @@ function updateAiButtonUI() {
   }
 }
 
-// === SELECTOR INTELIGENTE DE VOZ TTS ===
-function getAvailableVoicesForLang(langCode) {
+// === SELECTOR INTELIGENTE DE VOZ TTS (POR IDIOMA) ===
+function getVoicesForLang(langCode) {
   if (!("speechSynthesis" in window)) return [];
   const all = window.speechSynthesis.getVoices();
   const base = (langCode || "en").slice(0, 2).toLowerCase();
-  const matching = all.filter(v => v.lang.toLowerCase().startsWith(base));
-  return matching.length ? matching : all;
+  return all.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith(base));
+}
+
+function getBestVoice(langCode) {
+  const voices = getVoicesForLang(langCode);
+  if (!voices.length) return null;
+
+  const base = (langCode || "en").slice(0, 2).toLowerCase();
+  const savedURI = state.selectedVoicesByLang[base];
+  if (savedURI) {
+    const manual = voices.find(v => v.voiceURI === savedURI);
+    if (manual) return manual;
+  }
+
+  const normalizedTarget = (langCode || "").replace("_", "-").toLowerCase();
+  let best = voices[0];
+  let bestScore = -99;
+
+  voices.forEach(v => {
+    const vLang = v.lang.replace("_", "-").toLowerCase();
+    let score = 0;
+    if (vLang === normalizedTarget) score += 15;
+    if (base === "es" && vLang === "es-es") score += 12;
+    if (base === "es" && vLang === "es-us") score -= 5;
+    if (/google|natural|neural|enhanced|premium|helena|alvaro|elvira|jorge|monica|lucia|daniel|libby|sonia/i.test(v.name)) score += 8;
+    if (/espeak|compact/i.test(v.name)) score -= 8;
+    if (score > bestScore) { bestScore = score; best = v; }
+  });
+  return best;
+}
+
+function populateVoiceSelector() {
+  if (!el.ttsVoiceSelect) return;
+  const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+  const base = langCode.slice(0, 2).toLowerCase();
+  const voices = getVoicesForLang(langCode);
+
+  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Nativa del móvil)</option>` +
+    voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
+  el.ttsVoiceSelect.value = state.selectedVoicesByLang[base] || "";
+}
+
+function speakCustom(text, langCode, rate = 0.92) {
+  if (!("speechSynthesis" in window) || !text) return;
+  const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
+
+  const runSpeak = () => {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = targetLang;
+    const voice = getBestVoice(targetLang);
+    if (voice) u.voice = voice;
+    u.rate = rate;
+    window.speechSynthesis.speak(u);
+  };
+
+  if (!window.speechSynthesis.getVoices().length) {
+    setTimeout(runSpeak, 120);
+  } else {
+    runSpeak();
+  }
+}
+
+function speakText(text, rate = 1.0) {
+  if (state.cantListenMode) return;
+  speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate);
 }
 
 function getBestVoice(langCode) {
   const voices = getAvailableVoicesForLang(langCode);
   if (!voices.length) return null;
 
-  if (state.selectedVoiceURI) {
-    const manual = voices.find(v => v.voiceURI === state.selectedVoiceURI);
+  if (state.selectedVoicesByLang) {
+    const manual = voices.find(v => v.voiceURI === state.selectedVoicesByLang);
     if (manual) return manual;
   }
 
@@ -227,7 +291,7 @@ function populateVoiceSelector() {
   const voices = getAvailableVoicesForLang(langCode);
   el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Mejor disponible)</option>` +
     voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
-  el.ttsVoiceSelect.value = state.selectedVoiceURI;
+  el.ttsVoiceSelect.value = state.selectedVoicesByLang;
 }
 
 function speakCustom(text, langCode, rate = 0.92) {
@@ -1910,19 +1974,23 @@ function setupEventListeners() {
     el.aiModal.classList.remove("hidden");
   });
 
-  document.getElementById("btn-test-voice")?.addEventListener("click", () => {
-    state.selectedVoiceURI = el.ttsVoiceSelect.value;
-    const sample = state.course && state.course.idioma_codigo.startsWith("es")
-      ? "Hola, así suena esta voz."
-      : "Hello, this is how this voice sounds.";
-    speakText(sample, 0.95);
-  });
+    document.getElementById("btn-test-voice")?.addEventListener("click", () => {
+      const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+      const base = langCode.slice(0, 2).toLowerCase();
+      state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
+      const sample = base === "es"
+        ? "Hola, así suena esta voz en español."
+        : "Hello, this is how this voice sounds.";
+      speakText(sample, 0.95);
+    });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
 
   document.getElementById("btn-save-ai")?.addEventListener("click", () => {
-    state.selectedVoiceURI = el.ttsVoiceSelect.value;
-    localStorage.setItem("lc_voice_uri", state.selectedVoiceURI);
+    const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+    const base = langCode.slice(0, 2).toLowerCase();
+    state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
+    localStorage.setItem("lc_voices_by_lang", JSON.stringify(state.selectedVoicesByLang));
 
     const key = el.aiApiKeyInput.value.trim();
     const model = el.aiModelSelect.value;
@@ -1972,11 +2040,11 @@ function setupEventListeners() {
     if (confirm("¿Reiniciar progreso, SRS y cuaderno? (Tu clave IA y voz se conservarán).")) {
       const savedKey = state.aiKey;
       const savedModel = state.aiModel;
-      const savedVoice = state.selectedVoiceURI;
+      const savedVoice = state.selectedVoicesByLang;
       localStorage.clear();
       if (savedKey) localStorage.setItem("lc_gemini_key", savedKey);
       if (savedModel) localStorage.setItem("lc_gemini_model", savedModel);
-      if (savedVoice) localStorage.setItem("lc_voice_uri", savedVoice);
+      if (savedVoice) localStorage.setItem("lc_voices_by_lang", savedVoice);
       state.completedNodes = [];
       state.notebook = [];
       state.vocabList = [];
