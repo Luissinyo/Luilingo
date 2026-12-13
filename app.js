@@ -2404,7 +2404,9 @@ function renderSRSView() {
     `;
     document.getElementById("btn-srs-play").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.95));
     document.getElementById("btn-srs-slow").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.68));
-    speakCustom(card.target, card.langCode, 0.95);
+    if (document.getElementById("review-view")?.classList.contains("active") && el.activeLessonView.classList.contains("hidden")) {
+     speakCustom(card.target, card.langCode, 0.95);
+    }
     document.querySelectorAll("#srs-choices .choice-card").forEach(btn => {
       btn.addEventListener("click", () => {
         const isOk = btn.dataset.ok === "1";
