@@ -1,4 +1,5 @@
-const CACHE_NAME = "linguacore-v2";
+
+const SW_VERSION = "linguacore-live-v3";
 
 self.addEventListener("install", () => {
   self.skipWaiting();
@@ -6,15 +7,18 @@ self.addEventListener("install", () => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.map((key) => caches.delete(key)))
-    )
+    caches.keys()
+      .then((keys) => Promise.all(keys.map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {
-  event.respondWith(
-    fetch(event.request).catch(() => caches.match(event.request))
-  );
+  if (event.request.method !== "GET") return;
+  const url = new URL(event.request.url);
+  if (url.origin === self.location.origin) {
+    event.respondWith(
+      fetch(event.request.url, { cache: "no-store" }).catch(() => fetch(event.request))
+    );
+  }
 });

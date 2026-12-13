@@ -77,7 +77,18 @@ const el = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
+      .then((reg) => reg.update())
+      .catch(() => {});
+
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+  }
   setupTabs();
   setupEventListeners();
   updateBadges();
@@ -110,7 +121,8 @@ function setupTabs() {
 
 async function loadCourse(path) {
   try {
-    const res = await fetch(path);
+    const sep = path.includes("?") ? "&" : "?";
+    const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
     state.course = await res.json();
     renderRoadmap();
   } catch (e) {
@@ -984,6 +996,17 @@ window.removeReview = (idx) => {
 };
 
 function updateBadges() {
+  document.getElementById("btn-force-update")?.addEventListener("click", async () => {
+    if ("caches" in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map((k) => caches.delete(k)));
+    }
+    if ("serviceWorker" in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map((r) => r.update()));
+    }
+    window.location.replace(`${window.location.pathname}?r=${Date.now()}`);
+  });
   el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
   el.reviewCount.textContent = state.reviewQueue.length;
 }
