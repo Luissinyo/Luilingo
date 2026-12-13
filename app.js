@@ -32,8 +32,8 @@ const EXTRA_THEMES = [
 const state = {
   catalog: [],
   activeCourseBase: "",
-  course: null,            // index.json ligero del idioma activo
-  unitCache: {},           // caché en RAM de uX.json ya cargados
+  course: null,
+  unitCache: {},
   isCourseOfflineReady: false,
   isDownloadingOffline: false,
   activeLangKey: "",
@@ -64,7 +64,6 @@ const state = {
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
   selectedVoicesByLang: JSON.parse(localStorage.getItem("lc_voices_by_lang") || "{}"),
-  // Estado persistente aislado por idioma
   completedNodes: [],
   notebook: [],
   vocabList: [],
@@ -180,7 +179,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 // =========================================================================
-// CARGA MODULAR: cursos.json -> <idioma>/index.json -> carga perezosa uX.json
+// CARGA MODULAR: cursos.json -> <idioma>/index.json -> uX.json
 // =========================================================================
 
 async function loadCatalogAndActiveCourse() {
@@ -246,7 +245,6 @@ function getUnitFileUrl(unitMeta) {
 }
 
 async function loadUnitData(unitMeta) {
-  // Si es una unidad generada por IA en localStorage o ya trae sus nodos completos
   if (!unitMeta.archivo || (Array.isArray(unitMeta.nodos) && unitMeta.nodos.some(n => n.ejercicios || n.conversacion))) {
     return unitMeta;
   }
@@ -305,7 +303,6 @@ async function downloadCourseOffline() {
     const cache = await caches.open(OFFLINE_CACHE_NAME);
     let done = 0;
 
-    // Descarga en lotes de 5 para ir rápido incluso con 100 unidades
     for (let i = 0; i < urls.length; i += 5) {
       const batch = urls.slice(i, i + 5);
       await Promise.all(batch.map(async (url) => {
@@ -393,6 +390,32 @@ function shuffle(arr) {
   return copy;
 }
 
+function formatConjugationCell(raiz = "", terminacion = "") {
+  const r = String(raiz || "").trim();
+  const t = String(terminacion || "").trim();
+  if (!r) return `<span class="ending-part">${escapeHtml(t)}</span>`;
+  if (!t) return `<strong>${escapeHtml(r)}</strong>`;
+
+  const rLow = r.toLowerCase();
+  const tLow = t.toLowerCase();
+
+  // Evita concatenaciones absurdas en verbos irregulares ("be" + "am" -> "beam")
+  if (
+    t.startsWith("(") ||
+    t.startsWith("->") ||
+    t.includes(" ") ||
+    r.includes("/") ||
+    tLow.startsWith(rLow) ||
+    rLow === "be" ||
+    /^(am|is|are|was|were|has|have|had|do|does|did|don't|doesn't|didn't|went|can|will)$/.test(tLow)
+  ) {
+    return `<span class="ending-part">${escapeHtml(t)}</span>`;
+  }
+
+  const cleanEnding = t.startsWith("-") ? t.slice(1) : t;
+  return `<strong>${escapeHtml(r)}</strong><span class="ending-part">${escapeHtml(cleanEnding)}</span>`;
+}
+
 function updateAiButtonUI() {
   if (!el.btnAiSettings) return;
   if (state.aiKey) {
@@ -404,7 +427,6 @@ function updateAiButtonUI() {
   }
 }
 
-// === REGLAS AGNÓSTICAS DEL IDIOMA ACTIVO ===
 function getLangRules() {
   return state.course?.reglas_motor || {
     sujeto_obligatorio: false,
@@ -519,7 +541,7 @@ function setupTabs() {
   });
 }
 
-// === UTILIDADES DE METADATOS Y VOCABULARIO CARGADO ===
+// === UTILIDADES DE METADATOS Y VOCABULARIO ===
 function getAllSectionsWithInfinite() {
   if (!state.course) return [];
   const sections = [...(state.course.secciones || [])];
@@ -688,7 +710,6 @@ function renderRoadmap() {
   el.roadmapContainer.innerHTML = "";
   if (!state.course) return;
 
-  // Barra discreta: progreso hacia objetivo 85% + botón de descarga offline
   const goalWords = state.course.objetivo_palabras || 1500;
   const knownCount = state.vocabList.length;
   const pctGoal = Math.min(100, Math.round((knownCount / goalWords) * 100));
@@ -779,7 +800,6 @@ function renderRoadmap() {
     el.roadmapContainer.appendChild(secDiv);
   });
 
-  // Tarjeta de extensión infinita al final del camino
   const nextSpec = getNextInfiniteTopicSpec();
   const allCurrentDone = !foundFirstIncomplete;
   const nextCard = document.createElement("div");
@@ -820,7 +840,7 @@ async function openUnitGuide(unitMeta) {
             ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
               <tr>
                 <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
-                <td><strong>${escapeHtml(unit.teoria.tabla_verbo.raiz || "")}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+                <td>${formatConjugationCell(unit.teoria.tabla_verbo.raiz, c.terminacion)}</td>
                 <td>${escapeHtml(c.ejemplo)}</td>
               </tr>
             `).join("")}
@@ -1057,8 +1077,25 @@ async function generateAndAppendNextUnit() {
 }
 
 // =========================================================================
-// COMPOSITOR ESPIRAL DE LECCIONES (10 PASOS POR NODO)
+// VALIDACIÓN Y COMPOSITOR ESPIRAL DE LECCIONES (10 PASOS)
 // =========================================================================
+
+function isValidExercise(ex) {
+  if (!ex || typeof ex !== "object" || !ex.tipo) return false;
+  switch (ex.tipo) {
+    case "intro_concepto": return Boolean(ex.palabra && ex.traduccion);
+    case "oido_concepto": return Boolean(ex.audio_texto && Array.isArray(ex.opciones) && ex.opciones.length >= 2);
+    case "hueco_activo": return Boolean(ex.frase_con_hueco && ex.frase_con_hueco.includes("___") && ex.solucion);
+    case "transformacion": return Boolean(ex.base && ex.orden && ex.solucion);
+    case "rafaga": return Array.isArray(ex.pasos) && ex.pasos.length > 0;
+    case "produccion_intencion": return Boolean(ex.situacion && ex.solucion);
+    case "traduccion_lectura": return Boolean(ex.frase_objetivo && ex.solucion);
+    case "dictado": return Boolean(ex.audio_texto && ex.solucion);
+    case "pronunciacion": return Boolean(ex.audio_texto && ex.solucion);
+    case "molde": return Boolean(ex.molde && ex.solucion);
+    default: return false;
+  }
+}
 
 function makeOidoFromVocab(v, allVocab) {
   const distractors = shuffle(
@@ -1087,7 +1124,7 @@ function makeClozeFromVocab(v) {
   if (!v.ejemplo || !v.ejemplo.toLowerCase().includes(v.palabra.toLowerCase())) return null;
   const regex = new RegExp(`\\b${v.palabra.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
   const masked = v.ejemplo.replace(regex, "___");
-  if (masked === v.ejemplo) return null;
+  if (masked === v.ejemplo || !masked.includes("___")) return null;
 
   return {
     tipo: "hueco_activo",
@@ -1141,14 +1178,14 @@ function composeEnrichedNodeLesson(unit, node) {
   const allVocab = getKnownAndLoadedVocab();
   const unitVocab = unit.vocabulario || [];
   const priorVocab = state.vocabList.filter(v => !unitVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
-  const baseExercises = [...(node.ejercicios || [])];
+  const baseExercises = (node.ejercicios || []).filter(isValidExercise);
   const used = new Set(baseExercises.map(exerciseSignature));
 
   const warmup = [];
   if (priorVocab.length) {
     shuffle(priorVocab).slice(0, 2).forEach((pv, i) => {
       const ex = i === 0 ? makeOidoFromVocab(pv, allVocab) : makeClozeFromVocab(pv);
-      if (ex && !used.has(exerciseSignature(ex))) {
+      if (isValidExercise(ex) && !used.has(exerciseSignature(ex))) {
         used.add(exerciseSignature(ex));
         warmup.push(ex);
       }
@@ -1159,12 +1196,12 @@ function composeEnrichedNodeLesson(unit, node) {
   const unitTransforms = (unit.transformaciones || []).map(t => ({ tipo: "transformacion", ...t }));
   const candidatePool = [
     ...unitTransforms,
-    ...shuffle(unitVocab).map(makeClozeFromVocab).filter(Boolean),
-    ...shuffle(unitVocab).map(makeReadFromVocab).filter(Boolean),
+    ...shuffle(unitVocab).map(makeClozeFromVocab),
+    ...shuffle(unitVocab).map(makeReadFromVocab),
     ...shuffle(unitVocab).map(v => makeOidoFromVocab(v, allVocab)),
-    ...shuffle(unitVocab).map(makePronunciationFromVocab).filter(Boolean),
-    ...shuffle(unitVocab).map(makeProductionFromVocab).filter(Boolean)
-  ];
+    ...shuffle(unitVocab).map(makePronunciationFromVocab),
+    ...shuffle(unitVocab).map(makeProductionFromVocab)
+  ].filter(isValidExercise);
 
   const targetLen = 10;
   for (const cand of candidatePool) {
@@ -1180,7 +1217,7 @@ function composeEnrichedNodeLesson(unit, node) {
 }
 
 // =========================================================================
-// PRUEBA DE SALTO DE ETAPA (CARGA PEREZOSA DE UNIDADES PREVIAS)
+// PRUEBA DE SALTO DE ETAPA
 // =========================================================================
 
 async function startStagePlacement(targetSectionIndex) {
@@ -1197,7 +1234,7 @@ async function startStagePlacement(targetSectionIndex) {
     const testExercises = [];
     const used = new Set();
     const addUnique = (ex) => {
-      if (!ex) return;
+      if (!isValidExercise(ex)) return;
       const sig = exerciseSignature(ex);
       if (!used.has(sig)) { used.add(sig); testExercises.push(ex); }
     };
@@ -1275,7 +1312,7 @@ async function finishPlacementTest() {
 }
 
 // =========================================================================
-// INICIO Y CIERRE DE LECCIONES (CARGA PEREZOSA DE uX.json)
+// INICIO Y CIERRE DE LECCIONES
 // =========================================================================
 
 function openLessonContainer() {
@@ -1376,7 +1413,7 @@ async function completeCurrentSession() {
 }
 
 // =========================================================================
-// RENDERIZADO DE EJERCICIOS
+// RENDERIZADO DE EJERCICIOS (PROTEGIDO CONTRA PANTALLAS EN BLANCO)
 // =========================================================================
 
 function renderCurrentExercise() {
@@ -1384,16 +1421,22 @@ function renderCurrentExercise() {
   stopSpeechRecognition();
   const list = state.activeExercises;
   const rawEx = list[state.currentExerciseIndex];
-  const ex = getActiveExerciseStep();
-  if (!rawEx) { completeCurrentSession(); return; }
 
+  if (!rawEx) { completeCurrentSession(); return; }
+  if (!isValidExercise(rawEx)) { nextExercise(); return; }
+
+  const ex = getActiveExerciseStep();
   state.clozeHintLevel = 0;
+
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
+  el.exerciseTypeBadge.textContent = "Ejercicio";
+  el.exercisePrompt.textContent = "";
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
   el.btnCheckAnswer.classList.remove("hidden");
   el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || !state.activeUnit);
   el.userAnswer.value = "";
+  el.userAnswer.setAttribute("autocapitalize", "sentences");
   state.spokenText = "";
   el.speechTranscript.textContent = "Pulsa el micrófono para pronunciar";
 
@@ -1413,7 +1456,6 @@ function renderCurrentExercise() {
   if (rawEx.tipo === "intro_concepto") {
     saveVocabItem(rawEx);
     el.exerciseTypeBadge.textContent = "Nueva palabra";
-    el.exercisePrompt.textContent = "";
     el.exerciseActionsBar.classList.add("hidden");
     el.introCardArea.classList.remove("hidden");
 
@@ -1460,14 +1502,10 @@ function renderCurrentExercise() {
 
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    el.audioChoiceArea.classList.remove("hidden");
-    const hasSpoilerIcons = rawEx.opciones.some(op => op.icono === "🎯" || op.icono === "🔹");
-    el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
-      <button class="choice-card" data-idx="${idx}">
-        ${(!hasSpoilerIcons && op.icono) ? `<span class="choice-emoji">${op.icono}</span>` : ""}
-        <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
-      </button>
-    `).join("");
+    el.exerciseTypeBadge.textContent = state.sessionMode === "placement" ? "Prueba · Oído" : "Oído";
+    el.exercisePrompt.textContent = rawEx.prompt || "Escucha y elige el significado:";
+    el.exerciseActionsBar.classList.add("hidden");
+    el.btnCheckAnswer.classList.add("hidden");
 
     if (state.cantListenMode) {
       el.moldBox.innerHTML = `🔇 <strong>${escapeHtml(rawEx.audio_texto)}</strong> (${escapeHtml(rawEx.ipa || "")})`;
@@ -1479,9 +1517,10 @@ function renderCurrentExercise() {
     }
 
     el.audioChoiceArea.classList.remove("hidden");
+    const hasSpoilerIcons = rawEx.opciones.some(op => op.icono === "🎯" || op.icono === "🔹");
     el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
       <button class="choice-card" data-idx="${idx}">
-        <span class="choice-emoji">${op.icono || "🔹"}</span>
+        ${(!hasSpoilerIcons && op.icono) ? `<span class="choice-emoji">${op.icono}</span>` : ""}
         <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
       </button>
     `).join("");
@@ -1490,9 +1529,8 @@ function renderCurrentExercise() {
       btn.addEventListener("click", () => handleAudioChoice(rawEx, Number(btn.dataset.idx)));
     });
   } else if (rawEx.tipo === "hueco_activo") {
-    } else if (rawEx.tipo === "hueco_activo") {
     el.exerciseTypeBadge.textContent = "Completar";
-    el.exercisePrompt.textContent = rawEx.prompt;
+    el.exercisePrompt.textContent = rawEx.prompt || "Completa el hueco:";
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
     el.clozeSentence.innerHTML = escapeHtml(rawEx.frase_con_hueco)
@@ -1583,7 +1621,7 @@ function renderCurrentExercise() {
     }
   } else if (rawEx.tipo === "molde") {
     el.exerciseTypeBadge.textContent = "Construir";
-    el.exercisePrompt.textContent = rawEx.prompt;
+    el.exercisePrompt.textContent = rawEx.prompt || "Construye la frase:";
     el.moldBox.textContent = rawEx.molde;
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
@@ -1602,6 +1640,7 @@ function handleAudioChoice(ex, pickedIndex) {
     else if (idx === pickedIndex) btn.classList.add("wrong-pick");
   });
 
+  el.exerciseActionsBar.classList.add("hidden");
   el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
   el.nativeBox.classList.add("hidden");
 
@@ -1630,7 +1669,7 @@ function handleAudioChoice(ex, pickedIndex) {
 
   el.diffOutput.innerHTML = `
     <div class="sol-audio-row">
-      <div><strong>${escapeHtml(ex.audio_texto)}</strong> · <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span> · <span class="aprox-sound">"${escapeHtml(ex.aprox || "")}"</span></div>
+      <div><strong>${escapeHtml(ex.audio_texto)}</strong>${ex.ipa ? ` · <span class="ipa-code">${escapeHtml(ex.ipa)}</span>` : ""}${ex.aprox ? ` · <span class="aprox-sound">"${escapeHtml(ex.aprox)}"</span>` : ""}</div>
       <button class="btn-audio-mini" data-speak="${escapeHtml(ex.audio_texto)}" data-lang="${escapeHtml(state.course.idioma_codigo)}">🔊</button>
     </div>
   `;
@@ -2002,7 +2041,7 @@ El alumno SOLO debe rellenar el hueco "___" (NUNCA la frase completa).
 Frase con hueco: "${ex.frase_con_hueco}"
 Frase resultante con la respuesta real del alumno: "${filled}"
 Palabra orientativa del modelo: "${ex.palabra_objetivo || ex.solucion}"
-REGLA CRÍTICA: Si la palabra o expresión del alumno encaja de forma gramaticalmente correcta y natural en el hueco cumpliendo el sentido pedido (por ejemplo "thank you" por "thanks", "bye" por "goodbye", "hi" por "hello"), marca SIEMPRE "veredicto": "correcto". NUNCA rechaces un sinónimo válido solo porque el modelo usaba otra palabra.`;
+REGLA CRÍTICA: Si la palabra o expresión del alumno encaja de forma gramaticalmente correcta y natural en el hueco cumpliendo el sentido pedido (ej. "thank you" por "thanks", "bye" por "goodbye", "hi" por "hello"), marca SIEMPRE "veredicto": "correcto". NUNCA rechaces un sinónimo válido solo porque el modelo usaba otra palabra.`;
   } else if (isToSpanish) {
     extraRules = `TRADUCCIÓN AL ESPAÑOL (lengua materna del alumno):
 Si la respuesta refleja el significado real de la frase en ${state.course.idioma_nombre}, marca "veredicto": "correcto".
@@ -2044,10 +2083,36 @@ Respuesta del alumno: ${rawInput}`;
   return JSON.parse(rawText.replace(/^```json\s*|\s*```$/g, "").trim());
 }
 
+function renderSolAudioRow(text, langCode, hideAudio = false) {
+  if (hideAudio) {
+    return `<div class="sol-audio-row"><span class="word-ok">${escapeHtml(text)}</span></div>`;
+  }
+  return `
+    <div class="sol-audio-row">
+      <span class="word-ok">${escapeHtml(text)}</span>
+      <div style="display:flex; gap:0.3rem;">
+        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar normal">🔊</button>
+        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar despacio">🐢</button>
+      </div>
+    </div>
+  `;
+}
+
+function buildClozeFilledSentence(ex, rawWord) {
+  let word = rawWord.trim();
+  const startsSentence = (ex.frase_con_hueco || "").trim().startsWith("___");
+  if (!startsSentence && word.length > 1 && word[0] === word[0].toUpperCase() && word[1] === word[1].toLowerCase()) {
+    word = word[0].toLowerCase() + word.slice(1);
+  }
+  return ex.frase_con_hueco.replace("___", word).replace(/\s+([.,!?;:])/g, "$1");
+}
+
 async function checkAnswer() {
   hideWordTooltip();
   stopSpeechRecognition();
   const ex = getActiveExerciseStep();
+  if (!ex || ex.tipo === "oido_concepto" || ex.tipo === "intro_concepto") return;
+
   const isVoice = ex.tipo === "pronunciacion" && !state.cantSpeakMode;
   const rawInput = isVoice ? state.spokenText : el.userAnswer.value;
 
@@ -2162,21 +2227,6 @@ async function checkAnswer() {
   `;
 
   renderNativeBox(isToSpanish ? "" : (ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol) ? ex.version_nativa : ""));
-}
-
-function renderSolAudioRow(text, langCode, hideAudio = false) {
-  if (hideAudio) {
-    return `<div class="sol-audio-row"><span class="word-ok">${escapeHtml(text)}</span></div>`;
-  }
-  return `
-    <div class="sol-audio-row">
-      <span class="word-ok">${escapeHtml(text)}</span>
-      <div style="display:flex; gap:0.3rem;">
-        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar normal">🔊</button>
-        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar despacio">🐢</button>
-      </div>
-    </div>
-  `;
 }
 
 function renderNativeBox(text) {
@@ -2476,7 +2526,7 @@ function renderSRSView() {
       </div>
       <p class="prompt-text">Completa la palabra que falta (${escapeHtml(card.ejemplo_es || card.spanish)}):</p>
       <div class="cloze-box">
-        <div class="cloze-sentence">${escapeHtml(masked).replace("____", `<span class="cloze-blank">____</span>`)}</div>
+        <div class="cloze-sentence">${escapeHtml(masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div>
       </div>
       <textarea id="srs-text-input" rows="2" placeholder="Escribe la palabra..."></textarea>
       <div class="actions-bottom">
@@ -2635,7 +2685,7 @@ function renderNotebook() {
                 ${entry.teoria.tabla_verbo.conjugaciones.map(c => `
                   <tr>
                     <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
-                    <td><strong>${escapeHtml(entry.teoria.tabla_verbo.raiz || "")}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+                    <td>${formatConjugationCell(entry.teoria.tabla_verbo.raiz, c.terminacion)}</td>
                     <td>${escapeHtml(c.ejemplo)}</td>
                   </tr>
                 `).join("")}
