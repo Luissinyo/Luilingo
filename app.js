@@ -10,6 +10,13 @@ const state = {
   activeLangKey: "",
   activeUnit: null,
   activeNode: null,
+  activeExercises: [],
+  sessionMode: "node", // "node" | "infinite" | "placement"
+  returnTab: "path-view",
+  infiniteFocus: "mixto",
+  placementTargetSection: -1,
+  sessionHits: 0,
+  sessionErrors: 0,
   currentExerciseIndex: 0,
   rafagaStepIndex: 0,
   clozeHintLevel: 0,
@@ -24,13 +31,12 @@ const state = {
   chatLog: [],
   completedMissions: [],
   localChatTurn: 0,
-  srsQueue: [],
   srsIndex: 0,
   srsPracticeAll: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
   selectedVoicesByLang: JSON.parse(localStorage.getItem("lc_voices_by_lang") || "{}"),
-  // Estado aislado del idioma activo (se carga dinámicamente al elegir curso)
+  // Estado aislado del idioma activo
   completedNodes: [],
   notebook: [],
   vocabList: [],
@@ -48,8 +54,10 @@ const CORE_GLOSSARY = {
   "and": "y", "or": "o", "not": "no", "no": "no", "don't": "no (auxiliar presente)",
   "doesn't": "no (auxiliar 3ª pers.)", "didn't": "no (auxiliar pasado)",
   "am": "soy / estoy", "is": "es / está", "are": "eres / estás / son",
-  "do": "(auxiliar de pregunta)", "will": "(auxiliar de futuro)", "can": "poder",
-  "project": "proyecto", "raining": "lloviendo"
+  "do": "(auxiliar de pregunta)", "does": "(auxiliar 3ª pers.)", "will": "(auxiliar de futuro)",
+  "can": "poder", "project": "proyecto", "raining": "lloviendo", "person": "persona",
+  "people": "personas / gente", "book": "libro", "books": "libros", "friend": "amigo/a",
+  "friends": "amigos/as", "one": "uno", "two": "dos", "many": "muchos/as", "please": "por favor"
 };
 
 const el = {
@@ -59,12 +67,19 @@ const el = {
   tabs: document.querySelectorAll(".tab-btn"),
   tabContents: document.querySelectorAll(".tab-content"),
   roadmapContainer: document.getElementById("roadmap-container"),
+  infiniteFocusChips: document.querySelectorAll(".focus-chip"),
+  infiniteRecipeNote: document.getElementById("infinite-recipe-note"),
+  infiniteEngineHint: document.getElementById("infinite-engine-hint"),
+  btnStartInfinite: document.getElementById("btn-start-infinite"),
   activeLessonView: document.getElementById("active-lesson-view"),
+  lessonLoading: document.getElementById("lesson-loading"),
+  lessonLoadingText: document.getElementById("lesson-loading-text"),
   lessonProgressFill: document.getElementById("lesson-progress-fill"),
   lessonStepLabel: document.getElementById("lesson-step-label"),
   notebookCount: document.getElementById("notebook-count"),
   reviewCount: document.getElementById("review-count"),
   phaseExercise: document.getElementById("phase-exercise"),
+  phaseSummary: document.getElementById("phase-summary"),
   phaseConversation: document.getElementById("phase-conversation"),
   exerciseTypeBadge: document.getElementById("exercise-type-badge"),
   exercisePrompt: document.getElementById("exercise-prompt"),
@@ -74,6 +89,9 @@ const el = {
   clozeSentence: document.getElementById("cloze-sentence"),
   btnClozeHint: document.getElementById("btn-cloze-hint"),
   clozeHintText: document.getElementById("cloze-hint-text"),
+  transformBox: document.getElementById("transform-box"),
+  transformBadge: document.getElementById("transform-badge"),
+  transformBase: document.getElementById("transform-base"),
   rafagaBox: document.getElementById("rafaga-box"),
   rafagaStepLabel: document.getElementById("rafaga-step-label"),
   rafagaDots: document.getElementById("rafaga-dots"),
@@ -93,6 +111,7 @@ const el = {
   speechTranscript: document.getElementById("speech-transcript"),
   exerciseActionsBar: document.getElementById("exercise-actions-bar"),
   btnCheckAnswer: document.getElementById("btn-check-answer"),
+  btnToggleNotebookPeek: document.getElementById("btn-toggle-notebook-peek"),
   feedbackPanel: document.getElementById("feedback-panel"),
   feedbackTitle: document.getElementById("feedback-title"),
   diffOutput: document.getElementById("diff-output"),
@@ -151,7 +170,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setupEventListeners();
   updateAiButtonUI();
 
-  // Restaurar el último curso seleccionado si existe en el selector
   const savedCoursePath = localStorage.getItem("lc_active_course");
   if (savedCoursePath && Array.from(el.langSelector.options).some(opt => opt.value === savedCoursePath)) {
     el.langSelector.value = savedCoursePath;
@@ -208,7 +226,6 @@ function saveLanguageState() {
   });
 }
 
-// Migración única desde el almacenamiento compartido antiguo hacia contenedores por idioma
 function migrateToIsolatedLanguages() {
   const oldCompleted = JSON.parse(localStorage.getItem("lc_completed") || "[]");
   const oldNotebook = JSON.parse(localStorage.getItem("lc_notebook") || "[]");
@@ -241,52 +258,23 @@ function migrateToIsolatedLanguages() {
   oldNotebook.forEach(entry => {
     const code = inferLang(entry, entry.id);
     const b = ensureBucket(code);
-    if (!b.notebook.some(x => x.id === entry.id)) {
-      b.notebook.push({ ...entry, langCode: code });
-    }
+    if (!b.notebook.some(x => x.id === entry.id)) b.notebook.push({ ...entry, langCode: code });
   });
 
   oldVocab.forEach(v => {
     const code = inferLang(v, v.key);
     const b = ensureBucket(code);
-    if (!b.vocabList.some(x => x.key === v.key)) {
-      b.vocabList.push({ ...v, langCode: code });
-    }
+    if (!b.vocabList.some(x => x.key === v.key)) b.vocabList.push({ ...v, langCode: code });
   });
 
   oldSrs.forEach(c => {
     const code = inferLang(c, c.id);
     const b = ensureBucket(code);
-    if (!b.srsCards.some(x => x.id === c.id)) {
-      b.srsCards.push({ ...c, langCode: code });
-    }
-  });
-
-  oldReviews.forEach(rev => {
-    const b = ensureBucket("en-GB");
-    const id = `phrase::${rev.solucion.toLowerCase()}`;
-    if (!b.srsCards.some(x => x.id === id)) {
-      b.srsCards.push({
-        id,
-        tipo: "frase",
-        langCode: "en-GB",
-        target: rev.solucion,
-        spanish: rev.prompt,
-        ejemplo: rev.solucion,
-        ejemplo_es: rev.prompt,
-        box: 1,
-        dueAt: Date.now()
-      });
-    }
+    if (!b.srsCards.some(x => x.id === c.id)) b.srsCards.push({ ...c, langCode: code });
   });
 
   Object.entries(buckets).forEach(([code, data]) => writeLangBucket(code, data));
-
-  localStorage.removeItem("lc_completed");
-  localStorage.removeItem("lc_notebook");
-  localStorage.removeItem("lc_vocab");
-  localStorage.removeItem("lc_srs");
-  localStorage.removeItem("lc_reviews");
+  ["lc_completed", "lc_notebook", "lc_vocab", "lc_srs", "lc_reviews"].forEach(k => localStorage.removeItem(k));
 }
 
 function escapeHtml(str = "") {
@@ -295,6 +283,15 @@ function escapeHtml(str = "") {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
+}
+
+function shuffle(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
 }
 
 function updateAiButtonUI() {
@@ -306,6 +303,15 @@ function updateAiButtonUI() {
     el.btnAiSettings.classList.remove("ai-active-btn");
     el.btnAiSettings.textContent = "⚙️";
   }
+  updateInfiniteHint();
+}
+
+function updateInfiniteHint() {
+  if (!el.infiniteEngineHint) return;
+  const knownCount = state.vocabList.length;
+  el.infiniteEngineHint.textContent = state.aiKey
+    ? `🤖 Motor IA activo (${state.aiModel}) · ${knownCount} palabras en tu cuaderno`
+    : `⚙️ Motor combinatorio local · ${knownCount} palabras en tu cuaderno (activa IA en ⚙️ para variedad ilimitada)`;
 }
 
 // === SELECTOR INTELIGENTE DE VOZ TTS (POR IDIOMA) ===
@@ -369,11 +375,8 @@ function speakCustom(text, langCode, rate = 0.92) {
     window.speechSynthesis.speak(u);
   };
 
-  if (!window.speechSynthesis.getVoices().length) {
-    setTimeout(runSpeak, 120);
-  } else {
-    runSpeak();
-  }
+  if (!window.speechSynthesis.getVoices().length) setTimeout(runSpeak, 120);
+  else runSpeak();
 }
 
 function speakText(text, rate = 1.0) {
@@ -382,18 +385,23 @@ function speakText(text, rate = 1.0) {
 }
 
 // === NAVEGACIÓN DE PESTAÑAS ===
+function activateMainTab(tabId) {
+  el.tabs.forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+  el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
+  if (tabId === "review-view") {
+    state.srsPracticeAll = false;
+    renderSRSView();
+  }
+  if (tabId === "infinite-view") {
+    updateInfiniteHint();
+  }
+}
+
 function setupTabs() {
   el.tabs.forEach(btn => {
     btn.addEventListener("click", () => {
       hideWordTooltip();
-      el.tabs.forEach(b => b.classList.remove("active"));
-      el.tabContents.forEach(c => c.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById(btn.dataset.tab).classList.add("active");
-      if (btn.dataset.tab === "review-view") {
-        state.srsPracticeAll = false;
-        renderSRSView();
-      }
+      activateMainTab(btn.dataset.tab);
     });
   });
 
@@ -404,6 +412,14 @@ function setupTabs() {
       state.notebookTab = btn.dataset.nbtab;
       el.nbSearchWrapper.classList.toggle("hidden", state.notebookTab !== "vocab");
       renderNotebook();
+    });
+  });
+
+  el.infiniteFocusChips.forEach(chip => {
+    chip.addEventListener("click", () => {
+      el.infiniteFocusChips.forEach(c => c.classList.remove("active"));
+      chip.classList.add("active");
+      state.infiniteFocus = chip.dataset.focus;
     });
   });
 }
@@ -418,7 +434,6 @@ async function loadCourse(path) {
     const langKey = state.course.idioma_codigo || path;
     loadLanguageState(langKey);
 
-    // Resetear filtros y vistas temporales al cambiar de idioma
     state.notebookSearch = "";
     if (el.nbSearch) el.nbSearch.value = "";
     state.srsPracticeAll = false;
@@ -428,17 +443,13 @@ async function loadCourse(path) {
       el.btnClearData.textContent = `Reiniciar progreso de ${state.course.idioma_nombre}`;
     }
 
-    // Si estaba dentro de una lección, volver a la ruta del nuevo idioma
     if (!el.activeLessonView.classList.contains("hidden")) {
-      stopSpeechRecognition();
-      window.speechSynthesis.cancel();
-      el.activeLessonView.classList.add("hidden");
-      el.mainTabs.classList.remove("hidden");
-      document.getElementById("path-view").classList.add("active");
+      exitLesson();
     }
 
     populateVoiceSelector();
     updateBadges();
+    updateInfiniteHint();
     renderNotebook();
     renderSRSView();
     renderRoadmap();
@@ -447,9 +458,57 @@ async function loadCourse(path) {
   }
 }
 
+// === UTILIDADES DE BASE DE DATOS DEL CURSO ===
+function getAllCourseUnits() {
+  if (!state.course) return [];
+  const units = [];
+  state.course.secciones.forEach((sec, secIdx) => {
+    (sec.unidades || []).forEach(u => units.push({ ...u, sectionIndex: secIdx, sectionTitle: sec.titulo }));
+  });
+  return units;
+}
+
+function getAllCourseVocab() {
+  const map = new Map();
+  getAllCourseUnits().forEach(u => {
+    (u.vocabulario || []).forEach(v => {
+      const k = v.palabra.toLowerCase();
+      if (!map.has(k)) map.set(k, { ...v, unitId: u.id, sectionIndex: u.sectionIndex });
+    });
+  });
+  return Array.from(map.values());
+}
+
+function getAllCourseTransformations(maxSectionIndex = 999) {
+  const list = [];
+  getAllCourseUnits().forEach(u => {
+    if (u.sectionIndex <= maxSectionIndex && Array.isArray(u.transformaciones)) {
+      u.transformaciones.forEach(t => list.push({ tipo: "transformacion", ...t, unitId: u.id }));
+    }
+  });
+  return list;
+}
+
+function buildGlossaryForSentence(sentence) {
+  const allVocab = getAllCourseVocab();
+  const glosario = {};
+  sentence.split(/\s+/).forEach(tok => {
+    const clean = cleanToken(tok).toLowerCase();
+    if (!clean) return;
+    const hit = allVocab.find(v => v.palabra.toLowerCase() === clean);
+    if (hit) {
+      glosario[clean] = { traduccion: hit.traduccion, ipa: hit.ipa || "", aprox: hit.aprox || "" };
+    } else if (CORE_GLOSSARY[clean]) {
+      glosario[clean] = { traduccion: CORE_GLOSSARY[clean] };
+    }
+  });
+  return glosario;
+}
+
 // === GLOSARIO INTERACTIVO PALABRA POR PALABRA ===
 function renderInteractiveSentence(container, sentence, glosario = {}) {
   container.innerHTML = "";
+  const mergedGlossary = { ...buildGlossaryForSentence(sentence), ...(glosario || {}) };
   const parts = sentence.split(/(\s+)/);
 
   parts.forEach(part => {
@@ -471,7 +530,7 @@ function renderInteractiveSentence(container, sentence, glosario = {}) {
       span.textContent = coreWord;
 
       const lookupKey = coreWord.toLowerCase();
-      const entry = glosario[lookupKey] || null;
+      const entry = mergedGlossary[lookupKey] || null;
 
       span.addEventListener("click", (e) => {
         e.stopPropagation();
@@ -520,14 +579,31 @@ function hideWordTooltip() {
   document.querySelectorAll(".word-token.active-word").forEach(n => n.classList.remove("active-word"));
 }
 
-// === RUTA VISUAL ===
+// === RUTA VISUAL CONTINUA + BOTÓN SALTAR ETAPA ===
 function renderRoadmap() {
   el.roadmapContainer.innerHTML = "";
   let foundFirstIncomplete = false;
 
-  state.course.secciones.forEach(sec => {
+  state.course.secciones.forEach((sec, secIdx) => {
     const secDiv = document.createElement("div");
-    secDiv.innerHTML = `<div class="section-divider">${escapeHtml(sec.titulo)}</div>`;
+
+    // Comprobar si toda la etapa está todavía bloqueada (ningún nodo completado y ya hay uno "current" antes)
+    const sectionNodeIds = sec.unidades.flatMap(u => u.nodos.map(n => n.id));
+    const hasAnyCompletedInSec = sectionNodeIds.some(id => state.completedNodes.includes(id));
+    const isStageLocked = secIdx > 0 && foundFirstIncomplete && !hasAnyCompletedInSec;
+
+    const headerBar = document.createElement("div");
+    headerBar.className = "section-header-bar";
+    headerBar.innerHTML = `<div class="section-divider">${escapeHtml(sec.titulo)}</div>`;
+
+    if (isStageLocked) {
+      const skipBtn = document.createElement("button");
+      skipBtn.className = "btn-skip-stage";
+      skipBtn.textContent = "⚡ Saltar hasta aquí";
+      skipBtn.addEventListener("click", () => startStagePlacement(secIdx));
+      headerBar.appendChild(skipBtn);
+    }
+    secDiv.appendChild(headerBar);
 
     sec.unidades.forEach(unit => {
       const banner = document.createElement("div");
@@ -567,7 +643,7 @@ function renderRoadmap() {
         `;
 
         if (status !== "locked") {
-          wrapper.querySelector(".node-btn").addEventListener("click", () => startNode(unit, node));
+          wrapper.querySelector(".node-btn").addEventListener("click", () => startNode(unit, node, secIdx));
         }
         pathDiv.appendChild(wrapper);
       });
@@ -580,6 +656,7 @@ function renderRoadmap() {
 }
 
 function openUnitGuide(unit) {
+  if (!unit) return;
   saveUnitToNotebook(unit);
   el.guideModalTitle.textContent = unit.titulo;
   el.guideModalBody.innerHTML = `
@@ -597,7 +674,7 @@ function openUnitGuide(unit) {
       </tbody>
     </table>
     <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">Conectores</h4>
-    ${unit.teoria.conectores.map(con => `
+    ${(unit.teoria.conectores || []).map(con => `
       <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
         <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(con.funcion)})</span> — "${escapeHtml(con.uso)}"
       </div>
@@ -606,10 +683,10 @@ function openUnitGuide(unit) {
   el.guideModal.classList.remove("hidden");
 }
 
-// === GUARDADO EN CUADERNO Y EN SISTEMA SRS (AISLADOS POR IDIOMA) ===
-function saveUnitToNotebook(unit) {
+// === GUARDADO EN CUADERNO Y EN SRS ===
+function saveUnitToNotebook(unit, initialSrsBox = 1) {
   const exists = state.notebook.some(item => item.id === unit.id);
-  if (!exists) {
+  if (!exists && unit.teoria) {
     state.notebook.push({
       id: unit.id,
       idioma: state.course.idioma_nombre,
@@ -620,15 +697,16 @@ function saveUnitToNotebook(unit) {
   }
 
   if (Array.isArray(unit.vocabulario)) {
-    unit.vocabulario.forEach(v => saveVocabItem(v, false));
+    unit.vocabulario.forEach(v => saveVocabItem(v, false, initialSrsBox));
   }
 
   saveLanguageState();
   updateBadges();
+  updateInfiniteHint();
   renderNotebook();
 }
 
-function saveVocabItem(item, shouldPersist = true) {
+function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
   if (!item || !item.palabra) return;
   const langCode = state.course ? state.course.idioma_codigo : state.activeLangKey;
   const key = `${langCode}::${item.palabra.toLowerCase()}`;
@@ -643,6 +721,8 @@ function saveVocabItem(item, shouldPersist = true) {
       ipa: item.ipa || "",
       aprox: item.aprox || "",
       categoria: item.categoria || "Vocabulario",
+      plural: item.plural || "",
+      genero: item.genero || "",
       ejemplo: item.ejemplo || "",
       ejemplo_es: item.ejemplo_es || ""
     });
@@ -658,13 +738,14 @@ function saveVocabItem(item, shouldPersist = true) {
     aprox: item.aprox || "",
     ejemplo: item.ejemplo || "",
     ejemplo_es: item.ejemplo_es || "",
-    box: 1,
+    box: initialSrsBox,
     dueNow: false
   }, false, false);
 
   if (shouldPersist) {
     saveLanguageState();
     updateBadges();
+    updateInfiniteHint();
     renderNotebook();
   }
 }
@@ -677,10 +758,11 @@ function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
       state.srsCards[idx].dueAt = Date.now();
     }
   } else {
+    const box = cardData.box || 1;
     state.srsCards.push({
       ...cardData,
-      box: cardData.box || 1,
-      dueAt: cardData.dueNow ? Date.now() : Date.now() + 12 * 3600 * 1000
+      box,
+      dueAt: cardData.dueNow ? Date.now() : Date.now() + (SRS_INTERVALS_MS[box] || 12 * 3600 * 1000)
     });
   }
   if (shouldPersist) {
@@ -689,26 +771,452 @@ function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
   }
 }
 
-// === INICIO Y FLUJO DE LECCIÓN ===
-function startNode(unit, node) {
+// =========================================================================
+// COMPOSITOR DINÁMICO DE LECCIONES DE 10 PASOS (LOCAL + IA EN 1 LLAMADA)
+// =========================================================================
+
+function makeOidoFromVocab(v, allVocab) {
+  const distractors = shuffle(
+    allVocab.filter(x => x.palabra.toLowerCase() !== v.palabra.toLowerCase() && x.traduccion)
+  ).slice(0, 2);
+  const fallbacks = [
+    { traduccion: "tiempo" }, { traduccion: "trabajo" }, { traduccion: "libro" }
+  ];
+  while (distractors.length < 2) distractors.push(fallbacks[distractors.length]);
+
+  const opciones = shuffle([
+    { icono: "🎯", etiqueta: v.traduccion, correcta: true },
+    ...distractors.map(d => ({ icono: "🔹", etiqueta: d.traduccion, correcta: false }))
+  ]);
+
+  return {
+    tipo: "oido_concepto",
+    audio_texto: v.ejemplo || v.palabra,
+    ipa: v.ipa || "",
+    aprox: v.aprox || "",
+    prompt: v.ejemplo ? "Escucha la frase e identifica la palabra clave:" : "Escucha y elige su significado:",
+    opciones,
+    explicacion_error: `'${v.palabra}' (${v.ipa || ""}) significa '${v.traduccion}'.`
+  };
+}
+
+function makeClozeFromVocab(v) {
+  if (!v.ejemplo || !v.ejemplo.toLowerCase().includes(v.palabra.toLowerCase())) return null;
+  const regex = new RegExp(`\\b${v.palabra.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+  const masked = v.ejemplo.replace(regex, "___");
+  if (masked === v.ejemplo) return null;
+
+  return {
+    tipo: "hueco_activo",
+    prompt: `Completa: "${v.ejemplo_es || v.traduccion}"`,
+    frase_con_hueco: masked,
+    palabra_objetivo: v.palabra,
+    solucion: v.ejemplo,
+    ipa: v.ipa || "",
+    aprox: v.aprox || "",
+    nota_gramatical: `'${v.palabra}' significa '${v.traduccion}'.`
+  };
+}
+
+function makeReadFromVocab(v) {
+  if (!v.ejemplo || !v.ejemplo_es) return null;
+  return {
+    tipo: "traduccion_lectura",
+    frase_objetivo: v.ejemplo,
+    glosario: buildGlossaryForSentence(v.ejemplo),
+    solucion: v.ejemplo_es,
+    nota_gramatical: `Palabra clave: '${v.palabra}' (${v.traduccion}).`
+  };
+}
+
+function makePronunciationFromVocab(v) {
+  if (!v.ejemplo) return null;
+  return {
+    tipo: "pronunciacion",
+    audio_texto: v.ejemplo,
+    glosario: buildGlossaryForSentence(v.ejemplo),
+    solucion: v.ejemplo,
+    nota_gramatical: `Practica la fluidez de '${v.palabra}' (${v.ipa || v.aprox || ""}).`
+  };
+}
+
+function makeProductionFromVocab(v) {
+  if (!v.ejemplo || !v.ejemplo_es) return null;
+  return {
+    tipo: "produccion_intencion",
+    situacion: `Exprésalo en ${state.course.idioma_nombre}: "${v.ejemplo_es}"`,
+    solucion: v.ejemplo,
+    nota_gramatical: `Usa la estructura aprendida con '${v.palabra}'.`
+  };
+}
+
+function exerciseSignature(ex) {
+  return `${ex.tipo}::${(ex.solucion || ex.palabra || ex.audio_texto || ex.base || "").toLowerCase()}`;
+}
+
+// Enriquece cualquier nodo de la ruta hasta ~10 pasos mezclando calentamiento espiral + mecánicas
+function composeEnrichedNodeLesson(unit, node, sectionIndex) {
+  const allVocab = getAllCourseVocab();
+  const unitVocab = unit.vocabulario || [];
+  const priorVocab = state.vocabList.filter(v => !unitVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
+  const baseExercises = [...(node.ejercicios || [])];
+  const used = new Set(baseExercises.map(exerciseSignature));
+
+  const warmup = [];
+  // Paso 1-2: Calentamiento espiral con palabras previas (si existen)
+  if (priorVocab.length) {
+    const pickedPrior = shuffle(priorVocab).slice(0, 2);
+    pickedPrior.forEach((pv, i) => {
+      const ex = i === 0 ? makeOidoFromVocab(pv, allVocab) : makeClozeFromVocab(pv);
+      if (ex && !used.has(exerciseSignature(ex))) {
+        used.add(exerciseSignature(ex));
+        warmup.push(ex);
+      }
+    });
+  }
+
+  // Relleno inteligente desde la base léxica de la unidad hasta llegar a 9-10 pasos variados
+  const extras = [];
+  const unitTransforms = (unit.transformaciones || []).map(t => ({ tipo: "transformacion", ...t }));
+  const candidatePool = [
+    ...unitTransforms,
+    ...shuffle(unitVocab).map(v => makeClozeFromVocab(v)).filter(Boolean),
+    ...shuffle(unitVocab).map(v => makeReadFromVocab(v)).filter(Boolean),
+    ...shuffle(unitVocab).map(v => makeOidoFromVocab(v, allVocab)),
+    ...shuffle(unitVocab).map(v => makePronunciationFromVocab(v)).filter(Boolean),
+    ...shuffle(unitVocab).map(v => makeProductionFromVocab(v)).filter(Boolean)
+  ];
+
+  const targetLen = 10;
+  for (const cand of candidatePool) {
+    if (warmup.length + baseExercises.length + extras.length >= targetLen) break;
+    const sig = exerciseSignature(cand);
+    if (!used.has(sig)) {
+      used.add(sig);
+      extras.push(cand);
+    }
+  }
+
+  return [...warmup, ...baseExercises, ...extras];
+}
+
+// Compositor Local de Práctica Infinita (regla 60 / 30 / 10)
+function composeLocalInfiniteSession(focus) {
+  const allVocab = getAllCourseVocab();
+  const knownKeys = new Set(state.vocabList.map(v => v.palabra.toLowerCase()));
+  const knownVocab = allVocab.filter(v => knownKeys.has(v.palabra.toLowerCase()));
+  const unseenVocab = allVocab.filter(v => !knownKeys.has(v.palabra.toLowerCase()));
+
+  // Si aún no ha empezado el curso, usar las 8 palabras más frecuentes
+  const activePool = knownVocab.length >= 4 ? knownVocab : allVocab.slice(0, 8);
+  const weakIds = new Set(state.srsCards.filter(c => (c.box || 1) <= 2).map(c => c.target.toLowerCase()));
+
+  // 60% refuerzo (débiles o filtrados por foco)
+  let focusPool = activePool.filter(v => {
+    const cat = (v.categoria || "").toLowerCase();
+    if (focus === "verbos") return cat.includes("verbo") || cat.includes("negaci");
+    if (focus === "plurales_genero") return Boolean(v.plural || v.genero || cat.includes("sustantivo") || cat.includes("pronombre"));
+    if (focus === "conectores") return cat.includes("conector");
+    return true;
+  });
+  if (focusPool.length < 3) focusPool = activePool;
+
+  const core60 = shuffle([
+    ...focusPool.filter(v => weakIds.has(v.palabra.toLowerCase())),
+    ...focusPool
+  ]).slice(0, 6);
+
+  // 30% mezcla de otras palabras conocidas
+  const prev30 = shuffle(activePool).slice(0, 3);
+
+  // 10% estiramiento: 1 palabra nueva de alta frecuencia
+  const stretch10 = unseenVocab.slice(0, 1);
+
+  const session = [];
+  const used = new Set();
+  const pushUnique = (ex) => {
+    if (!ex) return false;
+    const sig = exerciseSignature(ex);
+    if (used.has(sig)) return false;
+    used.add(sig);
+    session.push(ex);
+    return true;
+  };
+
+  // 1. Calentamiento (1 oído + 1 hueco del 30%)
+  if (prev30[0]) pushUnique(makeOidoFromVocab(prev30[0], allVocab));
+  if (prev30[1]) pushUnique(makeClozeFromVocab(prev30[1]));
+
+  // 2. Estiramiento 10% (1 pieza nueva con fonética)
+  if (stretch10[0]) {
+    const nw = stretch10[0];
+    pushUnique({
+      tipo: "intro_concepto",
+      icono: "✨",
+      palabra: nw.palabra,
+      traduccion: nw.traduccion,
+      ipa: nw.ipa || "",
+      aprox: nw.aprox || "",
+      categoria: nw.categoria || "Vocabulario",
+      plural: nw.plural || "",
+      genero: nw.genero || "",
+      nota_fonetica: nw.plural ? `Plural: ${nw.plural}.` : "Nueva pieza de alta frecuencia incorporada a tu sesión.",
+      ejemplo: nw.ejemplo || "",
+      ejemplo_es: nw.ejemplo_es || ""
+    });
+  }
+
+  // 3. Transformaciones gramaticales (priorizadas en plurales/verbos)
+  const transforms = shuffle(getAllCourseTransformations());
+  const transCount = (focus === "plurales_genero" || focus === "verbos") ? 3 : 2;
+  transforms.slice(0, transCount).forEach(t => pushUnique(t));
+
+  // 4. Relleno según enfoque hasta 10 pasos
+  const builders = focus === "oido_voz"
+    ? [v => makeOidoFromVocab(v, allVocab), makePronunciationFromVocab, makeClozeFromVocab]
+    : [makeReadFromVocab, makeClozeFromVocab, makePronunciationFromVocab, makeProductionFromVocab, v => makeOidoFromVocab(v, allVocab)];
+
+  let guard = 0;
+  const combinedVocab = shuffle([...core60, ...prev30, ...stretch10, ...allVocab]);
+  while (session.length < 10 && guard < 40) {
+    const v = combinedVocab[guard % combinedVocab.length];
+    const fn = builders[guard % builders.length];
+    pushUnique(fn(v));
+    guard++;
+  }
+
+  return session.slice(0, 10);
+}
+
+// Compositor IA en 1 sola llamada a Gemini (10 pasos coherentes 60/30/10)
+async function composeInfiniteWithGeminiAI(focus) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+  const allVocab = getAllCourseVocab();
+  const knownWords = state.vocabList.slice(0, 20).map(v => `${v.palabra} (${v.traduccion})`);
+  const weakWords = state.srsCards.filter(c => (c.box || 1) <= 2).slice(0, 8).map(c => c.target);
+  const unseenStretch = allVocab
+    .filter(v => !state.vocabList.some(k => k.palabra.toLowerCase() === v.palabra.toLowerCase()))
+    .slice(0, 2)
+    .map(v => `${v.palabra} (${v.traduccion})`);
+
+  const focusMap = {
+    mixto: "Equilibrio total: vocabulario, verbos, plurales/género, conectores, oído y producción.",
+    verbos: "Énfasis en verbos de alta frecuencia, conjugación, negación y tiempos verbales.",
+    plurales_genero: "Énfasis en plurales regulares/irregulares, género y concordancia con artículos/sujetos.",
+    conectores: "Énfasis en unir ideas con conectores lógicos (but, because, so, although, and...).",
+    oido_voz: "Énfasis en comprensión auditiva, dictado y pronunciación activa."
+  };
+
+  const prompt = `Eres un diseñador pedagógico experto en adquisición de idiomas.
+Genera UNA sesión coherente de EXACTAMENTE 10 ejercicios para un estudiante hispanohablante que aprende ${state.course.idioma_nombre}.
+Receta 60/30/10:
+- Enfoque elegido: ${focusMap[focus] || focusMap.mixto}
+- 60% refuerzo prioritario: ${weakWords.length ? weakWords.join(", ") : "verbos motor básicos y sustantivos cotidianos"}
+- 30% vocabulario ya conocido (recombínalo en frases NUEVAS): ${knownWords.length ? knownWords.join(", ") : "I, want, water, coffee, have, need, time"}
+- 10% palabras nuevas a introducir en el paso 2-3 y reutilizar en los pasos 5-10: ${unseenStretch.length ? unseenStretch.join(", ") : "1-2 palabras de altísima frecuencia nuevas"}
+
+Usa variedad de estos tipos EXACTOS en el JSON:
+1. "intro_concepto": { "tipo": "intro_concepto", "icono": "emoji", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "plural": "opcional", "genero": "opcional", "nota_fonetica": "1 frase en español", "ejemplo": "frase en ${state.course.idioma_nombre}", "ejemplo_es": "traducción" }
+2. "oido_concepto": { "tipo": "oido_concepto", "audio_texto": "...", "ipa": "/.../", "aprox": "...", "prompt": "Escucha y elige el significado:", "opciones": [{"icono":"🔹","etiqueta":"...","correcta":true},{"icono":"🔹","etiqueta":"...","correcta":false},{"icono":"🔹","etiqueta":"...","correcta":false}], "explicacion_error": "..." }
+3. "traduccion_lectura": { "tipo": "traduccion_lectura", "frase_objetivo": "frase en ${state.course.idioma_nombre}", "solucion": "traducción natural al español", "nota_gramatical": "..." }
+4. "hueco_activo": { "tipo": "hueco_activo", "prompt": "Completa: '...'", "frase_con_hueco": "... ___ ...", "palabra_objetivo": "...", "solucion": "frase completa", "ipa": "/.../", "aprox": "...", "nota_gramatical": "..." }
+5. "transformacion": { "tipo": "transformacion", "base": "frase base en ${state.course.idioma_nombre}", "orden": "instrucción en español (ej. Pasa a plural / Cambia a She / Pasa a negativo)", "etiqueta": "ej. Singular → Plural", "solucion": "frase transformada", "nota_gramatical": "...", "version_nativa": "..." }
+6. "pronunciacion": { "tipo": "pronunciacion", "audio_texto": "frase en ${state.course.idioma_nombre}", "solucion": "misma frase", "nota_gramatical": "...", "version_nativa": "..." }
+7. "produccion_intencion": { "tipo": "produccion_intencion", "situacion": "situación en español sin pistas", "solucion": "frase esperada en ${state.course.idioma_nombre}", "nota_gramatical": "...", "version_nativa": "..." }
+
+Devuelve ÚNICAMENTE un JSON válido: { "ejercicios": [ ...10 objetos... ] }`;
+
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: "application/json", temperature: 0.5 }
+    })
+  });
+
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+  const parsed = JSON.parse(rawText.replace(/^```json\s*|\s*```$/g, "").trim());
+  if (!Array.isArray(parsed.ejercicios) || parsed.ejercicios.length < 5) {
+    throw new Error("Formato de sesión IA inválido");
+  }
+  return parsed.ejercicios;
+}
+
+// =========================================================================
+// PRUEBA DE SALTO DE ETAPA (5 RETOS)
+// =========================================================================
+
+function startStagePlacement(targetSectionIndex) {
+  const priorUnits = getAllCourseUnits().filter(u => u.sectionIndex < targetSectionIndex);
+  const priorVocab = getAllCourseVocab().filter(v => v.sectionIndex < targetSectionIndex);
+  const priorTransforms = getAllCourseTransformations(targetSectionIndex - 1);
+
+  const testExercises = [];
+  const used = new Set();
+  const addUnique = (ex) => {
+    if (!ex) return;
+    const sig = exerciseSignature(ex);
+    if (!used.has(sig)) { used.add(sig); testExercises.push(ex); }
+  };
+
+  // Mezclar 2 transformaciones + 1 hueco + 1 lectura + 1 producción de las etapas previas
+  shuffle(priorTransforms).slice(0, 2).forEach(addUnique);
+  shuffle(priorVocab).forEach(v => {
+    if (testExercises.length < 3) addUnique(makeClozeFromVocab(v));
+    else if (testExercises.length < 4) addUnique(makeReadFromVocab(v));
+    else if (testExercises.length < 5) addUnique(makeProductionFromVocab(v));
+  });
+
+  // Fallback si hubiera menos de 5
+  priorUnits.forEach(u => {
+    u.nodos.forEach(n => {
+      (n.ejercicios || []).forEach(ex => {
+        if (testExercises.length < 5 && ex.tipo !== "intro_concepto" && ex.tipo !== "rafaga") {
+          addUnique(ex);
+        }
+      });
+    });
+  });
+
+  state.sessionMode = "placement";
+  state.returnTab = "path-view";
+  state.placementTargetSection = targetSectionIndex;
+  state.activeUnit = priorUnits[priorUnits.length - 1] || null;
+  state.activeNode = null;
+  state.activeExercises = testExercises.slice(0, 5);
+  state.currentExerciseIndex = 0;
+  state.rafagaStepIndex = 0;
+  state.sessionHits = 0;
+  state.sessionErrors = 0;
+
+  openLessonContainer();
+  el.phaseExercise.classList.remove("hidden");
+  renderCurrentExercise();
+}
+
+function finishPlacementTest() {
+  const passed = state.sessionErrors <= 1; // Mínimo 4 de 5
+  el.phaseExercise.classList.add("hidden");
+  el.phaseSummary.classList.remove("hidden");
+
+  if (passed) {
+    // Desbloquear todos los nodos de etapas anteriores e inyectar vocabulario en Caja 2 SRS
+    state.course.secciones.forEach((sec, idx) => {
+      if (idx < state.placementTargetSection) {
+        sec.unidades.forEach(u => {
+          saveUnitToNotebook(u, 2);
+          u.nodos.forEach(n => {
+            if (!state.completedNodes.includes(n.id)) state.completedNodes.push(n.id);
+          });
+        });
+      }
+    });
+    saveLanguageState();
+    updateBadges();
+
+    el.phaseSummary.innerHTML = `
+      <div style="font-size:2.6rem; margin-bottom:0.4rem;">🚀</div>
+      <h3 style="margin-bottom:0.35rem;">¡Etapa desbloqueada!</h3>
+      <p class="modal-desc">Has superado la prueba (${state.sessionHits}/${state.activeExercises.length}). El vocabulario y gramática previa se han añadido a tu Cuaderno.</p>
+      <button id="btn-summary-done" class="btn-primary full-btn">Ir a la Ruta</button>
+    `;
+  } else {
+    el.phaseSummary.innerHTML = `
+      <div style="font-size:2.4rem; margin-bottom:0.4rem;">🎯</div>
+      <h3 style="margin-bottom:0.35rem;">Casi lo logras (${state.sessionHits}/${state.activeExercises.length})</h3>
+      <p class="modal-desc">Necesitas al menos 4 aciertos para saltar la etapa. Repasa un par de lecciones previas y vuelve a intentarlo.</p>
+      <button id="btn-summary-done" class="btn-primary full-btn">Volver a la Ruta</button>
+    `;
+  }
+
+  document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
+}
+
+// =========================================================================
+// INICIO DE SESIONES (NODO DE RUTA / PRÁCTICA INFINITA)
+// =========================================================================
+
+function openLessonContainer() {
+  el.tabContents.forEach(c => c.classList.remove("active"));
+  el.mainTabs.classList.add("hidden");
+  el.activeLessonView.classList.remove("hidden");
+  el.lessonLoading.classList.add("hidden");
+  el.phaseExercise.classList.add("hidden");
+  el.phaseConversation.classList.add("hidden");
+  el.phaseSummary.classList.add("hidden");
+}
+
+function startNode(unit, node, sectionIndex) {
   saveUnitToNotebook(unit);
+  state.sessionMode = "node";
+  state.returnTab = "path-view";
   state.activeUnit = unit;
   state.activeNode = node;
   state.currentExerciseIndex = 0;
   state.rafagaStepIndex = 0;
+  state.sessionHits = 0;
+  state.sessionErrors = 0;
 
-  document.getElementById("path-view").classList.remove("active");
-  el.mainTabs.classList.add("hidden");
-  el.activeLessonView.classList.remove("hidden");
+  openLessonContainer();
 
   if (node.tipo === "conversacion") {
     updateProgressBar(1, 1);
     startConversationPhase();
   } else {
-    el.phaseConversation.classList.add("hidden");
+    state.activeExercises = composeEnrichedNodeLesson(unit, node, sectionIndex);
     el.phaseExercise.classList.remove("hidden");
     renderCurrentExercise();
   }
+}
+
+async function startInfiniteSession() {
+  state.sessionMode = "infinite";
+  state.returnTab = "infinite-view";
+  state.activeUnit = getAllCourseUnits()[0] || null;
+  state.activeNode = null;
+  state.currentExerciseIndex = 0;
+  state.rafagaStepIndex = 0;
+  state.sessionHits = 0;
+  state.sessionErrors = 0;
+
+  openLessonContainer();
+  updateProgressBar(1, 10);
+
+  if (state.aiKey) {
+    el.lessonLoading.classList.remove("hidden");
+    el.lessonLoadingText.textContent = "Componiendo tu sesión de 10 pasos con IA...";
+    try {
+      state.activeExercises = await composeInfiniteWithGeminiAI(state.infiniteFocus);
+    } catch (e) {
+      console.warn("Fallback a compositor local:", e);
+      state.activeExercises = composeLocalInfiniteSession(state.infiniteFocus);
+    }
+    el.lessonLoading.classList.add("hidden");
+  } else {
+    state.activeExercises = composeLocalInfiniteSession(state.infiniteFocus);
+  }
+
+  el.phaseExercise.classList.remove("hidden");
+  renderCurrentExercise();
+}
+
+function finishInfiniteSession() {
+  el.phaseExercise.classList.add("hidden");
+  el.phaseSummary.classList.remove("hidden");
+  el.phaseSummary.innerHTML = `
+    <div style="font-size:2.5rem; margin-bottom:0.4rem;">⚡</div>
+    <h3 style="margin-bottom:0.35rem;">Sesión de 10 pasos completada</h3>
+    <p class="modal-desc">Has consolidado vocabulario previo, transformaciones y nuevas estructuras (${state.sessionHits} aciertos).</p>
+    <div style="display:flex; flex-direction:column; gap:0.6rem;">
+      <button id="btn-infinite-again" class="btn-primary full-btn">⚡ Otra sesión (10 pasos nuevos)</button>
+      <button id="btn-summary-exit" class="pill-btn">Volver</button>
+    </div>
+  `;
+  document.getElementById("btn-infinite-again").addEventListener("click", startInfiniteSession);
+  document.getElementById("btn-summary-exit").addEventListener("click", exitLesson);
 }
 
 function exitLesson() {
@@ -717,42 +1225,43 @@ function exitLesson() {
   window.speechSynthesis.cancel();
   el.activeLessonView.classList.add("hidden");
   el.mainTabs.classList.remove("hidden");
-  document.getElementById("path-view").classList.add("active");
+  activateMainTab(state.returnTab || "path-view");
   renderRoadmap();
 }
 
 function updateProgressBar(current, total) {
-  const pct = Math.round((current / total) * 100);
+  const pct = Math.round((current / Math.max(1, total)) * 100);
   el.lessonProgressFill.style.width = `${pct}%`;
   el.lessonStepLabel.textContent = `${current}/${total}`;
 }
 
 function getActiveExerciseStep() {
-  const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
-  if (ex.tipo === "rafaga") {
+  const ex = state.activeExercises[state.currentExerciseIndex];
+  if (ex && ex.tipo === "rafaga") {
     const step = ex.pasos[state.rafagaStepIndex];
-    return {
-      ...ex,
-      ...step,
-      isRafagaStep: true,
-      prompt: step.prompt_es
-    };
+    return { ...ex, ...step, isRafagaStep: true, prompt: step.prompt_es };
   }
   return ex;
 }
 
+// =========================================================================
+// RENDERIZADO DE EJERCICIOS (INCLUYE TRANSFORMACIÓN GRAMATICAL)
+// =========================================================================
+
 function renderCurrentExercise() {
   hideWordTooltip();
   stopSpeechRecognition();
-  const list = state.activeNode.ejercicios;
+  const list = state.activeExercises;
   const rawEx = list[state.currentExerciseIndex];
   const ex = getActiveExerciseStep();
-  state.clozeHintLevel = 0;
+  if (!rawEx) { completeCurrentSession(); return; }
 
+  state.clozeHintLevel = 0;
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
   el.btnCheckAnswer.classList.remove("hidden");
+  el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || !state.activeUnit);
   el.userAnswer.value = "";
   state.spokenText = "";
   el.speechTranscript.textContent = "Pulsa el micrófono para pronunciar";
@@ -760,6 +1269,7 @@ function renderCurrentExercise() {
   el.introCardArea.classList.add("hidden");
   el.audioChoiceArea.classList.add("hidden");
   el.clozeBox.classList.add("hidden");
+  el.transformBox.classList.add("hidden");
   el.rafagaBox.classList.add("hidden");
   el.targetSentenceBox.classList.add("hidden");
   el.audioControls.classList.add("hidden");
@@ -776,6 +1286,11 @@ function renderCurrentExercise() {
     el.exerciseActionsBar.classList.add("hidden");
     el.introCardArea.classList.remove("hidden");
 
+    const extraMeta = [
+      rawEx.genero ? `Género: ${rawEx.genero}` : "",
+      rawEx.plural ? `Plural: ${rawEx.plural}` : ""
+    ].filter(Boolean).join(" · ");
+
     el.introCardArea.innerHTML = `
       <div class="intro-emoji">${rawEx.icono || "✨"}</div>
       <div class="intro-word">${escapeHtml(rawEx.palabra)}</div>
@@ -785,6 +1300,7 @@ function renderCurrentExercise() {
         <span>·</span>
         <span class="aprox-sound">"${escapeHtml(rawEx.aprox || rawEx.palabra)}"</span>
       </div>
+      ${extraMeta ? `<div style="font-size:0.82rem; color:var(--text-muted); margin-bottom:0.8rem;">${escapeHtml(extraMeta)}</div>` : ""}
       <div class="audio-bar" style="justify-content:center;">
         <button id="btn-intro-normal" class="pill-btn">🔊 Escuchar</button>
         <button id="btn-intro-slow" class="pill-btn">🐢 Lento</button>
@@ -813,7 +1329,7 @@ function renderCurrentExercise() {
 
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    el.exerciseTypeBadge.textContent = "Oído";
+    el.exerciseTypeBadge.textContent = state.sessionMode === "placement" ? "Prueba · Oído" : "Oído";
     el.exercisePrompt.textContent = rawEx.prompt;
     el.btnCheckAnswer.classList.add("hidden");
 
@@ -829,7 +1345,7 @@ function renderCurrentExercise() {
     el.audioChoiceArea.classList.remove("hidden");
     el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
       <button class="choice-card" data-idx="${idx}">
-        <span class="choice-emoji">${op.icono}</span>
+        <span class="choice-emoji">${op.icono || "🔹"}</span>
         <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
       </button>
     `).join("");
@@ -846,6 +1362,18 @@ function renderCurrentExercise() {
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = "Escribe la palabra que falta...";
     el.userAnswer.focus();
+  } else if (rawEx.tipo === "transformacion") {
+    el.exerciseTypeBadge.textContent = "Transformación";
+    el.exercisePrompt.textContent = rawEx.orden;
+    el.transformBox.classList.remove("hidden");
+    el.transformBadge.textContent = `↳ ${rawEx.etiqueta || "Transformar"}`;
+    renderInteractiveSentence(el.transformBase, rawEx.base, rawEx.glosario);
+    el.audioControls.classList.remove("hidden");
+    el.btnCantListen.classList.remove("hidden");
+    el.textInputArea.classList.remove("hidden");
+    el.userAnswer.placeholder = `Escribe la frase transformada en ${state.course.idioma_nombre}...`;
+    el.userAnswer.focus();
+    speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
     el.exerciseTypeBadge.textContent = "Ráfaga";
     el.exercisePrompt.textContent = rawEx.titulo_rafaga || "Construye las variantes:";
@@ -938,22 +1466,26 @@ function handleAudioChoice(ex, pickedIndex) {
   el.nativeBox.classList.add("hidden");
 
   if (picked.correcta) {
+    state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ Correcto";
   } else {
+    state.sessionErrors++;
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ No exactamente";
-    upsertSRSCard({
-      id: `phrase::${ex.audio_texto.toLowerCase()}`,
-      tipo: "frase",
-      langCode: state.course.idioma_codigo,
-      target: ex.audio_texto,
-      spanish: ex.opciones.find(o => o.correcta).etiqueta,
-      ipa: ex.ipa || "",
-      aprox: ex.aprox || "",
-      ejemplo: ex.audio_texto,
-      ejemplo_es: ex.opciones.find(o => o.correcta).etiqueta
-    }, true);
+    if (state.sessionMode !== "placement") {
+      upsertSRSCard({
+        id: `phrase::${ex.audio_texto.toLowerCase()}`,
+        tipo: "frase",
+        langCode: state.course.idioma_codigo,
+        target: ex.audio_texto,
+        spanish: ex.opciones.find(o => o.correcta).etiqueta,
+        ipa: ex.ipa || "",
+        aprox: ex.aprox || "",
+        ejemplo: ex.audio_texto,
+        ejemplo_es: ex.opciones.find(o => o.correcta).etiqueta
+      }, true);
+    }
   }
 
   el.diffOutput.innerHTML = `
@@ -981,7 +1513,7 @@ function showClozeHint() {
 }
 
 function getCurrentAudioText(ex) {
-  return ex.audio_texto || ex.frase_objetivo || ex.palabra || ex.solucion;
+  return ex.audio_texto || ex.frase_objetivo || ex.base || ex.palabra || ex.solucion;
 }
 
 // === MICRÓFONO ===
@@ -1018,10 +1550,7 @@ function toggleChatMic() {
 
 function startRecognitionInstance(onResultText, onStartUI, onEndUI) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) {
-    onEndUI("Micrófono no disponible aquí.");
-    return;
-  }
+  if (!SR) { onEndUI("Micrófono no disponible aquí."); return; }
   try {
     if (state.activeRecognition) state.activeRecognition.abort();
     const rec = new SR();
@@ -1106,14 +1635,8 @@ function lookupMeaning(word, ex) {
   const fromVocab = state.vocabList.find(v => v.palabra.toLowerCase() === key);
   if (fromVocab && fromVocab.traduccion) return fromVocab.traduccion;
 
-  if (state.course) {
-    for (const sec of state.course.secciones || []) {
-      for (const u of sec.unidades || []) {
-        const hit = (u.vocabulario || []).find(v => v.palabra.toLowerCase() === key);
-        if (hit) return hit.traduccion;
-      }
-    }
-  }
+  const hit = getAllCourseVocab().find(v => v.palabra.toLowerCase() === key);
+  if (hit) return hit.traduccion;
 
   return CORE_GLOSSARY[key] || null;
 }
@@ -1281,7 +1804,12 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         }
 
         if (answerLang === "en" && (sNorm === uNorm + "s" || sNorm === uNorm + "es")) {
-          items.push(`<strong>Conjugación:</strong> Con <em>he/she/it</em> el verbo lleva <code>-s</code> (<code>${escapeHtml(cleanToken(sRaw))}</code>, no <code>${escapeHtml(cleanToken(uRaw))}</code>).`);
+          items.push(`<strong>Flexión (-s):</strong> Falta la <code>-s</code> final en <code>${escapeHtml(cleanToken(sRaw))}</code> (plural o 3ª persona singular).`);
+          return;
+        }
+
+        if (answerLang === "en" && (uNorm === sNorm + "s" || uNorm === sNorm + "es")) {
+          items.push(`<strong>Forma base:</strong> Aquí sobra la <code>-s</code> final (debe ser <code>${escapeHtml(cleanToken(sRaw))}</code>).`);
           return;
         }
 
@@ -1336,18 +1864,19 @@ async function evaluateWithGeminiAI(rawInput, ex) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
 
   const systemPrompt = `Eres un tutor de idiomas claro y conciso. Evalúa la respuesta de un estudiante de ${state.course.idioma_nombre} (idioma base: español).
-Si es correcta y transmite el mismo significado/intención (aunque use sinónimos válidos distintos al modelo), marca "veredicto": "correcto".
-Si solo hay 1 errata leve de escritura, marca "veredicto": "casi".
-Si hay fallos, marca "veredicto": "incorrecto" y explica en español qué escribió, por qué está mal (tiempo verbal, significado de la palabra usada frente a la pedida, etc.) y cómo debe ser.
+Si es correcta y cumple exactamente la intención o transformación pedida (aunque use sinónimos válidos), marca "veredicto": "correcto".
+Si solo hay 1 errata leve de ortografía, marca "veredicto": "casi".
+Si hay fallos, marca "veredicto": "incorrecto" y explica en español qué escribió, por qué está mal (tiempo verbal, plural/género, conjugación, significado de la palabra usada frente a la pedida) y cómo debe ser.
 Responde SOLO en JSON:
 {
   "veredicto": "correcto" | "casi" | "incorrecto",
-  "errores": [{ "categoria": "Tiempo verbal | Vocabulario | Gramática | Ortografía", "explicacion": "1 frase directa en español" }],
+  "errores": [{ "categoria": "Tiempo verbal | Plural/Género | Vocabulario | Gramática | Ortografía", "explicacion": "1 frase directa en español" }],
   "correccion": "Frase corregida",
   "version_nativa": "Cómo lo diría un nativo"
 }`;
 
-  const userPayload = `Consigna: ${ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || ""}
+  const userPayload = `Tipo: ${ex.tipo}
+Consigna: ${ex.orden ? `${ex.orden} (Base: ${ex.base})` : (ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || "")}
 Modelo: ${ex.solucion}
 Alumno: ${rawInput}`;
 
@@ -1393,6 +1922,7 @@ async function checkAnswer() {
     : "";
 
   if (matchedCandidate) {
+    state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ ¡Exacto!";
     el.diffOutput.innerHTML = renderSolAudioRow(ex.solucion, answerLang);
@@ -1422,11 +1952,15 @@ async function checkAnswer() {
       el.feedbackPanel.classList.add(verdictClass);
 
       if (ai.veredicto === "correcto") {
+        state.sessionHits++;
         el.feedbackTitle.textContent = "✅ ¡Correcto!";
         el.diffOutput.innerHTML = renderSolAudioRow(rawInput, answerLang);
         el.feedbackExplanation.innerHTML = ruleHtml;
         if (answerLang !== "es-ES") speakText(rawInput, 0.95);
       } else {
+        if (ai.veredicto === "casi") state.sessionHits++;
+        else state.sessionErrors++;
+
         const finalSol = ai.correccion || ex.solucion;
         el.feedbackTitle.textContent = ai.veredicto === "casi" ? "⚠️ ¡Casi!" : "❌ Revisa estos puntos";
         el.diffOutput.innerHTML = `
@@ -1437,7 +1971,7 @@ async function checkAnswer() {
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
           .join("");
         el.feedbackExplanation.innerHTML = `<ul class="diag-list">${listHtml}</ul>${ruleHtml}`;
-        if (ai.veredicto === "incorrecto") registerFailedExerciseSRS(ex);
+        if (ai.veredicto === "incorrecto" && state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
       }
 
       renderNativeBox(ai.version_nativa || ex.version_nativa);
@@ -1448,12 +1982,14 @@ async function checkAnswer() {
   }
 
   if (localEval.verdict === "casi") {
+    state.sessionHits++;
     el.feedbackPanel.classList.add("almost");
     el.feedbackTitle.textContent = "⚠️ ¡Casi! Pequeña errata";
   } else {
+    state.sessionErrors++;
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ Revisa estos puntos";
-    registerFailedExerciseSRS(ex);
+    if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
   }
 
   el.diffOutput.innerHTML = `
@@ -1492,7 +2028,7 @@ function renderNativeBox(text) {
 function registerFailedExerciseSRS(ex) {
   const isSpanishTarget = ex.tipo === "traduccion_lectura";
   const target = isSpanishTarget ? ex.frase_objetivo : ex.solucion;
-  const spanish = isSpanishTarget ? ex.solucion : (ex.prompt || ex.situacion || "");
+  const spanish = isSpanishTarget ? ex.solucion : (ex.orden || ex.prompt || ex.situacion || "");
   if (!target || !spanish) return;
 
   upsertSRSCard({
@@ -1507,23 +2043,39 @@ function registerFailedExerciseSRS(ex) {
 }
 
 function nextExercise() {
-  const rawEx = state.activeNode.ejercicios[state.currentExerciseIndex];
-  if (rawEx.tipo === "rafaga" && state.rafagaStepIndex + 1 < rawEx.pasos.length) {
+  const rawEx = state.activeExercises[state.currentExerciseIndex];
+  if (rawEx && rawEx.tipo === "rafaga" && state.rafagaStepIndex + 1 < rawEx.pasos.length) {
     state.rafagaStepIndex++;
     renderCurrentExercise();
     return;
   }
 
   state.rafagaStepIndex = 0;
-  if (state.currentExerciseIndex + 1 < state.activeNode.ejercicios.length) {
+  if (state.currentExerciseIndex + 1 < state.activeExercises.length) {
     state.currentExerciseIndex++;
     renderCurrentExercise();
   } else {
-    completeCurrentNode();
+    completeCurrentSession();
   }
 }
 
-// === CONVERSACIÓN POR MISIONES (SECCIÓN 1 / A1+) ===
+function completeCurrentSession() {
+  if (state.sessionMode === "placement") {
+    finishPlacementTest();
+    return;
+  }
+  if (state.sessionMode === "infinite") {
+    finishInfiniteSession();
+    return;
+  }
+  if (state.activeNode && !state.completedNodes.includes(state.activeNode.id)) {
+    state.completedNodes.push(state.activeNode.id);
+    saveLanguageState();
+  }
+  exitLesson();
+}
+
+// === CONVERSACIÓN POR MISIONES ===
 function startConversationPhase() {
   el.phaseExercise.classList.add("hidden");
   el.phaseConversation.classList.remove("hidden");
@@ -1603,17 +2155,17 @@ async function handleChatSubmit() {
     el.btnSendChat.disabled = true;
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-      const prompt = `Eres un interlocutor nativo de ${state.course.idioma_nombre} en una charla corta de nivel A1.
+      const prompt = `Eres un interlocutor nativo de ${state.course.idioma_nombre} en una charla corta.
 Contexto: ${conv.contexto_es}
 Misiones del alumno: ${JSON.stringify(misiones)}
 Misiones ya cumplidas: ${JSON.stringify(state.completedMissions)}
 Historial: ${JSON.stringify(state.chatLog)}
 Responde SOLO en JSON:
 {
-  "respuesta_bot": "Respuesta natural corta en ${state.course.idioma_nombre} que haga avanzar la charla (o despedida si ya cumplió todo)",
-  "misiones_cumplidas_ids": ["ids de misiones que el alumno ha cumplido en toda la charla"],
-  "charla_terminada": true o false (true cuando cumpla las misiones o lleve 3 turnos),
-  "resumen_es": "Si charla_terminada es true, feedback breve en español sobre cómo lo hizo y qué mejorar",
+  "respuesta_bot": "Respuesta natural corta en ${state.course.idioma_nombre} que haga avanzar la charla",
+  "misiones_cumplidas_ids": ["ids cumplidas"],
+  "charla_terminada": true o false,
+  "resumen_es": "Si charla_terminada es true, feedback breve en español",
   "version_nativa": "Cómo habría respondido un nativo"
 }`;
       const res = await fetch(url, {
@@ -1678,14 +2230,6 @@ function finishChatSession(summaryEs, nativeExample) {
   el.btnFinishNode.classList.remove("hidden");
 }
 
-function completeCurrentNode() {
-  if (!state.completedNodes.includes(state.activeNode.id)) {
-    state.completedNodes.push(state.activeNode.id);
-    saveLanguageState();
-  }
-  exitLesson();
-}
-
 // =========================================================================
 // ENTRENADOR SRS (AISLADO POR IDIOMA)
 // =========================================================================
@@ -1733,11 +2277,11 @@ function renderSRSView() {
     const fallbacks = ["agua", "café", "tiempo", "trabajar", "ocupado/a", "necesitar", "hoy", "aunque"];
     fallbacks.forEach(f => { if (f !== card.spanish.toLowerCase() && !pool.includes(f)) pool.push(f); });
 
-    const distractors = pool.sort(() => Math.random() - 0.5).slice(0, 2);
-    const options = [
+    const distractors = shuffle(pool).slice(0, 2);
+    const options = shuffle([
       { label: card.spanish, ok: true },
       ...distractors.map(d => ({ label: d, ok: false }))
-    ].sort(() => Math.random() - 0.5);
+    ]);
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta">
@@ -1870,7 +2414,7 @@ function handleSRSResult(card, isOk) {
   });
 }
 
-// === CUADERNO VIVO MINIMALISTA (AISLADO POR IDIOMA) ===
+// === CUADERNO VIVO MINIMALISTA (ACORDEÓN CON PLURAL Y GÉNERO) ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
@@ -1900,6 +2444,8 @@ function renderNotebook() {
         <div class="acc-body">
           <div class="acc-meta-row">
             <span class="cat-chip">${escapeHtml(v.categoria)}</span>
+            ${v.genero ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
+            ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
             ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
             ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
           </div>
@@ -2020,12 +2566,12 @@ function setupEventListeners() {
     hideWordTooltip();
   });
 
+  el.btnStartInfinite?.addEventListener("click", startInfiniteSession);
+
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
-      if (!el.btnCheckAnswer.classList.contains("hidden")) {
-        checkAnswer();
-      }
+      if (!el.btnCheckAnswer.classList.contains("hidden")) checkAnswer();
     }
   });
 
@@ -2124,12 +2670,11 @@ function setupEventListeners() {
   el.btnPlayNative?.addEventListener("click", () => speakText(el.nativeText.textContent, 0.95));
   el.btnChatMic?.addEventListener("click", toggleChatMic);
   el.btnSendChat.addEventListener("click", handleChatSubmit);
-  el.btnFinishNode.addEventListener("click", completeCurrentNode);
+  el.btnFinishNode.addEventListener("click", completeCurrentSession);
 
-  document.getElementById("btn-toggle-notebook-peek").addEventListener("click", () => openUnitGuide(state.activeUnit));
+  el.btnToggleNotebookPeek.addEventListener("click", () => openUnitGuide(state.activeUnit));
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
-  // Reinicio aislado: borra únicamente el progreso del idioma activo
   el.btnClearData?.addEventListener("click", () => {
     const langName = state.course ? state.course.idioma_nombre : "este idioma";
     if (confirm(`¿Reiniciar progreso, cuaderno y repaso solo de ${langName}? Los demás idiomas no se tocarán.`)) {
@@ -2141,6 +2686,7 @@ function setupEventListeners() {
       state.srsIndex = 0;
       saveLanguageState();
       updateBadges();
+      updateInfiniteHint();
       renderNotebook();
       renderSRSView();
       renderRoadmap();

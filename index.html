@@ -9,7 +9,7 @@
   <title>LinguaCore</title>
   <meta name="theme-color" content="#0b0f19" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <header class="topbar">
@@ -29,24 +29,54 @@
 
   <nav class="tabs" id="main-tabs">
     <button class="tab-btn active" data-tab="path-view">Ruta</button>
+    <button class="tab-btn" data-tab="infinite-view">Infinita</button>
     <button class="tab-btn" data-tab="notebook-view">Cuaderno <span id="notebook-count" class="badge">0</span></button>
     <button class="tab-btn" data-tab="review-view">Repaso <span id="review-count" class="badge warning">0</span></button>
   </nav>
 
   <main class="container">
-    <!-- PESTAÑA 1: RUTA -->
+    <!-- PESTAÑA 1: RUTA CONTINUA POR ETAPAS -->
     <section id="path-view" class="tab-content active">
       <div id="roadmap-container"></div>
     </section>
 
-    <!-- VISTA DE LECCIÓN ACTIVA -->
+    <!-- PESTAÑA 2: PRÁCTICA INFINITA INTELIGENTE (60 / 30 / 10) -->
+    <section id="infinite-view" class="tab-content">
+      <div class="infinite-panel">
+        <span class="pill-tag">Sesión dinámica · 10 pasos</span>
+        <h2 class="infinite-title">Práctica infinita con criterio</h2>
+        <p id="infinite-recipe-note" class="modal-desc">
+          Combina 60 % refuerzo actual, 30 % vocabulario previo y 10 % piezas nuevas.
+        </p>
+
+        <div id="infinite-focus-chips" class="focus-chips">
+          <button class="focus-chip active" data-focus="mixto">Todo mezclado</button>
+          <button class="focus-chip" data-focus="verbos">Verbos y tiempos</button>
+          <button class="focus-chip" data-focus="plurales_genero">Plurales y género</button>
+          <button class="focus-chip" data-focus="conectores">Conectores</button>
+          <button class="focus-chip" data-focus="oido_voz">Oído y voz</button>
+        </div>
+
+        <button id="btn-start-infinite" class="btn-primary full-btn">⚡ Empezar sesión (10 pasos)</button>
+        <p id="infinite-engine-hint" class="infinite-hint"></p>
+      </div>
+    </section>
+
+    <!-- VISTA DE LECCIÓN ACTIVA (COMPARTIDA: RUTA, INFINITA Y SALTO DE ETAPA) -->
     <section id="active-lesson-view" class="hidden">
       <div class="lesson-topbar">
         <button id="btn-exit-lesson" class="btn-close-lesson" title="Salir">✕</button>
         <div class="progress-track">
           <div id="lesson-progress-fill" class="progress-fill"></div>
         </div>
-        <span id="lesson-step-label" class="step-label">1/3</span>
+        <span id="lesson-step-label" class="step-label">1/10</span>
+      </div>
+
+      <!-- ESTADO DE CARGA AL COMPONER CON IA -->
+      <div id="lesson-loading" class="intro-card hidden">
+        <div style="font-size:2rem; margin-bottom:0.5rem;">✨</div>
+        <p id="lesson-loading-text" style="font-weight:600;">Componiendo tu sesión de 10 pasos...</p>
+        <p class="modal-desc" style="margin-top:0.35rem; margin-bottom:0;">Mezclando vocabulario conocido, transformaciones y nuevas piezas.</p>
       </div>
 
       <!-- FASE: EJERCICIOS -->
@@ -62,13 +92,13 @@
 
         <p id="exercise-prompt" class="prompt-text"></p>
 
-        <!-- A0: TARJETA DE ANCLAJE SENSORIAL -->
+        <!-- TARJETA DE ANCLAJE SENSORIAL -->
         <div id="intro-card-area" class="intro-card hidden"></div>
 
-        <!-- A0: DISCRIMINACIÓN AUDITIVA -->
+        <!-- DISCRIMINACIÓN AUDITIVA -->
         <div id="audio-choice-area" class="choice-grid hidden"></div>
 
-        <!-- A0: HUECO ACTIVO (CLOZE) -->
+        <!-- HUECO ACTIVO (CLOZE) -->
         <div id="cloze-box" class="cloze-box hidden">
           <div id="cloze-sentence" class="cloze-sentence"></div>
           <div class="cloze-hint-row">
@@ -77,7 +107,13 @@
           </div>
         </div>
 
-        <!-- A0: RÁFAGA DE RECOMBINACIÓN -->
+        <!-- TRANSFORMACIÓN GRAMATICAL (PLURAL / GÉNERO / PERSONA / TIEMPO) -->
+        <div id="transform-box" class="transform-box hidden">
+          <span id="transform-badge" class="transform-badge">Transformación</span>
+          <div id="transform-base" class="transform-base"></div>
+        </div>
+
+        <!-- RÁFAGA DE RECOMBINACIÓN -->
         <div id="rafaga-box" class="rafaga-box hidden">
           <div class="rafaga-header">
             <span id="rafaga-step-label" class="rafaga-step-label">Paso 1 de 3</span>
@@ -134,27 +170,25 @@
         </div>
       </div>
 
-      <!-- FASE: CONVERSACIÓN POR MISIONES (A1+) -->
+      <!-- FASE: RESULTADO DE SESIÓN (INFINITA O SALTO DE ETAPA) -->
+      <div id="phase-summary" class="intro-card hidden"></div>
+
+      <!-- FASE: CONVERSACIÓN POR MISIONES -->
       <div id="phase-conversation" class="lesson-stage hidden">
         <p id="chat-context-es" class="prompt-text" style="margin-bottom:0.75rem;"></p>
-
-        <!-- Lista compacta de misiones -->
         <div id="chat-missions-bar" class="missions-bar"></div>
-
         <div id="chat-history" class="chat-box"></div>
-
         <div id="chat-controls-row" class="chat-input-row">
           <button id="btn-chat-mic" class="icon-btn" style="padding:0 0.75rem; font-size:1.1rem;" title="Hablar por micrófono">🎤</button>
-          <input type="text" id="chat-user-input" placeholder="Escribe o habla en inglés..." />
+          <input type="text" id="chat-user-input" placeholder="Escribe o habla..." />
           <button id="btn-send-chat" class="btn-primary">Enviar</button>
         </div>
-
         <div id="chat-feedback" class="feedback-panel correct hidden" style="margin-top:1rem;"></div>
         <button id="btn-finish-node" class="btn-primary full-btn hidden" style="margin-top:1rem;">Completar lección</button>
       </div>
     </section>
 
-    <!-- PESTAÑA 2: CUADERNO VIVO MINIMALISTA -->
+    <!-- PESTAÑA 3: CUADERNO VIVO MINIMALISTA -->
     <section id="notebook-view" class="tab-content">
       <div class="nb-subtabs">
         <button class="nb-tab-btn active" data-nbtab="vocab">Vocabulario</button>
@@ -173,7 +207,7 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 3: ENTRENADOR SRS (REPASO CON ESCALADA DE DIFICULTAD) -->
+    <!-- PESTAÑA 4: ENTRENADOR SRS -->
     <section id="review-view" class="tab-content">
       <div id="review-session-area"></div>
     </section>
@@ -209,7 +243,7 @@
 
       <label class="modal-label">🤖 Tutor IA (Opcional · Google AI Studio)</label>
       <p class="modal-desc">
-        Pega tu clave gratuita para evaluar frases libres y sostener charlas abiertas. Se guarda solo en este dispositivo.
+        Actívalo para generar sesiones infinitas a medida en 1 llamada, evaluar frases libres y sostener charlas abiertas. Se guarda solo en tu dispositivo.
       </p>
       <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.65rem;" />
       <select id="ai-model-select" style="width:100%; margin-bottom:0.75rem;">
@@ -225,6 +259,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=10"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>
