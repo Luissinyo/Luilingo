@@ -9,7 +9,7 @@
   <title>LinguaCore</title>
   <meta name="theme-color" content="#0b0f19" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=8" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <header class="topbar">
@@ -22,7 +22,7 @@
         <option value="idiomas/en.json">🇬🇧 Inglés</option>
         <option value="idiomas/es.json">🇪🇸 Español</option>
       </select>
-      <button id="btn-ai-settings" class="icon-btn" title="Configurar Tutor IA">⚙️</button>
+      <button id="btn-ai-settings" class="icon-btn" title="Ajustes de Voz e IA">⚙️</button>
       <button id="btn-force-update" class="icon-btn" title="Actualizar app">🔄</button>
     </div>
   </header>
@@ -39,7 +39,7 @@
       <div id="roadmap-container"></div>
     </section>
 
-    <!-- VISTA DE LECCIÓN ACTIVA (LIMPIA Y ENFOCADA) -->
+    <!-- VISTA DE LECCIÓN ACTIVA -->
     <section id="active-lesson-view" class="hidden">
       <div class="lesson-topbar">
         <button id="btn-exit-lesson" class="btn-close-lesson" title="Salir">✕</button>
@@ -77,6 +77,16 @@
           </div>
         </div>
 
+        <!-- A0: RÁFAGA DE RECOMBINACIÓN -->
+        <div id="rafaga-box" class="rafaga-box hidden">
+          <div class="rafaga-header">
+            <span id="rafaga-step-label" class="rafaga-step-label">Paso 1 de 3</span>
+            <div id="rafaga-dots" class="rafaga-dots"></div>
+          </div>
+          <div id="rafaga-prompt" class="rafaga-prompt"></div>
+          <div id="rafaga-hint" class="rafaga-hint"></div>
+        </div>
+
         <!-- FRASE INTERACTIVA (GLOSARIO TÁCTIL) -->
         <div id="target-sentence-box" class="target-sentence-box hidden"></div>
 
@@ -104,7 +114,7 @@
           <button id="btn-check-answer" class="btn-primary full-btn">Comprobar</button>
         </div>
 
-        <!-- PANEL DE FEEDBACK LIMPIO -->
+        <!-- PANEL DE FEEDBACK CON AUDIO EN CORRECCIÓN Y NATIVO -->
         <div id="feedback-panel" class="feedback-panel hidden">
           <div class="feedback-header">
             <h4 id="feedback-title"></h4>
@@ -112,22 +122,34 @@
           <div id="diff-output" class="diff-box"></div>
           <div id="feedback-explanation" class="explanation-text"></div>
           <div id="native-box" class="native-strip hidden">
-            <span class="native-label">💡 Nativo:</span>
-            <span id="native-text"></span>
+            <div class="native-strip-content">
+              <div>
+                <span class="native-label">💡 Nativo:</span>
+                <span id="native-text"></span>
+              </div>
+              <button id="btn-play-native" class="btn-audio-mini" title="Escuchar expresión nativa">🔊</button>
+            </div>
           </div>
           <button id="btn-next-exercise" class="btn-primary full-btn" style="margin-top:1rem;">Continuar</button>
         </div>
       </div>
 
-      <!-- FASE: CONVERSACIÓN -->
+      <!-- FASE: CONVERSACIÓN POR MISIONES (A1+) -->
       <div id="phase-conversation" class="lesson-stage hidden">
-        <p id="chat-context-es" class="prompt-text"></p>
+        <p id="chat-context-es" class="prompt-text" style="margin-bottom:0.75rem;"></p>
+
+        <!-- Lista compacta de misiones -->
+        <div id="chat-missions-bar" class="missions-bar"></div>
+
         <div id="chat-history" class="chat-box"></div>
-        <div class="chat-input-row">
-          <input type="text" id="chat-user-input" placeholder="Escribe tu respuesta..." />
+
+        <div id="chat-controls-row" class="chat-input-row">
+          <button id="btn-chat-mic" class="icon-btn" style="padding:0 0.75rem; font-size:1.1rem;" title="Hablar por micrófono">🎤</button>
+          <input type="text" id="chat-user-input" placeholder="Escribe o habla en inglés..." />
           <button id="btn-send-chat" class="btn-primary">Enviar</button>
         </div>
-        <div id="chat-feedback" class="native-strip hidden" style="margin-top:0.85rem;"></div>
+
+        <div id="chat-feedback" class="feedback-panel correct hidden" style="margin-top:1rem;"></div>
         <button id="btn-finish-node" class="btn-primary full-btn hidden" style="margin-top:1rem;">Completar lección</button>
       </div>
     </section>
@@ -151,9 +173,9 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 3: REPASO -->
+    <!-- PESTAÑA 3: ENTRENADOR SRS (REPASO CON ESCALADA DE DIFICULTAD) -->
     <section id="review-view" class="tab-content">
-      <div id="review-container" class="accordion-list"></div>
+      <div id="review-session-area"></div>
     </section>
   </main>
 
@@ -171,30 +193,38 @@
     </div>
   </div>
 
-  <!-- MODAL DE TUTOR IA -->
+  <!-- MODAL DE AJUSTES (VOZ TTS + TUTOR IA OPCIONAL) -->
   <div id="ai-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
-        <h3>Tutor IA (Opcional)</h3>
+        <h3>Ajustes de Voz e IA</h3>
         <button id="btn-close-ai" class="btn-close">✕</button>
       </div>
+
+      <label class="modal-label">🗣️ Voz de lectura del dispositivo</label>
+      <div style="display:flex; gap:0.45rem; margin-bottom:1rem;">
+        <select id="tts-voice-select" style="flex:1;"></select>
+        <button id="btn-test-voice" class="pill-btn" title="Probar voz">🔊</button>
+      </div>
+
+      <label class="modal-label">🤖 Tutor IA (Opcional · Google AI Studio)</label>
       <p class="modal-desc">
-        Conecta tu clave gratuita de <strong>Google AI Studio</strong> para evaluar frases libres y mantener conversaciones reales. Se guarda solo en este dispositivo.
+        Pega tu clave gratuita para evaluar frases libres y sostener charlas abiertas. Se guarda solo en este dispositivo.
       </p>
-      <input type="password" id="ai-api-key" placeholder="Pega tu API Key (AIzaSy...)" style="margin-bottom:0.75rem;" />
-      <select id="ai-model-select" style="width:100%; margin-bottom:0.85rem;">
+      <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.65rem;" />
+      <select id="ai-model-select" style="width:100%; margin-bottom:0.75rem;">
         <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Ligero · Recomendado)</option>
         <option value="gemini-3.8-flash">gemini-3.8-flash (Equilibrado)</option>
         <option value="gemini-4-neon">gemini-4-neon (Rápido)</option>
       </select>
       <p id="ai-status-msg" class="modal-status"></p>
       <div class="modal-actions">
-        <button id="btn-remove-ai" class="link-danger">Desactivar</button>
+        <button id="btn-remove-ai" class="link-danger">Desactivar IA</button>
         <button id="btn-save-ai" class="btn-primary">Guardar</button>
       </div>
     </div>
   </div>
 
-  <script src="app.js?v=8"></script>
+  <script src="app.js?v=9"></script>
 </body>
 </html>

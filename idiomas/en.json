@@ -5,15 +5,15 @@
   "secciones": [
     {
       "id": "en-sec-0",
-      "titulo": "Sección 0: Nivel A0 — Tus Primeras Piezas Motor",
+      "titulo": "Sección 0: Nivel A0 — Verbos Motor y Combinación",
       "unidades": [
         {
           "id": "en-u0",
           "titulo": "Unidad 0: Querer, Negar y Pedir",
-          "descripcion": "Aprende 5 palabras pivote desde cero con fonética y combínalas en frases reales.",
+          "descripcion": "Domina 5 piezas pivote con fonética y recombinación rápida.",
           "color": "#8b5cf6",
           "teoria": {
-            "regla_clave": "Para construir tus primeras frases en inglés usa el orden fijo: [Sujeto] + [Verbo] + [Objeto]. Para negar una acción en presente, coloca 'don't' justo delante del verbo.",
+            "regla_clave": "Orden fijo en inglés: [Sujeto] + [Verbo] + [Objeto]. Para negar un verbo en presente, coloca 'don't' justo delante del verbo.",
             "tabla_verbo": {
               "infinitivo": "to want (querer)",
               "raiz": "want",
@@ -30,51 +30,11 @@
             ]
           },
           "vocabulario": [
-            {
-              "palabra": "I",
-              "traduccion": "yo",
-              "ipa": "/aɪ/",
-              "aprox": "ai",
-              "categoria": "Pronombre",
-              "ejemplo": "I want coffee.",
-              "ejemplo_es": "Yo quiero café."
-            },
-            {
-              "palabra": "want",
-              "traduccion": "querer / quiero",
-              "ipa": "/wɒnt/",
-              "aprox": "uont",
-              "categoria": "Verbo motor",
-              "ejemplo": "I want water.",
-              "ejemplo_es": "Quiero agua."
-            },
-            {
-              "palabra": "water",
-              "traduccion": "agua",
-              "ipa": "/ˈwɔː.tər/",
-              "aprox": "uó-ter",
-              "categoria": "Sustantivo",
-              "ejemplo": "I want cold water.",
-              "ejemplo_es": "Quiero agua fría."
-            },
-            {
-              "palabra": "coffee",
-              "traduccion": "café",
-              "ipa": "/ˈkɒf.i/",
-              "aprox": "kó-fi",
-              "categoria": "Sustantivo",
-              "ejemplo": "I want coffee in the morning.",
-              "ejemplo_es": "Quiero café por la mañana."
-            },
-            {
-              "palabra": "don't",
-              "traduccion": "no (auxiliar negativo)",
-              "ipa": "/dəʊnt/",
-              "aprox": "dount",
-              "categoria": "Negación",
-              "ejemplo": "I don't want water.",
-              "ejemplo_es": "No quiero agua."
-            }
+            { "palabra": "I", "traduccion": "yo", "ipa": "/aɪ/", "aprox": "ai", "categoria": "Pronombre", "ejemplo": "I want coffee.", "ejemplo_es": "Yo quiero café." },
+            { "palabra": "want", "traduccion": "querer / quiero", "ipa": "/wɒnt/", "aprox": "uont", "categoria": "Verbo motor", "ejemplo": "I want water.", "ejemplo_es": "Quiero agua." },
+            { "palabra": "water", "traduccion": "agua", "ipa": "/ˈwɔː.tər/", "aprox": "uó-ter", "categoria": "Sustantivo", "ejemplo": "I want cold water.", "ejemplo_es": "Quiero agua fría." },
+            { "palabra": "coffee", "traduccion": "café", "ipa": "/ˈkɒf.i/", "aprox": "kó-fi", "categoria": "Sustantivo", "ejemplo": "I want coffee.", "ejemplo_es": "Quiero café." },
+            { "palabra": "don't", "traduccion": "no (auxiliar negativo)", "ipa": "/dəʊnt/", "aprox": "dount", "categoria": "Negación", "ejemplo": "I don't want water.", "ejemplo_es": "No quiero agua." }
           ],
           "nodos": [
             {
@@ -91,7 +51,7 @@
                   "ipa": "/aɪ/",
                   "aprox": "ai",
                   "categoria": "Pronombre",
-                  "nota_fonetica": "Siempre se escribe en mayúscula y suena exactamente como la expresión española '¡ay!'.",
+                  "nota_fonetica": "Siempre en mayúscula; suena como '¡ay!'.",
                   "ejemplo": "I want water.",
                   "ejemplo_es": "Yo quiero agua."
                 },
@@ -103,7 +63,7 @@
                   "ipa": "/wɒnt/",
                   "aprox": "uont",
                   "categoria": "Verbo motor",
-                  "nota_fonetica": "La 'a' aquí suena parecida a una 'o' corta; redondea ligeramente los labios al empezar con la 'w'.",
+                  "nota_fonetica": "Redondea ligeramente los labios al empezar la 'w'.",
                   "ejemplo": "I want water.",
                   "ejemplo_es": "Quiero agua."
                 },
@@ -115,7 +75,7 @@
                   "ipa": "/ˈwɔː.tər/",
                   "aprox": "uó-ter",
                   "categoria": "Sustantivo",
-                  "nota_fonetica": "La primera sílaba es larga ('uó'). En acento americano la 't' suena casi como una 'r' suave ('uó-rer').",
+                  "nota_fonetica": "Golpe de voz largo en la primera sílaba ('uó').",
                   "ejemplo": "I want water.",
                   "ejemplo_es": "Quiero agua."
                 },
@@ -124,32 +84,32 @@
                   "audio_texto": "water",
                   "ipa": "/ˈwɔː.tər/",
                   "aprox": "uó-ter",
-                  "prompt": "Escucha el audio sin leer y selecciona el concepto correcto:",
+                  "prompt": "Escucha y elige el concepto:",
                   "opciones": [
                     { "icono": "💧", "etiqueta": "Agua", "correcta": true },
                     { "icono": "🙋", "etiqueta": "Yo", "correcta": false },
                     { "icono": "👉", "etiqueta": "Querer", "correcta": false }
                   ],
-                  "explicacion_error": "'Water' (/ˈwɔː.tər/ · 'uó-ter') significa agua."
+                  "explicacion_error": "'Water' (/ˈwɔː.tər/) significa agua."
                 },
                 {
                   "tipo": "oido_concepto",
                   "audio_texto": "I want water",
                   "ipa": "/aɪ wɒnt ˈwɔː.tər/",
                   "aprox": "ai uont uó-ter",
-                  "prompt": "Primera combinación real. Escucha la frase completa y elige qué significa:",
+                  "prompt": "Escucha la combinación completa:",
                   "opciones": [
                     { "icono": "💧", "etiqueta": "Quiero agua", "correcta": true },
                     { "icono": "🚫", "etiqueta": "No quiero agua", "correcta": false },
                     { "icono": "☕", "etiqueta": "Quiero café", "correcta": false }
                   ],
-                  "explicacion_error": "Unimos las 3 piezas recién vistas: I (yo) + want (quiero) + water (agua)."
+                  "explicacion_error": "I (yo) + want (quiero) + water (agua)."
                 }
               ]
             },
             {
               "id": "en-u0-n2",
-              "titulo": "Efecto Lego y Huecos",
+              "titulo": "Ráfaga Lego",
               "icono": "🧩",
               "tipo": "ejercicios",
               "ejercicios": [
@@ -161,7 +121,7 @@
                   "ipa": "/ˈkɒf.i/",
                   "aprox": "kó-fi",
                   "categoria": "Sustantivo",
-                  "nota_fonetica": "El golpe de voz va al principio ('KÓ-fi'), no al final como en español.",
+                  "nota_fonetica": "Acento al principio ('KÓ-fi'), no al final.",
                   "ejemplo": "I want coffee.",
                   "ejemplo_es": "Quiero café."
                 },
@@ -173,33 +133,55 @@
                   "ipa": "/dəʊnt/",
                   "aprox": "dount",
                   "categoria": "Negación",
-                  "nota_fonetica": "Es la contracción de 'do not'. En el habla real la 't' final suena muy suave.",
+                  "nota_fonetica": "Contracción de 'do not'. Va justo delante del verbo.",
                   "ejemplo": "I don't want coffee.",
                   "ejemplo_es": "No quiero café."
                 },
                 {
                   "tipo": "hueco_activo",
-                  "prompt": "Completa la pieza que falta para decir: 'Quiero café'",
-                  "frase_con_hueco": "I ___ coffee.",
-                  "palabra_objetivo": "want",
-                  "solucion": "I want coffee.",
-                  "ipa": "/wɒnt/",
-                  "aprox": "uont",
-                  "explicacion_error": "El verbo motor para 'querer' es 'want' (/wɒnt/ · 'uont').",
-                  "version_nativa": "I'd love a coffee. (Forma más educada al pedir en una cafetería)"
-                },
-                {
-                  "tipo": "hueco_activo",
-                  "prompt": "Niega la frase para decir: 'No quiero agua'",
+                  "prompt": "Completa: 'No quiero agua'",
                   "frase_con_hueco": "I ___ want water.",
                   "palabra_objetivo": "don't",
                   "solucion": "I don't want water.",
                   "soluciones_alternativas": ["do not", "I do not want water."],
                   "ipa": "/dəʊnt/",
                   "aprox": "dount",
-                  "explicacion_error": "En inglés no se dice 'I no want'; se usa el auxiliar 'don't' justo antes del verbo.",
+                  "nota_gramatical": "En inglés se niega el verbo con 'don't', nunca con 'no'.",
                   "version_nativa": "I don't really want water right now."
                 },
+                {
+                  "tipo": "rafaga",
+                  "titulo_rafaga": "Cambia una pieza cada vez sin detenerte:",
+                  "pasos": [
+                    {
+                      "prompt_es": "Quiero café.",
+                      "pista_es": "Sujeto + want + objeto",
+                      "solucion": "I want coffee.",
+                      "version_nativa": "I'd love a coffee."
+                    },
+                    {
+                      "prompt_es": "No quiero café.",
+                      "pista_es": "Añade don't antes del verbo",
+                      "solucion": "I don't want coffee.",
+                      "soluciones_alternativas": ["I do not want coffee."],
+                      "version_nativa": "I don't want any coffee, thanks."
+                    },
+                    {
+                      "prompt_es": "Quiero agua, no café.",
+                      "pista_es": "Usa 'not' para contrastar",
+                      "solucion": "I want water, not coffee.",
+                      "version_nativa": "I'd prefer water rather than coffee."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "en-u0-n3",
+              "titulo": "Producción A0",
+              "icono": "🎯",
+              "tipo": "ejercicios",
+              "ejercicios": [
                 {
                   "tipo": "pronunciacion",
                   "audio_texto": "I want coffee, not water.",
@@ -211,28 +193,177 @@
                     "water": { "traduccion": "agua", "ipa": "/ˈwɔː.tər/", "aprox": "uó-ter" }
                   },
                   "solucion": "I want coffee, not water.",
-                  "explicacion_error": "Fíjate en marcar el acento inicial en 'KÓ-fi' y 'UÓ-ter'.",
+                  "nota_gramatical": "Marca el golpe de voz inicial en 'KÓ-fi' y 'UÓ-ter'.",
                   "version_nativa": "I'd like coffee instead of water."
+                },
+                {
+                  "tipo": "produccion_intencion",
+                  "situacion": "Situación real: Te ofrecen café, pero no quieres café; quieres agua. Exprésalo en inglés sin pistas:",
+                  "solucion": "I don't want coffee, I want water.",
+                  "soluciones_alternativas": [
+                    "I do not want coffee, I want water.",
+                    "I want water, not coffee.",
+                    "I don't want coffee. I want water."
+                  ],
+                  "nota_gramatical": "Recuerda incluir el sujeto 'I' en cada verbo y usar 'don't' para negar.",
+                  "version_nativa": "No coffee for me, thanks — I'd just like some water."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-u1-a0",
+          "titulo": "Unidad 1: Tener, Necesitar y Preguntar",
+          "descripcion": "Suma 'have', 'need' y aprende a hacer preguntas con 'Do you...?' mezclando lo anterior.",
+          "color": "#0ea5e9",
+          "teoria": {
+            "regla_clave": "Para convertir cualquier frase en pregunta con 'you', coloca 'Do' al principio: 'You want water' -> 'Do you want water?'.",
+            "tabla_verbo": {
+              "infinitivo": "to have / to need",
+              "raiz": "have / need",
+              "conjugaciones": [
+                { "persona": "Afirmativo", "terminacion": " (I have / I need)", "ejemplo": "I need time." },
+                { "persona": "Negativo", "terminacion": " (don't have / don't need)", "ejemplo": "I don't have time." },
+                { "persona": "Pregunta", "terminacion": " (Do you...?)", "ejemplo": "Do you have time?" }
+              ]
+            },
+            "conectores": [
+              { "palabra": "but", "funcion": "Pero (contraste)", "uso": "I want coffee, but I don't have time." },
+              { "palabra": "please", "funcion": "Por favor", "uso": "Water, please." }
+            ]
+          },
+          "vocabulario": [
+            { "palabra": "you", "traduccion": "tú / vosotros", "ipa": "/juː/", "aprox": "iu", "categoria": "Pronombre", "ejemplo": "Do you want water?", "ejemplo_es": "¿Quieres agua?" },
+            { "palabra": "have", "traduccion": "tener / tengo", "ipa": "/hæv/", "aprox": "jav", "categoria": "Verbo motor", "ejemplo": "I have time.", "ejemplo_es": "Tengo tiempo." },
+            { "palabra": "need", "traduccion": "necesitar / necesito", "ipa": "/niːd/", "aprox": "niid", "categoria": "Verbo motor", "ejemplo": "I need coffee.", "ejemplo_es": "Necesito café." },
+            { "palabra": "time", "traduccion": "tiempo", "ipa": "/taɪm/", "aprox": "taim", "categoria": "Sustantivo", "ejemplo": "I don't have time.", "ejemplo_es": "No tengo tiempo." },
+            { "palabra": "but", "traduccion": "pero", "ipa": "/bʌt/", "aprox": "bat", "categoria": "Conector", "ejemplo": "I want coffee, but I need water.", "ejemplo_es": "Quiero café, pero necesito agua." }
+          ],
+          "nodos": [
+            {
+              "id": "en-u1a0-n1",
+              "titulo": "Nuevos Verbos",
+              "icono": "⚡",
+              "tipo": "ejercicios",
+              "ejercicios": [
+                {
+                  "tipo": "intro_concepto",
+                  "icono": "🫵",
+                  "palabra": "you",
+                  "traduccion": "tú / usted / vosotros",
+                  "ipa": "/juː/",
+                  "aprox": "iu",
+                  "categoria": "Pronombre",
+                  "nota_fonetica": "Sirve tanto para singular ('tú') como para plural ('vosotros').",
+                  "ejemplo": "You have time.",
+                  "ejemplo_es": "Tú tienes tiempo."
+                },
+                {
+                  "tipo": "intro_concepto",
+                  "icono": "🤲",
+                  "palabra": "have",
+                  "traduccion": "tener / tengo",
+                  "ipa": "/hæv/",
+                  "aprox": "jav",
+                  "categoria": "Verbo motor",
+                  "nota_fonetica": "La 'h' inicial se aspira suavemente, como un suspiro.",
+                  "ejemplo": "I have time.",
+                  "ejemplo_es": "Tengo tiempo."
+                },
+                {
+                  "tipo": "intro_concepto",
+                  "icono": "🎯",
+                  "palabra": "need",
+                  "traduccion": "necesitar / necesito",
+                  "ipa": "/niːd/",
+                  "aprox": "niid",
+                  "categoria": "Verbo motor",
+                  "nota_fonetica": "La doble 'ee' suena como una 'i' larga y tensa.",
+                  "ejemplo": "I need water.",
+                  "ejemplo_es": "Necesito agua."
+                },
+                {
+                  "tipo": "intro_concepto",
+                  "icono": "⏳",
+                  "palabra": "time",
+                  "traduccion": "tiempo",
+                  "ipa": "/taɪm/",
+                  "aprox": "taim",
+                  "categoria": "Sustantivo",
+                  "nota_fonetica": "La 'e' final es muda; la 'i' suena 'ai'.",
+                  "ejemplo": "I don't have time.",
+                  "ejemplo_es": "No tengo tiempo."
+                },
+                {
+                  "tipo": "oido_concepto",
+                  "audio_texto": "I don't have time",
+                  "ipa": "/aɪ dəʊnt hæv taɪm/",
+                  "aprox": "ai dount jav taim",
+                  "prompt": "Escucha e identifica el significado:",
+                  "opciones": [
+                    { "icono": "⏳", "etiqueta": "No tengo tiempo", "correcta": true },
+                    { "icono": "💧", "etiqueta": "Necesito agua", "correcta": false },
+                    { "icono": "☕", "etiqueta": "¿Quieres café?", "correcta": false }
+                  ],
+                  "explicacion_error": "I (yo) + don't (no) + have (tengo) + time (tiempo)."
                 }
               ]
             },
             {
-              "id": "en-u0-n3",
-              "titulo": "Producción y Charla A0",
-              "icono": "💬",
-              "tipo": "conversacion",
-              "conversacion": {
-                "contexto_es": "Estás en una cafetería y te preguntan qué prefieres beber. Responde en inglés usando 'I want...' o 'I don't want...'.",
-                "pregunta_inicial": "Hello! Water or coffee?",
-                "glosario": {
-                  "hello": { "traduccion": "hola", "ipa": "/həˈləʊ/", "aprox": "je-lóu" },
-                  "water": { "traduccion": "agua", "ipa": "/ˈwɔː.tər/", "aprox": "uó-ter" },
-                  "or": { "traduccion": "o", "ipa": "/ɔːr/", "aprox": "or" },
-                  "coffee": { "traduccion": "café", "ipa": "/ˈkɒf.i/", "aprox": "kó-fi" }
+              "id": "en-u1a0-n2",
+              "titulo": "Preguntar y Mezclar",
+              "icono": "🔀",
+              "tipo": "ejercicios",
+              "ejercicios": [
+                {
+                  "tipo": "hueco_activo",
+                  "prompt": "Convierte en pregunta: '¿Quieres café?'",
+                  "frase_con_hueco": "___ you want coffee?",
+                  "palabra_objetivo": "Do",
+                  "solucion": "Do you want coffee?",
+                  "ipa": "/duː/",
+                  "aprox": "du",
+                  "nota_gramatical": "En inglés las preguntas en presente empiezan con el auxiliar 'Do' delante del sujeto.",
+                  "version_nativa": "Fancy a coffee? / Would you like a coffee?"
                 },
-                "respuesta_bot": "Perfect! Coming right up.",
-                "ejemplo_nativo": "I want coffee, not water, please!"
-              }
+                {
+                  "tipo": "rafaga",
+                  "titulo_rafaga": "Mezcla Unidad 0 + Unidad 1:",
+                  "pasos": [
+                    {
+                      "prompt_es": "Necesito agua.",
+                      "pista_es": "Sujeto + need + objeto",
+                      "solucion": "I need water.",
+                      "version_nativa": "I really need some water."
+                    },
+                    {
+                      "prompt_es": "Quiero café, pero no tengo tiempo.",
+                      "pista_es": "Usa 'but' para unir ambas ideas",
+                      "solucion": "I want coffee, but I don't have time.",
+                      "soluciones_alternativas": ["I want coffee, but I do not have time."],
+                      "version_nativa": "I'd love a coffee, but I'm short on time."
+                    },
+                    {
+                      "prompt_es": "¿Tienes tiempo?",
+                      "pista_es": "Empieza por Do",
+                      "solucion": "Do you have time?",
+                      "version_nativa": "Have you got a minute?"
+                    }
+                  ]
+                },
+                {
+                  "tipo": "produccion_intencion",
+                  "situacion": "Situación real: Dile a alguien que necesitas café, pero no tienes tiempo. (Usa tus piezas aprendidas):",
+                  "solucion": "I need coffee, but I don't have time.",
+                  "soluciones_alternativas": [
+                    "I need coffee, but I do not have time.",
+                    "I need coffee but I don't have time."
+                  ],
+                  "nota_gramatical": "Combinación de dos verbos motor ('need' y 'have') unidos por 'but'.",
+                  "version_nativa": "I badly need a coffee, but I don't have time right now."
+                }
+              ]
             }
           ]
         }
@@ -240,63 +371,41 @@
     },
     {
       "id": "en-sec-1",
-      "titulo": "Sección 1: Estructuras Base y Cohesión",
+      "titulo": "Sección 1: Nivel A1 — Presente, Cohesión y Charla",
       "unidades": [
         {
-          "id": "en-u1",
-          "titulo": "Unidad 1: Presente Simple y Contraste",
-          "descripcion": "Domina el orden sujeto-verbo y une ideas opuestas con 'although' y 'so'.",
+          "id": "en-u2",
+          "titulo": "Unidad 2: Rutina, Contraste y Charla Real",
+          "descripcion": "Conecta ideas con 'although', 'because' y 'so', y ponlo a prueba en una charla por misiones.",
           "color": "#3b82f6",
           "teoria": {
-            "regla_clave": "En inglés el sujeto NUNCA se omite (I, you, he, it...). Además, el verbo añade '-s' en 3ª persona del singular (he/she/it).",
+            "regla_clave": "En Presente Simple el sujeto nunca se omite y los verbos con he/she/it añaden '-s'. Usa 'although' para contraste, 'because' para causa y 'so' para consecuencia.",
             "tabla_verbo": {
               "infinitivo": "to work (trabajar)",
               "raiz": "work",
               "conjugaciones": [
-                { "persona": "I / You", "terminacion": " (sin cambio)", "ejemplo": "I work every morning." },
+                { "persona": "I / You", "terminacion": " (work)", "ejemplo": "I work every morning." },
                 { "persona": "He / She / It", "terminacion": "s", "ejemplo": "She works from home." },
-                { "persona": "We / They", "terminacion": " (sin cambio)", "ejemplo": "They work together." }
+                { "persona": "We / They", "terminacion": " (work)", "ejemplo": "They work together." }
               ]
             },
             "conectores": [
-              { "palabra": "although", "funcion": "Contraste (aunque)", "uso": "Although I am tired, I study." },
-              { "palabra": "so", "funcion": "Consecuencia (así que)", "uso": "It is late, so I am going home." },
-              { "palabra": "because", "funcion": "Causa (porque)", "uso": "I stay inside because it is cold." }
+              { "palabra": "although", "funcion": "Contraste (aunque)", "uso": "Although I am tired, I work." },
+              { "palabra": "so", "funcion": "Consecuencia (así que)", "uso": "I am busy, so I don't have time." },
+              { "palabra": "because", "funcion": "Causa (porque)", "uso": "I need coffee because I am tired." }
             ]
           },
           "vocabulario": [
-            {
-              "palabra": "although",
-              "traduccion": "aunque",
-              "ipa": "/ɔːlˈðəʊ/",
-              "aprox": "ol-zóu",
-              "categoria": "Conector",
-              "ejemplo": "Although I am tired, I work today.",
-              "ejemplo_es": "Aunque estoy cansado, trabajo hoy."
-            },
-            {
-              "palabra": "work",
-              "traduccion": "trabajar / trabajo",
-              "ipa": "/wɜːk/",
-              "aprox": "uerk",
-              "categoria": "Verbo motor",
-              "ejemplo": "She works every day.",
-              "ejemplo_es": "Ella trabaja cada día."
-            },
-            {
-              "palabra": "busy",
-              "traduccion": "ocupado/a",
-              "ipa": "/ˈbɪz.i/",
-              "aprox": "bí-si",
-              "categoria": "Adjetivo",
-              "ejemplo": "I am busy today.",
-              "ejemplo_es": "Estoy ocupado hoy."
-            }
+            { "palabra": "although", "traduccion": "aunque", "ipa": "/ɔːlˈðəʊ/", "aprox": "ol-zóu", "categoria": "Conector", "ejemplo": "Although I am tired, I work today.", "ejemplo_es": "Aunque estoy cansado, trabajo hoy." },
+            { "palabra": "work", "traduccion": "trabajar / trabajo", "ipa": "/wɜːk/", "aprox": "uerk", "categoria": "Verbo motor", "ejemplo": "She works every day.", "ejemplo_es": "Ella trabaja cada día." },
+            { "palabra": "busy", "traduccion": "ocupado/a", "ipa": "/ˈbɪz.i/", "aprox": "bí-si", "categoria": "Adjetivo", "ejemplo": "I am busy today.", "ejemplo_es": "Estoy ocupado hoy." },
+            { "palabra": "because", "traduccion": "porque", "ipa": "/bɪˈkɒz/", "aprox": "bi-kós", "categoria": "Conector", "ejemplo": "I need coffee because I work late.", "ejemplo_es": "Necesito café porque trabajo tarde." },
+            { "palabra": "so", "traduccion": "así que / por tanto", "ipa": "/səʊ/", "aprox": "sou", "categoria": "Conector", "ejemplo": "I am busy, so I don't have time.", "ejemplo_es": "Estoy ocupado, así que no tengo tiempo." }
           ],
           "nodos": [
             {
-              "id": "en-u1-n1",
-              "titulo": "Lectura y Glosario",
+              "id": "en-u2-n1",
+              "titulo": "Lectura y Dictado",
               "icono": "📖",
               "tipo": "ejercicios",
               "ejercicios": [
@@ -320,20 +429,20 @@
                     "Aunque esta lloviendo ella camina al trabajo todos los dias",
                     "Aunque llueve ella camina al trabajo cada dia"
                   ],
-                  "nota_gramatical": "En inglés el clima siempre lleva sujeto 'it' ('it is raining') y los verbos en 3ª persona añaden '-s' ('she walks').",
+                  "nota_gramatical": "En inglés el clima lleva sujeto 'it' ('it is raining') y los verbos en 3ª persona añaden '-s' ('she walks').",
                   "version_nativa": "Even though it's pouring, she walks to work every single day."
                 },
                 {
                   "tipo": "dictado",
-                  "audio_texto": "I am busy today, so we can talk tomorrow.",
-                  "solucion": "I am busy today, so we can talk tomorrow.",
-                  "nota_gramatical": "Recuerda que 'busy' se pronuncia 'bí-si' (/ˈbɪz.i/) y 'so' introduce la consecuencia.",
-                  "version_nativa": "I'm swamped today, so let's catch up tomorrow."
+                  "audio_texto": "I am busy today, so I don't have time.",
+                  "solucion": "I am busy today, so I don't have time.",
+                  "nota_gramatical": "Fíjate cómo une vocabulario de U1 ('have time') con el conector 'so'.",
+                  "version_nativa": "I'm swamped today, so I haven't got any time."
                 }
               ]
             },
             {
-              "id": "en-u1-n2",
+              "id": "en-u2-n2",
               "titulo": "Voz y Molde",
               "icono": "🎙️",
               "tipo": "ejercicios",
@@ -356,13 +465,45 @@
                 },
                 {
                   "tipo": "molde",
-                  "prompt": "Traduce al inglés usando Presente Simple y 'although': 'Aunque estoy cansado, trabajo hoy.'",
-                  "molde": "[Aunque] + [Sujeto + am] + tired, [Sujeto + work] + today.",
+                  "prompt": "Traduce: 'Aunque estoy cansado, trabajo hoy.'",
+                  "molde": "[Although] + [I am] + tired, [I work] + today.",
                   "solucion": "Although I am tired, I work today.",
-                  "nota_gramatical": "En inglés el sujeto 'I' debe aparecer en las dos partes de la frase y usamos Presente Simple ('I work') para hechos directos.",
+                  "nota_gramatical": "Usa Presente Simple ('I work') y mantén el sujeto 'I' en ambas cláusulas.",
                   "version_nativa": "Even though I'm exhausted, I'm working today."
                 }
               ]
+            },
+            {
+              "id": "en-u2-n3",
+              "titulo": "Charla por Misiones",
+              "icono": "💬",
+              "tipo": "conversacion",
+              "conversacion": {
+                "contexto_es": "Un compañero te invita a tomar algo hoy. Sostén una mini-charla de 3 turnos cumpliendo las misiones:",
+                "misiones": [
+                  { "id": "m1", "texto": "Di si quieres o no café/agua", "keywords": ["want", "coffee", "water"] },
+                  { "id": "m2", "texto": "Explica tu motivo con 'because', 'so' o 'but'", "keywords": ["because", "so", "but", "although"] },
+                  { "id": "m3", "texto": "Menciona si tienes tiempo o trabajo", "keywords": ["time", "work", "busy", "tomorrow"] }
+                ],
+                "pregunta_inicial": "Hey! Do you want to grab a coffee today?",
+                "glosario": {
+                  "hey": { "traduccion": "¡hola!", "ipa": "/heɪ/", "aprox": "jei" },
+                  "do": { "traduccion": "(auxiliar pregunta)", "ipa": "/duː/", "aprox": "du" },
+                  "you": { "traduccion": "tú", "ipa": "/juː/", "aprox": "iu" },
+                  "want": { "traduccion": "quieres", "ipa": "/wɒnt/", "aprox": "uont" },
+                  "to": { "traduccion": "a / para", "ipa": "/tuː/", "aprox": "tu" },
+                  "grab": { "traduccion": "tomar / pillar", "ipa": "/ɡræb/", "aprox": "grab" },
+                  "a": { "traduccion": "un", "ipa": "/ə/", "aprox": "a" },
+                  "coffee": { "traduccion": "café", "ipa": "/ˈkɒf.i/", "aprox": "kó-fi" },
+                  "today": { "traduccion": "hoy", "ipa": "/təˈdeɪ/", "aprox": "tu-déi" }
+                },
+                "turnos_locales": [
+                  "Oh, I see! Are you busy with work today, or do you have some time?",
+                  "Makes sense! What about tomorrow morning — do you have time then?",
+                  "Sounds good! Have a great day and see you soon."
+                ],
+                "ejemplo_nativo": "I want coffee, but I don't have time today because I work late, so maybe tomorrow!"
+              }
             }
           ]
         }

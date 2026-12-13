@@ -1,39 +1,53 @@
+const SRS_INTERVALS_MS = {
+  1: 24 * 3600 * 1000,       // Caja 1: 1 día
+  2: 3 * 24 * 3600 * 1000,   // Caja 2: 3 días
+  3: 7 * 24 * 3600 * 1000,   // Caja 3: 7 días
+  4: 15 * 24 * 3600 * 1000   // Caja 4: 15 días
+};
+
 const state = {
   course: null,
   activeUnit: null,
   activeNode: null,
   currentExerciseIndex: 0,
+  rafagaStepIndex: 0,
   clozeHintLevel: 0,
   spokenText: "",
   isRecording: false,
+  isChatRecording: false,
   activeRecognition: null,
   cantSpeakMode: false,
   cantListenMode: false,
   notebookTab: "vocab",
   notebookSearch: "",
+  chatLog: [],
+  completedMissions: [],
+  localChatTurn: 0,
+  srsQueue: [],
+  srsIndex: 0,
+  srsPracticeAll: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
+  selectedVoiceURI: localStorage.getItem("lc_voice_uri") || "",
   completedNodes: JSON.parse(localStorage.getItem("lc_completed") || "[]"),
   notebook: JSON.parse(localStorage.getItem("lc_notebook") || "[]"),
   vocabList: JSON.parse(localStorage.getItem("lc_vocab") || "[]"),
-  reviewQueue: JSON.parse(localStorage.getItem("lc_reviews") || "[]")
+  srsCards: JSON.parse(localStorage.getItem("lc_srs") || "[]")
 };
 
 const CORE_GLOSSARY = {
   "i": "yo", "you": "tú / vosotros", "he": "él", "she": "ella", "it": "ello / esto",
   "we": "nosotros", "they": "ellos", "want": "querer", "wants": "quiere (3ª pers.)",
-  "work": "trabajar / trabajo", "works": "trabaja (3ª pers.)", "have": "tener", "has": "tiene (3ª pers.)",
-  "walk": "caminar", "walks": "camina (3ª pers.)", "water": "agua", "coffee": "café",
-  "today": "hoy", "tomorrow": "mañana", "yesterday": "ayer", "every": "cada", "day": "día",
-  "busy": "ocupado/a", "tired": "cansado/a", "late": "tarde", "cold": "frío",
+  "need": "necesitar", "needs": "necesita", "work": "trabajar / trabajo", "works": "trabaja (3ª pers.)",
+  "have": "tener", "has": "tiene (3ª pers.)", "walk": "caminar", "walks": "camina (3ª pers.)",
+  "water": "agua", "coffee": "café", "time": "tiempo", "today": "hoy", "tomorrow": "mañana",
+  "every": "cada", "day": "día", "busy": "ocupado/a", "tired": "cansado/a", "late": "tarde",
   "although": "aunque", "because": "porque", "so": "así que", "but": "pero",
   "and": "y", "or": "o", "not": "no", "no": "no", "don't": "no (auxiliar presente)",
   "doesn't": "no (auxiliar 3ª pers.)", "didn't": "no (auxiliar pasado)",
   "am": "soy / estoy", "is": "es / está", "are": "eres / estás / son",
-  "was": "era / estaba (pasado)", "were": "eras / estaban (pasado)",
-  "will": "(auxiliar de futuro)", "can": "poder", "project": "proyecto", "raining": "lloviendo",
-  "yo": "I", "tu": "you", "el": "he", "ella": "she", "nosotros": "we", "ellos": "they",
-  "agua": "water", "cafe": "coffee", "aunque": "although", "porque": "because", "hoy": "today"
+  "do": "(auxiliar de pregunta)", "will": "(auxiliar de futuro)", "can": "poder",
+  "project": "proyecto", "raining": "lloviendo"
 };
 
 const el = {
@@ -58,6 +72,11 @@ const el = {
   clozeSentence: document.getElementById("cloze-sentence"),
   btnClozeHint: document.getElementById("btn-cloze-hint"),
   clozeHintText: document.getElementById("cloze-hint-text"),
+  rafagaBox: document.getElementById("rafaga-box"),
+  rafagaStepLabel: document.getElementById("rafaga-step-label"),
+  rafagaDots: document.getElementById("rafaga-dots"),
+  rafagaPrompt: document.getElementById("rafaga-prompt"),
+  rafagaHint: document.getElementById("rafaga-hint"),
   targetSentenceBox: document.getElementById("target-sentence-box"),
   audioControls: document.getElementById("audio-controls"),
   btnPlayNormal: document.getElementById("btn-play-normal"),
@@ -78,9 +97,13 @@ const el = {
   feedbackExplanation: document.getElementById("feedback-explanation"),
   nativeBox: document.getElementById("native-box"),
   nativeText: document.getElementById("native-text"),
+  btnPlayNative: document.getElementById("btn-play-native"),
   btnNextExercise: document.getElementById("btn-next-exercise"),
   chatContextEs: document.getElementById("chat-context-es"),
+  chatMissionsBar: document.getElementById("chat-missions-bar"),
   chatHistory: document.getElementById("chat-history"),
+  chatControlsRow: document.getElementById("chat-controls-row"),
+  btnChatMic: document.getElementById("btn-chat-mic"),
   chatUserInput: document.getElementById("chat-user-input"),
   btnSendChat: document.getElementById("btn-send-chat"),
   chatFeedback: document.getElementById("chat-feedback"),
@@ -89,12 +112,13 @@ const el = {
   nbSearchWrapper: document.getElementById("nb-search-wrapper"),
   nbSearch: document.getElementById("nb-search"),
   notebookEntries: document.getElementById("notebook-entries"),
-  reviewContainer: document.getElementById("review-container"),
+  reviewSessionArea: document.getElementById("review-session-area"),
   wordTooltip: document.getElementById("word-tooltip"),
   guideModal: document.getElementById("guide-modal"),
   guideModalTitle: document.getElementById("guide-modal-title"),
   guideModalBody: document.getElementById("guide-modal-body"),
   aiModal: document.getElementById("ai-modal"),
+  ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
   aiModelSelect: document.getElementById("ai-model-select"),
   aiStatusMsg: document.getElementById("ai-status-msg")
@@ -114,14 +138,39 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  if ("speechSynthesis" in window) {
+    window.speechSynthesis.getVoices();
+    window.speechSynthesis.onvoiceschanged = populateVoiceSelector;
+  }
+
+  migrateLegacyReviews();
   setupTabs();
   setupEventListeners();
   updateAiButtonUI();
   updateBadges();
   renderNotebook();
-  renderReviews();
+  renderSRSView();
   loadCourse(el.langSelector.value);
 });
+
+function migrateLegacyReviews() {
+  const legacy = JSON.parse(localStorage.getItem("lc_reviews") || "[]");
+  if (legacy.length && !state.srsCards.length) {
+    legacy.forEach(item => {
+      upsertSRSCard({
+        id: `phrase::${item.solucion.toLowerCase()}`,
+        tipo: "frase",
+        target: item.solucion,
+        spanish: item.prompt,
+        ejemplo: item.solucion,
+        ejemplo_es: item.prompt,
+        box: 1,
+        dueNow: true
+      });
+    });
+    localStorage.removeItem("lc_reviews");
+  }
+}
 
 function escapeHtml(str = "") {
   return String(str)
@@ -142,6 +191,63 @@ function updateAiButtonUI() {
   }
 }
 
+// === SELECTOR INTELIGENTE DE VOZ TTS ===
+function getAvailableVoicesForLang(langCode) {
+  if (!("speechSynthesis" in window)) return [];
+  const all = window.speechSynthesis.getVoices();
+  const base = (langCode || "en").slice(0, 2).toLowerCase();
+  const matching = all.filter(v => v.lang.toLowerCase().startsWith(base));
+  return matching.length ? matching : all;
+}
+
+function getBestVoice(langCode) {
+  const voices = getAvailableVoicesForLang(langCode);
+  if (!voices.length) return null;
+
+  if (state.selectedVoiceURI) {
+    const manual = voices.find(v => v.voiceURI === state.selectedVoiceURI);
+    if (manual) return manual;
+  }
+
+  let best = voices[0];
+  let bestScore = -99;
+  voices.forEach(v => {
+    let score = 0;
+    if (v.lang.toLowerCase() === (langCode || "").toLowerCase()) score += 10;
+    if (/google|natural|neural|enhanced|premium|daniel|libby|sonia|ryan/i.test(v.name)) score += 8;
+    if (/espeak|compact/i.test(v.name)) score -= 6;
+    if (score > bestScore) { bestScore = score; best = v; }
+  });
+  return best;
+}
+
+function populateVoiceSelector() {
+  if (!el.ttsVoiceSelect) return;
+  const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+  const voices = getAvailableVoicesForLang(langCode);
+  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Mejor disponible)</option>` +
+    voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
+  el.ttsVoiceSelect.value = state.selectedVoiceURI;
+}
+
+function speakCustom(text, langCode, rate = 0.92) {
+  if (!("speechSynthesis" in window) || !text) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
+  u.lang = targetLang;
+  const voice = getBestVoice(targetLang);
+  if (voice) u.voice = voice;
+  u.rate = rate;
+  window.speechSynthesis.speak(u);
+}
+
+function speakText(text, rate = 1.0) {
+  if (state.cantListenMode) return;
+  speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate);
+}
+
+// === NAVEGACIÓN DE PESTAÑAS ===
 function setupTabs() {
   el.tabs.forEach(btn => {
     btn.addEventListener("click", () => {
@@ -150,6 +256,10 @@ function setupTabs() {
       el.tabContents.forEach(c => c.classList.remove("active"));
       btn.classList.add("active");
       document.getElementById(btn.dataset.tab).classList.add("active");
+      if (btn.dataset.tab === "review-view") {
+        state.srsPracticeAll = false;
+        renderSRSView();
+      }
     });
   });
 
@@ -169,6 +279,7 @@ async function loadCourse(path) {
     const sep = path.includes("?") ? "&" : "?";
     const res = await fetch(`${path}${sep}t=${Date.now()}`, { cache: "no-store" });
     state.course = await res.json();
+    populateVoiceSelector();
     renderRoadmap();
   } catch (e) {
     el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el idioma.</p>`;
@@ -218,7 +329,10 @@ function showWordTooltip(targetEl, entry, rawWord) {
   targetEl.classList.add("active-word");
 
   if (!entry) {
-    el.wordTooltip.innerHTML = `<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
+    const fallback = CORE_GLOSSARY[rawWord.toLowerCase()];
+    el.wordTooltip.innerHTML = fallback
+      ? `<div class="tt-trans">${escapeHtml(fallback)}</div>`
+      : `<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
   } else if (typeof entry === "string") {
     el.wordTooltip.innerHTML = `<div class="tt-trans">${escapeHtml(entry)}</div>`;
   } else {
@@ -232,11 +346,8 @@ function showWordTooltip(targetEl, entry, rawWord) {
   }
 
   el.wordTooltip.classList.remove("hidden");
-
   const rect = targetEl.getBoundingClientRect();
-  const centerX = rect.left + rect.width / 2;
-  const clampedX = Math.max(140, Math.min(centerX, window.innerWidth - 140));
-
+  const clampedX = Math.max(140, Math.min(rect.left + rect.width / 2, window.innerWidth - 140));
   el.wordTooltip.style.left = `${clampedX}px`;
   el.wordTooltip.style.top = `${rect.top - 10}px`;
 
@@ -334,6 +445,7 @@ function openUnitGuide(unit) {
   el.guideModal.classList.remove("hidden");
 }
 
+// === GUARDADO EN CUADERNO Y EN SISTEMA SRS ===
 function saveUnitToNotebook(unit) {
   const exists = state.notebook.some(item => item.id === unit.id && item.idioma === state.course.idioma_nombre);
   if (!exists) {
@@ -356,13 +468,14 @@ function saveUnitToNotebook(unit) {
 
 function saveVocabItem(item) {
   if (!item || !item.palabra) return;
-  const key = `${state.course.idioma_codigo}::${item.palabra.toLowerCase()}`;
+  const langCode = state.course ? state.course.idioma_codigo : "en-GB";
+  const key = `${langCode}::${item.palabra.toLowerCase()}`;
   const exists = state.vocabList.some(v => v.key === key);
   if (!exists) {
     state.vocabList.unshift({
       key,
-      idioma: state.course.idioma_nombre,
-      langCode: state.course.idioma_codigo,
+      idioma: state.course ? state.course.idioma_nombre : "Inglés",
+      langCode,
       palabra: item.palabra,
       traduccion: item.traduccion || "",
       ipa: item.ipa || "",
@@ -372,16 +485,52 @@ function saveVocabItem(item) {
       ejemplo_es: item.ejemplo_es || ""
     });
     localStorage.setItem("lc_vocab", JSON.stringify(state.vocabList));
-    updateBadges();
-    renderNotebook();
   }
+
+  // Registrar también en el SRS (Caja 1, listo para repasar tras 12h o en repaso adelantado)
+  upsertSRSCard({
+    id: key,
+    tipo: "vocab",
+    langCode,
+    target: item.palabra,
+    spanish: item.traduccion || "",
+    ipa: item.ipa || "",
+    aprox: item.aprox || "",
+    ejemplo: item.ejemplo || "",
+    ejemplo_es: item.ejemplo_es || "",
+    box: 1,
+    dueNow: false
+  });
+
+  updateBadges();
+  renderNotebook();
 }
 
+function upsertSRSCard(cardData, resetToBox1 = false) {
+  const idx = state.srsCards.findIndex(c => c.id === cardData.id);
+  if (idx >= 0) {
+    if (resetToBox1) {
+      state.srsCards[idx].box = 1;
+      state.srsCards[idx].dueAt = Date.now();
+    }
+  } else {
+    state.srsCards.push({
+      ...cardData,
+      box: cardData.box || 1,
+      dueAt: cardData.dueNow ? Date.now() : Date.now() + 12 * 3600 * 1000
+    });
+  }
+  localStorage.setItem("lc_srs", JSON.stringify(state.srsCards));
+  updateBadges();
+}
+
+// === INICIO Y FLUJO DE LECCIÓN ===
 function startNode(unit, node) {
   saveUnitToNotebook(unit);
   state.activeUnit = unit;
   state.activeNode = node;
   state.currentExerciseIndex = 0;
+  state.rafagaStepIndex = 0;
 
   document.getElementById("path-view").classList.remove("active");
   el.mainTabs.classList.add("hidden");
@@ -413,11 +562,26 @@ function updateProgressBar(current, total) {
   el.lessonStepLabel.textContent = `${current}/${total}`;
 }
 
+function getActiveExerciseStep() {
+  const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
+  if (ex.tipo === "rafaga") {
+    const step = ex.pasos[state.rafagaStepIndex];
+    return {
+      ...ex,
+      ...step,
+      isRafagaStep: true,
+      prompt: step.prompt_es
+    };
+  }
+  return ex;
+}
+
 function renderCurrentExercise() {
   hideWordTooltip();
   stopSpeechRecognition();
   const list = state.activeNode.ejercicios;
-  const ex = list[state.currentExerciseIndex];
+  const rawEx = list[state.currentExerciseIndex];
+  const ex = getActiveExerciseStep();
   state.clozeHintLevel = 0;
 
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
@@ -428,10 +592,11 @@ function renderCurrentExercise() {
   state.spokenText = "";
   el.speechTranscript.textContent = "Pulsa el micrófono para pronunciar";
 
-  // Reset de visibilidad
+  // Ocultar bloques previos
   el.introCardArea.classList.add("hidden");
   el.audioChoiceArea.classList.add("hidden");
   el.clozeBox.classList.add("hidden");
+  el.rafagaBox.classList.add("hidden");
   el.targetSentenceBox.classList.add("hidden");
   el.audioControls.classList.add("hidden");
   el.moldBox.classList.add("hidden");
@@ -440,34 +605,34 @@ function renderCurrentExercise() {
   el.btnCantListen.classList.add("hidden");
   el.btnCantSpeak.classList.add("hidden");
 
-  if (ex.tipo === "intro_concepto") {
-    saveVocabItem(ex);
+  if (rawEx.tipo === "intro_concepto") {
+    saveVocabItem(rawEx);
     el.exerciseTypeBadge.textContent = "Nueva palabra";
     el.exercisePrompt.textContent = "";
     el.exerciseActionsBar.classList.add("hidden");
     el.introCardArea.classList.remove("hidden");
 
     el.introCardArea.innerHTML = `
-      <div class="intro-emoji">${ex.icono || "✨"}</div>
-      <div class="intro-word">${escapeHtml(ex.palabra)}</div>
-      <div class="intro-translation">${escapeHtml(ex.traduccion)}</div>
+      <div class="intro-emoji">${rawEx.icono || "✨"}</div>
+      <div class="intro-word">${escapeHtml(rawEx.palabra)}</div>
+      <div class="intro-translation">${escapeHtml(rawEx.traduccion)}</div>
       <div class="phonetic-pill">
-        <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span>
+        <span class="ipa-code">${escapeHtml(rawEx.ipa || "")}</span>
         <span>·</span>
-        <span class="aprox-sound">"${escapeHtml(ex.aprox || ex.palabra)}"</span>
+        <span class="aprox-sound">"${escapeHtml(rawEx.aprox || rawEx.palabra)}"</span>
       </div>
       <div class="audio-bar" style="justify-content:center;">
         <button id="btn-intro-normal" class="pill-btn">🔊 Escuchar</button>
         <button id="btn-intro-slow" class="pill-btn">🐢 Lento</button>
       </div>
-      ${(ex.nota_fonetica || ex.ejemplo) ? `
+      ${(rawEx.nota_fonetica || rawEx.ejemplo) ? `
         <div class="intro-details">
-          ${ex.nota_fonetica ? `<div>${escapeHtml(ex.nota_fonetica)}</div>` : ""}
-          ${ex.ejemplo ? `
+          ${rawEx.nota_fonetica ? `<div>${escapeHtml(rawEx.nota_fonetica)}</div>` : ""}
+          ${rawEx.ejemplo ? `
             <div class="intro-example-row">
               <div>
-                <strong>${escapeHtml(ex.ejemplo)}</strong>
-                <small style="display:block; color:var(--text-muted);">${escapeHtml(ex.ejemplo_es || "")}</small>
+                <strong>${escapeHtml(rawEx.ejemplo)}</strong>
+                <small style="display:block; color:var(--text-muted);">${escapeHtml(rawEx.ejemplo_es || "")}</small>
               </div>
               <button id="btn-intro-example-audio" class="btn-audio-mini">🔊</button>
             </div>
@@ -477,28 +642,28 @@ function renderCurrentExercise() {
       <button id="btn-intro-continue" class="btn-primary full-btn">Continuar</button>
     `;
 
-    document.getElementById("btn-intro-normal").addEventListener("click", () => speakText(ex.palabra, 0.95));
-    document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(ex.palabra, 0.65));
-    document.getElementById("btn-intro-example-audio")?.addEventListener("click", () => speakText(ex.ejemplo, 0.92));
+    document.getElementById("btn-intro-normal").addEventListener("click", () => speakText(rawEx.palabra, 0.95));
+    document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(rawEx.palabra, 0.65));
+    document.getElementById("btn-intro-example-audio")?.addEventListener("click", () => speakText(rawEx.ejemplo, 0.92));
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
 
-    speakText(ex.palabra, 0.95);
-  } else if (ex.tipo === "oido_concepto") {
+    speakText(rawEx.palabra, 0.95);
+  } else if (rawEx.tipo === "oido_concepto") {
     el.exerciseTypeBadge.textContent = "Oído";
-    el.exercisePrompt.textContent = ex.prompt;
+    el.exercisePrompt.textContent = rawEx.prompt;
     el.btnCheckAnswer.classList.add("hidden");
 
     if (state.cantListenMode) {
-      el.moldBox.innerHTML = `🔇 <strong>${escapeHtml(ex.audio_texto)}</strong> (${escapeHtml(ex.ipa || "")})`;
+      el.moldBox.innerHTML = `🔇 <strong>${escapeHtml(rawEx.audio_texto)}</strong> (${escapeHtml(rawEx.ipa || "")})`;
       el.moldBox.classList.remove("hidden");
     } else {
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
-      speakText(ex.audio_texto, 0.95);
+      speakText(rawEx.audio_texto, 0.95);
     }
 
     el.audioChoiceArea.classList.remove("hidden");
-    el.audioChoiceArea.innerHTML = ex.opciones.map((op, idx) => `
+    el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
       <button class="choice-card" data-idx="${idx}">
         <span class="choice-emoji">${op.icono}</span>
         <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
@@ -506,31 +671,53 @@ function renderCurrentExercise() {
     `).join("");
 
     el.audioChoiceArea.querySelectorAll(".choice-card").forEach(btn => {
-      btn.addEventListener("click", () => handleAudioChoice(ex, Number(btn.dataset.idx)));
+      btn.addEventListener("click", () => handleAudioChoice(rawEx, Number(btn.dataset.idx)));
     });
-  } else if (ex.tipo === "hueco_activo") {
+  } else if (rawEx.tipo === "hueco_activo") {
     el.exerciseTypeBadge.textContent = "Completar";
-    el.exercisePrompt.textContent = ex.prompt;
+    el.exercisePrompt.textContent = rawEx.prompt;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
-    el.clozeSentence.innerHTML = escapeHtml(ex.frase_con_hueco).replace("___", `<span class="cloze-blank">____</span>`);
+    el.clozeSentence.innerHTML = escapeHtml(rawEx.frase_con_hueco).replace("___", `<span class="cloze-blank">____</span>`);
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = "Escribe la palabra que falta...";
-  } else if (ex.tipo === "traduccion_lectura") {
+    el.userAnswer.focus();
+  } else if (rawEx.tipo === "rafaga") {
+    el.exerciseTypeBadge.textContent = "Ráfaga";
+    el.exercisePrompt.textContent = rawEx.titulo_rafaga || "Construye las variantes:";
+    el.rafagaBox.classList.remove("hidden");
+    el.rafagaStepLabel.textContent = `Paso ${state.rafagaStepIndex + 1} de ${rawEx.pasos.length}`;
+    el.rafagaDots.innerHTML = rawEx.pasos.map((_, idx) => {
+      const cls = idx < state.rafagaStepIndex ? "done" : idx === state.rafagaStepIndex ? "active" : "";
+      return `<span class="rafaga-dot ${cls}"></span>`;
+    }).join("");
+    el.rafagaPrompt.textContent = ex.prompt_es;
+    el.rafagaHint.textContent = ex.pista_es || "";
+    el.textInputArea.classList.remove("hidden");
+    el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
+    el.userAnswer.focus();
+  } else if (rawEx.tipo === "produccion_intencion") {
+    el.exerciseTypeBadge.textContent = "Producción libre";
+    el.exercisePrompt.textContent = rawEx.situacion;
+    el.textInputArea.classList.remove("hidden");
+    el.userAnswer.placeholder = `Exprésalo en ${state.course.idioma_nombre}...`;
+    el.userAnswer.focus();
+  } else if (rawEx.tipo === "traduccion_lectura") {
     el.exerciseTypeBadge.textContent = "Traducir";
     el.exercisePrompt.textContent = "Traduce al español (toca una palabra si dudas):";
     el.targetSentenceBox.classList.remove("hidden");
-    renderInteractiveSentence(el.targetSentenceBox, ex.frase_objetivo, ex.glosario);
+    renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario);
     el.audioControls.classList.remove("hidden");
     el.btnCantListen.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = "Escribe en español...";
-    speakText(ex.frase_objetivo, 1.0);
-  } else if (ex.tipo === "dictado") {
+    el.userAnswer.focus();
+    speakText(rawEx.frase_objetivo, 1.0);
+  } else if (rawEx.tipo === "dictado") {
     if (state.cantListenMode) {
       el.exerciseTypeBadge.textContent = "Completar";
       el.exercisePrompt.textContent = `Completa la frase en ${state.course.idioma_nombre}:`;
-      el.moldBox.textContent = ex.solucion.replace(/[a-záéíóú]/gi, "_");
+      el.moldBox.textContent = rawEx.solucion.replace(/[a-záéíóú]/gi, "_");
       el.moldBox.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
     } else {
@@ -539,12 +726,13 @@ function renderCurrentExercise() {
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
-      el.userAnswer.placeholder = `Escribe lo que oyes...`;
-      speakText(ex.audio_texto, 1.0);
+      el.userAnswer.placeholder = "Escribe lo que oyes...";
+      speakText(rawEx.audio_texto, 1.0);
     }
-  } else if (ex.tipo === "pronunciacion") {
+    el.userAnswer.focus();
+  } else if (rawEx.tipo === "pronunciacion") {
     el.targetSentenceBox.classList.remove("hidden");
-    renderInteractiveSentence(el.targetSentenceBox, ex.audio_texto, ex.glosario);
+    renderInteractiveSentence(el.targetSentenceBox, rawEx.audio_texto, rawEx.glosario);
     if (!state.cantListenMode) {
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
@@ -554,19 +742,21 @@ function renderCurrentExercise() {
       el.exerciseTypeBadge.textContent = "Escritura";
       el.exercisePrompt.textContent = `Escribe de memoria en ${state.course.idioma_nombre}:`;
       el.textInputArea.classList.remove("hidden");
+      el.userAnswer.focus();
     } else {
       el.exerciseTypeBadge.textContent = "Pronunciar";
       el.exercisePrompt.textContent = "Lee y repite en voz alta:";
       el.btnCantSpeak.classList.remove("hidden");
       el.speechInputArea.classList.remove("hidden");
     }
-  } else if (ex.tipo === "molde") {
+  } else if (rawEx.tipo === "molde") {
     el.exerciseTypeBadge.textContent = "Construir";
-    el.exercisePrompt.textContent = ex.prompt;
-    el.moldBox.textContent = ex.molde;
+    el.exercisePrompt.textContent = rawEx.prompt;
+    el.moldBox.textContent = rawEx.molde;
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
+    el.userAnswer.focus();
   }
 }
 
@@ -589,19 +779,30 @@ function handleAudioChoice(ex, pickedIndex) {
   } else {
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ No exactamente";
-    addToReviewQueue({
-      prompt: `¿Qué significa "${ex.audio_texto}"?`,
-      solucion: `${ex.audio_texto} = ${ex.opciones.find(o => o.correcta).etiqueta}`,
-      explicacion_error: ex.explicacion_error
-    });
+    upsertSRSCard({
+      id: `phrase::${ex.audio_texto.toLowerCase()}`,
+      tipo: "frase",
+      langCode: state.course.idioma_codigo,
+      target: ex.audio_texto,
+      spanish: ex.opciones.find(o => o.correcta).etiqueta,
+      ipa: ex.ipa || "",
+      aprox: ex.aprox || "",
+      ejemplo: ex.audio_texto,
+      ejemplo_es: ex.opciones.find(o => o.correcta).etiqueta
+    }, true);
   }
 
-  el.diffOutput.innerHTML = `<strong>${escapeHtml(ex.audio_texto)}</strong> · <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span> · <span class="aprox-sound">"${escapeHtml(ex.aprox || "")}"</span>`;
+  el.diffOutput.innerHTML = `
+    <div class="sol-audio-row">
+      <div><strong>${escapeHtml(ex.audio_texto)}</strong> · <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span> · <span class="aprox-sound">"${escapeHtml(ex.aprox || "")}"</span></div>
+      <button class="btn-audio-mini" data-speak="${escapeHtml(ex.audio_texto)}" data-lang="${escapeHtml(state.course.idioma_codigo)}">🔊</button>
+    </div>
+  `;
   el.feedbackExplanation.textContent = ex.explicacion_error || "";
 }
 
 function showClozeHint() {
-  const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
+  const ex = getActiveExerciseStep();
   const target = ex.palabra_objetivo || "";
   state.clozeHintLevel++;
 
@@ -619,25 +820,42 @@ function getCurrentAudioText(ex) {
   return ex.audio_texto || ex.frase_objetivo || ex.palabra || ex.solucion;
 }
 
-function speakCustom(text, langCode, rate = 0.92) {
-  if (!("speechSynthesis" in window)) return;
-  window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
-  u.rate = rate;
-  window.speechSynthesis.speak(u);
-}
-
-function speakText(text, rate = 1.0) {
-  if (state.cantListenMode || !("speechSynthesis" in window)) return;
-  speakCustom(text, state.course.idioma_codigo, rate);
-}
-
+// === MICRÓFONO (LECCIÓN Y CHAT) ===
 function toggleSpeechRecognition() {
   if (state.isRecording) { stopSpeechRecognition(); return; }
+  startRecognitionInstance((text) => {
+    state.spokenText = text;
+    el.speechTranscript.textContent = `"${text}"`;
+  }, () => {
+    state.isRecording = true;
+    el.btnRecord.classList.add("recording");
+    el.btnRecord.textContent = "🛑 Escuchando...";
+    el.speechTranscript.textContent = "Habla ahora...";
+  }, (errMsg) => {
+    state.isRecording = false;
+    el.btnRecord.classList.remove("recording");
+    el.btnRecord.textContent = "🎤 Pulsar y hablar";
+    if (errMsg) el.speechTranscript.textContent = errMsg;
+  });
+}
+
+function toggleChatMic() {
+  if (state.isChatRecording) { stopSpeechRecognition(); return; }
+  startRecognitionInstance((text) => {
+    el.chatUserInput.value = text;
+  }, () => {
+    state.isChatRecording = true;
+    el.btnChatMic.classList.add("recording");
+  }, () => {
+    state.isChatRecording = false;
+    el.btnChatMic.classList.remove("recording");
+  });
+}
+
+function startRecognitionInstance(onResultText, onStartUI, onEndUI) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!SR) {
-    el.speechTranscript.textContent = "Micrófono no disponible aquí. Pulsa 🙊 arriba para escribir.";
+    onEndUI("Micrófono no disponible aquí.");
     return;
   }
   try {
@@ -646,40 +864,27 @@ function toggleSpeechRecognition() {
     state.activeRecognition = rec;
     rec.lang = state.course.idioma_codigo;
     rec.interimResults = true;
-    rec.onstart = () => {
-      state.isRecording = true;
-      el.btnRecord.classList.add("recording");
-      el.btnRecord.textContent = "🛑 Escuchando...";
-      el.speechTranscript.textContent = "Habla ahora...";
-    };
+    rec.onstart = onStartUI;
     rec.onresult = (e) => {
       let t = "";
       for (let i = e.resultIndex; i < e.results.length; i++) t += e.results[i][0].transcript;
-      state.spokenText = t;
-      el.speechTranscript.textContent = `"${t}"`;
+      onResultText(t);
     };
-    rec.onerror = (e) => {
-      state.isRecording = false;
-      el.btnRecord.classList.remove("recording");
-      el.btnRecord.textContent = "🎤 Reintentar";
-      el.speechTranscript.textContent = `Error (${e.error}). Usa 🙊 arriba si persiste.`;
-    };
-    rec.onend = () => {
-      state.isRecording = false;
-      el.btnRecord.classList.remove("recording");
-      el.btnRecord.textContent = "🎤 Pulsar y hablar";
-    };
+    rec.onerror = (e) => onEndUI(`Error (${e.error})`);
+    rec.onend = () => onEndUI("");
     rec.start();
   } catch (e) {
-    state.isRecording = false;
+    onEndUI("");
   }
 }
 
 function stopSpeechRecognition() {
   if (state.activeRecognition) { try { state.activeRecognition.abort(); } catch (e) {} state.activeRecognition = null; }
   state.isRecording = false;
-  el.btnRecord.classList.remove("recording");
-  el.btnRecord.textContent = "🎤 Pulsar y hablar";
+  state.isChatRecording = false;
+  el.btnRecord?.classList.remove("recording");
+  if (el.btnRecord) el.btnRecord.textContent = "🎤 Pulsar y hablar";
+  el.btnChatMic?.classList.remove("recording");
 }
 
 // =========================================================================
@@ -967,7 +1172,7 @@ async function evaluateWithGeminiAI(rawInput, ex) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
 
   const systemPrompt = `Eres un tutor de idiomas claro y conciso. Evalúa la respuesta de un estudiante de ${state.course.idioma_nombre} (idioma base: español).
-Si es correcta y transmite el mismo significado (aunque use sinónimos válidos distintos al modelo), marca "veredicto": "correcto".
+Si es correcta y transmite el mismo significado/intención (aunque use sinónimos válidos distintos al modelo), marca "veredicto": "correcto".
 Si solo hay 1 errata leve de escritura, marca "veredicto": "casi".
 Si hay fallos, marca "veredicto": "incorrecto" y explica en español qué escribió, por qué está mal (tiempo verbal, significado de la palabra usada frente a la pedida, etc.) y cómo debe ser.
 Responde SOLO en JSON:
@@ -978,7 +1183,7 @@ Responde SOLO en JSON:
   "version_nativa": "Cómo lo diría un nativo"
 }`;
 
-  const userPayload = `Consigna: ${ex.prompt || ex.frase_objetivo || ex.audio_texto || ""}
+  const userPayload = `Consigna: ${ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || ""}
 Modelo: ${ex.solucion}
 Alumno: ${rawInput}`;
 
@@ -1000,7 +1205,7 @@ Alumno: ${rawInput}`;
 async function checkAnswer() {
   hideWordTooltip();
   stopSpeechRecognition();
-  const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
+  const ex = getActiveExerciseStep();
   const isVoice = ex.tipo === "pronunciacion" && !state.cantSpeakMode;
   const rawInput = isVoice ? state.spokenText : el.userAnswer.value;
 
@@ -1013,6 +1218,7 @@ async function checkAnswer() {
 
   const userNorm = normalize(rawInput);
   const matchedCandidate = candidates.find(cand => normalize(cand) === userNorm);
+  const answerLang = ex.tipo === "traduccion_lectura" ? "es-ES" : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
   el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
@@ -1025,9 +1231,9 @@ async function checkAnswer() {
   if (matchedCandidate) {
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ ¡Exacto!";
-    el.diffOutput.innerHTML = `<span class="word-ok">${escapeHtml(ex.solucion)}</span>`;
+    el.diffOutput.innerHTML = renderSolAudioRow(ex.solucion, answerLang);
     el.feedbackExplanation.innerHTML = ruleHtml;
-    if (ex.tipo === "hueco_activo") speakText(ex.solucion, 0.95);
+    if (answerLang !== "es-ES") speakText(ex.solucion, 0.95);
     renderNativeBox(ex.version_nativa);
     return;
   }
@@ -1053,19 +1259,21 @@ async function checkAnswer() {
 
       if (ai.veredicto === "correcto") {
         el.feedbackTitle.textContent = "✅ ¡Correcto!";
-        el.diffOutput.innerHTML = `<span class="word-ok">${escapeHtml(rawInput)}</span>`;
+        el.diffOutput.innerHTML = renderSolAudioRow(rawInput, answerLang);
         el.feedbackExplanation.innerHTML = ruleHtml;
+        if (answerLang !== "es-ES") speakText(rawInput, 0.95);
       } else {
+        const finalSol = ai.correccion || ex.solucion;
         el.feedbackTitle.textContent = ai.veredicto === "casi" ? "⚠️ ¡Casi!" : "❌ Revisa estos puntos";
         el.diffOutput.innerHTML = `
           <div>${localEval.userDiffHtml}</div>
-          <div style="margin-top:4px;"><span class="word-ok">${escapeHtml(ai.correccion || ex.solucion)}</span></div>
+          ${renderSolAudioRow(finalSol, answerLang)}
         `;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
           .join("");
         el.feedbackExplanation.innerHTML = `<ul class="diag-list">${listHtml}</ul>${ruleHtml}`;
-        if (ai.veredicto === "incorrecto") addToReviewQueue(ex);
+        if (ai.veredicto === "incorrecto") registerFailedExerciseSRS(ex);
       }
 
       renderNativeBox(ai.version_nativa || ex.version_nativa);
@@ -1081,12 +1289,12 @@ async function checkAnswer() {
   } else {
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ Revisa estos puntos";
-    addToReviewQueue(ex);
+    registerFailedExerciseSRS(ex);
   }
 
   el.diffOutput.innerHTML = `
     <div>${localEval.userDiffHtml}</div>
-    <div style="margin-top:4px;"><span class="word-ok">${escapeHtml(ex.solucion)}</span></div>
+    ${renderSolAudioRow(ex.solucion, answerLang)}
   `;
   el.feedbackExplanation.innerHTML = `
     <ul class="diag-list">${localEval.items.map(it => `<li>${it}</li>`).join("")}</ul>
@@ -1094,6 +1302,18 @@ async function checkAnswer() {
   `;
 
   renderNativeBox(ex.version_nativa);
+}
+
+function renderSolAudioRow(text, langCode) {
+  return `
+    <div class="sol-audio-row">
+      <span class="word-ok">${escapeHtml(text)}</span>
+      <div style="display:flex; gap:0.3rem;">
+        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar normal">🔊</button>
+        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar despacio">🐢</button>
+      </div>
+    </div>
+  `;
 }
 
 function renderNativeBox(text) {
@@ -1105,20 +1325,32 @@ function renderNativeBox(text) {
   }
 }
 
-function addToReviewQueue(ex) {
-  if (!state.reviewQueue.some(item => item.solucion === ex.solucion)) {
-    state.reviewQueue.push({
-      prompt: ex.prompt || ex.frase_objetivo || "Construye esta frase:",
-      solucion: ex.solucion,
-      explicacion: ex.nota_gramatical || ex.explicacion_error || ""
-    });
-    localStorage.setItem("lc_reviews", JSON.stringify(state.reviewQueue));
-    updateBadges();
-    renderReviews();
-  }
+function registerFailedExerciseSRS(ex) {
+  const isSpanishTarget = ex.tipo === "traduccion_lectura";
+  const target = isSpanishTarget ? ex.frase_objetivo : ex.solucion;
+  const spanish = isSpanishTarget ? ex.solucion : (ex.prompt || ex.situacion || "");
+  if (!target || !spanish) return;
+
+  upsertSRSCard({
+    id: `phrase::${target.toLowerCase()}`,
+    tipo: "frase",
+    langCode: state.course.idioma_codigo,
+    target,
+    spanish,
+    ejemplo: target,
+    ejemplo_es: spanish
+  }, true);
 }
 
 function nextExercise() {
+  const rawEx = state.activeNode.ejercicios[state.currentExerciseIndex];
+  if (rawEx.tipo === "rafaga" && state.rafagaStepIndex + 1 < rawEx.pasos.length) {
+    state.rafagaStepIndex++;
+    renderCurrentExercise();
+    return;
+  }
+
+  state.rafagaStepIndex = 0;
   if (state.currentExerciseIndex + 1 < state.activeNode.ejercicios.length) {
     state.currentExerciseIndex++;
     renderCurrentExercise();
@@ -1127,46 +1359,99 @@ function nextExercise() {
   }
 }
 
-// === CONVERSACIÓN ===
+// === CONVERSACIÓN POR MISIONES (SECCIÓN 1 / A1+) ===
 function startConversationPhase() {
   el.phaseExercise.classList.add("hidden");
   el.phaseConversation.classList.remove("hidden");
   el.chatFeedback.classList.add("hidden");
   el.btnFinishNode.classList.add("hidden");
+  el.chatControlsRow.classList.remove("hidden");
 
   const conv = state.activeNode.conversacion;
-  el.chatContextEs.textContent = conv.contexto_es || "Responde usando las estructuras de la unidad.";
+  state.chatLog = [{ role: "assistant", text: conv.pregunta_inicial }];
+  state.completedMissions = [];
+  state.localChatTurn = 0;
+
+  el.chatContextEs.textContent = conv.contexto_es || "Completa los objetivos de la charla:";
+  renderMissionsBar(conv.misiones || []);
 
   el.chatHistory.innerHTML = "";
-  const botBubble = document.createElement("div");
-  botBubble.className = "chat-msg bot";
-  renderInteractiveSentence(botBubble, conv.pregunta_inicial, conv.glosario || {});
-  el.chatHistory.appendChild(botBubble);
-
+  appendChatBubble("bot", conv.pregunta_inicial, conv.glosario || {});
   speakText(conv.pregunta_inicial, 1.0);
 }
 
+function renderMissionsBar(misiones) {
+  if (!misiones.length) {
+    el.chatMissionsBar.classList.add("hidden");
+    return;
+  }
+  el.chatMissionsBar.classList.remove("hidden");
+  el.chatMissionsBar.innerHTML = misiones.map(m => {
+    const done = state.completedMissions.includes(m.id);
+    return `<div class="mission-item ${done ? "done" : ""}">${done ? "✓" : "○"} ${escapeHtml(m.texto)}</div>`;
+  }).join("");
+}
+
+function appendChatBubble(sender, text, glosario = {}) {
+  const bubble = document.createElement("div");
+  bubble.className = `chat-msg ${sender}`;
+
+  if (sender === "bot") {
+    const textWrap = document.createElement("div");
+    renderInteractiveSentence(textWrap, text, glosario);
+    const audioBtn = document.createElement("button");
+    audioBtn.className = "btn-audio-mini";
+    audioBtn.textContent = "🔊";
+    audioBtn.dataset.speak = text;
+    audioBtn.dataset.lang = state.course.idioma_codigo;
+    bubble.appendChild(textWrap);
+    bubble.appendChild(audioBtn);
+  } else {
+    bubble.textContent = text;
+  }
+
+  el.chatHistory.appendChild(bubble);
+  el.chatHistory.scrollTop = el.chatHistory.scrollHeight;
+}
+
 async function handleChatSubmit() {
+  stopSpeechRecognition();
   const msg = el.chatUserInput.value.trim();
   if (!msg) return;
-  el.chatHistory.innerHTML += `<div class="chat-msg user">${escapeHtml(msg)}</div>`;
+
+  appendChatBubble("user", msg);
   el.chatUserInput.value = "";
+  state.chatLog.push({ role: "user", text: msg });
 
   const conv = state.activeNode.conversacion;
+  const misiones = conv.misiones || [];
+  const normMsg = normalize(msg);
+
+  // Detección local de keywords por misión
+  misiones.forEach(m => {
+    if (!state.completedMissions.includes(m.id)) {
+      const hit = (m.keywords || []).some(kw => normMsg.includes(normalize(kw)));
+      if (hit) state.completedMissions.push(m.id);
+    }
+  });
+  renderMissionsBar(misiones);
 
   if (state.aiKey) {
     el.btnSendChat.disabled = true;
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-      const prompt = `Interlocutor nativo de ${state.course.idioma_nombre} y tutor conciso.
+      const prompt = `Eres un interlocutor nativo de ${state.course.idioma_nombre} en una charla corta de nivel A1.
 Contexto: ${conv.contexto_es}
-Pregunta: "${conv.pregunta_inicial}"
-Alumno: "${msg}"
-Devuelve JSON:
+Misiones del alumno: ${JSON.stringify(misiones)}
+Misiones ya cumplidas: ${JSON.stringify(state.completedMissions)}
+Historial: ${JSON.stringify(state.chatLog)}
+Responde SOLO en JSON:
 {
-  "respuesta_bot": "Respuesta natural corta en ${state.course.idioma_nombre}",
-  "analisis_es": "1 frase breve en español evaluando su respuesta",
-  "version_nativa": "Cómo lo diría un nativo"
+  "respuesta_bot": "Respuesta natural corta en ${state.course.idioma_nombre} que haga avanzar la charla (o despedida si ya cumplió todo)",
+  "misiones_cumplidas_ids": ["ids de misiones que el alumno ha cumplido en toda la charla"],
+  "charla_terminada": true o false (true cuando cumpla las misiones o lleve 3 turnos),
+  "resumen_es": "Si charla_terminada es true, feedback breve en español sobre cómo lo hizo y qué mejorar",
+  "version_nativa": "Cómo habría respondido un nativo"
 }`;
       const res = await fetch(url, {
         method: "POST",
@@ -1180,14 +1465,19 @@ Devuelve JSON:
       const data = await res.json();
       const parsed = JSON.parse((data?.candidates?.[0]?.content?.parts?.[0]?.text || "").replace(/^```json\s*|\s*```$/g, "").trim());
 
-      el.chatHistory.innerHTML += `<div class="chat-msg bot">${escapeHtml(parsed.respuesta_bot)}</div>`;
+      (parsed.misiones_cumplidas_ids || []).forEach(id => {
+        if (!state.completedMissions.includes(id)) state.completedMissions.push(id);
+      });
+      renderMissionsBar(misiones);
+
+      state.chatLog.push({ role: "assistant", text: parsed.respuesta_bot });
+      appendChatBubble("bot", parsed.respuesta_bot, conv.glosario || {});
       speakText(parsed.respuesta_bot, 0.98);
-      el.chatFeedback.classList.remove("hidden");
-      el.chatFeedback.innerHTML = `
-        <div>${escapeHtml(parsed.analisis_es)}</div>
-        <div style="margin-top:0.35rem;"><span class="native-label">💡 Nativo:</span> "${escapeHtml(parsed.version_nativa)}"</div>
-      `;
-      el.btnFinishNode.classList.remove("hidden");
+
+      const allDone = misiones.length > 0 && state.completedMissions.length >= misiones.length;
+      if (parsed.charla_terminada || allDone || state.chatLog.filter(x => x.role === "user").length >= 3) {
+        finishChatSession(parsed.resumen_es, parsed.version_nativa || conv.ejemplo_nativo);
+      }
       el.btnSendChat.disabled = false;
       return;
     } catch (e) {
@@ -1195,12 +1485,35 @@ Devuelve JSON:
     }
   }
 
+  // Modo Local de 3 turnos
+  const localReplies = conv.turnos_locales || [conv.respuesta_bot || "Got it! Tell me more.", "Thanks! See you soon."];
+  const botReply = localReplies[Math.min(state.localChatTurn, localReplies.length - 1)];
+  state.localChatTurn++;
+
   setTimeout(() => {
-    el.chatHistory.innerHTML += `<div class="chat-msg bot">${escapeHtml(conv.respuesta_bot)}</div>`;
-    el.chatFeedback.classList.remove("hidden");
-    el.chatFeedback.innerHTML = `<span class="native-label">💡 Nativo:</span> "${escapeHtml(conv.ejemplo_nativo)}"`;
-    el.btnFinishNode.classList.remove("hidden");
+    appendChatBubble("bot", botReply, conv.glosario || {});
+    speakText(botReply, 0.98);
+
+    const allDone = misiones.length > 0 && state.completedMissions.length >= misiones.length;
+    if (allDone || state.localChatTurn >= localReplies.length) {
+      const doneCount = state.completedMissions.length;
+      const summary = misiones.length
+        ? `Has completado ${doneCount} de ${misiones.length} objetivos en ${state.localChatTurn} turnos.`
+        : "Has sostenido la conversación hasta el cierre.";
+      finishChatSession(summary, conv.ejemplo_nativo);
+    }
   }, 300);
+}
+
+function finishChatSession(summaryEs, nativeExample) {
+  el.chatControlsRow.classList.add("hidden");
+  el.chatFeedback.classList.remove("hidden");
+  el.chatFeedback.innerHTML = `
+    <div style="font-weight:700; margin-bottom:0.35rem;">✅ Charla completada</div>
+    <div style="font-size:0.9rem; margin-bottom:0.5rem;">${escapeHtml(summaryEs || "")}</div>
+    ${nativeExample ? renderSolAudioRow(nativeExample, state.course.idioma_codigo) : ""}
+  `;
+  el.btnFinishNode.classList.remove("hidden");
 }
 
 function completeCurrentNode() {
@@ -1211,7 +1524,196 @@ function completeCurrentNode() {
   exitLesson();
 }
 
-// === CUADERNO VIVO MINIMALISTA (ACORDEÓN PLEGABLE) ===
+// =========================================================================
+// ENTRENADOR SRS (REPASO ESPACIADO CON ESCALADA DE DIFICULTAD)
+// =========================================================================
+
+function getDueSRSCards() {
+  const now = Date.now();
+  return state.srsCards.filter(c => state.srsPracticeAll || c.dueAt <= now);
+}
+
+function renderSRSView() {
+  const due = getDueSRSCards();
+  const total = state.srsCards.length;
+
+  if (!total) {
+    el.reviewSessionArea.innerHTML = `<p class="empty-state">Aún no tienes palabras en tu cola de repaso. Completa el primer nodo de la ruta para empezar.</p>`;
+    return;
+  }
+
+  if (!due.length) {
+    el.reviewSessionArea.innerHTML = `
+      <div class="intro-card" style="text-align:center;">
+        <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
+        <h3 style="margin-bottom:0.35rem;">Estás al día</h3>
+        <p class="modal-desc">Tienes ${total} elementos programados en tu memoria a largo plazo.</p>
+        <button id="btn-srs-practice-all" class="pill-btn">⚡ Repasar adelantado (${total})</button>
+      </div>
+    `;
+    document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => {
+      state.srsPracticeAll = true;
+      state.srsIndex = 0;
+      renderSRSView();
+    });
+    return;
+  }
+
+  if (state.srsIndex >= due.length) state.srsIndex = 0;
+  const card = due[state.srsIndex];
+  const box = card.box || 1;
+
+  // Nivel de exigencia según Caja de Leitner:
+  // Caja 1: Oído (reconocimiento) | Caja 2: Hueco en contexto | Caja 3+: Producción desde español
+  const modeLabel = box === 1 ? "Caja 1 · Oído" : box === 2 ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
+
+  if (box === 1) {
+    // Generar 2 distractores desde vocabList / CORE_GLOSSARY
+    const pool = state.vocabList
+      .filter(v => v.traduccion && v.traduccion.toLowerCase() !== card.spanish.toLowerCase())
+      .map(v => v.traduccion);
+    const fallbacks = ["agua", "café", "tiempo", "trabajar", "ocupado/a", "necesitar", "hoy", "aunque"];
+    fallbacks.forEach(f => { if (f !== card.spanish.toLowerCase() && !pool.includes(f)) pool.push(f); });
+
+    const distractors = pool.sort(() => Math.random() - 0.5).slice(0, 2);
+    const options = [
+      { label: card.spanish, ok: true },
+      ...distractors.map(d => ({ label: d, ok: false }))
+    ].sort(() => Math.random() - 0.5);
+
+    el.reviewSessionArea.innerHTML = `
+      <div class="stage-meta">
+        <span class="pill-tag">${modeLabel}</span>
+        <span class="step-label">${state.srsIndex + 1} / ${due.length}</span>
+      </div>
+      <p class="prompt-text">Escucha y elige su significado:</p>
+      <div class="audio-bar">
+        <button id="btn-srs-play" class="pill-btn">🔊 Escuchar</button>
+        <button id="btn-srs-slow" class="pill-btn">🐢 Lento</button>
+      </div>
+      <div class="choice-grid" id="srs-choices">
+        ${options.map((op, i) => `
+          <button class="choice-card" data-ok="${op.ok ? "1" : "0"}" data-idx="${i}">
+            <span class="choice-label">${escapeHtml(op.label)}</span>
+          </button>
+        `).join("")}
+      </div>
+      <div id="srs-feedback" class="feedback-panel hidden"></div>
+    `;
+
+    document.getElementById("btn-srs-play").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.95));
+    document.getElementById("btn-srs-slow").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.68));
+    speakCustom(card.target, card.langCode, 0.95);
+
+    document.querySelectorAll("#srs-choices .choice-card").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const isOk = btn.dataset.ok === "1";
+        document.querySelectorAll("#srs-choices .choice-card").forEach(b => {
+          b.disabled = true;
+          if (b.dataset.ok === "1") b.classList.add("correct-pick");
+          else if (b === btn) b.classList.add("wrong-pick");
+        });
+        handleSRSResult(card, isOk);
+      });
+    });
+  } else if (box === 2 && card.ejemplo && card.ejemplo.toLowerCase().includes(card.target.toLowerCase())) {
+    const regex = new RegExp(`\\b${card.target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
+    const masked = card.ejemplo.replace(regex, "____");
+
+    el.reviewSessionArea.innerHTML = `
+      <div class="stage-meta">
+        <span class="pill-tag">${modeLabel}</span>
+        <span class="step-label">${state.srsIndex + 1} / ${due.length}</span>
+      </div>
+      <p class="prompt-text">Completa la palabra que falta (${escapeHtml(card.ejemplo_es || card.spanish)}):</p>
+      <div class="cloze-box">
+        <div class="cloze-sentence">${escapeHtml(masked).replace("____", `<span class="cloze-blank">____</span>`)}</div>
+      </div>
+      <textarea id="srs-text-input" rows="2" placeholder="Escribe la palabra..."></textarea>
+      <div class="actions-bottom">
+        <button id="btn-srs-check" class="btn-primary full-btn">Comprobar</button>
+      </div>
+      <div id="srs-feedback" class="feedback-panel hidden"></div>
+    `;
+
+    const inputEl = document.getElementById("srs-text-input");
+    inputEl.focus();
+    document.getElementById("btn-srs-check").addEventListener("click", () => {
+      const val = inputEl.value.trim();
+      if (!val) return;
+      const isOk = normalize(val) === normalize(card.target) || normalize(val) === normalize(card.ejemplo);
+      document.getElementById("btn-srs-check").classList.add("hidden");
+      handleSRSResult(card, isOk);
+    });
+  } else {
+    // Caja 3+ (o frases): Producción activa desde español
+    el.reviewSessionArea.innerHTML = `
+      <div class="stage-meta">
+        <span class="pill-tag">${modeLabel}</span>
+        <span class="step-label">${state.srsIndex + 1} / ${due.length}</span>
+      </div>
+      <p class="prompt-text">Produce en ${escapeHtml(state.course ? state.course.idioma_nombre : "inglés")}:</p>
+      <div class="rafaga-box">
+        <div class="rafaga-prompt">${escapeHtml(card.spanish)}</div>
+      </div>
+      <textarea id="srs-text-input" rows="2" placeholder="Escribe de memoria..."></textarea>
+      <div class="actions-bottom">
+        <button id="btn-srs-check" class="btn-primary full-btn">Comprobar</button>
+      </div>
+      <div id="srs-feedback" class="feedback-panel hidden"></div>
+    `;
+
+    const inputEl = document.getElementById("srs-text-input");
+    inputEl.focus();
+    document.getElementById("btn-srs-check").addEventListener("click", () => {
+      const val = inputEl.value.trim();
+      if (!val) return;
+      const isOk = normalize(val) === normalize(card.target);
+      document.getElementById("btn-srs-check").classList.add("hidden");
+      handleSRSResult(card, isOk);
+    });
+  }
+}
+
+function handleSRSResult(card, isOk) {
+  const realIdx = state.srsCards.findIndex(c => c.id === card.id);
+  if (realIdx >= 0) {
+    if (isOk) {
+      const nextBox = Math.min(4, (state.srsCards[realIdx].box || 1) + 1);
+      state.srsCards[realIdx].box = nextBox;
+      state.srsCards[realIdx].dueAt = Date.now() + SRS_INTERVALS_MS[nextBox];
+    } else {
+      state.srsCards[realIdx].box = 1;
+      state.srsCards[realIdx].dueAt = Date.now();
+    }
+    localStorage.setItem("lc_srs", JSON.stringify(state.srsCards));
+    updateBadges();
+  }
+
+  speakCustom(card.target, card.langCode, 0.95);
+  const fb = document.getElementById("srs-feedback");
+  fb.classList.remove("hidden", "correct", "incorrect");
+  fb.classList.add(isOk ? "correct" : "incorrect");
+
+  const nextIntervalDays = isOk ? Math.round(SRS_INTERVALS_MS[state.srsCards[realIdx]?.box || 2] / (24 * 3600 * 1000)) : 0;
+  fb.innerHTML = `
+    <div class="feedback-header">
+      <h4>${isOk ? `✅ Subes a Caja ${state.srsCards[realIdx]?.box} (próximo repaso en ${nextIntervalDays}d)` : "❌ Vuelve a Caja 1 para reforzar"}</h4>
+    </div>
+    ${renderSolAudioRow(card.target, card.langCode)}
+    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
+      ${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
+    </div>
+    <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">Siguiente</button>
+  `;
+
+  document.getElementById("btn-srs-next").addEventListener("click", () => {
+    if (!isOk) state.srsIndex++;
+    renderSRSView();
+  });
+}
+
+// === CUADERNO VIVO MINIMALISTA (ACORDEÓN) ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
@@ -1269,7 +1771,7 @@ function renderNotebook() {
         <div class="acc-header">
           <div class="acc-title-group">
             <span class="acc-main">${escapeHtml(entry.titulo)}</span>
-            <span class="acc-sub">· ${escapeHtml(entry.tabla_verbo?.infinitivo || entry.teoria.tabla_verbo.infinitivo)}</span>
+            <span class="acc-sub">· ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}</span>
           </div>
           <div class="acc-right">
             <span class="acc-chevron">▾</span>
@@ -1328,64 +1830,62 @@ function renderNotebook() {
   }
 }
 
-function renderReviews() {
-  if (!state.reviewQueue.length) {
-    el.reviewContainer.innerHTML = `<p class="empty-state">No tienes repasos pendientes.</p>`;
-    return;
-  }
-  el.reviewContainer.innerHTML = state.reviewQueue.map((item, idx) => `
-    <div class="acc-item">
-      <div class="acc-header">
-        <div class="acc-title-group">
-          <span class="acc-main">${escapeHtml(item.prompt)}</span>
-        </div>
-        <div class="acc-right">
-          <span class="acc-chevron">▾</span>
-        </div>
-      </div>
-      <div class="acc-body">
-        <p style="color:var(--success); font-weight:700; margin-bottom:0.35rem;">${escapeHtml(item.solucion)}</p>
-        ${item.explicacion ? `<p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:0.65rem;">${escapeHtml(item.explicacion)}</p>` : ""}
-        <button class="pill-btn" data-remove-review="${idx}">✓ Marcar como dominada</button>
-      </div>
-    </div>
-  `).join("");
-}
-
 function updateBadges() {
   el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
-  el.reviewCount.textContent = state.reviewQueue.length;
+  const dueCount = state.srsCards.filter(c => c.dueAt <= Date.now()).length;
+  el.reviewCount.textContent = dueCount;
 }
 
+// === EVENT LISTENERS Y AGILIDAD CON TECLADO ===
 function setupEventListeners() {
-  // Delegación global para botones de audio mini y acordeones desplegables
   document.addEventListener("click", (e) => {
     const speakBtn = e.target.closest("[data-speak]");
     if (speakBtn) {
       e.stopPropagation();
-      speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.92);
+      speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.94);
       return;
     }
 
-    const removeRevBtn = e.target.closest("[data-remove-review]");
-    if (removeRevBtn) {
+    const speakSlowBtn = e.target.closest("[data-speak-slow]");
+    if (speakSlowBtn) {
       e.stopPropagation();
-      const idx = Number(removeRevBtn.dataset.removeReview);
-      state.reviewQueue.splice(idx, 1);
-      localStorage.setItem("lc_reviews", JSON.stringify(state.reviewQueue));
-      updateBadges();
-      renderReviews();
+      speakCustom(speakSlowBtn.dataset.speakSlow, speakSlowBtn.dataset.lang, 0.68);
       return;
     }
 
     const accHeader = e.target.closest(".acc-header");
     if (accHeader) {
-      const item = accHeader.closest(".acc-item");
-      item?.classList.toggle("open");
+      accHeader.closest(".acc-item")?.classList.toggle("open");
       return;
     }
 
     hideWordTooltip();
+  });
+
+  // Enviar respuesta con Enter y avanzar al siguiente ejercicio con Enter
+  el.userAnswer?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      if (!el.btnCheckAnswer.classList.contains("hidden")) {
+        checkAnswer();
+      }
+    }
+  });
+
+  el.chatUserInput?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      handleChatSubmit();
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !el.activeLessonView.classList.contains("hidden")) {
+      if (!el.feedbackPanel.classList.contains("hidden") && document.activeElement !== el.userAnswer) {
+        e.preventDefault();
+        nextExercise();
+      }
+    }
   });
 
   document.getElementById("btn-force-update")?.addEventListener("click", async () => {
@@ -1401,27 +1901,37 @@ function setupEventListeners() {
   });
 
   el.btnAiSettings?.addEventListener("click", () => {
+    populateVoiceSelector();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
     el.aiStatusMsg.textContent = state.aiKey
-      ? "Estado: Tutor IA activo en este dispositivo."
-      : "Estado: Usando evaluador local sin API.";
+      ? "Tutor IA activo en este dispositivo."
+      : "Usando evaluador local sin API.";
     el.aiModal.classList.remove("hidden");
+  });
+
+  document.getElementById("btn-test-voice")?.addEventListener("click", () => {
+    state.selectedVoiceURI = el.ttsVoiceSelect.value;
+    const sample = state.course && state.course.idioma_codigo.startsWith("es")
+      ? "Hola, así suena esta voz."
+      : "Hello, this is how this voice sounds.";
+    speakText(sample, 0.95);
   });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
 
   document.getElementById("btn-save-ai")?.addEventListener("click", () => {
+    state.selectedVoiceURI = el.ttsVoiceSelect.value;
+    localStorage.setItem("lc_voice_uri", state.selectedVoiceURI);
+
     const key = el.aiApiKeyInput.value.trim();
     const model = el.aiModelSelect.value;
-    if (!key) {
-      el.aiStatusMsg.textContent = "Pega una API Key válida o pulsa Desactivar.";
-      return;
+    if (key) {
+      state.aiKey = key;
+      state.aiModel = model;
+      localStorage.setItem("lc_gemini_key", key);
+      localStorage.setItem("lc_gemini_model", model);
     }
-    state.aiKey = key;
-    state.aiModel = model;
-    localStorage.setItem("lc_gemini_key", key);
-    localStorage.setItem("lc_gemini_model", model);
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
   });
@@ -1442,20 +1952,16 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-exit-lesson").addEventListener("click", exitLesson);
-  el.btnPlayNormal.addEventListener("click", () => {
-    const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
-    speakText(getCurrentAudioText(ex), 1.0);
-  });
-  el.btnPlaySlow.addEventListener("click", () => {
-    const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
-    speakText(getCurrentAudioText(ex), 0.72);
-  });
+  el.btnPlayNormal.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 1.0));
+  el.btnPlaySlow.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 0.7));
   el.btnCantListen.addEventListener("click", () => { state.cantListenMode = true; window.speechSynthesis.cancel(); renderCurrentExercise(); });
   el.btnCantSpeak.addEventListener("click", () => { state.cantSpeakMode = true; stopSpeechRecognition(); renderCurrentExercise(); });
   el.btnClozeHint.addEventListener("click", showClozeHint);
   el.btnRecord.addEventListener("click", toggleSpeechRecognition);
   el.btnCheckAnswer.addEventListener("click", checkAnswer);
   el.btnNextExercise.addEventListener("click", nextExercise);
+  el.btnPlayNative?.addEventListener("click", () => speakText(el.nativeText.textContent, 0.95));
+  el.btnChatMic?.addEventListener("click", toggleChatMic);
   el.btnSendChat.addEventListener("click", handleChatSubmit);
   el.btnFinishNode.addEventListener("click", completeCurrentNode);
 
@@ -1463,19 +1969,21 @@ function setupEventListeners() {
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
   document.getElementById("btn-clear-data").addEventListener("click", () => {
-    if (confirm("¿Reiniciar progreso y cuaderno? (Tu API Key se conservará).")) {
+    if (confirm("¿Reiniciar progreso, SRS y cuaderno? (Tu clave IA y voz se conservarán).")) {
       const savedKey = state.aiKey;
       const savedModel = state.aiModel;
+      const savedVoice = state.selectedVoiceURI;
       localStorage.clear();
       if (savedKey) localStorage.setItem("lc_gemini_key", savedKey);
       if (savedModel) localStorage.setItem("lc_gemini_model", savedModel);
+      if (savedVoice) localStorage.setItem("lc_voice_uri", savedVoice);
       state.completedNodes = [];
       state.notebook = [];
       state.vocabList = [];
-      state.reviewQueue = [];
+      state.srsCards = [];
       updateBadges();
       renderNotebook();
-      renderReviews();
+      renderSRSView();
       renderRoadmap();
     }
   });
