@@ -1,103 +1,559 @@
 {
   "id": "en-u3",
-  "titulo": "Unidad 3: Conectores de contraste y causa",
-  "descripcion": "Enlaza frases fluidas con 'although', 'because' y 'so' y ponlo a prueba en charla.",
-  "color": "#3b82f6",
+  "etapa_num": 1,
+  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
+  "titulo": "Unidad 3: Esto, eso, aquí y allí",
+  "descripcion": "Aprende a señalar objetos cercanos o lejanos con this, that, here y there.",
+  "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Usa 'although' para contraste, 'because' para causa y 'so' para consecuencia directa. Mantén siempre el sujeto en cada cláusula.",
+    "regla_clave": "Usa 'this' para lo que está cerca y 'that' para lo que está lejos. El verbo 'is' es la forma de tercera persona singular del verbo ser/estar.",
     "tabla_verbo": {
-      "infinitivo": "to work (trabajar)",
-      "raiz": "work",
+      "infinitivo": "to be (is)",
+      "raiz": "is",
       "conjugaciones": [
-        { "persona": "I / You", "terminacion": " (work)", "ejemplo": "I work every morning." },
-        { "persona": "He / She / It", "terminacion": "s", "ejemplo": "She works from home." },
-        { "persona": "We / They", "terminacion": " (work)", "ejemplo": "They work together." }
+        {
+          "persona": "it / this / that",
+          "terminacion": "is",
+          "ejemplo": "This is good"
+        }
       ]
     },
     "conectores": [
-      { "palabra": "although", "funcion": "Contraste (aunque)", "uso": "Although I am tired, I work." },
-      { "palabra": "so", "funcion": "Consecuencia (así que)", "uso": "I am busy, so I don't have time." },
-      { "palabra": "because", "funcion": "Causa (porque)", "uso": "I need coffee because I am tired." }
+      {
+        "palabra": "here",
+        "funcion": "indicar lugar cercano",
+        "uso": "Here is a friend"
+      },
+      {
+        "palabra": "there",
+        "funcion": "indicar lugar lejano",
+        "uso": "There is a man"
+      }
     ]
   },
   "vocabulario": [
-    { "palabra": "although", "traduccion": "aunque", "ipa": "/ɔːlˈðəʊ/", "aprox": "ol-zóu", "categoria": "Conector", "frecuencia": 18, "ejemplo": "Although I am tired, I work today.", "ejemplo_es": "Aunque estoy cansado, trabajo hoy." },
-    { "palabra": "work", "traduccion": "trabajar / trabajo", "ipa": "/wɜːk/", "aprox": "uerk", "categoria": "Verbo motor", "frecuencia": 19, "ejemplo": "She works every day.", "ejemplo_es": "Ella trabaja cada día." },
-    { "palabra": "busy", "traduccion": "ocupado/a", "ipa": "/ˈbɪz.i/", "aprox": "bí-si", "categoria": "Adjetivo", "frecuencia": 20, "ejemplo": "I am busy today.", "ejemplo_es": "Estoy ocupado hoy." },
-    { "palabra": "because", "traduccion": "porque", "ipa": "/bɪˈkɒz/", "aprox": "bi-kós", "categoria": "Conector", "frecuencia": 21, "ejemplo": "I need coffee because I work late.", "ejemplo_es": "Necesito café porque trabajo tarde." },
-    { "palabra": "so", "traduccion": "así que / por tanto", "ipa": "/səʊ/", "aprox": "sou", "categoria": "Conector", "frecuencia": 22, "ejemplo": "I am busy, so I don't have time.", "ejemplo_es": "Estoy ocupado, así que no tengo tiempo." }
+    {
+      "palabra": "this",
+      "traduccion": "esto / este / esta",
+      "ipa": "/ðɪs/",
+      "aprox": "zis",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "these",
+      "frecuencia": 99,
+      "nota_fonetica": "La 'th' inicial suena como una 'd' suave o z dental.",
+      "ejemplo": "This is good",
+      "ejemplo_es": "Esto es bueno"
+    },
+    {
+      "palabra": "that",
+      "traduccion": "eso / ese / esa",
+      "ipa": "/ðæt/",
+      "aprox": "zat",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "those",
+      "frecuencia": 98,
+      "nota_fonetica": "Vibra ligeramente la lengua entre los dientes al empezar.",
+      "ejemplo": "That is a man",
+      "ejemplo_es": "Ese es un hombre"
+    },
+    {
+      "palabra": "here",
+      "traduccion": "aquí",
+      "ipa": "/hɪə(r)/",
+      "aprox": "jiar",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 95,
+      "nota_fonetica": "La 'h' suena como una jota suave de aspiración.",
+      "ejemplo": "I am here",
+      "ejemplo_es": "Yo estoy aquí"
+    },
+    {
+      "palabra": "there",
+      "traduccion": "allí / allá",
+      "ipa": "/ðeə(r)/",
+      "aprox": "sear",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 94,
+      "nota_fonetica": "Empieza con sonido 'th' y termina con vocal abierta.",
+      "ejemplo": "You are there",
+      "ejemplo_es": "Tú estás allí"
+    },
+    {
+      "palabra": "is",
+      "traduccion": "es / está",
+      "ipa": "/ɪz/",
+      "aprox": "is",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 100,
+      "nota_fonetica": "Suena casi como 'is' en español pero con s sonora al final.",
+      "ejemplo": "He is a friend",
+      "ejemplo_es": "Él es un amigo"
+    },
+    {
+      "palabra": "he",
+      "traduccion": "él",
+      "ipa": "/hiː/",
+      "aprox": "ji",
+      "categoria": "Pronombre",
+      "genero": "m.",
+      "plural": "they",
+      "frecuencia": 97,
+      "nota_fonetica": "Vocal 'i' alargada con aspiración inicial.",
+      "ejemplo": "He is from Spain",
+      "ejemplo_es": "Él es de España"
+    },
+    {
+      "palabra": "she",
+      "traduccion": "ella",
+      "ipa": "/ʃiː/",
+      "aprox": "shi",
+      "categoria": "Pronombre",
+      "genero": "f.",
+      "plural": "they",
+      "frecuencia": 96,
+      "nota_fonetica": "El inicio suena como 'sh' en inglés (como shhh de silencio).",
+      "ejemplo": "She is a woman",
+      "ejemplo_es": "Ella es una mujer"
+    },
+    {
+      "palabra": "it",
+      "traduccion": "ello / esto",
+      "ipa": "/ɪt/",
+      "aprox": "it",
+      "categoria": "Pronombre",
+      "genero": "n.",
+      "plural": "they",
+      "frecuencia": 99,
+      "nota_fonetica": "Vocal corta y terminación en t seca.",
+      "ejemplo": "It is good",
+      "ejemplo_es": "Eso es bueno"
+    },
+    {
+      "palabra": "book",
+      "traduccion": "libro",
+      "ipa": "/bʊk/",
+      "aprox": "buk",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "books",
+      "frecuencia": 80,
+      "nota_fonetica": "Doble 'oo' corta, no alargada.",
+      "ejemplo": "This is a book",
+      "ejemplo_es": "Este es un libro"
+    },
+    {
+      "palabra": "pen",
+      "traduccion": "bolígrafo / pluma",
+      "ipa": "/pen/",
+      "aprox": "pen",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "pens",
+      "frecuencia": 75,
+      "nota_fonetica": "Idéntico a cómo suena en español.",
+      "ejemplo": "That is a pen",
+      "ejemplo_es": "Ese es un bolígrafo"
+    },
+    {
+      "palabra": "water",
+      "traduccion": "agua",
+      "ipa": "/ˈwɔː.tə(r)/",
+      "aprox": "wota",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "",
+      "frecuencia": 88,
+      "nota_fonetica": "La 't' intervocálica suena suave, casi como una 'd'.",
+      "ejemplo": "This is water",
+      "ejemplo_es": "Esto es agua"
+    },
+    {
+      "palabra": "house",
+      "traduccion": "casa",
+      "ipa": "/haʊs/",
+      "aprox": "jaus",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "houses",
+      "frecuencia": 85,
+      "nota_fonetica": "Diptongo 'ou' abierto al empezar.",
+      "ejemplo": "That is a house",
+      "ejemplo_es": "Esa es una casa"
+    }
   ],
   "transformaciones": [
     {
-      "base": "I work every day.",
-      "orden": "Cambia el sujeto a 'She' (3ª persona)",
-      "etiqueta": "I → She",
-      "solucion": "She works every day.",
-      "nota_gramatical": "Añade '-s' al verbo en 3ª persona singular ('works').",
-      "version_nativa": "She works every single day."
+      "base": "This is good",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "This is not good",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade 'not' después del verbo is.",
+      "version_nativa": "This is not good"
     },
     {
-      "base": "He works late.",
-      "orden": "Pasa esta frase a negativo",
-      "etiqueta": "Negativo (3ª pers.)",
-      "solucion": "He doesn't work late.",
-      "soluciones_alternativas": ["He does not work late."],
-      "nota_gramatical": "Usa 'doesn't' y quita la '-s' final de 'work'.",
-      "version_nativa": "He doesn't usually stay late at work."
+      "base": "It is here",
+      "orden": "Cambia el lugar a 'there'",
+      "etiqueta": "Lugar: aquí → allí",
+      "solucion": "It is there",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustituye el adverbio de lugar manteniendo la estructura.",
+      "version_nativa": "It is there"
     }
   ],
   "nodos": [
     {
       "id": "en-u3-n1",
-      "titulo": "Lectura, dictado y molde",
-      "icono": "📖",
+      "titulo": "Señaladores: This y That",
+      "icono": "👉",
       "tipo": "ejercicios",
       "ejercicios": [
         {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "this",
+          "traduccion": "esto / este",
+          "ipa": "/ðɪs/",
+          "aprox": "zis",
+          "categoria": "Pronombre",
+          "genero": "",
+          "plural": "these",
+          "nota_fonetica": "Z dental inicial con s corta.",
+          "ejemplo": "This is good",
+          "ejemplo_es": "Esto es bueno"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "that",
+          "traduccion": "eso / ese",
+          "ipa": "/ðæt/",
+          "aprox": "zat",
+          "categoria": "Pronombre",
+          "genero": "",
+          "plural": "those",
+          "nota_fonetica": "Vocal abierta y t final clara.",
+          "ejemplo": "That is a man",
+          "ejemplo_es": "Ese es un hombre"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "is",
+          "traduccion": "es / está",
+          "ipa": "/ɪz/",
+          "aprox": "is",
+          "categoria": "Verbo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "S final sonora.",
+          "ejemplo": "It is good",
+          "ejemplo_es": "Eso es bueno"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "it",
+          "traduccion": "ello / esto",
+          "ipa": "/ɪt/",
+          "aprox": "it",
+          "categoria": "Pronombre",
+          "genero": "n.",
+          "plural": "they",
+          "nota_fonetica": "Vocal corta.",
+          "ejemplo": "It is here",
+          "ejemplo_es": "Está aquí"
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "This is good",
+          "ipa": "/ðɪs ɪz gʊd/",
+          "aprox": "zis is gud",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "Esto es bueno",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Ese es un hombre",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Yo estoy aquí",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'This' se refiere a algo cercano (esto)."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa con el verbo correcto en singular:",
+          "frase_con_hueco": "That ___ a book",
+          "palabra_objetivo": "is",
+          "solucion": "is",
+          "ipa": "/ɪz/",
+          "aprox": "is",
+          "nota_gramatical": "Usamos 'is' para la tercera persona singular.",
+          "version_nativa": "That is a book"
+        },
+        {
           "tipo": "traduccion_lectura",
-          "frase_objetivo": "Although it is raining, she walks to work every day.",
-          "solucion": "Aunque está lloviendo, ella camina al trabajo cada día.",
-          "soluciones_alternativas": ["Aunque esta lloviendo ella camina al trabajo todos los dias", "Aunque llueve ella camina al trabajo cada dia"],
-          "nota_gramatical": "El clima lleva sujeto 'it' ('it is raining') y la 3ª persona añade '-s' ('she walks').",
-          "version_nativa": "Even though it's pouring, she walks to work every single day."
+          "frase_objetivo": "Este es un bolígrafo",
+          "solucion": "This is a pen",
+          "soluciones_alternativas": [],
+          "nota_gramatical": "Usa 'this' para indicar el objeto cercano.",
+          "version_nativa": "This is a pen"
         },
         {
-          "tipo": "dictado",
-          "audio_texto": "I am busy today, so I don't have time.",
-          "solucion": "I am busy today, so I don't have time.",
-          "nota_gramatical": "Une la situación con la consecuencia usando 'so'.",
-          "version_nativa": "I'm swamped today, so I haven't got any time."
-        },
-        {
-          "tipo": "molde",
-          "prompt": "Traduce: 'Aunque estoy cansado, trabajo hoy.'",
-          "molde": "[Although] + [I am] + tired, [I work] + today.",
-          "solucion": "Although I am tired, I work today.",
-          "nota_gramatical": "Mantén el sujeto 'I' en ambas partes de la oración.",
-          "version_nativa": "Even though I'm exhausted, I'm working today."
+          "tipo": "pronunciacion",
+          "audio_texto": "This is a book",
+          "solucion": "This is a book",
+          "nota_gramatical": "Pronuncia con claridad la 'th' inicial.",
+          "version_nativa": "This is a book"
         }
       ]
     },
     {
       "id": "en-u3-n2",
-      "titulo": "Charla por misiones",
-      "icono": "💬",
-      "tipo": "conversacion",
-      "conversacion": {
-        "contexto_es": "Un compañero te invita a tomar algo hoy. Sostén una mini-charla de 3 turnos cumpliendo las misiones:",
-        "misiones": [
-          { "id": "m1", "texto": "Di si quieres o no café/agua", "keywords": ["want", "coffee", "water"] },
-          { "id": "m2", "texto": "Explica tu motivo con 'because', 'so' o 'but'", "keywords": ["because", "so", "but", "although"] },
-          { "id": "m3", "texto": "Menciona si tienes tiempo o trabajo", "keywords": ["time", "work", "busy", "tomorrow"] }
-        ],
-        "pregunta_inicial": "Hey! Do you want to grab a coffee today?",
-        "turnos_locales": [
-          "Oh, I see! Are you busy with work today, or do you have some time?",
-          "Makes sense! What about tomorrow morning — do you have time then?",
-          "Sounds good! Have a great day and see you soon."
-        ],
-        "ejemplo_nativo": "I want coffee, but I don't have time today because I work late, so maybe tomorrow!"
-      }
+      "titulo": "Ubicaciones: Aquí y Allí",
+      "icono": "📍",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "here",
+          "traduccion": "aquí",
+          "ipa": "/hɪə(r)/",
+          "aprox": "jiar",
+          "categoria": "Adjetivo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "H aspirada y final suave.",
+          "ejemplo": "I am here",
+          "ejemplo_es": "Yo estoy aquí"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "there",
+          "traduccion": "allí",
+          "ipa": "/ðeə(r)/",
+          "aprox": "sear",
+          "categoria": "Adjetivo",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Comienza con sonido th suave.",
+          "ejemplo": "You are there",
+          "ejemplo_es": "Tú estás allí"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "he",
+          "traduccion": "él",
+          "ipa": "/hiː/",
+          "aprox": "ji",
+          "categoria": "Pronombre",
+          "genero": "m.",
+          "plural": "they",
+          "nota_fonetica": "Vocal i larga.",
+          "ejemplo": "He is here",
+          "ejemplo_es": "Él está aquí"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "she",
+          "traduccion": "ella",
+          "ipa": "/ʃiː/",
+          "aprox": "shi",
+          "categoria": "Pronombre",
+          "genero": "f.",
+          "plural": "they",
+          "nota_fonetica": "Sonido sh al inicio.",
+          "ejemplo": "She is there",
+          "ejemplo_es": "Ella está allí"
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "He is here",
+          "ipa": "/hiː ɪz hɪə(r)/",
+          "aprox": "ji is jiar",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "Él está aquí",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Ella está allí",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Eso es un libro",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'He' es él y 'here' es aquí."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa con el lugar correcto (allí):",
+          "frase_con_hueco": "She is ___",
+          "palabra_objetivo": "there",
+          "solucion": "there",
+          "ipa": "/ðeə(r)/",
+          "aprox": "sear",
+          "nota_gramatical": "'There' indica un lugar distante.",
+          "version_nativa": "She is there"
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "Él está allí",
+          "solucion": "He is there",
+          "soluciones_alternativas": [],
+          "nota_gramatical": "Sujeto + is + there.",
+          "version_nativa": "He is there"
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "I am here",
+          "solucion": "I am here",
+          "nota_gramatical": "Enlaza 'am' y 'here' con naturalidad.",
+          "version_nativa": "I am here"
+        }
+      ]
+    },
+    {
+      "id": "en-u3-n3",
+      "titulo": "Objetos y Lugares Cotidianos",
+      "icono": "🏠",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "book",
+          "traduccion": "libro",
+          "ipa": "/bʊk/",
+          "aprox": "buk",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "books",
+          "nota_fonetica": "Doble o breve.",
+          "ejemplo": "This is a book",
+          "ejemplo_es": "Este es un libro"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "pen",
+          "traduccion": "bolígrafo",
+          "ipa": "/pen/",
+          "aprox": "pen",
+          "categoria": "Sustantivo",
+          "genero": "m.",
+          "plural": "pens",
+          "nota_fonetica": "Suena igual que en español.",
+          "ejemplo": "That is a pen",
+          "ejemplo_es": "Ese es un bolígrafo"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "water",
+          "traduccion": "agua",
+          "ipa": "/ˈwɔː.tə(r)/",
+          "aprox": "wota",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "",
+          "nota_fonetica": "T suave entre vocales.",
+          "ejemplo": "This is water",
+          "ejemplo_es": "Esto es agua"
+        },
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "house",
+          "traduccion": "casa",
+          "ipa": "/haʊs/",
+          "aprox": "jaus",
+          "categoria": "Sustantivo",
+          "genero": "f.",
+          "plural": "houses",
+          "nota_fonetica": "Diptongo ou abierto.",
+          "ejemplo": "That is a house",
+          "ejemplo_es": "Esa es una casa"
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "This is water",
+          "ipa": "/ðɪs ɪz ˈwɔː.tə(r)/",
+          "aprox": "zis is wota",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "Esto es agua",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Esa es una casa",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "Este es un libro",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'Water' significa agua."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa con la palabra 'casa':",
+          "frase_con_hueco": "That is a ___",
+          "palabra_objetivo": "house",
+          "solucion": "house",
+          "ipa": "/haʊs/",
+          "aprox": "jaus",
+          "nota_gramatical": "Sustantivo singular precedido de 'a'.",
+          "version_nativa": "That is a house"
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "Este es un libro",
+          "solucion": "This is a book",
+          "soluciones_alternativas": [],
+          "nota_gramatical": "Combinación de 'this', 'is' y un sustantivo.",
+          "version_nativa": "This is a book"
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "That is a house",
+          "solucion": "That is a house",
+          "nota_gramatical": "Cuida la pronunciación de 'house'.",
+          "version_nativa": "That is a house"
+        }
+      ]
     }
   ]
 }

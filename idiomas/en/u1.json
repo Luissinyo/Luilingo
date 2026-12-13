@@ -1,95 +1,429 @@
 {
-  "idioma_base": "es-ES",
-  "idioma_codigo": "en-GB",
-  "idioma_nombre": "Inglés",
-  "objetivo_palabras": 1500,
-  "reglas_motor": {
-    "sujeto_obligatorio": true,
-    "detectar_tiempos_en": true,
-    "contracciones": {
-      "i'm": "i am",
-      "you're": "you are",
-      "he's": "he is",
-      "she's": "she is",
-      "it's": "it is",
-      "we're": "we are",
-      "they're": "they are",
-      "don't": "do not",
-      "doesn't": "does not",
-      "didn't": "did not",
-      "can't": "cannot",
-      "won't": "will not",
-      "isn't": "is not",
-      "aren't": "are not"
-    },
-    "pronombres": ["i", "you", "he", "she", "it", "we", "they"],
-    "articulos": ["a", "an", "the"],
-    "preposiciones": ["to", "in", "on", "at", "for", "of", "with", "from"]
-  },
-  "glosario_base": {
-    "i": "yo", "you": "tú / vosotros", "he": "él", "she": "ella", "it": "ello / esto",
-    "we": "nosotros", "they": "ellos", "want": "querer", "wants": "quiere (3ª pers.)",
-    "need": "necesitar", "needs": "necesita", "work": "trabajar / trabajo", "works": "trabaja (3ª pers.)",
-    "have": "tener", "has": "tiene (3ª pers.)", "walk": "caminar", "walks": "camina (3ª pers.)",
-    "water": "agua", "coffee": "café", "time": "tiempo", "today": "hoy", "tomorrow": "mañana",
-    "every": "cada", "day": "día", "busy": "ocupado/a", "tired": "cansado/a", "late": "tarde",
-    "although": "aunque", "because": "porque", "so": "así que", "but": "pero",
-    "and": "y", "or": "o", "not": "no", "no": "no", "don't": "no (auxiliar presente)",
-    "doesn't": "no (auxiliar 3ª pers.)", "am": "soy / estoy", "is": "es / está", "are": "eres / estás / son",
-    "do": "(auxiliar pregunta)", "does": "(auxiliar 3ª pers.)", "person": "persona",
-    "people": "personas / gente", "book": "libro", "books": "libros", "friend": "amigo/a",
-    "friends": "amigos/as", "one": "uno", "two": "dos", "many": "muchos/as", "please": "por favor"
-  },
-  "secciones": [
-    {
-      "id": "en-etapa-1",
-      "titulo": "Etapa 1: Motores básicos y comunicación directa",
-      "unidades": [
+  "id": "en-u1",
+  "etapa_num": 1,
+  "etapa_titulo": "Etapa 1: Primer contacto y ser/estar",
+  "titulo": "Unidad 1: Saludos, cortesía y sí/no",
+  "descripcion": "Aprende los saludos básicos, la cortesía esencial y a responder sí o no en inglés.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "El inglés utiliza fórmulas fijas para los saludos y la cortesía. El sujeto siempre se expresa claramente y las respuestas de sí o no son directas.",
+    "tabla_verbo": {
+      "infinitivo": "Fórmulas de cortesía",
+      "raiz": "",
+      "conjugaciones": [
         {
-          "id": "en-u1",
-          "titulo": "Unidad 1: Querer, tener, negar y preguntar",
-          "descripcion": "Domina los verbos motor base, la negación con 'don't' y preguntas con 'Do you...?'.",
-          "color": "#8b5cf6",
-          "archivo": "u1.json",
-          "nodos": [
-            { "id": "en-u1-n1", "titulo": "Anclaje y oído", "icono": "🌱", "tipo": "ejercicios" },
-            { "id": "en-u1-n2", "titulo": "Negación y ráfaga", "icono": "🧩", "tipo": "ejercicios" },
-            { "id": "en-u1-n3", "titulo": "Tener, necesitar y preguntar", "icono": "⚡", "tipo": "ejercicios" }
-          ]
+          "persona": "Afirmación",
+          "terminacion": "Yes",
+          "ejemplo": "Yes, please."
+        },
+        {
+          "persona": "Negación",
+          "terminacion": "No",
+          "ejemplo": "No, thanks."
+        }
+      ]
+    },
+    "conectores": [
+      {
+        "palabra": "please",
+        "funcion": "por favor",
+        "uso": "Yes, please."
+      },
+      {
+        "palabra": "thanks",
+        "funcion": "gracias",
+        "uso": "No, thanks."
+      }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "hello",
+      "traduccion": "hola",
+      "ipa": "/həˈləʊ/",
+      "aprox": "jelou",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 100,
+      "nota_fonetica": "La 'h' inicial suena aspirada como una suave 'j'.",
+      "ejemplo": "Hello, please.",
+      "ejemplo_es": "Hola, por favor."
+    },
+    {
+      "palabra": "hi",
+      "traduccion": "hola",
+      "ipa": "/haɪ/",
+      "aprox": "jai",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 95,
+      "nota_fonetica": "Suena como un 'jai' rápido y directo.",
+      "ejemplo": "Hi, thanks.",
+      "ejemplo_es": "Hola, gracias."
+    },
+    {
+      "palabra": "yes",
+      "traduccion": "sí",
+      "ipa": "/jes/",
+      "aprox": "yes",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 98,
+      "nota_fonetica": "Idéntico al español pero con la 'e' un poco más abierta.",
+      "ejemplo": "Yes, hello.",
+      "ejemplo_es": "Sí, hola."
+    },
+    {
+      "palabra": "no",
+      "traduccion": "no",
+      "ipa": "/nəʊ/",
+      "aprox": "nou",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 97,
+      "nota_fonetica": "Tiene un leve deslizamiento hacia la 'u' al final.",
+      "ejemplo": "No, hi.",
+      "ejemplo_es": "No, hola."
+    },
+    {
+      "palabra": "please",
+      "traduccion": "por favor",
+      "ipa": "/pliːz/",
+      "aprox": "pliiz",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 90,
+      "nota_fonetica": "La 's' final suena como 'z' sonora.",
+      "ejemplo": "Hello, please.",
+      "ejemplo_es": "Hola, por favor."
+    },
+    {
+      "palabra": "thanks",
+      "traduccion": "gracias",
+      "ipa": "/θæŋks/",
+      "aprox": "zanks",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 92,
+      "nota_fonetica": "El sonido 'th' inicial se hace con la lengua entre los dientes.",
+      "ejemplo": "No, thanks.",
+      "ejemplo_es": "No, gracias."
+    },
+    {
+      "palabra": "goodbye",
+      "traduccion": "adiós",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "aprox": "gudbai",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 85,
+      "nota_fonetica": "Acento fuerte en la segunda sílaba (bai).",
+      "ejemplo": "Goodbye, thanks.",
+      "ejemplo_es": "Adiós, gracias."
+    },
+    {
+      "palabra": "bye",
+      "traduccion": "chao / adiós",
+      "ipa": "/baɪ/",
+      "aprox": "bai",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 88,
+      "nota_fonetica": "Versión corta y coloquial de goodbye.",
+      "ejemplo": "Bye, please.",
+      "ejemplo_es": "Adiós, por favor."
+    },
+    {
+      "palabra": "sorry",
+      "traduccion": "lo siento / perdón",
+      "ipa": "/ˈsɒri/",
+      "aprox": "sori",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 89,
+      "nota_fonetica": "Doble erre corta al estilo británico.",
+      "ejemplo": "Sorry, hello.",
+      "ejemplo_es": "Lo siento, hola."
+    },
+    {
+      "palabra": "ok",
+      "traduccion": "de acuerdo / bien",
+      "ipa": "/əʊˈkeɪ/",
+      "aprox": "oukei",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 94,
+      "nota_fonetica": "La 'o' inicial suena como un 'ou' suave.",
+      "ejemplo": "Ok, thanks.",
+      "ejemplo_es": "De acuerdo, gracias."
+    },
+    {
+      "palabra": "thanks",
+      "traduccion": "gracias",
+      "ipa": "/θæŋks/",
+      "aprox": "zanks",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 92,
+      "nota_fonetica": "Ya introducida, clave para la cortesía.",
+      "ejemplo": "Yes, thanks.",
+      "ejemplo_es": "Sí, gracias."
+    },
+    {
+      "palabra": "hello",
+      "traduccion": "hola",
+      "ipa": "/həˈləʊ/",
+      "aprox": "jelou",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "frecuencia": 100,
+      "nota_fonetica": "Repaso de saludo fundamental.",
+      "ejemplo": "Hello, hi.",
+      "ejemplo_es": "Hola, hola."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Yes, please.",
+      "orden": "Cambia la afirmación por negación.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No, please.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución directa de 'yes' por 'no'.",
+      "version_nativa": "No, please."
+    }
+  ],
+  "nodos": [
+    {
+      "id": "en-u1-n1",
+      "titulo": "Primeros saludos",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        {
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "hello",
+          "traduccion": "hola",
+          "ipa": "/həˈləʊ/",
+          "aprox": "jelou",
+          "categoria": "Expresión",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "La 'h' suena aspirada.",
+          "ejemplo": "Hello, please.",
+          "ejemplo_es": "Hola, por favor."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "hi",
+          "ipa": "/haɪ/",
+          "aprox": "jai",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "hola",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "adiós",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "gracias",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'Hi' es un saludo informal que significa hola."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa el saludo:",
+          "frase_con_hueco": "___ , thanks.",
+          "palabra_objetivo": "Hello",
+          "solucion": "Hello",
+          "ipa": "/həˈləʊ/",
+          "aprox": "jelou",
+          "nota_gramatical": "Se usa al inicio de una interacción.",
+          "version_nativa": "Hello, thanks."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "Hola, por favor.",
+          "solucion": "Hello, please.",
+          "soluciones_alternativas": [
+            "Hi, please."
+          ],
+          "nota_gramatical": "Combina saludo y la palabra de cortesía.",
+          "version_nativa": "Hello, please."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "Hello, hi.",
+          "solucion": "Hello, hi.",
+          "nota_gramatical": "Practica la fluidez en saludos básicos.",
+          "version_nativa": "Hello, hi."
         }
       ]
     },
     {
-      "id": "en-etapa-2",
-      "titulo": "Etapa 2: Personas, plurales y cantidades",
-      "unidades": [
+      "id": "en-u1-n2",
+      "titulo": "Sí, No y Cortesía",
+      "icono": "💬",
+      "tipo": "ejercicios",
+      "ejercicios": [
         {
-          "id": "en-u2",
-          "titulo": "Unidad 2: Plurales y 3ª persona (he / she)",
-          "descripcion": "Domina plurales regulares/irregulares (person/people), '-s', 'has' y 'doesn't'.",
-          "color": "#10b981",
-          "archivo": "u2.json",
-          "nodos": [
-            { "id": "en-u2-n1", "titulo": "Plurales y género", "icono": "👥", "tipo": "ejercicios" },
-            { "id": "en-u2-n2", "titulo": "Has, doesn't y gente", "icono": "🔄", "tipo": "ejercicios" }
-          ]
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "yes",
+          "traduccion": "sí",
+          "ipa": "/jes/",
+          "aprox": "yes",
+          "categoria": "Expresión",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Sonido claro y directo.",
+          "ejemplo": "Yes, please.",
+          "ejemplo_es": "Sí, por favor."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "no",
+          "ipa": "/nəʊ/",
+          "aprox": "nou",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "no",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "sí",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "adiós",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'No' es la negación básica."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa con cortesía:",
+          "frase_con_hueco": "Yes, ___ .",
+          "palabra_objetivo": "please",
+          "solucion": "please",
+          "ipa": "/pliːz/",
+          "aprox": "pliiz",
+          "nota_gramatical": "Acompaña a las peticiones educadas.",
+          "version_nativa": "Yes, please."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "No, gracias.",
+          "solucion": "No, thanks.",
+          "soluciones_alternativas": [],
+          "nota_gramatical": "Negación directa seguida de agradecimiento.",
+          "version_nativa": "No, thanks."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "Yes, please.",
+          "solucion": "Yes, please.",
+          "nota_gramatical": "Entona con amabilidad.",
+          "version_nativa": "Yes, please."
         }
       ]
     },
     {
-      "id": "en-etapa-3",
-      "titulo": "Etapa 3: Rutina, cohesión y conversación real",
-      "unidades": [
+      "id": "en-u1-n3",
+      "titulo": "Despedidas y perdón",
+      "icono": "👋",
+      "tipo": "ejercicios",
+      "ejercicios": [
         {
-          "id": "en-u3",
-          "titulo": "Unidad 3: Conectores de contraste y causa",
-          "descripcion": "Enlaza frases fluidas con 'although', 'because' y 'so' y ponlo a prueba en charla.",
-          "color": "#3b82f6",
-          "archivo": "u3.json",
-          "nodos": [
-            { "id": "en-u3-n1", "titulo": "Lectura, dictado y molde", "icono": "📖", "tipo": "ejercicios" },
-            { "id": "en-u3-n2", "titulo": "Charla por misiones", "icono": "💬", "tipo": "conversacion" }
-          ]
+          "tipo": "intro_concepto",
+          "icono": "✨",
+          "palabra": "goodbye",
+          "traduccion": "adiós",
+          "ipa": "/ˌɡʊdˈbaɪ/",
+          "aprox": "gudbai",
+          "categoria": "Expresión",
+          "genero": "",
+          "plural": "",
+          "nota_fonetica": "Dos partes bien marcadas.",
+          "ejemplo": "Goodbye, thanks.",
+          "ejemplo_es": "Adiós, gracias."
+        },
+        {
+          "tipo": "oido_concepto",
+          "audio_texto": "sorry",
+          "ipa": "/ˈsɒri/",
+          "aprox": "sori",
+          "prompt": "Escucha y elige el significado:",
+          "opciones": [
+            {
+              "icono": "🎯",
+              "etiqueta": "lo siento",
+              "correcta": true
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "hola",
+              "correcta": false
+            },
+            {
+              "icono": "🔹",
+              "etiqueta": "de acuerdo",
+              "correcta": false
+            }
+          ],
+          "explicacion_error": "'Sorry' se utiliza para disculparse."
+        },
+        {
+          "tipo": "hueco_activo",
+          "prompt": "Completa la despedida corta:",
+          "frase_con_hueco": "___ , thanks.",
+          "palabra_objetivo": "Bye",
+          "solucion": "Bye",
+          "ipa": "/baɪ/",
+          "aprox": "bai",
+          "nota_gramatical": "Forma informal de adiós.",
+          "version_nativa": "Bye, thanks."
+        },
+        {
+          "tipo": "traduccion_lectura",
+          "frase_objetivo": "Lo siento, hola.",
+          "solucion": "Sorry, hello.",
+          "soluciones_alternativas": [],
+          "nota_gramatical": "Disculpa seguida de saludo.",
+          "version_nativa": "Sorry, hello."
+        },
+        {
+          "tipo": "pronunciacion",
+          "audio_texto": "Ok, goodbye.",
+          "solucion": "Ok, goodbye.",
+          "nota_gramatical": "Cierre natural de conversación.",
+          "version_nativa": "Ok, goodbye."
         }
       ]
     }
