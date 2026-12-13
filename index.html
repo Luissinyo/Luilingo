@@ -6,7 +6,7 @@
   <title>LinguaCore — Aprendizaje Estructural</title>
   <meta name="theme-color" content="#0f172a" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <header class="topbar">
@@ -44,18 +44,33 @@
         <span id="lesson-step-label" class="step-label">1/3</span>
       </div>
 
-      <!-- FASE: EJERCICIOS -->
+      <!-- FASE: EJERCICIOS Y TARJETAS A0 -->
       <div id="phase-exercise" class="card hidden">
         <div class="exercise-meta">
           <span id="exercise-type-badge" class="tag secondary">Ejercicio</span>
         </div>
 
-        <!-- Enunciado siempre en español -->
         <p id="exercise-prompt" class="prompt-text"></p>
 
-        <!-- Frase en el idioma objetivo con palabras pulsables -->
+        <!-- MODO A0: TARJETA DE ANCLAJE SENSORIAL (INTRO CONCEPTO) -->
+        <div id="intro-card-area" class="intro-card hidden"></div>
+
+        <!-- MODO A0: DISCRIMINACIÓN AUDITIVA (ELEGIR CONCEPTO) -->
+        <div id="audio-choice-area" class="choice-grid hidden"></div>
+
+        <!-- MODO A0: HUECO ACTIVO (CLOZE) + PISTA PROGRESIVA -->
+        <div id="cloze-box" class="cloze-box hidden">
+          <div id="cloze-sentence" class="cloze-sentence"></div>
+          <div class="cloze-hint-row">
+            <button id="btn-cloze-hint" class="btn-outline btn-sm">💡 Pedir pista</button>
+            <span id="cloze-hint-text" class="hint-text"></span>
+          </div>
+        </div>
+
+        <!-- FRASE EN IDIOMA OBJETIVO CON PALABRAS PULSABLES -->
         <div id="target-sentence-box" class="target-sentence-box hidden"></div>
 
+        <!-- CONTROLES DE AUDIO -->
         <div id="audio-controls" class="audio-bar hidden">
           <button id="btn-play-normal" class="btn-secondary">🔊 Escuchar (1.0x)</button>
           <button id="btn-play-slow" class="btn-secondary">🐢 Lento (0.75x)</button>
@@ -76,7 +91,7 @@
           </div>
         </div>
 
-        <div class="actions-bar">
+        <div id="exercise-actions-bar" class="actions-bar">
           <button id="btn-toggle-notebook-peek" class="btn-outline">📓 Chuleta</button>
           <button id="btn-check-answer" class="btn-primary">Comprobar</button>
         </div>
@@ -109,14 +124,25 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 2: CUADERNO VIVO -->
+    <!-- PESTAÑA 2: CUADERNO VIVO ORGANIZADO -->
     <section id="notebook-view" class="tab-content">
       <div class="card">
         <div class="section-header">
           <h2>📓 Tu Cuaderno Vivo</h2>
           <button id="btn-clear-data" class="btn-danger-small">Reiniciar Progreso</button>
         </div>
-        <p class="subtitle">Reglas gramaticales en español, conjugaciones y conectores de cada unidad.</p>
+        <p class="subtitle">Consulta vocabulario con fonética y ejemplos reales, tablas verbales y conectores.</p>
+
+        <div class="nb-subtabs">
+          <button class="nb-tab-btn active" data-nbtab="vocab">🔤 Vocabulario</button>
+          <button class="nb-tab-btn" data-nbtab="grammar">📐 Gramática y Verbos</button>
+          <button class="nb-tab-btn" data-nbtab="connectors">🔗 Conectores</button>
+        </div>
+
+        <div id="nb-search-wrapper" class="nb-search-wrapper">
+          <input type="text" id="nb-search" placeholder="🔍 Buscar palabra, traducción o fonética..." />
+        </div>
+
         <div id="notebook-entries" class="notebook-list"></div>
       </div>
     </section>
@@ -131,7 +157,7 @@
     </section>
   </main>
 
-  <!-- BURBUJA FLOTANTE DE TRADUCCIÓN PALABRA POR PALABRA -->
+  <!-- BURBUJA FLOTANTE DE TRADUCCIÓN + FONÉTICA -->
   <div id="word-tooltip" class="word-tooltip hidden" role="tooltip"></div>
 
   <!-- MODAL DE PLANO TEÓRICO / GUÍA -->
@@ -145,6 +171,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
