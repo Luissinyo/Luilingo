@@ -11,14 +11,35 @@ const state = {
   cantListenMode: false,
   notebookTab: "vocab",
   notebookSearch: "",
+  aiKey: localStorage.getItem("lc_gemini_key") || "",
+  aiModel: localStorage.getItem("lc_gemini_model") || "gemini-2.5-flash",
   completedNodes: JSON.parse(localStorage.getItem("lc_completed") || "[]"),
   notebook: JSON.parse(localStorage.getItem("lc_notebook") || "[]"),
   vocabList: JSON.parse(localStorage.getItem("lc_vocab") || "[]"),
   reviewQueue: JSON.parse(localStorage.getItem("lc_reviews") || "[]")
 };
 
+// Diccionario base de respaldo para explicar sustituciones frecuentes
+const CORE_GLOSSARY = {
+  "i": "yo", "you": "tú / vosotros", "he": "él", "she": "ella", "it": "ello / esto",
+  "we": "nosotros", "they": "ellos", "want": "querer", "wants": "quiere (3ª pers.)",
+  "work": "trabajar / trabajo", "works": "trabaja (3ª pers.)", "have": "tener", "has": "tiene (3ª pers.)",
+  "walk": "caminar", "walks": "camina (3ª pers.)", "water": "agua", "coffee": "café",
+  "today": "hoy", "tomorrow": "mañana", "yesterday": "ayer", "every": "cada", "day": "día",
+  "busy": "ocupado/a", "tired": "cansado/a", "late": "tarde", "cold": "frío",
+  "although": "aunque", "because": "porque", "so": "así que", "but": "pero",
+  "and": "y", "or": "o", "not": "no", "no": "no", "don't": "no (auxiliar presente)",
+  "doesn't": "no (auxiliar 3ª pers.)", "didn't": "no (auxiliar pasado)",
+  "am": "soy / estoy", "is": "es / está", "are": "eres / estás / son",
+  "was": "era / estaba (pasado)", "were": "eras / estaban (pasado)",
+  "will": "(auxiliar de futuro)", "can": "poder", "project": "proyecto", "raining": "lloviendo",
+  "yo": "I", "tu": "you", "el": "he", "ella": "she", "nosotros": "we", "ellos": "they",
+  "agua": "water", "cafe": "coffee", "aunque": "although", "porque": "because", "hoy": "today"
+};
+
 const el = {
   langSelector: document.getElementById("language-selector"),
+  btnAiSettings: document.getElementById("btn-ai-settings"),
   mainTabs: document.getElementById("main-tabs"),
   tabs: document.querySelectorAll(".tab-btn"),
   tabContents: document.querySelectorAll(".tab-content"),
@@ -73,7 +94,11 @@ const el = {
   wordTooltip: document.getElementById("word-tooltip"),
   guideModal: document.getElementById("guide-modal"),
   guideModalTitle: document.getElementById("guide-modal-title"),
-  guideModalBody: document.getElementById("guide-modal-body")
+  guideModalBody: document.getElementById("guide-modal-body"),
+  aiModal: document.getElementById("ai-modal"),
+  aiApiKeyInput: document.getElementById("ai-api-key"),
+  aiModelSelect: document.getElementById("ai-model-select"),
+  aiStatusMsg: document.getElementById("ai-status-msg")
 };
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -89,13 +114,34 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.reload();
     });
   }
+
   setupTabs();
   setupEventListeners();
+  updateAiButtonUI();
   updateBadges();
   renderNotebook();
   renderReviews();
   loadCourse(el.langSelector.value);
 });
+
+function escapeHtml(str = "") {
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function updateAiButtonUI() {
+  if (!el.btnAiSettings) return;
+  if (state.aiKey) {
+    el.btnAiSettings.classList.add("ai-active-btn");
+    el.btnAiSettings.textContent = "🤖 IA ✓";
+  } else {
+    el.btnAiSettings.classList.remove("ai-active-btn");
+    el.btnAiSettings.textContent = "⚙️ IA";
+  }
+}
 
 function setupTabs() {
   el.tabs.forEach(btn => {
@@ -126,7 +172,7 @@ async function loadCourse(path) {
     state.course = await res.json();
     renderRoadmap();
   } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el paquete de idioma (${path}).</p>`;
+    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el paquete de idioma (${escapeHtml(path)}).</p>`;
   }
 }
 
@@ -173,15 +219,15 @@ function showWordTooltip(targetEl, entry, rawWord) {
   targetEl.classList.add("active-word");
 
   if (!entry) {
-    el.wordTooltip.innerHTML = `<div class="tt-trans">${rawWord}</div><div class="tt-phon">🔊 Escuchando...</div>`;
+    el.wordTooltip.innerHTML = `<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊 Escuchando...</div>`;
   } else if (typeof entry === "string") {
-    el.wordTooltip.innerHTML = `<div class="tt-trans">${entry}</div>`;
+    el.wordTooltip.innerHTML = `<div class="tt-trans">${escapeHtml(entry)}</div>`;
   } else {
     const phonParts = [];
-    if (entry.ipa) phonParts.push(entry.ipa);
-    if (entry.aprox) phonParts.push(`"${entry.aprox}"`);
+    if (entry.ipa) phonParts.push(escapeHtml(entry.ipa));
+    if (entry.aprox) phonParts.push(`"${escapeHtml(entry.aprox)}"`);
     el.wordTooltip.innerHTML = `
-      <div class="tt-trans">${entry.traduccion}</div>
+      <div class="tt-trans">${escapeHtml(entry.traduccion)}</div>
       ${phonParts.length ? `<div class="tt-phon">${phonParts.join(" · ")}</div>` : ""}
     `;
   }
@@ -210,7 +256,7 @@ function renderRoadmap() {
 
   state.course.secciones.forEach(sec => {
     const secDiv = document.createElement("div");
-    secDiv.innerHTML = `<div class="section-divider">${sec.titulo}</div>`;
+    secDiv.innerHTML = `<div class="section-divider">${escapeHtml(sec.titulo)}</div>`;
 
     sec.unidades.forEach(unit => {
       const banner = document.createElement("div");
@@ -218,8 +264,8 @@ function renderRoadmap() {
       banner.style.background = unit.color || "#3b82f6";
       banner.innerHTML = `
         <div>
-          <h2>${unit.titulo}</h2>
-          <p>${unit.descripcion}</p>
+          <h2>${escapeHtml(unit.titulo)}</h2>
+          <p>${escapeHtml(unit.descripcion)}</p>
         </div>
         <button class="btn-guide">📖 Guía</button>
       `;
@@ -246,7 +292,7 @@ function renderRoadmap() {
           <button class="node-btn ${status}" ${status === "locked" ? "disabled" : ""}>
             ${status === "completed" ? "✓" : status === "locked" ? "🔒" : node.icono}
           </button>
-          <span class="node-label">${node.titulo}</span>
+          <span class="node-label">${escapeHtml(node.titulo)}</span>
         `;
 
         if (status !== "locked") {
@@ -266,16 +312,16 @@ function openUnitGuide(unit) {
   saveUnitToNotebook(unit);
   el.guideModalTitle.textContent = `📐 ${unit.titulo}`;
   el.guideModalBody.innerHTML = `
-    <p class="highlight-box">${unit.teoria.regla_clave}</p>
-    <h4>Verbo Clave: ${unit.teoria.tabla_verbo.infinitivo.toUpperCase()}</h4>
+    <p class="highlight-box">${escapeHtml(unit.teoria.regla_clave)}</p>
+    <h4>Verbo Clave: ${escapeHtml(unit.teoria.tabla_verbo.infinitivo.toUpperCase())}</h4>
     <table class="conj-table">
       <thead><tr><th>Persona</th><th>Forma</th><th>Ejemplo</th></tr></thead>
       <tbody>
         ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
           <tr>
-            <td>${c.persona}</td>
-            <td><span class="root-part">${unit.teoria.tabla_verbo.raiz}</span><span class="ending-part">${c.terminacion}</span></td>
-            <td>${c.ejemplo}</td>
+            <td>${escapeHtml(c.persona)}</td>
+            <td><span class="root-part">${escapeHtml(unit.teoria.tabla_verbo.raiz)}</span><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+            <td>${escapeHtml(c.ejemplo)}</td>
           </tr>
         `).join("")}
       </tbody>
@@ -283,15 +329,14 @@ function openUnitGuide(unit) {
     <h4>🔗 Conectores</h4>
     ${unit.teoria.conectores.map(con => `
       <div style="margin-bottom:0.6rem; padding:0.6rem; background:var(--bg); border-radius:8px;">
-        <strong style="color:var(--accent);">${con.palabra}</strong> <small style="color:var(--warning);">(${con.funcion})</small>
-        <p style="font-size:0.88rem; color:var(--text-muted);">"${con.uso}"</p>
+        <strong style="color:var(--accent);">${escapeHtml(con.palabra)}</strong> <small style="color:var(--warning);">(${escapeHtml(con.funcion)})</small>
+        <p style="font-size:0.88rem; color:var(--text-muted);">"${escapeHtml(con.uso)}"</p>
       </div>
     `).join("")}
   `;
   el.guideModal.classList.remove("hidden");
 }
 
-// === GUARDADO AUTOMÁTICO EN CUADERNO VIVO (GRAMÁTICA + VOCABULARIO) ===
 function saveUnitToNotebook(unit) {
   const exists = state.notebook.some(item => item.id === unit.id && item.idioma === state.course.idioma_nombre);
   if (!exists) {
@@ -305,7 +350,6 @@ function saveUnitToNotebook(unit) {
     localStorage.setItem("lc_notebook", JSON.stringify(state.notebook));
   }
 
-  // Si la unidad tiene vocabulario estructurado, añadirlo también
   if (Array.isArray(unit.vocabulario)) {
     unit.vocabulario.forEach(v => saveVocabItem(v));
   }
@@ -372,7 +416,6 @@ function updateProgressBar(current, total) {
   el.lessonStepLabel.textContent = `${current}/${total}`;
 }
 
-// === RENDERIZADO DE TODOS LOS TIPOS DE EJERCICIO (A0 -> INTERMEDIO) ===
 function renderCurrentExercise() {
   hideWordTooltip();
   stopSpeechRecognition();
@@ -384,11 +427,12 @@ function renderCurrentExercise() {
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
   el.btnCheckAnswer.classList.remove("hidden");
+  el.btnCheckAnswer.disabled = false;
+  el.btnCheckAnswer.textContent = "Comprobar";
   el.userAnswer.value = "";
   state.spokenText = "";
   el.speechTranscript.textContent = "Pulsa el micrófono y repite la frase en voz alta...";
 
-  // Ocultar todos los bloques antes de mostrar los necesarios
   el.introCardArea.classList.add("hidden");
   el.audioChoiceArea.classList.add("hidden");
   el.clozeBox.classList.add("hidden");
@@ -398,7 +442,6 @@ function renderCurrentExercise() {
   el.textInputArea.classList.add("hidden");
   el.speechInputArea.classList.add("hidden");
 
-  // 1. A0: ANCLAJE SENSORIAL (INTRO CONCEPTO + FONÉTICA)
   if (ex.tipo === "intro_concepto") {
     saveVocabItem(ex);
     el.exerciseTypeBadge.textContent = "🌱 Nueva Pieza + Fonética";
@@ -408,24 +451,24 @@ function renderCurrentExercise() {
 
     el.introCardArea.innerHTML = `
       <div class="intro-emoji">${ex.icono || "✨"}</div>
-      <div class="intro-word">${ex.palabra}</div>
-      <div class="intro-translation">${ex.traduccion}</div>
+      <div class="intro-word">${escapeHtml(ex.palabra)}</div>
+      <div class="intro-translation">${escapeHtml(ex.traduccion)}</div>
       <div class="phonetic-pill">
-        <span class="ipa-code">${ex.ipa || ""}</span>
+        <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span>
         <span>·</span>
-        <span class="aprox-sound">Suena: "${ex.aprox || ex.palabra}"</span>
+        <span class="aprox-sound">Suena: "${escapeHtml(ex.aprox || ex.palabra)}"</span>
       </div>
       <div class="audio-bar" style="justify-content:center;">
         <button id="btn-intro-normal" class="btn-secondary">🔊 Escuchar</button>
         <button id="btn-intro-slow" class="btn-secondary">🐢 Despacio</button>
       </div>
-      ${ex.nota_fonetica ? `<div class="intro-note">🗣️ <strong>Clave de pronunciación:</strong> ${ex.nota_fonetica}</div>` : ""}
+      ${ex.nota_fonetica ? `<div class="intro-note">🗣️ <strong>Clave de pronunciación:</strong> ${escapeHtml(ex.nota_fonetica)}</div>` : ""}
       ${ex.ejemplo ? `
         <div class="intro-example">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:0.5rem;">
             <div>
-              <strong>En contexto:</strong> ${ex.ejemplo}<br/>
-              <small style="color:var(--text-muted);">${ex.ejemplo_es || ""}</small>
+              <strong>En contexto:</strong> ${escapeHtml(ex.ejemplo)}<br/>
+              <small style="color:var(--text-muted);">${escapeHtml(ex.ejemplo_es || "")}</small>
             </div>
             <button id="btn-intro-example-audio" class="btn-audio-mini">🔊</button>
           </div>
@@ -441,15 +484,13 @@ function renderCurrentExercise() {
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
 
     speakText(ex.palabra, 0.95);
-  }
-  // 2. A0: DISCRIMINACIÓN AUDITIVA PURA
-  else if (ex.tipo === "oido_concepto") {
+  } else if (ex.tipo === "oido_concepto") {
     el.exerciseTypeBadge.textContent = "👂 Oído Puro (Sin Texto)";
     el.exercisePrompt.textContent = ex.prompt;
     el.btnCheckAnswer.classList.add("hidden");
 
     if (state.cantListenMode) {
-      el.moldBox.innerHTML = `🔇 Modo silencio · Palabra: <strong>${ex.audio_texto}</strong> (${ex.ipa || ""} · "${ex.aprox || ""}")`;
+      el.moldBox.innerHTML = `🔇 Modo silencio · Palabra: <strong>${escapeHtml(ex.audio_texto)}</strong> (${escapeHtml(ex.ipa || "")} · "${escapeHtml(ex.aprox || "")}")`;
       el.moldBox.classList.remove("hidden");
     } else {
       el.audioControls.classList.remove("hidden");
@@ -460,26 +501,22 @@ function renderCurrentExercise() {
     el.audioChoiceArea.innerHTML = ex.opciones.map((op, idx) => `
       <button class="choice-card" data-idx="${idx}">
         <span class="choice-emoji">${op.icono}</span>
-        <span class="choice-label">${op.etiqueta}</span>
+        <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
       </button>
     `).join("");
 
     el.audioChoiceArea.querySelectorAll(".choice-card").forEach(btn => {
       btn.addEventListener("click", () => handleAudioChoice(ex, Number(btn.dataset.idx)));
     });
-  }
-  // 3. A0: HUECO ACTIVO (CLOZE) CON PISTA PROGRESIVA
-  else if (ex.tipo === "hueco_activo") {
+  } else if (ex.tipo === "hueco_activo") {
     el.exerciseTypeBadge.textContent = "🧩 Hueco Activo (Memoria)";
     el.exercisePrompt.textContent = ex.prompt;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
-    el.clozeSentence.innerHTML = ex.frase_con_hueco.replace("___", `<span class="cloze-blank">_____</span>`);
+    el.clozeSentence.innerHTML = escapeHtml(ex.frase_con_hueco).replace("___", `<span class="cloze-blank">_____</span>`);
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = "Escribe solo la palabra que falta (o la frase entera)...";
-  }
-  // 4. TRADUCCIÓN DESDE IDIOMA OBJETIVO (CON GLOSARIO FONÉTICO)
-  else if (ex.tipo === "traduccion_lectura") {
+  } else if (ex.tipo === "traduccion_lectura") {
     el.exerciseTypeBadge.textContent = "📖 Comprensión y Traducción";
     el.exercisePrompt.textContent = "Traduce al español (pulsa cualquier palabra para ver traducción + fonética):";
     el.targetSentenceBox.classList.remove("hidden");
@@ -488,9 +525,7 @@ function renderCurrentExercise() {
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = "Escribe la traducción en español...";
     speakText(ex.frase_objetivo, 1.0);
-  }
-  // 5. DICTADO AUDITIVO
-  else if (ex.tipo === "dictado") {
+  } else if (ex.tipo === "dictado") {
     if (state.cantListenMode) {
       el.exerciseTypeBadge.textContent = "🔇 Modo Silencio";
       el.exercisePrompt.textContent = `Audio desactivado. Completa la frase en ${state.course.idioma_nombre}:`;
@@ -505,9 +540,7 @@ function renderCurrentExercise() {
       el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
       speakText(ex.audio_texto, 1.0);
     }
-  }
-  // 6. PRONUNCIACIÓN ACTIVA
-  else if (ex.tipo === "pronunciacion") {
+  } else if (ex.tipo === "pronunciacion") {
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, ex.audio_texto, ex.glosario);
     if (!state.cantListenMode) el.audioControls.classList.remove("hidden");
@@ -521,9 +554,7 @@ function renderCurrentExercise() {
       el.exercisePrompt.textContent = "Pulsa cualquier palabra para oírla y ver su fonética; luego repite la frase en voz alta:";
       el.speechInputArea.classList.remove("hidden");
     }
-  }
-  // 7. CONSTRUCCIÓN POR MOLDE
-  else if (ex.tipo === "molde") {
+  } else if (ex.tipo === "molde") {
     el.exerciseTypeBadge.textContent = "🧩 Construcción por Molde";
     el.exercisePrompt.textContent = ex.prompt;
     el.moldBox.textContent = `Estructura: ${ex.molde}`;
@@ -533,7 +564,6 @@ function renderCurrentExercise() {
   }
 }
 
-// Manejo de elección auditiva A0
 function handleAudioChoice(ex, pickedIndex) {
   const buttons = el.audioChoiceArea.querySelectorAll(".choice-card");
   const picked = ex.opciones[pickedIndex];
@@ -544,7 +574,7 @@ function handleAudioChoice(ex, pickedIndex) {
     else if (idx === pickedIndex) btn.classList.add("wrong-pick");
   });
 
-  el.feedbackPanel.classList.remove("hidden", "correct", "incorrect");
+  el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
   el.nativeBox.classList.add("hidden");
 
   if (picked.correcta) {
@@ -560,11 +590,10 @@ function handleAudioChoice(ex, pickedIndex) {
     });
   }
 
-  el.diffOutput.innerHTML = `<strong>${ex.audio_texto}</strong> · <span class="ipa-code">${ex.ipa || ""}</span> · <span class="aprox-sound">"${ex.aprox || ""}"</span>`;
+  el.diffOutput.innerHTML = `<strong>${escapeHtml(ex.audio_texto)}</strong> · <span class="ipa-code">${escapeHtml(ex.ipa || "")}</span> · <span class="aprox-sound">"${escapeHtml(ex.aprox || "")}"</span>`;
   el.feedbackExplanation.textContent = ex.explicacion_error || "";
 }
 
-// Pista progresiva para Hueco Activo
 function showClozeHint() {
   const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
   const target = ex.palabra_objetivo || "";
@@ -647,6 +676,10 @@ function stopSpeechRecognition() {
   el.btnRecord.textContent = "🎤 Pulsar y Hablar";
 }
 
+// =========================================================================
+// MOTOR DE EVALUACIÓN PEDAGÓGICA (CAPA 1 LOCAL + CAPA 2 TUTOR IA OPCIONAL)
+// =========================================================================
+
 function normalize(str) {
   let s = str
     .toLowerCase()
@@ -668,7 +701,59 @@ function normalize(str) {
   return s.replace(/[¿?¡!.,;:']/g, "").replace(/\s+/g, " ").trim();
 }
 
-function computeWordDiff(userStr, solStr) {
+function cleanToken(w) {
+  return w.replace(/^[¿?¡!"'«»().,;:]+|[¿?¡!"'«»().,;:]+$/g, "");
+}
+
+function levenshtein(a, b) {
+  const m = a.length, n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+    }
+  }
+  return dp[m][n];
+}
+
+// Busca la traducción de una palabra en el glosario del ejercicio, curso o diccionario base
+function lookupMeaning(word, ex) {
+  const key = cleanToken(word).toLowerCase();
+  if (!key) return null;
+
+  if (ex && ex.glosario && ex.glosario[key]) {
+    const entry = ex.glosario[key];
+    return typeof entry === "string" ? entry : entry.traduccion;
+  }
+
+  const fromVocab = state.vocabList.find(v => v.palabra.toLowerCase() === key);
+  if (fromVocab && fromVocab.traduccion) return fromVocab.traduccion;
+
+  if (state.course) {
+    for (const sec of state.course.secciones || []) {
+      for (const u of sec.unidades || []) {
+        const hit = (u.vocabulario || []).find(v => v.palabra.toLowerCase() === key);
+        if (hit) return hit.traduccion;
+      }
+    }
+  }
+
+  return CORE_GLOSSARY[key] || null;
+}
+
+function formatWordWithMeaning(word, ex) {
+  const clean = cleanToken(word);
+  const meaning = lookupMeaning(clean, ex);
+  return meaning
+    ? `<code>${escapeHtml(clean)}</code> (<em>${escapeHtml(meaning)}</em>)`
+    : `<code>${escapeHtml(clean)}</code>`;
+}
+
+// Alineación LCS por bloques (hunks) para saber exactamente qué sustituyó a qué
+function alignWordHunks(userStr, solStr) {
   const userWords = userStr.trim().split(/\s+/);
   const solWords = solStr.trim().split(/\s+/);
   const m = userWords.length, n = solWords.length;
@@ -682,69 +767,318 @@ function computeWordDiff(userStr, solStr) {
     }
   }
 
+  // Reconstruir operaciones elementales
+  const ops = [];
   let i = m, j = n;
-  const userTokens = [], missingWords = [], extraWords = [];
-
   while (i > 0 && j > 0) {
     if (normalize(userWords[i - 1]) === normalize(solWords[j - 1])) {
-      userTokens.unshift({ word: userWords[i - 1], status: "ok" });
+      ops.unshift({ op: "eq", u: userWords[i - 1], s: solWords[j - 1] });
       i--; j--;
     } else if (dp[i - 1][j] >= dp[i][j - 1]) {
-      userTokens.unshift({ word: userWords[i - 1], status: "extra" });
-      extraWords.unshift(userWords[i - 1]);
+      ops.unshift({ op: "ins", u: userWords[i - 1] });
       i--;
     } else {
-      missingWords.unshift(solWords[j - 1]);
+      ops.unshift({ op: "del", s: solWords[j - 1] });
       j--;
     }
   }
-  while (i > 0) { userTokens.unshift({ word: userWords[i - 1], status: "extra" }); extraWords.unshift(userWords[i - 1]); i--; }
-  while (j > 0) { missingWords.unshift(solWords[j - 1]); j--; }
+  while (i > 0) { ops.unshift({ op: "ins", u: userWords[i - 1] }); i--; }
+  while (j > 0) { ops.unshift({ op: "del", s: solWords[j - 1] }); j--; }
 
-  return { userTokens, missingWords, extraWords, matchedCount: dp[m][n] };
+  // Agrupar inserciones y borrados contiguos en bloques emparejados (replace / extra / missing)
+  const hunks = [];
+  let curU = [], curS = [];
+  const flushDiff = () => {
+    if (!curU.length && !curS.length) return;
+    if (curU.length && curS.length && normalize(curU.join(" ")) === normalize(curS.join(" "))) {
+      hunks.push({ type: "equal", user: curU, sol: curS });
+    } else if (curU.length && curS.length) {
+      hunks.push({ type: "replace", user: curU, sol: curS });
+    } else if (curU.length) {
+      hunks.push({ type: "extra", user: curU, sol: [] });
+    } else {
+      hunks.push({ type: "missing", user: [], sol: curS });
+    }
+    curU = []; curS = [];
+  };
+
+  ops.forEach(item => {
+    if (item.op === "eq") {
+      flushDiff();
+      hunks.push({ type: "equal", user: [item.u], sol: [item.s] });
+    } else if (item.op === "ins") {
+      curU.push(item.u);
+    } else {
+      curS.push(item.s);
+    }
+  });
+  flushDiff();
+
+  return { hunks, matchedCount: dp[m][n] };
 }
 
-function buildSmartDiagnosis(rawInput, bestSol, diff, ex) {
-  const notes = [];
+function isMorphologicalVerbPair(uNorm, sNorm) {
+  if (sNorm === uNorm + "s" || sNorm === uNorm + "es" || uNorm === sNorm + "s" || uNorm === sNorm + "es") return true;
+  const pairs = [
+    ["have", "has"], ["do", "does"], ["go", "goes"], ["am", "is"], ["am", "are"],
+    ["is", "are"], ["was", "were"], ["do not", "does not"], ["i", "he"], ["he", "she"]
+  ];
+  return pairs.some(([a, b]) => (uNorm === a && sNorm === b) || (uNorm === b && sNorm === a));
+}
+
+function isTypo(uWord, sWord) {
+  const u = normalize(uWord);
+  const s = normalize(sWord);
+  if (!u || !s || u === s) return false;
+  if (isMorphologicalVerbPair(u, s)) return false;
+  const dist = levenshtein(u, s);
+  const maxLen = Math.max(u.length, s.length);
+  return (maxLen >= 4 && dist === 1) || (maxLen >= 7 && dist === 2);
+}
+
+// CAPA 1: Evaluador Pedagógico Local (devuelve veredicto, HTML de diff y tarjetas de diagnóstico)
+function runLocalPedagogicalEval(rawInput, bestSol, ex) {
+  const { hunks } = alignWordHunks(rawInput, bestSol);
+  const answerLang = ex.tipo === "traduccion_lectura" ? "es" : state.course.idioma_codigo.slice(0, 2);
   const userNorm = normalize(rawInput);
   const solNorm = normalize(bestSol);
-  const userNormWords = userNorm.split(" ");
-  const solNormWords = solNorm.split(" ");
 
-  const cleanMissing = diff.missingWords.map(w => w.replace(/[¿?¡!.,;:]/g, ""));
-  const cleanExtra = diff.extraWords.map(w => w.replace(/[¿?¡!.,;:]/g, ""));
+  const items = [];
+  const diffHtmlParts = [];
+  let onlyMinorTypos = true;
+  let hasAnyDiff = false;
 
-  if ((userNorm.includes("going to") || /\b\w+ing\b/.test(userNorm)) && !solNorm.includes("going to") && !/\b\w+ing\b/.test(solNorm)) {
-    notes.push("⏱️ <strong>Tiempo verbal:</strong> Has usado futuro/continuo (<code>going to</code> o <code>-ing</code>), mientras que esta frase pide <strong>Presente Simple</strong>.");
+  // 1. Analizar tiempo verbal global (en inglés)
+  if (answerLang === "en") {
+    const userHasFuture = /\b(going to|will)\b/.test(userNorm);
+    const solHasFuture = /\b(going to|will)\b/.test(solNorm);
+    const userHasIng = /\b\w+ing\b/.test(userNorm);
+    const solHasIng = /\b\w+ing\b/.test(solNorm);
+    const userHasPast = /\b(did|was|were|\w+ed)\b/.test(userNorm) && !/\b(tired|interested|bored)\b/.test(userNorm);
+    const solHasPast = /\b(did|was|were|\w+ed)\b/.test(solNorm) && !/\b(tired|interested|bored)\b/.test(solNorm);
+
+    if (userHasFuture && !solHasFuture) {
+      items.push({
+        cls: "cat-tense",
+        badge: "⏱️ Tiempo verbal incorrecto",
+        text: "Has expresado <strong>futuro</strong> (<code>going to</code> / <code>will</code>), pero la frase pedía <strong>Presente Simple</strong> para expresar una acción o hecho directo."
+      });
+      onlyMinorTypos = false;
+    } else if (userHasIng && !solHasIng) {
+      items.push({
+        cls: "cat-tense",
+        badge: "⏱️ Tiempo verbal (Continuo vs. Simple)",
+        text: "Has usado una forma en <code>-ing</code> (acción en progreso), mientras que aquí corresponde <strong>Presente Simple</strong>."
+      });
+      onlyMinorTypos = false;
+    } else if (userHasPast && !solHasPast) {
+      items.push({
+        cls: "cat-tense",
+        badge: "⏱️ Tiempo verbal (Pasado vs. Presente)",
+        text: "Has escrito la oración en <strong>pasado</strong>, pero el enunciado pide <strong>presente</strong>."
+      });
+      onlyMinorTypos = false;
+    }
   }
 
-  if (state.course.idioma_codigo.startsWith("en") && ex.tipo !== "hueco_activo") {
-    ["i", "you", "he", "she", "it", "we", "they"].forEach(p => {
-      const expected = solNormWords.filter(w => w === p).length;
-      const actual = userNormWords.filter(w => w === p).length;
-      if (expected > 0 && actual === 0) {
-        notes.push(`👤 <strong>Sujeto omitido:</strong> En inglés es obligatorio poner el pronombre <code>${p === "i" ? "I" : p}</code>.`);
-      } else if (expected > actual && actual > 0) {
-        notes.push(`👤 <strong>Segunda cláusula:</strong> Pusiste <code>${p === "i" ? "I" : p}</code> una vez, pero falta repetirlo en la otra parte de la frase.`);
-      }
+  // 2. Detectar si es puramente un problema de orden de palabras
+  const allExtra = hunks.filter(h => h.type !== "equal").flatMap(h => h.user).map(normalize).filter(Boolean);
+  const allMissing = hunks.filter(h => h.type !== "equal").flatMap(h => h.sol).map(normalize).filter(Boolean);
+  const isPureOrderError = allExtra.length > 0 && allExtra.length === allMissing.length &&
+    [...allExtra].sort().join("|") === [...allMissing].sort().join("|");
+
+  if (isPureOrderError) {
+    items.push({
+      cls: "cat-grammar",
+      badge: "🔀 Orden de palabras",
+      text: "Tienes todas las palabras correctas, pero en otro orden. Revisa la posición habitual de sujeto, verbo y complementos."
     });
+    onlyMinorTypos = false;
   }
 
-  if (cleanMissing.length > 0 && cleanMissing.length === cleanExtra.length &&
-      cleanMissing.map(normalize).sort().join("|") === cleanExtra.map(normalize).sort().join("|")) {
-    notes.push("🔀 <strong>Orden de palabras:</strong> Tienes las palabras correctas, pero cambia su posición.");
-  } else {
-    if (cleanMissing.length > 0) notes.push(`🧩 <strong>Te faltó incluir:</strong> <code>${cleanMissing.join(", ")}</code>`);
-    if (cleanExtra.length > 0) notes.push(`✏️ <strong>Sobra o difiere:</strong> <code>${cleanExtra.join(", ")}</code>`);
-  }
+  // 3. Analizar cada bloque emparejado (sustituciones, omisiones y excesos)
+  const pronounsEn = ["i", "you", "he", "she", "it", "we", "they"];
+  const articlesEn = ["a", "an", "the"];
+  const prepsEn = ["to", "in", "on", "at", "for", "of", "with", "from"];
 
-  const generalRule = ex.nota_gramatical || ex.explicacion_error;
-  let html = `<ul class="diag-list">${notes.map(n => `<li>${n}</li>`).join("")}</ul>`;
-  if (generalRule) html += `<div class="rule-ref">📌 <strong>Referencia:</strong> ${generalRule}</div>`;
-  return html;
+  hunks.forEach(h => {
+    if (h.type === "equal") {
+      diffHtmlParts.push(h.user.map(w => `<span class="word-ok">${escapeHtml(w)}</span>`).join(" "));
+      return;
+    }
+
+    hasAnyDiff = true;
+
+    if (h.type === "replace") {
+      // Caso 1 a 1: comparación precisa palabra contra palabra
+      if (h.user.length === 1 && h.sol.length === 1) {
+        const uRaw = h.user[0], sRaw = h.sol[0];
+        const uNorm = normalize(uRaw), sNorm = normalize(sRaw);
+
+        if (isTypo(uRaw, sRaw)) {
+          diffHtmlParts.push(`<span class="word-typo">${escapeHtml(uRaw)}</span>`);
+          items.push({
+            cls: "cat-typo",
+            badge: "🔤 Pequeña errata de ortografía",
+            text: `Has escrito <code>${escapeHtml(cleanToken(uRaw))}</code> en lugar de <code>${escapeHtml(cleanToken(sRaw))}</code>. La idea está bien; solo hay un fallo leve de escritura.`
+          });
+          return;
+        }
+
+        onlyMinorTypos = false;
+        diffHtmlParts.push(`<span class="word-err">${escapeHtml(uRaw)}</span>`);
+        if (isPureOrderError) return;
+
+        // Calco de negación española: "no" en vez de "don't" / "doesn't"
+        if (answerLang === "en" && uNorm === "no" && (sNorm === "do not" || sNorm === "does not")) {
+          items.push({
+            cls: "cat-grammar",
+            badge: "🧱 Negación (calco del español)",
+            text: `Has escrito <code>no</code> cuando debe ir <code>${escapeHtml(cleanToken(sRaw))}</code>. En inglés no se niega un verbo con <em>no</em>; se usa el auxiliar <code>don't</code> / <code>doesn't</code> delante del verbo.`
+          });
+          return;
+        }
+
+        // Conjugación 3ª persona -s / irregular
+        if (answerLang === "en" && (sNorm === uNorm + "s" || sNorm === uNorm + "es")) {
+          items.push({
+            cls: "cat-grammar",
+            badge: "📐 Conjugación (3ª persona)",
+            text: `Has puesto <code>${escapeHtml(cleanToken(uRaw))}</code> cuando correspondía <code>${escapeHtml(cleanToken(sRaw))}</code>. En Presente Simple con <em>he / she / it</em> el verbo lleva <code>-s</code> al final.`
+          });
+          return;
+        }
+
+        if (answerLang === "en" && uNorm === "have" && sNorm === "has") {
+          items.push({
+            cls: "cat-grammar",
+            badge: "📐 Verbo irregular (3ª persona)",
+            text: `Has escrito <code>have</code>, pero con <em>he / she / it</em> el verbo <em>to have</em> cambia a <code>has</code>.`
+          });
+          return;
+        }
+
+        // Cambio de pronombre
+        if (answerLang === "en" && pronounsEn.includes(uNorm) && pronounsEn.includes(sNorm)) {
+          items.push({
+            cls: "cat-vocab",
+            badge: "👤 Persona gramatical distinta",
+            text: `Has usado ${formatWordWithMeaning(uRaw, ex)} cuando la frase pedía ${formatWordWithMeaning(sRaw, ex)}.`
+          });
+          return;
+        }
+
+        // Sustitución léxica general con significado
+        items.push({
+          cls: "cat-vocab",
+          badge: "🔄 Palabra distinta a la esperada",
+          text: `Has escrito ${formatWordWithMeaning(uRaw, ex)} en el hueco donde correspondía ${formatWordWithMeaning(sRaw, ex)}.`
+        });
+      } else {
+        // Bloque multipalabra
+        onlyMinorTypos = false;
+        diffHtmlParts.push(h.user.map(w => `<span class="word-err">${escapeHtml(w)}</span>`).join(" "));
+        if (!isPureOrderError) {
+          items.push({
+            cls: "cat-vocab",
+            badge: "🔄 Expresión diferente",
+            text: `Has escrito <code>${escapeHtml(h.user.join(" "))}</code> donde el modelo esperado era <code>${escapeHtml(h.sol.join(" "))}</code>.`
+          });
+        }
+      }
+    } else if (h.type === "extra") {
+      onlyMinorTypos = false;
+      diffHtmlParts.push(h.user.map(w => `<span class="word-err">${escapeHtml(w)}</span>`).join(" "));
+      if (!isPureOrderError) {
+        items.push({
+          cls: "cat-grammar",
+          badge: "✏️ Sobran palabras",
+          text: `Has añadido <code>${escapeHtml(h.user.join(" "))}</code>, que no hace falta en esta estructura.`
+        });
+      }
+    } else if (h.type === "missing") {
+      onlyMinorTypos = false;
+      if (!isPureOrderError) {
+        const missingClean = h.sol.map(cleanToken);
+        const firstNorm = normalize(missingClean[0] || "");
+
+        if (answerLang === "en" && missingClean.length === 1 && pronounsEn.includes(firstNorm) && ex.tipo !== "hueco_activo") {
+          items.push({
+            cls: "cat-grammar",
+            badge: "👤 Sujeto obligatorio omitido",
+            text: `Te faltó el pronombre ${formatWordWithMeaning(missingClean[0], ex)}. En inglés el sujeto nunca se omite como en español.`
+          });
+        } else if (answerLang === "en" && missingClean.length === 1 && articlesEn.includes(firstNorm)) {
+          items.push({
+            cls: "cat-grammar",
+            badge: "🧱 Artículo omitido",
+            text: `Falta el artículo <code>${escapeHtml(missingClean[0])}</code> delante del sustantivo.`
+          });
+        } else if (answerLang === "en" && missingClean.length === 1 && prepsEn.includes(firstNorm)) {
+          items.push({
+            cls: "cat-grammar",
+            badge: "🔗 Preposición omitida",
+            text: `Falta la preposición <code>${escapeHtml(missingClean[0])}</code> para conectar correctamente la estructura.`
+          });
+        } else {
+          items.push({
+            cls: "cat-vocab",
+            badge: "🧩 Faltan palabras",
+            text: `Te faltó incluir: ${missingClean.map(w => formatWordWithMeaning(w, ex)).join(", ")}.`
+          });
+        }
+      }
+    }
+  });
+
+  const verdict = !hasAnyDiff ? "correcto" : (onlyMinorTypos ? "casi" : "incorrecto");
+  return { verdict, userDiffHtml: diffHtmlParts.join(" "), items };
 }
 
-function checkAnswer() {
+// CAPA 2: Evaluador con Tutor IA (Gemini API - opcional con clave propia)
+async function evaluateWithGeminiAI(rawInput, ex) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+
+  const systemPrompt = `Eres un profesor experto en adquisición de idiomas que explica errores en español de forma breve, clara, pedagógica y directa.
+Evalúa la respuesta de un estudiante de ${state.course.idioma_nombre} (idioma base: español).
+Reglas:
+1. Si la frase del estudiante es gramaticalmente correcta y transmite exactamente el mismo significado pedido (aunque use sinónimos o una estructura alternativa válida distinta a la solución modelo), marca "veredicto": "correcto".
+2. Si solo hay 1 pequeña errata ortográfica sin error de concepto, marca "veredicto": "casi".
+3. Si hay fallos de tiempo verbal, vocabulario incorrecto, gramática o faltan ideas, marca "veredicto": "incorrecto" y explica EXACTAMENTE qué escribió el alumno, por qué no encaja (tiempo verbal, significado real de la palabra que usó frente a la pedida, estructura, etc.) y cómo debería ser.
+Responde ÚNICAMENTE con JSON válido con esta estructura:
+{
+  "veredicto": "correcto" | "casi" | "incorrecto",
+  "resumen": "Resumen de 1 frase en español",
+  "errores": [
+    { "categoria": "Tiempo verbal | Vocabulario | Gramática | Ortografía | Orden", "explicacion": "Explicación concreta en español" }
+  ],
+  "correccion": "Frase corregida manteniendo en lo posible la intención del alumno",
+  "version_nativa": "Cómo lo diría un nativo de forma natural"
+}`;
+
+  const userPayload = `Tipo de ejercicio: ${ex.tipo}
+Consigna dada al alumno: ${ex.prompt || ex.frase_objetivo || ex.audio_texto || ""}
+Solución modelo esperada: ${ex.solucion}
+Respuesta del alumno: ${rawInput}`;
+
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: `${systemPrompt}\n\n${userPayload}` }] }],
+      generationConfig: { responseMimeType: "application/json", temperature: 0.2 }
+    })
+  });
+
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+  const cleaned = rawText.replace(/^```json\s*|\s*```$/g, "").trim();
+  return JSON.parse(cleaned);
+}
+
+// === FASE 3: COMPROBACIÓN Y RENDERIZADO DEL DIAGNÓSTICO ===
+async function checkAnswer() {
   hideWordTooltip();
   stopSpeechRecognition();
   const ex = state.activeNode.ejercicios[state.currentExerciseIndex];
@@ -762,37 +1096,113 @@ function checkAnswer() {
   const matchedCandidate = candidates.find(cand => normalize(cand) === userNorm);
 
   el.btnCheckAnswer.classList.add("hidden");
-  el.feedbackPanel.classList.remove("hidden", "correct", "incorrect");
+  el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
 
+  // Coincidencia exacta inmediata (0 latencia, no gasta API)
   if (matchedCandidate) {
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ ¡Exacto!";
-    el.diffOutput.innerHTML = `<span class="word-ok">${ex.solucion}</span>`;
-    el.feedbackExplanation.innerHTML = ex.nota_gramatical || ex.explicacion_error || "Respuesta correcta.";
+    el.diffOutput.innerHTML = `<span class="word-ok">${escapeHtml(ex.solucion)}</span>`;
+    el.feedbackExplanation.innerHTML = `<div class="diag-card"><div class="diag-item cat-ok"><span class="diag-badge">✓ Dominado</span><div>${escapeHtml(ex.nota_gramatical || ex.explicacion_error || "Estructura y vocabulario correctos.")}</div></div></div>`;
     if (ex.tipo === "hueco_activo") speakText(ex.solucion, 0.95);
+    renderNativeBox(ex.version_nativa);
+    return;
+  }
+
+  // Elegir la alternativa más cercana para el diff visual
+  const compareTarget = ex.tipo === "hueco_activo" && rawInput.trim().split(/\s+/).length <= 2
+    ? (ex.palabra_objetivo || ex.solucion)
+    : candidates.reduce((best, cand) =>
+        alignWordHunks(rawInput, cand).matchedCount > alignWordHunks(rawInput, best).matchedCount ? cand : best,
+      candidates[0]);
+
+  const localEval = runLocalPedagogicalEval(rawInput, compareTarget, ex);
+
+  // Si el usuario tiene activado el Tutor IA, consultar primero a Gemini para explicación profunda
+  if (state.aiKey) {
+    el.feedbackTitle.textContent = "🤖 Analizando tu respuesta con Tutor IA...";
+    el.diffOutput.innerHTML = `<div><strong>Tu respuesta:</strong> ${escapeHtml(rawInput)}</div>`;
+    el.feedbackExplanation.innerHTML = "";
+    el.nativeBox.classList.add("hidden");
+
+    try {
+      const ai = await evaluateWithGeminiAI(rawInput, ex);
+      const verdictClass = ai.veredicto === "correcto" ? "correct" : ai.veredicto === "casi" ? "almost" : "incorrect";
+      el.feedbackPanel.classList.add(verdictClass);
+
+      if (ai.veredicto === "correcto") {
+        el.feedbackTitle.textContent = "✅ ¡Correcto! (Alternativa válida)";
+        el.diffOutput.innerHTML = `
+          <div><strong>Tu respuesta:</strong> <span class="word-ok">${escapeHtml(rawInput)}</span></div>
+          <div style="margin-top:4px;"><small style="color:var(--text-muted);">Modelo base: ${escapeHtml(ex.solucion)}</small></div>
+        `;
+      } else {
+        el.feedbackTitle.textContent = ai.veredicto === "casi"
+          ? "⚠️ ¡Casi! Pequeño detalle a pulir"
+          : "❌ Diagnóstico detallado de tus errores:";
+        el.diffOutput.innerHTML = `
+          <div><strong>Tu respuesta:</strong> ${localEval.userDiffHtml}</div>
+          <div style="margin-top:6px;"><strong>Corrección:</strong> <span class="word-ok">${escapeHtml(ai.correccion || ex.solucion)}</span></div>
+        `;
+        if (ai.veredicto === "incorrecto") addToReviewQueue(ex);
+      }
+
+      const cardsHtml = (ai.errores && ai.errores.length)
+        ? ai.errores.map(err => {
+            const catLow = (err.categoria || "").toLowerCase();
+            const cls = catLow.includes("ortog") ? "cat-typo"
+              : catLow.includes("tiempo") ? "cat-tense"
+              : catLow.includes("vocab") ? "cat-vocab" : "cat-grammar";
+            return `<div class="diag-item ${cls}"><span class="diag-badge">${escapeHtml(err.categoria || "Explicación")}</span><div>${escapeHtml(err.explicacion)}</div></div>`;
+          }).join("")
+        : `<div class="diag-item cat-ok"><span class="diag-badge">Análisis</span><div>${escapeHtml(ai.resumen || "Bien construido.")}</div></div>`;
+
+      const generalRule = ex.nota_gramatical || ex.explicacion_error;
+      el.feedbackExplanation.innerHTML = `
+        <div class="diag-card">${cardsHtml}</div>
+        ${generalRule ? `<div class="rule-ref">📌 <strong>Regla de la unidad:</strong> ${escapeHtml(generalRule)}</div>` : ""}
+        <div class="engine-tag">Evaluado por Tutor IA (${escapeHtml(state.aiModel)})</div>
+      `;
+
+      renderNativeBox(ai.version_nativa || ex.version_nativa);
+      return;
+    } catch (err) {
+      // Fallo de red o clave -> caer silenciosamente a Capa 1 Local
+      console.warn("Tutor IA no disponible, usando motor local:", err);
+    }
+  }
+
+  // Renderizado de Capa 1 (Motor Pedagógico Local)
+  if (localEval.verdict === "casi") {
+    el.feedbackPanel.classList.add("almost");
+    el.feedbackTitle.textContent = "⚠️ ¡Casi! Tienes una pequeña errata:";
   } else {
-    const compareTarget = ex.tipo === "hueco_activo" && rawInput.trim().split(/\s+/).length <= 2
-      ? (ex.palabra_objetivo || ex.solucion)
-      : ex.solucion;
-
-    const bestDiff = computeWordDiff(rawInput, compareTarget);
-    const userHtml = bestDiff.userTokens
-      .map(t => `<span class="${t.status === "ok" ? "word-ok" : "word-err"}">${t.word}</span>`)
-      .join(" ");
-
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ Diagnóstico de tu respuesta:";
-    el.diffOutput.innerHTML = `
-      <div><strong>Tu respuesta:</strong> ${userHtml}</div>
-      <div style="margin-top:6px;"><strong>Solución esperada:</strong> <span class="word-ok">${ex.solucion}</span></div>
-    `;
-    el.feedbackExplanation.innerHTML = buildSmartDiagnosis(rawInput, compareTarget, bestDiff, ex);
     addToReviewQueue(ex);
   }
 
-  if (ex.version_nativa) {
+  el.diffOutput.innerHTML = `
+    <div><strong>Tu respuesta:</strong> ${localEval.userDiffHtml}</div>
+    <div style="margin-top:6px;"><strong>Solución esperada:</strong> <span class="word-ok">${escapeHtml(ex.solucion)}</span></div>
+  `;
+
+  const generalRule = ex.nota_gramatical || ex.explicacion_error;
+  el.feedbackExplanation.innerHTML = `
+    <div class="diag-card">
+      ${localEval.items.map(it => `<div class="diag-item ${it.cls}"><span class="diag-badge">${it.badge}</span><div>${it.text}</div></div>`).join("")}
+    </div>
+    ${generalRule ? `<div class="rule-ref">📌 <strong>Referencia de la unidad:</strong> ${escapeHtml(generalRule)}</div>` : ""}
+    <div class="engine-tag">Motor Pedagógico Local · Activa ⚙️ IA para evaluar frases libres</div>
+  `;
+
+  renderNativeBox(ex.version_nativa);
+}
+
+function renderNativeBox(text) {
+  if (text) {
     el.nativeBox.classList.remove("hidden");
-    el.nativeText.textContent = ex.version_nativa;
+    el.nativeText.textContent = text;
   } else {
     el.nativeBox.classList.add("hidden");
   }
@@ -820,6 +1230,7 @@ function nextExercise() {
   }
 }
 
+// === FASE 4: CONVERSACIÓN (LOCAL O POTENCIADA CON IA) ===
 function startConversationPhase() {
   el.phaseExercise.classList.add("hidden");
   el.phaseConversation.classList.remove("hidden");
@@ -838,21 +1249,63 @@ function startConversationPhase() {
   speakText(conv.pregunta_inicial, 1.0);
 }
 
-function handleChatSubmit() {
+async function handleChatSubmit() {
   const msg = el.chatUserInput.value.trim();
   if (!msg) return;
-  el.chatHistory.innerHTML += `<div class="chat-msg user">${msg}</div>`;
+  el.chatHistory.innerHTML += `<div class="chat-msg user">${escapeHtml(msg)}</div>`;
   el.chatUserInput.value = "";
 
   const conv = state.activeNode.conversacion;
-  const usedConnector = state.activeUnit.teoria.conectores.some(c => normalize(msg).includes(normalize(c.palabra)));
 
+  if (state.aiKey) {
+    el.btnSendChat.disabled = true;
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+      const prompt = `Actúa como interlocutor nativo de ${state.course.idioma_nombre} y tutor amable.
+Contexto: ${conv.contexto_es}
+Pregunta que hiciste: "${conv.pregunta_inicial}"
+Respuesta del alumno: "${msg}"
+Devuelve JSON válido:
+{
+  "respuesta_bot": "Respuesta natural corta en ${state.course.idioma_nombre} continuando la conversación",
+  "analisis_es": "Explicación breve en español sobre si su frase fue correcta o qué error cometió y por qué",
+  "version_nativa": "Cómo habría respondido un nativo esa misma idea"
+}`;
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: "application/json", temperature: 0.4 }
+        })
+      });
+      if (!res.ok) throw new Error("API error");
+      const data = await res.json();
+      const parsed = JSON.parse((data?.candidates?.[0]?.content?.parts?.[0]?.text || "").replace(/^```json\s*|\s*```$/g, "").trim());
+
+      el.chatHistory.innerHTML += `<div class="chat-msg bot">${escapeHtml(parsed.respuesta_bot)}</div>`;
+      speakText(parsed.respuesta_bot, 0.98);
+      el.chatFeedback.classList.remove("hidden");
+      el.chatFeedback.innerHTML = `
+        <strong>🤖 Análisis del Tutor IA:</strong><br/>
+        ${escapeHtml(parsed.analisis_es)}<br/><br/>
+        <strong>💡 Versión nativa:</strong> "${escapeHtml(parsed.version_nativa)}"
+      `;
+      el.btnFinishNode.classList.remove("hidden");
+      el.btnSendChat.disabled = false;
+      return;
+    } catch (e) {
+      el.btnSendChat.disabled = false;
+    }
+  }
+
+  const usedConnector = state.activeUnit.teoria.conectores.some(c => normalize(msg).includes(normalize(c.palabra)));
   setTimeout(() => {
-    el.chatHistory.innerHTML += `<div class="chat-msg bot">${conv.respuesta_bot}</div>`;
+    el.chatHistory.innerHTML += `<div class="chat-msg bot">${escapeHtml(conv.respuesta_bot)}</div>`;
     el.chatFeedback.classList.remove("hidden");
     el.chatFeedback.innerHTML = `
-      ${usedConnector ? "✅ Has usado un conector de la unidad para dar cohesión." : "💡 Consejo: Puedes enriquecer tu frase usando conectores como: <strong>" + state.activeUnit.teoria.conectores.map(c => c.palabra).join(", ") + "</strong>"}<br/><br/>
-      <strong>Cómo lo diría un nativo:</strong> "${conv.ejemplo_nativo}"
+      ${usedConnector ? "✅ Has usado un conector de la unidad para dar cohesión." : "💡 Consejo: Puedes enriquecer tu frase usando conectores como: <strong>" + state.activeUnit.teoria.conectores.map(c => escapeHtml(c.palabra)).join(", ") + "</strong>"}<br/><br/>
+      <strong>Cómo lo diría un nativo:</strong> "${escapeHtml(conv.ejemplo_nativo)}"
     `;
     el.btnFinishNode.classList.remove("hidden");
   }, 350);
@@ -866,9 +1319,8 @@ function completeCurrentNode() {
   exitLesson();
 }
 
-// === RENDERIZADO DEL CUADERNO VIVO ORGANIZADO ===
+// === CUADERNO VIVO ORGANIZADO ===
 function renderNotebook() {
-  // 1. PESTAÑA VOCABULARIO (Traducción + Doble Fonética + Frase Sencilla + Audio)
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v =>
@@ -887,22 +1339,22 @@ function renderNotebook() {
       <div class="vocab-card">
         <div class="vocab-top">
           <div>
-            <span class="tag">${v.idioma} · ${v.categoria}</span>
-            <div class="vocab-word">${v.palabra} <span class="vocab-trans">— ${v.traduccion}</span></div>
+            <span class="tag">${escapeHtml(v.idioma)} · ${escapeHtml(v.categoria)}</span>
+            <div class="vocab-word">${escapeHtml(v.palabra)} <span class="vocab-trans">— ${escapeHtml(v.traduccion)}</span></div>
           </div>
           <button class="btn-audio-mini" title="Escuchar palabra" onclick="speakCustom('${v.palabra.replace(/'/g, "\\'")}', '${v.langCode}', 0.9)">🔊</button>
         </div>
 
         <div class="vocab-phon-row">
-          ${v.ipa ? `<span class="ipa-code">AFI: ${v.ipa}</span>` : ""}
-          ${v.aprox ? `<span class="aprox-sound">Suena: "${v.aprox}"</span>` : ""}
+          ${v.ipa ? `<span class="ipa-code">AFI: ${escapeHtml(v.ipa)}</span>` : ""}
+          ${v.aprox ? `<span class="aprox-sound">Suena: "${escapeHtml(v.aprox)}"</span>` : ""}
         </div>
 
         ${v.ejemplo ? `
           <div class="vocab-example">
             <div>
-              <strong>${v.ejemplo}</strong><br/>
-              <small style="color:var(--text-muted);">${v.ejemplo_es || ""}</small>
+              <strong>${escapeHtml(v.ejemplo)}</strong><br/>
+              <small style="color:var(--text-muted);">${escapeHtml(v.ejemplo_es || "")}</small>
             </div>
             <button class="btn-audio-mini" title="Escuchar frase" onclick="speakCustom('${v.ejemplo.replace(/'/g, "\\'")}', '${v.langCode}', 0.92)">🔊</button>
           </div>
@@ -912,7 +1364,6 @@ function renderNotebook() {
     return;
   }
 
-  // 2. PESTAÑA GRAMÁTICA Y VERBOS
   if (state.notebookTab === "grammar") {
     if (!state.notebook.length) {
       el.notebookEntries.innerHTML = `<p class="empty-state">Abre la 📖 Guía de cualquier unidad o empieza una lección para guardar sus reglas y conjugaciones.</p>`;
@@ -920,17 +1371,17 @@ function renderNotebook() {
     }
     el.notebookEntries.innerHTML = state.notebook.map(entry => `
       <div class="vocab-card">
-        <span class="tag">${entry.idioma}</span>
-        <h3 style="margin-bottom:0.5rem;">${entry.titulo}</h3>
-        <p class="highlight-box">${entry.teoria.regla_clave}</p>
-        <p><strong>Verbo clave:</strong> ${entry.teoria.tabla_verbo.infinitivo}</p>
+        <span class="tag">${escapeHtml(entry.idioma)}</span>
+        <h3 style="margin-bottom:0.5rem;">${escapeHtml(entry.titulo)}</h3>
+        <p class="highlight-box">${escapeHtml(entry.teoria.regla_clave)}</p>
+        <p><strong>Verbo clave:</strong> ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}</p>
         <table class="conj-table">
           <tbody>
             ${entry.teoria.tabla_verbo.conjugaciones.map(c => `
               <tr>
-                <td>${c.persona}</td>
-                <td><span class="root-part">${entry.teoria.tabla_verbo.raiz}</span><span class="ending-part">${c.terminacion}</span></td>
-                <td>${c.ejemplo}</td>
+                <td>${escapeHtml(c.persona)}</td>
+                <td><span class="root-part">${escapeHtml(entry.teoria.tabla_verbo.raiz)}</span><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+                <td>${escapeHtml(c.ejemplo)}</td>
               </tr>
             `).join("")}
           </tbody>
@@ -940,7 +1391,6 @@ function renderNotebook() {
     return;
   }
 
-  // 3. PESTAÑA CONECTORES
   if (state.notebookTab === "connectors") {
     const allConnectors = [];
     state.notebook.forEach(entry => {
@@ -956,13 +1406,13 @@ function renderNotebook() {
       <div class="vocab-card">
         <div class="vocab-top">
           <div>
-            <span class="tag">${c.idioma} · ${c.funcion}</span>
-            <div class="vocab-word" style="color:var(--accent);">${c.palabra}</div>
+            <span class="tag">${escapeHtml(c.idioma)} · ${escapeHtml(c.funcion)}</span>
+            <div class="vocab-word" style="color:var(--accent);">${escapeHtml(c.palabra)}</div>
           </div>
           <button class="btn-audio-mini" onclick="speakCustom('${c.palabra.replace(/'/g, "\\'")}', '${c.langCode}', 0.9)">🔊</button>
         </div>
         <div class="vocab-example" style="margin-top:0.5rem;">
-          <span>"${c.uso}"</span>
+          <span>"${escapeHtml(c.uso)}"</span>
           <button class="btn-audio-mini" onclick="speakCustom('${c.uso.replace(/'/g, "\\'")}', '${c.langCode}', 0.92)">🔊</button>
         </div>
       </div>
@@ -977,11 +1427,11 @@ function renderReviews() {
   }
   el.reviewContainer.innerHTML = state.reviewQueue.map((item, idx) => `
     <div class="vocab-card">
-      <p><strong>Reto:</strong> ${item.prompt}</p>
+      <p><strong>Reto:</strong> ${escapeHtml(item.prompt)}</p>
       <details style="margin-top:0.6rem;">
         <summary style="cursor:pointer; color: var(--accent);">Ver solución</summary>
-        <p style="margin-top:0.4rem; color: var(--success); font-weight:700;">${item.solucion}</p>
-        <p style="font-size:0.88rem; color: var(--text-muted);">${item.explicacion}</p>
+        <p style="margin-top:0.4rem; color: var(--success); font-weight:700;">${escapeHtml(item.solucion)}</p>
+        <p style="font-size:0.88rem; color: var(--text-muted);">${escapeHtml(item.explicacion)}</p>
       </details>
       <button class="btn-outline btn-sm" style="margin-top:0.6rem;" onclick="removeReview(${idx})">✓ Dominada</button>
     </div>
@@ -996,6 +1446,11 @@ window.removeReview = (idx) => {
 };
 
 function updateBadges() {
+  el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
+  el.reviewCount.textContent = state.reviewQueue.length;
+}
+
+function setupEventListeners() {
   document.getElementById("btn-force-update")?.addEventListener("click", async () => {
     if ("caches" in window) {
       const keys = await caches.keys();
@@ -1007,11 +1462,42 @@ function updateBadges() {
     }
     window.location.replace(`${window.location.pathname}?r=${Date.now()}`);
   });
-  el.notebookCount.textContent = state.vocabList.length + state.notebook.length;
-  el.reviewCount.textContent = state.reviewQueue.length;
-}
 
-function setupEventListeners() {
+  // Modal de configuración Tutor IA
+  el.btnAiSettings?.addEventListener("click", () => {
+    el.aiApiKeyInput.value = state.aiKey;
+    el.aiModelSelect.value = state.aiModel;
+    el.aiStatusMsg.textContent = state.aiKey
+      ? "✅ Tutor IA activo en este dispositivo."
+      : "ℹ️ Actualmente estás usando el Motor Pedagógico Local.";
+    el.aiModal.classList.remove("hidden");
+  });
+
+  document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
+
+  document.getElementById("btn-save-ai")?.addEventListener("click", () => {
+    const key = el.aiApiKeyInput.value.trim();
+    const model = el.aiModelSelect.value;
+    if (!key) {
+      el.aiStatusMsg.textContent = "⚠️ Pega una API Key válida o pulsa 'Desactivar IA'.";
+      return;
+    }
+    state.aiKey = key;
+    state.aiModel = model;
+    localStorage.setItem("lc_gemini_key", key);
+    localStorage.setItem("lc_gemini_model", model);
+    updateAiButtonUI();
+    el.aiModal.classList.add("hidden");
+  });
+
+  document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
+    state.aiKey = "";
+    localStorage.removeItem("lc_gemini_key");
+    el.aiApiKeyInput.value = "";
+    updateAiButtonUI();
+    el.aiModal.classList.add("hidden");
+  });
+
   document.addEventListener("click", hideWordTooltip);
   el.langSelector.addEventListener("change", () => loadCourse(el.langSelector.value));
 
@@ -1042,8 +1528,12 @@ function setupEventListeners() {
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
   document.getElementById("btn-clear-data").addEventListener("click", () => {
-    if (confirm("¿Reiniciar todo el progreso, vocabulario y cuaderno?")) {
+    if (confirm("¿Reiniciar todo el progreso, vocabulario y cuaderno? (Tu clave de IA se mantendrá).")) {
+      const savedKey = state.aiKey;
+      const savedModel = state.aiModel;
       localStorage.clear();
+      if (savedKey) localStorage.setItem("lc_gemini_key", savedKey);
+      if (savedModel) localStorage.setItem("lc_gemini_model", savedModel);
       state.completedNodes = [];
       state.notebook = [];
       state.vocabList = [];
