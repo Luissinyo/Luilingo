@@ -9,7 +9,7 @@
   <title>LinguaCore</title>
   <meta name="theme-color" content="#0b0f19" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
   <header class="topbar">
@@ -29,40 +29,17 @@
 
   <nav class="tabs" id="main-tabs">
     <button class="tab-btn active" data-tab="path-view">Ruta</button>
-    <button class="tab-btn" data-tab="infinite-view">Infinita</button>
     <button class="tab-btn" data-tab="notebook-view">Cuaderno <span id="notebook-count" class="badge">0</span></button>
     <button class="tab-btn" data-tab="review-view">Repaso <span id="review-count" class="badge warning">0</span></button>
   </nav>
 
   <main class="container">
-    <!-- PESTAÑA 1: RUTA CONTINUA POR ETAPAS -->
+    <!-- PESTAÑA 1: RUTA INFINITA CONTINUA -->
     <section id="path-view" class="tab-content active">
       <div id="roadmap-container"></div>
     </section>
 
-    <!-- PESTAÑA 2: PRÁCTICA INFINITA INTELIGENTE (60 / 30 / 10) -->
-    <section id="infinite-view" class="tab-content">
-      <div class="infinite-panel">
-        <span class="pill-tag">Sesión dinámica · 10 pasos</span>
-        <h2 class="infinite-title">Práctica infinita con criterio</h2>
-        <p id="infinite-recipe-note" class="modal-desc">
-          Combina 60 % refuerzo actual, 30 % vocabulario previo y 10 % piezas nuevas.
-        </p>
-
-        <div id="infinite-focus-chips" class="focus-chips">
-          <button class="focus-chip active" data-focus="mixto">Todo mezclado</button>
-          <button class="focus-chip" data-focus="verbos">Verbos y tiempos</button>
-          <button class="focus-chip" data-focus="plurales_genero">Plurales y género</button>
-          <button class="focus-chip" data-focus="conectores">Conectores</button>
-          <button class="focus-chip" data-focus="oido_voz">Oído y voz</button>
-        </div>
-
-        <button id="btn-start-infinite" class="btn-primary full-btn">⚡ Empezar sesión (10 pasos)</button>
-        <p id="infinite-engine-hint" class="infinite-hint"></p>
-      </div>
-    </section>
-
-    <!-- VISTA DE LECCIÓN ACTIVA (COMPARTIDA: RUTA, INFINITA Y SALTO DE ETAPA) -->
+    <!-- VISTA DE LECCIÓN ACTIVA -->
     <section id="active-lesson-view" class="hidden">
       <div class="lesson-topbar">
         <button id="btn-exit-lesson" class="btn-close-lesson" title="Salir">✕</button>
@@ -72,11 +49,11 @@
         <span id="lesson-step-label" class="step-label">1/10</span>
       </div>
 
-      <!-- ESTADO DE CARGA AL COMPONER CON IA -->
+      <!-- ESTADO DE CARGA -->
       <div id="lesson-loading" class="intro-card hidden">
         <div style="font-size:2rem; margin-bottom:0.5rem;">✨</div>
-        <p id="lesson-loading-text" style="font-weight:600;">Componiendo tu sesión de 10 pasos...</p>
-        <p class="modal-desc" style="margin-top:0.35rem; margin-bottom:0;">Mezclando vocabulario conocido, transformaciones y nuevas piezas.</p>
+        <p id="lesson-loading-text" style="font-weight:600;">Generando siguiente unidad...</p>
+        <p class="modal-desc" style="margin-top:0.35rem; margin-bottom:0;">Adaptando vocabulario, verbos, transformaciones y charla a tu progreso.</p>
       </div>
 
       <!-- FASE: EJERCICIOS -->
@@ -107,7 +84,7 @@
           </div>
         </div>
 
-        <!-- TRANSFORMACIÓN GRAMATICAL (PLURAL / GÉNERO / PERSONA / TIEMPO) -->
+        <!-- TRANSFORMACIÓN GRAMATICAL -->
         <div id="transform-box" class="transform-box hidden">
           <span id="transform-badge" class="transform-badge">Transformación</span>
           <div id="transform-base" class="transform-base"></div>
@@ -150,7 +127,7 @@
           <button id="btn-check-answer" class="btn-primary full-btn">Comprobar</button>
         </div>
 
-        <!-- PANEL DE FEEDBACK CON AUDIO EN CORRECCIÓN Y NATIVO -->
+        <!-- PANEL DE FEEDBACK -->
         <div id="feedback-panel" class="feedback-panel hidden">
           <div class="feedback-header">
             <h4 id="feedback-title"></h4>
@@ -170,7 +147,7 @@
         </div>
       </div>
 
-      <!-- FASE: RESULTADO DE SESIÓN (INFINITA O SALTO DE ETAPA) -->
+      <!-- FASE: RESULTADO DE PRUEBA DE SALTO -->
       <div id="phase-summary" class="intro-card hidden"></div>
 
       <!-- FASE: CONVERSACIÓN POR MISIONES -->
@@ -188,7 +165,7 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 3: CUADERNO VIVO MINIMALISTA -->
+    <!-- PESTAÑA 2: CUADERNO VIVO MINIMALISTA -->
     <section id="notebook-view" class="tab-content">
       <div class="nb-subtabs">
         <button class="nb-tab-btn active" data-nbtab="vocab">Vocabulario</button>
@@ -207,7 +184,7 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 4: ENTRENADOR SRS -->
+    <!-- PESTAÑA 3: ENTRENADOR SRS -->
     <section id="review-view" class="tab-content">
       <div id="review-session-area"></div>
     </section>
@@ -227,7 +204,7 @@
     </div>
   </div>
 
-  <!-- MODAL DE AJUSTES (VOZ TTS + TUTOR IA OPCIONAL) -->
+  <!-- MODAL DE AJUSTES (VOZ TTS + TUTOR IA) -->
   <div id="ai-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
@@ -241,9 +218,9 @@
         <button id="btn-test-voice" class="pill-btn" title="Probar voz">🔊</button>
       </div>
 
-      <label class="modal-label">🤖 Tutor IA (Opcional · Google AI Studio)</label>
+      <label class="modal-label">🤖 Tutor IA (Google AI Studio)</label>
       <p class="modal-desc">
-        Actívalo para generar sesiones infinitas a medida en 1 llamada, evaluar frases libres y sostener charlas abiertas. Se guarda solo en tu dispositivo.
+        Genera nuevas unidades infinitas en tu Ruta adaptadas a tu Cuaderno, evalúa frases libres y sostiene charlas abiertas. Se guarda solo en este dispositivo.
       </p>
       <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.65rem;" />
       <select id="ai-model-select" style="width:100%; margin-bottom:0.75rem;">
@@ -259,6 +236,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=11"></script>
+  <script src="app.js?v=12"></script>
 </body>
 </html>

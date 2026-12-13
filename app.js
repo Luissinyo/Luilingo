@@ -5,15 +5,86 @@ const SRS_INTERVALS_MS = {
   4: 15 * 24 * 3600 * 1000   // Caja 4: 15 días
 };
 
+// Temario lingüístico ordenado para la Ruta Infinita (aplicable a cualquier idioma)
+const INFINITE_SYLLABUS = [
+  {
+    titulo: "Pasado simple y relatos cortos",
+    desc: "Habla de lo que hiciste ayer usando verbos frecuentes en pasado y marcadores temporales.",
+    foco: "Pasado simple (verbos regulares e irregulares de alta frecuencia), negación en pasado y marcadores como ayer/la semana pasada.",
+    color: "#6366f1"
+  },
+  {
+    titulo: "Futuro, planes e intenciones",
+    desc: "Organiza tu semana y expresa decisiones inmediatas o planes futuros.",
+    foco: "Expresión de futuro (intenciones y decisiones espontáneas), vocabulario de agenda, horas y planes cotidianos.",
+    color: "#14b8a6"
+  },
+  {
+    titulo: "Adjetivos, comparativos y descripción",
+    desc: "Describe personas, lugares y objetos comparando cualidades y matices.",
+    foco: "Adjetivos frecuentes, concordancia/plurales, comparativos (más que, mejor que) y superlativos.",
+    color: "#f97316"
+  },
+  {
+    titulo: "Verbos modales: poder, deber y consejo",
+    desc: "Expresa habilidad, obligación, permiso y recomendaciones en situaciones reales.",
+    foco: "Verbos modales (poder, tener que, deber, debería) y cómo cambian el tono al pedir o aconsejar.",
+    color: "#ec4899"
+  },
+  {
+    titulo: "Preposiciones de lugar, tiempo y movimiento",
+    desc: "Ubica objetos, da direcciones y precisa momentos del día sin calcos del español.",
+    foco: "Preposiciones de lugar, dirección y tiempo de alta frecuencia junto a verbos de movimiento.",
+    color: "#06b6d4"
+  },
+  {
+    titulo: "Preguntas abiertas y entrevistas",
+    desc: "Domina quién, qué, dónde, cuándo, por qué y cómo para sostener conversaciones reales.",
+    foco: "Pronombres interrogativos, orden de la pregunta y respuestas completas con conectores causales.",
+    color: "#8b5cf6"
+  },
+  {
+    titulo: "Experiencias y acciones recientes",
+    desc: "Conecta el pasado con el presente para hablar de vivencias y logros.",
+    foco: "Presente perfecto / acciones pasadas conectadas al presente, adverbios de experiencia (nunca, ya, todavía, desde).",
+    color: "#3b82f6"
+  },
+  {
+    titulo: "Hipótesis y condicionales",
+    desc: "Plantea condiciones reales e imaginarias para negociar y opinar.",
+    foco: "Estructuras condicionales (si + presente -> futuro; si + pasado -> condicional) y resolución de imprevistos.",
+    color: "#10b981"
+  },
+  {
+    titulo: "Conectores de matiz y argumentación",
+    desc: "Defiende tu punto de vista enlazando ideas con precisión y naturalidad.",
+    foco: "Conectores avanzados de contraste, concesión y consecuencia (sin embargo, a pesar de, por lo tanto, mientras que).",
+    color: "#f59e0b"
+  },
+  {
+    titulo: "Registro coloquial y expresiones nativas",
+    desc: "Suena natural en el día a día con verbos compuestos y giros cotidianos.",
+    foco: "Expresiones idiomáticas de alta frecuencia, verbos compuestos (phrasal verbs o equivalentes) y registro informal vs formal.",
+    color: "#ef4444"
+  }
+];
+
+const EXTRA_THEMES = [
+  "Viajes, transporte e imprevistos",
+  "Trabajo, proyectos y plazos",
+  "Salud, deporte y hábitos diarios",
+  "Opinión, cine, libros y debates",
+  "Tecnología, problemas cotidianos y soluciones",
+  "Relaciones, planes con amigos y negociación"
+];
+
 const state = {
   course: null,
   activeLangKey: "",
   activeUnit: null,
   activeNode: null,
   activeExercises: [],
-  sessionMode: "node", // "node" | "infinite" | "placement"
-  returnTab: "path-view",
-  infiniteFocus: "mixto",
+  sessionMode: "node", // "node" | "placement"
   placementTargetSection: -1,
   sessionHits: 0,
   sessionErrors: 0,
@@ -33,6 +104,7 @@ const state = {
   localChatTurn: 0,
   srsIndex: 0,
   srsPracticeAll: false,
+  isGeneratingUnit: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
   selectedVoicesByLang: JSON.parse(localStorage.getItem("lc_voices_by_lang") || "{}"),
@@ -40,7 +112,8 @@ const state = {
   completedNodes: [],
   notebook: [],
   vocabList: [],
-  srsCards: []
+  srsCards: [],
+  generatedUnits: []
 };
 
 const CORE_GLOSSARY = {
@@ -67,10 +140,6 @@ const el = {
   tabs: document.querySelectorAll(".tab-btn"),
   tabContents: document.querySelectorAll(".tab-content"),
   roadmapContainer: document.getElementById("roadmap-container"),
-  infiniteFocusChips: document.querySelectorAll(".focus-chip"),
-  infiniteRecipeNote: document.getElementById("infinite-recipe-note"),
-  infiniteEngineHint: document.getElementById("infinite-engine-hint"),
-  btnStartInfinite: document.getElementById("btn-start-infinite"),
   activeLessonView: document.getElementById("active-lesson-view"),
   lessonLoading: document.getElementById("lesson-loading"),
   lessonLoadingText: document.getElementById("lesson-loading-text"),
@@ -179,7 +248,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 // =========================================================================
-// ALMACENAMIENTO AISLADO POR IDIOMA
+// ALMACENAMIENTO AISLADO POR IDIOMA (INCLUYE UNIDADES INFINITAS GENERADAS)
 // =========================================================================
 
 function getLangBucketKey(langCode) {
@@ -195,11 +264,12 @@ function readLangBucket(langCode) {
         completedNodes: Array.isArray(parsed.completedNodes) ? parsed.completedNodes : [],
         notebook: Array.isArray(parsed.notebook) ? parsed.notebook : [],
         vocabList: Array.isArray(parsed.vocabList) ? parsed.vocabList : [],
-        srsCards: Array.isArray(parsed.srsCards) ? parsed.srsCards : []
+        srsCards: Array.isArray(parsed.srsCards) ? parsed.srsCards : [],
+        generatedUnits: Array.isArray(parsed.generatedUnits) ? parsed.generatedUnits : []
       };
     }
   } catch (e) {}
-  return { completedNodes: [], notebook: [], vocabList: [], srsCards: [] };
+  return { completedNodes: [], notebook: [], vocabList: [], srsCards: [], generatedUnits: [] };
 }
 
 function writeLangBucket(langCode, bucket) {
@@ -214,6 +284,7 @@ function loadLanguageState(langCode) {
   state.notebook = bucket.notebook;
   state.vocabList = bucket.vocabList;
   state.srsCards = bucket.srsCards;
+  state.generatedUnits = bucket.generatedUnits;
 }
 
 function saveLanguageState() {
@@ -222,7 +293,8 @@ function saveLanguageState() {
     completedNodes: state.completedNodes,
     notebook: state.notebook,
     vocabList: state.vocabList,
-    srsCards: state.srsCards
+    srsCards: state.srsCards,
+    generatedUnits: state.generatedUnits
   });
 }
 
@@ -303,15 +375,6 @@ function updateAiButtonUI() {
     el.btnAiSettings.classList.remove("ai-active-btn");
     el.btnAiSettings.textContent = "⚙️";
   }
-  updateInfiniteHint();
-}
-
-function updateInfiniteHint() {
-  if (!el.infiniteEngineHint) return;
-  const knownCount = state.vocabList.length;
-  el.infiniteEngineHint.textContent = state.aiKey
-    ? `🤖 Motor IA activo (${state.aiModel}) · ${knownCount} palabras en tu cuaderno`
-    : `⚙️ Motor combinatorio local · ${knownCount} palabras en tu cuaderno (activa IA en ⚙️ para variedad ilimitada)`;
 }
 
 // === SELECTOR INTELIGENTE DE VOZ TTS (POR IDIOMA) ===
@@ -392,9 +455,6 @@ function activateMainTab(tabId) {
     state.srsPracticeAll = false;
     renderSRSView();
   }
-  if (tabId === "infinite-view") {
-    updateInfiniteHint();
-  }
 }
 
 function setupTabs() {
@@ -412,14 +472,6 @@ function setupTabs() {
       state.notebookTab = btn.dataset.nbtab;
       el.nbSearchWrapper.classList.toggle("hidden", state.notebookTab !== "vocab");
       renderNotebook();
-    });
-  });
-
-  el.infiniteFocusChips.forEach(chip => {
-    chip.addEventListener("click", () => {
-      el.infiniteFocusChips.forEach(c => c.classList.remove("active"));
-      chip.classList.add("active");
-      state.infiniteFocus = chip.dataset.focus;
     });
   });
 }
@@ -449,7 +501,6 @@ async function loadCourse(path) {
 
     populateVoiceSelector();
     updateBadges();
-    updateInfiniteHint();
     renderNotebook();
     renderSRSView();
     renderRoadmap();
@@ -458,11 +509,24 @@ async function loadCourse(path) {
   }
 }
 
-// === UTILIDADES DE BASE DE DATOS DEL CURSO ===
-function getAllCourseUnits() {
+// === UTILIDADES DE BASE DE DATOS DEL CURSO (FIJAS + INFINITAS GENERADAS) ===
+function getAllSectionsWithInfinite() {
   if (!state.course) return [];
+  const sections = [...(state.course.secciones || [])];
+  if (state.generatedUnits.length > 0) {
+    sections.push({
+      id: "sec-infinita",
+      titulo: "Ruta continua · Progresión infinita",
+      unidades: state.generatedUnits,
+      isGeneratedSection: true
+    });
+  }
+  return sections;
+}
+
+function getAllCourseUnits() {
   const units = [];
-  state.course.secciones.forEach((sec, secIdx) => {
+  getAllSectionsWithInfinite().forEach((sec, secIdx) => {
     (sec.unidades || []).forEach(u => units.push({ ...u, sectionIndex: secIdx, sectionTitle: sec.titulo }));
   });
   return units;
@@ -487,6 +551,27 @@ function getAllCourseTransformations(maxSectionIndex = 999) {
     }
   });
   return list;
+}
+
+function getNextInfiniteTopicSpec() {
+  const idx = state.generatedUnits.length;
+  const fixedUnitCount = (state.course?.secciones || []).reduce((acc, s) => acc + (s.unidades?.length || 0), 0);
+  const nextUnitNumber = fixedUnitCount + idx + 1;
+
+  if (idx < INFINITE_SYLLABUS.length) {
+    return { ...INFINITE_SYLLABUS[idx], unitNumber: nextUnitNumber };
+  }
+
+  const cycleIdx = (idx - INFINITE_SYLLABUS.length) % EXTRA_THEMES.length;
+  const palette = ["#6366f1", "#14b8a6", "#f97316", "#ec4899", "#06b6d4", "#8b5cf6"];
+  const theme = EXTRA_THEMES[cycleIdx];
+  return {
+    unitNumber: nextUnitNumber,
+    titulo: theme,
+    desc: `Amplía vocabulario de alta frecuencia, verbos y matices sobre ${theme.toLowerCase()}.`,
+    foco: `Vocabulario práctico, verbos frecuentes, transformaciones y conversación natural sobre: ${theme}.`,
+    color: palette[cycleIdx % palette.length]
+  };
 }
 
 function buildGlossaryForSentence(sentence) {
@@ -579,16 +664,19 @@ function hideWordTooltip() {
   document.querySelectorAll(".word-token.active-word").forEach(n => n.classList.remove("active-word"));
 }
 
-// === RUTA VISUAL CONTINUA + BOTÓN SALTAR ETAPA ===
+// =========================================================================
+// RUTA INFINITA (RENDERIZADO + GENERADOR DE SIGUIENTE UNIDAD)
+// =========================================================================
+
 function renderRoadmap() {
   el.roadmapContainer.innerHTML = "";
   let foundFirstIncomplete = false;
+  const sections = getAllSectionsWithInfinite();
 
-  state.course.secciones.forEach((sec, secIdx) => {
+  sections.forEach((sec, secIdx) => {
     const secDiv = document.createElement("div");
 
-    // Comprobar si toda la etapa está todavía bloqueada (ningún nodo completado y ya hay uno "current" antes)
-    const sectionNodeIds = sec.unidades.flatMap(u => u.nodos.map(n => n.id));
+    const sectionNodeIds = sec.unidades.flatMap(u => (u.nodos || []).map(n => n.id));
     const hasAnyCompletedInSec = sectionNodeIds.some(id => state.completedNodes.includes(id));
     const isStageLocked = secIdx > 0 && foundFirstIncomplete && !hasAnyCompletedInSec;
 
@@ -596,7 +684,7 @@ function renderRoadmap() {
     headerBar.className = "section-header-bar";
     headerBar.innerHTML = `<div class="section-divider">${escapeHtml(sec.titulo)}</div>`;
 
-    if (isStageLocked) {
+    if (isStageLocked && !sec.isGeneratedSection) {
       const skipBtn = document.createElement("button");
       skipBtn.className = "btn-skip-stage";
       skipBtn.textContent = "⚡ Saltar hasta aquí";
@@ -622,7 +710,7 @@ function renderRoadmap() {
       const pathDiv = document.createElement("div");
       pathDiv.className = "nodes-path";
 
-      unit.nodos.forEach(node => {
+      (unit.nodos || []).forEach(node => {
         const isCompleted = state.completedNodes.includes(node.id);
         let status = "locked";
         if (isCompleted) {
@@ -653,6 +741,276 @@ function renderRoadmap() {
 
     el.roadmapContainer.appendChild(secDiv);
   });
+
+  // Tarjeta de continuación infinita al pie de la Ruta
+  const nextSpec = getNextInfiniteTopicSpec();
+  const allCurrentDone = !foundFirstIncomplete;
+  const nextCard = document.createElement("div");
+  nextCard.className = "next-unit-card";
+  nextCard.innerHTML = `
+    <span class="pill-tag">∞ Ruta infinita · Unidad ${nextSpec.unitNumber}</span>
+    <h3>${escapeHtml(nextSpec.titulo)}</h3>
+    <p>${escapeHtml(nextSpec.desc)}</p>
+    <button id="btn-generate-next-unit" class="btn-primary full-btn" ${state.isGeneratingUnit ? "disabled" : ""}>
+      ${state.isGeneratingUnit
+        ? "✨ Diseñando unidad..."
+        : allCurrentDone
+          ? `✨ Desbloquear Unidad ${nextSpec.unitNumber}`
+          : `✨ Generar Unidad ${nextSpec.unitNumber} ahora`}
+    </button>
+    <div style="font-size:0.75rem; color:var(--text-muted); margin-top:0.55rem;">
+      ${state.aiKey
+        ? `🤖 Se generará a medida con ${escapeHtml(state.aiModel)} usando tu Cuaderno`
+        : "⚙️ Modo local · Activa Gemini en ⚙️ para unidades ilimitadas con vocabulario nuevo"}
+    </div>
+  `;
+  el.roadmapContainer.appendChild(nextCard);
+
+  document.getElementById("btn-generate-next-unit")?.addEventListener("click", async () => {
+    await generateAndAppendNextUnit();
+  });
+}
+
+function sanitizeGeneratedUnit(raw, spec) {
+  const unitId = `gen-u${spec.unitNumber}`;
+  const vocab = Array.isArray(raw.vocabulario) ? raw.vocabulario.filter(v => v && v.palabra) : [];
+  const transforms = Array.isArray(raw.transformaciones) ? raw.transformaciones.filter(t => t && t.base && t.solucion) : [];
+
+  const teoria = {
+    regla_clave: raw?.teoria?.regla_clave || spec.desc,
+    tabla_verbo: {
+      infinitivo: raw?.teoria?.tabla_verbo?.infinitivo || spec.titulo,
+      raiz: raw?.teoria?.tabla_verbo?.raiz || "",
+      conjugaciones: Array.isArray(raw?.teoria?.tabla_verbo?.conjugaciones) ? raw.teoria.tabla_verbo.conjugaciones : []
+    },
+    conectores: Array.isArray(raw?.teoria?.conectores) ? raw.teoria.conectores : []
+  };
+
+  let nodos = Array.isArray(raw.nodos) ? raw.nodos : [];
+  if (nodos.length < 2) {
+    // Construir 3 nodos sólidos a partir del vocabulario y transformaciones recibidos
+    const intros1 = vocab.slice(0, 3).map(v => ({
+      tipo: "intro_concepto", icono: "✨", ...v, nota_fonetica: v.nota_fonetica || (v.plural ? `Plural: ${v.plural}.` : "")
+    }));
+    const intros2 = vocab.slice(3, 6).map(v => ({
+      tipo: "intro_concepto", icono: "⚡", ...v, nota_fonetica: v.nota_fonetica || ""
+    }));
+    nodos = [
+      { id: `${unitId}-n1`, titulo: "Vocabulario y oído", icono: "🌱", tipo: "ejercicios", ejercicios: intros1 },
+      {
+        id: `${unitId}-n2`,
+        titulo: "Transformaciones",
+        icono: "🔄",
+        tipo: "ejercicios",
+        ejercicios: [...intros2, ...transforms.slice(0, 2).map(t => ({ tipo: "transformacion", ...t }))]
+      },
+      {
+        id: `${unitId}-n3`,
+        titulo: "Producción activa",
+        icono: "🎯",
+        tipo: "ejercicios",
+        ejercicios: transforms.slice(2, 4).map(t => ({ tipo: "transformacion", ...t }))
+      }
+    ];
+  }
+
+  // Asegurar IDs únicos para cada nodo
+  nodos = nodos.map((n, i) => ({
+    ...n,
+    id: `${unitId}-n${i + 1}`,
+    icono: n.icono || (n.tipo === "conversacion" ? "💬" : ["🌱", "🔄", "🎯", "💬"][i % 4]),
+    titulo: n.titulo || `Lección ${i + 1}`
+  }));
+
+  return {
+    id: unitId,
+    titulo: `Unidad ${spec.unitNumber}: ${raw.titulo_corto || spec.titulo}`,
+    descripcion: raw.descripcion || spec.desc,
+    color: spec.color || "#6366f1",
+    teoria,
+    vocabulario: vocab,
+    transformaciones: transforms,
+    nodos
+  };
+}
+
+function buildLocalFallbackUnit(spec) {
+  const allVocab = getAllCourseVocab();
+  const weakKeys = new Set(state.srsCards.filter(c => (c.box || 1) <= 2).map(c => c.target.toLowerCase()));
+  const prioritized = shuffle([
+    ...allVocab.filter(v => weakKeys.has(v.palabra.toLowerCase())),
+    ...allVocab
+  ]).slice(0, 6);
+  const transforms = shuffle(getAllCourseTransformations()).slice(0, 3);
+
+  const unitId = `gen-u${spec.unitNumber}`;
+  return {
+    id: unitId,
+    titulo: `Unidad ${spec.unitNumber}: Espiral — ${spec.titulo}`,
+    descripcion: "Refuerzo combinatorio de tus palabras más flojas, transformaciones y fluidez.",
+    color: spec.color || "#6366f1",
+    teoria: {
+      regla_clave: `${spec.desc} (Activa tu clave gratuita de Gemini en ⚙️ para generar vocabulario nuevo ilimitado sobre este tema).`,
+      tabla_verbo: { infinitivo: "Repaso espiral", raiz: "", conjugaciones: [] },
+      conectores: []
+    },
+    vocabulario: prioritized,
+    transformaciones: transforms,
+    nodos: [
+      { id: `${unitId}-n1`, titulo: "Oído y contexto", icono: "🎧", tipo: "ejercicios", ejercicios: prioritized.slice(0, 2).map(v => makeOidoFromVocab(v, allVocab)) },
+      { id: `${unitId}-n2`, titulo: "Transformaciones", icono: "🔄", tipo: "ejercicios", ejercicios: transforms.slice(0, 2) },
+      { id: `${unitId}-n3`, titulo: "Producción mixta", icono: "🎯", tipo: "ejercicios", ejercicios: prioritized.slice(0, 3).map(v => makeProductionFromVocab(v)).filter(Boolean) }
+    ]
+  };
+}
+
+async function generateUnitWithGeminiAI(spec) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+  const knownWords = state.vocabList.slice(0, 35).map(v => v.palabra);
+  const weakWords = state.srsCards.filter(c => (c.box || 1) <= 2).slice(0, 8).map(c => c.target);
+
+  const prompt = `Eres un diseñador curricular experto en adquisición de idiomas para hispanohablantes.
+Diseña la Unidad ${spec.unitNumber} del curso de ${state.course.idioma_nombre} (idioma base de explicaciones: español).
+Tema de la unidad: ${spec.titulo}
+Objetivo pedagógico: ${spec.foco}
+Palabras que el alumno YA conoce (NO las repitas como palabras nuevas, pero mézclalas en los ejemplos y ejercicios): ${knownWords.join(", ") || "nivel inicial"}
+Palabras débiles a reforzar en contexto: ${weakWords.join(", ") || "ninguna específica"}
+
+Devuelve ÚNICAMENTE un JSON válido con esta estructura exacta:
+{
+  "titulo_corto": "Título breve en español (máx 5 palabras)",
+  "descripcion": "1 frase breve en español",
+  "teoria": {
+    "regla_clave": "Explicación gramatical clara en español (2-3 frases)",
+    "tabla_verbo": {
+      "infinitivo": "verbo o estructura clave",
+      "raiz": "raíz opcional o vacío",
+      "conjugaciones": [
+        { "persona": "...", "terminacion": "...", "ejemplo": "frase en ${state.course.idioma_nombre}" }
+      ]
+    },
+    "conectores": [
+      { "palabra": "...", "funcion": "en español", "uso": "ejemplo en ${state.course.idioma_nombre}" }
+    ]
+  },
+  "vocabulario": [
+    {
+      "palabra": "palabra NUEVA de alta frecuencia en ${state.course.idioma_nombre}",
+      "traduccion": "en español",
+      "ipa": "/.../",
+      "aprox": "cómo suena en español",
+      "categoria": "Verbo | Sustantivo | Adjetivo | Conector | Preposición",
+      "plural": "opcional si aplica",
+      "genero": "opcional si aplica",
+      "nota_fonetica": "consejo breve de pronunciación en español",
+      "ejemplo": "frase sencilla en ${state.course.idioma_nombre} usando la palabra",
+      "ejemplo_es": "traducción natural al español"
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "frase base en ${state.course.idioma_nombre}",
+      "orden": "orden clara en español (ej. Pasa a pasado / Pasa a plural / Cambia a negativo)",
+      "etiqueta": "ej. Presente → Pasado",
+      "solucion": "frase transformada en ${state.course.idioma_nombre}",
+      "nota_gramatical": "por qué cambia así",
+      "version_nativa": "variante natural nativa"
+    }
+  ],
+  "nodos": [
+    {
+      "titulo": "Nuevas piezas",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        { "tipo": "intro_concepto", "icono": "✨", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "nota_fonetica": "...", "ejemplo": "...", "ejemplo_es": "..." },
+        { "tipo": "intro_concepto", "icono": "⚡", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "nota_fonetica": "...", "ejemplo": "...", "ejemplo_es": "..." },
+        { "tipo": "traduccion_lectura", "frase_objetivo": "...", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." }
+      ]
+    },
+    {
+      "titulo": "Mecánica y ráfaga",
+      "icono": "🔄",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        { "tipo": "intro_concepto", "icono": "🧩", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "nota_fonetica": "...", "ejemplo": "...", "ejemplo_es": "..." },
+        { "tipo": "transformacion", "base": "...", "orden": "...", "etiqueta": "...", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." },
+        { "tipo": "rafaga", "titulo_rafaga": "Cambia una pieza cada vez:", "pasos": [
+          { "prompt_es": "...", "pista_es": "...", "solucion": "...", "version_nativa": "..." },
+          { "prompt_es": "...", "pista_es": "...", "solucion": "...", "version_nativa": "..." },
+          { "prompt_es": "...", "pista_es": "...", "solucion": "...", "version_nativa": "..." }
+        ]}
+      ]
+    },
+    {
+      "titulo": "Voz y producción",
+      "icono": "🎯",
+      "tipo": "ejercicios",
+      "ejercicios": [
+        { "tipo": "dictado", "audio_texto": "...", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." },
+        { "tipo": "pronunciacion", "audio_texto": "...", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." },
+        { "tipo": "produccion_intencion", "situacion": "situación en español", "solucion": "...", "nota_gramatical": "...", "version_nativa": "..." }
+      ]
+    },
+    {
+      "titulo": "Charla real",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "conversacion": {
+        "contexto_es": "situación cotidiana relacionada con la unidad",
+        "misiones": [
+          { "id": "m1", "texto": "objetivo 1 en español", "keywords": ["palabras clave"] },
+          { "id": "m2", "texto": "objetivo 2 en español", "keywords": ["palabras clave"] },
+          { "id": "m3", "texto": "objetivo 3 en español", "keywords": ["palabras clave"] }
+        ],
+        "pregunta_inicial": "pregunta natural en ${state.course.idioma_nombre}",
+        "turnos_locales": ["réplica 1", "réplica 2", "despedida"],
+        "ejemplo_nativo": "respuesta modelo nativa"
+      }
+    }
+  ]
+}
+Incluye exactamente 6 palabras nuevas en "vocabulario" y 3 elementos en "transformaciones".`;
+
+  const res = await fetch(url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: "application/json", temperature: 0.45 }
+    })
+  });
+
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+  const parsed = JSON.parse(rawText.replace(/^```json\s*|\s*```$/g, "").trim());
+  return sanitizeGeneratedUnit(parsed, spec);
+}
+
+async function generateAndAppendNextUnit() {
+  if (state.isGeneratingUnit) return;
+  state.isGeneratingUnit = true;
+  renderRoadmap();
+
+  const spec = getNextInfiniteTopicSpec();
+  let newUnit;
+
+  if (state.aiKey) {
+    try {
+      newUnit = await generateUnitWithGeminiAI(spec);
+    } catch (e) {
+      console.warn("Error generando unidad con IA, usando generador local:", e);
+      newUnit = buildLocalFallbackUnit(spec);
+    }
+  } else {
+    newUnit = buildLocalFallbackUnit(spec);
+  }
+
+  state.generatedUnits.push(newUnit);
+  saveLanguageState();
+  state.isGeneratingUnit = false;
+  renderRoadmap();
 }
 
 function openUnitGuide(unit) {
@@ -661,24 +1019,28 @@ function openUnitGuide(unit) {
   el.guideModalTitle.textContent = unit.titulo;
   el.guideModalBody.innerHTML = `
     <p class="modal-desc">${escapeHtml(unit.teoria.regla_clave)}</p>
-    <h4 style="font-size:0.85rem; color:var(--accent); margin-bottom:0.4rem;">Verbo clave: ${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
-    <table class="conj-table">
-      <tbody>
-        ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
-          <tr>
-            <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
-            <td><strong>${escapeHtml(unit.teoria.tabla_verbo.raiz)}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
-            <td>${escapeHtml(c.ejemplo)}</td>
-          </tr>
-        `).join("")}
-      </tbody>
-    </table>
-    <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">Conectores</h4>
-    ${(unit.teoria.conectores || []).map(con => `
-      <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
-        <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(con.funcion)})</span> — "${escapeHtml(con.uso)}"
-      </div>
-    `).join("")}
+    ${unit.teoria.tabla_verbo?.conjugaciones?.length ? `
+      <h4 style="font-size:0.85rem; color:var(--accent); margin-bottom:0.4rem;">Verbo clave: ${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
+      <table class="conj-table">
+        <tbody>
+          ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
+            <tr>
+              <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
+              <td><strong>${escapeHtml(unit.teoria.tabla_verbo.raiz || "")}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+              <td>${escapeHtml(c.ejemplo)}</td>
+            </tr>
+          `).join("")}
+        </tbody>
+      </table>
+    ` : ""}
+    ${unit.teoria.conectores?.length ? `
+      <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">Conectores</h4>
+      ${unit.teoria.conectores.map(con => `
+        <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
+          <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(con.funcion)})</span> — "${escapeHtml(con.uso)}"
+        </div>
+      `).join("")}
+    ` : ""}
   `;
   el.guideModal.classList.remove("hidden");
 }
@@ -702,7 +1064,6 @@ function saveUnitToNotebook(unit, initialSrsBox = 1) {
 
   saveLanguageState();
   updateBadges();
-  updateInfiniteHint();
   renderNotebook();
 }
 
@@ -745,7 +1106,6 @@ function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
   if (shouldPersist) {
     saveLanguageState();
     updateBadges();
-    updateInfiniteHint();
     renderNotebook();
   }
 }
@@ -772,16 +1132,14 @@ function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
 }
 
 // =========================================================================
-// COMPOSITOR DINÁMICO DE LECCIONES DE 10 PASOS (LOCAL + IA EN 1 LLAMADA)
+// COMPOSITOR ESPIRAL DE LECCIONES (10 PASOS POR NODO)
 // =========================================================================
 
 function makeOidoFromVocab(v, allVocab) {
   const distractors = shuffle(
     allVocab.filter(x => x.palabra.toLowerCase() !== v.palabra.toLowerCase() && x.traduccion)
   ).slice(0, 2);
-  const fallbacks = [
-    { traduccion: "tiempo" }, { traduccion: "trabajo" }, { traduccion: "libro" }
-  ];
+  const fallbacks = [{ traduccion: "tiempo" }, { traduccion: "trabajo" }, { traduccion: "libro" }];
   while (distractors.length < 2) distractors.push(fallbacks[distractors.length]);
 
   const opciones = shuffle([
@@ -854,8 +1212,7 @@ function exerciseSignature(ex) {
   return `${ex.tipo}::${(ex.solucion || ex.palabra || ex.audio_texto || ex.base || "").toLowerCase()}`;
 }
 
-// Enriquece cualquier nodo de la ruta hasta ~10 pasos mezclando calentamiento espiral + mecánicas
-function composeEnrichedNodeLesson(unit, node, sectionIndex) {
+function composeEnrichedNodeLesson(unit, node) {
   const allVocab = getAllCourseVocab();
   const unitVocab = unit.vocabulario || [];
   const priorVocab = state.vocabList.filter(v => !unitVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
@@ -863,10 +1220,8 @@ function composeEnrichedNodeLesson(unit, node, sectionIndex) {
   const used = new Set(baseExercises.map(exerciseSignature));
 
   const warmup = [];
-  // Paso 1-2: Calentamiento espiral con palabras previas (si existen)
   if (priorVocab.length) {
-    const pickedPrior = shuffle(priorVocab).slice(0, 2);
-    pickedPrior.forEach((pv, i) => {
+    shuffle(priorVocab).slice(0, 2).forEach((pv, i) => {
       const ex = i === 0 ? makeOidoFromVocab(pv, allVocab) : makeClozeFromVocab(pv);
       if (ex && !used.has(exerciseSignature(ex))) {
         used.add(exerciseSignature(ex));
@@ -875,7 +1230,6 @@ function composeEnrichedNodeLesson(unit, node, sectionIndex) {
     });
   }
 
-  // Relleno inteligente desde la base léxica de la unidad hasta llegar a 9-10 pasos variados
   const extras = [];
   const unitTransforms = (unit.transformaciones || []).map(t => ({ tipo: "transformacion", ...t }));
   const candidatePool = [
@@ -900,151 +1254,6 @@ function composeEnrichedNodeLesson(unit, node, sectionIndex) {
   return [...warmup, ...baseExercises, ...extras];
 }
 
-// Compositor Local de Práctica Infinita (regla 60 / 30 / 10)
-function composeLocalInfiniteSession(focus) {
-  const allVocab = getAllCourseVocab();
-  const knownKeys = new Set(state.vocabList.map(v => v.palabra.toLowerCase()));
-  const knownVocab = allVocab.filter(v => knownKeys.has(v.palabra.toLowerCase()));
-  const unseenVocab = allVocab.filter(v => !knownKeys.has(v.palabra.toLowerCase()));
-
-  // Si aún no ha empezado el curso, usar las 8 palabras más frecuentes
-  const activePool = knownVocab.length >= 4 ? knownVocab : allVocab.slice(0, 8);
-  const weakIds = new Set(state.srsCards.filter(c => (c.box || 1) <= 2).map(c => c.target.toLowerCase()));
-
-  // 60% refuerzo (débiles o filtrados por foco)
-  let focusPool = activePool.filter(v => {
-    const cat = (v.categoria || "").toLowerCase();
-    if (focus === "verbos") return cat.includes("verbo") || cat.includes("negaci");
-    if (focus === "plurales_genero") return Boolean(v.plural || v.genero || cat.includes("sustantivo") || cat.includes("pronombre"));
-    if (focus === "conectores") return cat.includes("conector");
-    return true;
-  });
-  if (focusPool.length < 3) focusPool = activePool;
-
-  const core60 = shuffle([
-    ...focusPool.filter(v => weakIds.has(v.palabra.toLowerCase())),
-    ...focusPool
-  ]).slice(0, 6);
-
-  // 30% mezcla de otras palabras conocidas
-  const prev30 = shuffle(activePool).slice(0, 3);
-
-  // 10% estiramiento: 1 palabra nueva de alta frecuencia
-  const stretch10 = unseenVocab.slice(0, 1);
-
-  const session = [];
-  const used = new Set();
-  const pushUnique = (ex) => {
-    if (!ex) return false;
-    const sig = exerciseSignature(ex);
-    if (used.has(sig)) return false;
-    used.add(sig);
-    session.push(ex);
-    return true;
-  };
-
-  // 1. Calentamiento (1 oído + 1 hueco del 30%)
-  if (prev30[0]) pushUnique(makeOidoFromVocab(prev30[0], allVocab));
-  if (prev30[1]) pushUnique(makeClozeFromVocab(prev30[1]));
-
-  // 2. Estiramiento 10% (1 pieza nueva con fonética)
-  if (stretch10[0]) {
-    const nw = stretch10[0];
-    pushUnique({
-      tipo: "intro_concepto",
-      icono: "✨",
-      palabra: nw.palabra,
-      traduccion: nw.traduccion,
-      ipa: nw.ipa || "",
-      aprox: nw.aprox || "",
-      categoria: nw.categoria || "Vocabulario",
-      plural: nw.plural || "",
-      genero: nw.genero || "",
-      nota_fonetica: nw.plural ? `Plural: ${nw.plural}.` : "Nueva pieza de alta frecuencia incorporada a tu sesión.",
-      ejemplo: nw.ejemplo || "",
-      ejemplo_es: nw.ejemplo_es || ""
-    });
-  }
-
-  // 3. Transformaciones gramaticales (priorizadas en plurales/verbos)
-  const transforms = shuffle(getAllCourseTransformations());
-  const transCount = (focus === "plurales_genero" || focus === "verbos") ? 3 : 2;
-  transforms.slice(0, transCount).forEach(t => pushUnique(t));
-
-  // 4. Relleno según enfoque hasta 10 pasos
-  const builders = focus === "oido_voz"
-    ? [v => makeOidoFromVocab(v, allVocab), makePronunciationFromVocab, makeClozeFromVocab]
-    : [makeReadFromVocab, makeClozeFromVocab, makePronunciationFromVocab, makeProductionFromVocab, v => makeOidoFromVocab(v, allVocab)];
-
-  let guard = 0;
-  const combinedVocab = shuffle([...core60, ...prev30, ...stretch10, ...allVocab]);
-  while (session.length < 10 && guard < 40) {
-    const v = combinedVocab[guard % combinedVocab.length];
-    const fn = builders[guard % builders.length];
-    pushUnique(fn(v));
-    guard++;
-  }
-
-  return session.slice(0, 10);
-}
-
-// Compositor IA en 1 sola llamada a Gemini (10 pasos coherentes 60/30/10)
-async function composeInfiniteWithGeminiAI(focus) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-  const allVocab = getAllCourseVocab();
-  const knownWords = state.vocabList.slice(0, 20).map(v => `${v.palabra} (${v.traduccion})`);
-  const weakWords = state.srsCards.filter(c => (c.box || 1) <= 2).slice(0, 8).map(c => c.target);
-  const unseenStretch = allVocab
-    .filter(v => !state.vocabList.some(k => k.palabra.toLowerCase() === v.palabra.toLowerCase()))
-    .slice(0, 2)
-    .map(v => `${v.palabra} (${v.traduccion})`);
-
-  const focusMap = {
-    mixto: "Equilibrio total: vocabulario, verbos, plurales/género, conectores, oído y producción.",
-    verbos: "Énfasis en verbos de alta frecuencia, conjugación, negación y tiempos verbales.",
-    plurales_genero: "Énfasis en plurales regulares/irregulares, género y concordancia con artículos/sujetos.",
-    conectores: "Énfasis en unir ideas con conectores lógicos (but, because, so, although, and...).",
-    oido_voz: "Énfasis en comprensión auditiva, dictado y pronunciación activa."
-  };
-
-  const prompt = `Eres un diseñador pedagógico experto en adquisición de idiomas.
-Genera UNA sesión coherente de EXACTAMENTE 10 ejercicios para un estudiante hispanohablante que aprende ${state.course.idioma_nombre}.
-Receta 60/30/10:
-- Enfoque elegido: ${focusMap[focus] || focusMap.mixto}
-- 60% refuerzo prioritario: ${weakWords.length ? weakWords.join(", ") : "verbos motor básicos y sustantivos cotidianos"}
-- 30% vocabulario ya conocido (recombínalo en frases NUEVAS): ${knownWords.length ? knownWords.join(", ") : "I, want, water, coffee, have, need, time"}
-- 10% palabras nuevas a introducir en el paso 2-3 y reutilizar en los pasos 5-10: ${unseenStretch.length ? unseenStretch.join(", ") : "1-2 palabras de altísima frecuencia nuevas"}
-
-Usa variedad de estos tipos EXACTOS en el JSON:
-1. "intro_concepto": { "tipo": "intro_concepto", "icono": "emoji", "palabra": "...", "traduccion": "...", "ipa": "/.../", "aprox": "...", "categoria": "...", "plural": "opcional", "genero": "opcional", "nota_fonetica": "1 frase en español", "ejemplo": "frase en ${state.course.idioma_nombre}", "ejemplo_es": "traducción" }
-2. "oido_concepto": { "tipo": "oido_concepto", "audio_texto": "...", "ipa": "/.../", "aprox": "...", "prompt": "Escucha y elige el significado:", "opciones": [{"icono":"🔹","etiqueta":"...","correcta":true},{"icono":"🔹","etiqueta":"...","correcta":false},{"icono":"🔹","etiqueta":"...","correcta":false}], "explicacion_error": "..." }
-3. "traduccion_lectura": { "tipo": "traduccion_lectura", "frase_objetivo": "frase en ${state.course.idioma_nombre}", "solucion": "traducción natural al español", "nota_gramatical": "..." }
-4. "hueco_activo": { "tipo": "hueco_activo", "prompt": "Completa: '...'", "frase_con_hueco": "... ___ ...", "palabra_objetivo": "...", "solucion": "frase completa", "ipa": "/.../", "aprox": "...", "nota_gramatical": "..." }
-5. "transformacion": { "tipo": "transformacion", "base": "frase base en ${state.course.idioma_nombre}", "orden": "instrucción en español (ej. Pasa a plural / Cambia a She / Pasa a negativo)", "etiqueta": "ej. Singular → Plural", "solucion": "frase transformada", "nota_gramatical": "...", "version_nativa": "..." }
-6. "pronunciacion": { "tipo": "pronunciacion", "audio_texto": "frase en ${state.course.idioma_nombre}", "solucion": "misma frase", "nota_gramatical": "...", "version_nativa": "..." }
-7. "produccion_intencion": { "tipo": "produccion_intencion", "situacion": "situación en español sin pistas", "solucion": "frase esperada en ${state.course.idioma_nombre}", "nota_gramatical": "...", "version_nativa": "..." }
-
-Devuelve ÚNICAMENTE un JSON válido: { "ejercicios": [ ...10 objetos... ] }`;
-
-  const res = await fetch(url, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      generationConfig: { responseMimeType: "application/json", temperature: 0.5 }
-    })
-  });
-
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-  const parsed = JSON.parse(rawText.replace(/^```json\s*|\s*```$/g, "").trim());
-  if (!Array.isArray(parsed.ejercicios) || parsed.ejercicios.length < 5) {
-    throw new Error("Formato de sesión IA inválido");
-  }
-  return parsed.ejercicios;
-}
-
 // =========================================================================
 // PRUEBA DE SALTO DE ETAPA (5 RETOS)
 // =========================================================================
@@ -1062,7 +1271,6 @@ function startStagePlacement(targetSectionIndex) {
     if (!used.has(sig)) { used.add(sig); testExercises.push(ex); }
   };
 
-  // Mezclar 2 transformaciones + 1 hueco + 1 lectura + 1 producción de las etapas previas
   shuffle(priorTransforms).slice(0, 2).forEach(addUnique);
   shuffle(priorVocab).forEach(v => {
     if (testExercises.length < 3) addUnique(makeClozeFromVocab(v));
@@ -1070,9 +1278,8 @@ function startStagePlacement(targetSectionIndex) {
     else if (testExercises.length < 5) addUnique(makeProductionFromVocab(v));
   });
 
-  // Fallback si hubiera menos de 5
   priorUnits.forEach(u => {
-    u.nodos.forEach(n => {
+    (u.nodos || []).forEach(n => {
       (n.ejercicios || []).forEach(ex => {
         if (testExercises.length < 5 && ex.tipo !== "intro_concepto" && ex.tipo !== "rafaga") {
           addUnique(ex);
@@ -1082,7 +1289,6 @@ function startStagePlacement(targetSectionIndex) {
   });
 
   state.sessionMode = "placement";
-  state.returnTab = "path-view";
   state.placementTargetSection = targetSectionIndex;
   state.activeUnit = priorUnits[priorUnits.length - 1] || null;
   state.activeNode = null;
@@ -1098,17 +1304,16 @@ function startStagePlacement(targetSectionIndex) {
 }
 
 function finishPlacementTest() {
-  const passed = state.sessionErrors <= 1; // Mínimo 4 de 5
+  const passed = state.sessionErrors <= 1;
   el.phaseExercise.classList.add("hidden");
   el.phaseSummary.classList.remove("hidden");
 
   if (passed) {
-    // Desbloquear todos los nodos de etapas anteriores e inyectar vocabulario en Caja 2 SRS
     state.course.secciones.forEach((sec, idx) => {
       if (idx < state.placementTargetSection) {
         sec.unidades.forEach(u => {
           saveUnitToNotebook(u, 2);
-          u.nodos.forEach(n => {
+          (u.nodos || []).forEach(n => {
             if (!state.completedNodes.includes(n.id)) state.completedNodes.push(n.id);
           });
         });
@@ -1136,7 +1341,7 @@ function finishPlacementTest() {
 }
 
 // =========================================================================
-// INICIO DE SESIONES (NODO DE RUTA / PRÁCTICA INFINITA)
+// INICIO Y CIERRE DE LECCIONES (AUTO-EXTIENDE LA RUTA AL FINALIZAR LA ÚLTIMA)
 // =========================================================================
 
 function openLessonContainer() {
@@ -1149,10 +1354,9 @@ function openLessonContainer() {
   el.phaseSummary.classList.add("hidden");
 }
 
-function startNode(unit, node, sectionIndex) {
+function startNode(unit, node) {
   saveUnitToNotebook(unit);
   state.sessionMode = "node";
-  state.returnTab = "path-view";
   state.activeUnit = unit;
   state.activeNode = node;
   state.currentExerciseIndex = 0;
@@ -1166,57 +1370,10 @@ function startNode(unit, node, sectionIndex) {
     updateProgressBar(1, 1);
     startConversationPhase();
   } else {
-    state.activeExercises = composeEnrichedNodeLesson(unit, node, sectionIndex);
+    state.activeExercises = composeEnrichedNodeLesson(unit, node);
     el.phaseExercise.classList.remove("hidden");
     renderCurrentExercise();
   }
-}
-
-async function startInfiniteSession() {
-  state.sessionMode = "infinite";
-  state.returnTab = "infinite-view";
-  state.activeUnit = getAllCourseUnits()[0] || null;
-  state.activeNode = null;
-  state.currentExerciseIndex = 0;
-  state.rafagaStepIndex = 0;
-  state.sessionHits = 0;
-  state.sessionErrors = 0;
-
-  openLessonContainer();
-  updateProgressBar(1, 10);
-
-  if (state.aiKey) {
-    el.lessonLoading.classList.remove("hidden");
-    el.lessonLoadingText.textContent = "Componiendo tu sesión de 10 pasos con IA...";
-    try {
-      state.activeExercises = await composeInfiniteWithGeminiAI(state.infiniteFocus);
-    } catch (e) {
-      console.warn("Fallback a compositor local:", e);
-      state.activeExercises = composeLocalInfiniteSession(state.infiniteFocus);
-    }
-    el.lessonLoading.classList.add("hidden");
-  } else {
-    state.activeExercises = composeLocalInfiniteSession(state.infiniteFocus);
-  }
-
-  el.phaseExercise.classList.remove("hidden");
-  renderCurrentExercise();
-}
-
-function finishInfiniteSession() {
-  el.phaseExercise.classList.add("hidden");
-  el.phaseSummary.classList.remove("hidden");
-  el.phaseSummary.innerHTML = `
-    <div style="font-size:2.5rem; margin-bottom:0.4rem;">⚡</div>
-    <h3 style="margin-bottom:0.35rem;">Sesión de 10 pasos completada</h3>
-    <p class="modal-desc">Has consolidado vocabulario previo, transformaciones y nuevas estructuras (${state.sessionHits} aciertos).</p>
-    <div style="display:flex; flex-direction:column; gap:0.6rem;">
-      <button id="btn-infinite-again" class="btn-primary full-btn">⚡ Otra sesión (10 pasos nuevos)</button>
-      <button id="btn-summary-exit" class="pill-btn">Volver</button>
-    </div>
-  `;
-  document.getElementById("btn-infinite-again").addEventListener("click", startInfiniteSession);
-  document.getElementById("btn-summary-exit").addEventListener("click", exitLesson);
 }
 
 function exitLesson() {
@@ -1225,7 +1382,7 @@ function exitLesson() {
   window.speechSynthesis.cancel();
   el.activeLessonView.classList.add("hidden");
   el.mainTabs.classList.remove("hidden");
-  activateMainTab(state.returnTab || "path-view");
+  activateMainTab("path-view");
   renderRoadmap();
 }
 
@@ -1244,8 +1401,36 @@ function getActiveExerciseStep() {
   return ex;
 }
 
+async function completeCurrentSession() {
+  if (state.sessionMode === "placement") {
+    finishPlacementTest();
+    return;
+  }
+
+  if (state.activeNode && !state.completedNodes.includes(state.activeNode.id)) {
+    state.completedNodes.push(state.activeNode.id);
+    saveLanguageState();
+  }
+
+  // Comprobar si acaba de completar el ÚLTIMO nodo disponible en toda la Ruta
+  const allNodeIds = getAllCourseUnits().flatMap(u => (u.nodos || []).map(n => n.id));
+  const allCompleted = allNodeIds.length > 0 && allNodeIds.every(id => state.completedNodes.includes(id));
+
+  if (allCompleted) {
+    el.phaseExercise.classList.add("hidden");
+    el.phaseConversation.classList.add("hidden");
+    el.lessonLoading.classList.remove("hidden");
+    const nextSpec = getNextInfiniteTopicSpec();
+    el.lessonLoadingText.textContent = `¡Unidad completada! Creando Unidad ${nextSpec.unitNumber}: ${nextSpec.titulo}...`;
+    await generateAndAppendNextUnit();
+    el.lessonLoading.classList.add("hidden");
+  }
+
+  exitLesson();
+}
+
 // =========================================================================
-// RENDERIZADO DE EJERCICIOS (INCLUYE TRANSFORMACIÓN GRAMATICAL)
+// RENDERIZADO DE EJERCICIOS
 // =========================================================================
 
 function renderCurrentExercise() {
@@ -2059,22 +2244,6 @@ function nextExercise() {
   }
 }
 
-function completeCurrentSession() {
-  if (state.sessionMode === "placement") {
-    finishPlacementTest();
-    return;
-  }
-  if (state.sessionMode === "infinite") {
-    finishInfiniteSession();
-    return;
-  }
-  if (state.activeNode && !state.completedNodes.includes(state.activeNode.id)) {
-    state.completedNodes.push(state.activeNode.id);
-    saveLanguageState();
-  }
-  exitLesson();
-}
-
 // === CONVERSACIÓN POR MISIONES ===
 function startConversationPhase() {
   el.phaseExercise.classList.add("hidden");
@@ -2414,7 +2583,7 @@ function handleSRSResult(card, isOk) {
   });
 }
 
-// === CUADERNO VIVO MINIMALISTA (ACORDEÓN CON PLURAL Y GÉNERO) ===
+// === CUADERNO VIVO MINIMALISTA ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const query = state.notebookSearch.toLowerCase().trim();
@@ -2474,7 +2643,7 @@ function renderNotebook() {
         <div class="acc-header">
           <div class="acc-title-group">
             <span class="acc-main">${escapeHtml(entry.titulo)}</span>
-            <span class="acc-sub">· ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}</span>
+            <span class="acc-sub">· ${escapeHtml(entry.teoria.tabla_verbo?.infinitivo || "")}</span>
           </div>
           <div class="acc-right">
             <span class="acc-chevron">▾</span>
@@ -2482,17 +2651,19 @@ function renderNotebook() {
         </div>
         <div class="acc-body">
           <p style="color:var(--text-muted); margin-bottom:0.5rem;">${escapeHtml(entry.teoria.regla_clave)}</p>
-          <table class="conj-table">
-            <tbody>
-              ${entry.teoria.tabla_verbo.conjugaciones.map(c => `
-                <tr>
-                  <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
-                  <td><strong>${escapeHtml(entry.teoria.tabla_verbo.raiz)}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
-                  <td>${escapeHtml(c.ejemplo)}</td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
+          ${entry.teoria.tabla_verbo?.conjugaciones?.length ? `
+            <table class="conj-table">
+              <tbody>
+                ${entry.teoria.tabla_verbo.conjugaciones.map(c => `
+                  <tr>
+                    <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
+                    <td><strong>${escapeHtml(entry.teoria.tabla_verbo.raiz || "")}</strong><span class="ending-part">${escapeHtml(c.terminacion)}</span></td>
+                    <td>${escapeHtml(c.ejemplo)}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          ` : ""}
         </div>
       </div>
     `).join("");
@@ -2566,8 +2737,6 @@ function setupEventListeners() {
     hideWordTooltip();
   });
 
-  el.btnStartInfinite?.addEventListener("click", startInfiniteSession);
-
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) {
       e.preventDefault();
@@ -2640,6 +2809,7 @@ function setupEventListeners() {
       localStorage.setItem("lc_gemini_model", model);
     }
     updateAiButtonUI();
+    renderRoadmap();
     el.aiModal.classList.add("hidden");
   });
 
@@ -2648,6 +2818,7 @@ function setupEventListeners() {
     localStorage.removeItem("lc_gemini_key");
     el.aiApiKeyInput.value = "";
     updateAiButtonUI();
+    renderRoadmap();
     el.aiModal.classList.add("hidden");
   });
 
@@ -2677,16 +2848,16 @@ function setupEventListeners() {
 
   el.btnClearData?.addEventListener("click", () => {
     const langName = state.course ? state.course.idioma_nombre : "este idioma";
-    if (confirm(`¿Reiniciar progreso, cuaderno y repaso solo de ${langName}? Los demás idiomas no se tocarán.`)) {
+    if (confirm(`¿Reiniciar progreso, unidades generadas, cuaderno y repaso solo de ${langName}?`)) {
       state.completedNodes = [];
       state.notebook = [];
       state.vocabList = [];
       state.srsCards = [];
+      state.generatedUnits = [];
       state.srsPracticeAll = false;
       state.srsIndex = 0;
       saveLanguageState();
       updateBadges();
-      updateInfiniteHint();
       renderNotebook();
       renderSRSView();
       renderRoadmap();
