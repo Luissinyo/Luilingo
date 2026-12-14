@@ -360,7 +360,215 @@ function getLocalizedNodeTitle(nodeMeta) {
   }
   return nodeMeta.titulo || "";
 }
+const GRAMMAR_META_I18N = {
+  "presente": { en: "Present", cs: "Přítomný čas" },
+  "pasado": { en: "Past", cs: "Minulý čas" },
+  "futuro": { en: "Future", cs: "Budoucí čas" },
+  "sustantivo": { en: "Noun", cs: "Podstatné jméno" },
+  "verbo": { en: "Verb", cs: "Sloveso" },
+  "adjetivo": { en: "Adjective", cs: "Přídavné jméno" },
+  "adverbio": { en: "Adverb", cs: "Příslovce" },
+  "preposición": { en: "Preposition", cs: "Předložka" },
+  "conector": { en: "Connector", cs: "Spojka" },
+  "pronombre": { en: "Pronoun", cs: "Zájmeno" },
+  "artículo": { en: "Article", cs: "Člen" },
+  "determinante": { en: "Determiner", cs: "Determinant" },
+  "expresión": { en: "Expression", cs: "Výraz" },
+  "saludo": { en: "Greeting", cs: "Pozdrav" },
+  "descubierta": { en: "Discovered", cs: "Objeveno" }
+};
 
+const PERSON_GLOSS_I18N = {
+  "yo": { en: "I", cs: "já" },
+  "tú/usted": { en: "you", cs: "ty/vy" },
+  "tú": { en: "you", cs: "ty" },
+  "él": { en: "he", cs: "on" },
+  "ella": { en: "she", cs: "ona" },
+  "ello/cosa": { en: "it", cs: "to/ono" },
+  "nosotros": { en: "we", cs: "my" },
+  "vosotros": { en: "you pl.", cs: "vy" },
+  "ellos": { en: "they", cs: "oni" },
+  "ellos/ellas": { en: "they", cs: "oni/ony" }
+};
+
+function translateMetaTerm(text = "") {
+  if (!text || state.uiLang === "es") return text;
+  const low = String(text).trim().toLowerCase();
+  return GRAMMAR_META_I18N[low]?.[state.uiLang] || text;
+}
+
+function translatePersonLabel(persona = "") {
+  if (!persona || state.uiLang === "es") return persona;
+  return persona.replace(/\(([^)]+)\)/g, (_, inner) => {
+    const mapped = PERSON_GLOSS_I18N[inner.trim().toLowerCase()];
+    if (!mapped) return `(${inner})`;
+    return state.uiLang === "en" ? "" : `(${mapped[state.uiLang]})`;
+  }).replace(/\s+/g, " ").trim();
+}
+
+function applyOfflineMetaLocalization(unit) {
+  if (!unit || state.uiLang === "es") return unit;
+  const copy = JSON.parse(JSON.stringify(unit));
+  if (Array.isArray(copy.verbos)) {
+    copy.verbos.forEach(vb => {
+      if (vb.tiempo) vb.tiempo = translateMetaTerm(vb.tiempo);
+      (vb.formas || []).forEach(f => {
+        if (f.persona) f.persona = translatePersonLabel(f.persona);
+      });
+    });
+  }
+  if (Array.isArray(copy.vocabulario)) {
+    copy.vocabulario.forEach(v => {
+      if (v.categoria) v.categoria = translateMetaTerm(v.categoria);
+    });
+  }
+  return copy;
+}
+
+async function translatePayloadWithAI(payloadObj, targetLangCode) {
+  if (!state.aiKey || !navigator.onLine || targetLangCode === "es") return null;
+  const langNames = { en: "English", cs: "Czech (Čeština)" };
+  const targetName = langNames[targetLangCode] || targetLangCode;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+
+  const prompt = `Translate ONLY the Spanish instructional/translation values in this JSON into natural ${targetName}.
+Keep ALL JSON keys, IDs, and target-language examples/words (${state.course?.idioma_nombre || "target language"}) completely unchanged.
+Return ONLY valid JSON with the exact same structure:
+${JSON.stringify(payloadObj)}`;
+
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: prompt }] }],
+        generationConfig: { responseMimeType: "application/json", temperature: 0.1 }
+      })
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    return JSON.parse(raw.replace(/^```json\s*|\s*```$/g, "").trim());
+  } catch (e) {
+    return null;
+  }
+}
+
+async function localizeCourseIndexIfNeeded() {
+  if (!state.course) return;
+  const baseLang = state.course.idioma_base || "es";
+  if (state.uiLang === baseLang) return;
+
+  const cacheKey = `lc_i18n_idx_${state.activeCourseBase}_${state.uiLang}`;
+  const applyIndexMap = (mapData) => {
+    if (!mapData) return;
+    (state.course.secciones || []).forEach((sec, sIdx) => {
+      if (mapData.secciones?.[sIdx]) sec.titulo = mapData.secciones[sIdx];
+      (sec.unidades || []).forEach(u => {
+        if (mapData.unidades?.[u.id]) {
+          u.titulo = mapData.unidades[u.id].titulo || u.titulo;
+          u.descripcion = mapData.unidades[u.id].descripcion || u.descripcion;
+        }
+      });
+    });
+  };
+
+  try {
+    const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
+    if (cached) {
+      applyIndexMap(cached);
+      return;
+    }
+  } catch (e) {}
+
+  if (!state.aiKey || !navigator.onLine) return;
+
+  const slimPayload = {
+    secciones: (state.course.secciones || []).map(s => s.titulo),
+    unidades: Object.fromEntries(
+      (state.course.secciones || []).flatMap(s => s.unidades || []).map(u => [u.id, { titulo: u.titulo, descripcion: u.descripcion }])
+    )
+  };
+
+  const translated = await translatePayloadWithAI(slimPayload, state.uiLang);
+  if (translated) {
+    localStorage.setItem(cacheKey, JSON.stringify(translated));
+    applyIndexMap(translated);
+    renderRoadmap();
+  }
+}
+
+async function localizeUnitIfNeeded(unit) {
+  const baseLang = state.course?.idioma_base || "es";
+  if (!unit || state.uiLang === baseLang) return unit;
+
+  let localized = applyOfflineMetaLocalization(unit);
+  const cacheKey = `lc_i18n_u_${state.activeCourseBase}_${unit.id}_${state.uiLang}`;
+
+  const mergeUnitTranslation = (uObj, tr) => {
+    if (!tr) return uObj;
+    if (tr.titulo) uObj.titulo = tr.titulo;
+    if (tr.descripcion) uObj.descripcion = tr.descripcion;
+    if (uObj.teoria && tr.regla_clave) uObj.teoria.regla_clave = tr.regla_clave;
+    if (Array.isArray(uObj.teoria?.conectores) && Array.isArray(tr.conectores)) {
+      uObj.teoria.conectores.forEach((c, i) => { if (tr.conectores[i]) c.funcion = tr.conectores[i]; });
+    }
+    if (Array.isArray(uObj.verbos) && Array.isArray(tr.verbos)) {
+      uObj.verbos.forEach((vb, i) => {
+        if (tr.verbos[i]?.traduccion) vb.traduccion = tr.verbos[i].traduccion;
+        (vb.formas || []).forEach((f, j) => {
+          if (tr.verbos[i]?.ejemplos?.[j]) f.ejemplo_es = tr.verbos[i].ejemplos[j];
+        });
+      });
+    }
+    if (Array.isArray(uObj.vocabulario) && Array.isArray(tr.vocabulario)) {
+      uObj.vocabulario.forEach((v, i) => {
+        if (tr.vocabulario[i]?.traduccion) v.traduccion = tr.vocabulario[i].traduccion;
+        if (tr.vocabulario[i]?.ejemplo_es) v.ejemplo_es = tr.vocabulario[i].ejemplo_es;
+      });
+    }
+    if (Array.isArray(uObj.frases) && Array.isArray(tr.frases)) {
+      uObj.frases.forEach((f, i) => {
+        if (tr.frases[i]?.es) f.es = tr.frases[i].es;
+        if (tr.frases[i]?.nota) f.nota = tr.frases[i].nota;
+      });
+    }
+    return uObj;
+  };
+
+  try {
+    const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
+    if (cached) return mergeUnitTranslation(localized, cached);
+  } catch (e) {}
+
+  if (!state.aiKey || !navigator.onLine) return localized;
+
+  const slimUnit = {
+    titulo: localized.titulo,
+    descripcion: localized.descripcion,
+    regla_clave: localized.teoria?.regla_clave || "",
+    conectores: (localized.teoria?.conectores || []).map(c => c.funcion),
+    verbos: (localized.verbos || []).map(vb => ({
+      traduccion: vb.traduccion || "",
+      ejemplos: (vb.formas || []).map(f => f.ejemplo_es || "")
+    })),
+    vocabulario: (localized.vocabulario || []).map(v => ({
+      traduccion: v.traduccion || "",
+      ejemplo_es: v.ejemplo_es || ""
+    })),
+    frases: (localized.frases || []).map(f => ({
+      es: f.es || "",
+      nota: f.nota || ""
+    }))
+  };
+
+  const translated = await translatePayloadWithAI(slimUnit, state.uiLang);
+  if (translated) {
+    localStorage.setItem(cacheKey, JSON.stringify(translated));
+    localized = mergeUnitTranslation(localized, translated);
+  }
+  return localized;
+}
 function t(key, vars = {}) {
   const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
   let str = dict[key] || UI_STRINGS.es[key] || key;
@@ -668,27 +876,28 @@ async function loadCourseIndex(basePath) {
   try {
     const res = await fetch(`./${state.activeCourseBase}/index.json`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    state.course = await res.json();
+  state.course = await res.json();
+  await localizeCourseIndexIfNeeded();
 
-    const langKey = state.course.idioma_codigo || state.activeCourseBase;
-    loadLanguageState(langKey);
-    enrichSavedVocabFromGlossary();
+  const langKey = state.course.idioma_codigo || state.activeCourseBase;
+  loadLanguageState(langKey);
+  enrichSavedVocabFromGlossary();
 
-    state.notebookSearch = "";
-    if (el.nbSearch) el.nbSearch.value = "";
-    state.srsPracticeAll = false;
-    state.srsIndex = 0;
+  state.notebookSearch = "";
+  if (el.nbSearch) el.nbSearch.value = "";
+  state.srsPracticeAll = false;
+  state.srsIndex = 0;
 
-    if (!el.activeLessonView.classList.contains("hidden")) {
-      exitLesson();
-    }
+  if (!el.activeLessonView.classList.contains("hidden")) {
+    exitLesson();
+  }
 
-    populateVoiceSelector();
-    updateBadges();
-    renderNotebook();
-    renderSRSView();
-    await checkOfflineStatus();
-    renderRoadmap();
+  populateVoiceSelector();
+  updateBadges();
+  renderNotebook();
+  renderSRSView();
+  await checkOfflineStatus();
+  renderRoadmap();
   } catch (e) {
     el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el índice de este idioma. Conéctate a internet la primera vez para guardarlo.</p>`;
   }
@@ -699,15 +908,16 @@ function getUnitFileUrl(unitMeta) {
 }
 
 async function loadUnitData(unitMeta) {
-  if (!unitMeta.archivo) return unitMeta;
-  if (state.unitCache[unitMeta.id]) return state.unitCache[unitMeta.id];
+  const cacheKey = `${unitMeta.id}::${state.uiLang}`;
+  if (!unitMeta.archivo) return localizeUnitIfNeeded(unitMeta);
+  if (state.unitCache[cacheKey]) return state.unitCache[cacheKey];
 
   const url = getUnitFileUrl(unitMeta);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`No se pudo descargar ${unitMeta.archivo}`);
   const fullData = await res.json();
-  const merged = { ...unitMeta, ...fullData };
-  state.unitCache[unitMeta.id] = merged;
+  const merged = await localizeUnitIfNeeded({ ...unitMeta, ...fullData });
+  state.unitCache[cacheKey] = merged;
   return merged;
 }
 
@@ -4240,7 +4450,7 @@ function renderNotebook() {
           </div>
           <div class="acc-body">
             <div class="acc-meta-row">
-              <span class="cat-chip">${escapeHtml(v.categoria)}</span>
+              <span class="cat-chip">${escapeHtml(translateMetaTerm(v.categoria))}</span>
               ${(showGender && v.genero) ? `<span class="cat-chip">${escapeHtml(v.genero)}</span>` : ""}
               ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
@@ -4392,13 +4602,12 @@ function setupEventListeners() {
     el.aiModal.classList.remove("hidden");
   });
 
-  el.uiLangSelect?.addEventListener("change", (e) => {
+  el.uiLangSelect?.addEventListener("change", async (e) => {
     state.uiLang = e.target.value;
     localStorage.setItem("lc_ui_lang", state.uiLang);
+    state.unitCache = {};
     applyTranslations();
-    renderRoadmap();
-    renderNotebook();
-    renderSRSView();
+    await loadCourseIndex(state.activeCourseBase);
   });
 
   el.uiThemeSelect?.addEventListener("change", (e) => {
