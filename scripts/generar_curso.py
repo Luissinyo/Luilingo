@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Generador modular v2 para LinguaCore:
-Unidades densas (20 palabras + verbos conjugados + 16 frases completas naturales + 5 nodos x 3 rondas).
+Unidades cohesivas en 3 bloques (20 palabras + verbos + 16 frases completas + glosario puente + traducciones nativas).
 """
 
 import argparse
@@ -25,6 +25,13 @@ IDIOMAS_CONFIG = {
         "codigo": "en-GB",
         "objetivo_palabras": 1500,
         "notas_idioma": "Sujeto obligatorio siempre (I, you, he, it...). 'To be' significa tanto ser como estar. Sin género gramatical en sustantivos. Auxiliares do/does/did para negar y preguntar.",
+        "pistas_idioma": [
+            "the", "and", "you", "that", "this", "from", "with", "have", "are", "is", "am",
+            "hello", "hi", "bye", "goodbye", "please", "thanks", "thank", "sorry", "excuse",
+            "yes", "my", "your", "his", "her", "our", "their", "they", "she", "he", "we",
+            "here", "there", "good", "morning", "night", "fine", "welcome", "name", "what",
+            "where", "who", "how", "want", "need", "like", "not", "don't", "doesn't"
+        ],
         "reglas_motor": {
             "sujeto_obligatorio": True,
             "detectar_tiempos_en": True,
@@ -49,9 +56,8 @@ FASES_META = {
     5: ("Fase 5: Profundización Continua", "#ec4899"),
 }
 
-# (unidad, fase, titulo, verbos_clave, foco)
 TEMARIO_BASE = [
-    # FASE 1 (U1-U12): Conversación básica cuanto antes + 12 verbos motor en presente
+    # FASE 1 (U1-U12)
     (1, 1, "Presentarse, saludos y ser/estar", "to be (am, is, are)", "Saludos, cortesía, pronombres yo/tú/él/ella, verbo ser/estar afirmativo, origen y estados básicos."),
     (2, 1, "Esto, eso, negar y preguntar con ser/estar", "to be (negativo y preguntas)", "Señaladores (esto/eso, aquí/allí), adjetivos cotidianos, negar y preguntar con ser/estar."),
     (3, 1, "Querer y necesitar en el día a día", "to want, to need", "Pedir cosas reales (agua, café, ayuda, comida, tiempo), artículos básicos y frases afirmativas."),
@@ -65,7 +71,7 @@ TEMARIO_BASE = [
     (11, 1, "Tercera persona (él/ella) y familia", "3ª persona (-s, has, doesn't)", "Hablar de amigos y familia usando correctamente la 3ª persona singular en afirmativo y negativo."),
     (12, 1, "Nosotros/ellos y conversación completa", "presente completo (todas las personas)", "Integrar los 12 verbos motor en una charla natural de presentación, rutina y planes."),
 
-    # FASE 2 (U13-U30): Vocabulario de alta frecuencia, plurales, género, mundo real
+    # FASE 2 (U13-U30)
     (13, 2, "Plurales regulares e irregulares", "to see, to find", "Plurales regulares (-s/-es) e irregulares frecuentes (people, men, women, children) en contexto."),
     (14, 2, "Pronombres objeto y relaciones", "to help, to call, to meet", "Me, te, lo, la, nos, les detrás de verbos y preposiciones en conversaciones cotidianas."),
     (15, 2, "La hora, horarios y frecuencia", "to start, to finish, to wake up", "Decir la hora, siempre/a veces/nunca, temprano/tarde y organizar el día."),
@@ -85,7 +91,7 @@ TEMARIO_BASE = [
     (29, 2, "Viajes, trenes y aeropuertos", "to travel, to arrive, to leave", "Billetes, maletas, retrasos, reservas y horarios de viaje."),
     (30, 2, "Causa, consecuencia y síntesis", "to try, to remember, to forget", "Unir ideas con because, so, then y resolver escenas prácticas completas."),
 
-    # FASE 3 (U31-U48): Tiempos verbales complejos y relatos
+    # FASE 3 (U31-U48)
     (31, 3, "Pasado de ser y estar", "was / were (afirm., neg., preg.)", "Describir dónde estabas y cómo fueron situaciones pasadas."),
     (32, 3, "Pasado simple regular", "pasado regular (-ed)", "Contar acciones terminadas ayer/la semana pasada y pronunciación de -ed."),
     (33, 3, "Pasado irregular esencial I", "went, had, did, said, saw", "Los verbos irregulares más frecuentes en relatos cotidianos."),
@@ -105,7 +111,7 @@ TEMARIO_BASE = [
     (47, 3, "Secuencia narrativa y biografía", "to grow up, to move, to become", "Encadenar historias con primero, luego, después, antes y finalmente."),
     (48, 3, "Gimnasio total de tiempos verbales", "presente / pasado / futuro / perfecto", "Saltar con soltura entre los 4 tiempos principales con la misma frase."),
 
-    # FASE 4 (U49-U65): Cohesión, matices y registro nativo
+    # FASE 4 (U49-U65)
     (49, 4, "Contraste y concesión", "although, though, however, despite", "Matizar argumentos y contraponer ideas con naturalidad."),
     (50, 4, "Condicional real (1º condicional)", "if + presente -> will/can", "Negociar condiciones reales, advertencias y consecuencias."),
     (51, 4, "Condicional hipotético (2º cond.)", "if + pasado -> would/could", "Imaginar situaciones irreales, deseos y consejos (If I were you...)."),
@@ -128,11 +134,14 @@ TEMARIO_BASE = [
 SPANISH_HINTS = {
     "hola", "adios", "adiós", "gracias", "por", "favor", "buenos", "buenas", "dias", "días",
     "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "tu", "él",
-    "ella", "nosotros", "ellos", "soy", "eres", "es", "estoy", "estás", "está", "son",
-    "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "el", "la", "los", "las", "un",
-    "una", "de", "del", "en", "con", "sin", "para", "que", "qué", "cómo", "como", "muy",
-    "bien", "mal", "agua", "café", "tiempo", "tengo", "quiero", "necesito", "mi", "pero",
-    "porque", "aunque", "hoy", "mañana", "ayer", "frío", "calor", "cansado", "feliz"
+    "ella", "nosotros", "ellos", "soy", "eres", "es", "estoy", "estás", "está", "somos",
+    "estamos", "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "ahí", "ahi",
+    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "en", "con",
+    "para", "que", "qué", "cómo", "como", "dónde", "donde", "quién", "quien", "muy",
+    "bien", "mal", "agua", "café", "tiempo", "tengo", "quiero", "necesito", "mi", "mis",
+    "su", "sus", "pero", "porque", "aunque", "hoy", "mañana", "ayer", "frío", "calor",
+    "cansado", "cansada", "feliz", "llamo", "nombre", "encantado", "encantada", "hasta",
+    "luego", "mucho", "gusto", "españa", "usted", "ustedes"
 }
 
 
@@ -149,7 +158,10 @@ def puntaje_espanol(texto: str) -> int:
 def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
     if not texto:
         return 0
-    return sum(2 for p in re.findall(r"[a-zA-ZÀ-ÿ']+", texto.lower()) if p in vocab_objetivo)
+    return sum(
+        2 for p in re.findall(r"[a-zA-ZÀ-ÿ']+", texto.lower())
+        if p in vocab_objetivo and p not in SPANISH_HINTS
+    )
 
 
 def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
@@ -160,11 +172,25 @@ def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> b
     return (es_en_obj > es_en_es and obj_en_es >= obj_en_obj) or (obj_en_es > obj_en_obj and es_en_obj >= es_en_es)
 
 
+def es_sin_traducir(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
+    if not texto_obj or not texto_es:
+        return True
+    t1 = re.sub(r"[^a-z0-9]+", " ", texto_obj.lower()).strip()
+    t2 = re.sub(r"[^a-z0-9]+", " ", texto_es.lower()).strip()
+    if t1 == t2 and len(t1.split()) >= 2:
+        return True
+    return puntaje_espanol(texto_es) == 0 and puntaje_objetivo(texto_es, vocab_objetivo) >= 4
+
+
 def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={api_key}"
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.35, "maxOutputTokens": 8192}
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "temperature": 0.35,
+            "maxOutputTokens": 8192
+        }
     }
     req = urllib.request.Request(
         url, data=json.dumps(payload).encode("utf-8"),
@@ -199,7 +225,6 @@ def obtener_spec_unidad(num: int) -> tuple[int, int, str, str, str]:
     for item in TEMARIO_BASE:
         if item[0] == num:
             return item
-    # Expansión ilimitada a partir de la Unidad 66
     temas_extra = [
         ("Noticias, sociedad y debate", "verbos de opinión y matiz", "Vocabulario actual, argumentación y matices avanzados."),
         ("Ciencia, tecnología y proyectos", "verbos técnicos y procesos", "Explicar problemas técnicos, soluciones y sistemas."),
@@ -217,7 +242,7 @@ def construir_prompt_unidad(cfg: dict, num: int, fase: int, titulo: str, verbos_
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
 
     return f"""Eres un diseñador curricular experto en adquisición de idiomas para hispanohablantes.
-Diseña la Unidad {num} del curso de {cfg['nombre']} ({cfg['codigo']}) optimizada para aprender MUCHO vocabulario útil, dominar verbos/conjugaciones y practicar FRASES COMPLETAS naturales.
+Diseña la Unidad {num} del curso de {cfg['nombre']} ({cfg['codigo']}) optimizada para conectar vocabulario, verbos/conjugaciones y FRASES COMPLETAS naturales en 3 bloques progresivos.
 
 CONTEXTO:
 - Fase: {fase_titulo}
@@ -229,17 +254,16 @@ CONTEXTO:
   {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}
 
 REGLAS CRÍTICAS DE CALIDAD:
-1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas como "I am name", "No, hi.", "Yes, hello." o "Hello, please.". Si necesitas una palabra puente mínima ("my", "a", "is") para que la frase sea real, úsala.
-2. NUNCA incluyas notas internas entre paréntesis en traducciones al español (como "(primitivo)" o "(literal)").
-3. En "vocabulario", incluye EXACTAMENTE 18 a 20 palabras NUEVAS de altísima frecuencia (con "ipa" y "aprox" en español, y "ejemplo" EN {cfg['nombre']} + "ejemplo_es" EN ESPAÑOL).
-4. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes para esta unidad (cada forma con su ejemplo natural en {cfg['nombre']} y traducción en español).
-5. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS con sentido real (que repitan y combinen los verbos y vocabulario de la unidad con palabras previas). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (traducción natural AL ESPAÑOL), "es_alt" (1-2 variantes válidas en español), "nota" (en español) y "nativa" (variante coloquial EN {cfg['nombre']}, o "" si ya es muy natural).
-6. En "ejercicios_verbo", incluye 5 huecos centrados en conjugar el verbo ("frase_con_hueco" con "___", "infinitivo", "palabra_objetivo", "solucion" = frase completa EN {cfg['nombre']}, "soluciones_alternativas" con sinónimos válidos si los hay).
-7. En "transformaciones", incluye 4 transformaciones claras (persona, negativo, pregunta, plural/género o tiempo verbal).
-8. En "rafagas", incluye 1 ráfaga verbal/estructural de 4 pasos cortos cambiando persona, polaridad o tiempo del mismo verbo.
-9. En "conversacion", incluye una charla práctica de {misiones_cnt} misiones adaptada exactamente al nivel de la Unidad {num} (en U1–U4 muy guiada y corta, desde U5 más fluida) con 3 "turnos_locales" offline.
-10. PROTOCOLO COHESIVO EN 3 BLOQUES: Ordena las 18-20 palabras de "vocabulario" en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio. Etiqueta cada frase en "frases" con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases).
-11. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
+1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas como "I am name", "No, hi.", "Yes, hello." o "Hello, please.".
+2. IDIOMA ESTRICTO POR CAMPO: NUNCA escribas {cfg['nombre']} dentro de los campos "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" o "ejemplo_nativo_es": esos campos van SIEMPRE en español natural sin notas entre paréntesis como "(primitivo)" o "(literal)".
+3. PROTOCOLO COHESIVO EN 3 BLOQUES: Ordena las 18-20 palabras NUEVAS de "vocabulario" en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio.
+4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
+5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español).
+6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN ESPAÑOL), "es_alt" (1-2 variantes EN ESPAÑOL), "nota" (EN ESPAÑOL), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL ESPAÑOL de "nativa", o "" si "nativa" está vacía).
+7. En "ejercicios_verbo", incluye 5 huecos de conjugación ("frase_con_hueco" con "___", "infinitivo", "palabra_objetivo", "solucion" = frase completa EN {cfg['nombre']}, "solucion_es" = traducción completa AL ESPAÑOL).
+8. En "transformaciones", incluye 4 transformaciones claras (con "solucion_es" y "version_nativa_es" en español).
+9. En "rafagas", incluye 1 ráfaga de 4 pasos cambiando persona, polaridad o tiempo del mismo verbo.
+10. En "conversacion", incluye una charla de {misiones_cnt} misiones adaptada a la Unidad {num} con 3 "turnos_locales", "ejemplo_nativo" y "ejemplo_nativo_es".
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
@@ -250,7 +274,7 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
   "descripcion": "1 frase concisa en español (máx 95 caracteres)",
   "color": "{color}",
   "teoria": {{
-    "regla_clave": "Explicación práctica y clara en español (2-3 frases). Si hablas de 'to be', recuerda indicar ser Y estar.",
+    "regla_clave": "Explicación práctica y clara en español (2-3 frases). Si hablas de 'to be', indica ser Y estar.",
     "conectores": [
       {{ "palabra": "conector o marcador EN {cfg['nombre']}", "funcion": "función en español", "uso": "frase natural EN {cfg['nombre']}" }}
     ]
@@ -261,7 +285,7 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
       "traduccion": "en español",
       "tiempo": "Presente | Pasado | Futuro | ...",
       "formas": [
-        {{ "persona": "I (yo)", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "en español" }}
+        {{ "persona": "I (yo)", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "traducción AL ESPAÑOL" }}
       ]
     }}
   ],
@@ -279,7 +303,7 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
     }}
   ],
   "glosario_extra": {{
-    "ejemplo_palabra_puente": {{ "traduccion": "en español", "ipa": "/.../", "aprox": "..." }}
+    "palabra_puente": {{ "traduccion": "en español", "ipa": "/.../", "aprox": "..." }}
   }},
   "frases": [
     {{
@@ -288,7 +312,8 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
       "es": "traducción natural AL ESPAÑOL",
       "es_alt": ["otra traducción válida AL ESPAÑOL"],
       "nota": "nota breve en español",
-      "nativa": "variante más coloquial EN {cfg['nombre']} o vacío"
+      "nativa": "variante más coloquial EN {cfg['nombre']} o vacío",
+      "nativa_es": "traducción natural AL ESPAÑOL de nativa (o vacío)"
     }}
   ],
   "ejercicios_verbo": [
@@ -298,6 +323,7 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
       "infinitivo": "verbo base EN {cfg['nombre']}",
       "palabra_objetivo": "forma conjugada EN {cfg['nombre']}",
       "solucion": "frase completa EN {cfg['nombre']}",
+      "solucion_es": "traducción completa AL ESPAÑOL",
       "soluciones_alternativas": [],
       "nota_gramatical": "en español"
     }}
@@ -308,19 +334,21 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
       "orden": "orden clara en español",
       "etiqueta": "ej. I → She | Afirmativo → Negativo | Singular → Plural",
       "solucion": "frase transformada EN {cfg['nombre']}",
+      "solucion_es": "traducción completa AL ESPAÑOL de solucion",
       "soluciones_alternativas": [],
       "nota_gramatical": "en español",
-      "version_nativa": "variante natural EN {cfg['nombre']}"
+      "version_nativa": "variante natural EN {cfg['nombre']}",
+      "version_nativa_es": "traducción AL ESPAÑOL de version_nativa"
     }}
   ],
   "rafagas": [
     {{
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
-        {{ "prompt_es": "frase 1 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "" }},
-        {{ "prompt_es": "frase 2 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "" }},
-        {{ "prompt_es": "frase 3 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "" }},
-        {{ "prompt_es": "frase 4 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "" }}
+        {{ "prompt_es": "frase 1 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 2 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 3 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 4 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }}
       ]
     }}
   ],
@@ -331,7 +359,8 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
     ],
     "pregunta_inicial": "pregunta inicial natural EN {cfg['nombre']}",
     "turnos_locales": ["réplica 1 EN {cfg['nombre']}", "réplica 2 EN {cfg['nombre']}", "despedida EN {cfg['nombre']}"],
-    "ejemplo_nativo": "respuesta modelo natural EN {cfg['nombre']}"
+    "ejemplo_nativo": "respuesta modelo natural EN {cfg['nombre']}",
+    "ejemplo_nativo_es": "traducción AL ESPAÑOL de ejemplo_nativo"
   }}
 }}"""
 
@@ -363,7 +392,7 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
         if re.search(pat, blob):
             raise ValueError(f"Frase artificial detectada ({pat}).")
 
-    vocab_objetivo = set(vocab_extra or set())
+    vocab_objetivo = set(vocab_extra or set()) | set(cfg.get("pistas_idioma") or [])
     for v in vocab:
         for tok in re.findall(r"[a-zA-ZÀ-ÿ']+", (v.get("palabra") or "").lower()):
             vocab_objetivo.add(tok)
@@ -379,6 +408,8 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
             f["objetivo"], f["es"] = f["es"], f["objetivo"]
             f["es_alt"] = []
             reparados += 1
+        if es_sin_traducir(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo):
+            raise ValueError(f"Frase sin traducir al español: {f.get('objetivo')} / {f.get('es')}")
 
     for ev in data.get("ejercicios_verbo", []):
         hueco = ev.get("frase_con_hueco") or ""
@@ -402,6 +433,7 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
     data.setdefault("ejercicios_verbo", [])
     data.setdefault("rafagas", [])
     return data, reparados
+
 
 def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
     archivos = sorted(
@@ -431,10 +463,10 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
                 glosario_base[w] = t
 
         for k_extra, val_extra in (u.get("glosario_extra") or {}).items():
-         w = k_extra.strip().lower()
-         t = val_extra.get("traduccion", "") if isinstance(val_extra, dict) else str(val_extra)
-         if w and t and w not in glosario_base:
-             glosario_base[w] = t.strip()
+            w = k_extra.strip().lower()
+            t = val_extra.get("traduccion", "") if isinstance(val_extra, dict) else str(val_extra)
+            if w and t and w not in glosario_base:
+                glosario_base[w] = t.strip()
 
         nodos_ligeros = []
         for n in u.get("nodos", []):
@@ -486,17 +518,34 @@ def main():
     parser.add_argument("--hasta", type=int, default=6)
     parser.add_argument("--modelo", default="gemini-3.5-flash-lite")
     parser.add_argument("--forzar", action="store_true")
+    parser.add_argument("--reparar", action="store_true", help="Audita y corrige inversiones en u*.json existentes")
     parser.add_argument("--pausa", type=float, default=2.5)
     args = parser.parse_args()
+
+    cfg = IDIOMAS_CONFIG[args.idioma]
+    lang_dir = IDIOMAS_DIR / cfg["id"]
+    lang_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.reparar:
+        for ufile in sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1))):
+            num = int(re.search(r"u(\d+)\.json$", ufile.name).group(1))
+            u = json.loads(ufile.read_text(encoding="utf-8"))
+            try:
+                u_ok, rep = validar_y_sanear_unidad(u, cfg, num, int(u.get("etapa_num", 1)), u.get("titulo", "").split(": ", 1)[-1])
+                if rep:
+                    ufile.write_text(json.dumps(u_ok, ensure_ascii=False, indent=2), encoding="utf-8")
+                    print(f"🔧 {ufile.name}: {rep} par(es) invertido(s) corregido(s).")
+                else:
+                    print(f"✓ {ufile.name}: OK")
+            except ValueError as err:
+                print(f"⚠️  {ufile.name} necesita regenerarse (--desde {num} --hasta {num} --forzar): {err}")
+        reconstruir_indice_y_catalogo(cfg, lang_dir)
+        return
 
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         print('❌ Falta GEMINI_API_KEY. En PowerShell: $env:GEMINI_API_KEY="TU_CLAVE"')
         sys.exit(1)
-
-    cfg = IDIOMAS_CONFIG[args.idioma]
-    lang_dir = IDIOMAS_DIR / cfg["id"]
-    lang_dir.mkdir(parents=True, exist_ok=True)
 
     print(f"🚀 Generando {cfg['nombre']} v2 · Unidades {args.desde} a {args.hasta} ({args.modelo})...\n")
 

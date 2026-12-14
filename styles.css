@@ -396,10 +396,24 @@ select {
 .rafaga-prompt { font-size: 1.18rem; font-weight: 700; color: var(--text); }
 .rafaga-hint { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.25rem; }
 
-/* === FRASE INTERACTIVA === */
+/* === FRASE INTERACTIVA Y RESALTADO ÁMBAR DE PALABRAS NUEVAS === */
 .target-sentence-box { font-size: 1.22rem; line-height: 1.8; font-weight: 600; }
 .word-token { cursor: pointer; border-bottom: 1.5px dotted rgba(56, 189, 248, 0.65); padding: 1px 2px; border-radius: 4px; display: inline-block; }
 .word-token:hover, .word-token.active-word { background: rgba(56, 189, 248, 0.18); color: var(--accent); }
+
+.word-token.word-new {
+  color: var(--warning);
+  background: rgba(245, 158, 11, 0.12);
+  border-bottom: 1.5px solid var(--warning);
+  padding: 1px 4px;
+  border-radius: 5px;
+}
+
+.word-token.word-new:hover,
+.word-token.word-new.active-word {
+  background: rgba(245, 158, 11, 0.24);
+  color: #fde68a;
+}
 
 .word-tooltip {
   position: fixed;
@@ -415,6 +429,19 @@ select {
   max-width: 260px;
   text-align: center;
   pointer-events: none;
+}
+
+.tt-new-badge {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--warning);
+  background: rgba(245, 158, 11, 0.16);
+  padding: 0.08rem 0.42rem;
+  border-radius: 99px;
+  margin-bottom: 0.25rem;
 }
 
 .tt-trans { font-weight: 700; }
@@ -455,7 +482,7 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
 .link-danger { background: transparent; border: none; color: var(--text-muted); font-size: 0.82rem; cursor: pointer; text-decoration: underline; }
 .link-danger:hover { color: var(--error); }
 
-/* === FEEDBACK === */
+/* === FEEDBACK Y TRADUCCIONES === */
 .feedback-panel { margin-top: 1.25rem; padding: 1.1rem; border-radius: var(--radius); background: var(--surface); border-left: 4px solid var(--border); }
 .feedback-panel.correct { border-left-color: var(--success); }
 .feedback-panel.almost { border-left-color: var(--warning); }
@@ -464,6 +491,7 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
 
 .diff-box { font-size: 0.96rem; padding-bottom: 0.65rem; margin-bottom: 0.65rem; border-bottom: 1px solid var(--border); }
 .sol-audio-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-top: 0.45rem; }
+.sol-translation-es { font-size: 0.86rem; color: var(--text-muted); margin-top: 0.3rem; }
 .word-ok { color: var(--success); font-weight: 600; }
 .word-err { color: var(--error); text-decoration: line-through; font-weight: 600; }
 .word-typo { color: var(--warning); text-decoration: underline wavy var(--warning); font-weight: 600; }
@@ -479,6 +507,7 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
 .native-strip { margin-top: 0.75rem; padding: 0.6rem 0.8rem; background: rgba(16, 185, 129, 0.08); border-radius: 8px; font-size: 0.88rem; }
 .native-strip-content { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
 .native-label { color: var(--success); font-weight: 700; margin-right: 0.3rem; }
+.native-trans-es { font-size: 0.82rem; color: var(--text-muted); margin-top: 0.2rem; }
 
 /* === CONVERSACIÓN POR MISIONES === */
 .missions-bar { display: flex; flex-direction: column; gap: 0.35rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0.75rem 0.9rem; margin-bottom: 0.85rem; font-size: 0.84rem; }
@@ -549,30 +578,3 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
 .modal-status { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.85rem; }
 .modal-actions { display: flex; justify-content: space-between; align-items: center; }
 .empty-state { color: var(--text-muted); text-align: center; padding: 2.5rem 1rem; font-size: 0.92rem; }
-/* === RESALTADO DE PALABRAS NO APRENDIDAS TODAVÍA === */
-.word-token.word-new {
-  color: var(--warning);
-  background: rgba(245, 158, 11, 0.12);
-  border-bottom: 1.5px solid var(--warning);
-  padding: 1px 4px;
-  border-radius: 5px;
-}
-
-.word-token.word-new:hover,
-.word-token.word-new.active-word {
-  background: rgba(245, 158, 11, 0.24);
-  color: #fde68a;
-}
-
-.tt-new-badge {
-  display: inline-block;
-  font-size: 0.68rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--warning);
-  background: rgba(245, 158, 11, 0.16);
-  padding: 0.08rem 0.42rem;
-  border-radius: 99px;
-  margin-bottom: 0.25rem;
-}
