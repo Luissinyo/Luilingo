@@ -2,11 +2,14 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Luilingo</title>
   <meta name="theme-color" content="#060913" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=34" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=35" />
 </head>
 <body>
   <header class="topbar">
@@ -23,9 +26,20 @@
 
   <nav class="tabs" id="main-tabs">
     <div class="tabs-pill-bar">
-      <button class="tab-btn active" data-tab="path-view"><span data-i18n="tab_path">Ruta</span></button>
-      <button class="tab-btn" data-tab="notebook-view"><span data-i18n="tab_notebook">Cuaderno</span> <span id="notebook-count" class="badge">0</span></button>
-      <button class="tab-btn" data-tab="review-view"><span data-i18n="tab_review">Repaso</span> <span id="review-count" class="badge warning">0</span></button>
+      <button class="tab-btn active" data-tab="path-view">
+        <span class="tab-icon">🗺️</span>
+        <span data-i18n="tab_path">Ruta</span>
+      </button>
+      <button class="tab-btn" data-tab="notebook-view">
+        <span class="tab-icon">📓</span>
+        <span data-i18n="tab_notebook">Cuaderno</span>
+        <span id="notebook-count" class="badge">0</span>
+      </button>
+      <button class="tab-btn" data-tab="review-view">
+        <span class="tab-icon">🧠</span>
+        <span data-i18n="tab_review">Repaso</span>
+        <span id="review-count" class="badge warning">0</span>
+      </button>
     </div>
   </nav>
 
@@ -303,6 +317,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=34"></script>
+  <script src="app.js?v=35"></script>
 </body>
 </html>
