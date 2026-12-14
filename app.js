@@ -85,7 +85,37 @@ const UI_STRINGS = {
     next_round_btn: "Siguiente ronda ({a}/{b}) →",
     stat_accuracy: "Precisión",
     stat_rounds: "Rondas",
-    stat_new: "Nuevas"
+    stat_new: "Nuevas",
+    badge_match: "Emparejar",
+    badge_match_audio: "Emparejar · Audio",
+    badge_order: "Ordenar frase",
+    badge_new_word: "Nueva palabra",
+    badge_listen: "Oído",
+    badge_verb: "Conjugar verbo",
+    badge_cloze: "Completar",
+    badge_transform: "Transformación",
+    badge_burst: "Ráfaga verbal",
+    badge_produce: "Producir frase",
+    badge_translate: "Traducir",
+    badge_dictation: "Dictado",
+    badge_speak: "Pronunciar",
+    badge_build: "Construir",
+    badge_retry: "🔄 Repaso",
+    prompt_match_text: "Une cada palabra con su significado:",
+    prompt_match_audio: "Escucha cada audio y únelo con su palabra escrita:",
+    prompt_listen_choose: "Escucha y elige su significado:",
+    prompt_order_in: "Ordena en {lang}:",
+    prompt_express_in: "Exprésalo en {lang}:",
+    prompt_translate_base: "Traduce:",
+    prompt_listen_write: "Escucha y escribe en {lang}:",
+    prompt_read_speak: "Lee y repite en voz alta:",
+    prompt_translate_to: "Traduce al {lang}:",
+    prompt_produce_in: "Produce en {lang}:",
+    node_bloque_1: "Bloque 1 · Base",
+    node_bloque_2: "Bloque 2 · Estructuras",
+    node_bloque_3: "Bloque 3 · Conexión",
+    node_contexto: "Fluidez y Voz",
+    node_conversacion: "Charla práctica"
   },
   en: {
     tab_path: "Path",
@@ -163,7 +193,37 @@ const UI_STRINGS = {
     next_round_btn: "Next round ({a}/{b}) →",
     stat_accuracy: "Accuracy",
     stat_rounds: "Rounds",
-    stat_new: "New"
+    stat_new: "New",
+    badge_match: "Match",
+    badge_match_audio: "Match · Audio",
+    badge_order: "Arrange sentence",
+    badge_new_word: "New word",
+    badge_listen: "Listening",
+    badge_verb: "Conjugate verb",
+    badge_cloze: "Fill in",
+    badge_transform: "Transformation",
+    badge_burst: "Verb burst",
+    badge_produce: "Produce sentence",
+    badge_translate: "Translate",
+    badge_dictation: "Dictation",
+    badge_speak: "Pronounce",
+    badge_build: "Build",
+    badge_retry: "🔄 Review",
+    prompt_match_text: "Match each word with its meaning:",
+    prompt_match_audio: "Listen to each audio and match it with the word:",
+    prompt_listen_choose: "Listen and choose its meaning:",
+    prompt_order_in: "Arrange in {lang}:",
+    prompt_express_in: "Express in {lang}:",
+    prompt_translate_base: "Translate:",
+    prompt_listen_write: "Listen and write in {lang}:",
+    prompt_read_speak: "Read and repeat aloud:",
+    prompt_translate_to: "Translate into {lang}:",
+    prompt_produce_in: "Produce in {lang}:",
+    node_bloque_1: "Block 1 · Core",
+    node_bloque_2: "Block 2 · Structures",
+    node_bloque_3: "Block 3 · Connection",
+    node_contexto: "Fluency & Voice",
+    node_conversacion: "Practice chat"
   },
   cs: {
     tab_path: "Trasa",
@@ -241,9 +301,65 @@ const UI_STRINGS = {
     next_round_btn: "Další kolo ({a}/{b}) →",
     stat_accuracy: "Přesnost",
     stat_rounds: "Kola",
-    stat_new: "Nová"
+    stat_new: "Nová",
+    badge_match: "Párování",
+    badge_match_audio: "Párování · Audio",
+    badge_order: "Seřadit větu",
+    badge_new_word: "Nové slovíčko",
+    badge_listen: "Poslech",
+    badge_verb: "Časovat sloveso",
+    badge_cloze: "Doplnit",
+    badge_transform: "Transformace",
+    badge_burst: "Slovesná série",
+    badge_produce: "Vytvořit větu",
+    badge_translate: "Přeložit",
+    badge_dictation: "Diktát",
+    badge_speak: "Výslovnost",
+    badge_build: "Sestavit",
+    badge_retry: "🔄 Opakování",
+    prompt_match_text: "Spoj každé slovo s jeho významem:",
+    prompt_match_audio: "Poslechni si nahrávku a spoj ji se slovem:",
+    prompt_listen_choose: "Poslechni si a vyber význam:",
+    prompt_order_in: "Seřaď v jazyce {lang}:",
+    prompt_express_in: "Vyjádři v jazyce {lang}:",
+    prompt_translate_base: "Přelož:",
+    prompt_listen_write: "Poslechni si a napiš v jazyce {lang}:",
+    prompt_read_speak: "Přečti a zopakuj nahlas:",
+    prompt_translate_to: "Přelož do jazyka {lang}:",
+    prompt_produce_in: "Napiš v jazyce {lang}:",
+    node_bloque_1: "Blok 1 · Základ",
+    node_bloque_2: "Blok 2 · Struktury",
+    node_bloque_3: "Blok 3 · Propojení",
+    node_contexto: "Plynulost a hlas",
+    node_conversacion: "Praktický rozhovor"
   }
 };
+
+const COURSE_LANG_NAMES = {
+  en: { es: "Inglés", en: "English", cs: "Angličtina" },
+  cs: { es: "Checo", en: "Czech", cs: "Čeština" },
+  fr: { es: "Francés", en: "French", cs: "Francouzština" },
+  de: { es: "Alemán", en: "German", cs: "Němčina" },
+  it: { es: "Italiano", en: "Italian", cs: "Italština" },
+  pt: { es: "Portugués", en: "Portuguese", cs: "Portugalština" }
+};
+
+function getLocalizedCourseName(courseObj) {
+  if (!courseObj) return "";
+  const id = (courseObj.id || courseObj.idioma_codigo || "").slice(0, 2).toLowerCase();
+  const map = COURSE_LANG_NAMES[id];
+  if (map && map[state.uiLang]) return map[state.uiLang];
+  return courseObj.nombre || courseObj.idioma_nombre || "";
+}
+
+function getLocalizedNodeTitle(nodeMeta) {
+  if (!nodeMeta) return "";
+  const key = `node_${nodeMeta.rol || ""}`;
+  if (state.uiLang !== "es" && UI_STRINGS[state.uiLang]?.[key]) {
+    return UI_STRINGS[state.uiLang][key];
+  }
+  return nodeMeta.titulo || "";
+}
 
 function t(key, vars = {}) {
   const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
@@ -473,6 +589,15 @@ function applyTheme(theme) {
   if (meta) meta.setAttribute("content", valid === "light" ? "#f1f5fb" : "#080c15");
 }
 
+function refreshCourseSelectorLabels() {
+  if (!el.langSelector || !state.catalog.length) return;
+  const currentVal = el.langSelector.value;
+  el.langSelector.innerHTML = state.catalog
+    .map(c => `<option value="${escapeHtml(c.ruta)}">${c.bandera || ""} ${escapeHtml(getLocalizedCourseName(c))}</option>`)
+    .join("");
+  if (currentVal) el.langSelector.value = currentVal;
+}
+
 function applyTranslations() {
   document.documentElement.lang = state.uiLang;
   document.querySelectorAll("[data-i18n]").forEach(node => {
@@ -481,6 +606,7 @@ function applyTranslations() {
   document.querySelectorAll("[data-i18n-placeholder]").forEach(node => {
     node.placeholder = t(node.dataset.i18nPlaceholder);
   });
+  refreshCourseSelectorLabels();
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
@@ -1564,7 +1690,7 @@ function renderRoadmap() {
             ${status === "completed" ? "✓" : status === "locked" ? "🔒" : nodeMeta.icono}
           </button>
           ${dotsHtml}
-          <span class="node-label">${escapeHtml(nodeMeta.titulo)}</span>
+          <span class="node-label">${escapeHtml(getLocalizedNodeTitle(nodeMeta))}</span>
         `;
 
         if (status !== "locked") {
@@ -2566,8 +2692,8 @@ function renderMatchExercise(ex) {
   state.matchLock = false;
 
   const isAudioMode = ex.modo === "audio_texto";
-  setBadgeStyle(isAudioMode ? "Emparejar · Audio" : "Emparejar", "tag-match");
-  el.exercisePrompt.textContent = ex.prompt;
+  setBadgeStyle(isAudioMode ? t("badge_match_audio") : t("badge_match"), "tag-match");
+  el.exercisePrompt.textContent = isAudioMode ? t("prompt_match_audio") : t("prompt_match_text");
   el.exerciseActionsBar.classList.add("hidden");
   el.btnCheckAnswer.classList.add("hidden");
   if (isAudioMode) el.btnCantListen.classList.remove("hidden");
@@ -2730,11 +2856,12 @@ function renderCurrentExercise() {
   if (!isValidExercise(rawEx)) { nextExercise(); return; }
 
   const ex = getActiveExerciseStep();
+  const targetLangName = getLocalizedCourseName(state.course);
   state.clozeHintLevel = 0;
 
   triggerStepAnimation();
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
-  setBadgeStyle(state.isRetryPass ? "🔄 Repaso" : "Ejercicio", state.isRetryPass ? "tag-retry" : "");
+  setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_build"), state.isRetryPass ? "tag-retry" : "");
   el.exercisePrompt.textContent = "";
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
@@ -2768,15 +2895,15 @@ function renderCurrentExercise() {
   if (rawEx.tipo === "emparejar") {
     renderMatchExercise(rawEx);
   } else if (rawEx.tipo === "banco_palabras") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Ordenar frase" : "Ordenar frase", state.isRetryPass ? "tag-retry" : "tag-prod");
-    el.exercisePrompt.textContent = rawEx.situacion;
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_order"), state.isRetryPass ? "tag-retry" : "tag-prod");
+    el.exercisePrompt.textContent = `${t("prompt_order_in", { lang: targetLangName })} "${rawEx.solucion_es || ""}"`;
     state.wbSelectedTokens = [];
     state.wbPoolTokens = shuffle(rawEx.fichas);
     el.wordBankBox.classList.remove("hidden");
     renderWordBankUI();
   } else if (rawEx.tipo === "intro_concepto") {
     saveVocabItem(rawEx);
-    setBadgeStyle("Nueva palabra", "tag-match");
+    setBadgeStyle(t("badge_new_word"), "tag-match");
     el.exerciseActionsBar.classList.add("hidden");
     el.introCardArea.classList.remove("hidden");
     el.introCardArea.innerHTML = `
@@ -2799,8 +2926,8 @@ function renderCurrentExercise() {
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Oído" : "Oído", state.isRetryPass ? "tag-retry" : "tag-audio");
-    el.exercisePrompt.textContent = rawEx.prompt || "Escucha y elige su significado:";
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_listen"), state.isRetryPass ? "tag-retry" : "tag-audio");
+    el.exercisePrompt.textContent = t("prompt_listen_choose");
     el.exerciseActionsBar.classList.add("hidden");
     el.btnCheckAnswer.classList.add("hidden");
 
@@ -2827,12 +2954,10 @@ function renderCurrentExercise() {
     });
   } else if (rawEx.tipo === "hueco_activo" || rawEx.tipo === "hueco_verbo") {
     const isVerb = rawEx.tipo === "hueco_verbo";
-    setBadgeStyle(state.isRetryPass ? "🔄 Completar" : (isVerb ? "Conjugar verbo" : "Completar"), state.isRetryPass ? "tag-retry" : (isVerb ? "tag-verb" : "tag-prod"));
-    let cleanPrompt = rawEx.prompt || (isVerb ? "Conjuga el verbo en el hueco:" : "Completa el hueco:");
-    if (isVerb && /\([^)]+\)\s*\.\.\./.test(cleanPrompt)) {
-      cleanPrompt = rawEx.solucion_es
-        ? `Conjuga el verbo: "${rawEx.solucion_es}"`
-        : "Conjuga el verbo entre paréntesis:";
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : (isVerb ? t("badge_verb") : t("badge_cloze")), state.isRetryPass ? "tag-retry" : (isVerb ? "tag-verb" : "tag-prod"));
+    let cleanPrompt = rawEx.prompt || "";
+    if ((isVerb && /\([^)]+\)\s*\.\.\./.test(cleanPrompt)) || state.uiLang !== "es") {
+      cleanPrompt = rawEx.solucion_es ? `"${rawEx.solucion_es}"` : "";
     }
     el.exercisePrompt.textContent = cleanPrompt;
     el.clozeBox.classList.remove("hidden");
@@ -2843,10 +2968,10 @@ function renderCurrentExercise() {
     el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "transformacion") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Transformación" : "Transformación", state.isRetryPass ? "tag-retry" : "tag-verb");
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_transform"), state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = rawEx.orden;
     el.transformBox.classList.remove("hidden");
-    el.transformBadge.textContent = `↳ ${rawEx.etiqueta || "Transformar"}`;
+    el.transformBadge.textContent = `↳ ${rawEx.etiqueta || ""}`;
     renderInteractiveSentence(el.transformBase, rawEx.base, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
     el.btnCantListen.classList.remove("hidden");
@@ -2855,8 +2980,8 @@ function renderCurrentExercise() {
     el.userAnswer.focus();
     speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Ráfaga" : "Ráfaga verbal", state.isRetryPass ? "tag-retry" : "tag-verb");
-    el.exercisePrompt.textContent = rawEx.titulo_rafaga || "Construye las variantes:";
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_burst"), state.isRetryPass ? "tag-retry" : "tag-verb");
+    el.exercisePrompt.textContent = state.uiLang === "es" ? (rawEx.titulo_rafaga || "") : t("prompt_produce_in", { lang: targetLangName });
     el.rafagaBox.classList.remove("hidden");
     el.rafagaStepLabel.textContent = `${state.rafagaStepIndex + 1} / ${rawEx.pasos.length}`;
     el.rafagaDots.innerHTML = rawEx.pasos.map((_, idx) => {
@@ -2869,14 +2994,16 @@ function renderCurrentExercise() {
     el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "produccion_intencion") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Producir frase" : "Producir frase", state.isRetryPass ? "tag-retry" : "tag-prod");
-    el.exercisePrompt.textContent = rawEx.situacion;
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_produce"), state.isRetryPass ? "tag-retry" : "tag-prod");
+    el.exercisePrompt.textContent = rawEx.solucion_es
+      ? `${t("prompt_express_in", { lang: targetLangName })} "${rawEx.solucion_es}"`
+      : rawEx.situacion;
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "traduccion_lectura") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Traducir" : "Traducir", state.isRetryPass ? "tag-retry" : "tag-audio");
-    el.exercisePrompt.textContent = "Traduce al español:";
+    setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_translate"), state.isRetryPass ? "tag-retry" : "tag-audio");
+    el.exercisePrompt.textContent = t("prompt_translate_base");
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
@@ -2887,14 +3014,14 @@ function renderCurrentExercise() {
     speakText(rawEx.frase_objetivo, 1.0);
   } else if (rawEx.tipo === "dictado") {
     if (state.cantListenMode) {
-      setBadgeStyle("Completar", "tag-prod");
-      el.exercisePrompt.textContent = `Completa en ${state.course.idioma_nombre}:`;
+      setBadgeStyle(t("badge_cloze"), "tag-prod");
+      el.exercisePrompt.textContent = t("prompt_produce_in", { lang: targetLangName });
       el.moldBox.textContent = rawEx.solucion.replace(/[a-záéíóúčřšžýůúěďťň]/gi, "_");
       el.moldBox.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
     } else {
-      setBadgeStyle(state.isRetryPass ? "🔄 Dictado" : "Dictado", state.isRetryPass ? "tag-retry" : "tag-audio");
-      el.exercisePrompt.textContent = `Escucha y escribe en ${state.course.idioma_nombre}:`;
+      setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_dictation"), state.isRetryPass ? "tag-retry" : "tag-audio");
+      el.exercisePrompt.textContent = t("prompt_listen_write", { lang: targetLangName });
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
@@ -2907,13 +3034,13 @@ function renderCurrentExercise() {
       el.targetSentenceBox.classList.add("hidden");
       const spanishHint = getExerciseSpanishTranslation(rawEx);
       if (spanishHint) {
-        setBadgeStyle("Traducir", "tag-prod");
-        el.exercisePrompt.textContent = `Traduce al ${state.course.idioma_nombre}:`;
+        setBadgeStyle(t("badge_translate"), "tag-prod");
+        el.exercisePrompt.textContent = t("prompt_translate_to", { lang: targetLangName });
         el.moldBox.textContent = spanishHint;
         el.moldBox.classList.remove("hidden");
       } else {
-        setBadgeStyle("Dictado", "tag-audio");
-        el.exercisePrompt.textContent = `Escucha y escribe en ${state.course.idioma_nombre}:`;
+        setBadgeStyle(t("badge_dictation"), "tag-audio");
+        el.exercisePrompt.textContent = t("prompt_listen_write", { lang: targetLangName });
       }
       if (!state.cantListenMode) {
         el.audioControls.classList.remove("hidden");
@@ -2930,14 +3057,14 @@ function renderCurrentExercise() {
         el.audioControls.classList.remove("hidden");
         el.btnCantListen.classList.remove("hidden");
       }
-      setBadgeStyle(state.isRetryPass ? "🔄 Pronunciar" : "Pronunciar", state.isRetryPass ? "tag-retry" : "tag-speak");
-      el.exercisePrompt.textContent = "Lee y repite en voz alta:";
+      setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_speak"), state.isRetryPass ? "tag-retry" : "tag-speak");
+      el.exercisePrompt.textContent = t("prompt_read_speak");
       el.btnCantSpeak.classList.remove("hidden");
       el.speechInputArea.classList.remove("hidden");
     }
   } else if (rawEx.tipo === "molde") {
-    setBadgeStyle("Construir", "tag-prod");
-    el.exercisePrompt.textContent = rawEx.prompt || "Construye la frase:";
+    setBadgeStyle(t("badge_build"), "tag-prod");
+    el.exercisePrompt.textContent = rawEx.prompt || t("prompt_produce_in", { lang: targetLangName });
     el.moldBox.textContent = rawEx.molde;
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
@@ -3892,7 +4019,11 @@ function renderSRSView() {
         <button id="btn-srs-practice-all" class="pill-btn">${t("srs_practice_all", { n: total })}</button>
       </div>
     `;
-    document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => { state.srsPracticeAll = true; state.srsIndex = 0; renderSRSView(); });
+    document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => {
+      state.srsPracticeAll = true;
+      state.srsIndex = 0;
+      renderSRSView();
+    });
     return;
   }
 
@@ -3928,6 +4059,7 @@ function renderSRSView() {
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
+      <p class="prompt-text">${t("prompt_listen_choose")}</p>
       <div class="audio-bar"><button id="btn-srs-play" class="pill-btn">${t("btn_listen")}</button><button id="btn-srs-slow" class="pill-btn">${t("btn_slow")}</button></div>
       <div class="choice-grid" id="srs-choices">
         ${options.map((op, i) => `<button class="choice-card" data-ok="${op.ok ? "1" : "0"}" data-idx="${i}"><span class="choice-label">${escapeHtml(op.label)}</span></button>`).join("")}
@@ -3970,6 +4102,7 @@ function renderSRSView() {
   } else {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
+      <p class="prompt-text">${t("prompt_produce_in", { lang: getLocalizedCourseName(state.course) })}</p>
       <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(card.spanish)}</div></div>
       <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>

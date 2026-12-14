@@ -217,24 +217,24 @@ select {
 .goal-badge { color: var(--text-muted); }
 .goal-badge.done { color: var(--success); }
 
-.vocab-goal-info {
+.vocab-goal-text {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 600;
   display: flex;
-  flex-direction: column;
-  gap: 0.32rem;
-  flex: 1;
-  min-width: 160px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.28rem;
+  line-height: 1.3;
 }
-
-.vocab-goal-text { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
 .vocab-goal-text strong { color: var(--text); }
-.vocab-goal-track { height: 7px; background: rgba(148, 163, 184, 0.16); border-radius: 99px; overflow: hidden; }
-.vocab-goal-fill {
-  height: 100%;
-  background: linear-gradient(90deg, var(--accent), var(--purple));
+.vocab-goal-track {
+  height: 7px;
+  background: rgba(148, 163, 184, 0.16);
   border-radius: 99px;
-  transition: width 0.35s ease;
+  overflow: hidden;
+  margin-top: 0.15rem;
 }
-
 .btn-offline {
   background: rgba(56, 189, 248, 0.12);
   color: var(--accent);
@@ -357,13 +357,13 @@ select {
 .node-wrapper:not(:last-child)::after {
   content: "";
   position: absolute;
-  top: 72px;
+  top: calc(100% + 7px);
   left: 50%;
   width: 3px;
-  height: 44px;
-  border-left: 3px dashed var(--path-line);
+  height: 22px;
+  border-left: 3px dotted var(--path-line);
   transform: translateX(-50%);
-  z-index: -1;
+  pointer-events: none;
 }
 
 .node-wrapper:nth-child(4n + 2) { transform: translateX(40px); }
@@ -1030,7 +1030,7 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
   background: #0f172a;
   color: #f8fafc;
   border: 1px solid rgba(56, 189, 248, 0.45);
-  border-left: 4px solid #38bdf8;
+  border-left: 4pxbetween solid #38bdf8;
   padding: 0.72rem 0.95rem;
   border-radius: 12px;
   font-size: 0.88rem;
