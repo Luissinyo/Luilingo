@@ -1141,7 +1141,7 @@ function formatConjugationCell(raiz = "", terminacion = "") {
 function updateAiButtonUI() {
   if (!el.btnAiSettings) return;
   el.btnAiSettings.classList.toggle("ai-active-btn", Boolean(state.aiKey));
-  el.btnAiSettings.textContent = state.aiKey ? "🤖" : "⚙️";
+  el.btnAiSettings.textContent = "⚙️";
 }
 
 function getLangRules() {
@@ -1277,7 +1277,7 @@ function exportProgressBackup() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `linguacore-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `luilingo-backup-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
   showToast("✓", "ok");
