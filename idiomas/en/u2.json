@@ -3,24 +3,24 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 2: Esto, eso, negar y preguntar con ser/estar",
-  "descripcion": "Domina los demostrativos, preguntas y negaciones con el verbo ser y estar.",
+  "descripcion": "Domina esto, eso, las preguntas y las negaciones con el verbo ser y estar.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El verbo 'to be' significa tanto ser como estar. Para negar, añade 'not' después del verbo (ej. 'is not' o la contracción 'isn't'). Para preguntar, invierte el orden colocando el verbo antes del sujeto (ej. 'Is it?').",
+    "regla_clave": "El verbo 'to be' sirve tanto para ser como para estar. Para negar, añade 'not' (I am not) y para preguntar, invierte el sujeto y el verbo (Are you...?). Usa 'this' para lo que está cerca y 'that' para lo que está lejos.",
     "conectores": [
       {
         "palabra": "this",
-        "funcion": "esto / este / esta (cercanía física)",
-        "uso": "This is good."
+        "funcion": "señalar algo cercano (este/esta/esto)",
+        "uso": "This is fine."
       },
       {
         "palabra": "that",
-        "funcion": "eso / ese / esa (lejanía física)",
-        "uso": "That is bad."
+        "funcion": "señalar algo lejano (ese/esa/eso)",
+        "uso": "That is nice."
       },
       {
         "palabra": "not",
-        "funcion": "no (negación)",
+        "funcion": "negar una acción o estado",
         "uso": "I am not tired."
       }
     ]
@@ -34,57 +34,39 @@
         {
           "persona": "I (yo)",
           "forma": "am / am not",
-          "ejemplo": "I am happy today.",
-          "ejemplo_es": "Estoy feliz hoy."
+          "ejemplo": "I am here.",
+          "ejemplo_es": "Yo estoy aquí."
         },
         {
           "persona": "you (tú / usted)",
           "forma": "are / are not",
-          "ejemplo": "You are a good friend.",
-          "ejemplo_es": "Eres un buen amigo."
+          "ejemplo": "You are nice.",
+          "ejemplo_es": "Tú eres agradable."
         },
         {
-          "persona": "he / she / it (él / ella / eso)",
+          "persona": "he / she / it (él / ella / ello)",
           "forma": "is / is not",
-          "ejemplo": "It is new here.",
-          "ejemplo_es": "Esto es nuevo aquí."
-        },
-        {
-          "persona": "we (nosotros)",
-          "forma": "are / are not",
-          "ejemplo": "We are tired.",
-          "ejemplo_es": "Estamos cansados."
-        },
-        {
-          "persona": "they (ellos / ellas)",
-          "forma": "are / are not",
-          "ejemplo": "They are there.",
-          "ejemplo_es": "Ellos están allí."
+          "ejemplo": "It is fine.",
+          "ejemplo_es": "Está bien."
         }
       ]
     },
     {
-      "infinitivo": "to have",
-      "traduccion": "tener",
+      "infinitivo": "to do",
+      "traduccion": "hacer",
       "tiempo": "Presente",
       "formas": [
         {
-          "persona": "I (yo)",
-          "forma": "have",
-          "ejemplo": "I have a new friend.",
-          "ejemplo_es": "Tengo un amigo nuevo."
+          "persona": "I / you (yo / tú)",
+          "forma": "do / do not",
+          "ejemplo": "I do not know.",
+          "ejemplo_es": "Yo no sé."
         },
         {
-          "persona": "you (tú / usted)",
-          "forma": "have",
-          "ejemplo": "You have a good name.",
-          "ejemplo_es": "Tienes un buen nombre."
-        },
-        {
-          "persona": "he / she / it (él / ella / eso)",
-          "forma": "has",
-          "ejemplo": "She has a old man.",
-          "ejemplo_es": "Ella tiene un hombre viejo."
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "does / does not",
+          "ejemplo": "It does not matter.",
+          "ejemplo_es": "No importa."
         }
       ]
     }
@@ -98,8 +80,8 @@
       "categoria": "Pronombre",
       "genero": "",
       "plural": "these",
-      "ejemplo": "This is a new car.",
-      "ejemplo_es": "Este es un coche nuevo."
+      "ejemplo": "This is good.",
+      "ejemplo_es": "Esto es bueno."
     },
     {
       "palabra": "that",
@@ -109,63 +91,85 @@
       "categoria": "Pronombre",
       "genero": "",
       "plural": "those",
+      "ejemplo": "That is nice.",
+      "ejemplo_es": "Eso es agradable."
+    },
+    {
+      "palabra": "good",
+      "traduccion": "bueno / buena",
+      "ipa": "/ɡʊd/",
+      "aprox": "gud",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You are good.",
+      "ejemplo_es": "Tú eres bueno."
+    },
+    {
+      "palabra": "bad",
+      "traduccion": "malo / mala",
+      "ipa": "/bæd/",
+      "aprox": "bad",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
       "ejemplo": "That is bad.",
       "ejemplo_es": "Eso es malo."
     },
     {
-      "palabra": "it",
-      "traduccion": "ello / eso",
-      "ipa": "/ɪt/",
-      "aprox": "it",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "they",
-      "ejemplo": "It is good.",
-      "ejemplo_es": "Está bien."
-    },
-    {
-      "palabra": "he",
-      "traduccion": "él",
-      "ipa": "/hiː/",
-      "aprox": "ji",
-      "categoria": "Pronombre",
-      "genero": "masculino",
-      "plural": "they",
-      "ejemplo": "He is a good man.",
-      "ejemplo_es": "Él es un buen hombre."
-    },
-    {
-      "palabra": "she",
-      "traduccion": "ella",
-      "ipa": "/ʃiː/",
-      "aprox": "shi",
-      "categoria": "Pronombre",
-      "genero": "femenino",
-      "plural": "they",
-      "ejemplo": "She is a happy woman.",
-      "ejemplo_es": "Ella es una mujer feliz."
-    },
-    {
-      "palabra": "we",
-      "traduccion": "nosotros / nosotras",
-      "ipa": "/wiː/",
-      "aprox": "wi",
-      "categoria": "Pronombre",
+      "palabra": "happy",
+      "traduccion": "feliz",
+      "ipa": "/ˈhæpi/",
+      "aprox": "hapi",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "We are friends.",
-      "ejemplo_es": "Nosotros somos amigos."
+      "ejemplo": "She is happy.",
+      "ejemplo_es": "Ella está feliz."
     },
     {
-      "palabra": "they",
-      "traduccion": "ellos / ellas",
-      "ipa": "/ðeɪ/",
-      "aprox": "zēi",
-      "categoria": "Pronombre",
+      "palabra": "sad",
+      "traduccion": "triste",
+      "ipa": "/sæd/",
+      "aprox": "sad",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "They are there.",
-      "ejemplo_es": "Ellos están allí."
+      "ejemplo": "He is sad.",
+      "ejemplo_es": "Él está triste."
+    },
+    {
+      "palabra": "busy",
+      "traduccion": "ocupado / ocupada",
+      "ipa": "/ˈbɪzi/",
+      "aprox": "bizi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am busy.",
+      "ejemplo_es": "Estoy ocupado."
+    },
+    {
+      "palabra": "yes",
+      "traduccion": "sí",
+      "ipa": "/jɛs/",
+      "aprox": "yes",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Yes, it is here.",
+      "ejemplo_es": "Sí, está aquí."
+    },
+    {
+      "palabra": "no",
+      "traduccion": "no",
+      "ipa": "/noʊ/",
+      "aprox": "no",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No, I am not.",
+      "ejemplo_es": "No, no lo estoy."
     },
     {
       "palabra": "not",
@@ -175,30 +179,8 @@
       "categoria": "Conector",
       "genero": "",
       "plural": "",
-      "ejemplo": "I am not tired.",
-      "ejemplo_es": "No estoy cansado."
-    },
-    {
-      "palabra": "yes",
-      "traduccion": "sí",
-      "ipa": "/jɛs/",
-      "aprox": "iés",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Yes, this is good.",
-      "ejemplo_es": "Sí, esto es bueno."
-    },
-    {
-      "palabra": "no",
-      "traduccion": "no",
-      "ipa": "/nəʊ/",
-      "aprox": "nóu",
-      "categoria": "Expresión",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "No, that is bad.",
-      "ejemplo_es": "No, eso es malo."
+      "ejemplo": "She is not tired.",
+      "ejemplo_es": "Ella no está cansada."
     },
     {
       "palabra": "big",
@@ -208,8 +190,8 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "This is a big house.",
-      "ejemplo_es": "Esta es una casa grande."
+      "ejemplo": "That city is big.",
+      "ejemplo_es": "Esa ciudad es grande."
     },
     {
       "palabra": "small",
@@ -219,313 +201,344 @@
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "That is a small room.",
-      "ejemplo_es": "Esa es una habitación pequeña."
+      "ejemplo": "This country is small.",
+      "ejemplo_es": "Este país es pequeño."
     },
     {
       "palabra": "hot",
       "traduccion": "caliente / caluroso",
       "ipa": "/hɒt/",
-      "aprox": "jot",
+      "aprox": "hot",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "Today is hot.",
-      "ejemplo_es": "Hoy hace calor."
+      "ejemplo": "It is hot here.",
+      "ejemplo_es": "Aquí hace calor."
     },
     {
       "palabra": "cold",
-      "traduccion": "frío",
-      "ipa": "/kəʊld/",
-      "aprox": "kóuld",
+      "traduccion": "frío / fría",
+      "ipa": "/koʊld/",
+      "aprox": "cold",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "It is cold here.",
-      "ejemplo_es": "Hace frío aquí."
+      "ejemplo": "You are cold.",
+      "ejemplo_es": "Tienes frío."
     },
     {
-      "palabra": "water",
-      "traduccion": "agua",
-      "ipa": "/ˈwɔːtə/",
-      "aprox": "wóta",
-      "categoria": "Sustantivo",
+      "palabra": "new",
+      "traduccion": "nuevo / nueva",
+      "ipa": "/nuː/",
+      "aprox": "nu",
+      "categoria": "Adjetivo",
       "genero": "",
-      "plural": "waters",
-      "ejemplo": "The water is cold.",
-      "ejemplo_es": "El agua está fría."
+      "plural": "",
+      "ejemplo": "This friend is new.",
+      "ejemplo_es": "Este amigo es nuevo."
     },
     {
-      "palabra": "house",
-      "traduccion": "casa",
-      "ipa": "/haʊs/",
-      "aprox": "jaus",
-      "categoria": "Sustantivo",
+      "palabra": "old",
+      "traduccion": "viejo / antiguo / mayor",
+      "ipa": "/oʊld/",
+      "aprox": "old",
+      "categoria": "Adjetivo",
       "genero": "",
-      "plural": "houses",
-      "ejemplo": "This house is old.",
-      "ejemplo_es": "Esta casa es vieja."
+      "plural": "",
+      "ejemplo": "That is old.",
+      "ejemplo_es": "Eso es viejo."
     },
     {
-      "palabra": "car",
-      "traduccion": "coche / auto",
-      "ipa": "/kɑː/",
-      "aprox": "kár",
-      "categoria": "Sustantivo",
+      "palabra": "ready",
+      "traduccion": "listo / lista",
+      "ipa": "/ˈrɛdi/",
+      "aprox": "redi",
+      "categoria": "Adjetivo",
       "genero": "",
-      "plural": "cars",
-      "ejemplo": "That car is new.",
-      "ejemplo_es": "Ese coche es nuevo."
+      "plural": "",
+      "ejemplo": "I am ready.",
+      "ejemplo_es": "Estoy listo."
     },
     {
-      "palabra": "food",
-      "traduccion": "comida",
-      "ipa": "/fuːd/",
-      "aprox": "fúd",
-      "categoria": "Sustantivo",
+      "palabra": "sure",
+      "traduccion": "seguro / segura",
+      "ipa": "/ʃʊər/",
+      "aprox": "shur",
+      "categoria": "Adjetivo",
       "genero": "",
-      "plural": "foods",
-      "ejemplo": "This food is good.",
-      "ejemplo_es": "Esta comida es buena."
+      "plural": "",
+      "ejemplo": "Are you sure?",
+      "ejemplo_es": "¿Estás seguro?"
     }
   ],
+  "glosario_extra": {
+    "what": {
+      "traduccion": "qué",
+      "ipa": "/wɒt/",
+      "aprox": "uot"
+    },
+    "who": {
+      "traduccion": "quién",
+      "ipa": "/huː/",
+      "aprox": "ju"
+    }
+  },
   "frases": [
     {
-      "objetivo": "This is a good house.",
-      "es": "Esta es una buena casa.",
+      "bloque": 1,
+      "objetivo": "This is good.",
+      "es": "Esto es bueno.",
       "es_alt": [
-        "Ésta es una casa buena."
+        "Este es bueno."
       ],
       "nota": "Uso de 'this' para señalar algo cercano.",
       "nativa": ""
     },
     {
-      "objetivo": "That is a bad car.",
-      "es": "Ese es un mal coche.",
+      "bloque": 1,
+      "objetivo": "That is nice.",
+      "es": "Eso es agradable.",
       "es_alt": [
-        "Aquel es un coche malo."
+        "Aquello es simpático."
       ],
-      "nota": "Uso de 'that' para señalar algo distante.",
+      "nota": "Uso de 'that' para algo lejano.",
       "nativa": ""
     },
     {
-      "objetivo": "I am not tired today.",
-      "es": "No estoy cansado hoy.",
+      "bloque": 1,
+      "objetivo": "I am busy.",
+      "es": "Estoy ocupado.",
       "es_alt": [
-        "Hoy no estoy cansado."
+        "Estoy ocupada."
       ],
-      "nota": "Negación con el verbo to be usando 'not'.",
-      "nativa": "I'm not tired today."
+      "nota": "El adjetivo no cambia de género en inglés.",
+      "nativa": "I'm busy."
     },
     {
-      "objetivo": "Is this new here?",
-      "es": "¿Esto es nuevo aquí?",
+      "bloque": 1,
+      "objetivo": "She is happy.",
+      "es": "Ella está feliz.",
       "es_alt": [
-        "¿Es esto nuevo aquí?"
+        "Ella es feliz."
       ],
-      "nota": "Pregunta invirtiendo el verbo y el sujeto.",
+      "nota": "El verbo 'to be' sirve para ser o estar.",
       "nativa": ""
     },
     {
-      "objetivo": "He is a very happy man.",
-      "es": "Él es un hombre muy feliz.",
+      "bloque": 1,
+      "objetivo": "You are not tired.",
+      "es": "Tú no estás cansado.",
       "es_alt": [
-        "Es un hombre muy feliz."
+        "Usted no está cansado."
       ],
-      "nota": "Uso del pronombre 'he' con adjetivo.",
+      "nota": "Negación añadiendo 'not' después del verbo.",
+      "nativa": "You aren't tired."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Is he ready?",
+      "es": "¿Está él listo?",
+      "es_alt": [
+        "¿Está preparado?"
+      ],
+      "nota": "Pregunta invirtiendo sujeto y verbo.",
       "nativa": ""
     },
     {
-      "objetivo": "She is not sad.",
-      "es": "Ella no está triste.",
+      "bloque": 2,
+      "objetivo": "That city is big.",
+      "es": "Esa ciudad es grande.",
       "es_alt": [
-        "No está triste."
+        "Aquella ciudad es grande."
       ],
-      "nota": "Oración negativa con sujeto femenino.",
-      "nativa": "She isn't sad."
-    },
-    {
-      "objetivo": "Are you a friend?",
-      "es": "¿Eres un amigo?",
-      "es_alt": [
-        "¿Eres amigo?"
-      ],
-      "nota": "Pregunta directa con 'you'.",
+      "nota": "Combinando demostrativo y adjetivo.",
       "nativa": ""
     },
     {
-      "objetivo": "The water is cold.",
-      "es": "El agua está fría.",
+      "bloque": 2,
+      "objetivo": "This country is small.",
+      "es": "Este país es pequeño.",
       "es_alt": [
-        "Está fría el agua."
+        "Este país es chico."
       ],
-      "nota": "Uso de 'the' y el adjetivo 'cold'.",
+      "nota": "Uso de 'this' con sustantivo.",
       "nativa": ""
     },
     {
-      "objetivo": "They are there today.",
-      "es": "Ellos están allí hoy.",
+      "bloque": 2,
+      "objetivo": "Are you sure?",
+      "es": "¿Estás seguro?",
       "es_alt": [
-        "Hoy están allí."
+        "¿Estás segura?"
       ],
-      "nota": "Uso del plural 'they' y 'there'.",
+      "nota": "Pregunta común con 'to be'.",
       "nativa": ""
     },
     {
-      "objetivo": "Is that woman a friend?",
-      "es": "¿Es esa mujer una amiga?",
+      "bloque": 2,
+      "objetivo": "It is not cold here.",
+      "es": "Aquí no hace frío.",
       "es_alt": [
-        "¿Aquella mujer es amiga?"
+        "No está frío aquí."
       ],
-      "nota": "Pregunta combinando 'that' y vocabulario de U1.",
+      "nota": "Negación con 'it is not'.",
+      "nativa": "It isn't cold here."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Are you from this city?",
+      "es": "¿Eres de esta ciudad?",
+      "es_alt": [
+        "¿Es usted de esta ciudad?"
+      ],
+      "nota": "Pregunta combinando procedencia y demostrativo.",
       "nativa": ""
     },
     {
-      "objetivo": "We are not bad.",
-      "es": "Nosotros no somos malos.",
+      "bloque": 3,
+      "objetivo": "He is not my friend.",
+      "es": "Él no es mi amigo.",
       "es_alt": [
-        "No somos malos."
+        "Él no es amigo mío."
       ],
-      "nota": "Negación en plural con 'we'.",
-      "nativa": "We aren't bad."
+      "nota": "Negación con sustantivo posesivo.",
+      "nativa": "He isn't my friend."
     },
     {
-      "objetivo": "This food is hot.",
-      "es": "Esta comida está caliente.",
+      "bloque": 3,
+      "objetivo": "Is that new?",
+      "es": "¿Eso es nuevo?",
       "es_alt": [
-        "Este alimento está caliente."
+        "¿Aquello es nuevo?"
       ],
-      "nota": "Combinación de demostrativo y adjetivo nuevo.",
+      "nota": "Pregunta corta usando 'that'.",
       "nativa": ""
     },
     {
-      "objetivo": "Is it small?",
-      "es": "¿Es pequeño?",
+      "bloque": 3,
+      "objetivo": "Yes, I am fine.",
+      "es": "Sí, estoy bien.",
       "es_alt": [
-        "¿Está pequeño?"
+        "Sí, me encuentro bien."
       ],
-      "nota": "Pregunta corta usando el pronombre neutro 'it'.",
-      "nativa": ""
+      "nota": "Respuesta afirmativa natural.",
+      "nativa": "Yeah, I'm fine."
     },
     {
-      "objetivo": "You are not old.",
-      "es": "Tú no eres viejo.",
+      "bloque": 3,
+      "objetivo": "No, she is not here.",
+      "es": "No, ella no está aquí.",
       "es_alt": [
-        "Usted no es viejo."
+        "No, no se encuentra aquí."
       ],
-      "nota": "Negación dirigida a la segunda persona.",
-      "nativa": "You aren't old."
+      "nota": "Respuesta negativa con ubicación.",
+      "nativa": "No, she isn't here."
     },
     {
-      "objetivo": "That house is big.",
-      "es": "Esa casa es grande.",
+      "bloque": 3,
+      "objetivo": "That friend is nice.",
+      "es": "Ese amigo es simpático.",
       "es_alt": [
-        "Aquella casa es grande."
+        "Aquel amigo es agradable."
       ],
-      "nota": "Demostrativo de lejanía con adjetivo de tamaño.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "Hello, is this new?",
-      "es": "Hola, ¿esto es nuevo?",
-      "es_alt": [
-        "Hola, ¿es esto nuevo?"
-      ],
-      "nota": "Mezcla de saludo de U1 con pregunta de U2.",
+      "nota": "Frase descriptiva completa.",
       "nativa": ""
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para I ('yo') en negativo",
-      "frase_con_hueco": "I ___ tired today.",
+      "prompt": "Conjuga para I ('Yo estoy ocupado')",
+      "frase_con_hueco": "I ___ busy.",
       "infinitivo": "to be",
-      "palabra_objetivo": "am not",
-      "solucion": "I am not tired today.",
+      "palabra_objetivo": "am",
+      "solucion": "I am busy.",
       "soluciones_alternativas": [
-        "I'm not tired today."
+        "I'm busy."
       ],
-      "nota_gramatical": "El verbo 'to be' en primera persona con negación."
+      "nota_gramatical": "El pronombre 'I' siempre va con 'am'."
     },
     {
-      "prompt": "Forma la pregunta para You ('tú')",
-      "frase_con_hueco": "___ you a friend?",
+      "prompt": "Conjuga en negativo para You ('Tú no estás cansado')",
+      "frase_con_hueco": "You ___ not tired.",
       "infinitivo": "to be",
-      "palabra_objetivo": "Are",
-      "solucion": "Are you a friend?",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Inversión de sujeto y verbo para formar preguntas."
-    },
-    {
-      "prompt": "Conjuga para He ('él') en afirmativo",
-      "frase_con_hueco": "He ___ a good man.",
-      "infinitivo": "to be",
-      "palabra_objetivo": "is",
-      "solucion": "He is a good man.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Tercera persona singular usa 'is'."
-    },
-    {
-      "prompt": "Forma la negación para It ('eso')",
-      "frase_con_hueco": "It ___ bad.",
-      "infinitivo": "to be",
-      "palabra_objetivo": "is not",
-      "solucion": "It is not bad.",
+      "palabra_objetivo": "are",
+      "solucion": "You are not tired.",
       "soluciones_alternativas": [
-        "It isn't bad."
+        "You aren't tired."
       ],
-      "nota_gramatical": "Tercera persona singular en negativo usa 'is not' o 'isn't'."
+      "nota_gramatical": "El verbo para 'you' es 'are'."
     },
     {
-      "prompt": "Forma la pregunta para This ('esto')",
-      "frase_con_hueco": "___ this new?",
+      "prompt": "Forma la pregunta ('¿Está ella feliz?')",
+      "frase_con_hueco": "___ she happy?",
       "infinitivo": "to be",
       "palabra_objetivo": "Is",
-      "solucion": "Is this new?",
+      "solucion": "Is she happy?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Los demostrativos singulares usan 'is' al formular preguntas."
+      "nota_gramatical": "Invierte el verbo 'is' al principio para preguntar."
+    },
+    {
+      "prompt": "Conjuga para It ('Eso no es bueno')",
+      "frase_con_hueco": "It ___ not good.",
+      "infinitivo": "to be",
+      "palabra_objetivo": "is",
+      "solucion": "It is not good.",
+      "soluciones_alternativas": [
+        "It isn't good.",
+        "It's not good."
+      ],
+      "nota_gramatical": "La tercera persona del singular usa 'is'."
+    },
+    {
+      "prompt": "Forma la pregunta ('¿Están ustedes aquí?')",
+      "frase_con_hueco": "___ you here?",
+      "infinitivo": "to be",
+      "palabra_objetivo": "Are",
+      "solucion": "Are you here?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Usa 'Are' al inicio para preguntar con 'you'."
     }
   ],
   "transformaciones": [
     {
-      "base": "This is good.",
-      "orden": "Cambia a negativo",
+      "base": "I am busy.",
+      "orden": "Cambia a negativo.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "This is not good.",
+      "solucion": "I am not busy.",
       "soluciones_alternativas": [
-        "This isn't good."
+        "I'm not busy."
       ],
-      "nota_gramatical": "Se añade 'not' después del verbo is.",
-      "version_nativa": "This isn't good."
+      "nota_gramatical": "Añade 'not' tras el verbo 'am'.",
+      "version_nativa": "I'm not busy."
     },
     {
-      "base": "You are tired.",
-      "orden": "Convierte en pregunta",
+      "base": "You are ready.",
+      "orden": "Convierte en pregunta.",
       "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Are you tired?",
+      "solucion": "Are you ready?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se invierte el orden del sujeto y el verbo.",
+      "nota_gramatical": "Pasa el verbo 'are' al principio.",
       "version_nativa": ""
     },
     {
-      "base": "He is sad today.",
-      "orden": "Cambia el sujeto a 'She'",
-      "etiqueta": "He → She",
-      "solucion": "She is sad today.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo 'is' se mantiene al ser ambos tercera persona singular.",
-      "version_nativa": ""
-    },
-    {
-      "base": "That car is new.",
-      "orden": "Cambia a negativo",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "That car is not new.",
+      "base": "She is not happy.",
+      "orden": "Cambia a afirmativo.",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "She is happy.",
       "soluciones_alternativas": [
-        "That car isn't new."
+        "She's happy."
       ],
-      "nota_gramatical": "Negación directa añadiendo 'not'.",
-      "version_nativa": "That car isn't new."
+      "nota_gramatical": "Elimina el 'not'.",
+      "version_nativa": "She's happy."
+    },
+    {
+      "base": "This is good.",
+      "orden": "Cambia el demostrativo a lejano (that).",
+      "etiqueta": "This → That",
+      "solucion": "That is good.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustituye 'this' por 'that'.",
+      "version_nativa": ""
     }
   ],
   "rafagas": [
@@ -533,100 +546,100 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Estoy feliz hoy.",
-          "pista_es": "afirmativo I",
-          "solucion": "I am happy today.",
+          "prompt_es": "Estoy listo.",
+          "pista_es": "Afirmativo (I)",
+          "solucion": "I am ready.",
           "soluciones_alternativas": [
-            "I'm happy today."
+            "I'm ready."
           ],
-          "version_nativa": "I'm happy today."
+          "version_nativa": "I'm ready."
         },
         {
-          "prompt_es": "¿Estoy feliz hoy?",
-          "pista_es": "pregunta I",
-          "solucion": "Am I happy today?",
+          "prompt_es": "¿Estoy listo?",
+          "pista_es": "Pregunta (I)",
+          "solucion": "Am I ready?",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "No estoy feliz hoy.",
-          "pista_es": "negativo I",
-          "solucion": "I am not happy today.",
+          "prompt_es": "No estoy listo.",
+          "pista_es": "Negativo (I)",
+          "solucion": "I am not ready.",
           "soluciones_alternativas": [
-            "I'm not happy today."
+            "I'm not ready."
           ],
-          "version_nativa": "I'm not happy today."
+          "version_nativa": "I'm not ready."
         },
         {
-          "prompt_es": "Él no está feliz hoy.",
-          "pista_es": "negativo He",
-          "solucion": "He is not happy today.",
+          "prompt_es": "Tú no estás listo.",
+          "pista_es": "Negativo (You)",
+          "solucion": "You are not ready.",
           "soluciones_alternativas": [
-            "He isn't happy today."
+            "You aren't ready."
           ],
-          "version_nativa": "He isn't happy today."
+          "version_nativa": "You aren't ready."
         }
       ]
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás con un amigo evaluando cosas nuevas y viejas a tu alrededor.",
+    "contexto_es": "Te encuentras con un conocido en la ciudad y charlan brevemente sobre cómo están y las novedades.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Pregunta si algo cercano es nuevo",
+        "texto": "Confirma si estás bien y menciona que no estás cansado",
         "keywords": [
-          "Is",
-          "this",
-          "new"
+          "fine",
+          "not",
+          "tired"
         ]
       },
       {
         "id": "m2",
-        "texto": "Niega que algo lejano sea malo",
+        "texto": "Pregunta si eso es nuevo y si él está listo",
         "keywords": [
-          "That",
-          "not",
-          "bad"
+          "that",
+          "new",
+          "ready"
         ]
       }
     ],
-    "pregunta_inicial": "Hello! Is this house new?",
+    "pregunta_inicial": "Hello! Are you busy?",
     "turnos_locales": [
-      "Yes, it is new.",
-      "And what about that car?",
-      "No, that car is not bad, it is good."
+      "No, I am not busy. I am fine here.",
+      "Is that new friend nice?",
+      "Yes, she is very nice. Goodbye!"
     ],
-    "ejemplo_nativo": "Hello! Is this house new? Yes, it is new. And what about that car? No, that car is not bad, it is good."
+    "ejemplo_nativo": "Hi! No, I'm not busy. I'm fine, thanks. Are you ready?"
   },
   "nodos": [
     {
       "id": "en-u2-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u2-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u2-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u2-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -640,34 +653,34 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás con un amigo evaluando cosas nuevas y viejas a tu alrededor.",
+        "contexto_es": "Te encuentras con un conocido en la ciudad y charlan brevemente sobre cómo están y las novedades.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Pregunta si algo cercano es nuevo",
+            "texto": "Confirma si estás bien y menciona que no estás cansado",
             "keywords": [
-              "Is",
-              "this",
-              "new"
+              "fine",
+              "not",
+              "tired"
             ]
           },
           {
             "id": "m2",
-            "texto": "Niega que algo lejano sea malo",
+            "texto": "Pregunta si eso es nuevo y si él está listo",
             "keywords": [
-              "That",
-              "not",
-              "bad"
+              "that",
+              "new",
+              "ready"
             ]
           }
         ],
-        "pregunta_inicial": "Hello! Is this house new?",
+        "pregunta_inicial": "Hello! Are you busy?",
         "turnos_locales": [
-          "Yes, it is new.",
-          "And what about that car?",
-          "No, that car is not bad, it is good."
+          "No, I am not busy. I am fine here.",
+          "Is that new friend nice?",
+          "Yes, she is very nice. Goodbye!"
         ],
-        "ejemplo_nativo": "Hello! Is this house new? Yes, it is new. And what about that car? No, that car is not bad, it is good."
+        "ejemplo_nativo": "Hi! No, I'm not busy. I'm fine, thanks. Are you ready?"
       }
     }
   ]

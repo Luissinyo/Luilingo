@@ -3,20 +3,25 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 4: Tener, posesión y cantidad básica",
-  "descripcion": "Aprende a expresar posesión con to have y la existencia con there is y there are.",
+  "descripcion": "Expresa posesión, cantidad y lo que hay en un lugar con 'to have' y 'there is'.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Utiliza 'to have' para indicar lo que posees y 'there is / there are' para señalar lo que hay en un lugar (singular y plural respectivamente). Recuerda que 'to be' significa tanto ser como estar.",
+    "regla_clave": "Usa 'to have' para posesión ('I have a car') y 'there is / there are' para indicar existencia ('there is a table'). 'To be' significa tanto ser como estar.",
     "conectores": [
       {
-        "palabra": "there is",
-        "funcion": "indica existencia en singular",
-        "uso": "There is a coffee on the table."
+        "palabra": "my",
+        "funcion": "mi / mis",
+        "uso": "My friend is here."
       },
       {
-        "palabra": "there are",
-        "funcion": "indica existencia en plural",
-        "uso": "There are three books here."
+        "palabra": "your",
+        "funcion": "tu / tus / su / sus",
+        "uso": "Your car is new."
+      },
+      {
+        "palabra": "there",
+        "funcion": "allí / hay (con is/are)",
+        "uso": "There is a room."
       }
     ]
   },
@@ -29,176 +34,248 @@
         {
           "persona": "I (yo)",
           "forma": "have",
-          "ejemplo": "I have a new car.",
-          "ejemplo_es": "Tengo un coche nuevo."
+          "ejemplo": "I have a big car.",
+          "ejemplo_es": "Tengo un coche grande."
         },
         {
-          "persona": "You (tú / usted)",
+          "persona": "you (tú / usted)",
           "forma": "have",
-          "ejemplo": "You have a good friend.",
-          "ejemplo_es": "Tienes un buen amigo."
+          "ejemplo": "You have a new phone.",
+          "ejemplo_es": "Tienes un teléfono nuevo."
         },
         {
-          "persona": "He / She / It (él / ella / ello)",
+          "persona": "he / she / it (él / ella / ello)",
           "forma": "has",
-          "ejemplo": "She has a small house.",
-          "ejemplo_es": "Ella tiene una casa pequeña."
+          "ejemplo": "She has a small room.",
+          "ejemplo_es": "Ella tiene una habitación pequeña."
         },
         {
-          "persona": "We (nosotros / nosotras)",
+          "persona": "we / they (nosotros / ellos)",
           "forma": "have",
-          "ejemplo": "We have more time today.",
-          "ejemplo_es": "Tenemos más tiempo hoy."
-        },
-        {
-          "persona": "They (ellos / ellas)",
-          "forma": "have",
-          "ejemplo": "They have cold water.",
-          "ejemplo_es": "Ellos tienen agua fría."
+          "ejemplo": "We have money.",
+          "ejemplo_es": "Tenemos dinero."
         }
       ]
     },
     {
-      "infinitivo": "to be (there is / there are)",
-      "traduccion": "haber (existencia)",
+      "infinitivo": "to be",
+      "traduccion": "ser / estar",
       "tiempo": "Presente",
       "formas": [
         {
-          "persona": "Singular (hay)",
-          "forma": "there is",
-          "ejemplo": "There is hot coffee.",
-          "ejemplo_es": "Hay café caliente."
+          "persona": "I (yo)",
+          "forma": "am",
+          "ejemplo": "I am fine.",
+          "ejemplo_es": "Estoy bien."
         },
         {
-          "persona": "Plural (hay)",
-          "forma": "there are",
-          "ejemplo": "There are two books.",
-          "ejemplo_es": "Hay dos libros."
+          "persona": "you (tú / usted)",
+          "forma": "are",
+          "ejemplo": "You are happy.",
+          "ejemplo_es": "Estás feliz."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "is",
+          "ejemplo": "It is cold.",
+          "ejemplo_es": "Hace frío (Está frío)."
+        },
+        {
+          "persona": "we / they (nosotros / ellos)",
+          "forma": "are",
+          "ejemplo": "They are here.",
+          "ejemplo_es": "Ellos están aquí."
         }
       ]
     }
   ],
   "vocabulario": [
     {
+      "palabra": "my",
+      "traduccion": "mi",
+      "ipa": "/maɪ/",
+      "aprox": "mai",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "My car is big.",
+      "ejemplo_es": "Mi coche es grande."
+    },
+    {
+      "palabra": "your",
+      "traduccion": "tu",
+      "ipa": "/jɔːr/",
+      "aprox": "yor",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Your key is here.",
+      "ejemplo_es": "Tu llave está aquí."
+    },
+    {
       "palabra": "one",
       "traduccion": "uno",
       "ipa": "/wʌn/",
       "aprox": "wán",
-      "categoria": "Sustantivo",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "I have one car.",
-      "ejemplo_es": "Tengo un coche."
+      "ejemplo": "I have one ticket.",
+      "ejemplo_es": "Tengo un billete."
     },
     {
       "palabra": "two",
       "traduccion": "dos",
       "ipa": "/tuː/",
-      "aprox": "tú",
-      "categoria": "Sustantivo",
+      "aprox": "tu",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "There are two books.",
-      "ejemplo_es": "Hay dos libros."
+      "ejemplo": "You have two cars.",
+      "ejemplo_es": "Tienes dos coches."
     },
     {
       "palabra": "three",
       "traduccion": "tres",
       "ipa": "/θriː/",
-      "aprox": "zrii",
-      "categoria": "Sustantivo",
+      "aprox": "zri",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "We have three friends.",
-      "ejemplo_es": "Tenemos tres amigos."
+      "ejemplo": "There are three rooms.",
+      "ejemplo_es": "Hay tres habitaciones."
     },
     {
       "palabra": "four",
       "traduccion": "cuatro",
       "ipa": "/fɔːr/",
-      "aprox": "foor",
-      "categoria": "Sustantivo",
+      "aprox": "for",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "She has four days.",
-      "ejemplo_es": "Ella tiene cuatro días."
+      "ejemplo": "I have four friends.",
+      "ejemplo_es": "Tengo cuatro amigos."
     },
     {
       "palabra": "five",
       "traduccion": "cinco",
       "ipa": "/faɪv/",
-      "aprox": "fáiv",
-      "categoria": "Sustantivo",
+      "aprox": "faiv",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "There are five phones.",
-      "ejemplo_es": "Hay cinco teléfonos."
+      "ejemplo": "There are five tables.",
+      "ejemplo_es": "Hay cinco mesas."
     },
     {
       "palabra": "six",
       "traduccion": "seis",
       "ipa": "/sɪks/",
       "aprox": "siks",
-      "categoria": "Sustantivo",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "I have six books.",
-      "ejemplo_es": "Tengo seis libros."
+      "ejemplo": "She has six keys.",
+      "ejemplo_es": "Ella tiene seis llaves."
     },
     {
       "palabra": "seven",
       "traduccion": "siete",
-      "ipa": "/ˈsɛvən/",
-      "aprox": "sévən",
-      "categoria": "Sustantivo",
+      "ipa": "/ˈsev.ən/",
+      "aprox": "sév-en",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "There are seven cars.",
-      "ejemplo_es": "Hay siete coches."
+      "ejemplo": "There are seven phones.",
+      "ejemplo_es": "Hay siete teléfonos."
     },
     {
       "palabra": "eight",
       "traduccion": "ocho",
       "ipa": "/eɪt/",
       "aprox": "eit",
-      "categoria": "Sustantivo",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "She has eight friends.",
-      "ejemplo_es": "Ella tiene ocho amigos."
+      "ejemplo": "I have eight tickets.",
+      "ejemplo_es": "Tengo ocho billetes."
     },
     {
       "palabra": "nine",
       "traduccion": "nueve",
       "ipa": "/naɪn/",
-      "aprox": "náin",
-      "categoria": "Sustantivo",
+      "aprox": "nain",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "We have nine days.",
-      "ejemplo_es": "Tenemos nueve días."
+      "ejemplo": "You have nine cars.",
+      "ejemplo_es": "Tienes nueve coches."
     },
     {
       "palabra": "ten",
       "traduccion": "diez",
-      "ipa": "/tɛn/",
+      "ipa": "/ten/",
       "aprox": "ten",
-      "categoria": "Sustantivo",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "There are ten men.",
-      "ejemplo_es": "Hay diez hombres."
+      "ejemplo": "There are ten rooms.",
+      "ejemplo_es": "Hay diez habitaciones."
     },
     {
-      "palabra": "apple",
-      "traduccion": "manzana",
-      "ipa": "/ˈæpəl/",
-      "aprox": "ápel",
+      "palabra": "there",
+      "traduccion": "allí",
+      "ipa": "/ðeər/",
+      "aprox": "déer",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "My friend is there.",
+      "ejemplo_es": "Mi amigo está allí."
+    },
+    {
+      "palabra": "some",
+      "traduccion": "algunos / algo de",
+      "ipa": "/sʌm/",
+      "aprox": "sám",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I have some money.",
+      "ejemplo_es": "Tengo algo de dinero."
+    },
+    {
+      "palabra": "any",
+      "traduccion": "ningún / alguno",
+      "ipa": "/ˈen.i/",
+      "aprox": "én-i",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I do not have any water.",
+      "ejemplo_es": "No tengo agua."
+    },
+    {
+      "palabra": "family",
+      "traduccion": "familia",
+      "ipa": "/ˈfæm.əl.i/",
+      "aprox": "fám-ili",
       "categoria": "Sustantivo",
       "genero": "femenino",
-      "plural": "apples",
-      "ejemplo": "I have a red apple.",
-      "ejemplo_es": "Tengo una manzana roja."
+      "plural": "families",
+      "ejemplo": "My family is here.",
+      "ejemplo_es": "Mi familia está aquí."
+    },
+    {
+      "palabra": "house",
+      "traduccion": "casa",
+      "ipa": "/haʊs/",
+      "aprox": "jaus",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "houses",
+      "ejemplo": "Your house is big.",
+      "ejemplo_es": "Tu casa es grande."
     },
     {
       "palabra": "dog",
@@ -208,344 +285,304 @@
       "categoria": "Sustantivo",
       "genero": "masculino",
       "plural": "dogs",
-      "ejemplo": "She has a big dog.",
-      "ejemplo_es": "Ella tiene un perro grande."
-    },
-    {
-      "palabra": "cat",
-      "traduccion": "gato",
-      "ipa": "/kæt/",
-      "aprox": "kát",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "cats",
-      "ejemplo": "You have a small cat.",
-      "ejemplo_es": "Tienes un gato pequeño."
-    },
-    {
-      "palabra": "room",
-      "traduccion": "habitación",
-      "ipa": "/ruːm/",
-      "aprox": "rum",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "rooms",
-      "ejemplo": "There is a room here.",
-      "ejemplo_es": "Hay una habitación aquí."
-    },
-    {
-      "palabra": "table",
-      "traduccion": "mesa",
-      "ipa": "/ˈteɪbəl/",
-      "aprox": "téibel",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "tables",
-      "ejemplo": "There is bread on the table.",
-      "ejemplo_es": "Hay pan en la mesa."
-    },
-    {
-      "palabra": "pen",
-      "traduccion": "bolígrafo",
-      "ipa": "/pɛn/",
-      "aprox": "pen",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "pens",
-      "ejemplo": "I have a new pen.",
-      "ejemplo_es": "Tengo un bolígrafo nuevo."
-    },
-    {
-      "palabra": "bag",
-      "traduccion": "bolso / bolsa",
-      "ipa": "/bæɡ/",
-      "aprox": "bág",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "bags",
-      "ejemplo": "She has my bag.",
-      "ejemplo_es": "Ella tiene mi bolso."
-    },
-    {
-      "palabra": "store",
-      "traduccion": "tienda",
-      "ipa": "/stɔːr/",
-      "aprox": "stoor",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "stores",
-      "ejemplo": "There is a big store there.",
-      "ejemplo_es": "Hay una tienda grande allí."
+      "ejemplo": "I have one dog.",
+      "ejemplo_es": "Tengo un perro."
     }
   ],
+  "glosario_extra": {
+    "dogs": {
+      "traduccion": "perros",
+      "ipa": "/dɒɡz/",
+      "aprox": "dogz"
+    },
+    "rooms": {
+      "traduccion": "habitaciones",
+      "ipa": "/ruːmz/",
+      "aprox": "rumz"
+    }
+  },
   "frases": [
     {
-      "objetivo": "I have a new car.",
-      "es": "Tengo un coche nuevo.",
+      "bloque": 1,
+      "objetivo": "I have a big car.",
+      "es": "Tengo un coche grande.",
       "es_alt": [
-        "Yo tengo un auto nuevo."
+        "Tengo un carro grande."
       ],
-      "nota": "Uso básico de 'to have' con sujeto I.",
-      "nativa": "I've got a new car."
-    },
-    {
-      "objetivo": "She has a small dog.",
-      "es": "Ella tiene un perro pequeño.",
-      "es_alt": [
-        "Tiene un perrito."
-      ],
-      "nota": "Tercera persona del singular usa 'has'.",
+      "nota": "Uso de 'have' para posesión.",
       "nativa": ""
     },
     {
-      "objetivo": "There is a cat in the room.",
-      "es": "Hay un gato en la habitación.",
+      "bloque": 1,
+      "objetivo": "You have my key.",
+      "es": "Tienes mi llave.",
       "es_alt": [
-        "Existe un gato en el cuarto."
+        "Usted tiene mi llave."
       ],
-      "nota": "Uso de 'there is' para singular.",
+      "nota": "Combinando 'you', 'have' y 'my'.",
       "nativa": ""
     },
     {
-      "objetivo": "There are three books on the table.",
-      "es": "Hay tres libros en la mesa.",
+      "bloque": 1,
+      "objetivo": "My friend has a new phone.",
+      "es": "Mi amigo tiene un teléfono nuevo.",
       "es_alt": [
-        "Existen tres libros sobre la mesa."
+        "Mi amiga tiene un teléfono nuevo."
       ],
-      "nota": "Uso de 'there are' para plural.",
+      "nota": "Tercera persona singular usa 'has'.",
       "nativa": ""
     },
     {
-      "objetivo": "We have more time today.",
-      "es": "Tenemos más tiempo hoy.",
+      "bloque": 1,
+      "objetivo": "She has one dog.",
+      "es": "Ella tiene un perro.",
       "es_alt": [
-        "Hoy tenemos más tiempo."
+        "Ella tiene un perrito."
       ],
-      "nota": "Combinación con vocabulario previo.",
+      "nota": "Uso del número uno.",
       "nativa": ""
     },
     {
-      "objetivo": "You have a good friend.",
-      "es": "Tienes un buen amigo.",
+      "bloque": 1,
+      "objetivo": "There is a table in the room.",
+      "es": "Hay una mesa en la habitación.",
       "es_alt": [
-        "Usted tiene un buen amigo."
+        "Hay una mesa en el cuarto."
       ],
-      "nota": "Posesión dirigida a la segunda persona.",
+      "nota": "Estructura 'there is' para existencia.",
       "nativa": ""
     },
     {
-      "objetivo": "They have cold water.",
-      "es": "Ellos tienen agua fría.",
+      "bloque": 2,
+      "objetivo": "I have two cars.",
+      "es": "Tengo dos coches.",
       "es_alt": [
-        "Ellas tienen agua fría."
+        "Tengo dos carros."
       ],
-      "nota": "Plural con 'have'.",
+      "nota": "Plural básico con número dos.",
       "nativa": ""
     },
     {
-      "objetivo": "There is hot coffee here.",
-      "es": "Hay café caliente aquí.",
+      "bloque": 2,
+      "objetivo": "There are three rooms in my house.",
+      "es": "Hay tres habitaciones en mi casa.",
       "es_alt": [
-        "Aquí hay café caliente."
+        "Hay tres cuartos en mi casa."
       ],
-      "nota": "Afirmación de existencia con adjetivo.",
+      "nota": "Uso de 'there are' para plurales.",
       "nativa": ""
     },
     {
-      "objetivo": "I have four pens and a book.",
-      "es": "Tengo cuatro bolígrafos y un libro.",
+      "bloque": 2,
+      "objetivo": "You have four tickets.",
+      "es": "Tienes cuatro billetes.",
       "es_alt": [
-        "Tengo cuatro lapiceros y un libro."
+        "Tienes cuatro entradas."
       ],
-      "nota": "Uso de números con objetos.",
+      "nota": "Combinando cantidad y posesión.",
       "nativa": ""
     },
     {
-      "objetivo": "He has a big house.",
-      "es": "Él tiene una casa grande.",
+      "bloque": 2,
+      "objetivo": "We have five friends here.",
+      "es": "Tenemos cinco amigos aquí.",
       "es_alt": [
-        "Tiene una gran casa."
+        "Tenemos cinco amistades aquí."
       ],
-      "nota": "Uso de 'has' con él.",
+      "nota": "Primera persona del plural.",
       "nativa": ""
     },
     {
-      "objetivo": "There are five dogs in the street.",
-      "es": "Hay cinco perros en la calle.",
+      "bloque": 2,
+      "objetivo": "She has six keys.",
+      "es": "Ella tiene seis llaves.",
       "es_alt": [
-        "Existen cinco perros en la calle."
+        "Ella posee seis llaves."
       ],
-      "nota": "Plural con sustantivos.",
+      "nota": "Uso de 'has' con plural.",
       "nativa": ""
     },
     {
-      "objetivo": "She has my bag.",
-      "es": "Ella tiene mi bolso.",
+      "bloque": 3,
+      "objetivo": "There are seven tables.",
+      "es": "Hay siete mesas.",
       "es_alt": [
-        "Ella tiene mi bolsa."
+        "Existen siete mesas."
       ],
-      "nota": "Combinación de posesivo y verbo.",
+      "nota": "Cantidad fija con 'there are'.",
       "nativa": ""
     },
     {
-      "objetivo": "We have ten apples.",
-      "es": "Tenemos diez manzanas.",
+      "bloque": 3,
+      "objetivo": "I have eight dogs.",
+      "es": "Tengo ocho perros.",
       "es_alt": [
-        "Nosotros tenemos diez manzanas."
+        "Tengo ocho perritos."
       ],
-      "nota": "Cantidad exacta con 'we'.",
+      "nota": "Plural de perro con 's'.",
       "nativa": ""
     },
     {
-      "objetivo": "There is a new store there.",
-      "es": "Hay una tienda nueva allí.",
+      "bloque": 3,
+      "objetivo": "You have nine new phones.",
+      "es": "Tienes nueve teléfonos nuevos.",
       "es_alt": [
-        "Allí hay una tienda nueva."
+        "Ustedes tienen nueve teléfonos nuevos."
       ],
-      "nota": "Existencia singular con lugar.",
+      "nota": "Adjetivo antes del sustantivo.",
       "nativa": ""
     },
     {
-      "objetivo": "You have six days.",
-      "es": "Tienes seis días.",
+      "bloque": 3,
+      "objetivo": "There are ten rooms.",
+      "es": "Hay diez habitaciones.",
       "es_alt": [
-        "Ustedes tienen seis días."
+        "Hay diez cuartos."
       ],
-      "nota": "Tiempo y cantidad.",
+      "nota": "Contando espacios.",
       "nativa": ""
     },
     {
-      "objetivo": "I have money for food.",
-      "es": "Tengo dinero para comida.",
+      "bloque": 3,
+      "objetivo": "My family has some money.",
+      "es": "Mi familia tiene algo de dinero.",
       "es_alt": [
-        "Tengo pasta para comer."
+        "Mi familia tiene dinero."
       ],
-      "nota": "Uso con vocabulario de la unidad previa.",
-      "nativa": "I've got money for food."
+      "nota": "Uso de 'some' en afirmativa.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I do not have any water today.",
+      "es": "No tengo agua hoy.",
+      "es_alt": [
+        "No tengo nada de agua hoy."
+      ],
+      "nota": "Uso de 'any' en oraciones negativas.",
+      "nativa": "I don't have any water today."
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para I ('yo')",
-      "frase_con_hueco": "I ___ a new car.",
+      "prompt": "Conjuga para I ('yo tengo')",
+      "frase_con_hueco": "I ___ a big car.",
       "infinitivo": "to have",
       "palabra_objetivo": "have",
-      "solucion": "I have a new car.",
-      "soluciones_alternativas": [
-        "I've got a new car."
-      ],
-      "nota_gramatical": "El sujeto 'I' utiliza la forma base 'have'."
+      "solucion": "I have a big car.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con el pronombre 'I' se usa 'have'."
     },
     {
-      "prompt": "Conjuga para she ('ella')",
-      "frase_con_hueco": "She ___ a small dog.",
+      "prompt": "Conjuga para she ('ella tiene')",
+      "frase_con_hueco": "She ___ a small room.",
       "infinitivo": "to have",
       "palabra_objetivo": "has",
-      "solucion": "She has a small dog.",
+      "solucion": "She has a small room.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "La tercera persona del singular (she) cambia 'have' por 'has'."
+      "nota_gramatical": "En tercera persona singular (he, she, it) se usa 'has'."
     },
     {
-      "prompt": "Indica existencia en singular ('hay')",
-      "frase_con_hueco": "___ a cat in the room.",
-      "infinitivo": "there be",
-      "palabra_objetivo": "There is",
-      "solucion": "There is a cat in the room.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se usa 'There is' para sustantivos contables singulares o incontables."
-    },
-    {
-      "prompt": "Indica existencia en plural ('hay')",
-      "frase_con_hueco": "___ three books on the table.",
-      "infinitivo": "there be",
-      "palabra_objetivo": "There are",
-      "solucion": "There are three books on the table.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se usa 'There are' para sustantivos en plural."
-    },
-    {
-      "prompt": "Conjuga para we ('nosotros')",
-      "frase_con_hueco": "We ___ more time today.",
+      "prompt": "Conjuga para you ('tú tienes')",
+      "frase_con_hueco": "You ___ two dogs.",
       "infinitivo": "to have",
       "palabra_objetivo": "have",
-      "solucion": "We have more time today.",
+      "solucion": "You have two dogs.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El sujeto plural 'We' utiliza 'have'."
+      "nota_gramatical": "Con 'you' siempre se usa 'have'."
+    },
+    {
+      "prompt": "Completa con la forma de existencia singular ('hay')",
+      "frase_con_hueco": "___ is a table here.",
+      "infinitivo": "there is",
+      "palabra_objetivo": "There",
+      "solucion": "There is a table here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'There is' se usa para sustantivos singulares."
+    },
+    {
+      "prompt": "Completa con la forma de existencia plural ('hay')",
+      "frase_con_hueco": "___ are three rooms.",
+      "infinitivo": "there are",
+      "palabra_objetivo": "There",
+      "solucion": "There are three rooms.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'There are' se usa para sustantivos plurales."
     }
   ],
   "transformaciones": [
     {
-      "base": "I have a new car.",
-      "orden": "Cambia el sujeto de 'I' a 'She'.",
+      "base": "I have a big car.",
+      "orden": "Cambia el sujeto a 'She'.",
       "etiqueta": "I → She",
-      "solucion": "She has a new car.",
+      "solucion": "She has a big car.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo 'have' cambia automáticamente a 'has' con la tercera persona del singular.",
-      "version_nativa": "She's got a new car."
-    },
-    {
-      "base": "There is a cat in the room.",
-      "orden": "Pásalo a plural.",
-      "etiqueta": "Singular → Plural",
-      "solucion": "There are cats in the room.",
-      "soluciones_alternativas": [
-        "There are some cats in the room."
-      ],
-      "nota_gramatical": "Cambia 'There is' por 'There are' y el sustantivo a su forma plural.",
+      "nota_gramatical": "El verbo 'have' cambia a 'has' en tercera persona.",
       "version_nativa": ""
     },
     {
-      "base": "You have a good friend.",
+      "base": "You have my key.",
       "orden": "Conviértelo en negativo usando 'do not'.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "You do not have a good friend.",
+      "solucion": "You do not have my key.",
       "soluciones_alternativas": [
-        "You don't have a good friend."
+        "You don't have my key."
       ],
-      "nota_gramatical": "Se añade el auxiliar 'do not' (don't) antes del verbo principal.",
-      "version_nativa": "You don't have a good friend."
+      "nota_gramatical": "Se añade el auxiliar 'do not' antes del verbo principal.",
+      "version_nativa": "You don't have my key."
     },
     {
-      "base": "We have more time.",
-      "orden": "Conviértelo en pregunta.",
-      "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Do we have more time?",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca el auxiliar 'Do' al principio de la oración.",
+      "base": "There is a table in the room.",
+      "orden": "Conviértelo en plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "There are tables in the room.",
+      "soluciones_alternativas": [
+        "There are three tables in the room."
+      ],
+      "nota_gramatical": "Cambia 'is' por 'are' y pon el sustantivo en plural.",
       "version_nativa": ""
+    },
+    {
+      "base": "I have some money.",
+      "orden": "Conviértelo en negativo usando 'any'.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "I do not have any money.",
+      "soluciones_alternativas": [
+        "I don't have any money."
+      ],
+      "nota_gramatical": "En negativo, 'some' cambia a 'any'.",
+      "version_nativa": "I don't have any money."
     }
   ],
   "rafagas": [
     {
-      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y cantidad:",
       "pasos": [
         {
-          "prompt_es": "Tengo un coche nuevo.",
+          "prompt_es": "Tengo un coche.",
           "pista_es": "I...",
-          "solucion": "I have a new car.",
+          "solucion": "I have a car.",
           "soluciones_alternativas": [],
-          "version_nativa": "I've got a new car."
+          "version_nativa": ""
         },
         {
-          "prompt_es": "Ella tiene un coche nuevo.",
+          "prompt_es": "Ella tiene un coche.",
           "pista_es": "She...",
-          "solucion": "She has a new car.",
+          "solucion": "She has a car.",
           "soluciones_alternativas": [],
-          "version_nativa": "She's got a new car."
+          "version_nativa": ""
         },
         {
-          "prompt_es": "Ella no tiene un coche nuevo.",
-          "pista_es": "Negativo con doesn't",
-          "solucion": "She does not have a new car.",
-          "soluciones_alternativas": [
-            "She doesn't have a new car."
-          ],
-          "version_nativa": "She doesn't have a new car."
+          "prompt_es": "Tenemos un coche.",
+          "pista_es": "We...",
+          "solucion": "We have a car.",
+          "soluciones_alternativas": [],
+          "version_nativa": ""
         },
         {
-          "prompt_es": "¿Tiene ella un coche nuevo?",
-          "pista_es": "Pregunta con Does",
-          "solucion": "Does she have a new car?",
+          "prompt_es": "Ellos tienen dos coches.",
+          "pista_es": "They...",
+          "solucion": "They have two cars.",
           "soluciones_alternativas": [],
           "version_nativa": ""
         }
@@ -553,63 +590,62 @@
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás organizando tus cosas en una habitación y comentas lo que tienes y lo que hay allí.",
+    "contexto_es": "Estás hablando con un amigo sobre lo que tienes en casa y cuántas habitaciones hay.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Menciona que tienes un bolígrafo y un libro.",
+        "texto": "Menciona que tienes una casa grande y dos perros.",
         "keywords": [
-          "have",
-          "book",
-          "pen"
+          "house",
+          "dogs",
+          "have"
         ]
       },
       {
         "id": "m2",
-        "texto": "Indica que hay agua fría en la mesa.",
+        "texto": "Indica que hay tres habitaciones.",
         "keywords": [
-          "There is",
-          "water",
-          "table"
+          "there are",
+          "rooms"
         ]
       }
     ],
-    "pregunta_inicial": "Hello! What do you have in the room?",
+    "pregunta_inicial": "Hi! Do you have a big house?",
     "turnos_locales": [
-      "I have a book and a pen here.",
-      "Great! And what is on the table?",
-      "There is cold water on the table."
+      "Yes, I have a big house and two dogs.",
+      "How many rooms are there in your house?",
+      "There are three rooms. Thanks!"
     ],
-    "ejemplo_nativo": "Hi! I have a book, a pen, and there is cold water on the table."
+    "ejemplo_nativo": "Hi! Yes, I have a big house and two dogs. There are three rooms. Thanks!"
   },
   "nodos": [
     {
       "id": "en-u4-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u4-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u4-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u4-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -623,34 +659,33 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás organizando tus cosas en una habitación y comentas lo que tienes y lo que hay allí.",
+        "contexto_es": "Estás hablando con un amigo sobre lo que tienes en casa y cuántas habitaciones hay.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Menciona que tienes un bolígrafo y un libro.",
+            "texto": "Menciona que tienes una casa grande y dos perros.",
             "keywords": [
-              "have",
-              "book",
-              "pen"
+              "house",
+              "dogs",
+              "have"
             ]
           },
           {
             "id": "m2",
-            "texto": "Indica que hay agua fría en la mesa.",
+            "texto": "Indica que hay tres habitaciones.",
             "keywords": [
-              "There is",
-              "water",
-              "table"
+              "there are",
+              "rooms"
             ]
           }
         ],
-        "pregunta_inicial": "Hello! What do you have in the room?",
+        "pregunta_inicial": "Hi! Do you have a big house?",
         "turnos_locales": [
-          "I have a book and a pen here.",
-          "Great! And what is on the table?",
-          "There is cold water on the table."
+          "Yes, I have a big house and two dogs.",
+          "How many rooms are there in your house?",
+          "There are three rooms. Thanks!"
         ],
-        "ejemplo_nativo": "Hi! I have a book, a pen, and there is cold water on the table."
+        "ejemplo_nativo": "Hi! Yes, I have a big house and two dogs. There are three rooms. Thanks!"
       }
     }
   ]

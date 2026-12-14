@@ -3,30 +3,25 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 6: Gustos, preferencias y conectores",
-  "descripcion": "Expresa tus gustos y conecta ideas con porque, y, pero.",
+  "descripcion": "Aprende a expresar tus gustos y conectar ideas con y, pero y porque.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para expresar gustos usas 'like' y preferencias 'prefer'. Recuerda que en inglés el sujeto es siempre obligatorio y los conectores unen tus pensamientos de forma natural.",
+    "regla_clave": "Utiliza 'to like' y 'to prefer' para indicar lo que te gusta o prefieres. Conecta tus ideas usando 'and' (y), 'but' (pero) y 'because' (porque) para construir oraciones naturales.",
     "conectores": [
       {
         "palabra": "and",
-        "funcion": "unir ideas afines",
-        "uso": "I like water and tea."
-      },
-      {
-        "palabra": "or",
-        "funcion": "presentar alternativas",
-        "uso": "Do you want coffee or tea?"
+        "funcion": "y (suma de ideas)",
+        "uso": "I like coffee and water."
       },
       {
         "palabra": "but",
-        "funcion": "contrastar ideas",
-        "uso": "I like the house, but it is old."
+        "funcion": "pero (contraste)",
+        "uso": "I like coffee, but I prefer water."
       },
       {
         "palabra": "because",
-        "funcion": "dar la razón o el motivo",
-        "uso": "I drink water because I am hot."
+        "funcion": "porque (motivo)",
+        "uso": "I like this city because it is big."
       }
     ]
   },
@@ -39,32 +34,26 @@
         {
           "persona": "I (yo)",
           "forma": "like",
-          "ejemplo": "I like this coffee.",
-          "ejemplo_es": "Me gusta este café."
+          "ejemplo": "I like this food.",
+          "ejemplo_es": "Me gusta esta comida."
         },
         {
-          "persona": "you (tú / usted)",
+          "persona": "you (tú)",
           "forma": "like",
-          "ejemplo": "You like the new car.",
-          "ejemplo_es": "Te gusta el coche nuevo."
+          "ejemplo": "You like coffee.",
+          "ejemplo_es": "Te gusta el café."
         },
         {
-          "persona": "he / she / it (él / ella / ello)",
+          "persona": "he/she/it (él/ella/ello)",
           "forma": "likes",
-          "ejemplo": "She likes big dogs.",
-          "ejemplo_es": "A ella le gustan los perros grandes."
+          "ejemplo": "She likes the big car.",
+          "ejemplo_es": "A ella le gusta el coche grande."
         },
         {
-          "persona": "we (nosotros)",
+          "persona": "we/they (nosotros/ellos)",
           "forma": "like",
-          "ejemplo": "We like good food.",
-          "ejemplo_es": "Nos gusta la buena comida."
-        },
-        {
-          "persona": "they (ellos)",
-          "forma": "like",
-          "ejemplo": "They like the old house.",
-          "ejemplo_es": "Les gusta la casa vieja."
+          "ejemplo": "They like the city.",
+          "ejemplo_es": "Les gusta la ciudad."
         }
       ]
     },
@@ -76,124 +65,96 @@
         {
           "persona": "I (yo)",
           "forma": "prefer",
-          "ejemplo": "I prefer tea.",
-          "ejemplo_es": "Prefiero el té."
+          "ejemplo": "I prefer water.",
+          "ejemplo_es": "Prefiero agua."
         },
         {
-          "persona": "you (tú / usted)",
+          "persona": "you (tú)",
           "forma": "prefer",
-          "ejemplo": "You prefer this book.",
-          "ejemplo_es": " Prefieres este libro."
+          "ejemplo": "You prefer tea.",
+          "ejemplo_es": " Prefieres té."
         },
         {
-          "persona": "he / she / it (él / ella / ello)",
+          "persona": "he/she/it (él/ella/ello)",
           "forma": "prefers",
-          "ejemplo": "He prefers milk.",
-          "ejemplo_es": "Él prefiere la leche."
+          "ejemplo": "He prefers this house.",
+          "ejemplo_es": "Él prefiere esta casa."
         },
         {
-          "persona": "we (nosotros)",
+          "persona": "we/they (nosotros/ellos)",
           "forma": "prefer",
-          "ejemplo": "We prefer small cars.",
-          "ejemplo_es": "Preferimos coches pequeños."
-        },
-        {
-          "persona": "they (ellos)",
-          "forma": "prefer",
-          "ejemplo": "They prefer water.",
-          "ejemplo_es": "Ellos prefieren agua."
+          "ejemplo": "We prefer small rooms.",
+          "ejemplo_es": "Preferimos habitaciones pequeñas."
         }
       ]
     }
   ],
   "vocabulario": [
     {
+      "palabra": "tea",
+      "traduccion": "té",
+      "ipa": "/tiː/",
+      "aprox": "tí",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "teas",
+      "ejemplo": "I like hot tea.",
+      "ejemplo_es": "Me gusta el té caliente."
+    },
+    {
+      "palabra": "milk",
+      "traduccion": "leche",
+      "ipa": "/mɪlk/",
+      "aprox": "milk",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "You like cold milk.",
+      "ejemplo_es": "Te gusta la leche fría."
+    },
+    {
+      "palabra": "bread",
+      "traduccion": "pan",
+      "ipa": "/brɛd/",
+      "aprox": "bred",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "I like good bread.",
+      "ejemplo_es": "Me gusta el buen pan."
+    },
+    {
       "palabra": "apple",
       "traduccion": "manzana",
       "ipa": "/ˈæp.əl/",
-      "aprox": "ápol",
+      "aprox": "ápel",
       "categoria": "Sustantivo",
       "genero": "femenino",
       "plural": "apples",
-      "ejemplo": "I like this apple.",
-      "ejemplo_es": "Me gusta esta manzana."
+      "ejemplo": "She likes this apple.",
+      "ejemplo_es": "A ella le gusta esta manzana."
     },
     {
-      "palabra": "dog",
-      "traduccion": "perro",
-      "ipa": "/dɒɡ/",
-      "aprox": "dog",
+      "palabra": "book",
+      "traduccion": "libro",
+      "ipa": "/bʊk/",
+      "aprox": "buk",
       "categoria": "Sustantivo",
       "genero": "masculino",
-      "plural": "dogs",
-      "ejemplo": "My dog is big.",
-      "ejemplo_es": "Mi perro es grande."
+      "plural": "books",
+      "ejemplo": "I like this new book.",
+      "ejemplo_es": "Me gusta este libro nuevo."
     },
     {
-      "palabra": "cat",
-      "traduccion": "gato",
-      "ipa": "/kæt/",
-      "aprox": "cat",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "cats",
-      "ejemplo": "The cat is small.",
-      "ejemplo_es": "El gato es pequeño."
-    },
-    {
-      "palabra": "room",
-      "traduccion": "habitación",
-      "ipa": "/ruːm/",
-      "aprox": "rum",
+      "palabra": "music",
+      "traduccion": "música",
+      "ipa": "/ˈmjuː.zɪk/",
+      "aprox": "miúsik",
       "categoria": "Sustantivo",
       "genero": "femenino",
-      "plural": "rooms",
-      "ejemplo": "This room is big.",
-      "ejemplo_es": "Esta habitación es grande."
-    },
-    {
-      "palabra": "table",
-      "traduccion": "mesa",
-      "ipa": "/ˈteɪ.bəl/",
-      "aprox": "téibol",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "tables",
-      "ejemplo": "The table is old.",
-      "ejemplo_es": "La mesa es vieja."
-    },
-    {
-      "palabra": "pen",
-      "traduccion": "bolígrafo",
-      "ipa": "/pen/",
-      "aprox": "pen",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "pens",
-      "ejemplo": "I have a new pen.",
-      "ejemplo_es": "Tengo un bolígrafo nuevo."
-    },
-    {
-      "palabra": "bag",
-      "traduccion": "bolso",
-      "ipa": "/bæɡ/",
-      "aprox": "bag",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "bags",
-      "ejemplo": "Your bag is here.",
-      "ejemplo_es": "Tu bolso está aquí."
-    },
-    {
-      "palabra": "store",
-      "traduccion": "tienda",
-      "ipa": "/stɔːr/",
-      "aprox": "stor",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "stores",
-      "ejemplo": "The store is open.",
-      "ejemplo_es": "La tienda está abierta."
+      "plural": "",
+      "ejemplo": "We like music.",
+      "ejemplo_es": "Nos gusta la música."
     },
     {
       "palabra": "and",
@@ -207,81 +168,26 @@
       "ejemplo_es": "Me gusta el café y el té."
     },
     {
-      "palabra": "or",
-      "traduccion": "o",
-      "ipa": "/ɔːr/",
-      "aprox": "or",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Do you want coffee or tea?",
-      "ejemplo_es": "¿Quieres café o té?"
-    },
-    {
-      "palabra": "but",
-      "traduccion": "pero",
-      "ipa": "/bʌt/",
-      "aprox": "bat",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I am tired, but I work.",
-      "ejemplo_es": "Estoy cansado, pero trabajo."
-    },
-    {
-      "palabra": "because",
-      "traduccion": "porque",
-      "ipa": "/bɪˈkɒz/",
-      "aprox": "bikós",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I drink water because I am hot.",
-      "ejemplo_es": "Bebo agua porque tengo calor."
-    },
-    {
-      "palabra": "family",
-      "traduccion": "familia",
-      "ipa": "/ˈfæm.ɪ.li/",
-      "aprox": "fámili",
+      "palabra": "movie",
+      "traduccion": "película",
+      "ipa": "/ˈmuː.vi/",
+      "aprox": "múvi",
       "categoria": "Sustantivo",
       "genero": "femenino",
-      "plural": "families",
-      "ejemplo": "My family is here.",
-      "ejemplo_es": "Mi familia está aquí."
+      "plural": "movies",
+      "ejemplo": "You like this movie.",
+      "ejemplo_es": "Te gusta esta película."
     },
     {
-      "palabra": "friend",
-      "traduccion": "amigo",
-      "ipa": "/frend/",
-      "aprox": "frend",
+      "palabra": "game",
+      "traduccion": "juego / partido",
+      "ipa": "/ɡeɪm/",
+      "aprox": "guéim",
       "categoria": "Sustantivo",
       "genero": "masculino",
-      "plural": "friends",
-      "ejemplo": "You are my friend.",
-      "ejemplo_es": "Eres mi amigo."
-    },
-    {
-      "palabra": "music",
-      "traduccion": "música",
-      "ipa": "/ˈmjuː.zɪk/",
-      "aprox": "miúsik",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "",
-      "ejemplo": "I like this music.",
-      "ejemplo_es": "Me gusta esta música."
-    },
-    {
-      "palabra": "day",
-      "traduccion": "día",
-      "ipa": "/deɪ/",
-      "aprox": "déi",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "days",
-      "ejemplo": "Today is a good day.",
-      "ejemplo_es": "Hoy es un buen día."
+      "plural": "games",
+      "ejemplo": "He likes this game.",
+      "ejemplo_es": "A él le gusta este juego."
     },
     {
       "palabra": "night",
@@ -292,7 +198,7 @@
       "genero": "femenino",
       "plural": "nights",
       "ejemplo": "The night is cold.",
-      "ejemplo_es": "La noche está fría."
+      "ejemplo_es": "La noche es fría."
     },
     {
       "palabra": "city",
@@ -304,238 +210,380 @@
       "plural": "cities",
       "ejemplo": "This city is big.",
       "ejemplo_es": "Esta ciudad es grande."
+    },
+    {
+      "palabra": "but",
+      "traduccion": "pero",
+      "ipa": "/bʌt/",
+      "aprox": "bat",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I like coffee, but I prefer tea.",
+      "ejemplo_es": "Me gusta el café, pero prefiero el té."
+    },
+    {
+      "palabra": "or",
+      "traduccion": "o",
+      "ipa": "/ɔːr/",
+      "aprox": "or",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Water or milk?",
+      "ejemplo_es": "¿Agua o leche?"
+    },
+    {
+      "palabra": "cat",
+      "traduccion": "gato",
+      "ipa": "/kæt/",
+      "aprox": "cat",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cats",
+      "ejemplo": "She likes cats.",
+      "ejemplo_es": "A ella le gustan los gatos."
+    },
+    {
+      "palabra": "because",
+      "traduccion": "porque",
+      "ipa": "/bɪˈkɒz/",
+      "aprox": "bikós",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I like it because it is good.",
+      "ejemplo_es": "Me gusta porque es bueno."
+    },
+    {
+      "palabra": "to play",
+      "traduccion": "jugar / tocar (instrumento)",
+      "ipa": "/pleɪ/",
+      "aprox": "pléim",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I like to play games.",
+      "ejemplo_es": "Me gusta jugar."
+    },
+    {
+      "palabra": "to eat",
+      "traduccion": "comer",
+      "ipa": "/iːt/",
+      "aprox": "iit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You like to eat bread.",
+      "ejemplo_es": "Te gusta comer pan."
+    },
+    {
+      "palabra": "to drink",
+      "traduccion": "beber",
+      "ipa": "/drɪŋk/",
+      "aprox": "drink",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We like to drink water.",
+      "ejemplo_es": "Nos gusta beber agua."
     }
   ],
+  "glosario_extra": {
+    "tea": {
+      "traduccion": "té",
+      "ipa": "/tiː/",
+      "aprox": "tí"
+    },
+    "milk": {
+      "traduccion": "leche",
+      "ipa": "/mɪlk/",
+      "aprox": "milk"
+    },
+    "bread": {
+      "traduccion": "pan",
+      "ipa": "/brɛd/",
+      "aprox": "bred"
+    },
+    "apple": {
+      "traduccion": "manzana",
+      "ipa": "/ˈæp.əl/",
+      "aprox": "ápel"
+    },
+    "book": {
+      "traduccion": "libro",
+      "ipa": "/bʊk/",
+      "aprox": "buk"
+    },
+    "music": {
+      "traduccion": "música",
+      "ipa": "/ˈmjuː.zɪk/",
+      "aprox": "miúsik"
+    },
+    "movie": {
+      "traduccion": "película",
+      "ipa": "/ˈmuː.vi/",
+      "aprox": "múvi"
+    },
+    "game": {
+      "traduccion": "juego",
+      "ipa": "/ɡeɪm/",
+      "aprox": "guéim"
+    },
+    "cat": {
+      "traduccion": "gato",
+      "ipa": "/kæt/",
+      "aprox": "cat"
+    }
+  },
   "frases": [
     {
+      "bloque": 1,
       "objetivo": "I like coffee and tea.",
       "es": "Me gusta el café y el té.",
       "es_alt": [
         "A mí me gusta el café y el té."
       ],
-      "nota": "Uso del conector 'and' para sumar gustos.",
+      "nota": "Uso de 'and' para unir dos gustos.",
       "nativa": ""
     },
     {
-      "objetivo": "You prefer water because you are hot.",
-      "es": "Prefieres agua porque tienes calor.",
+      "bloque": 1,
+      "objetivo": "You like hot milk.",
+      "es": "Te gusta la leche caliente.",
       "es_alt": [
-        "Prefieres el agua porque tienes calor."
+        "A ti te gusta la leche caliente."
       ],
-      "nota": "Uso de 'because' para explicar el motivo.",
+      "nota": "Combinación de sujeto, verbo y adjetivo conocido.",
       "nativa": ""
     },
     {
-      "objetivo": "She likes this small cat, but she has a big dog.",
-      "es": "A ella le gusta este gato pequeño, pero tiene un perro grande.",
+      "bloque": 1,
+      "objetivo": "She likes this good bread.",
+      "es": "A ella le gusta este buen pan.",
       "es_alt": [
-        "Le gusta este gato pequeño, pero tiene un perro grande."
+        "Le gusta este pan bueno."
       ],
-      "nota": "Combina 'likes', 'but' y posesión.",
+      "nota": "Con tercera persona añadimos -s al verbo (likes).",
       "nativa": ""
     },
     {
-      "objetivo": "Do you want an apple or a banana?",
-      "es": "¿Quieres una manzana o un plátano?",
+      "bloque": 1,
+      "objetivo": "I like this red apple.",
+      "es": "Me gusta esta manzana.",
       "es_alt": [
-        "¿Deseas una manzana o un plátano?"
+        "Me gusta esta manzana roja."
       ],
-      "nota": "Uso de 'or' para ofrecer opciones.",
-      "nativa": "Would you like an apple or a banana?"
-    },
-    {
-      "objetivo": "We like this store because it has good food.",
-      "es": "Nos gusta esta tienda porque tiene buena comida.",
-      "es_alt": [
-        "Nos gusta esta tienda porque hay buena comida."
-      ],
-      "nota": "Unión de gustos con el verbo 'have'.",
+      "nota": "Uso de 'this' con nuevo vocabulario.",
       "nativa": ""
     },
     {
-      "objetivo": "They prefer tea, but I prefer coffee.",
-      "es": "Ellos prefieren té, pero yo prefiero café.",
+      "bloque": 1,
+      "objetivo": "He likes to read this new book.",
+      "es": "A él le gusta leer este libro nuevo.",
       "es_alt": [
-        "Prefieren el té, pero yo prefiero el café."
+        "Le gusta leer este nuevo libro."
       ],
-      "nota": "Contraste de preferencias con 'but'.",
+      "nota": "Verbo 'like' seguido de infinitivo con 'to'.",
       "nativa": ""
     },
     {
-      "objetivo": "He likes my old car, but he wants a new car.",
-      "es": "A él le gusta mi coche viejo, pero quiere un coche nuevo.",
+      "bloque": 2,
+      "objetivo": "We like music and movies.",
+      "es": "Nos gusta la música y las películas.",
       "es_alt": [
-        "Le gusta mi auto viejo, pero quiere uno nuevo."
+        "A nosotros nos gusta la música y las pelis."
       ],
-      "nota": "Mezcla de 'like' y 'want'.",
+      "nota": "Uso de plurales conocidos y nuevos.",
+      "nativa": "We love music and movies."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "You like this game, but I prefer music.",
+      "es": "Te gusta este juego, pero prefiero la música.",
+      "es_alt": [
+        "A ti te gusta este juego, pero yo prefiero la música."
+      ],
+      "nota": "Uso del conector 'but' para contrastar.",
       "nativa": ""
     },
     {
-      "objetivo": "I am tired, so I want to go home.",
-      "es": "Estoy cansado, así que quiero ir a casa.",
+      "bloque": 2,
+      "objetivo": "The night is cold, but the room is hot.",
+      "es": "La noche es fría, pero la habitación está caliente.",
       "es_alt": [
-        "Tengo cansancio, por eso quiero ir a casa."
+        "Hace frío por la noche, pero la habitación está caliente."
       ],
-      "nota": "Expresando cansancio y deseo de ir a casa.",
-      "nativa": "I'm beat, so I wanna head home."
-    },
-    {
-      "objetivo": "This room is old, but it is big.",
-      "es": "Esta habitación es vieja, pero es grande.",
-      "es_alt": [
-        "Este cuarto es viejo, pero grande."
-      ],
-      "nota": "Contrastando dos adjetivos.",
+      "nota": "Contraste con adjetivos básicos.",
       "nativa": ""
     },
     {
-      "objetivo": "Do you know my friend John?",
-      "es": "¿Conoces a mi amigo John?",
+      "bloque": 2,
+      "objetivo": "This city is big and nice.",
+      "es": "Esta ciudad es grande y bonita.",
       "es_alt": [
-        "¿Sabes quién es mi amigo John?"
+        "Esta ciudad es grande y agradable."
       ],
-      "nota": "Uso de 'know' con personas.",
-      "nativa": "Do you know my buddy John?"
-    },
-    {
-      "objetivo": "She speaks English and Spanish.",
-      "es": "Ella habla inglés y español.",
-      "es_alt": [
-        "Ella habla inglés y castellano."
-      ],
-      "nota": "Idiomas con 'speak' y conector 'and'.",
+      "nota": "Uso combinado de adjetivos ya conocidos.",
       "nativa": ""
     },
     {
-      "objetivo": "We live in this big city today.",
-      "es": "Vivimos en esta gran ciudad hoy.",
+      "bloque": 2,
+      "objetivo": "I prefer water or tea.",
+      "es": "Prefiero agua o té.",
       "es_alt": [
-        "Hoy vivimos en esta ciudad grande."
+        "Prefiero el agua o el té."
       ],
-      "nota": "Ubicación temporal y espacial.",
+      "nota": "Uso de 'or' para ofrecer alternativas.",
       "nativa": ""
     },
     {
-      "objetivo": "I see a cat on the table.",
-      "es": "Veo un gato en la mesa.",
+      "bloque": 3,
+      "objetivo": "She likes cats because they are small.",
+      "es": "Le gustan los gatos porque son pequeños.",
       "es_alt": [
-        "Alcancé a ver un gato sobre la mesa."
+        "A ella le gustan los gatos porque son pequeños."
       ],
-      "nota": "Uso de preposiciones básicas y vocabulario conocido.",
+      "nota": "Uso del conector 'because' (porque).",
       "nativa": ""
     },
     {
-      "objetivo": "You have a nice bag and a new pen.",
-      "es": "Tienes un bolso bonito y un bolígrafo nuevo.",
+      "bloque": 3,
+      "objetivo": "I like to play games with my friend.",
+      "es": "Me gusta jugar con mi amigo.",
       "es_alt": [
-        "Tienes una bolsa bonita y una pluma nueva."
+        "Me gusta jugar a juegos con mi amigo."
       ],
-      "nota": "Describiendo posesiones.",
-      "nativa": "You've got a nice bag and a new pen."
-    },
-    {
-      "objetivo": "They like music because it is happy.",
-      "es": "Les gusta la música porque es alegre.",
-      "es_alt": [
-        "A ellos les gusta la música porque es feliz."
-      ],
-      "nota": "Gustos musicales y adjetivo emocional.",
+      "nota": "Combinación de 'to play' y 'friend'.",
       "nativa": ""
     },
     {
-      "objetivo": "Please give me some water.",
-      "es": "Por favor, dame un poco de agua.",
+      "bloque": 3,
+      "objetivo": "You prefer to eat bread now.",
+      "es": "Prefieres comer pan ahora.",
       "es_alt": [
-        "Regálame un poco de agua, por favor."
+        "Ahora prefieres comer pan."
       ],
-      "nota": "Petición educada combinada con vocabulario base.",
-      "nativa": "Can I get some water, please?"
+      "nota": "Infinitivo tras 'prefer' con indicador de tiempo.",
+      "nativa": "You'd rather eat bread now."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "We like to drink cold water today.",
+      "es": "Nos gusta beber agua fría hoy.",
+      "es_alt": [
+        "Hoy nos gusta beber agua fría."
+      ],
+      "nota": "Uso de 'today' al final de la frase.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He prefers this big car because it is new.",
+      "es": "Él prefiere este coche grande porque es nuevo.",
+      "es_alt": [
+        "Prefiere este coche grande porque es nuevo."
+      ],
+      "nota": "Oración compleja con 'prefer', adjetivos y 'because'.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I like this city because my family is here.",
+      "es": "Me gusta esta ciudad porque mi familia está aquí.",
+      "es_alt": [
+        "Me gusta esta ciudad porque aquí está mi familia."
+      ],
+      "nota": "Cierre natural combinando familia, lugar y conector.",
+      "nativa": ""
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para I ('yo')",
-      "frase_con_hueco": "I ___ coffee.",
+      "prompt": "Conjuga para 'I' ('yo') con el verbo 'to like'",
+      "frase_con_hueco": "I ___ coffee and tea.",
       "infinitivo": "to like",
       "palabra_objetivo": "like",
-      "solucion": "I like coffee.",
+      "solucion": "I like coffee and tea.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Con el pronombre 'I', el verbo 'like' no cambia."
+      "nota_gramatical": "En primera persona el verbo va en su forma base."
     },
     {
-      "prompt": "Conjuga para she ('ella')",
+      "prompt": "Conjuga para 'she' ('ella') con el verbo 'to prefer'",
       "frase_con_hueco": "She ___ tea.",
       "infinitivo": "to prefer",
       "palabra_objetivo": "prefers",
       "solucion": "She prefers tea.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "En tercera persona del singular (he/she/it), se añade -s al final."
+      "nota_gramatical": "En tercera persona singular se añade -s."
     },
     {
-      "prompt": "Conjuga para we ('nosotros')",
-      "frase_con_hueco": "We ___ this big house.",
+      "prompt": "Conjuga para 'you' ('tú') con el verbo 'to like'",
+      "frase_con_hueco": "You ___ this game.",
       "infinitivo": "to like",
       "palabra_objetivo": "like",
-      "solucion": "We like this big house.",
+      "solucion": "You like this game.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Los pronombres plurales usan la forma base del verbo."
+      "nota_gramatical": "Para 'you' se utiliza la forma base 'like'."
     },
     {
-      "prompt": "Conjuga para he ('él')",
-      "frase_con_hueco": "He ___ new cars.",
+      "prompt": "Conjuga para 'he' ('él') con el verbo 'to like'",
+      "frase_con_hueco": "He ___ this big car.",
       "infinitivo": "to like",
       "palabra_objetivo": "likes",
-      "solucion": "He likes new cars.",
+      "solucion": "He likes this big car.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Tercera persona del singular requiere 'likes'."
+      "nota_gramatical": "Tercera persona singular requiere 'likes'."
     },
     {
-      "prompt": "Conjuga para they ('ellos')",
-      "frase_con_hueco": "They ___ water.",
+      "prompt": "Conjuga para 'we' ('nosotros') con el verbo 'to prefer'",
+      "frase_con_hueco": "We ___ water.",
       "infinitivo": "to prefer",
       "palabra_objetivo": "prefer",
-      "solucion": "They prefer water.",
+      "solucion": "We prefer water.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El pronombre 'they' mantiene el verbo en su forma base."
+      "nota_gramatical": "En plural ('we') se usa la forma base 'prefer'."
     }
   ],
   "transformaciones": [
     {
       "base": "I like coffee.",
-      "orden": "Cambia el sujeto a 'she'.",
+      "orden": "Cambia el sujeto a 'She'.",
       "etiqueta": "I → She",
       "solucion": "She likes coffee.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Al cambiar a tercera persona, el verbo añade 's'.",
+      "nota_gramatical": "Recuerda añadir la -s en tercera persona.",
       "version_nativa": ""
     },
     {
       "base": "You prefer tea.",
-      "orden": "Pasa la frase a negativa.",
+      "orden": "Pásalo a negativo.",
       "etiqueta": "Afirmativo → Negativo",
       "solucion": "You do not prefer tea.",
       "soluciones_alternativas": [
         "You don't prefer tea."
       ],
-      "nota_gramatical": "Se usa el auxiliar 'do not' (don't) para negar en presente.",
-      "version_nativa": "You don't prefer tea."
+      "nota_gramatical": "Se usa el auxiliar 'do not' (don't) para negar.",
+      "version_nativa": "You don't really prefer tea."
     },
     {
-      "base": "He likes the dog.",
-      "orden": "Convierte la frase en pregunta.",
+      "base": "He likes this big car.",
+      "orden": "Haz una pregunta.",
       "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Does he like the dog?",
+      "solucion": "Does he like this big car?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El auxiliar 'Does' pasa al inicio y el verbo pierde la 's'.",
+      "nota_gramatical": "En tercera persona se usa 'Does' al inicio y el verbo pierde la -s.",
       "version_nativa": ""
     },
     {
-      "base": "We like the apple.",
-      "orden": "Cambia el objeto al plural 'apples'.",
+      "base": "I like this cat.",
+      "orden": "Cambia el objeto a plural ('cats').",
       "etiqueta": "Singular → Plural",
-      "solucion": "We like the apples.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "El sustantivo adquiere la terminación plural sin modificar el verbo.",
+      "solucion": "I like these cats.",
+      "soluciones_alternativas": [
+        "I like cats."
+      ],
+      "nota_gramatical": "Se ajusta el demostrativo y el sustantivo al plural.",
       "version_nativa": ""
     }
   ],
@@ -551,25 +599,25 @@
           "version_nativa": ""
         },
         {
-          "prompt_es": "A ella le gusta el café.",
-          "pista_es": "Tercera persona (She)",
-          "solucion": "She likes coffee.",
+          "prompt_es": "A él le gusta el café.",
+          "pista_es": "Tercera persona (He)",
+          "solucion": "He likes coffee.",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "A ella no le gusta el café.",
-          "pista_es": "Negativo (She)",
-          "solucion": "She does not like coffee.",
+          "prompt_es": "A él no le gusta el café.",
+          "pista_es": "Negativo (He)",
+          "solucion": "He does not like coffee.",
           "soluciones_alternativas": [
-            "She doesn't like coffee."
+            "He doesn't like coffee."
           ],
           "version_nativa": ""
         },
         {
-          "prompt_es": "¿Le gusta el café a ella?",
-          "pista_es": "Pregunta (She)",
-          "solucion": "Does she like coffee?",
+          "prompt_es": "¿Le gusta el café?",
+          "pista_es": "Pregunta (He)",
+          "solucion": "Does he like coffee?",
           "soluciones_alternativas": [],
           "version_nativa": ""
         }
@@ -577,70 +625,72 @@
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás en una cafetería hablando con un amigo sobre tus gustos y preferencias de bebidas y comida.",
+    "contexto_es": "Estás charlando con un amigo sobre tus preferencias de comida y bebida en una cafetería.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Menciona qué te gusta beber usando 'like'",
+        "texto": "Di que te gusta el café pero prefieres el té.",
         "keywords": [
           "like",
           "coffee",
+          "prefer",
           "tea"
         ]
       },
       {
         "id": "m2",
-        "texto": "Explica una preferencia usando 'prefer' y 'because'",
+        "texto": "Explica por qué te gusta esta ciudad.",
         "keywords": [
-          "prefer",
-          "because"
+          "city",
+          "because",
+          "big"
         ]
       },
       {
         "id": "m3",
-        "texto": "Usa un conector como 'and' o 'but' para añadir detalles",
+        "texto": "Menciona qué música te gusta.",
         "keywords": [
-          "and",
-          "but"
+          "music",
+          "and"
         ]
       }
     ],
     "pregunta_inicial": "Hi! Do you like coffee or tea today?",
     "turnos_locales": [
-      "I prefer coffee because I am tired.",
-      "This store has good food, but it is small.",
-      "See you later, my friend!"
+      "That is a good choice! Do you like this city?",
+      "Yes, it is very nice. What music do you prefer?",
+      "Perfect! Have a great day!"
     ],
-    "ejemplo_nativo": "I like coffee and tea, but today I prefer coffee because I am very tired. Do you want something to eat?"
+    "ejemplo_nativo": "Hi! I like coffee, but I prefer tea today. This city is big and nice. I like music because it is good."
   },
   "nodos": [
     {
       "id": "en-u6-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u6-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u6-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u6-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -654,41 +704,43 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás en una cafetería hablando con un amigo sobre tus gustos y preferencias de bebidas y comida.",
+        "contexto_es": "Estás charlando con un amigo sobre tus preferencias de comida y bebida en una cafetería.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Menciona qué te gusta beber usando 'like'",
+            "texto": "Di que te gusta el café pero prefieres el té.",
             "keywords": [
               "like",
               "coffee",
+              "prefer",
               "tea"
             ]
           },
           {
             "id": "m2",
-            "texto": "Explica una preferencia usando 'prefer' y 'because'",
+            "texto": "Explica por qué te gusta esta ciudad.",
             "keywords": [
-              "prefer",
-              "because"
+              "city",
+              "because",
+              "big"
             ]
           },
           {
             "id": "m3",
-            "texto": "Usa un conector como 'and' o 'but' para añadir detalles",
+            "texto": "Menciona qué música te gusta.",
             "keywords": [
-              "and",
-              "but"
+              "music",
+              "and"
             ]
           }
         ],
         "pregunta_inicial": "Hi! Do you like coffee or tea today?",
         "turnos_locales": [
-          "I prefer coffee because I am tired.",
-          "This store has good food, but it is small.",
-          "See you later, my friend!"
+          "That is a good choice! Do you like this city?",
+          "Yes, it is very nice. What music do you prefer?",
+          "Perfect! Have a great day!"
         ],
-        "ejemplo_nativo": "I like coffee and tea, but today I prefer coffee because I am very tired. Do you want something to eat?"
+        "ejemplo_nativo": "Hi! I like coffee, but I prefer tea today. This city is big and nice. I like music because it is good."
       }
     }
   ]

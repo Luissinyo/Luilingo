@@ -3,20 +3,15 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 3: Querer y necesitar en el día a día",
-  "descripcion": "Aprende a pedir café, agua y ayuda expresando deseos y necesidades básicas.",
+  "descripcion": "Pide agua, café y ayuda usando los verbos querer y necesitar",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Los verbos 'want' (querer) y 'need' (necesitar) no cambian en casi ninguna persona, excepto en la tercera persona del singular (he, she, it), donde añaden una 's' al final (wants, needs). El sujeto en inglés es siempre obligatorio.",
+    "regla_clave": "Usa 'want' para deseos y 'need' para necesidades vitales. Recuerda que el sujeto (I, you, he) es obligatorio siempre y los artículos se colocan antes del sustantivo.",
     "conectores": [
       {
         "palabra": "please",
-        "funcion": "por favor (para pedir cosas educadamente)",
-        "uso": "I need water, please."
-      },
-      {
-        "palabra": "now",
-        "funcion": "ahora (para indicar urgencia o momento)",
-        "uso": "I want coffee now."
+        "funcion": "por favor",
+        "uso": "Water, please."
       }
     ]
   },
@@ -24,133 +19,122 @@
     {
       "infinitivo": "to want",
       "traduccion": "querer",
-      "tiempo": "Presente simple",
+      "tiempo": "Presente",
       "formas": [
         {
           "persona": "I (yo)",
           "forma": "want",
-          "ejemplo": "I want water.",
-          "ejemplo_es": "Yo quiero agua."
+          "ejemplo": "I want coffee.",
+          "ejemplo_es": "Quiero café."
         },
         {
-          "persona": "You (tú / usted)",
+          "persona": "you (tú / usted)",
           "forma": "want",
-          "ejemplo": "You want coffee.",
-          "ejemplo_es": "Tú quieres café."
+          "ejemplo": "You want water.",
+          "ejemplo_es": "Quieres agua."
         },
         {
-          "persona": "He / She / It (él / ella / ello)",
+          "persona": "he (él)",
           "forma": "wants",
-          "ejemplo": "He wants food.",
-          "ejemplo_es": "Él quiere comida."
+          "ejemplo": "He wants help.",
+          "ejemplo_es": "Él quiere ayuda."
         },
         {
-          "persona": "We (nosotros)",
-          "forma": "want",
-          "ejemplo": "We want a new car.",
-          "ejemplo_es": "Nosotros queremos un coche nuevo."
+          "persona": "she (ella)",
+          "forma": "wants",
+          "ejemplo": "She wants time.",
+          "ejemplo_es": "Ella quiere tiempo."
         },
         {
-          "persona": "They (ellos)",
-          "forma": "want",
-          "ejemplo": "They want a big house.",
-          "ejemplo_es": "Ellos quieren una casa grande."
+          "persona": "it (ello)",
+          "forma": "wants",
+          "ejemplo": "It wants water.",
+          "ejemplo_es": "Eso quiere agua."
         }
       ]
     },
     {
       "infinitivo": "to need",
       "traduccion": "necesitar",
-      "tiempo": "Presente simple",
+      "tiempo": "Presente",
       "formas": [
         {
           "persona": "I (yo)",
           "forma": "need",
           "ejemplo": "I need help.",
-          "ejemplo_es": "Yo necesito ayuda."
+          "ejemplo_es": "Necesito ayuda."
         },
         {
-          "persona": "You (tú / usted)",
+          "persona": "you (tú / usted)",
           "forma": "need",
           "ejemplo": "You need time.",
-          "ejemplo_es": "Tú necesitas tiempo."
+          "ejemplo_es": "Necesitas tiempo."
         },
         {
-          "persona": "He / She / It (él / ella / ello)",
+          "persona": "he (él)",
+          "forma": "needs",
+          "ejemplo": "He needs a map.",
+          "ejemplo_es": "Él necesita un mapa."
+        },
+        {
+          "persona": "she (ella)",
           "forma": "needs",
           "ejemplo": "She needs water.",
           "ejemplo_es": "Ella necesita agua."
         },
         {
-          "persona": "We (nosotros)",
-          "forma": "need",
-          "ejemplo": "We need food.",
-          "ejemplo_es": "Nosotros necesitamos comida."
-        },
-        {
-          "persona": "They (ellos)",
-          "forma": "need",
-          "ejemplo": "They need a friend.",
-          "ejemplo_es": "Ellos necesitan un amigo."
+          "persona": "it (ello)",
+          "forma": "needs",
+          "ejemplo": "It needs power.",
+          "ejemplo_es": "Eso necesita energía."
         }
       ]
     }
   ],
   "vocabulario": [
     {
+      "palabra": "water",
+      "traduccion": "agua",
+      "ipa": "/ˈwɔːtə/",
+      "aprox": "uota",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need water.",
+      "ejemplo_es": "Necesito agua."
+    },
+    {
       "palabra": "coffee",
       "traduccion": "café",
       "ipa": "/ˈkɒfi/",
-      "aprox": "kófi",
+      "aprox": "kofi",
       "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "coffees",
-      "ejemplo": "I want coffee, please.",
-      "ejemplo_es": "Quiero café, por favor."
-    },
-    {
-      "palabra": "tea",
-      "traduccion": "té",
-      "ipa": "/tiː/",
-      "aprox": "tí",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "teas",
-      "ejemplo": "She wants hot tea.",
-      "ejemplo_es": "Ella quiere té caliente."
-    },
-    {
-      "palabra": "milk",
-      "traduccion": "leche",
-      "ipa": "/mɪlk/",
-      "aprox": "milk",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
+      "genero": "",
       "plural": "",
-      "ejemplo": "I need cold milk.",
-      "ejemplo_es": "Necesito leche fría."
+      "ejemplo": "You want coffee.",
+      "ejemplo_es": "Quieres café."
     },
     {
-      "palabra": "bread",
-      "traduccion": "pan",
-      "ipa": "/brɛd/",
-      "aprox": "bred",
+      "palabra": "help",
+      "traduccion": "ayuda",
+      "ipa": "/hɛlp/",
+      "aprox": "jelp",
       "categoria": "Sustantivo",
-      "genero": "masculino",
+      "genero": "",
       "plural": "",
-      "ejemplo": "We need bread.",
-      "ejemplo_es": "Necesitamos pan."
+      "ejemplo": "She needs help.",
+      "ejemplo_es": "Ella necesita ayuda."
     },
     {
-      "palabra": "money",
-      "traduccion": "dinero",
-      "ipa": "/ˈmʌni/",
-      "aprox": "mani",
+      "palabra": "food",
+      "traduccion": "comida",
+      "ipa": "/fuːd/",
+      "aprox": "fud",
       "categoria": "Sustantivo",
-      "genero": "masculino",
+      "genero": "",
       "plural": "",
-      "ejemplo": "I need money today.",
-      "ejemplo_es": "Necesito dinero hoy."
+      "ejemplo": "We need food.",
+      "ejemplo_es": "Necesitamos comida."
     },
     {
       "palabra": "time",
@@ -158,98 +142,54 @@
       "ipa": "/taɪm/",
       "aprox": "taim",
       "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "times",
-      "ejemplo": "You need time.",
-      "ejemplo_es": "Necesitas tiempo."
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want time.",
+      "ejemplo_es": "Quiero tiempo."
     },
     {
-      "palabra": "help",
-      "traduccion": "ayuda",
-      "ipa": "/hɛlp/",
-      "aprox": "help",
+      "palabra": "money",
+      "traduccion": "dinero",
+      "ipa": "/ˈmʌni/",
+      "aprox": "mani",
       "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "",
-      "ejemplo": "She needs help here.",
-      "ejemplo_es": "Ella necesita ayuda aquí."
-    },
-    {
-      "palabra": "now",
-      "traduccion": "ahora",
-      "ipa": "/naʊ/",
-      "aprox": "náu",
-      "categoria": "Conector",
       "genero": "",
       "plural": "",
-      "ejemplo": "I want water now.",
-      "ejemplo_es": "Quiero agua ahora."
+      "ejemplo": "You need money.",
+      "ejemplo_es": "Necesitas dinero."
     },
     {
-      "palabra": "more",
-      "traduccion": "más",
-      "ipa": "/mɔː/",
-      "aprox": "mor",
-      "categoria": "Adjetivo",
+      "palabra": "please",
+      "traduccion": "por favor",
+      "ipa": "/pliːz/",
+      "aprox": "plis",
+      "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "ejemplo": "We want more food.",
-      "ejemplo_es": "Queremos más comida."
+      "ejemplo": "Water, please.",
+      "ejemplo_es": "Agua, por favor."
     },
     {
-      "palabra": "a",
-      "traduccion": "un / una",
-      "ipa": "/ə/",
-      "aprox": "a",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I need a car.",
-      "ejemplo_es": "Necesito un coche."
-    },
-    {
-      "palabra": "an",
-      "traduccion": "un / una (ante vocal)",
-      "ipa": "/æn/",
-      "aprox": "an",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "She wants an old house.",
-      "ejemplo_es": "Ella quiere una casa vieja."
-    },
-    {
-      "palabra": "my",
-      "traduccion": "mi",
-      "ipa": "/maɪ/",
-      "aprox": "mai",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "My friend is here.",
-      "ejemplo_es": "Mi amigo está aquí."
-    },
-    {
-      "palabra": "your",
-      "traduccion": "tu / su",
-      "ipa": "/jɔː/",
-      "aprox": "yor",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Your car is big.",
-      "ejemplo_es": "Tu coche es grande."
-    },
-    {
-      "palabra": "book",
-      "traduccion": "libro",
-      "ipa": "/bʊk/",
-      "aprox": "buk",
+      "palabra": "map",
+      "traduccion": "mapa",
+      "ipa": "/mæp/",
+      "aprox": "map",
       "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "books",
-      "ejemplo": "I want a new book.",
-      "ejemplo_es": "Quiero un libro nuevo."
+      "genero": "",
+      "plural": "",
+      "ejemplo": "He needs a map.",
+      "ejemplo_es": "Él necesita un mapa."
+    },
+    {
+      "palabra": "key",
+      "traduccion": "llave",
+      "ipa": "/kiː/",
+      "aprox": "kii",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Where is the key?",
+      "ejemplo_es": "¿Dónde está la llave?"
     },
     {
       "palabra": "phone",
@@ -257,236 +197,314 @@
       "ipa": "/fəʊn/",
       "aprox": "foun",
       "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "phones",
-      "ejemplo": "You need a phone.",
-      "ejemplo_es": "Necesitas un teléfono."
-    },
-    {
-      "palabra": "day",
-      "traduccion": "día",
-      "ipa": "/deɪ/",
-      "aprox": "déi",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "days",
-      "ejemplo": "Today is a good day.",
-      "ejemplo_es": "Hoy es un buen día."
-    },
-    {
-      "palabra": "to",
-      "traduccion": "a / hacia",
-      "ipa": "/tuː/",
-      "aprox": "tú",
-      "categoria": "Preposición",
       "genero": "",
       "plural": "",
-      "ejemplo": "I need to go.",
-      "ejemplo_es": "Necesito ir."
+      "ejemplo": "I need a phone.",
+      "ejemplo_es": "Necesito un teléfono."
     },
     {
-      "palabra": "goodbye",
-      "traduccion": "adiós",
-      "ipa": "/ˌɡʊdˈbaɪ/",
-      "aprox": "gudbai",
+      "palabra": "table",
+      "traduccion": "mesa",
+      "ipa": "/ˈteɪbl/",
+      "aprox": "teibl",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The table is big.",
+      "ejemplo_es": "La mesa es grande."
+    },
+    {
+      "palabra": "room",
+      "traduccion": "habitación",
+      "ipa": "/ruːm/",
+      "aprox": "rum",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The room is clean.",
+      "ejemplo_es": "La habitación está limpia."
+    },
+    {
+      "palabra": "ticket",
+      "traduccion": "billete / entrada",
+      "ipa": "/ˈtɪkɪt/",
+      "aprox": "tikit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need a ticket.",
+      "ejemplo_es": "Necesito un billete."
+    },
+    {
+      "palabra": "car",
+      "traduccion": "coche / carro",
+      "ipa": "/kɑː/",
+      "aprox": "car",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The car is new.",
+      "ejemplo_es": "El coche es nuevo."
+    },
+    {
+      "palabra": "now",
+      "traduccion": "ahora",
+      "ipa": "/naʊ/",
+      "aprox": "nau",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need help now.",
+      "ejemplo_es": "Necesito ayuda ahora."
+    },
+    {
+      "palabra": "today",
+      "traduccion": "hoy",
+      "ipa": "/təˈdeɪ/",
+      "aprox": "tudei",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am busy today.",
+      "ejemplo_es": "Estoy ocupado hoy."
+    },
+    {
+      "palabra": "tomorrow",
+      "traduccion": "mañana (el día de mañana)",
+      "ipa": "/təˈmɒrəʊ/",
+      "aprox": "tumorou",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want coffee tomorrow.",
+      "ejemplo_es": "Quiero café mañana."
+    },
+    {
+      "palabra": "thanks",
+      "traduccion": "gracias",
+      "ipa": "/θæŋks/",
+      "aprox": "zanks",
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "ejemplo": "Goodbye, my friend.",
-      "ejemplo_es": "Adiós, mi amigo."
+      "ejemplo": "Thanks, friend.",
+      "ejemplo_es": "Gracias, amigo."
     }
   ],
+  "glosario_extra": {
+    "clean": {
+      "traduccion": "limpio",
+      "ipa": "/kliːn/",
+      "aprox": "klin"
+    }
+  },
   "frases": [
     {
-      "objetivo": "I want coffee now, please.",
-      "es": "Quiero café ahora, por favor.",
+      "bloque": 1,
+      "objetivo": "I want water, please.",
+      "es": "Quiero agua, por favor.",
       "es_alt": [
-        "Quiero café ya, por favor."
+        "Quisiera agua, por favor."
       ],
-      "nota": "Uso de 'now' para inmediatez y 'please' por educación.",
-      "nativa": "I could really use some coffee right now."
+      "nota": "Uso básico de 'want' con un sustantivo y la cortesía 'please'.",
+      "nativa": ""
     },
     {
-      "objetivo": "You need water today.",
-      "es": "Tú necesitas agua hoy.",
+      "bloque": 1,
+      "objetivo": "You need coffee today.",
+      "es": "Necesitas café hoy.",
       "es_alt": [
-        "Necesitas agua hoy."
+        "Usted necesita café hoy."
       ],
-      "nota": "El sujeto 'you' puede omitirse en español, pero en inglés es obligatorio.",
-      "nativa": "You should drink some water today."
+      "nota": "Combinación de 'need' con conector temporal.",
+      "nativa": ""
     },
     {
-      "objetivo": "She wants a big house.",
-      "es": "Ella quiere una casa grande.",
+      "bloque": 1,
+      "objetivo": "She wants help now.",
+      "es": "Ella quiere ayuda ahora.",
       "es_alt": [
-        "Ella desea una casa grande."
+        "Ella necesita ayuda ahora mismo."
       ],
-      "nota": "Con he/she/it, el verbo añade 's' (wants).",
-      "nativa": "She's looking for a big house."
+      "nota": "Tercera persona del singular añade 's' al verbo.",
+      "nativa": ""
     },
     {
-      "objetivo": "He needs help here.",
-      "es": "Él necesita ayuda aquí.",
+      "bloque": 1,
+      "objetivo": "He needs food.",
+      "es": "Él necesita comida.",
       "es_alt": [
-        "Él precisa ayuda aquí."
+        "Él precisa comida."
       ],
-      "nota": "El verbo 'need' también añade 's' en tercera persona.",
-      "nativa": "He needs a hand here."
+      "nota": "Frase corta y directa para expresar necesidad.",
+      "nativa": ""
     },
     {
-      "objetivo": "We want more food.",
-      "es": "Nosotros queremos más comida.",
+      "bloque": 1,
+      "objetivo": "I want time.",
+      "es": "Quiero tiempo.",
       "es_alt": [
-        "Queremos más comida."
+        "Necesito un momento."
       ],
-      "nota": "Combinación de pronombre plural con 'want'.",
-      "nativa": "We could use some more food."
+      "nota": "Expresión común en el día a día.",
+      "nativa": ""
     },
     {
-      "objetivo": "They need money today.",
-      "es": "Ellos necesitan dinero hoy.",
+      "bloque": 2,
+      "objetivo": "You need money, friend.",
+      "es": "Necesitas dinero, amigo.",
       "es_alt": [
-        "Ellas necesitan dinero hoy."
+        "Usted necesita dinero, amigo."
       ],
-      "nota": "'They' sirve tanto para ellos como para ellas.",
-      "nativa": "They need some cash today."
+      "nota": "Uso de sustantivos aprendidos en unidades anteriores.",
+      "nativa": ""
     },
     {
-      "objetivo": "I need a new phone.",
-      "es": "Necesito un teléfono nuevo.",
+      "bloque": 2,
+      "objetivo": "He needs a map.",
+      "es": "Él necesita un mapa.",
       "es_alt": [
-        "Yo necesito un teléfono nuevo."
+        "Él precisa un plano."
       ],
-      "nota": "El adjetivo 'new' va antes del sustantivo 'phone'.",
-      "nativa": "I'm due for a new phone."
+      "nota": "Introducción del artículo indefinido 'a'.",
+      "nativa": ""
     },
     {
-      "objetivo": "You want hot tea.",
-      "es": "Tú quieres té caliente.",
+      "bloque": 2,
+      "objetivo": "She wants a phone.",
+      "es": "Ella quiere un teléfono.",
       "es_alt": [
-        "Quieres té caliente."
+        "Ella busca un móvil."
       ],
-      "nota": "Adjetivo 'hot' antes del sustantivo 'tea'.",
-      "nativa": "You'd probably like some hot tea."
+      "nota": "Estructura afirmativa estándar con objeto directo.",
+      "nativa": ""
     },
     {
-      "objetivo": "She needs cold milk.",
-      "es": "Ella necesita leche fría.",
+      "bloque": 2,
+      "objetivo": "I need a ticket tomorrow.",
+      "es": "Necesito un billete mañana.",
       "es_alt": [
-        "Ella precisa leche fría."
+        "Necesito un ticket para mañana."
       ],
-      "nota": "Tercera persona del verbo need con el adjetivo cold.",
-      "nativa": "She needs some chilled milk."
+      "nota": "Uso de 'ticket' y el conector de futuro.",
+      "nativa": ""
     },
     {
-      "objetivo": "My friend wants a new car.",
-      "es": "Mi amigo quiere un coche nuevo.",
+      "bloque": 2,
+      "objetivo": "You want the key.",
+      "es": "Quieres la llave.",
       "es_alt": [
-        "Mi amiga quiere un coche nuevo."
+        "Usted quiere la llave."
       ],
-      "nota": "'My friend' equivale a he o she, por eso usa 'wants'.",
-      "nativa": "My buddy wants a brand new car."
+      "nota": "Uso del artículo definido 'the'.",
+      "nativa": ""
     },
     {
-      "objetivo": "Your house is old.",
-      "es": "Tu casa es vieja.",
+      "bloque": 3,
+      "objetivo": "The table is big and new.",
+      "es": "La mesa es grande y nueva.",
       "es_alt": [
-        "Su casa es vieja."
+        "La mesa es grande y nueva."
       ],
-      "nota": "Repaso del verbo 'to be' (is) junto con posesivo.",
-      "nativa": "Your place is a bit old."
+      "nota": "Uso de adjetivos previos combinados.",
+      "nativa": ""
     },
     {
-      "objetivo": "I want a good book.",
-      "es": "Quiero un buen libro.",
+      "bloque": 3,
+      "objetivo": "The room is clean.",
+      "es": "La habitación está limpia.",
       "es_alt": [
-        "Yo quiero un buen libro."
+        "El cuarto está limpio."
       ],
-      "nota": "Uso del artículo 'a' antes de consonante.",
-      "nativa": "I'm looking for a good read."
+      "nota": "El verbo 'to be' se traduce como estar en este contexto.",
+      "nativa": ""
     },
     {
-      "objetivo": "We need time now.",
-      "es": "Necesitamos tiempo ahora.",
+      "bloque": 3,
+      "objetivo": "My car is old.",
+      "es": "Mi coche es viejo.",
       "es_alt": [
-        "Nosotros necesitamos tiempo ahora."
+        "Mi auto es antiguo."
       ],
-      "nota": "Frase directa combinando necesidad y tiempo.",
-      "nativa": "We need some time right now."
+      "nota": "Incorporación del posesivo 'my'.",
+      "nativa": ""
     },
     {
-      "objetivo": "He wants an old car.",
-      "es": "Él quiere un coche viejo.",
+      "bloque": 3,
+      "objetivo": "Thanks for the help, friend.",
+      "es": "Gracias por la ayuda, amigo.",
       "es_alt": [
-        "Él desea un coche viejo."
+        "Muchas gracias por la ayuda, amigo."
       ],
-      "nota": "Se usa 'an' porque 'old' empieza por vocal.",
-      "nativa": "He's into vintage cars."
+      "nota": "Expresión de cortesía natural.",
+      "nativa": "Thanks for your help."
     },
     {
-      "objetivo": "They want bread, please.",
-      "es": "Ellos quieren pan, por favor.",
+      "bloque": 3,
+      "objetivo": "I am ready now.",
+      "es": "Estoy listo ahora.",
       "es_alt": [
-        "Ellas quieren pan, por favor."
+        "Ya estoy listo."
       ],
-      "nota": "Petición educada en plural.",
-      "nativa": "They'd like some bread, please."
+      "nota": "Combinación de 'to be' con adjetivo y conector.",
+      "nativa": ""
     },
     {
-      "objetivo": "Today is a good day.",
-      "es": "Hoy es un buen día.",
+      "bloque": 3,
+      "objetivo": "You are busy today.",
+      "es": "Estás ocupado hoy.",
       "es_alt": [
-        "Es un buen día hoy."
+        "Usted está ocupado hoy."
       ],
-      "nota": "Combinación natural con vocabulario conocido y nuevo.",
-      "nativa": "It's a lovely day today."
+      "nota": "Afirmación directa con el verbo to be.",
+      "nativa": ""
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para I ('yo') con el verbo querer",
-      "frase_con_hueco": "I ___ coffee, please.",
+      "prompt": "Conjuga para I (yo) el verbo querer",
+      "frase_con_hueco": "I ___ coffee.",
       "infinitivo": "to want",
       "palabra_objetivo": "want",
-      "solucion": "I want coffee, please.",
+      "solucion": "I want coffee.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Con I se usa la forma base 'want'."
+      "nota_gramatical": "En primera persona el verbo no cambia."
     },
     {
-      "prompt": "Conjuga para She ('ella') con el verbo necesitar",
-      "frase_con_hueco": "She ___ help here.",
+      "prompt": "Conjuga para she (ella) el verbo necesitar",
+      "frase_con_hueco": "She ___ help.",
       "infinitivo": "to need",
       "palabra_objetivo": "needs",
-      "solucion": "She needs help here.",
+      "solucion": "She needs help.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "En tercera persona singular (she), el verbo añade 's'."
+      "nota_gramatical": "En tercera persona del singular se añade -s."
     },
     {
-      "prompt": "Conjuga para We ('nosotros') con el verbo querer",
-      "frase_con_hueco": "We ___ a new car.",
-      "infinitivo": "to want",
-      "palabra_objetivo": "want",
-      "solucion": "We want a new car.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Con el plural 'we', el verbo no lleva 's'."
-    },
-    {
-      "prompt": "Conjuga para He ('él') con el verbo querer",
-      "frase_con_hueco": "He ___ a big house.",
-      "infinitivo": "to want",
-      "palabra_objetivo": "wants",
-      "solucion": "He wants a big house.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "He es tercera persona singular, por lo que requiere 'wants'."
-    },
-    {
-      "prompt": "Conjuga para They ('ellos') con el verbo necesitar",
-      "frase_con_hueco": "They ___ money today.",
+      "prompt": "Conjuga para you (tú) el verbo necesitar",
+      "frase_con_hueco": "You ___ time.",
       "infinitivo": "to need",
       "palabra_objetivo": "need",
-      "solucion": "They need money today.",
+      "solucion": "You need time.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Con 'they' se mantiene la forma base 'need'."
+      "nota_gramatical": "Para 'you' el verbo base se mantiene igual."
+    },
+    {
+      "prompt": "Conjuga para he (él) el verbo querer",
+      "frase_con_hueco": "He ___ water.",
+      "infinitivo": "to want",
+      "palabra_objetivo": "wants",
+      "solucion": "He wants water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona requiere 'wants'."
+    },
+    {
+      "prompt": "Conjuga para I (yo) el verbo necesitar",
+      "frase_con_hueco": "I ___ a ticket.",
+      "infinitivo": "to need",
+      "palabra_objetivo": "need",
+      "solucion": "I need a ticket.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona usa la forma base 'need'."
     }
   ],
   "transformaciones": [
@@ -496,8 +514,8 @@
       "etiqueta": "I → She",
       "solucion": "She wants coffee.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Al cambiar a 'she', el verbo pasa de 'want' a 'wants'.",
-      "version_nativa": "She would like some coffee."
+      "nota_gramatical": "Recuerda añadir la 's' en tercera persona.",
+      "version_nativa": ""
     },
     {
       "base": "You need help.",
@@ -505,121 +523,122 @@
       "etiqueta": "You → He",
       "solucion": "He needs help.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El sujeto masculino singular requiere la 's' final en el verbo.",
-      "version_nativa": "He needs a hand."
+      "nota_gramatical": "El verbo need pasa a needs.",
+      "version_nativa": ""
     },
     {
-      "base": "We want water.",
-      "orden": "Cambia el sujeto de 'We' a 'I'.",
-      "etiqueta": "We → I",
-      "solucion": "I want water.",
+      "base": "I need water.",
+      "orden": "Añade el conector de tiempo 'now' al final.",
+      "etiqueta": "Añadir conector",
+      "solucion": "I need water now.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo pasa de plural a la primera persona singular, manteniendo la forma base.",
-      "version_nativa": "I'd like some water."
+      "nota_gramatical": "Los conectores de tiempo suelen ir al final de la frase.",
+      "version_nativa": ""
     },
     {
-      "base": "She needs time.",
-      "orden": "Cambia el sujeto de 'She' a 'They'.",
-      "etiqueta": "She → They",
-      "solucion": "They need time.",
+      "base": "She wants a map.",
+      "orden": "Cambia el sujeto de 'She' a 'I'.",
+      "etiqueta": "She → I",
+      "solucion": "I want a map.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Al pasar a plural ('they'), el verbo pierde la 's' final.",
-      "version_nativa": "They need some time."
+      "nota_gramatical": "Al pasar a primera persona se quita la 's'.",
+      "version_nativa": ""
     }
   ],
   "rafagas": [
     {
-      "titulo_rafaga": "Ráfaga verbal — cambia la persona y el verbo:",
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
           "prompt_es": "Quiero agua.",
-          "pista_es": "Yo / querer / agua",
+          "pista_es": "I ...",
           "solucion": "I want water.",
           "soluciones_alternativas": [],
-          "version_nativa": "I'd like some water."
+          "version_nativa": ""
         },
         {
-          "prompt_es": "Tú quieres café.",
-          "pista_es": "Tú / querer / café",
-          "solucion": "You want coffee.",
+          "prompt_es": "Él quiere agua.",
+          "pista_es": "He ...",
+          "solucion": "He wants water.",
           "soluciones_alternativas": [],
-          "version_nativa": "You'd like some coffee."
+          "version_nativa": ""
         },
         {
-          "prompt_es": "Ella quiere té.",
-          "pista_es": "Ella / querer / té",
-          "solucion": "She wants tea.",
+          "prompt_es": "Él necesita agua.",
+          "pista_es": "Cambia a need",
+          "solucion": "He needs water.",
           "soluciones_alternativas": [],
-          "version_nativa": "She'd like some tea."
+          "version_nativa": ""
         },
         {
-          "prompt_es": "Ella necesita ayuda.",
-          "pista_es": "Ella / necesitar / ayuda",
-          "solucion": "She needs help.",
+          "prompt_es": "Necesitas agua.",
+          "pista_es": "You ...",
+          "solucion": "You need water.",
           "soluciones_alternativas": [],
-          "version_nativa": "She needs a hand."
+          "version_nativa": ""
         }
       ]
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás en una cafetería local pidiendo una bebida y algo de comer.",
+    "contexto_es": "Estás en un establecimiento y pides lo que necesitas con amabilidad.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Pide café y agua.",
+        "texto": "Pide agua o café por favor",
         "keywords": [
           "want",
+          "water",
           "coffee",
-          "water"
+          "please"
         ]
       },
       {
         "id": "m2",
-        "texto": "Indica que necesitas pan ahora.",
+        "texto": "Indica que necesitas ayuda ahora",
         "keywords": [
           "need",
-          "bread",
+          "help",
           "now"
         ]
       }
     ],
     "pregunta_inicial": "Hello! What do you want today?",
     "turnos_locales": [
-      "Here is your coffee.",
-      "Do you need anything else?",
-      "Goodbye, have a good day!"
+      "I want coffee, please.",
+      "Do you need help now?",
+      "Thanks, friend!"
     ],
-    "ejemplo_nativo": "I want coffee and water, please. I need bread now. Thanks, goodbye!"
+    "ejemplo_nativo": "Hi! I want water and coffee, please. I need help now."
   },
   "nodos": [
     {
       "id": "en-u3-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u3-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u3-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u3-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -633,34 +652,35 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás en una cafetería local pidiendo una bebida y algo de comer.",
+        "contexto_es": "Estás en un establecimiento y pides lo que necesitas con amabilidad.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Pide café y agua.",
+            "texto": "Pide agua o café por favor",
             "keywords": [
               "want",
+              "water",
               "coffee",
-              "water"
+              "please"
             ]
           },
           {
             "id": "m2",
-            "texto": "Indica que necesitas pan ahora.",
+            "texto": "Indica que necesitas ayuda ahora",
             "keywords": [
               "need",
-              "bread",
+              "help",
               "now"
             ]
           }
         ],
         "pregunta_inicial": "Hello! What do you want today?",
         "turnos_locales": [
-          "Here is your coffee.",
-          "Do you need anything else?",
-          "Goodbye, have a good day!"
+          "I want coffee, please.",
+          "Do you need help now?",
+          "Thanks, friend!"
         ],
-        "ejemplo_nativo": "I want coffee and water, please. I need bread now. Thanks, goodbye!"
+        "ejemplo_nativo": "Hi! I want water and coffee, please. I need help now."
       }
     }
   ]

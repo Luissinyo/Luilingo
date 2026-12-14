@@ -3,24 +3,44 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 5: Negar y preguntar con verbos",
-  "descripcion": "Domina la negación y las preguntas directas usando los auxiliares do y does.",
+  "descripcion": "Aprende a negar acciones y hacer preguntas directas con auxiliares.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Para negar verbos de acción en presente, usamos 'don't' (o 'doesn't' para he/she/it) antes del verbo. Para hacer preguntas, colocamos 'Do' o 'Does' al principio de la oración.",
+    "regla_clave": "Para negar acciones usamos 'don't' (o 'doesn't' con he/she/it). Para hacer preguntas de sí/no, ponemos 'Do' o 'Does' al principio de la frase.",
     "conectores": [
       {
-        "palabra": "do",
-        "funcion": "Auxiliar para formar preguntas en presente",
-        "uso": "Do you want water?"
-      },
-      {
         "palabra": "don't",
-        "funcion": "Auxiliar para negar verbos en presente",
-        "uso": "I don't like coffee."
+        "funcion": "para negar verbos en presente",
+        "uso": "I don't know."
       }
     ]
   },
   "verbos": [
+    {
+      "infinitivo": "to do",
+      "traduccion": "hacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "do",
+          "ejemplo": "I do my work here.",
+          "ejemplo_es": "Hago mi trabajo aquí."
+        },
+        {
+          "persona": "you (tú / usted)",
+          "forma": "do",
+          "ejemplo": "You do a good job.",
+          "ejemplo_es": "Haces un buen trabajo."
+        },
+        {
+          "persona": "he / she / it (él / ella / ello)",
+          "forma": "does",
+          "ejemplo": "He does it now.",
+          "ejemplo_es": "Él lo hace ahora."
+        }
+      ]
+    },
     {
       "infinitivo": "to want",
       "traduccion": "querer",
@@ -29,81 +49,88 @@
         {
           "persona": "I (yo)",
           "forma": "want",
-          "ejemplo": "I want more water.",
-          "ejemplo_es": "Quiero más agua."
+          "ejemplo": "I want some water.",
+          "ejemplo_es": "Quiero un poco de agua."
         },
         {
           "persona": "you (tú / usted)",
           "forma": "want",
-          "ejemplo": "You want a book.",
-          "ejemplo_es": "Tú quieres un libro."
+          "ejemplo": "You want coffee.",
+          "ejemplo_es": "Quieres café."
         },
         {
-          "persona": "he / she / it (él / ella / eso)",
+          "persona": "he / she / it (él / ella / ello)",
           "forma": "wants",
-          "ejemplo": "She wants coffee.",
-          "ejemplo_es": "Ella quiere café."
-        },
-        {
-          "persona": "we / they (nosotros / ellos)",
-          "forma": "want",
-          "ejemplo": "They want food.",
-          "ejemplo_es": "Ellos quieren comida."
-        }
-      ]
-    },
-    {
-      "infinitivo": "to have",
-      "traduccion": "tener",
-      "tiempo": "Presente",
-      "formas": [
-        {
-          "persona": "I (yo)",
-          "forma": "have",
-          "ejemplo": "I have a car.",
-          "ejemplo_es": "Tengo un coche."
-        },
-        {
-          "persona": "you (tú / usted)",
-          "forma": "have",
-          "ejemplo": "You have money.",
-          "ejemplo_es": "Tienes dinero."
-        },
-        {
-          "persona": "he / she / it (él / ella / eso)",
-          "forma": "has",
-          "ejemplo": "He has a dog.",
-          "ejemplo_es": "Él tiene un perro."
-        },
-        {
-          "persona": "we / they (nosotros / ellos)",
-          "forma": "have",
-          "ejemplo": "We have time.",
-          "ejemplo_es": "Tenemos tiempo."
+          "ejemplo": "She wants food.",
+          "ejemplo_es": "Ella quiere comida."
         }
       ]
     }
   ],
   "vocabulario": [
     {
-      "palabra": "want",
-      "traduccion": "querer",
-      "ipa": "/wɒnt/",
-      "aprox": "wónt",
+      "palabra": "work",
+      "traduccion": "trabajo / trabajar",
+      "ipa": "/wɜːk/",
+      "aprox": "güerk",
       "categoria": "Verbo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "I want water.",
-      "ejemplo_es": "Quiero agua."
+      "plural": "works",
+      "ejemplo": "I work here.",
+      "ejemplo_es": "Trabajo aquí."
+    },
+    {
+      "palabra": "speak",
+      "traduccion": "hablar",
+      "ipa": "/spiːk/",
+      "aprox": "spiik",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "speaks",
+      "ejemplo": "You speak English.",
+      "ejemplo_es": "Hablas inglés."
+    },
+    {
+      "palabra": "know",
+      "traduccion": "saber / conocer",
+      "ipa": "/nəʊ/",
+      "aprox": "nou",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "knows",
+      "ejemplo": "I know that.",
+      "ejemplo_es": "Sé eso."
+    },
+    {
+      "palabra": "see",
+      "traduccion": "ver",
+      "ipa": "/siː/",
+      "aprox": "sii",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "sees",
+      "ejemplo": "I see the car.",
+      "ejemplo_es": "Veo el coche."
+    },
+    {
+      "palabra": "go",
+      "traduccion": "ir",
+      "ipa": "/ɡəʊ/",
+      "aprox": "gou",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "goes",
+      "ejemplo": "I go there.",
+      "ejemplo_es": "Voy allí."
     },
     {
       "palabra": "have",
       "traduccion": "tener",
       "ipa": "/hæv/",
-      "aprox": "jáv",
+      "aprox": "jav",
       "categoria": "Verbo",
       "genero": "",
-      "plural": "",
+      "plural": "has",
       "ejemplo": "I have a car.",
       "ejemplo_es": "Tengo un coche."
     },
@@ -111,408 +138,386 @@
       "palabra": "like",
       "traduccion": "gustar",
       "ipa": "/laɪk/",
-      "aprox": "láik",
+      "aprox": "laik",
       "categoria": "Verbo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "I like coffee.",
-      "ejemplo_es": "Me gusta el café."
+      "plural": "likes",
+      "ejemplo": "I like this food.",
+      "ejemplo_es": "Me gusta esta comida."
     },
     {
-      "palabra": "know",
-      "traduccion": "saber / conocer",
-      "ipa": "/noʊ/",
-      "aprox": "nóu",
-      "categoria": "Verbo",
+      "palabra": "person",
+      "traduccion": "persona",
+      "ipa": "/ˈpɜːsn/",
+      "aprox": "pérsn",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "I know you.",
-      "ejemplo_es": "Te conozco."
+      "plural": "people",
+      "ejemplo": "He is a good person.",
+      "ejemplo_es": "Él es una buena persona."
     },
     {
-      "palabra": "see",
-      "traduccion": "ver",
-      "ipa": "/siː/",
-      "aprox": "sí",
-      "categoria": "Verbo",
+      "palabra": "job",
+      "traduccion": "empleo / trabajo",
+      "ipa": "/dʒɒb/",
+      "aprox": "yob",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "I see a dog.",
-      "ejemplo_es": "Veo un perro."
+      "plural": "jobs",
+      "ejemplo": "I have a new job.",
+      "ejemplo_es": "Tengo un nuevo empleo."
     },
     {
-      "palabra": "go",
-      "traduccion": "ir",
-      "ipa": "/ɡoʊ/",
-      "aprox": "góu",
-      "categoria": "Verbo",
+      "palabra": "money",
+      "traduccion": "dinero",
+      "ipa": "/ˈmʌni/",
+      "aprox": "mani",
+      "categoria": "Sustantivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "I go there.",
-      "ejemplo_es": "Voy allí."
+      "ejemplo": "I don't have money.",
+      "ejemplo_es": "No tengo dinero."
     },
     {
-      "palabra": "work",
-      "traduccion": "trabajar",
-      "ipa": "/wɜːrk/",
-      "aprox": "wörk",
-      "categoria": "Verbo",
+      "palabra": "problem",
+      "traduccion": "problema",
+      "ipa": "/ˈprɒbləm/",
+      "aprox": "problam",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "You work today.",
-      "ejemplo_es": "Trabajas hoy."
+      "plural": "problems",
+      "ejemplo": "There is no problem.",
+      "ejemplo_es": "No hay problema."
     },
     {
-      "palabra": "eat",
-      "traduccion": "comer",
-      "ipa": "/iːt/",
-      "aprox": "ít",
-      "categoria": "Verbo",
+      "palabra": "question",
+      "traduccion": "pregunta",
+      "ipa": "/ˈkwestʃən/",
+      "aprox": "kuéstchan",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "We eat food.",
-      "ejemplo_es": "Comemos comida."
+      "plural": "questions",
+      "ejemplo": "I have a question.",
+      "ejemplo_es": "Tengo una pregunta."
     },
     {
-      "palabra": "drink",
-      "traduccion": "beber",
-      "ipa": "/drɪŋk/",
-      "aprox": "drink",
-      "categoria": "Verbo",
+      "palabra": "day",
+      "traduccion": "día",
+      "ipa": "/deɪ/",
+      "aprox": "dei",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "They drink milk.",
-      "ejemplo_es": "Beben leche."
+      "plural": "days",
+      "ejemplo": "Today is a good day.",
+      "ejemplo_es": "Hoy es un buen día."
     },
     {
-      "palabra": "speak",
-      "traduccion": "hablar",
-      "ipa": "/spiːk/",
-      "aprox": "spík",
-      "categoria": "Verbo",
+      "palabra": "night",
+      "traduccion": "noche",
+      "ipa": "/naɪt/",
+      "aprox": "nait",
+      "categoria": "Sustantivo",
       "genero": "",
-      "plural": "",
-      "ejemplo": "I speak English.",
-      "ejemplo_es": "Hablo inglés."
+      "plural": "nights",
+      "ejemplo": "I am tired tonight.",
+      "ejemplo_es": "Estoy cansado esta noche."
     },
     {
-      "palabra": "live",
-      "traduccion": "vivir",
-      "ipa": "/lɪv/",
-      "aprox": "liv",
-      "categoria": "Verbo",
+      "palabra": "always",
+      "traduccion": "siempre",
+      "ipa": "/ˈɔːlweɪz/",
+      "aprox": "ólweis",
+      "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "I live here.",
-      "ejemplo_es": "Vivo aquí."
+      "ejemplo": "I am always here.",
+      "ejemplo_es": "Siempre estoy aquí."
     },
     {
-      "palabra": "say",
-      "traduccion": "decir",
-      "ipa": "/seɪ/",
-      "aprox": "séy",
-      "categoria": "Verbo",
+      "palabra": "never",
+      "traduccion": "nunca",
+      "ipa": "/ˈnevə(r)/",
+      "aprox": "néver",
+      "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "Say yes.",
-      "ejemplo_es": "Di que sí."
+      "ejemplo": "I never go there.",
+      "ejemplo_es": "Nunca voy allí."
     },
     {
-      "palabra": "make",
-      "traduccion": "hacer / crear",
-      "ipa": "/meɪk/",
-      "aprox": "méik",
-      "categoria": "Verbo",
+      "palabra": "often",
+      "traduccion": "a menudo",
+      "ipa": "/ˈɒfn/",
+      "aprox": "ófn",
+      "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "You make food.",
-      "ejemplo_es": "Haces comida."
+      "ejemplo": "You speak often.",
+      "ejemplo_es": "Hablas a menudo."
     },
     {
-      "palabra": "take",
-      "traduccion": "tomar / llevar",
-      "ipa": "/teɪk/",
-      "aprox": "téik",
-      "categoria": "Verbo",
+      "palabra": "very",
+      "traduccion": "muy",
+      "ipa": "/ˈveri/",
+      "aprox": "veri",
+      "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "Take this.",
-      "ejemplo_es": "Toma esto."
-    },
-    {
-      "palabra": "good",
-      "traduccion": "bueno",
-      "ipa": "/ɡʊd/",
-      "aprox": "gud",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "It is good.",
-      "ejemplo_es": "Es bueno."
-    },
-    {
-      "palabra": "bad",
-      "traduccion": "malo",
-      "ipa": "/bæd/",
-      "aprox": "bád",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "That is bad.",
-      "ejemplo_es": "Eso es malo."
-    },
-    {
-      "palabra": "happy",
-      "traduccion": "feliz",
-      "ipa": "/ˈhæpi/",
-      "aprox": "japi",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I am happy.",
-      "ejemplo_es": "Estoy feliz."
-    },
-    {
-      "palabra": "sad",
-      "traduccion": "triste",
-      "ipa": "/sæd/",
-      "aprox": "sád",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "She is sad.",
-      "ejemplo_es": "Ella está triste."
+      "ejemplo": "She is very happy.",
+      "ejemplo_es": "Ella es muy feliz."
     }
   ],
+  "glosario_extra": {
+    "english": {
+      "traduccion": "inglés",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "aprox": "ínglish"
+    }
+  },
   "frases": [
     {
-      "objetivo": "I don't want coffee.",
-      "es": "No quiero café.",
+      "bloque": 1,
+      "objetivo": "I don't work here.",
+      "es": "No trabajo aquí.",
       "es_alt": [
-        "No deseo café."
+        "Yo no trabajo aquí."
       ],
-      "nota": "Uso de don't para negar el verbo want en primera persona.",
+      "nota": "Uso de don't para negar el verbo.",
       "nativa": ""
     },
     {
-      "objetivo": "Do you want water?",
-      "es": "¿Quieres agua?",
+      "bloque": 1,
+      "objetivo": "Do you speak English?",
+      "es": "¿Hablas inglés?",
       "es_alt": [
-        "¿Deseas agua?"
+        "¿Usted habla inglés?"
       ],
       "nota": "Pregunta directa con el auxiliar Do.",
       "nativa": ""
     },
     {
-      "objetivo": "I don't have money.",
-      "es": "No tengo dinero.",
+      "bloque": 1,
+      "objetivo": "I don't know that person.",
+      "es": "No conozco a esa persona.",
       "es_alt": [
-        "No cuento con dinero."
+        "No sé quién es esa persona."
       ],
-      "nota": "Negación común con el verbo have.",
-      "nativa": "I'm broke."
+      "nota": "Negación con know.",
+      "nativa": "I don't know them."
     },
     {
-      "objetivo": "Do you have a car?",
-      "es": "¿Tienes coche?",
+      "bloque": 1,
+      "objetivo": "Do you see the car?",
+      "es": "¿Ves el coche?",
       "es_alt": [
-        "¿Tienes carro?",
-        "¿Tiene un automóvil?"
+        "¿Ves el carro?"
       ],
-      "nota": "Pregunta sobre posesión.",
+      "nota": "Pregunta de sí/no.",
       "nativa": ""
     },
     {
-      "objetivo": "She doesn't like tea.",
-      "es": "A ella no le gusta el té.",
+      "bloque": 1,
+      "objetivo": "I don't go there.",
+      "es": "No voy allí.",
       "es_alt": [
-        "No le gusta el té a ella."
+        "Yo no voy para allá."
       ],
-      "nota": "Uso de doesn't para la tercera persona del singular (she).",
+      "nota": "Negación de movimiento.",
       "nativa": ""
     },
     {
-      "objetivo": "Does he work here?",
-      "es": "¿Trabaja él aquí?",
+      "bloque": 2,
+      "objetivo": "I don't have money today.",
+      "es": "No tengo dinero hoy.",
       "es_alt": [
-        "¿Él trabaja aquí?"
+        "Hoy no tengo dinero."
       ],
-      "nota": "Pregunta en tercera persona con Does.",
+      "nota": "Combinación con have y today.",
       "nativa": ""
     },
     {
-      "objetivo": "I don't know.",
-      "es": "No lo sé.",
+      "bloque": 2,
+      "objetivo": "Do you have a job?",
+      "es": "¿Tienes trabajo?",
       "es_alt": [
-        "No sé."
+        "¿Tienes un empleo?"
       ],
-      "nota": "Frase ultra frecuente con don't.",
-      "nativa": "Beats me."
+      "nota": "Pregunta sobre posesión u ocupación.",
+      "nativa": "Got a job?"
     },
     {
-      "objetivo": "Do you speak English?",
-      "es": "¿Hablas inglés?",
-      "es_alt": [
-        "¿Habla usted inglés?"
-      ],
-      "nota": "Pregunta esencial para viajeros.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "We don't eat meat.",
-      "es": "Nosotros no comemos carne.",
-      "es_alt": [
-        "No comemos carne."
-      ],
-      "nota": "Negación en plural con don't.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "Do they live in that house?",
-      "es": "¿Viven ellos en esa casa?",
-      "es_alt": [
-        "¿Viven en esa casa?"
-      ],
-      "nota": "Combinación de pregunta con demostrativo y sustantivo.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "I don't see the dog.",
-      "es": "No veo al perro.",
-      "es_alt": [
-        "No veo el perro."
-      ],
-      "nota": "Negación con el verbo see y artículo.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "Does she have a cat?",
-      "es": "¿Tiene ella un gato?",
-      "es_alt": [
-        "¿Tiene un gato?"
-      ],
-      "nota": "Pregunta de posesión en tercera persona femenina.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "You don't understand.",
-      "es": "No entiendes.",
-      "es_alt": [
-        "No comprende."
-      ],
-      "nota": "Negación directa con pronombre tú/usted.",
-      "nativa": "You've got it wrong."
-    },
-    {
-      "objetivo": "Do you need help?",
-      "es": "¿Necesitas ayuda?",
-      "es_alt": [
-        "¿Necesita ayuda?"
-      ],
-      "nota": "Pregunta de cortesía muy útil.",
-      "nativa": "You right there?"
-    },
-    {
+      "bloque": 2,
       "objetivo": "I don't like this food.",
       "es": "No me gusta esta comida.",
       "es_alt": [
         "Esta comida no me gusta."
       ],
-      "nota": "Negación combinada con demostrativo y sustantivo.",
+      "nota": "Expresar preferencias negativas.",
       "nativa": ""
     },
     {
-      "objetivo": "Do we have time today?",
-      "es": "¿Tenemos tiempo hoy?",
+      "bloque": 2,
+      "objetivo": "Do you have a question?",
+      "es": "¿Tienes una pregunta?",
       "es_alt": [
-        "¿Hay tiempo hoy?"
+        "¿Tienes alguna duda?"
       ],
-      "nota": "Pregunta sobre disponibilidad.",
-      "nativa": "Got time today?"
+      "nota": "Pregunta útil en clase o trabajo.",
+      "nativa": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I don't see any problem.",
+      "es": "No veo ningún problema.",
+      "es_alt": [
+        "No veo problema alguno."
+      ],
+      "nota": "Uso de any en negación.",
+      "nativa": "I don't see a problem."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I am always tired.",
+      "es": "Siempre estoy cansado.",
+      "es_alt": [
+        "Siempre estoy cansada."
+      ],
+      "nota": "Adverbio de frecuencia con to be.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She never speaks here.",
+      "es": "Ella nunca habla aquí.",
+      "es_alt": [
+        "Ella jamás habla aquí."
+      ],
+      "nota": "Tercera persona del singular en afirmativo.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Do you often work at night?",
+      "es": "¿Trabajas a menudo por la noche?",
+      "es_alt": [
+        "¿Suele trabajar de noche?"
+      ],
+      "nota": "Pregunta con adverbio de frecuencia.",
+      "nativa": "Do you work nights much?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He is very busy today.",
+      "es": "Él está muy ocupado hoy.",
+      "es_alt": [
+        "Hoy está muy ocupado."
+      ],
+      "nota": "Adjetivo con very.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I want some coffee, please.",
+      "es": "Quiero un poco de café, por favor.",
+      "es_alt": [
+        "Quiero café, por favor."
+      ],
+      "nota": "Petición educada.",
+      "nativa": "Can I get some coffee?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Do you know my friend?",
+      "es": "¿Conoces a mi amigo?",
+      "es_alt": [
+        "¿Conoces a mi amiga?"
+      ],
+      "nota": "Pregunta de presentación.",
+      "nativa": ""
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para negar con I ('No quiero café')",
-      "frase_con_hueco": "I ___ want coffee.",
-      "infinitivo": "to want",
-      "palabra_objetivo": "don't",
-      "solucion": "I don't want coffee.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se usa don't para negar verbos de acción en primera persona."
-    },
-    {
-      "prompt": "Conjuga la pregunta para you ('¿Tienes un coche?')",
-      "frase_con_hueco": "___ you have a car?",
-      "infinitivo": "to have",
-      "palabra_objetivo": "Do",
-      "solucion": "Do you have a car?",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se usa Do al inicio para formar preguntas con you."
-    },
-    {
-      "prompt": "Conjuga para negar con she ('A ella no le gusta')",
-      "frase_con_hueco": "She ___ like tea.",
-      "infinitivo": "to like",
-      "palabra_objetivo": "doesn't",
-      "solucion": "She doesn't like tea.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "En tercera persona singular (she), el auxiliar negativo es doesn't."
-    },
-    {
-      "prompt": "Conjuga la pregunta para he ('¿Trabaja él aquí?')",
-      "frase_con_hueco": "___ he work here?",
+      "prompt": "Conjuga para 'I' (negar)",
+      "frase_con_hueco": "I ___ work here.",
       "infinitivo": "to work",
-      "palabra_objetivo": "Does",
-      "solucion": "Does he work here?",
+      "palabra_objetivo": "don't",
+      "solucion": "I don't work here.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Para preguntar con he, she o it, usamos Does."
+      "nota_gramatical": "Se usa don't para negar con I."
     },
     {
-      "prompt": "Conjuga para negar con we ('No sabemos')",
-      "frase_con_hueco": "We ___ know.",
-      "infinitivo": "to know",
-      "palabra_objetivo": "don't",
-      "solucion": "We don't know.",
+      "prompt": "Haz una pregunta para 'you'",
+      "frase_con_hueco": "___ you speak English?",
+      "infinitivo": "to speak",
+      "palabra_objetivo": "Do",
+      "solucion": "Do you speak English?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El plural we utiliza don't para la negación."
+      "nota_gramatical": "Se usa Do al inicio para preguntas."
+    },
+    {
+      "prompt": "Conjuga para 'I' (negar)",
+      "frase_con_hueco": "I ___ have money.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "don't",
+      "solucion": "I don't have money.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación correcta con have."
+    },
+    {
+      "prompt": "Haz una pregunta para 'you'",
+      "frase_con_hueco": "___ you know that person?",
+      "infinitivo": "to know",
+      "palabra_objetivo": "Do",
+      "solucion": "Do you know that person?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pregunta directa con do."
+    },
+    {
+      "prompt": "Conjuga para 'I' (negar)",
+      "frase_con_hueco": "I ___ like this food.",
+      "infinitivo": "to like",
+      "palabra_objetivo": "don't",
+      "solucion": "I don't like this food.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Don't para expresar disgusto."
     }
   ],
   "transformaciones": [
     {
-      "base": "I want water.",
-      "orden": "Cambia a negativo",
+      "base": "I work here.",
+      "orden": "Conviértelo en negativo",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "I don't want water.",
+      "solucion": "I don't work here.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se añade don't antes del verbo principal.",
+      "nota_gramatical": "Añadir don't antes del verbo.",
       "version_nativa": ""
     },
     {
-      "base": "You have a dog.",
-      "orden": "Convierte en pregunta",
-      "etiqueta": "Afirmativo → Interrogativo",
-      "solucion": "Do you have a dog?",
+      "base": "You speak English.",
+      "orden": "Conviértelo en pregunta",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Do you speak English?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca Do al inicio de la oración.",
+      "nota_gramatical": "Poner Do al principio.",
       "version_nativa": ""
     },
     {
-      "base": "She likes coffee.",
-      "orden": "Cambia a negativo",
+      "base": "I have money.",
+      "orden": "Conviértelo en negativo",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "She doesn't like coffee.",
+      "solucion": "I don't have money.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se usa doesn't y el verbo principal vuelve a su forma base.",
+      "nota_gramatical": "Uso de don't have.",
       "version_nativa": ""
     },
     {
-      "base": "They speak English.",
-      "orden": "Convierte en pregunta",
-      "etiqueta": "Afirmativo → Interrogativo",
-      "solucion": "Do they speak English?",
+      "base": "You know my friend.",
+      "orden": "Conviértelo en pregunta",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Do you know my friend?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se antepone Do para formar la pregunta con they.",
+      "nota_gramatical": "Pregunta de sí/no con do.",
       "version_nativa": ""
     }
   ],
@@ -521,30 +526,30 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Quiero agua.",
-          "pista_es": "Afirmativo I",
-          "solucion": "I want water.",
+          "prompt_es": "Trabajo aquí.",
+          "pista_es": "afirmación",
+          "solucion": "I work here.",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "No quiero agua.",
-          "pista_es": "Negativo I",
-          "solucion": "I don't want water.",
+          "prompt_es": "No trabajo aquí.",
+          "pista_es": "negación",
+          "solucion": "I don't work here.",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "¿Quieres agua?",
-          "pista_es": "Pregunta you",
-          "solucion": "Do you want water?",
+          "prompt_es": "¿Trabajas aquí?",
+          "pista_es": "pregunta",
+          "solucion": "Do you work here?",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "Ella quiere agua.",
-          "pista_es": "Afirmativo she",
-          "solucion": "She wants water.",
+          "prompt_es": "No trabajo allí.",
+          "pista_es": "cambiar lugar",
+          "solucion": "I don't work there.",
           "soluciones_alternativas": [],
           "version_nativa": ""
         }
@@ -552,69 +557,69 @@
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás en una cafetería y conversas con otra persona sobre lo que quieren pedir.",
+    "contexto_es": "Te encuentras con alguien y habláis brevemente sobre vuestro trabajo y si habláis inglés.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Saluda y di lo que quieres",
+        "texto": "Di que no trabajas aquí.",
         "keywords": [
-          "want",
-          "coffee"
+          "don't",
+          "work"
         ]
       },
       {
         "id": "m2",
-        "texto": "Pregunta si la otra persona tiene dinero o necesita algo",
+        "texto": "Pregunta si la otra persona habla inglés.",
         "keywords": [
-          "have",
-          "money"
+          "Do",
+          "speak"
         ]
       },
       {
         "id": "m3",
-        "texto": "Despídete amablemente",
+        "texto": "Menciona que tienes un nuevo trabajo.",
         "keywords": [
-          "goodbye",
-          "thanks"
+          "have",
+          "job"
         ]
       }
     ],
-    "pregunta_inicial": "Hello! Do you want coffee today?",
+    "pregunta_inicial": "Hi! Do you work here?",
     "turnos_locales": [
-      "I don't want coffee, thanks.",
-      "Do you have money for water?",
-      "Goodbye, my friend!"
+      "No, I don't work here.",
+      "Do you speak English?",
+      "Yes, I have a new job today."
     ],
-    "ejemplo_nativo": "Hi! Yes, I want coffee, but I don't have much time. Thanks, goodbye!"
+    "ejemplo_nativo": "Hi! No, I don't work here. Do you speak English? Yes, I have a new job today. Have a good day!"
   },
   "nodos": [
     {
       "id": "en-u5-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u5-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u5-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u5-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -628,40 +633,40 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás en una cafetería y conversas con otra persona sobre lo que quieren pedir.",
+        "contexto_es": "Te encuentras con alguien y habláis brevemente sobre vuestro trabajo y si habláis inglés.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Saluda y di lo que quieres",
+            "texto": "Di que no trabajas aquí.",
             "keywords": [
-              "want",
-              "coffee"
+              "don't",
+              "work"
             ]
           },
           {
             "id": "m2",
-            "texto": "Pregunta si la otra persona tiene dinero o necesita algo",
+            "texto": "Pregunta si la otra persona habla inglés.",
             "keywords": [
-              "have",
-              "money"
+              "Do",
+              "speak"
             ]
           },
           {
             "id": "m3",
-            "texto": "Despídete amablemente",
+            "texto": "Menciona que tienes un nuevo trabajo.",
             "keywords": [
-              "goodbye",
-              "thanks"
+              "have",
+              "job"
             ]
           }
         ],
-        "pregunta_inicial": "Hello! Do you want coffee today?",
+        "pregunta_inicial": "Hi! Do you work here?",
         "turnos_locales": [
-          "I don't want coffee, thanks.",
-          "Do you have money for water?",
-          "Goodbye, my friend!"
+          "No, I don't work here.",
+          "Do you speak English?",
+          "Yes, I have a new job today."
         ],
-        "ejemplo_nativo": "Hi! Yes, I want coffee, but I don't have much time. Thanks, goodbye!"
+        "ejemplo_nativo": "Hi! No, I don't work here. Do you speak English? Yes, I have a new job today. Have a good day!"
       }
     }
   ]

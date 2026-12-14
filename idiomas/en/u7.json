@@ -3,20 +3,25 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 7: Ir, venir y moverse",
-  "descripcion": "Domina los verbos ir y venir, muévete por la ciudad y usa preposiciones clave.",
+  "descripcion": "Domina los verbos ir y venir, los lugares cotidianos y las preposiciones.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Usa 'to' para indicar movimiento hacia un lugar (go to the store). Usa 'at' para ubicarte en un punto y 'in' para espacios cerrados.",
+    "regla_clave": "Usa 'to' para indicar dirección (ir a un lugar) y 'from' para procedencia (venir de). Los verbos 'to go' y 'to come' cambian con las preposiciones para describir movimiento con total naturalidad.",
     "conectores": [
       {
         "palabra": "to",
-        "funcion": "hacia / a",
-        "uso": "I go to work every day."
+        "funcion": "hacia / a (dirección)",
+        "uso": "I go to the store."
       },
       {
         "palabra": "from",
-        "funcion": "desde / de",
-        "uso": "She comes from the city."
+        "funcion": "de / desde (origen)",
+        "uso": "She comes from home."
+      },
+      {
+        "palabra": "at",
+        "funcion": "en (ubicación puntual)",
+        "uso": "We are at work."
       }
     ]
   },
@@ -29,32 +34,32 @@
         {
           "persona": "I (yo)",
           "forma": "go",
-          "ejemplo": "I go to the store.",
-          "ejemplo_es": "Voy a la tienda."
+          "ejemplo": "I go to the store every day.",
+          "ejemplo_es": "Voy a la tienda todos los días."
         },
         {
-          "persona": "You (tú / usted)",
+          "persona": "you (tú)",
           "forma": "go",
-          "ejemplo": "You go to work.",
-          "ejemplo_es": "Vas a trabajar."
+          "ejemplo": "You go to work now.",
+          "ejemplo_es": "Vas al trabajo ahora."
         },
         {
-          "persona": "He / She / It (él / ella / ello)",
+          "persona": "he/she/it (él/ella/ello)",
           "forma": "goes",
-          "ejemplo": "He goes to the university.",
-          "ejemplo_es": "Él va a la universidad."
+          "ejemplo": "He goes to the station.",
+          "ejemplo_es": "Él va a la estación."
         },
         {
-          "persona": "We (nosotros)",
+          "persona": "we (nosotros)",
           "forma": "go",
           "ejemplo": "We go home.",
           "ejemplo_es": "Nosotros vamos a casa."
         },
         {
-          "persona": "They (ellos)",
+          "persona": "they (ellos)",
           "forma": "go",
-          "ejemplo": "They go there.",
-          "ejemplo_es": "Ellos van allí."
+          "ejemplo": "They go to the city.",
+          "ejemplo_es": "Ellos van a la ciudad."
         }
       ]
     },
@@ -66,32 +71,32 @@
         {
           "persona": "I (yo)",
           "forma": "come",
-          "ejemplo": "I come here now.",
-          "ejemplo_es": "Vengo aquí ahora."
+          "ejemplo": "I come from the university.",
+          "ejemplo_es": "Vengo de la universidad."
         },
         {
-          "persona": "You (tú / usted)",
+          "persona": "you (tú)",
           "forma": "come",
-          "ejemplo": "You come with me.",
-          "ejemplo_es": "Vienes conmigo."
+          "ejemplo": "You come here often.",
+          "ejemplo_es": "Vienes aquí a menudo."
         },
         {
-          "persona": "He / She / It (él / ella / ello)",
+          "persona": "he/she/it (él/ella/ello)",
           "forma": "comes",
-          "ejemplo": "She comes from the store.",
-          "ejemplo_es": "Ella viene de la tienda."
+          "ejemplo": "She comes home late.",
+          "ejemplo_es": "Ella viene a casa tarde."
         },
         {
-          "persona": "We (nosotros)",
+          "persona": "we (nosotros)",
           "forma": "come",
-          "ejemplo": "We come home.",
-          "ejemplo_es": "Venimos a casa."
+          "ejemplo": "We come to help.",
+          "ejemplo_es": "Venimos a ayudar."
         },
         {
-          "persona": "They (ellos)",
+          "persona": "they (ellos)",
           "forma": "come",
-          "ejemplo": "They come back.",
-          "ejemplo_es": "Ellos vuelven."
+          "ejemplo": "They come from far.",
+          "ejemplo_es": "Ellos vienen de lejos."
         }
       ]
     }
@@ -99,58 +104,25 @@
   "vocabulario": [
     {
       "palabra": "home",
-      "traduccion": "casa / hogar",
-      "ipa": "/həʊm/",
+      "traduccion": "casa (hogar)",
+      "ipa": "/hoʊm/",
       "aprox": "jóum",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "homes",
+      "plural": "",
       "ejemplo": "I go home now.",
       "ejemplo_es": "Voy a casa ahora."
     },
     {
-      "palabra": "university",
-      "traduccion": "universidad",
-      "ipa": "/ˌjuːnɪˈvɜːsəti/",
-      "aprox": "iunivérsati",
+      "palabra": "store",
+      "traduccion": "tienda",
+      "ipa": "/stɔːr/",
+      "aprox": "stóor",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "universities",
-      "ejemplo": "She goes to the university.",
-      "ejemplo_es": "Ella va a la universidad."
-    },
-    {
-      "palabra": "station",
-      "traduccion": "estación",
-      "ipa": "/ˈsteɪʃn/",
-      "aprox": "stéishon",
-      "categoria": "Sustantivo",
-      "genero": "",
-      "plural": "stations",
-      "ejemplo": "The big station is there.",
-      "ejemplo_es": "La estación grande está allí."
-    },
-    {
-      "palabra": "street",
-      "traduccion": "calle",
-      "ipa": "/striːt/",
-      "aprox": "stríit",
-      "categoria": "Sustantivo",
-      "genero": "",
-      "plural": "streets",
-      "ejemplo": "This street is old.",
-      "ejemplo_es": "Esta calle es vieja."
-    },
-    {
-      "palabra": "park",
-      "traduccion": "parque",
-      "ipa": "/pɑːk/",
-      "aprox": "paark",
-      "categoria": "Sustantivo",
-      "genero": "",
-      "plural": "parks",
-      "ejemplo": "We go to the park.",
-      "ejemplo_es": "Vamos al parque."
+      "plural": "",
+      "ejemplo": "The store is big.",
+      "ejemplo_es": "La tienda es grande."
     },
     {
       "palabra": "office",
@@ -159,375 +131,456 @@
       "aprox": "ófis",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "offices",
-      "ejemplo": "My office is big.",
-      "ejemplo_es": "Mi oficina es grande."
+      "plural": "",
+      "ejemplo": "My office is here.",
+      "ejemplo_es": "Mi oficina está aquí."
+    },
+    {
+      "palabra": "station",
+      "traduccion": "estación",
+      "ipa": "/ˈsteɪʃən/",
+      "aprox": "stéishan",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The station is old.",
+      "ejemplo_es": "La estación es vieja."
+    },
+    {
+      "palabra": "university",
+      "traduccion": "universidad",
+      "ipa": "/ˌjuːnɪˈvɜːsɪti/",
+      "aprox": "iunivérsiti",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She is at the university.",
+      "ejemplo_es": "Ella está en la universidad."
+    },
+    {
+      "palabra": "to walk",
+      "traduccion": "caminar / andar",
+      "ipa": "/wɔːk/",
+      "aprox": "uók",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I walk to work.",
+      "ejemplo_es": "Camino al trabajo."
+    },
+    {
+      "palabra": "to travel",
+      "traduccion": "viajar",
+      "ipa": "/ˈtrævəl/",
+      "aprox": "trável",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We travel today.",
+      "ejemplo_es": "Viajamos hoy."
+    },
+    {
+      "palabra": "street",
+      "traduccion": "calle",
+      "ipa": "/striːt/",
+      "aprox": "stríit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "This street is big.",
+      "ejemplo_es": "Esta calle es grande."
     },
     {
       "palabra": "door",
       "traduccion": "puerta",
-      "ipa": "/dɔː/",
-      "aprox": "dor",
+      "ipa": "/dɔːr/",
+      "aprox": "dóor",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "doors",
-      "ejemplo": "Open that door, please.",
-      "ejemplo_es": "Abre esa puerta, por favor."
+      "plural": "",
+      "ejemplo": "The door is open.",
+      "ejemplo_es": "La puerta está abierta."
     },
     {
-      "palabra": "window",
-      "traduccion": "ventana",
-      "ipa": "/ˈwɪndəʊ/",
-      "aprox": "wíndou",
+      "palabra": "car",
+      "traduccion": "coche",
+      "ipa": "/kɑːr/",
+      "aprox": "kár",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "windows",
-      "ejemplo": "The window is cold.",
-      "ejemplo_es": "La ventana está fría."
+      "plural": "",
+      "ejemplo": "My car is new.",
+      "ejemplo_es": "Mi coche es nuevo."
     },
     {
-      "palabra": "bed",
-      "traduccion": "cama",
-      "ipa": "/bed/",
-      "aprox": "bed",
+      "palabra": "bus",
+      "traduccion": "autobús",
+      "ipa": "/bʌs/",
+      "aprox": "bas",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "beds",
-      "ejemplo": "I am tired, I need a bed.",
-      "ejemplo_es": "Estoy cansado, necesito una cama."
+      "plural": "",
+      "ejemplo": "The bus is here.",
+      "ejemplo_es": "El autobús está aquí."
     },
     {
-      "palabra": "table",
-      "traduccion": "mesa",
-      "ipa": "/ˈteɪbl/",
-      "aprox": "téibl",
+      "palabra": "train",
+      "traduccion": "tren",
+      "ipa": "/treɪn/",
+      "aprox": "tréin",
       "categoria": "Sustantivo",
       "genero": "",
-      "plural": "tables",
-      "ejemplo": "The food is on the table.",
-      "ejemplo_es": "La comida está en la mesa."
+      "plural": "",
+      "ejemplo": "The train is fast.",
+      "ejemplo_es": "El tren es rápido."
     },
     {
-      "palabra": "from",
-      "traduccion": "desde / de",
-      "ipa": "/frɒm/",
-      "aprox": "from",
-      "categoria": "Preposición",
+      "palabra": "to arrive",
+      "traduccion": "llegar",
+      "ipa": "/əˈraɪv/",
+      "aprox": "aráiv",
+      "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "ejemplo": "I come from the city.",
-      "ejemplo_es": "Vengo de la ciudad."
-    },
-    {
-      "palabra": "at",
-      "traduccion": "en / a",
-      "ipa": "/æt/",
-      "aprox": "at",
-      "categoria": "Preposición",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "She is at work.",
-      "ejemplo_es": "Ella está en el trabajo."
-    },
-    {
-      "palabra": "in",
-      "traduccion": "en / dentro de",
-      "ipa": "/ɪn/",
-      "aprox": "in",
-      "categoria": "Preposición",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "The water is in the car.",
-      "ejemplo_es": "El agua está en el coche."
-    },
-    {
-      "palabra": "on",
-      "traduccion": "sobre / en",
-      "ipa": "/ɒn/",
-      "aprox": "on",
-      "categoria": "Preposición",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "The book is on the table.",
-      "ejemplo_es": "El libro está sobre la mesa."
-    },
-    {
-      "palabra": "with",
-      "traduccion": "con",
-      "ipa": "/wɪð/",
-      "aprox": "wiz",
-      "categoria": "Preposición",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I go with my friend.",
-      "ejemplo_es": "Voy con mi amigo."
-    },
-    {
-      "palabra": "without",
-      "traduccion": "sin",
-      "ipa": "/wɪðˈaʊt/",
-      "aprox": "wizáut",
-      "categoria": "Preposición",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Coffee without milk, please.",
-      "ejemplo_es": "Café sin leche, por favor."
+      "ejemplo": "I arrive home late.",
+      "ejemplo_es": "Llego a casa tarde."
     },
     {
       "palabra": "fast",
       "traduccion": "rápido",
       "ipa": "/fɑːst/",
-      "aprox": "faast",
+      "aprox": "fást",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "That car is fast.",
-      "ejemplo_es": "Ese coche es rápido."
+      "ejemplo": "Your car is fast.",
+      "ejemplo_es": "Tu coche es rápido."
     },
     {
-      "palabra": "slow",
-      "traduccion": "lento",
-      "ipa": "/sləʊ/",
-      "aprox": "slóu",
+      "palabra": "airport",
+      "traduccion": "aeropuerto",
+      "ipa": "/ˈeəpɔːt/",
+      "aprox": "éarpoot",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We go to the airport.",
+      "ejemplo_es": "Vamos al aeropuerto."
+    },
+    {
+      "palabra": "hotel",
+      "traduccion": "hotel",
+      "ipa": "/həʊˈtel/",
+      "aprox": "jotél",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The hotel is nice.",
+      "ejemplo_es": "El hotel es agradable."
+    },
+    {
+      "palabra": "city",
+      "traduccion": "ciudad",
+      "ipa": "/ˈsɪti/",
+      "aprox": "síti",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "This city is big.",
+      "ejemplo_es": "Esta ciudad es grande."
+    },
+    {
+      "palabra": "to leave",
+      "traduccion": "irse / salir",
+      "ipa": "/liːv/",
+      "aprox": "líiv",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I leave home today.",
+      "ejemplo_es": "Me voy de casa hoy."
+    },
+    {
+      "palabra": "near",
+      "traduccion": "cerca",
+      "ipa": "/nɪər/",
+      "aprox": "níar",
       "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "The man is slow.",
-      "ejemplo_es": "El hombre es lento."
+      "ejemplo": "The store is near.",
+      "ejemplo_es": "La tienda está cerca."
+    },
+    {
+      "palabra": "far",
+      "traduccion": "lejos",
+      "ipa": "/fɑːr/",
+      "aprox": "fár",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The station is far.",
+      "ejemplo_es": "La estación está lejos."
     }
   ],
+  "glosario_extra": {
+    "open": {
+      "traduccion": "abierto",
+      "ipa": "/ˈəʊpən/",
+      "aprox": "óupen"
+    },
+    "late": {
+      "traduccion": "tarde",
+      "ipa": "/leɪt/",
+      "aprox": "léit"
+    }
+  },
   "frases": [
     {
-      "objetivo": "I go to the store with my friend.",
-      "es": "Voy a la tienda con mi amigo.",
+      "bloque": 1,
+      "objetivo": "I go to the store every day.",
+      "es": "Voy a la tienda todos los días.",
       "es_alt": [
-        "Voy al supermercado con mi amigo."
+        "Voy al supermercado a diario."
       ],
-      "nota": "Uso de 'go to' para indicar destino.",
+      "nota": "Uso básico de 'go to' con un lugar.",
       "nativa": ""
     },
     {
-      "objetivo": "She comes from the university now.",
-      "es": "Ella viene de la universidad ahora.",
+      "bloque": 1,
+      "objetivo": "She comes from the university.",
+      "es": "Ella viene de la universidad.",
       "es_alt": [
-        "Ella ya viene de la universidad."
+        "Ella procede de la universidad."
       ],
-      "nota": "Uso de 'come from' para procedencia.",
+      "nota": "Uso de 'come from' para origen.",
       "nativa": ""
     },
     {
-      "objetivo": "We go to work in that big car.",
-      "es": "Vamos a trabajar en ese coche grande.",
+      "bloque": 1,
+      "objetivo": "My office is near my home.",
+      "es": "Mi oficina está cerca de mi casa.",
       "es_alt": [
-        "Nosotros vamos al trabajo en ese auto grande."
+        "Mi despacho queda cerca de mi hogar."
       ],
-      "nota": "Preposición 'in' para vehículos cerrados.",
+      "nota": "Combinando adjetivos de distancia y lugares.",
       "nativa": ""
     },
     {
-      "objetivo": "Do you want to go to the station?",
-      "es": "¿Quieres ir a la estación?",
+      "bloque": 1,
+      "objetivo": "We walk to work today.",
+      "es": "Caminamos al trabajo hoy.",
       "es_alt": [
-        "¿Deseas ir a la estación?"
+        "Vamos andando al trabajo hoy."
       ],
-      "nota": "Pregunta con auxiliar 'do' y verbo seguido de infinitivo.",
-      "nativa": "Wanna go to the station?"
-    },
-    {
-      "objetivo": "He does not come to the office today.",
-      "es": "Él no viene a la oficina hoy.",
-      "es_alt": [
-        "Él no va a la oficina hoy."
-      ],
-      "nota": "Negación en tercera persona con 'does not'.",
-      "nativa": "He doesn't come to the office today."
-    },
-    {
-      "objetivo": "The book is on the table in my room.",
-      "es": "El libro está sobre la mesa en mi habitación.",
-      "es_alt": [
-        "El libro está en la mesa de mi cuarto."
-      ],
-      "nota": "Combinación de 'on' y 'in'.",
+      "nota": "Verbo de movimiento + 'to' + lugar.",
       "nativa": ""
     },
     {
-      "objetivo": "I live in a big city with my family.",
-      "es": "Vivo en una ciudad grande con mi familia.",
+      "bloque": 1,
+      "objetivo": "He goes to the station now.",
+      "es": "Él va a la estación ahora.",
       "es_alt": [
-        "Resido en una gran ciudad con mi familia."
+        "Él se dirige a la estación ahora mismo."
       ],
-      "nota": "Repaso del verbo 'live' y conectores.",
+      "nota": "Tercera persona 'goes' con adverbio temporal.",
       "nativa": ""
     },
     {
-      "objetivo": "They go to the park because it is hot.",
-      "es": "Ellos van al parque porque hace calor.",
+      "bloque": 2,
+      "objetivo": "The train is fast and new.",
+      "es": "El tren es rápido y nuevo.",
       "es_alt": [
-        "Ellos van al parque porque el clima está caluroso."
+        "El tren es veloz y moderno."
       ],
-      "nota": "Uso del conector 'because' y adjetivo 'hot'.",
+      "nota": "Adjetivos unidos por 'and'.",
       "nativa": ""
     },
     {
-      "objetivo": "Can you speak slowly, please?",
-      "es": "¿Puedes hablar despacio, por favor?",
+      "bloque": 2,
+      "objetivo": "You travel by car to the city.",
+      "es": "Viajas en coche a la ciudad.",
       "es_alt": [
-        "¿Podrías hablar más lento, por favor?"
+        "Te desplazas en auto a la ciudad."
       ],
-      "nota": "Petición educada con 'can'.",
-      "nativa": "Could you speak slower, please?"
+      "nota": "Transporte y destino.",
+      "nativa": "You drive to the city."
     },
     {
-      "objetivo": "I drink water without ice today.",
-      "es": "Bebo agua sin hielo hoy.",
+      "bloque": 2,
+      "objetivo": "They arrive at the hotel late.",
+      "es": "Ellos llegan tarde al hotel.",
       "es_alt": [
-        "Hoy tomo agua sin hielo."
+        "Llegan al hotel con retraso."
       ],
-      "nota": "Uso de 'without' y 'today'.",
+      "nota": "Uso de 'arrive at' y el adjetivo 'late'.",
       "nativa": ""
     },
     {
-      "objetivo": "My old friend comes to my house.",
-      "es": "Mi viejo amigo viene a mi casa.",
+      "bloque": 2,
+      "objetivo": "Is the bus near the airport?",
+      "es": "¿Está el autobús cerca del aeropuerto?",
       "es_alt": [
-        "Un viejo amigo mío viene a mi casa."
+        "¿El bus queda cerca del aeropuerto?"
       ],
-      "nota": "Estructura directa sujeto-verbo.",
-      "nativa": "An old friend of mine is coming over."
-    },
-    {
-      "objetivo": "Where do you go now?",
-      "es": "¿A dónde vas ahora?",
-      "es_alt": [
-        "¿Hacia dónde te diriges ahora?"
-      ],
-      "nota": "Pregunta con partícula interrogativa 'Where'.",
-      "nativa": "Where are you headed?"
-    },
-    {
-      "objetivo": "She works at the store in the city.",
-      "es": "Ella trabaja en la tienda de la ciudad.",
-      "es_alt": [
-        "Ella labora en el establecimiento de la ciudad."
-      ],
-      "nota": "Preposición 'at' para lugares de trabajo específicos.",
+      "nota": "Pregunta con 'to be' y ubicación.",
       "nativa": ""
     },
     {
-      "objetivo": "We need more time and more money.",
-      "es": "Necesitamos más tiempo y más dinero.",
+      "bloque": 2,
+      "objetivo": "My car is parked on this street.",
+      "es": "Mi coche está aparcado en esta calle.",
       "es_alt": [
-        "Nos hace falta más tiempo y dinero."
+        "Mi carro se encuentra en esta calle."
       ],
-      "nota": "Uso repetido del adverbio 'more'.",
+      "nota": "Sustantivos cotidianos combinados.",
       "nativa": ""
     },
     {
-      "objetivo": "That small dog runs fast in the street.",
-      "es": "Ese perro pequeño corre rápido en la calle.",
+      "bloque": 3,
+      "objetivo": "I leave home to go to the office.",
+      "es": "Salgo de casa para ir a la oficina.",
       "es_alt": [
-        "Aquel perrito corre veloz por la calle."
+        "Me marcho de casa rumbo al despacho."
       ],
-      "nota": "Adjetivos y adverbios de velocidad.",
+      "nota": "Combinando 'leave' y 'go to'.",
       "nativa": ""
     },
     {
-      "objetivo": "Good night, see you tomorrow at the station.",
-      "es": "Buenas noches, nos vemos mañana en la estación.",
+      "bloque": 3,
+      "objetivo": "The airport is very far from here.",
+      "es": "El aeropuerto está muy lejos de aquí.",
       "es_alt": [
-        "Hasta mañana, nos vemos en la estación."
+        "Las instalaciones del aeropuerto quedan muy lejos de aquí."
       ],
-      "nota": "Despedida natural combinando vocabulario previo.",
-      "nativa": "Night, catch you tomorrow at the station."
+      "nota": "Intensificador 'very' con 'far from'.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Do you come here often?",
+      "es": "¿Vienes aquí a menudo?",
+      "es_alt": [
+        "¿Acudes por aquí con frecuencia?"
+      ],
+      "nota": "Pregunta con auxiliar 'do' y adverbio de frecuencia.",
+      "nativa": "You come here often?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "The hotel door is open now.",
+      "es": "La puerta del hotel está abierta ahora.",
+      "es_alt": [
+        "Ya se encuentra abierta la puerta del hotel."
+      ],
+      "nota": "Sustantivo + sustantivo y adjetivo.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "We do not go to that city.",
+      "es": "Nosotros no vamos a esa ciudad.",
+      "es_alt": [
+        "No nos dirigimos a aquella ciudad."
+      ],
+      "nota": "Negación en presente con 'do not'.",
+      "nativa": "We don't go to that city."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She comes home because she is tired.",
+      "es": "Ella viene a casa porque está cansada.",
+      "es_alt": [
+        "Vuelve a su hogar porque se siente fatigada."
+      ],
+      "nota": "Oración subordinada con 'because'.",
+      "nativa": ""
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para 'I' ('yo')",
-      "frase_con_hueco": "I ___ to the store.",
-      "infinitivo": "to go",
-      "palabra_objetivo": "go",
-      "solucion": "I go to the store.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Con la primera persona del singular se usa la forma base 'go'."
-    },
-    {
-      "prompt": "Conjuga para 'She' ('ella')",
-      "frase_con_hueco": "She ___ to the university.",
+      "prompt": "Conjuga para 'he' (él) ('él va a la tienda')",
+      "frase_con_hueco": "He ___ to the store.",
       "infinitivo": "to go",
       "palabra_objetivo": "goes",
-      "solucion": "She goes to the university.",
+      "solucion": "He goes to the store.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "En la tercera persona del singular (he/she/it), el verbo 'go' añade '-es'."
+      "nota_gramatical": "La tercera persona del singular en presente añade -es."
     },
     {
-      "prompt": "Conjuga para 'They' ('ellos')",
-      "frase_con_hueco": "They ___ from the city.",
+      "prompt": "Conjuga para 'she' (ella) ('ella viene de casa')",
+      "frase_con_hueco": "She ___ from home.",
+      "infinitivo": "to come",
+      "palabra_objetivo": "comes",
+      "solucion": "She comes from home.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La tercera persona del singular añade -s en 'come'."
+    },
+    {
+      "prompt": "Conjuga para 'I' (yo) ('yo voy al trabajo')",
+      "frase_con_hueco": "I ___ to work.",
+      "infinitivo": "to go",
+      "palabra_objetivo": "go",
+      "solucion": "I go to work.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con 'I', el verbo va en su forma base."
+    },
+    {
+      "prompt": "Conjuga para 'they' (ellos) ('ellos vienen aquí')",
+      "frase_con_hueco": "They ___ here.",
       "infinitivo": "to come",
       "palabra_objetivo": "come",
-      "solucion": "They come from the city.",
+      "solucion": "They come here.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Con el plural 'they', se mantiene la forma base 'come'."
+      "nota_gramatical": "Los pronombres plurales usan la forma base del verbo."
     },
     {
-      "prompt": "Conjuga en negativo para 'He' ('él')",
-      "frase_con_hueco": "He ___ not come to work.",
-      "infinitivo": "to come",
-      "palabra_objetivo": "does",
-      "solucion": "He does not come to work.",
-      "soluciones_alternativas": [
-        "He doesn't come to work."
-      ],
-      "nota_gramatical": "Para negar en tercera persona singular se utiliza 'does not'."
-    },
-    {
-      "prompt": "Conjuga en pregunta para 'You' ('tú')",
-      "frase_con_hueco": "___ you go home now?",
+      "prompt": "Conjuga para 'we' (nosotros) ('nosotros vamos a la estación')",
+      "frase_con_hueco": "We ___ to the station.",
       "infinitivo": "to go",
-      "palabra_objetivo": "Do",
-      "solucion": "Do you go home now?",
+      "palabra_objetivo": "go",
+      "solucion": "We go to the station.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Las preguntas en presente con pronombres personales usan el auxiliar 'Do'."
+      "nota_gramatical": "Con 'we', el verbo no cambia."
     }
   ],
   "transformaciones": [
     {
-      "base": "I go to work every day.",
-      "orden": "Cambia 'I' por 'She'",
+      "base": "I go to the store.",
+      "orden": "Cambia el sujeto a 'she'.",
       "etiqueta": "I → She",
-      "solucion": "She goes to work every day.",
+      "solucion": "She goes to the store.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Recuerda cambiar 'go' por 'goes' con la tercera persona singular.",
+      "nota_gramatical": "El verbo 'go' cambia a 'goes' con 'she'.",
       "version_nativa": ""
     },
     {
-      "base": "She comes from the store.",
-      "orden": "Conviértelo en negativo",
+      "base": "You come from the office.",
+      "orden": "Conviértela en negativa.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "She does not come from the store.",
+      "solucion": "You do not come from the office.",
       "soluciones_alternativas": [
-        "She doesn't come from the store."
+        "You don't come from the office."
       ],
-      "nota_gramatical": "Se añade 'does not' y el verbo principal vuelve a su forma base ('come').",
-      "version_nativa": "She doesn't come from the store."
+      "nota_gramatical": "Se añade el auxiliar 'do not' ('don't') antes del verbo.",
+      "version_nativa": "You don't come from the office."
     },
     {
-      "base": "You go to the park.",
-      "orden": "Conviértelo en pregunta",
+      "base": "He goes to the university.",
+      "orden": "Conviértela en pregunta.",
       "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Do you go to the park?",
+      "solucion": "Does he go to the university?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Se coloca el auxiliar 'Do' al principio de la oración.",
+      "nota_gramatical": "Se usa el auxiliar 'Does' al inicio y el verbo vuelve a su forma base 'go'.",
       "version_nativa": ""
     },
     {
-      "base": "He goes to the station.",
-      "orden": "Cambia 'He' por 'We'",
-      "etiqueta": "He → We",
-      "solucion": "We go to the station.",
+      "base": "We travel by car.",
+      "orden": "Cambia el sujeto a 'I'.",
+      "etiqueta": "We → I",
+      "solucion": "I travel by car.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Con 'we' el verbo recupera su forma base 'go' sin '-es'.",
+      "nota_gramatical": "El verbo 'travel' se mantiene igual para 'I' y 'we'.",
       "version_nativa": ""
     }
   ],
@@ -536,101 +589,105 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Yo voy a la tienda.",
-          "pista_es": "I...",
-          "solucion": "I go to the store.",
+          "prompt_es": "Yo voy al trabajo",
+          "pista_es": "I / go",
+          "solucion": "I go to work",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "Ella va a la tienda.",
-          "pista_es": "She...",
-          "solucion": "She goes to the store.",
+          "prompt_es": "Él va al trabajo",
+          "pista_es": "He / goes",
+          "solucion": "He goes to work",
           "soluciones_alternativas": [],
           "version_nativa": ""
         },
         {
-          "prompt_es": "¿Ella va a la tienda?",
-          "pista_es": "Does...",
-          "solucion": "Does she go to the store?",
-          "soluciones_alternativas": [],
-          "version_nativa": ""
-        },
-        {
-          "prompt_es": "Ella no va a la tienda.",
-          "pista_es": "She doesn't...",
-          "solucion": "She does not go to the store.",
+          "prompt_es": "Él no va al trabajo",
+          "pista_es": "Negativo",
+          "solucion": "He does not go to work",
           "soluciones_alternativas": [
-            "She doesn't go to the store."
+            "He doesn't go to work"
           ],
+          "version_nativa": ""
+        },
+        {
+          "prompt_es": "¿Va él al trabajo?",
+          "pista_es": "Pregunta",
+          "solucion": "Does he go to work?",
+          "soluciones_alternativas": [],
           "version_nativa": ""
         }
       ]
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás hablando con un amigo sobre a dónde vais hoy en la ciudad.",
+    "contexto_es": "Estás hablando con un amigo sobre tus desplazamientos diarios por la ciudad.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Indica a dónde vas hoy.",
+        "texto": "Menciona a dónde vas hoy.",
         "keywords": [
           "go",
-          "to"
+          "store",
+          "office"
         ]
       },
       {
         "id": "m2",
-        "texto": "Menciona de dónde vienes.",
+        "texto": "Explica de dónde vienes.",
         "keywords": [
           "come",
-          "from"
+          "home",
+          "university"
         ]
       },
       {
         "id": "m3",
-        "texto": "Desídete y di que vas a casa.",
+        "texto": "Indica si el lugar está cerca o lejos.",
         "keywords": [
-          "home"
+          "near",
+          "far",
+          "is"
         ]
       }
     ],
-    "pregunta_inicial": "Hi! Where do you go today?",
+    "pregunta_inicial": "Hello! Where do you go today?",
     "turnos_locales": [
-      "I go to the university.",
-      "Ah, and do you come from the station?",
-      "Okay, goodbye and see you!"
+      "I go to the store because my office is near.",
+      "That is good. Do you come from home?",
+      "Yes, I come from home. Have a nice day!"
     ],
-    "ejemplo_nativo": "Hi! I go to the store and then I go home."
+    "ejemplo_nativo": "Hi! I go to the office and my friend comes from the university."
   },
   "nodos": [
     {
       "id": "en-u7-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u7-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u7-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u7-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -644,39 +701,43 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás hablando con un amigo sobre a dónde vais hoy en la ciudad.",
+        "contexto_es": "Estás hablando con un amigo sobre tus desplazamientos diarios por la ciudad.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Indica a dónde vas hoy.",
+            "texto": "Menciona a dónde vas hoy.",
             "keywords": [
               "go",
-              "to"
+              "store",
+              "office"
             ]
           },
           {
             "id": "m2",
-            "texto": "Menciona de dónde vienes.",
+            "texto": "Explica de dónde vienes.",
             "keywords": [
               "come",
-              "from"
+              "home",
+              "university"
             ]
           },
           {
             "id": "m3",
-            "texto": "Desídete y di que vas a casa.",
+            "texto": "Indica si el lugar está cerca o lejos.",
             "keywords": [
-              "home"
+              "near",
+              "far",
+              "is"
             ]
           }
         ],
-        "pregunta_inicial": "Hi! Where do you go today?",
+        "pregunta_inicial": "Hello! Where do you go today?",
         "turnos_locales": [
-          "I go to the university.",
-          "Ah, and do you come from the station?",
-          "Okay, goodbye and see you!"
+          "I go to the store because my office is near.",
+          "That is good. Do you come from home?",
+          "Yes, I come from home. Have a nice day!"
         ],
-        "ejemplo_nativo": "Hi! I go to the store and then I go home."
+        "ejemplo_nativo": "Hi! I go to the office and my friend comes from the university."
       }
     }
   ]

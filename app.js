@@ -530,24 +530,95 @@ function getKnownAndLoadedVocab() {
   return Array.from(map.values());
 }
 
+function getKnownWordsSet() {
+  const known = new Set();
+  const addTokens = (str) => {
+    if (!str) return;
+    String(str).toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(t => {
+      const clean = cleanToken(t);
+      if (clean) known.add(clean);
+    });
+  };
+
+  state.vocabList.forEach(v => {
+    addTokens(v.palabra);
+    if (v.plural) addTokens(v.plural);
+    // Plural/3ª persona regular simple
+    const base = (v.palabra || "").trim().toLowerCase();
+    if (base && !base.includes(" ")) {
+      known.add(`${base}s`);
+      known.add(`${base}es`);
+    }
+  });
+
+  state.notebook.forEach(entry => {
+    (entry.verbos || []).forEach(vb => {
+      addTokens(vb.infinitivo);
+      (vb.formas || []).forEach(f => addTokens(f.forma));
+    });
+    (entry.teoria?.conectores || []).forEach(c => addTokens(c.palabra));
+  });
+
+  // Si conoce las partes de una contracción (ej. "i" + "am"), marcar "i'm" como conocida
+  const contractions = getLangRules().contracciones || {};
+  Object.entries(contractions).forEach(([shortForm, fullForm]) => {
+    const parts = fullForm.split(/\s+/);
+    if (parts.every(p => known.has(p))) known.add(shortForm);
+  });
+
+  return known;
+}
+function isWordKnownByUser(rawWord, knownSet, isFirstWord, hasGlossaryEntry) {
+  const clean = cleanToken(rawWord);
+  if (!clean || /^\d+$/.test(clean)) return true;
+  const low = clean.toLowerCase();
+  if (knownSet.has(low)) return true;
+
+  // Ignorar nombres propios en mitad de frase si no están en el glosario del idioma
+  if (!isFirstWord && /^[A-ZÁÉÍÓÚÑ]/.test(clean) && !hasGlossaryEntry) return true;
+  return false;
+}
+
+function countUnknownWords(sentence) {
+  if (!sentence) return 0;
+  const knownSet = getKnownWordsSet();
+  const gloss = buildGlossaryForSentence(sentence);
+  let count = 0;
+  sentence.trim().split(/\s+/).forEach((tok, idx) => {
+    const clean = cleanToken(tok);
+    if (clean && !isWordKnownByUser(clean, knownSet, idx === 0, Boolean(gloss[clean.toLowerCase()]))) {
+      count++;
+    }
+  });
+  return count;
+}
 function buildGlossaryForSentence(sentence) {
   const loadedVocab = getKnownAndLoadedVocab();
   const baseGloss = getBaseGlossary();
+  const extraGloss = state.activeUnit?.glosario_extra || {};
   const glosario = {};
+
   sentence.split(/\s+/).forEach(tok => {
     const clean = cleanToken(tok).toLowerCase();
     if (!clean) return;
     const hit = loadedVocab.find(v => v.palabra.toLowerCase() === clean);
-    if (hit) glosario[clean] = { traduccion: hit.traduccion, ipa: hit.ipa || "", aprox: hit.aprox || "" };
-    else if (baseGloss[clean]) glosario[clean] = { traduccion: baseGloss[clean] };
+    if (hit) {
+      glosario[clean] = { traduccion: hit.traduccion, ipa: hit.ipa || "", aprox: hit.aprox || "" };
+    } else if (extraGloss[clean]) {
+      glosario[clean] = extraGloss[clean];
+    } else if (baseGloss[clean]) {
+      glosario[clean] = { traduccion: baseGloss[clean] };
+    }
   });
   return glosario;
 }
-
 // === GLOSARIO INTERACTIVO ===
 function renderInteractiveSentence(container, sentence, glosario = {}) {
   container.innerHTML = "";
   const mergedGlossary = { ...buildGlossaryForSentence(sentence), ...(glosario || {}) };
+  const knownSet = getKnownWordsSet();
+  let wordIdx = 0;
+
   sentence.split(/(\s+)/).forEach(part => {
     if (/^\s+$/.test(part)) { container.appendChild(document.createTextNode(part)); return; }
     const match = part.match(/^([¿?¡!"'«»().,;:]*)(.*?)([¿?¡!"'«»().,;:]*)$/);
@@ -555,34 +626,45 @@ function renderInteractiveSentence(container, sentence, glosario = {}) {
     const coreWord = match ? match[2] : part;
     const trailPunct = match ? match[3] : "";
     if (leadPunct) container.appendChild(document.createTextNode(leadPunct));
+
     if (coreWord) {
+      const lookupKey = coreWord.toLowerCase();
+      const entry = mergedGlossary[lookupKey] || null;
+      const isNew = !isWordKnownByUser(coreWord, knownSet, wordIdx === 0, Boolean(entry));
+      wordIdx++;
+
       const span = document.createElement("span");
-      span.className = "word-token";
+      span.className = isNew ? "word-token word-new" : "word-token";
       span.textContent = coreWord;
-      const entry = mergedGlossary[coreWord.toLowerCase()] || null;
-      span.addEventListener("click", (e) => { e.stopPropagation(); showWordTooltip(span, entry, coreWord); });
+      span.addEventListener("click", (e) => {
+        e.stopPropagation();
+        showWordTooltip(span, entry, coreWord, isNew);
+      });
       container.appendChild(span);
     }
     if (trailPunct) container.appendChild(document.createTextNode(trailPunct));
   });
 }
 
-function showWordTooltip(targetEl, entry, rawWord) {
+function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
   document.querySelectorAll(".word-token.active-word").forEach(n => n.classList.remove("active-word"));
   targetEl.classList.add("active-word");
+
+  const newBadge = isNew ? `<div class="tt-new-badge">✨ Palabra nueva</div>` : "";
 
   if (!entry) {
     const fallback = getBaseGlossary()[rawWord.toLowerCase()];
     el.wordTooltip.innerHTML = fallback
-      ? `<div class="tt-trans">${escapeHtml(fallback)}</div>`
-      : `<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
+      ? `${newBadge}<div class="tt-trans">${escapeHtml(fallback)}</div>`
+      : `${newBadge}<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
   } else if (typeof entry === "string") {
-    el.wordTooltip.innerHTML = `<div class="tt-trans">${escapeHtml(entry)}</div>`;
+    el.wordTooltip.innerHTML = `${newBadge}<div class="tt-trans">${escapeHtml(entry)}</div>`;
   } else {
     const phonParts = [];
     if (entry.ipa) phonParts.push(escapeHtml(entry.ipa));
     if (entry.aprox) phonParts.push(`"${escapeHtml(entry.aprox)}"`);
     el.wordTooltip.innerHTML = `
+      ${newBadge}
       <div class="tt-trans">${escapeHtml(entry.traduccion)}</div>
       ${phonParts.length ? `<div class="tt-phon">${phonParts.join(" · ")}</div>` : ""}
     `;
@@ -710,7 +792,6 @@ async function openUnitGuide(unitMeta) {
   if (!unitMeta) return;
   try {
     const unit = await loadUnitData(unitMeta);
-    saveUnitToNotebook(unit);
     el.guideModalTitle.textContent = unit.titulo;
 
     const verbsHtml = renderVerbsTablesHtml(unit);
@@ -1053,28 +1134,83 @@ function exerciseSignature(ex) {
 
 function getNodeVocabSlice(unit, node) {
   const vocab = unit.vocabulario || [];
-  const half = Math.ceil(vocab.length / 2);
+  const total = vocab.length;
+  const third = Math.ceil(total / 3);
+  const half = Math.ceil(total / 2);
+
+  if (node.rol === "bloque_1") return vocab.slice(0, third);
+  if (node.rol === "bloque_2") return vocab.slice(third, third * 2);
+  if (node.rol === "bloque_3") return vocab.slice(third * 2);
+  // Compatibilidad con unidades previas
   if (node.rol === "vocab_a") return vocab.slice(0, half);
   if (node.rol === "vocab_b") return vocab.slice(half);
   return vocab;
+}
+
+function saveProgressiveNodeContent(unit, node) {
+  const slice = getNodeVocabSlice(unit, node);
+  slice.forEach(v => saveVocabItem(v, false, 1));
+
+  // Guardar teoría/verbos progresivamente en el Cuaderno
+  const existingIdx = state.notebook.findIndex(item => item.id === unit.id);
+  const allVerbs = Array.isArray(unit.verbos) ? unit.verbos : [];
+  let unlockedVerbs = allVerbs;
+  if (node.rol === "bloque_1" && allVerbs.length > 1) unlockedVerbs = allVerbs.slice(0, 1);
+
+  const prevEntry = existingIdx >= 0 ? state.notebook[existingIdx] : null;
+  const mergedVerbs = prevEntry && (prevEntry.verbos?.length || 0) > unlockedVerbs.length
+    ? prevEntry.verbos
+    : unlockedVerbs;
+
+  const entry = {
+    id: unit.id,
+    idioma: state.course.idioma_nombre,
+    langCode: state.course.idioma_codigo,
+    titulo: unit.titulo,
+    teoria: unit.teoria || {},
+    verbos: mergedVerbs
+  };
+
+  if (existingIdx >= 0) state.notebook[existingIdx] = entry;
+  else if (unit.teoria || mergedVerbs.length) state.notebook.push(entry);
+
+  saveLanguageState();
+  updateBadges();
+  renderNotebook();
+}
+
+function getBlockSentences(unit, node) {
+  const all = getUnitSentences(unit);
+  const rol = node.rol || "";
+  let filtered = all;
+
+  if (rol === "bloque_1") {
+    const b1 = all.filter(f => Number(f.bloque) === 1);
+    if (b1.length >= 3) filtered = b1;
+  } else if (rol === "bloque_2") {
+    const b12 = all.filter(f => Number(f.bloque) <= 2);
+    if (b12.length >= 4) filtered = b12;
+  }
+
+  // Ordenar priorizando las frases con menos palabras desconocidas (y variando dentro del mismo nivel)
+  return shuffle(filtered).sort((a, b) => countUnknownWords(a.objetivo) - countUnknownWords(b.objetivo));
 }
 
 function composeNodeRoundExercises(unit, node, roundNum) {
   const allKnown = getKnownAndLoadedVocab();
   const unitVocab = unit.vocabulario || [];
   const sliceVocab = getNodeVocabSlice(unit, node);
-  const priorVocab = state.vocabList.filter(v => !unitVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
+  const priorVocab = state.vocabList.filter(v => !sliceVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
   const mixPool = [...sliceVocab, ...shuffle(priorVocab).slice(0, 4)];
 
-  const sentences = shuffle(getUnitSentences(unit));
+  const sentences = getBlockSentences(unit, node);
+  // Para producción/dictado, solo frases con 0 palabras desconocidas (o como mucho 1 si no hubiera)
+  const safeProdSentences = sentences.filter(f => countUnknownWords(f.objetivo) === 0);
+  const prodPool = safeProdSentences.length >= 3 ? safeProdSentences : sentences;
+
   const verbClozes = shuffle(makeVerbClozesFromUnit(unit));
   const transforms = shuffle((unit.transformaciones || []).map(t => ({ tipo: "transformacion", ...t })));
   const rafagas = shuffle((unit.rafagas || []).map(r => ({ tipo: "rafaga", ...r })));
-
-  // Compatibilidad con nodos legacy (que traen array ejercicios directo sin rol)
-  const legacyFixed = (node.ejercicios || [])
-    .filter(ex => ex.tipo !== "intro_concepto")
-    .filter(isValidExercise);
 
   const session = [];
   const used = new Set();
@@ -1089,65 +1225,52 @@ function composeNodeRoundExercises(unit, node, roundNum) {
 
   const rol = node.rol || "mixto";
 
-  // --- RONDA 1: Descubrimiento, emparejar texto, oído y frases en contexto ---
+  // --- RONDA 1: Conectar piezas nuevas + verbos + frases en contexto (las puente brillan en ámbar) ---
   if (roundNum === 1) {
-    if (rol === "verbos") {
-      add(makeMatchExercise(mixPool, "texto_traduccion"));
-      verbClozes.slice(0, 4).forEach(add);
-      if (rafagas[0]) add(rafagas[0]);
-      transforms.slice(0, 2).forEach(add);
-      sentences.slice(0, 3).forEach(f => add(makeSentenceRead(f)));
-    } else if (rol === "contexto") {
+    if (rol === "contexto") {
       add(makeMatchExercise(mixPool, "audio_texto"));
       sentences.slice(0, 3).forEach(f => add(makeSentenceRead(f)));
-      sentences.slice(3, 5).forEach(f => add(makeSentenceDictation(f)));
-      sentences.slice(5, 7).forEach(f => add(makeSentencePronunciation(f)));
-      sentences.slice(7, 9).forEach(f => add(makeSentenceProduction(f)));
+      prodPool.slice(0, 2).forEach(f => add(makeSentenceDictation(f)));
+      sentences.slice(3, 5).forEach(f => add(makeSentencePronunciation(f)));
+      prodPool.slice(2, 4).forEach(f => add(makeSentenceProduction(f)));
     } else {
-      // vocab_a, vocab_b o legacy
       add(makeMatchExercise(sliceVocab.slice(0, 5), "texto_traduccion"));
-      if (sliceVocab.length > 5) add(makeMatchExercise(sliceVocab.slice(4, 10), "texto_traduccion"));
+      if (sliceVocab.length > 5) add(makeMatchExercise([...sliceVocab.slice(3, 7), ...shuffle(priorVocab).slice(0, 2)], "texto_traduccion"));
       shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeOidoFromVocab(v, allKnown)));
+      verbClozes.slice(0, 2).forEach(add);
       sentences.slice(0, 3).forEach(f => add(makeSentenceRead(f)));
-      shuffle(sliceVocab).slice(0, 3).forEach(v => add(makeClozeFromVocab(v)));
-      legacyFixed.forEach(add);
+      shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeClozeFromVocab(v)));
     }
   }
-  // --- RONDA 2: Oído->escritura, verbos en contexto y transformaciones ---
+  // --- RONDA 2: Oído->escritura + conjugación + transformaciones conectadas ---
   else if (roundNum === 2) {
     add(makeMatchExercise(mixPool, "audio_texto"));
-    if (rol === "verbos") {
-      verbClozes.slice(0, 3).forEach(add);
-      transforms.slice(0, 3).forEach(add);
-      if (rafagas[0]) add(rafagas[0]);
-      sentences.slice(0, 2).forEach(f => add(makeSentenceProduction(f)));
-    } else {
-      verbClozes.slice(0, 2).forEach(add);
-      transforms.slice(0, 2).forEach(add);
-      shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeClozeFromVocab(v)));
-      sentences.slice(0, 2).forEach(f => add(makeSentenceRead(f)));
-      sentences.slice(2, 4).forEach(f => add(makeSentencePronunciation(f)));
-    }
+    verbClozes.slice(0, 2).forEach(add);
+    transforms.slice(0, 2).forEach(add);
+    if (rol === "bloque_3" && rafagas[0]) add(rafagas[0]);
+    sentences.slice(0, 2).forEach(f => add(makeSentenceRead(f)));
+    sentences.slice(2, 4).forEach(f => add(makeSentencePronunciation(f)));
+    prodPool.slice(0, 2).forEach(f => add(makeSentenceProduction(f)));
   }
-  // --- RONDA 3 (o Repaso): Dominio activo de frases completas, dictado y producción ---
+  // --- RONDA 3: Producción fluida de frases completas, dictado y ráfaga ---
   else {
     add(makeMatchExercise(mixPool, "texto_traduccion"));
-    sentences.slice(0, 2).forEach(f => add(makeSentenceDictation(f)));
+    prodPool.slice(0, 2).forEach(f => add(makeSentenceDictation(f)));
     if (rafagas[0]) add(rafagas[0]);
     transforms.slice(0, 2).forEach(add);
     verbClozes.slice(0, 2).forEach(add);
-    sentences.slice(2, 4).forEach(f => add(makeSentencePronunciation(f)));
-    sentences.slice(4, 7).forEach(f => add(makeSentenceProduction(f)));
+    sentences.slice(0, 2).forEach(f => add(makeSentencePronunciation(f)));
+    prodPool.slice(2, 5).forEach(f => add(makeSentenceProduction(f)));
   }
 
-  // Relleno garantizado hasta 10 pasos activos con frases completas y huecos
+  // Relleno garantizado hasta 10 pasos
   const fallbackPool = [
     ...verbClozes,
     ...transforms,
     ...sentences.map(makeSentenceRead),
-    ...sentences.map(makeSentenceProduction),
+    ...prodPool.map(makeSentenceProduction),
     ...sentences.map(makeSentencePronunciation),
-    ...shuffle(unitVocab).map(makeClozeFromVocab),
+    ...shuffle(sliceVocab).map(makeClozeFromVocab),
     ...shuffle(unitVocab).map(v => makeOidoFromVocab(v, allKnown))
   ];
   for (const cand of fallbackPool) {
@@ -1158,54 +1281,44 @@ function composeNodeRoundExercises(unit, node, roundNum) {
   return session.slice(0, 10);
 }
 
-// =========================================================================
-// BRIEFING RÁPIDO INICIAL (NO CONSUME PASOS DE LA LECCIÓN)
-// =========================================================================
-
 function showNodeBriefing(unit, node, roundNum, onStart) {
   el.phaseExercise.classList.add("hidden");
   el.phaseBriefing.classList.remove("hidden");
   updateProgressBar(0, state.activeExercises.length || 10);
 
-  const isVerbsNode = node.rol === "verbos";
   const slice = getNodeVocabSlice(unit, node);
   const langCode = state.course.idioma_codigo;
+  const verbsToShow = node.rol === "bloque_1"
+    ? (unit.verbos || []).slice(0, 1)
+    : node.rol === "bloque_2"
+      ? (unit.verbos || []).slice(1, 2)
+      : (unit.verbos || []);
 
-  if (isVerbsNode && Array.isArray(unit.verbos) && unit.verbos.length) {
-    el.phaseBriefing.innerHTML = `
-      <span class="pill-tag">⚡ Gimnasio de Verbos · Ronda ${roundNum}/${getNodeTotalRounds(node)}</span>
-      <h3 class="briefing-title">${escapeHtml(unit.titulo)}</h3>
-      <p class="modal-desc">${escapeHtml(unit.teoria?.regla_clave || "Repasa las formas verbales clave antes de entrenar.")}</p>
-      ${renderVerbsTablesHtml(unit)}
-      <button id="btn-start-from-briefing" class="btn-primary full-btn" style="margin-top:1.15rem;">Empezar práctica (${state.activeExercises.length} pasos)</button>
-    `;
-  } else {
-    const previewWords = slice.slice(0, 10);
-    el.phaseBriefing.innerHTML = `
-      <span class="pill-tag">🧩 Nuevas palabras · Ronda ${roundNum}/${getNodeTotalRounds(node)}</span>
-      <h3 class="briefing-title">${escapeHtml(node.titulo)}</h3>
-      <p class="modal-desc">Echa un vistazo rápido y escucha las piezas nuevas (no cuenta como ejercicio).</p>
-      <div class="briefing-list">
-        ${previewWords.map(v => `
-          <div class="briefing-row">
+  el.phaseBriefing.innerHTML = `
+    <span class="pill-tag">${node.icono || "🧩"} ${escapeHtml(node.titulo)} · Ronda ${roundNum}/${getNodeTotalRounds(node)}</span>
+    <h3 class="briefing-title">${escapeHtml(unit.titulo)}</h3>
+    <p class="modal-desc">Piezas y estructura que vas a conectar ahora. Las palabras extra que aparezcan en <strong style="color:var(--warning);">ámbar</strong> podrás tocarlas para ver su significado.</p>
+    <div class="briefing-list">
+      ${slice.map(v => `
+        <div class="briefing-row">
+          <div>
             <div>
-              <div>
-                <span class="briefing-word">${escapeHtml(v.palabra)}</span>
-                <span class="briefing-trans">— ${escapeHtml(v.traduccion)}</span>
-              </div>
-              <div class="briefing-phon">
-                ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
-                ${v.aprox ? ` · <span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
-                ${v.plural ? ` · Pl: ${escapeHtml(v.plural)}` : ""}
-              </div>
+              <span class="briefing-word">${escapeHtml(v.palabra)}</span>
+              <span class="briefing-trans">— ${escapeHtml(v.traduccion)}</span>
             </div>
-            <button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(langCode)}">🔊</button>
+            <div class="briefing-phon">
+              ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
+              ${v.aprox ? ` · <span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
+              ${v.plural ? ` · Pl: ${escapeHtml(v.plural)}` : ""}
+            </div>
           </div>
-        `).join("")}
-      </div>
-      <button id="btn-start-from-briefing" class="btn-primary full-btn">Empezar práctica (${state.activeExercises.length} pasos)</button>
-    `;
-  }
+          <button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(langCode)}">🔊</button>
+        </div>
+      `).join("")}
+    </div>
+    ${verbsToShow.length ? renderVerbsTablesHtml({ verbos: verbsToShow }) : ""}
+    <button id="btn-start-from-briefing" class="btn-primary full-btn" style="margin-top:1.1rem;">Empezar práctica (${state.activeExercises.length} pasos)</button>
+  `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
     el.phaseBriefing.classList.add("hidden");
@@ -1327,7 +1440,7 @@ async function startNode(unitMeta, nodeMeta) {
     const doneR = getNodeCompletedRounds(fullNode);
     const nextRound = doneR < totalR ? doneR + 1 : 3;
 
-    saveUnitToNotebook(unit);
+    saveProgressiveNodeContent(unit, fullNode);
 
     state.sessionMode = "node";
     state.activeUnit = unit;
@@ -1350,7 +1463,7 @@ async function startNode(unitMeta, nodeMeta) {
 
     // En Ronda 1 de Vocabulario A, Vocabulario B o Verbos mostramos el briefing rápido (0 pasos consumidos)
     const shouldShowBriefing = nextRound === 1 && (
-      fullNode.rol === "vocab_a" || fullNode.rol === "vocab_b" || fullNode.rol === "verbos" ||
+      ["bloque_1", "bloque_2", "bloque_3", "vocab_a", "vocab_b", "verbos"].includes(fullNode.rol) ||
       (unit.vocabulario?.length > 0 && !fullNode.rol)
     );
 

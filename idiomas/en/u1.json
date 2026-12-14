@@ -3,77 +3,78 @@
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
   "titulo": "Unidad 1: Presentarse, saludos y ser/estar",
-  "descripcion": "Aprende los saludos esenciales y el verbo to be para presentarte.",
+  "descripcion": "Domina los saludos esenciales y el verbo to be para presentarte con naturalidad.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El verbo 'to be' sirve tanto para ser como para estar. En inglés el sujeto es obligatorio siempre (I, you, he, she...).",
+    "regla_clave": "El verbo 'to be' cubre tanto ser como estar. En inglés el sujeto es obligatorio siempre (I, you, he, she...).",
     "conectores": [
       {
-        "palabra": "hello",
-        "funcion": "saludo formal o estándar",
-        "uso": "Hello, how are you?"
-      },
-      {
-        "palabra": "hi",
-        "funcion": "saludo informal",
-        "uso": "Hi, I am Carlos."
+        "palabra": "and",
+        "funcion": "conecta ideas afines",
+        "uso": "Hello and welcome."
       }
     ]
   },
   "verbos": [
     {
       "infinitivo": "to be",
-      "traduccion": "ser o estar",
+      "traduccion": "ser / estar",
       "tiempo": "Presente",
       "formas": [
         {
           "persona": "I (yo)",
           "forma": "am",
-          "ejemplo": "I am happy today.",
-          "ejemplo_es": "Estoy feliz hoy."
+          "ejemplo": "I am happy.",
+          "ejemplo_es": "Estoy feliz."
         },
         {
-          "persona": "you (tú / usted)",
+          "persona": "you (tú/usted)",
           "forma": "are",
-          "ejemplo": "You are very kind.",
-          "ejemplo_es": "Eres muy amable."
+          "ejemplo": "You are ready.",
+          "ejemplo_es": "Estás listo."
         },
         {
           "persona": "he (él)",
           "forma": "is",
-          "ejemplo": "He is from London.",
-          "ejemplo_es": "Él es de Londres."
+          "ejemplo": "He is here.",
+          "ejemplo_es": "Él está aquí."
         },
         {
           "persona": "she (ella)",
           "forma": "is",
-          "ejemplo": "She is a doctor.",
-          "ejemplo_es": "Ella es médica."
+          "ejemplo": "She is nice.",
+          "ejemplo_es": "Ella es simpática."
         },
         {
-          "persona": "it (ello / esto)",
+          "persona": "it (ello/cosa)",
           "forma": "is",
-          "ejemplo": "It is cold outside.",
-          "ejemplo_es": "Hace frío afuera."
+          "ejemplo": "It is cold.",
+          "ejemplo_es": "Hace frío."
         }
       ]
     },
     {
-      "infinitivo": "to have",
-      "traduccion": "tener",
+      "infinitivo": "to live",
+      "traduccion": "vivir",
       "tiempo": "Presente",
       "formas": [
         {
           "persona": "I (yo)",
-          "forma": "have",
-          "ejemplo": "I have a question.",
-          "ejemplo_es": "Tengo una pregunta."
+          "forma": "live",
+          "ejemplo": "I live in London.",
+          "ejemplo_es": "Vivo en Londres."
         },
         {
           "persona": "you (tú)",
-          "forma": "have",
-          "ejemplo": "You have a nice car.",
-          "ejemplo_es": "Tienes un auto bonito."
+          "forma": "live",
+          "ejemplo": "You live near here.",
+          "ejemplo_es": "Vives cerca de aquí."
+        },
+        {
+          "persona": "he (él)",
+          "forma": "lives",
+          "ejemplo": "He lives in Madrid.",
+          "ejemplo_es": "Él vive en Madrid."
         }
       ]
     }
@@ -98,8 +99,19 @@
       "categoria": "Expresión",
       "genero": "",
       "plural": "",
-      "ejemplo": "Hi, how is it going?",
-      "ejemplo_es": "Hola, ¿cómo va todo?"
+      "ejemplo": "Hi, how are you?",
+      "ejemplo_es": "Hola, ¿cómo estás?"
+    },
+    {
+      "palabra": "good morning",
+      "traduccion": "buenos días",
+      "ipa": "/ɡʊd ˈmɔːnɪŋ/",
+      "aprox": "gud moning",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Good morning, team.",
+      "ejemplo_es": "Buenos días, equipo."
     },
     {
       "palabra": "name",
@@ -113,6 +125,72 @@
       "ejemplo_es": "Mi nombre es John."
     },
     {
+      "palabra": "I",
+      "traduccion": "yo",
+      "ipa": "/aɪ/",
+      "aprox": "ai",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am a student.",
+      "ejemplo_es": "Soy estudiante."
+    },
+    {
+      "palabra": "you",
+      "traduccion": "tú / usted",
+      "ipa": "/juː/",
+      "aprox": "yu",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You are very kind.",
+      "ejemplo_es": "Eres muy amable."
+    },
+    {
+      "palabra": "name",
+      "traduccion": "nombre",
+      "ipa": "/neɪm/",
+      "aprox": "neim",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "names",
+      "ejemplo": "What is your name?",
+      "ejemplo_es": "¿Cuál es tu nombre?"
+    },
+    {
+      "palabra": "he",
+      "traduccion": "él",
+      "ipa": "/hiː/",
+      "aprox": "ji",
+      "categoria": "Pronombre",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "He is my brother.",
+      "ejemplo_es": "Él es mi hermano."
+    },
+    {
+      "palabra": "she",
+      "traduccion": "ella",
+      "ipa": "/ʃiː/",
+      "aprox": "shi",
+      "categoria": "Pronombre",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "She is a doctor.",
+      "ejemplo_es": "Ella es médica."
+    },
+    {
+      "palabra": "it",
+      "traduccion": "ello",
+      "ipa": "/ɪt/",
+      "aprox": "it",
+      "categoria": "Pronombre",
+      "genero": "neutro",
+      "plural": "",
+      "ejemplo": "It is a new car.",
+      "ejemplo_es": "Es un coche nuevo."
+    },
+    {
       "palabra": "friend",
       "traduccion": "amigo / amiga",
       "ipa": "/frend/",
@@ -120,393 +198,351 @@
       "categoria": "Sustantivo",
       "genero": "neutro",
       "plural": "friends",
-      "ejemplo": "She is my best friend.",
-      "ejemplo_es": "Ella es mi mejor amiga."
-    },
-    {
-      "palabra": "man",
-      "traduccion": "hombre",
-      "ipa": "/mæn/",
-      "aprox": "man",
-      "categoria": "Sustantivo",
-      "genero": "masculino",
-      "plural": "men",
-      "ejemplo": "The man is tall.",
-      "ejemplo_es": "El hombre es alto."
-    },
-    {
-      "palabra": "woman",
-      "traduccion": "mujer",
-      "ipa": "/ˈwʊmən/",
-      "aprox": "wúman",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "women",
-      "ejemplo": "That woman is very smart.",
-      "ejemplo_es": "Esa mujer es muy inteligente."
-    },
-    {
-      "palabra": "good",
-      "traduccion": "bueno / bien",
-      "ipa": "/ɡʊd/",
-      "aprox": "gud",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Today is a good day.",
-      "ejemplo_es": "Hoy es un buen día."
-    },
-    {
-      "palabra": "bad",
-      "traduccion": "malo",
-      "ipa": "/bæd/",
-      "aprox": "bad",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "That is a bad idea.",
-      "ejemplo_es": "Esa es una mala idea."
-    },
-    {
-      "palabra": "happy",
-      "traduccion": "feliz",
-      "ipa": "/ˈhæpi/",
-      "aprox": "hapi",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I am happy to be here.",
-      "ejemplo_es": "Estoy feliz de estar aquí."
-    },
-    {
-      "palabra": "sad",
-      "traduccion": "triste",
-      "ipa": "/sæd/",
-      "aprox": "sad",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Why are you sad?",
-      "ejemplo_es": "¿Por qué estás triste?"
-    },
-    {
-      "palabra": "tired",
-      "traduccion": "cansado",
-      "ipa": "/ˈtaɪəd/",
-      "aprox": "táiad",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "I am very tired today.",
-      "ejemplo_es": "Estoy muy cansado hoy."
-    },
-    {
-      "palabra": "new",
-      "traduccion": "nuevo",
-      "ipa": "/njuː/",
-      "aprox": "niu",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "This is my new car.",
-      "ejemplo_es": "Este es mi auto nuevo."
-    },
-    {
-      "palabra": "old",
-      "traduccion": "viejo",
-      "ipa": "/əʊld/",
-      "aprox": "óuld",
-      "categoria": "Adjetivo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "The house is very old.",
-      "ejemplo_es": "La casa es muy vieja."
+      "ejemplo": "He is a good friend.",
+      "ejemplo_es": "Él es un buen amigo."
     },
     {
       "palabra": "here",
       "traduccion": "aquí",
       "ipa": "/hɪə(r)/",
-      "aprox": "jía",
-      "categoria": "Adverbio",
+      "aprox": "jia",
+      "categoria": "Preposición",
       "genero": "",
       "plural": "",
-      "ejemplo": "We are here now.",
-      "ejemplo_es": "Estamos aquí ahora."
+      "ejemplo": "I am here today.",
+      "ejemplo_es": "Estoy aquí hoy."
     },
     {
-      "palabra": "there",
-      "traduccion": "allí",
-      "ipa": "/ðeə(r)/",
-      "aprox": "sér",
-      "categoria": "Adverbio",
+      "palabra": "fine",
+      "traduccion": "bien / bien de salud",
+      "ipa": "/faɪn/",
+      "aprox": "fain",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "The keys are over there.",
-      "ejemplo_es": "Las llaves están por allá."
+      "ejemplo": "I am fine, thank you.",
+      "ejemplo_es": "Estoy bien, gracias."
     },
     {
-      "palabra": "today",
-      "traduccion": "hoy",
-      "ipa": "/təˈdeɪ/",
-      "aprox": "tudéi",
-      "categoria": "Adverbio",
+      "palabra": "tired",
+      "traduccion": "cansado / cansada",
+      "ipa": "/ˈtaɪəd/",
+      "aprox": "taiard",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "Today is Monday.",
-      "ejemplo_es": "Hoy es lunes."
+      "ejemplo": "You look tired.",
+      "ejemplo_es": "Pareces cansado."
     },
     {
-      "palabra": "please",
-      "traduccion": "por favor",
-      "ipa": "/pliːz/",
-      "aprox": "pliiz",
-      "categoria": "Expresión",
+      "palabra": "from",
+      "traduccion": "de (origen)",
+      "ipa": "/frɒm/",
+      "aprox": "from",
+      "categoria": "Preposición",
       "genero": "",
       "plural": "",
-      "ejemplo": "Water, please.",
-      "ejemplo_es": "Agua, por favor."
+      "ejemplo": "I am from Spain.",
+      "ejemplo_es": "Soy de España."
     },
     {
-      "palabra": "thanks",
-      "traduccion": "gracias",
-      "ipa": "/θæŋks/",
-      "aprox": "zanks",
-      "categoria": "Expresión",
+      "palabra": "country",
+      "traduccion": "país",
+      "ipa": "/ˈkʌntri/",
+      "aprox": "cantri",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "countries",
+      "ejemplo": "Spain is a nice country.",
+      "ejemplo_es": "España es un país bonito."
+    },
+    {
+      "palabra": "city",
+      "traduccion": "ciudad",
+      "ipa": "/ˈsɪti/",
+      "aprox": "siti",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cities",
+      "ejemplo": "London is a big city.",
+      "ejemplo_es": "Londres es una gran ciudad."
+    },
+    {
+      "palabra": "nice",
+      "traduccion": "agradable / simpático",
+      "ipa": "/naɪs/",
+      "aprox": "nais",
+      "categoria": "Adjetivo",
       "genero": "",
       "plural": "",
-      "ejemplo": "Thanks for your help.",
-      "ejemplo_es": "Gracias por tu ayuda."
+      "ejemplo": "Nice to meet you.",
+      "ejemplo_es": "Mucho gusto en conocerte."
     }
   ],
+  "glosario_extra": {
+    "meet": {
+      "traduccion": "conocer",
+      "ipa": "/miːt/",
+      "aprox": "mit"
+    },
+    "too": {
+      "traduccion": "también",
+      "ipa": "/tuː/",
+      "aprox": "tu"
+    },
+    "today": {
+      "traduccion": "hoy",
+      "ipa": "/təˈdeɪ/",
+      "aprox": "tudei"
+    }
+  },
   "frases": [
     {
+      "bloque": 1,
       "objetivo": "Hello, my name is Carlos.",
       "es": "Hola, mi nombre es Carlos.",
       "es_alt": [
         "Hola, me llamo Carlos."
       ],
-      "nota": "Saludo estándar y presentación.",
+      "nota": "Presentación estándar formal.",
       "nativa": "Hi, I'm Carlos."
     },
     {
+      "bloque": 1,
       "objetivo": "Good morning, how are you?",
       "es": "Buenos días, ¿cómo estás?",
       "es_alt": [
-        "Buenos días, ¿cómo está?"
+        "Buenos días, ¿cómo está usted?"
       ],
-      "nota": "Fórmula de cortesía matutina.",
-      "nativa": "Morning! How's it going?"
+      "nota": "Saludo educado matutino.",
+      "nativa": "Morning! How're things?"
     },
     {
-      "objetivo": "I am very happy today.",
-      "es": "Estoy muy feliz hoy.",
+      "bloque": 1,
+      "objetivo": "I am fine, thank you.",
+      "es": "Estoy bien, gracias.",
       "es_alt": [
-        "Hoy estoy muy feliz."
+        "Voy bien, gracias."
       ],
-      "nota": "Uso del verbo to be para estados de ánimo.",
-      "nativa": ""
+      "nota": "Respuesta clásica de cortesía.",
+      "nativa": "I'm good, thanks."
     },
     {
+      "bloque": 1,
       "objetivo": "You are a good friend.",
       "es": "Eres un buen amigo.",
       "es_alt": [
         "Usted es un buen amigo."
       ],
-      "nota": "Combinando sujeto, verbo y adjetivo.",
+      "nota": "Uso de you are con sustantivo.",
       "nativa": ""
     },
     {
-      "objetivo": "She is from London.",
-      "es": "Ella es de Londres.",
-      "es_alt": [],
-      "nota": "Expresando origen con el verbo to be.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "He is tired today.",
-      "es": "Él está cansado hoy.",
-      "es_alt": [],
-      "nota": "Estado físico temporal.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "The man is here.",
-      "es": "El hombre está aquí.",
-      "es_alt": [],
-      "nota": "Ubicación espacial.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "That woman is nice.",
-      "es": "Esa mujer es simpática.",
+      "bloque": 1,
+      "objetivo": "Nice to meet you.",
+      "es": "Mucho gusto en conocerte.",
       "es_alt": [
-        "Esa mujer es agradable."
+        "Encantado de conocerte."
       ],
-      "nota": "Descripción de personalidad.",
-      "nativa": ""
+      "nota": "Expresión fija al saludar por primera vez.",
+      "nativa": "Great to meet you."
     },
     {
-      "objetivo": "This is a new car.",
-      "es": "Este es un auto nuevo.",
+      "bloque": 2,
+      "objetivo": "He is from Madrid.",
+      "es": "Él es de Madrid.",
       "es_alt": [
-        "Este es un coche nuevo."
+        "Él viene de Madrid."
       ],
-      "nota": "Presentando un objeto.",
+      "nota": "Indicando origen con el verbo to be.",
       "nativa": ""
     },
     {
-      "objetivo": "The house is old.",
-      "es": "La casa es vieja.",
-      "es_alt": [],
-      "nota": "Atributo permanente.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "We are here, thanks.",
-      "es": "Estamos aquí, gracias.",
-      "es_alt": [],
-      "nota": "Confirmando presencia.",
-      "nativa": ""
-    },
-    {
-      "objetivo": "Are you tired?",
-      "es": "¿Estás cansado?",
+      "bloque": 2,
+      "objetivo": "She is a doctor in London.",
+      "es": "Ella es médica en Londres.",
       "es_alt": [
-        "¿Está cansado?"
+        "Ella trabaja de doctora en Londres."
       ],
-      "nota": "Inversión para hacer preguntas con to be.",
-      "nativa": "You tired?"
-    },
-    {
-      "objetivo": "I am not sad.",
-      "es": "No estoy triste.",
-      "es_alt": [],
-      "nota": "Negación añadiendo not tras el verbo.",
-      "nativa": "I'm not sad."
-    },
-    {
-      "objetivo": "Is he your friend?",
-      "es": "¿Es él tu amigo?",
-      "es_alt": [],
-      "nota": "Pregunta cerradas con to be.",
-      "nativa": "Is he a mate of yours?"
-    },
-    {
-      "objetivo": "Water, please.",
-      "es": "Agua, por favor.",
-      "es_alt": [],
-      "nota": "Petición básica y educada.",
+      "nota": "Profesión y ubicación.",
       "nativa": ""
     },
     {
-      "objetivo": "Thanks for your help.",
-      "es": "Gracias por tu ayuda.",
+      "bloque": 2,
+      "objetivo": "It is a big city.",
+      "es": "Es una gran ciudad.",
       "es_alt": [
-        "Gracias por su ayuda."
+        "Es una ciudad grande."
       ],
-      "nota": "Agradecimiento común.",
-      "nativa": "Cheers for the help."
+      "nota": "Descripción de cosas o lugares con it is.",
+      "nativa": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "You look tired today.",
+      "es": "Pareces cansado hoy.",
+      "es_alt": [
+        "Te ves cansado hoy."
+      ],
+      "nota": "Uso de look para estados aparentes.",
+      "nativa": "You look wiped out."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "We are here.",
+      "es": "Estamos aquí.",
+      "es_alt": [
+        "Nos encontramos aquí."
+      ],
+      "nota": "Uso básico de estado/ubicación.",
+      "nativa": "Here we are."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Spain is a nice country.",
+      "es": "España es un país bonito.",
+      "es_alt": [
+        "España es un país agradable."
+      ],
+      "nota": "Sujeto propio con to be.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I am from a small town.",
+      "es": "Soy de un pueblo pequeño.",
+      "es_alt": [
+        "Vengo de una localidad pequeña."
+      ],
+      "nota": "Origen detallado.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She is nice and friendly.",
+      "es": "Ella es simpática y amigable.",
+      "es_alt": [
+        "Ella es agradable y amable."
+      ],
+      "nota": "Combinación de adjetivos con and.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He is here with me.",
+      "es": "Él está aquí conmigo.",
+      "es_alt": [
+        "Él se encuentra aquí a mi lado."
+      ],
+      "nota": "Ubicación con compañía.",
+      "nativa": "He's right here with me."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "My name is Anna and I am fine.",
+      "es": "Mi nombre es Anna y estoy bien.",
+      "es_alt": [
+        "Me llamo Anna y me encuentro bien."
+      ],
+      "nota": "Frase compuesta con presentación y estado.",
+      "nativa": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "You are a very nice person.",
+      "es": "Eres una persona muy agradable.",
+      "es_alt": [
+        "Usted es una persona muy simpática."
+      ],
+      "nota": "Elogio educado.",
+      "nativa": "You're a lovely person."
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para 'I' (yo soy/estoy)",
+      "prompt": "Conjuga para I (yo) el verbo to be",
       "frase_con_hueco": "I ___ happy today.",
       "infinitivo": "to be",
       "palabra_objetivo": "am",
       "solucion": "I am happy today.",
-      "soluciones_alternativas": [
-        "I'm happy today."
-      ],
-      "nota_gramatical": "El pronombre I siempre va acompañado de am."
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con el pronombre I siempre se usa am."
     },
     {
-      "prompt": "Conjuga para 'you' (tú eres/estás)",
-      "frase_con_hueco": "You ___ a good friend.",
+      "prompt": "Conjuga para you (tú) el verbo to be",
+      "frase_con_hueco": "You ___ from Spain.",
       "infinitivo": "to be",
       "palabra_objetivo": "are",
-      "solucion": "You are a good friend.",
-      "soluciones_alternativas": [
-        "You're a good friend."
-      ],
-      "nota_gramatical": "You usa la forma are tanto en singular como plural."
+      "solucion": "You are from Spain.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con you siempre corresponde are."
     },
     {
-      "prompt": "Conjuga para 'he' (él es/está)",
-      "frase_con_hueco": "He ___ from London.",
+      "prompt": "Conjuga para he (él) el verbo to be",
+      "frase_con_hueco": "He ___ a good doctor.",
       "infinitivo": "to be",
       "palabra_objetivo": "is",
-      "solucion": "He is from London.",
-      "soluciones_alternativas": [
-        "He's from London."
-      ],
-      "nota_gramatical": "He, she e it utilizan la forma is."
+      "solucion": "He is a good doctor.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La tercera persona del singular (he, she, it) usa is."
     },
     {
-      "prompt": "Conjuga para 'she' (ella es/está)",
-      "frase_con_hueco": "She ___ tired today.",
+      "prompt": "Conjuga para she (ella) el verbo to be",
+      "frase_con_hueco": "She ___ very nice.",
       "infinitivo": "to be",
       "palabra_objetivo": "is",
-      "solucion": "She is tired today.",
-      "soluciones_alternativas": [
-        "She's tired today."
-      ],
-      "nota_gramatical": "Tercera persona del singular usa is."
+      "solucion": "She is very nice.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "She requiere la forma is."
     },
     {
-      "prompt": "Conjuga para 'we' (nosotros somos/estamos)",
-      "frase_con_hueco": "We ___ here.",
+      "prompt": "Conjuga para it (ello) el verbo to be",
+      "frase_con_hueco": "It ___ a big city.",
       "infinitivo": "to be",
-      "palabra_objetivo": "are",
-      "solucion": "We are here.",
-      "soluciones_alternativas": [
-        "We're here."
-      ],
-      "nota_gramatical": "Los plurales we, you, they usan are."
+      "palabra_objetivo": "is",
+      "solucion": "It is a big city.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "It usa is al igual que he y she."
     }
   ],
   "transformaciones": [
     {
-      "base": "I am happy.",
-      "orden": "Cambia el sujeto a 'She'.",
-      "etiqueta": "I → She",
-      "solucion": "She is happy.",
-      "soluciones_alternativas": [
-        "She's happy."
-      ],
-      "nota_gramatical": "El verbo to be cambia de am a is para she.",
-      "version_nativa": "She's happy."
-    },
-    {
-      "base": "You are tired.",
-      "orden": "Conviértela en frase negativa.",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "You are not tired.",
-      "soluciones_alternativas": [
-        "You aren't tired."
-      ],
-      "nota_gramatical": "Se añade 'not' después del verbo to be.",
-      "version_nativa": "You aren't tired."
-    },
-    {
-      "base": "He is from London.",
-      "orden": "Conviértela en pregunta.",
-      "etiqueta": "Afirmativo → Pregunta",
-      "solucion": "Is he from London?",
+      "base": "I am from Madrid.",
+      "orden": "Cambia el sujeto de I a He",
+      "etiqueta": "I → He",
+      "solucion": "He is from Madrid.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo to be pasa al principio de la oración.",
-      "version_nativa": "Is he from London?"
+      "nota_gramatical": "El verbo cambia de am a is con he.",
+      "version_nativa": "He's from Madrid."
     },
     {
-      "base": "She is a good friend.",
-      "orden": "Cambia el sujeto a 'I'.",
-      "etiqueta": "She → I",
-      "solucion": "I am a good friend.",
+      "base": "You are fine.",
+      "orden": "Pásalo a negativo añadiendo not",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "You are not fine.",
       "soluciones_alternativas": [
-        "I'm a good friend."
+        "You aren't fine."
       ],
-      "nota_gramatical": "Ajuste del sujeto y su correspondiente forma verbal.",
-      "version_nativa": "I'm a good friend."
+      "nota_gramatical": "Se añade not después del verbo to be.",
+      "version_nativa": "You're not fine."
+    },
+    {
+      "base": "She is nice.",
+      "orden": "Convierte la frase en pregunta invirtiendo sujeto y verbo",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Is she nice?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo to be se coloca al inicio para preguntar.",
+      "version_nativa": ""
+    },
+    {
+      "base": "He is a friend.",
+      "orden": "Cambia el pronombre he por I",
+      "etiqueta": "He → I",
+      "solucion": "I am a friend.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "I exige am en lugar de is.",
+      "version_nativa": "I'm a friend."
     }
   ],
   "rafagas": [
@@ -514,44 +550,46 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Yo estoy feliz.",
-          "pista_es": "afirmativo con I",
-          "solucion": "I am happy.",
+          "prompt_es": "Yo estoy aquí.",
+          "pista_es": "I + to be",
+          "solucion": "I am here.",
           "soluciones_alternativas": [
-            "I'm happy."
+            "I'm here."
           ],
-          "version_nativa": "I'm happy."
+          "version_nativa": "I'm here."
         },
         {
-          "prompt_es": "Tú estás feliz.",
-          "pista_es": "cambia a you",
-          "solucion": "You are happy.",
+          "prompt_es": "Tú estás aquí.",
+          "pista_es": "You + to be",
+          "solucion": "You are here.",
           "soluciones_alternativas": [
-            "You're happy."
+            "You're here."
           ],
-          "version_nativa": "You're happy."
+          "version_nativa": "You're here."
         },
         {
-          "prompt_es": "¿Estás feliz?",
-          "pista_es": "forma interrogativa",
-          "solucion": "Are you happy?",
-          "soluciones_alternativas": [],
-          "version_nativa": "You happy?"
+          "prompt_es": "Él está aquí.",
+          "pista_es": "He + to be",
+          "solucion": "He is here.",
+          "soluciones_alternativas": [
+            "He's here."
+          ],
+          "version_nativa": "He's here."
         },
         {
-          "prompt_es": "No estás feliz.",
-          "pista_es": "forma negativa",
-          "solucion": "You are not happy.",
+          "prompt_es": "Ella es de España.",
+          "pista_es": "She + from Spain",
+          "solucion": "She is from Spain.",
           "soluciones_alternativas": [
-            "You aren't happy."
+            "She's from Spain."
           ],
-          "version_nativa": "You aren't happy."
+          "version_nativa": "She's from Spain."
         }
       ]
     }
   ],
   "conversacion": {
-    "contexto_es": "Te encuentras con alguien conocido en la calle y os saludáis brevemente.",
+    "contexto_es": "Te encuentras con alguien nuevo en un evento y te presentas cordialmente.",
     "misiones": [
       {
         "id": "m1",
@@ -563,49 +601,49 @@
       },
       {
         "id": "m2",
-        "texto": "Indica cómo estás hoy.",
+        "texto": "Muestra agrado por conocer a la persona.",
         "keywords": [
-          "happy",
-          "tired"
+          "nice",
+          "meet"
         ]
       }
     ],
-    "pregunta_inicial": "Hello! How are you today?",
+    "pregunta_inicial": "Hello! Good morning. What is your name?",
     "turnos_locales": [
-      "I am very good, thanks.",
-      "Are you tired today?",
-      "See you later, bye!"
+      "I am fine, thank you. Are you from London?",
+      "Oh, nice! London is a big city.",
+      "Have a great day, goodbye!"
     ],
-    "ejemplo_nativo": "Hi! My name is Carlos. I am very happy today, thanks. And you?"
+    "ejemplo_nativo": "Hello, my name is Carlos. Nice to meet you too. Yes, I am from Madrid, and I am fine."
   },
   "nodos": [
     {
       "id": "en-u1-n1",
-      "titulo": "Vocabulario A",
-      "icono": "🧩",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
       "tipo": "ejercicios",
-      "rol": "vocab_a",
+      "rol": "bloque_1",
       "rondas": 3
     },
     {
       "id": "en-u1-n2",
-      "titulo": "Gimnasio de Verbos",
-      "icono": "⚡",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
       "tipo": "ejercicios",
-      "rol": "verbos",
+      "rol": "bloque_2",
       "rondas": 3
     },
     {
       "id": "en-u1-n3",
-      "titulo": "Vocabulario B",
-      "icono": "🧱",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
       "tipo": "ejercicios",
-      "rol": "vocab_b",
+      "rol": "bloque_3",
       "rondas": 3
     },
     {
       "id": "en-u1-n4",
-      "titulo": "Contexto y Voz",
+      "titulo": "Fluidez y Voz",
       "icono": "🎧",
       "tipo": "ejercicios",
       "rol": "contexto",
@@ -619,7 +657,7 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Te encuentras con alguien conocido en la calle y os saludáis brevemente.",
+        "contexto_es": "Te encuentras con alguien nuevo en un evento y te presentas cordialmente.",
         "misiones": [
           {
             "id": "m1",
@@ -631,20 +669,20 @@
           },
           {
             "id": "m2",
-            "texto": "Indica cómo estás hoy.",
+            "texto": "Muestra agrado por conocer a la persona.",
             "keywords": [
-              "happy",
-              "tired"
+              "nice",
+              "meet"
             ]
           }
         ],
-        "pregunta_inicial": "Hello! How are you today?",
+        "pregunta_inicial": "Hello! Good morning. What is your name?",
         "turnos_locales": [
-          "I am very good, thanks.",
-          "Are you tired today?",
-          "See you later, bye!"
+          "I am fine, thank you. Are you from London?",
+          "Oh, nice! London is a big city.",
+          "Have a great day, goodbye!"
         ],
-        "ejemplo_nativo": "Hi! My name is Carlos. I am very happy today, thanks. And you?"
+        "ejemplo_nativo": "Hello, my name is Carlos. Nice to meet you too. Yes, I am from Madrid, and I am fine."
       }
     }
   ]

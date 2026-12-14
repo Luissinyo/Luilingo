@@ -164,7 +164,7 @@ def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={api_key}"
     payload = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.35}
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.35, "maxOutputTokens": 8192}
     }
     req = urllib.request.Request(
         url, data=json.dumps(payload).encode("utf-8"),
@@ -238,6 +238,8 @@ REGLAS CRÍTICAS DE CALIDAD:
 7. En "transformaciones", incluye 4 transformaciones claras (persona, negativo, pregunta, plural/género o tiempo verbal).
 8. En "rafagas", incluye 1 ráfaga verbal/estructural de 4 pasos cortos cambiando persona, polaridad o tiempo del mismo verbo.
 9. En "conversacion", incluye una charla práctica de {misiones_cnt} misiones adaptada exactamente al nivel de la Unidad {num} (en U1–U4 muy guiada y corta, desde U5 más fluida) con 3 "turnos_locales" offline.
+10. PROTOCOLO COHESIVO EN 3 BLOQUES: Ordena las 18-20 palabras de "vocabulario" en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio. Etiqueta cada frase en "frases" con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases).
+11. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
@@ -276,8 +278,12 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
       "ejemplo_es": "traducción AL ESPAÑOL"
     }}
   ],
+  "glosario_extra": {{
+    "ejemplo_palabra_puente": {{ "traduccion": "en español", "ipa": "/.../", "aprox": "..." }}
+  }},
   "frases": [
     {{
+      "bloque": 1,
       "objetivo": "frase completa EN {cfg['nombre']}",
       "es": "traducción natural AL ESPAÑOL",
       "es_alt": ["otra traducción válida AL ESPAÑOL"],
@@ -351,7 +357,6 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
     if not conv.get("pregunta_inicial"):
         raise ValueError("Falta 'conversacion.pregunta_inicial'.")
 
-    # Filtro anti-frases rotas o metadatos filtrados
     patrones_rotos = [r"\bi am name\b", r"\bno,\s*hi\b", r"\byes,\s*hello\b", r"\bhello,\s*please\b", r"\(primitivo\)", r"\(literal\)"]
     blob = json.dumps(data, ensure_ascii=False).lower()
     for pat in patrones_rotos:
@@ -383,21 +388,20 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
             ev["solucion"] = hueco.replace("___", ev["palabra_objetivo"])
             reparados += 1
 
-    # Construir siempre los 5 nodos especializados (4 x 3 rondas + 1 conversación)
     data["nodos"] = [
-        {"id": f"{uid}-n1", "titulo": "Vocabulario A", "icono": "🧩", "tipo": "ejercicios", "rol": "vocab_a", "rondas": 3},
-        {"id": f"{uid}-n2", "titulo": "Gimnasio de Verbos", "icono": "⚡", "tipo": "ejercicios", "rol": "verbos", "rondas": 3},
-        {"id": f"{uid}-n3", "titulo": "Vocabulario B", "icono": "🧱", "tipo": "ejercicios", "rol": "vocab_b", "rondas": 3},
-        {"id": f"{uid}-n4", "titulo": "Contexto y Voz", "icono": "🎧", "tipo": "ejercicios", "rol": "contexto", "rondas": 3},
+        {"id": f"{uid}-n1", "titulo": "Bloque 1 · Base", "icono": "🌱", "tipo": "ejercicios", "rol": "bloque_1", "rondas": 3},
+        {"id": f"{uid}-n2", "titulo": "Bloque 2 · Estructuras", "icono": "🧩", "tipo": "ejercicios", "rol": "bloque_2", "rondas": 3},
+        {"id": f"{uid}-n3", "titulo": "Bloque 3 · Conexión", "icono": "⚡", "tipo": "ejercicios", "rol": "bloque_3", "rondas": 3},
+        {"id": f"{uid}-n4", "titulo": "Fluidez y Voz", "icono": "🎧", "tipo": "ejercicios", "rol": "contexto", "rondas": 3},
         {"id": f"{uid}-n5", "titulo": "Charla práctica", "icono": "💬", "tipo": "conversacion", "rol": "conversacion", "rondas": 1, "conversacion": conv}
     ]
 
+    data.setdefault("glosario_extra", {})
     data.setdefault("verbos", [])
     data.setdefault("transformaciones", [])
     data.setdefault("ejercicios_verbo", [])
     data.setdefault("rafagas", [])
     return data, reparados
-
 
 def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
     archivos = sorted(
@@ -425,6 +429,12 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
             t = (v.get("traduccion") or "").strip()
             if w and t and w not in glosario_base:
                 glosario_base[w] = t
+
+        for k_extra, val_extra in (u.get("glosario_extra") or {}).items():
+         w = k_extra.strip().lower()
+         t = val_extra.get("traduccion", "") if isinstance(val_extra, dict) else str(val_extra)
+         if w and t and w not in glosario_base:
+             glosario_base[w] = t.strip()
 
         nodos_ligeros = []
         for n in u.get("nodos", []):
