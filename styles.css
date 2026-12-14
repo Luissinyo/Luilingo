@@ -775,3 +775,193 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
   0% { transform: translate3d(0, -10px, 0) rotate(0deg); opacity: 1; }
   100% { transform: translate3d(var(--drift, 30px), 105vh, 0) rotate(var(--rot, 540deg)); opacity: 0; }
 }
+/* === TOGGLE ACTIVO DE 🔇 / 🙊 Y TOASTS === */
+.mini-tool.tool-active {
+  border-color: rgba(245, 158, 11, 0.55);
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+.toast-container {
+  position: fixed;
+  bottom: 1.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  z-index: 500;
+  width: min(92vw, 380px);
+  pointer-events: none;
+}
+
+.toast-item {
+  background: #0f172a;
+  color: var(--text);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+  border-left: 4px solid var(--accent);
+  padding: 0.72rem 0.95rem;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
+  animation: feedbackPop 0.22s ease;
+}
+
+.toast-item.toast-warn { border-left-color: var(--warning); }
+.toast-item.toast-ok { border-left-color: var(--success); }
+.toast-item.toast-err { border-left-color: var(--error); }
+
+/* === BANCO DE PALABRAS (FICHAS TÁCTILES) Y REPASO DE FALLOS === */
+.word-bank-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.word-bank-answer {
+  min-height: 62px;
+  background: var(--surface);
+  border: 1.5px dashed rgba(56, 189, 248, 0.45);
+  border-radius: var(--radius);
+  padding: 0.65rem 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.word-bank-answer:empty::before {
+  content: "Toca las fichas de abajo para ordenar la frase...";
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  opacity: 0.75;
+}
+
+.word-bank-pool {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.48rem;
+  padding: 0.35rem 0;
+}
+
+.wb-chip {
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  padding: 0.52rem 0.88rem;
+  border-radius: 12px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, opacity 0.15s, border-color 0.15s;
+}
+
+.wb-chip:active:not(:disabled) { transform: translateY(2px); }
+
+.wb-chip.in-answer {
+  border-color: rgba(56, 189, 248, 0.55);
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent);
+}
+
+.wb-chip.used {
+  opacity: 0.25;
+  box-shadow: none;
+  cursor: default;
+}
+
+.pill-tag.tag-retry {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.18);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+/* === RACHA DIARIA, FILTROS DEL CUADERNO Y NIVEL DE DOMINIO === */
+.daily-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  width: 100%;
+  padding-bottom: 0.55rem;
+  margin-bottom: 0.55rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.streak-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  padding: 0.2rem 0.62rem;
+  border-radius: 99px;
+}
+
+.goal-badge {
+  color: var(--text-muted);
+}
+.goal-badge.done {
+  color: var(--success);
+}
+
+.btn-offline.outdated {
+  background: rgba(245, 158, 11, 0.15);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+.nb-filter-row {
+  display: flex;
+  gap: 0.4rem;
+  margin-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.nb-filter-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  padding: 0.34rem 0.72rem;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nb-filter-btn.active {
+  background: rgba(56, 189, 248, 0.16);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: var(--accent);
+}
+
+.box-pill {
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 0.12rem 0.48rem;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-muted);
+}
+
+.box-pill.b1 {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+.box-pill.b23 {
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--accent);
+}
+
+.box-pill.b45 {
+  background: rgba(16, 185, 129, 0.18);
+  color: var(--success);
+}

@@ -13,6 +13,7 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
+import hashlib
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 IDIOMAS_DIR = ROOT_DIR / "idiomas"
@@ -43,7 +44,14 @@ IDIOMAS_CONFIG = {
             },
             "pronombres": ["i", "you", "he", "she", "it", "we", "they"],
             "articulos": ["a", "an", "the"],
-            "preposiciones": ["to", "in", "on", "at", "for", "of", "with", "from"]
+            "preposiciones": ["to", "in", "on", "at", "for", "of", "with", "from"],
+            "sufijos_flexion": ["s", "es"],
+            "pares_morfologicos": [
+                ["have", "has"], ["do", "does"], ["go", "goes"],
+                ["am", "is"], ["am", "are"], ["is", "are"], ["was", "were"],
+                ["do not", "does not"], ["i", "he"], ["he", "she"]
+            ],
+         "stop_words": ["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"],
         }
     }
 }
@@ -489,6 +497,10 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
             "archivo": ufile.name,
             "nodos": nodos_ligeros
         })
+    hasher = hashlib.sha1()
+    for ufile in archivos:
+        hasher.update(ufile.read_bytes())
+    version_curso = hasher.hexdigest()[:10]
 
     index_data = {
         "idioma_base": "es-ES",
@@ -497,7 +509,9 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
         "objetivo_palabras": cfg["objetivo_palabras"],
         "reglas_motor": cfg["reglas_motor"],
         "glosario_base": glosario_base,
-        "secciones": [secciones_map[k] for k in sorted(secciones_map.keys())]
+        "secciones": [secciones_map[k] for k in sorted(secciones_map.keys())] ,
+        "version_curso": version_curso
+        
     }
     (lang_dir / "index.json").write_text(json.dumps(index_data, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -520,11 +534,52 @@ def main():
     parser.add_argument("--forzar", action="store_true")
     parser.add_argument("--reparar", action="store_true", help="Audita y corrige inversiones en u*.json existentes")
     parser.add_argument("--pausa", type=float, default=2.5)
+    parser.add_argument("--auditar", action="store_true", help="Audita duplicados, huecos y traducciones en todo el curso")
     args = parser.parse_args()
 
     cfg = IDIOMAS_CONFIG[args.idioma]
     lang_dir = IDIOMAS_DIR / cfg["id"]
     lang_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.auditar:
+        archivos = sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1)))
+        vistas_vocab = {}
+        duplicados = []
+        huecos_rotos = []
+        sin_traducir = []
+        total_frases = 0
+
+        for ufile in archivos:
+            u = json.loads(ufile.read_text(encoding="utf-8"))
+            vocab_obj = set(cfg.get("pistas_idioma") or [])
+            for v in u.get("vocabulario", []):
+                w = (v.get("palabra") or "").strip().lower()
+                if not w:
+                    continue
+                vocab_obj.add(w)
+                if w in vistas_vocab:
+                    duplicados.append(f"{w} ({vistas_vocab[w]} y {ufile.name})")
+                else:
+                    vistas_vocab[w] = ufile.name
+
+            for f in u.get("frases", []):
+                total_frases += 1
+                if es_sin_traducir(f.get("objetivo", ""), f.get("es", ""), vocab_obj):
+                    sin_traducir.append(f"{ufile.name}: {f.get('objetivo')} -> {f.get('es')}")
+
+            for ev in u.get("ejercicios_verbo", []):
+                hueco = ev.get("frase_con_hueco", "")
+                obj = (ev.get("palabra_objetivo") or "").strip().lower()
+                sol = (ev.get("solucion") or "").strip().lower()
+                if "___" not in hueco or (obj and obj not in sol):
+                    huecos_rotos.append(f"{ufile.name}: {hueco} (obj={obj}, sol={sol})")
+
+        print(f"\n📊 Auditoría de {cfg['nombre']}: {len(archivos)} unidades · {len(vistas_vocab)} palabras únicas · {total_frases} frases.")
+        print(f"   • Vocabulario duplicado entre unidades: {len(duplicados)}" + (f" -> {', '.join(duplicados[:10])}" if duplicados else ""))
+        print(f"   • Huecos verbales inconsistentes: {len(huecos_rotos)}" + (f" -> {huecos_rotos[:5]}" if huecos_rotos else ""))
+        print(f"   • Frases sin traducir al español: {len(sin_traducir)}" + (f" -> {sin_traducir[:5]}" if sin_traducir else ""))
+        reconstruir_indice_y_catalogo(cfg, lang_dir)
+        return
 
     if args.reparar:
         for ufile in sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1))):

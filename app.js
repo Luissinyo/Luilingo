@@ -4,7 +4,8 @@ const SRS_INTERVALS_MS = {
   1: 24 * 3600 * 1000,       // Caja 1: 1 día
   2: 3 * 24 * 3600 * 1000,   // Caja 2: 3 días
   3: 7 * 24 * 3600 * 1000,   // Caja 3: 7 días
-  4: 15 * 24 * 3600 * 1000   // Caja 4: 15 días
+  4: 15 * 24 * 3600 * 1000,   // Caja 4: 15 días
+  5: 30 * 24 * 3600 * 1000   // Caja 5: 30 días (Dominada)
 };
 
 const RUNTIME_ES_HINTS = new Set([
@@ -31,6 +32,8 @@ const COMMON_EN_GLOSSARY = {
 };
 
 const state = {
+  isOfflineOutdated: false,
+  
   catalog: [],
   activeCourseBase: "",
   course: null,
@@ -48,6 +51,11 @@ const state = {
   placementTargetSection: -1,
   sessionHits: 0,
   sessionErrors: 0,
+  missedExercises: [],
+  isRetryPass: false,
+  retryTotal: 0,
+  wbSelectedTokens: [],
+  wbPoolTokens: [],
   sessionDiscoveredCount: 0,
   pendingDiscoveredWords: new Map(),
   currentExerciseIndex: 0,
@@ -123,6 +131,9 @@ const el = {
   btnPlaySlow: document.getElementById("btn-play-slow"),
   btnCantListen: document.getElementById("btn-cant-listen"),
   moldBox: document.getElementById("mold-box"),
+  wordBankBox: document.getElementById("word-bank-box"),
+  wordBankAnswer: document.getElementById("word-bank-answer"),
+  wordBankPool: document.getElementById("word-bank-pool"),
   textInputArea: document.getElementById("text-input-area"),
   userAnswer: document.getElementById("user-answer"),
   speechInputArea: document.getElementById("speech-input-area"),
@@ -273,13 +284,23 @@ async function loadUnitData(unitMeta) {
 // === GESTIÓN OFFLINE ===
 async function checkOfflineStatus() {
   state.isCourseOfflineReady = false;
+  state.isOfflineOutdated = false;
   if (!("caches" in window) || !state.course) return;
   try {
     const cache = await caches.open(OFFLINE_CACHE_NAME);
     const unitMetas = getFixedCourseUnitMetas().filter(u => u.archivo);
     if (!unitMetas.length) return;
     const checks = await Promise.all(unitMetas.map(u => cache.match(getUnitFileUrl(u), { ignoreSearch: true })));
-    state.isCourseOfflineReady = checks.every(Boolean);
+    const allCached = checks.every(Boolean);
+    if (!allCached) return;
+
+    const savedVer = localStorage.getItem(`lc_offline_ver_${state.activeCourseBase}`) || "";
+    const remoteVer = state.course.version_curso || "";
+    if (remoteVer && savedVer && savedVer !== remoteVer) {
+      state.isOfflineOutdated = true;
+    } else {
+      state.isCourseOfflineReady = true;
+    }
   } catch (e) {
     state.isCourseOfflineReady = false;
   }
@@ -287,7 +308,7 @@ async function checkOfflineStatus() {
 
 async function downloadCourseOffline() {
   if (state.isDownloadingOffline || !state.course) return;
-  if (!("caches" in window)) return alert("Tu navegador no permite caché offline.");
+  if (!("caches" in window)) return showToast("Tu navegador no permite caché offline.", "warn");
 
   const unitMetas = getFixedCourseUnitMetas().filter(u => u.archivo);
   const urls = ["./idiomas/cursos.json", `./${state.activeCourseBase}/index.json`, ...unitMetas.map(getUnitFileUrl)];
@@ -308,9 +329,14 @@ async function downloadCourseOffline() {
         if (btn) btn.textContent = `⏳ ${done}/${urls.length}...`;
       }));
     }
+    if (state.course.version_curso) {
+      localStorage.setItem(`lc_offline_ver_${state.activeCourseBase}`, state.course.version_curso);
+    }
     state.isCourseOfflineReady = true;
+    state.isOfflineOutdated = false;
+    showToast("Curso guardado offline con la última versión.", "ok", 2200);
   } catch (e) {
-    alert("No se pudo completar la descarga offline. Comprueba tu conexión.");
+    showToast("No se pudo completar la descarga offline.", "err");
   } finally {
     state.isDownloadingOffline = false;
     renderRoadmap();
@@ -399,6 +425,57 @@ function getNodeCompletedRounds(nodeMeta) {
   return Math.min(total, done);
 }
 
+function getTodayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function getYesterdayKey() {
+  const d = new Date(Date.now() - 24 * 3600 * 1000);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function readDailyStats() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("lc_daily_activity") || "{}");
+    const today = getTodayKey();
+    const yesterday = getYesterdayKey();
+    const todayCount = Number(raw.days?.[today] || 0);
+    let streak = Number(raw.streak || 0);
+    if (raw.lastActiveDay !== today && raw.lastActiveDay !== yesterday) {
+      streak = 0;
+    }
+    return { streak, todayCount, dailyGoal: 2 };
+  } catch (e) {
+    return { streak: 0, todayCount: 0, dailyGoal: 2 };
+  }
+}
+
+function recordDailySession() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("lc_daily_activity") || "{}");
+    const today = getTodayKey();
+    const yesterday = getYesterdayKey();
+    const days = (raw.days && typeof raw.days === "object") ? raw.days : {};
+    days[today] = Number(days[today] || 0) + 1;
+
+    let streak = Number(raw.streak || 0);
+    if (raw.lastActiveDay === today) {
+      streak = Math.max(1, streak);
+    } else if (raw.lastActiveDay === yesterday) {
+      streak += 1;
+    } else {
+      streak = 1;
+    }
+
+    localStorage.setItem("lc_daily_activity", JSON.stringify({
+      streak,
+      lastActiveDay: today,
+      days
+    }));
+  } catch (e) {}
+}
+
 function escapeHtml(str = "") {
   return String(str)
     .replace(/&/g, "&amp;")
@@ -476,7 +553,133 @@ function launchConfetti() {
   }
   setTimeout(() => { if (layer) layer.innerHTML = ""; }, 3400);
 }
+// === MOTOR DE MICRO-SONIDOS (WEB AUDIO API · 0 KB · OFFLINE) ===
+let audioCtx = null;
 
+function isSfxEnabled() {
+  return localStorage.getItem("lc_sfx_enabled") !== "0";
+}
+
+function playSfx(type) {
+  if (!isSfxEnabled()) return;
+  try {
+    const Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    if (!audioCtx) audioCtx = new Ctx();
+    if (audioCtx.state === "suspended") audioCtx.resume();
+
+    const now = audioCtx.currentTime;
+    const playTone = (freq, startOffset, dur, wave = "sine", vol = 0.08) => {
+      const osc = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+      osc.type = wave;
+      osc.frequency.setValueAtTime(freq, now + startOffset);
+      gain.gain.setValueAtTime(vol, now + startOffset);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + startOffset + dur);
+      osc.connect(gain);
+      gain.connect(audioCtx.destination);
+      osc.start(now + startOffset);
+      osc.stop(now + startOffset + dur);
+    };
+
+    if (type === "click") {
+      playTone(520, 0, 0.055, "sine", 0.045);
+    } else if (type === "ok") {
+      playTone(587.33, 0, 0.11, "sine", 0.075);
+      playTone(880, 0.08, 0.16, "sine", 0.08);
+    } else if (type === "err") {
+      playTone(210, 0, 0.14, "triangle", 0.08);
+      playTone(165, 0.1, 0.16, "triangle", 0.07);
+    } else if (type === "fanfare") {
+      playTone(523.25, 0, 0.12, "sine", 0.075);
+      playTone(659.25, 0.1, 0.12, "sine", 0.075);
+      playTone(783.99, 0.2, 0.14, "sine", 0.08);
+      playTone(1046.5, 0.32, 0.28, "sine", 0.085);
+    }
+  } catch (e) {}
+}
+
+// === TOASTS Y MODAL DE CONFIRMACIÓN PROPIO (SIN alert/confirm NATIVOS) ===
+function showToast(msg, type = "info", duration = 2800) {
+  const container = document.getElementById("toast-container");
+  if (!container) return;
+  const item = document.createElement("div");
+  item.className = `toast-item ${type === "ok" ? "toast-ok" : type === "warn" ? "toast-warn" : type === "err" ? "toast-err" : ""}`;
+  item.textContent = msg;
+  container.appendChild(item);
+  setTimeout(() => {
+    item.style.opacity = "0";
+    item.style.transition = "opacity 0.25s ease";
+    setTimeout(() => item.remove(), 260);
+  }, duration);
+}
+
+function showConfirmModal(message, title = "Confirmar") {
+  return new Promise((resolve) => {
+    const modal = document.getElementById("confirm-modal");
+    const titleEl = document.getElementById("confirm-modal-title");
+    const msgEl = document.getElementById("confirm-modal-msg");
+    const btnOk = document.getElementById("btn-confirm-ok");
+    const btnCancel = document.getElementById("btn-confirm-cancel");
+    const btnX = document.getElementById("btn-confirm-cancel-x");
+
+    titleEl.textContent = title;
+    msgEl.textContent = message;
+    modal.classList.remove("hidden");
+
+    const cleanup = (val) => {
+      modal.classList.add("hidden");
+      btnOk.onclick = null;
+      btnCancel.onclick = null;
+      btnX.onclick = null;
+      resolve(val);
+    };
+
+    btnOk.onclick = () => cleanup(true);
+    btnCancel.onclick = () => cleanup(false);
+    btnX.onclick = () => cleanup(false);
+  });
+}
+
+// === EXPORTAR / IMPORTAR COPIA DE SEGURIDAD ===
+function exportProgressBackup() {
+  const backup = { version: 1, exportedAt: new Date().toISOString(), data: {} };
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith("lc_") && k !== "lc_gemini_key") {
+      backup.data[k] = localStorage.getItem(k);
+    }
+  }
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = `linguacore-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast("Copia de seguridad descargada.", "ok");
+}
+
+function importProgressBackup(file) {
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(String(reader.result || ""));
+      if (!parsed || typeof parsed.data !== "object") throw new Error("Formato inválido");
+      Object.entries(parsed.data).forEach(([k, v]) => {
+        if (k.startsWith("lc_") && k !== "lc_gemini_key" && typeof v === "string") {
+          localStorage.setItem(k, v);
+        }
+      });
+      showToast("Progreso restaurado. Recargando...", "ok");
+      setTimeout(() => window.location.reload(), 900);
+    } catch (e) {
+      showToast("El archivo de copia no es válido.", "err");
+    }
+  };
+  reader.readAsText(file);
+}
 // === VOZ TTS ===
 function getVoicesForLang(langCode) {
   if (!("speechSynthesis" in window)) return [];
@@ -524,12 +727,14 @@ function speakCustom(text, langCode, rate = 0.92) {
   const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
   const runSpeak = () => {
     window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = targetLang;
-    const voice = getBestVoice(targetLang);
-    if (voice) u.voice = voice;
-    u.rate = rate;
-    window.speechSynthesis.speak(u);
+    setTimeout(() => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = targetLang;
+      const voice = getBestVoice(targetLang);
+      if (voice) u.voice = voice;
+      u.rate = rate;
+      window.speechSynthesis.speak(u);
+    }, 55);
   };
   if (!window.speechSynthesis.getVoices().length) setTimeout(runSpeak, 120);
   else runSpeak();
@@ -563,10 +768,43 @@ function setupTabs() {
       el.nbTabBtns.forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       state.notebookTab = btn.dataset.nbtab;
-      el.nbSearchWrapper.classList.toggle("hidden", state.notebookTab !== "vocab");
+      const isVocab = state.notebookTab === "vocab";
+      el.nbSearchWrapper.classList.toggle("hidden", !isVocab);
+      document.getElementById("nb-filter-row")?.classList.toggle("hidden", !isVocab);
       renderNotebook();
     });
   });
+
+  document.querySelectorAll(".nb-filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".nb-filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.notebookFilter = btn.dataset.nbfilter;
+      renderNotebook();
+    });
+  });
+}
+
+function startNotebookMiniDrill(title, customExercises) {
+  if (!customExercises.length) return showToast("No hay suficientes ejercicios para practicar aún.", "warn");
+  openLessonContainer();
+  state.sessionMode = "drill";
+  state.activeUnit = null;
+  state.activeUnitMeta = null;
+  state.activeNode = { titulo: title, rondas: 1 };
+  state.activeNodeMeta = null;
+  state.activeRoundNum = 1;
+  state.activeExercises = customExercises.slice(0, 8);
+  state.currentExerciseIndex = 0;
+  state.rafagaStepIndex = 0;
+  state.sessionHits = 0;
+  state.sessionErrors = 0;
+  state.sessionDiscoveredCount = 0;
+  state.missedExercises = [];
+  state.isRetryPass = false;
+  state.pendingDiscoveredWords.clear();
+  el.phaseExercise.classList.remove("hidden");
+  renderCurrentExercise();
 }
 
 function getFixedCourseUnitMetas() {
@@ -852,18 +1090,34 @@ function renderRoadmap() {
 
   const goalWords = state.course.objetivo_palabras || 1500;
   const knownCount = state.vocabList.length;
+  const masteredCount = state.srsCards.filter(c => c.tipo === "vocab" && (c.box || 1) >= 4).length;
   const pctGoal = Math.min(100, Math.round((knownCount / goalWords) * 100));
+  const daily = readDailyStats();
+
+  const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
+  const offlineBtnLabel = state.isOfflineOutdated
+    ? "🔄 Actualizar offline"
+    : state.isCourseOfflineReady
+      ? "✓ Listo offline"
+      : "📥 Guardar offline";
 
   const statusBar = document.createElement("div");
   statusBar.className = "course-status-bar";
   statusBar.innerHTML = `
+    <div class="daily-strip">
+      <span class="streak-badge">🔥 ${daily.streak} ${daily.streak === 1 ? "día" : "días"}</span>
+      <span class="goal-badge ${daily.todayCount >= daily.dailyGoal ? "done" : ""}">
+        ${daily.todayCount >= daily.dailyGoal ? "✅" : "🎯"} Meta hoy: ${daily.todayCount}/${daily.dailyGoal}
+      </span>
+    </div>
     <div class="vocab-goal-info">
-      <div class="vocab-goal-text">Vocabulario activo: <strong>${knownCount}</strong> / ${goalWords} <span style="opacity:0.7;">(meta ~85 %)</span></div>
+      <div class="vocab-goal-text">
+        Activas: <strong>${knownCount}</strong> / ${goalWords}
+        ${masteredCount > 0 ? `<span style="color:var(--success);"> · 🌟 ${masteredCount} dominadas</span>` : ""}
+      </div>
       <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
     </div>
-    <button id="btn-download-offline" class="btn-offline ${state.isCourseOfflineReady ? "ready" : ""}">
-      ${state.isCourseOfflineReady ? "✓ Listo offline" : "📥 Guardar offline"}
-    </button>
+    <button id="btn-download-offline" class="btn-offline ${offlineBtnClass}">${offlineBtnLabel}</button>
   `;
   el.roadmapContainer.appendChild(statusBar);
   document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
@@ -968,7 +1222,7 @@ async function openUnitGuide(unitMeta) {
     `;
     el.guideModal.classList.remove("hidden");
   } catch (e) {
-    alert("Esta unidad aún no está descargada offline. Conéctate a internet o pulsa '📥 Guardar offline'.");
+    showToast("Esta unidad aún no está descargada offline. Conéctate a internet o pulsa '📥 Guardar offline'.");
   }
 }
 
@@ -1197,6 +1451,8 @@ function isValidExercise(ex) {
     case "dictado": return Boolean(ex.audio_texto && ex.solucion);
     case "pronunciacion": return Boolean(ex.audio_texto && ex.solucion);
     case "molde": return Boolean(ex.molde && ex.solucion);
+    case "banco_palabras":
+      return Boolean(ex.situacion && ex.solucion && Array.isArray(ex.fichas) && ex.fichas.length >= 2);
     default: return false;
   }
 }
@@ -1324,6 +1580,39 @@ function makeSentenceProduction(f) {
     solucion: f.objetivo,
     solucion_es: f.es,
     soluciones_alternativas: f.objetivo_alt || [],
+    nota_gramatical: f.nota || "",
+    version_nativa: f.nativa || "",
+    version_nativa_es: f.nativa_es || ""
+  };
+}
+function makeWordBankExercise(f, unitVocab = []) {
+  if (!f || !f.objetivo || !f.es) return null;
+  const words = f.objetivo.trim().split(/\s+/).map(cleanToken).filter(Boolean);
+  if (words.length < 3 || words.length > 9) return null;
+
+  const usedLow = new Set(words.map(w => w.toLowerCase()));
+  const distractors = shuffle(unitVocab)
+    .map(v => cleanToken((v.palabra || "").split(/\s+/)[0]))
+    .filter(w => w && w.length >= 2 && !usedLow.has(w.toLowerCase()));
+
+  const uniqueDistractors = [];
+  distractors.forEach(d => {
+    if (!uniqueDistractors.some(x => x.toLowerCase() === d.toLowerCase()) && uniqueDistractors.length < 2) {
+      uniqueDistractors.push(d);
+    }
+  });
+
+  const allChips = shuffle([...words, ...uniqueDistractors]).map((text, idx) => ({
+    id: `wb_${idx}`,
+    text
+  }));
+
+  return {
+    tipo: "banco_palabras",
+    situacion: `Ordena en ${state.course.idioma_nombre}: "${f.es}"`,
+    solucion: f.objetivo,
+    solucion_es: f.es,
+    fichas: allChips,
     nota_gramatical: f.nota || "",
     version_nativa: f.nativa || "",
     version_nativa_es: f.nativa_es || ""
@@ -1480,7 +1769,7 @@ function composeNodeRoundExercises(unit, node, roundNum) {
       for (let i = 0; i < 3; i++) add(makeSentenceRead(nextSentence()));
       for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
       for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
-      prodPool.forEach(f => { if (session.length < 10) add(makeSentenceProduction(f)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
     } else {
       add(makeMatchExercise(sliceVocab.slice(0, 5), "texto_traduccion"));
       if (sliceVocab.length > 5) add(makeMatchExercise([...sliceVocab.slice(3, 7), ...shuffle(priorVocab).slice(0, 2)], "texto_traduccion"));
@@ -1496,7 +1785,7 @@ function composeNodeRoundExercises(unit, node, roundNum) {
     if (rol === "bloque_3" && rafagas[0]) add(rafagas[0]);
     for (let i = 0; i < 2; i++) add(makeSentenceRead(nextSentence()));
     for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
-    prodPool.forEach(f => { if (session.length < 10) add(makeSentenceProduction(f)); });
+    prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
   } else {
     add(makeMatchExercise(mixPool, "texto_traduccion"));
     for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
@@ -1628,7 +1917,7 @@ async function startStagePlacement(targetSectionIndex) {
     renderCurrentExercise();
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    alert("No se pudieron cargar las unidades previas. Pulsa '📥 Guardar offline' con conexión.");
+    showToast("No se pudieron cargar las unidades previas. Pulsa '📥 Guardar offline' con conexión.");
     exitLesson();
   }
 }
@@ -1684,6 +1973,15 @@ function openLessonContainer() {
   el.phaseExercise.classList.add("hidden");
   el.phaseConversation.classList.add("hidden");
   el.phaseSummary.classList.add("hidden");
+  history.pushState({ lcView: "lesson" }, "");
+}
+
+function queueMissedExerciseForRetry(rawEx) {
+  if (!rawEx || state.sessionMode !== "node") return;
+  const sig = exerciseSignature(rawEx);
+  if (!state.missedExercises.some(item => exerciseSignature(item) === sig)) {
+    state.missedExercises.push(rawEx);
+  }
 }
 
 async function startNode(unitMeta, nodeMeta) {
@@ -1711,6 +2009,9 @@ async function startNode(unitMeta, nodeMeta) {
     state.sessionHits = 0;
     state.sessionErrors = 0;
     state.sessionDiscoveredCount = 0;
+    state.missedExercises = [];
+    state.isRetryPass = false;
+    state.retryTotal = 0;
     state.pendingDiscoveredWords.clear();
 
     el.lessonLoading.classList.add("hidden");
@@ -1736,7 +2037,7 @@ async function startNode(unitMeta, nodeMeta) {
     }
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    alert("Esta unidad aún no está guardada offline. Conéctate a internet o pulsa '📥 Guardar offline'.");
+    showToast("Esta unidad aún no está guardada offline. Pulsa '📥 Guardar offline' con conexión.", "warn");
     exitLesson();
   }
 }
@@ -1774,6 +2075,19 @@ async function completeCurrentSession() {
     return;
   }
 
+  // Bucle de recuperación: repetir ejercicios fallados antes de cerrar la ronda
+  if (state.sessionMode === "node" && state.missedExercises.length > 0) {
+    state.isRetryPass = true;
+    state.retryTotal = state.missedExercises.length;
+    state.activeExercises = [...state.missedExercises];
+    state.missedExercises = [];
+    state.currentExerciseIndex = 0;
+    state.rafagaStepIndex = 0;
+    showToast(`🔄 Repasemos tus ${state.retryTotal} fallo(s) para fijarlos`, "warn", 2600);
+    renderCurrentExercise();
+    return;
+  }
+
   let totalR = 1;
   let updatedR = 1;
   let justCompletedNode = false;
@@ -1791,7 +2105,7 @@ async function completeCurrentSession() {
     }
     saveLanguageState();
   }
-
+  recordDailySession();
   showLessonCompleteSummary(updatedR, totalR, justCompletedNode);
 }
 
@@ -1803,6 +2117,7 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 
   updateProgressBar(10, 10);
   launchConfetti();
+  playSfx("fanfare");
 
   const totalAnswered = state.sessionHits + state.sessionErrors;
   const accuracy = totalAnswered > 0 ? Math.round((state.sessionHits / totalAnswered) * 100) : 100;
@@ -1813,7 +2128,7 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
   el.phaseSummary.innerHTML = `
     <div class="celebrate-trophy">${trophy}</div>
     <h3 style="font-size:1.3rem; margin-bottom:0.25rem;">${escapeHtml(title)}</h3>
-    <p class="modal-desc">${escapeHtml(state.activeNode?.titulo || "")}</p>
+    <p class="modal-desc">${escapeHtml(state.activeNode?.titulo || "")}${state.isRetryPass ? " · Fallos corregidos ✓" : ""}</p>
     <div class="summary-stats-grid">
       <div class="stat-card stat-green">
         <div class="stat-value">${accuracy}%</div>
@@ -1838,6 +2153,40 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
     startNode(state.activeUnitMeta, state.activeNodeMeta);
   });
   document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
+}
+
+function renderWordBankUI() {
+  el.wordBankAnswer.innerHTML = state.wbSelectedTokens.map((tok, idx) => `
+    <button type="button" class="wb-chip in-answer" data-ans-idx="${idx}">${escapeHtml(tok.text)}</button>
+  `).join("");
+
+  const usedIds = new Set(state.wbSelectedTokens.map(t => t.id));
+  el.wordBankPool.innerHTML = state.wbPoolTokens.map(tok => {
+    const isUsed = usedIds.has(tok.id);
+    return `<button type="button" class="wb-chip ${isUsed ? "used" : ""}" data-pool-id="${escapeHtml(tok.id)}" ${isUsed ? "disabled" : ""}>${escapeHtml(tok.text)}</button>`;
+  }).join("");
+
+  el.wordBankAnswer.querySelectorAll("[data-ans-idx]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (!el.feedbackPanel.classList.contains("hidden")) return;
+      playSfx("click");
+      const idx = Number(btn.dataset.ansIdx);
+      state.wbSelectedTokens.splice(idx, 1);
+      renderWordBankUI();
+    });
+  });
+
+  el.wordBankPool.querySelectorAll("[data-pool-id]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (!el.feedbackPanel.classList.contains("hidden")) return;
+      const tok = state.wbPoolTokens.find(t => t.id === btn.dataset.poolId);
+      if (!tok) return;
+      playSfx("click");
+      speakText(tok.text, 0.98);
+      state.wbSelectedTokens.push(tok);
+      renderWordBankUI();
+    });
+  });
 }
 
 // =========================================================================
@@ -1891,6 +2240,7 @@ function renderMatchExercise(ex) {
 
 function handleMatchTileClick(ex, btn) {
   if (state.matchLock || btn.disabled) return;
+  playSfx("click");
   const side = btn.dataset.side;
   const id = btn.dataset.id;
 
@@ -1913,6 +2263,7 @@ function handleMatchTileClick(ex, btn) {
     state.matchSelectedRight = null;
 
     if (left.id === right.id) {
+      playSfx("ok");
       state.matchSolvedIds.add(left.id);
       left.btn.classList.remove("selected");
       right.btn.classList.remove("selected");
@@ -1934,6 +2285,7 @@ function handleMatchTileClick(ex, btn) {
         el.nativeBox.classList.add("hidden");
       }
     } else {
+      playSfx("err");
       state.matchHadMistake = true;
       state.matchLock = true;
       left.btn.classList.remove("selected");
@@ -1989,7 +2341,7 @@ function renderCurrentExercise() {
 
   triggerStepAnimation();
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
-  setBadgeStyle("Ejercicio");
+  setBadgeStyle(state.isRetryPass ? "🔄 Repaso de fallos" : "Ejercicio", state.isRetryPass ? "tag-retry" : "");
   el.exercisePrompt.textContent = "";
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
@@ -2009,13 +2361,26 @@ function renderCurrentExercise() {
   el.targetSentenceBox.classList.add("hidden");
   el.audioControls.classList.add("hidden");
   el.moldBox.classList.add("hidden");
+  el.wordBankBox.classList.add("hidden");
   el.textInputArea.classList.add("hidden");
   el.speechInputArea.classList.add("hidden");
   el.btnCantListen.classList.add("hidden");
   el.btnCantSpeak.classList.add("hidden");
 
+  el.btnCantListen.classList.toggle("tool-active", state.cantListenMode);
+  el.btnCantSpeak.classList.toggle("tool-active", state.cantSpeakMode);
+  if (state.cantListenMode) el.btnCantListen.classList.remove("hidden");
+  if (state.cantSpeakMode) el.btnCantSpeak.classList.remove("hidden");
+
   if (rawEx.tipo === "emparejar") {
     renderMatchExercise(rawEx);
+  } else if (rawEx.tipo === "banco_palabras") {
+    setBadgeStyle(state.isRetryPass ? "🔄 Ordenar frase" : "Ordenar frase", state.isRetryPass ? "tag-retry" : "tag-prod");
+    el.exercisePrompt.textContent = rawEx.situacion;
+    state.wbSelectedTokens = [];
+    state.wbPoolTokens = shuffle(rawEx.fichas);
+    el.wordBankBox.classList.remove("hidden");
+    renderWordBankUI();
   } else if (rawEx.tipo === "intro_concepto") {
     saveVocabItem(rawEx);
     setBadgeStyle("Nueva palabra", "tag-match");
@@ -2041,7 +2406,7 @@ function renderCurrentExercise() {
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    setBadgeStyle(state.sessionMode === "placement" ? "Prueba · Oído" : "Oído", "tag-audio");
+    setBadgeStyle(state.isRetryPass ? "🔄 Oído" : (state.sessionMode === "placement" ? "Prueba · Oído" : "Oído"), state.isRetryPass ? "tag-retry" : "tag-audio");
     el.exercisePrompt.textContent = rawEx.prompt || "Escucha y elige el significado:";
     el.exerciseActionsBar.classList.add("hidden");
     el.btnCheckAnswer.classList.add("hidden");
@@ -2069,7 +2434,7 @@ function renderCurrentExercise() {
     });
   } else if (rawEx.tipo === "hueco_activo" || rawEx.tipo === "hueco_verbo") {
     const isVerb = rawEx.tipo === "hueco_verbo";
-    setBadgeStyle(isVerb ? "Conjugar verbo" : "Completar", isVerb ? "tag-verb" : "tag-prod");
+    setBadgeStyle(state.isRetryPass ? "🔄 Completar" : (isVerb ? "Conjugar verbo" : "Completar"), state.isRetryPass ? "tag-retry" : (isVerb ? "tag-verb" : "tag-prod"));
     let cleanPrompt = rawEx.prompt || (isVerb ? "Conjuga el verbo en el hueco:" : "Completa el hueco:");
     if (isVerb && /\([^)]+\)\s*\.\.\./.test(cleanPrompt)) {
       cleanPrompt = rawEx.solucion_es
@@ -2085,7 +2450,7 @@ function renderCurrentExercise() {
     el.userAnswer.placeholder = isVerb ? "Escribe el verbo conjugado..." : "Escribe la palabra que falta...";
     el.userAnswer.focus();
   } else if (rawEx.tipo === "transformacion") {
-    setBadgeStyle("Transformación", "tag-verb");
+    setBadgeStyle(state.isRetryPass ? "🔄 Transformación" : "Transformación", state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = rawEx.orden;
     el.transformBox.classList.remove("hidden");
     el.transformBadge.textContent = `↳ ${rawEx.etiqueta || "Transformar"}`;
@@ -2097,7 +2462,7 @@ function renderCurrentExercise() {
     el.userAnswer.focus();
     speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
-    setBadgeStyle("Ráfaga verbal", "tag-verb");
+    setBadgeStyle(state.isRetryPass ? "🔄 Ráfaga" : "Ráfaga verbal", state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = rawEx.titulo_rafaga || "Construye las variantes:";
     el.rafagaBox.classList.remove("hidden");
     el.rafagaStepLabel.textContent = `Paso ${state.rafagaStepIndex + 1} de ${rawEx.pasos.length}`;
@@ -2111,13 +2476,13 @@ function renderCurrentExercise() {
     el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
     el.userAnswer.focus();
   } else if (rawEx.tipo === "produccion_intencion") {
-    setBadgeStyle("Producir frase", "tag-prod");
+    setBadgeStyle(state.isRetryPass ? "🔄 Producir frase" : "Producir frase", state.isRetryPass ? "tag-retry" : "tag-prod");
     el.exercisePrompt.textContent = rawEx.situacion;
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = `Escribe la frase completa en ${state.course.idioma_nombre}...`;
     el.userAnswer.focus();
   } else if (rawEx.tipo === "traduccion_lectura") {
-    setBadgeStyle("Traducir", "tag-audio");
+    setBadgeStyle(state.isRetryPass ? "🔄 Traducir" : "Traducir", state.isRetryPass ? "tag-retry" : "tag-audio");
     el.exercisePrompt.textContent = "Traduce al español (toca una palabra si dudas):";
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario, true);
@@ -2135,7 +2500,7 @@ function renderCurrentExercise() {
       el.moldBox.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
     } else {
-      setBadgeStyle("Dictado", "tag-audio");
+      setBadgeStyle(state.isRetryPass ? "🔄 Dictado" : "Dictado", state.isRetryPass ? "tag-retry" : "tag-audio");
       el.exercisePrompt.textContent = `Escucha y escribe en ${state.course.idioma_nombre}:`;
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
@@ -2172,7 +2537,7 @@ function renderCurrentExercise() {
         el.audioControls.classList.remove("hidden");
         el.btnCantListen.classList.remove("hidden");
       }
-      setBadgeStyle("Pronunciar", "tag-speak");
+      setBadgeStyle(state.isRetryPass ? "🔄 Pronunciar" : "Pronunciar", state.isRetryPass ? "tag-retry" : "tag-speak");
       el.exercisePrompt.textContent = "Lee y repite en voz alta:";
       el.btnCantSpeak.classList.remove("hidden");
       el.speechInputArea.classList.remove("hidden");
@@ -2203,11 +2568,14 @@ function handleAudioChoice(ex, pickedIndex) {
   el.nativeBox.classList.add("hidden");
 
   if (picked.correcta) {
-    state.sessionHits++;
+    playSfx("ok");
+    if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ Correcto";
   } else {
-    state.sessionErrors++;
+    playSfx("err");
+    if (!state.isRetryPass) state.sessionErrors++;
+    queueMissedExerciseForRetry(ex);
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ No exactamente";
     if (state.sessionMode !== "placement") {
@@ -2231,6 +2599,14 @@ function handleAudioChoice(ex, pickedIndex) {
     </div>
   `;
   el.feedbackExplanation.textContent = ex.explicacion_error || "";
+}
+
+function normalizeSpokenNumbers(text) {
+  const mapEn = {
+    "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four",
+    "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"
+  };
+  return normalize(text).split(/\s+/).map(w => mapEn[w] || w).join(" ");
 }
 
 function showClozeHint() {
@@ -2397,9 +2773,16 @@ function alignWordHunks(userStr, solStr) {
 }
 
 function isMorphologicalPair(uNorm, sNorm) {
-  if (sNorm === uNorm + "s" || sNorm === uNorm + "es" || uNorm === sNorm + "s" || uNorm === sNorm + "es") return true;
-  const pairs = [["have", "has"], ["do", "does"], ["go", "goes"], ["am", "is"], ["am", "are"], ["is", "are"], ["was", "were"], ["do not", "does not"], ["i", "he"], ["he", "she"]];
-  return pairs.some(([a, b]) => (uNorm === a && sNorm === b) || (uNorm === b && sNorm === a));
+  const rules = getLangRules();
+  const suffixes = rules.sufijos_flexion || ["s", "es"];
+  if (suffixes.some(suf => sNorm === uNorm + suf || uNorm === sNorm + suf)) return true;
+
+  const customPairs = rules.pares_morfologicos || [
+    ["have", "has"], ["do", "does"], ["go", "goes"],
+    ["am", "is"], ["am", "are"], ["is", "are"], ["was", "were"],
+    ["do not", "does not"], ["i", "he"], ["he", "she"]
+  ];
+  return customPairs.some(([a, b]) => (uNorm === a && sNorm === b) || (uNorm === b && sNorm === a));
 }
 
 function isTypo(uWord, sWord) {
@@ -2579,12 +2962,19 @@ function buildClozeFilledSentence(ex, rawWord) {
 async function checkAnswer() {
   hideWordTooltip();
   stopSpeechRecognition();
+  const rawEx = state.activeExercises[state.currentExerciseIndex];
   const ex = getActiveExerciseStep();
   if (!ex || ex.tipo === "oido_concepto" || ex.tipo === "intro_concepto" || ex.tipo === "emparejar") return;
 
   const isVoice = ex.tipo === "pronunciacion" && !state.cantSpeakMode;
-  const rawInput = isVoice ? state.spokenText : el.userAnswer.value;
-  if (!rawInput.trim()) return alert("Responde antes de comprobar.");
+  const isWordBank = ex.tipo === "banco_palabras";
+  const rawInput = isVoice
+    ? state.spokenText
+    : isWordBank
+      ? state.wbSelectedTokens.map(t => t.text).join(" ")
+      : el.userAnswer.value;
+
+  if (!rawInput.trim()) return showToast(isWordBank ? "Selecciona las fichas antes de comprobar." : "Responde antes de comprobar.", "warn", 1800);
 
   const isToSpanish = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
@@ -2596,8 +2986,8 @@ async function checkAnswer() {
   const candidates = [displaySol, ex.solucion, ...(ex.soluciones_alternativas || [])];
   if (isCloze && ex.palabra_objetivo) candidates.unshift(ex.palabra_objetivo);
 
-  const userNorm = normalize(rawInput);
-  const matchedCandidate = candidates.find(cand => cand && normalize(cand) === userNorm);
+  const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput);
+  const matchedCandidate = candidates.find(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
   const answerLang = isToSpanish ? "es-ES" : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
@@ -2609,8 +2999,26 @@ async function checkAnswer() {
     ? `<details class="rule-collapse"><summary>📌 Ver regla gramatical</summary><p>${escapeHtml(generalRule)}</p></details>`
     : "";
 
+  // Tolerancia fonética/léxica para reconocimiento de voz (>= 80% de palabras acertadas)
+  if (isVoice && !matchedCandidate) {
+    const solWords = normalizeSpokenNumbers(displaySol).split(/\s+/).filter(Boolean);
+    const { matchedCount } = alignWordHunks(normalizeSpokenNumbers(rawInput), normalizeSpokenNumbers(displaySol));
+    const ratio = solWords.length > 0 ? matchedCount / solWords.length : 0;
+    if (ratio >= 0.8) {
+      playSfx("ok");
+      if (!state.isRetryPass) state.sessionHits++;
+      el.feedbackPanel.classList.add("correct");
+      el.feedbackTitle.textContent = "✅ ¡Bien pronunciado!";
+      el.diffOutput.innerHTML = `<div style="font-size:0.84rem; color:var(--text-muted);">Escuchado: "${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
+      el.feedbackExplanation.innerHTML = ruleHtml;
+      renderNativeBox("", "");
+      return;
+    }
+  }
+
   if (matchedCandidate) {
-    state.sessionHits++;
+    playSfx("ok");
+    if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
     el.feedbackTitle.textContent = "✅ ¡Exacto!";
     el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToSpanish, solEs);
@@ -2629,7 +3037,7 @@ async function checkAnswer() {
 
   const localEval = runLocalPedagogicalEval(rawInput, compareTarget, ex);
 
-  if (state.aiKey && navigator.onLine) {
+  if (state.aiKey && navigator.onLine && !isWordBank) {
     el.feedbackTitle.textContent = "🤖 Analizando...";
     el.diffOutput.innerHTML = escapeHtml(rawInput);
     el.feedbackExplanation.innerHTML = "";
@@ -2642,7 +3050,8 @@ async function checkAnswer() {
       const finalSolEs = ai.traduccion_es || solEs;
 
       if (ai.veredicto === "correcto") {
-        state.sessionHits++;
+        playSfx("ok");
+        if (!state.isRetryPass) state.sessionHits++;
         const okDisplay = (isCloze && ex.frase_con_hueco && rawInput.trim().split(/\s+/).length <= 3)
           ? buildClozeFilledSentence(ex, rawInput)
           : rawInput;
@@ -2651,8 +3060,14 @@ async function checkAnswer() {
         el.feedbackExplanation.innerHTML = ruleHtml;
         if (!isToSpanish) speakText(okDisplay, 0.95);
       } else {
-        if (ai.veredicto === "casi") state.sessionHits++;
-        else state.sessionErrors++;
+        if (ai.veredicto === "casi") {
+          playSfx("ok");
+          if (!state.isRetryPass) state.sessionHits++;
+        } else {
+          playSfx("err");
+          if (!state.isRetryPass) state.sessionErrors++;
+          queueMissedExerciseForRetry(rawEx);
+        }
         const finalSol = ai.correccion || displaySol;
         const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
         el.feedbackTitle.textContent = ai.veredicto === "casi" ? "⚠️ ¡Casi!" : "❌ Revisa estos puntos";
@@ -2671,15 +3086,19 @@ async function checkAnswer() {
       return;
     } catch (err) {
       console.warn("Fallback offline local:", err);
+      showToast("IA no disponible ahora, evaluado en modo offline.", "warn");
     }
   }
 
   if (localEval.verdict === "casi") {
-    state.sessionHits++;
+    playSfx("ok");
+    if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("almost");
     el.feedbackTitle.textContent = "⚠️ ¡Casi! Pequeña errata";
   } else {
-    state.sessionErrors++;
+    playSfx("err");
+    if (!state.isRetryPass) state.sessionErrors++;
+    queueMissedExerciseForRetry(rawEx);
     el.feedbackPanel.classList.add("incorrect");
     el.feedbackTitle.textContent = "❌ Revisa estos puntos";
     if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
@@ -2902,7 +3321,7 @@ function buildSRSClozeData(card) {
   const rawSentence = card.ejemplo || card.target || "";
   const tokens = rawSentence.trim().split(/\s+/);
   if (tokens.length >= 2) {
-    const stopWords = new Set(["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"]);
+    const stopWords = new Set(getLangRules().stop_words || ["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"]);
     let bestWord = "";
     tokens.forEach(tok => {
       const clean = cleanToken(tok);
@@ -2976,6 +3395,45 @@ function getSRSDistractors(card) {
   ["agua", "café", "tiempo", "trabajar", "necesitar", "hoy", "cerca", "amigo"].forEach(pushWord);
   return shuffle(wordPool).slice(0, 2);
 }
+
+function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
+  const userNorm = normalize(val);
+  if (!userNorm) return { status: "incorrecto", diffHtml: "", items: [] };
+
+  const targets = [card.target];
+  if (clozeData) {
+    targets.unshift(clozeData.answerWord);
+    targets.push(clozeData.fullSentence);
+  } else {
+    const cardSpanNorm = normalize(card.spanish || "");
+    if (cardSpanNorm) {
+      state.vocabList.forEach(v => {
+        if (normalize(v.traduccion || "") === cardSpanNorm) targets.push(v.palabra);
+      });
+      state.srsCards.forEach(c => {
+        if (normalize(c.spanish || "") === cardSpanNorm) targets.push(c.target);
+      });
+    }
+  }
+
+  const exactHit = targets.find(t => t && normalize(t) === userNorm);
+  if (exactHit) {
+    return { status: "correcto", matchedWord: exactHit, diffHtml: "", items: [] };
+  }
+
+  const bestTarget = clozeData
+    ? (val.trim().split(/\s+/).length <= 2 ? clozeData.answerWord : clozeData.fullSentence)
+    : targets[0];
+
+  const evalRes = runLocalPedagogicalEval(val, bestTarget, { tipo: clozeData ? "hueco_activo" : "produccion_intencion" });
+  return {
+    status: evalRes.verdict,
+    matchedWord: val,
+    diffHtml: evalRes.userDiffHtml,
+    items: evalRes.items
+  };
+}
+
 function renderSRSView() {
   const due = getDueSRSCards();
   const total = state.srsCards.length;
@@ -3000,6 +3458,7 @@ function renderSRSView() {
     if (state.srsPracticeAll) {
       state.srsPracticeAll = false;
       state.srsIndex = 0;
+      playSfx("fanfare");
       el.reviewSessionArea.innerHTML = `
         <div class="intro-card" style="text-align:center;">
           <div class="celebrate-trophy">🎉</div>
@@ -3017,7 +3476,13 @@ function renderSRSView() {
   const card = due[state.srsIndex];
   const box = card.box || 1;
   const clozeData = box === 2 ? buildSRSClozeData(card) : null;
-  const modeLabel = box === 1 ? "Caja 1 · Oído" : (box === 2 && clozeData) ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
+  const modeLabel = box === 1
+    ? "Caja 1 · Oído"
+    : (box === 2 && clozeData)
+      ? "Caja 2 · Hueco"
+      : box === 5
+        ? "Caja 5 · Dominada"
+        : `Caja ${box} · Producción`;
 
   if (box === 1) {
     const distractors = getSRSDistractors(card);
@@ -3048,7 +3513,7 @@ function renderSRSView() {
           if (b.dataset.ok === "1") b.classList.add("correct-pick");
           else if (b === btn) b.classList.add("wrong-pick");
         });
-        handleSRSResult(card, isOk);
+        handleSRSResult(card, { status: isOk ? "correcto" : "incorrecto", diffHtml: "", items: [] });
       });
     });
   } else if (box === 2 && clozeData) {
@@ -3066,7 +3531,7 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, isSRSInputCorrect(val, card, clozeData), val);
+      handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, clozeData), val);
     });
   } else {
     el.reviewSessionArea.innerHTML = `
@@ -3083,66 +3548,66 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, isSRSInputCorrect(val, card, null), val);
+      handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, null), val);
     });
   }
 }
 
-function isSRSInputCorrect(val, card, clozeData = null) {
-  const userNorm = normalize(val);
-  if (!userNorm) return false;
-  if (userNorm === normalize(card.target)) return true;
+function handleSRSResult(card, evalResult, userText = "") {
+  const status = typeof evalResult === "string" ? evalResult : evalResult.status;
+  const isPass = status === "correcto" || status === "casi";
+  playSfx(isPass ? "ok" : "err");
 
-  if (clozeData) {
-    if (userNorm === normalize(clozeData.answerWord)) return true;
-    if (userNorm === normalize(clozeData.fullSentence)) return true;
-    return false;
-  }
-
-  const cardSpanNorm = normalize(card.spanish || "");
-  if (!cardSpanNorm) return false;
-
-  const synonyms = new Set();
-  state.vocabList.forEach(v => {
-    if (normalize(v.traduccion || "") === cardSpanNorm) synonyms.add(normalize(v.palabra));
-  });
-  state.srsCards.forEach(c => {
-    if (normalize(c.spanish || "") === cardSpanNorm) synonyms.add(normalize(c.target));
-  });
-  return synonyms.has(userNorm);
-}
-
-function handleSRSResult(card, isOk, userText = "") {
   const realIdx = state.srsCards.findIndex(c => c.id === card.id);
+  let newBox = 1;
   if (realIdx >= 0) {
-    if (isOk) {
-      const nextBox = Math.min(4, (state.srsCards[realIdx].box || 1) + 1);
-      state.srsCards[realIdx].box = nextBox;
-      state.srsCards[realIdx].dueAt = Date.now() + SRS_INTERVALS_MS[nextBox];
+    if (status === "correcto") {
+      newBox = Math.min(5, (state.srsCards[realIdx].box || 1) + 1);
+      state.srsCards[realIdx].box = newBox;
+      state.srsCards[realIdx].dueAt = Date.now() + SRS_INTERVALS_MS[newBox];
+    } else if (status === "casi") {
+      newBox = state.srsCards[realIdx].box || 1;
+      state.srsCards[realIdx].dueAt = Date.now() + SRS_INTERVALS_MS[newBox];
     } else {
+      newBox = 1;
       state.srsCards[realIdx].box = 1;
       state.srsCards[realIdx].dueAt = Date.now();
     }
     saveLanguageState();
     updateBadges();
   }
+
   speakCustom(card.target, card.langCode, 0.95);
   const fb = document.getElementById("srs-feedback");
-  fb.classList.remove("hidden", "correct", "incorrect");
-  fb.classList.add(isOk ? "correct" : "incorrect");
-  const nextIntervalDays = isOk ? Math.round(SRS_INTERVALS_MS[state.srsCards[realIdx]?.box || 2] / (24 * 3600 * 1000)) : 0;
-  const usedSynonym = isOk && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
+  fb.classList.remove("hidden", "correct", "almost", "incorrect");
+  fb.classList.add(status === "correcto" ? "correct" : status === "casi" ? "almost" : "incorrect");
+
+  const nextIntervalDays = isPass ? Math.round(SRS_INTERVALS_MS[newBox] / (24 * 3600 * 1000)) : 0;
+  const headerTitle = status === "correcto"
+    ? (newBox === 5 ? "🌟 ¡Palabra dominada! (Caja 5 · 30d)" : `✅ Subes a Caja ${newBox} (próximo repaso en ${nextIntervalDays}d)`)
+    : status === "casi"
+      ? `⚠️ ¡Casi! Pequeña errata (mantienes Caja ${newBox} · ${nextIntervalDays}d)`
+      : "❌ Vuelve a Caja 1 para reforzar";
+
+  const usedSynonym = status === "correcto" && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
+  const diffSection = evalResult.diffHtml ? `<div style="margin-bottom:0.35rem;">${evalResult.diffHtml}</div>` : "";
+  const diagSection = (evalResult.items && evalResult.items.length)
+    ? `<ul class="diag-list" style="margin-top:0.5rem;">${evalResult.items.map(it => `<li>${it}</li>`).join("")}</ul>`
+    : "";
+
   fb.innerHTML = `
-    <div class="feedback-header"><h4>${isOk ? `✅ Subes a Caja ${state.srsCards[realIdx]?.box} (próximo repaso en ${nextIntervalDays}d)` : "❌ Vuelve a Caja 1 para reforzar"}</h4></div>
+    <div class="feedback-header"><h4>${headerTitle}</h4></div>
+    ${diffSection}
     ${renderSolAudioRow(card.target, card.langCode)}
     <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
       ${usedSynonym ? `<span style="color:var(--success);">✓ Tu respuesta "${escapeHtml(userText)}" también es válida · </span>` : ""}
       ${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
+    ${diagSection}
     <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">Siguiente</button>
   `;
   document.getElementById("btn-srs-next").addEventListener("click", () => {
-    if (state.srsPracticeAll || !isOk) state.srsIndex++;
+    if (state.srsPracticeAll || !isPass) state.srsIndex++;
     renderSRSView();
   });
 }
@@ -3150,30 +3615,71 @@ function handleSRSResult(card, isOk, userText = "") {
 // === CUADERNO VIVO ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
+    const boxMap = new Map();
+    state.srsCards.forEach(c => boxMap.set(c.id, c.box || 1));
+
     const query = state.notebookSearch.toLowerCase().trim();
-    const filtered = state.vocabList.filter(v => !query || v.palabra.toLowerCase().includes(query) || v.traduccion.toLowerCase().includes(query));
+    const filtered = state.vocabList.filter(v => {
+      const matchesText = !query || v.palabra.toLowerCase().includes(query) || v.traduccion.toLowerCase().includes(query);
+      if (!matchesText) return false;
+      const box = boxMap.get(v.key) || 1;
+      if (state.notebookFilter === "weak") return box === 1;
+      if (state.notebookFilter === "mastered") return box >= 4;
+      return true;
+    });
+
     if (!filtered.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${query ? "Sin resultados." : "Las palabras nuevas de este idioma aparecerán aquí."}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${query || state.notebookFilter !== "all" ? "Sin palabras en este filtro." : "Las palabras nuevas de este idioma aparecerán aquí."}</p>`;
       return;
     }
-    el.notebookEntries.innerHTML = filtered.map(v => `
-      <div class="acc-item">
-        <div class="acc-header">
-          <div class="acc-title-group"><span class="acc-main">${escapeHtml(v.palabra)}</span><span class="acc-sub">— ${escapeHtml(v.traduccion)}</span></div>
-          <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
-        </div>
-        <div class="acc-body">
-          <div class="acc-meta-row">
-            <span class="cat-chip">${escapeHtml(v.categoria)}</span>
-            ${v.genero ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
-            ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
-            ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
-            ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
+
+    const drillBtnHtml = (state.notebookFilter === "weak" && filtered.length >= 3)
+      ? `<button id="btn-drill-weak-vocab" class="btn-primary full-btn" style="margin-bottom:0.75rem; padding:0.65rem;">⚡ Practicar estas ${Math.min(8, filtered.length)} palabras débiles</button>`
+      : "";
+
+    el.notebookEntries.innerHTML = drillBtnHtml + filtered.map(v => {
+      const box = boxMap.get(v.key) || 1;
+      const boxCls = box >= 4 ? "b45" : box >= 2 ? "b23" : "b1";
+      return `
+        <div class="acc-item">
+          <div class="acc-header">
+            <div class="acc-title-group">
+              <span class="acc-main">${escapeHtml(v.palabra)}</span>
+              <span class="acc-sub">— ${escapeHtml(v.traduccion)}</span>
+              <span class="box-pill ${boxCls}">Caja ${box}</span>
+            </div>
+            <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
           </div>
-          ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(v.ejemplo_es || "")}</small></div><button class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}">🔊</button></div>` : ""}
+          <div class="acc-body">
+            <div class="acc-meta-row">
+              <span class="cat-chip">${escapeHtml(v.categoria)}</span>
+              ${v.genero ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
+              ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
+              ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
+              ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
+            </div>
+            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(v.ejemplo_es || "")}</small></div><button class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}">🔊</button></div>` : ""}
+          </div>
         </div>
-      </div>
-    `).join("");
+      `;
+    }).join("");
+
+    document.getElementById("btn-drill-weak-vocab")?.addEventListener("click", () => {
+      const slice = shuffle(filtered).slice(0, 8);
+      const allKnown = getKnownAndLoadedVocab();
+      const exercises = [];
+      const matchEx = makeMatchExercise(slice.slice(0, 5), "texto_traduccion");
+      if (matchEx) exercises.push(matchEx);
+      slice.slice(0, 4).forEach(v => {
+        const cloze = makeClozeFromVocab(v);
+        if (cloze) exercises.push(cloze);
+        else exercises.push(makeOidoFromVocab(v, allKnown));
+      });
+      slice.slice(0, 3).forEach(v => {
+        exercises.push(makeSentenceProduction({ objetivo: v.palabra, es: v.traduccion }));
+      });
+      startNotebookMiniDrill("Repaso de palabras débiles", exercises.filter(isValidExercise));
+    });
     return;
   }
 
@@ -3182,7 +3688,7 @@ function renderNotebook() {
       el.notebookEntries.innerHTML = `<p class="empty-state">Los verbos y reglas de este idioma aparecerán aquí.</p>`;
       return;
     }
-    el.notebookEntries.innerHTML = state.notebook.map(entry => `
+    el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => `
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group">
@@ -3194,9 +3700,19 @@ function renderNotebook() {
         <div class="acc-body">
           <p style="color:var(--text-muted); margin-bottom:0.5rem;">${escapeHtml(entry.teoria?.regla_clave || "")}</p>
           ${renderVerbsTablesHtml(entry)}
+          ${entry.verbos?.length ? `<button class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}" style="margin-top:0.75rem; padding:0.55rem; font-size:0.86rem;">⚡ Practicar estos verbos</button>` : ""}
         </div>
       </div>
     `).join("");
+
+    el.notebookEntries.querySelectorAll(".btn-drill-verbs").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const entry = state.notebook[Number(btn.dataset.nbIdx)];
+        if (!entry) return;
+        const verbExercises = shuffle(makeVerbClozesFromUnit(entry)).filter(isValidExercise);
+        startNotebookMiniDrill(`Gimnasio: ${entry.titulo}`, verbExercises);
+      });
+    });
     return;
   }
 
@@ -3244,6 +3760,20 @@ function setupEventListeners() {
     hideWordTooltip();
   });
 
+  window.addEventListener("popstate", () => {
+    if (!el.guideModal.classList.contains("hidden")) {
+      el.guideModal.classList.add("hidden");
+      return;
+    }
+    if (!el.aiModal.classList.contains("hidden")) {
+      el.aiModal.classList.add("hidden");
+      return;
+    }
+    if (!el.activeLessonView.classList.contains("hidden")) {
+      exitLesson();
+    }
+  });
+
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (!el.btnCheckAnswer.classList.contains("hidden")) checkAnswer(); }
   });
@@ -3255,7 +3785,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-force-update")?.addEventListener("click", async () => {
-    if (!navigator.onLine) return alert("Estás sin conexión. Usando la versión guardada offline.");
+    if (!navigator.onLine) return showToast("Estás sin conexión. Usando la versión guardada offline.", "warn");
     if ("serviceWorker" in navigator) {
       const regs = await navigator.serviceWorker.getRegistrations();
       await Promise.all(regs.map(r => r.update()));
@@ -3265,10 +3795,26 @@ function setupEventListeners() {
 
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
+    const sfxEl = document.getElementById("toggle-sfx");
+    if (sfxEl) sfxEl.checked = isSfxEnabled();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
     el.aiStatusMsg.textContent = state.aiKey ? "Tutor IA activo en este dispositivo." : "Modo 100 % offline activo.";
     el.aiModal.classList.remove("hidden");
+  });
+
+  document.getElementById("toggle-sfx")?.addEventListener("change", (e) => {
+    localStorage.setItem("lc_sfx_enabled", e.target.checked ? "1" : "0");
+    if (e.target.checked) playSfx("ok");
+  });
+
+  document.getElementById("btn-export-backup")?.addEventListener("click", exportProgressBackup);
+  document.getElementById("btn-import-backup")?.addEventListener("click", () => {
+    document.getElementById("input-import-file")?.click();
+  });
+  document.getElementById("input-import-file")?.addEventListener("change", (e) => {
+    importProgressBackup(e.target.files?.[0]);
+    e.target.value = "";
   });
 
   document.getElementById("btn-test-voice")?.addEventListener("click", () => {
@@ -3293,6 +3839,7 @@ function setupEventListeners() {
     }
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
+    showToast("Ajustes guardados.", "ok", 1800);
   });
 
   document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
@@ -3301,6 +3848,7 @@ function setupEventListeners() {
     el.aiApiKeyInput.value = "";
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
+    showToast("Tutor IA desactivado.", "info", 1800);
   });
 
   el.langSelector.addEventListener("change", () => loadCourseIndex(el.langSelector.value));
@@ -3309,8 +3857,21 @@ function setupEventListeners() {
   document.getElementById("btn-exit-lesson").addEventListener("click", exitLesson);
   el.btnPlayNormal.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 1.0));
   el.btnPlaySlow.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 0.7));
-  el.btnCantListen.addEventListener("click", () => { state.cantListenMode = true; window.speechSynthesis.cancel(); renderCurrentExercise(); });
-  el.btnCantSpeak.addEventListener("click", () => { state.cantSpeakMode = true; stopSpeechRecognition(); renderCurrentExercise(); });
+
+  el.btnCantListen.addEventListener("click", () => {
+    state.cantListenMode = !state.cantListenMode;
+    window.speechSynthesis.cancel();
+    showToast(state.cantListenMode ? "Audio desactivado temporalmente." : "Audio reactivado.", "info", 1800);
+    renderCurrentExercise();
+  });
+
+  el.btnCantSpeak.addEventListener("click", () => {
+    state.cantSpeakMode = !state.cantSpeakMode;
+    stopSpeechRecognition();
+    showToast(state.cantSpeakMode ? "Micrófono desactivado temporalmente." : "Micrófono reactivado.", "info", 1800);
+    renderCurrentExercise();
+  });
+
   el.btnClozeHint.addEventListener("click", showClozeHint);
   el.btnRecord.addEventListener("click", toggleSpeechRecognition);
   el.btnCheckAnswer.addEventListener("click", checkAnswer);
@@ -3322,22 +3883,23 @@ function setupEventListeners() {
   el.btnToggleNotebookPeek.addEventListener("click", () => openUnitGuide(state.activeUnit));
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
-  el.btnClearData?.addEventListener("click", () => {
+  el.btnClearData?.addEventListener("click", async () => {
     const langName = state.course ? state.course.idioma_nombre : "este idioma";
-    if (confirm(`¿Reiniciar progreso, cuaderno y repaso solo de ${langName}?`)) {
-      state.completedNodes = [];
-      state.nodeProgress = {};
-      state.recentSentences = [];
-      state.notebook = [];
-      state.vocabList = [];
-      state.srsCards = [];
-      state.srsPracticeAll = false;
-      state.srsIndex = 0;
-      saveLanguageState();
-      updateBadges();
-      renderNotebook();
-      renderSRSView();
-      renderRoadmap();
-    }
+    const ok = await showConfirmModal(`Se borrará tu progreso, cuaderno y repaso solo de ${langName}.`, "Reiniciar progreso");
+    if (!ok) return;
+    state.completedNodes = [];
+    state.nodeProgress = {};
+    state.recentSentences = [];
+    state.notebook = [];
+    state.vocabList = [];
+    state.srsCards = [];
+    state.srsPracticeAll = false;
+    state.srsIndex = 0;
+    saveLanguageState();
+    updateBadges();
+    renderNotebook();
+    renderSRSView();
+    renderRoadmap();
+    showToast(`Progreso de ${langName} reiniciado.`, "ok");
   });
 }

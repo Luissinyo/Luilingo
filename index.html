@@ -6,7 +6,7 @@
   <title>LinguaCore</title>
   <meta name="theme-color" content="#0b0f19" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=23" />
+  <link rel="stylesheet" href="styles.css?v=26" />
 </head>
 <body>
   <header class="topbar">
@@ -110,6 +110,12 @@
 
         <!-- MOLDE SINTÁCTICO -->
         <div id="mold-box" class="mold-container hidden"></div>
+
+        <!-- BANCO DE PALABRAS (FICHAS TÁCTILES) -->
+        <div id="word-bank-box" class="word-bank-wrap hidden">
+          <div id="word-bank-answer" class="word-bank-answer" aria-label="Frase construida"></div>
+          <div id="word-bank-pool" class="word-bank-pool" aria-label="Fichas disponibles"></div>
+        </div>
 
         <!-- INPUT DE TEXTO -->
         <div id="text-input-area">
@@ -227,13 +233,39 @@
         <option value="gemini-4-neon">gemini-4-neon (Rápido)</option>
       </select>
       <p id="ai-status-msg" class="modal-status"></p>
+      <label class="modal-label" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.9rem; cursor:pointer;">
+        <span>🔔 Efectos de sonido</span>
+        <input type="checkbox" id="toggle-sfx" checked style="width:auto; transform:scale(1.2);" />
+      </label>
+
+      <label class="modal-label">💾 Copia de seguridad de tu progreso</label>
+      <div style="display:flex; gap:0.5rem; margin-bottom:1rem;">
+        <button id="btn-export-backup" class="btn-secondary" style="flex:1; padding:0.5rem; font-size:0.84rem;">📤 Exportar</button>
+        <button id="btn-import-backup" class="btn-secondary" style="flex:1; padding:0.5rem; font-size:0.84rem;">📥 Importar</button>
+        <input type="file" id="input-import-file" accept=".json" class="hidden" />
+      </div>
       <div class="modal-actions">
         <button id="btn-remove-ai" class="link-danger">Desactivar IA</button>
         <button id="btn-save-ai" class="btn-primary">Guardar</button>
       </div>
     </div>
   </div>
+<!-- TOASTS Y MODAL DE CONFIRMACIÓN -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
-  <script src="app.js?v=23"></script>
+  <div id="confirm-modal" class="modal hidden">
+    <div class="modal-content" style="max-width:380px;">
+      <div class="modal-header">
+        <h3 id="confirm-modal-title">Confirmar</h3>
+        <button id="btn-confirm-cancel-x" class="btn-close">✕</button>
+      </div>
+      <p id="confirm-modal-msg" class="modal-desc" style="margin-bottom:1.2rem;"></p>
+      <div class="modal-actions">
+        <button id="btn-confirm-cancel" class="btn-secondary" style="padding:0.6rem 1rem;">Cancelar</button>
+        <button id="btn-confirm-ok" class="btn-primary" style="padding:0.6rem 1.1rem;">Aceptar</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js?v=26"></script>
 </body>
 </html>
