@@ -647,9 +647,7 @@ async function loadCatalogAndActiveCourse() {
     const data = await res.json();
     state.catalog = Array.isArray(data.cursos) ? data.cursos : [];
 
-    el.langSelector.innerHTML = state.catalog
-      .map(c => `<option value="${escapeHtml(c.ruta)}">${c.bandera || ""} ${escapeHtml(c.nombre)}</option>`)
-      .join("");
+    refreshCourseSelectorLabels();
 
     const savedBase = localStorage.getItem("lc_active_course_dir");
     const validSaved = state.catalog.some(c => c.ruta === savedBase);
