@@ -17,6 +17,19 @@ const RUNTIME_ES_HINTS = new Set([
   "mucho", "gusto", "espana", "agua", "cafe", "tiempo", "hoy", "manana", "ayer"
 ]);
 
+const COMMON_EN_GLOSSARY = {
+  "in": "en / dentro de", "on": "en / sobre", "at": "en / a", "to": "a / hacia",
+  "for": "para / por", "with": "con", "without": "sin", "of": "de", "from": "de / desde",
+  "and": "y", "but": "pero", "or": "o", "so": "así que / tan", "because": "porque",
+  "if": "si", "when": "cuando", "where": "donde", "what": "qué", "who": "quién",
+  "why": "por qué", "how": "cómo", "a": "un / una", "an": "un / una",
+  "the": "el / la / los / las", "my": "mi / mis", "your": "tu / tus",
+  "his": "su (de él)", "her": "su (de ella)", "our": "nuestro/a", "their": "su (de ellos)",
+  "today": "hoy", "tomorrow": "mañana", "yesterday": "ayer", "now": "ahora",
+  "here": "aquí", "there": "allí / ahí", "very": "muy", "really": "realmente / muy",
+  "always": "siempre", "never": "nunca", "sometimes": "a veces", "often": "a menudo"
+};
+
 const state = {
   catalog: [],
   activeCourseBase: "",
@@ -343,12 +356,17 @@ function writeLangBucket(langCode, bucket) {
 function loadLanguageState(langCode) {
   state.activeLangKey = langCode;
   const bucket = readLangBucket(langCode);
+  const cleanVocab = bucket.vocabList.filter(v => v.traduccion && !v.traduccion.startsWith("("));
+  const cleanSrs = bucket.srsCards.filter(c => c.spanish && !c.spanish.startsWith("("));
+  const hadDirty = cleanVocab.length !== bucket.vocabList.length || cleanSrs.length !== bucket.srsCards.length;
+
   state.completedNodes = bucket.completedNodes;
   state.nodeProgress = bucket.nodeProgress;
   state.recentSentences = bucket.recentSentences;
   state.notebook = bucket.notebook;
-  state.vocabList = bucket.vocabList;
-  state.srsCards = bucket.srsCards;
+  state.vocabList = cleanVocab;
+  state.srsCards = cleanSrs;
+  if (hadDirty) saveLanguageState();
 }
 
 function saveLanguageState() {
@@ -624,9 +642,17 @@ function countUnknownWords(sentence) {
   return count;
 }
 
+function getFallbackMeaning(lowWord) {
+  const base = getBaseGlossary()[lowWord];
+  if (base) return base;
+  if ((state.course?.idioma_codigo || "").toLowerCase().startsWith("en")) {
+    return COMMON_EN_GLOSSARY[lowWord] || "";
+  }
+  return "";
+}
+
 function buildGlossaryForSentence(sentence) {
   const loadedVocab = getKnownAndLoadedVocab();
-  const baseGloss = getBaseGlossary();
   const extraGloss = state.activeUnit?.glosario_extra || {};
   const glosario = {};
 
@@ -634,12 +660,13 @@ function buildGlossaryForSentence(sentence) {
     const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
     if (!clean) return;
     const hit = loadedVocab.find(v => v.palabra.replace(/[’']/g, "'").toLowerCase() === clean);
-    if (hit) {
+    if (hit && hit.traduccion && !hit.traduccion.startsWith("(")) {
       glosario[clean] = { traduccion: hit.traduccion, ipa: hit.ipa || "", aprox: hit.aprox || "" };
     } else if (extraGloss[clean]) {
       glosario[clean] = extraGloss[clean];
-    } else if (baseGloss[clean]) {
-      glosario[clean] = { traduccion: baseGloss[clean] };
+    } else {
+      const fb = getFallbackMeaning(clean);
+      if (fb) glosario[clean] = { traduccion: fb };
     }
   });
   return glosario;
@@ -652,11 +679,13 @@ function registerPendingDiscoveredWord(rawWord, entry) {
 
   const traduccion = typeof entry === "string"
     ? entry
-    : (entry?.traduccion || getBaseGlossary()[low] || "");
+    : (entry?.traduccion || getFallbackMeaning(low) || "");
+
+  if (!traduccion || traduccion.startsWith("(")) return;
 
   state.pendingDiscoveredWords.set(low, {
     palabra: clean.length > 1 && clean === clean.toUpperCase() ? clean : (clean === "I" ? "I" : low),
-    traduccion: traduccion || "(Vista en contexto)",
+    traduccion,
     ipa: typeof entry === "object" ? (entry?.ipa || "") : "",
     aprox: typeof entry === "object" ? (entry?.aprox || "") : "",
     categoria: "Descubierta"
@@ -770,11 +799,14 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
   document.querySelectorAll(".word-token.active-word").forEach(n => n.classList.remove("active-word"));
   targetEl.classList.add("active-word");
 
-  const newBadge = isNew ? `<div class="tt-new-badge">✨ Nueva · Se guarda en Cuaderno</div>` : "";
   const lookupKey = rawWord.replace(/[’']/g, "'").toLowerCase();
+  const fallback = getFallbackMeaning(lookupKey);
+  const hasRealTranslation = Boolean(entry || fallback);
+  const newBadge = isNew
+    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva · Se guarda en Cuaderno" : "✨ Palabra nueva"}</div>`
+    : "";
 
   if (!entry) {
-    const fallback = getBaseGlossary()[lookupKey];
     el.wordTooltip.innerHTML = fallback
       ? `${newBadge}<div class="tt-trans">${escapeHtml(fallback)}</div>`
       : `${newBadge}<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
@@ -1170,7 +1202,7 @@ function makeMatchExercise(vocabPool, modo = "texto_traduccion") {
   shuffle(vocabPool).forEach(v => {
     const w = (v.palabra || "").trim();
     const t = (v.traduccion || "").trim();
-    if (w && t && !seenW.has(w.toLowerCase()) && !seenT.has(t.toLowerCase())) {
+    if (w && t && !t.startsWith("(") && !seenW.has(w.toLowerCase()) && !seenT.has(t.toLowerCase())) {
       seenW.add(w.toLowerCase());
       seenT.add(t.toLowerCase());
       unique.push(v);
@@ -2032,7 +2064,13 @@ function renderCurrentExercise() {
   } else if (rawEx.tipo === "hueco_activo" || rawEx.tipo === "hueco_verbo") {
     const isVerb = rawEx.tipo === "hueco_verbo";
     setBadgeStyle(isVerb ? "Conjugar verbo" : "Completar", isVerb ? "tag-verb" : "tag-prod");
-    el.exercisePrompt.textContent = rawEx.prompt || (isVerb ? "Conjuga el verbo en el hueco:" : "Completa el hueco:");
+    let cleanPrompt = rawEx.prompt || (isVerb ? "Conjuga el verbo en el hueco:" : "Completa el hueco:");
+    if (isVerb && /\([^)]+\)\s*\.\.\./.test(cleanPrompt)) {
+      cleanPrompt = rawEx.solucion_es
+        ? `Conjuga el verbo: "${rawEx.solucion_es}"`
+        : "Conjuga el verbo entre paréntesis:";
+    }
+    el.exercisePrompt.textContent = cleanPrompt;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
     renderClozeInteractive(el.clozeSentence, rawEx.frase_con_hueco, isVerb ? (rawEx.infinitivo || "") : "");
@@ -2101,18 +2139,33 @@ function renderCurrentExercise() {
     }
     el.userAnswer.focus();
   } else if (rawEx.tipo === "pronunciacion") {
-    el.targetSentenceBox.classList.remove("hidden");
-    renderInteractiveSentence(el.targetSentenceBox, rawEx.audio_texto, rawEx.glosario, true);
-    if (!state.cantListenMode) {
-      el.audioControls.classList.remove("hidden");
-      el.btnCantListen.classList.remove("hidden");
-    }
     if (state.cantSpeakMode) {
-      setBadgeStyle("Escritura", "tag-prod");
-      el.exercisePrompt.textContent = `Escribe de memoria en ${state.course.idioma_nombre}:`;
+      el.targetSentenceBox.classList.add("hidden");
+      const spanishHint = getExerciseSpanishTranslation(rawEx);
+      if (spanishHint) {
+        setBadgeStyle("Traducir", "tag-prod");
+        el.exercisePrompt.textContent = `Traduce al ${state.course.idioma_nombre}:`;
+        el.moldBox.textContent = spanishHint;
+        el.moldBox.classList.remove("hidden");
+      } else {
+        setBadgeStyle("Dictado", "tag-audio");
+        el.exercisePrompt.textContent = `Escucha y escribe en ${state.course.idioma_nombre}:`;
+      }
+      if (!state.cantListenMode) {
+        el.audioControls.classList.remove("hidden");
+        el.btnCantListen.classList.remove("hidden");
+        speakText(rawEx.audio_texto, 0.98);
+      }
       el.textInputArea.classList.remove("hidden");
+      el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
       el.userAnswer.focus();
     } else {
+      el.targetSentenceBox.classList.remove("hidden");
+      renderInteractiveSentence(el.targetSentenceBox, rawEx.audio_texto, rawEx.glosario, true);
+      if (!state.cantListenMode) {
+        el.audioControls.classList.remove("hidden");
+        el.btnCantListen.classList.remove("hidden");
+      }
       setBadgeStyle("Pronunciar", "tag-speak");
       el.exercisePrompt.textContent = "Lee y repite en voz alta:";
       el.btnCantSpeak.classList.remove("hidden");
@@ -2287,7 +2340,7 @@ function lookupMeaning(word, ex) {
   }
   const hit = getKnownAndLoadedVocab().find(v => v.palabra.toLowerCase() === key);
   if (hit && hit.traduccion) return hit.traduccion;
-  return getBaseGlossary()[key] || null;
+  return getFallbackMeaning(key) || null;
 }
 
 function formatWordWithMeaning(word, ex) {
