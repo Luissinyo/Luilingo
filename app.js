@@ -4,9 +4,255 @@ const SRS_INTERVALS_MS = {
   1: 24 * 3600 * 1000,       // Caja 1: 1 día
   2: 3 * 24 * 3600 * 1000,   // Caja 2: 3 días
   3: 7 * 24 * 3600 * 1000,   // Caja 3: 7 días
-  4: 15 * 24 * 3600 * 1000,   // Caja 4: 15 días
+  4: 15 * 24 * 3600 * 1000,  // Caja 4: 15 días
   5: 30 * 24 * 3600 * 1000   // Caja 5: 30 días (Dominada)
 };
+
+const UI_STRINGS = {
+  es: {
+    tab_path: "Ruta",
+    tab_notebook: "Cuaderno",
+    tab_review: "Repaso",
+    loading_lesson: "Cargando lección...",
+    btn_hint: "💡 Pista",
+    btn_listen: "🔊 Escuchar",
+    btn_slow: "🐢 Lento",
+    wb_hint: "Ordena las fichas",
+    wb_clear: "↺ Limpiar",
+    ph_write_here: "Escribe aquí...",
+    btn_mic: "🎤 Pulsar y hablar",
+    mic_ready: "Pulsa el micrófono para pronunciar",
+    btn_check: "Comprobar",
+    native_label: "💡 Nativo:",
+    btn_continue: "Continuar",
+    ph_chat: "Escribe o habla...",
+    btn_send: "Enviar",
+    btn_finish_lesson: "Completar lección",
+    nb_vocab: "Vocabulario",
+    nb_grammar: "Verbos y Reglas",
+    nb_connectors: "Conectores",
+    ph_search: "Buscar palabra o significado...",
+    filter_all: "Todas",
+    filter_weak: "⚠️ Débiles",
+    filter_mastered: "🌟 Dominadas",
+    btn_reset_progress: "Reiniciar progreso guardado",
+    guide_title: "Guía de unidad",
+    settings_title: "Ajustes",
+    lbl_ui_lang: "🌐 Idioma de la interfaz",
+    lbl_theme: "🎨 Apariencia",
+    theme_dark: "🌌 Noche profunda",
+    theme_light: "☀️ Claro",
+    lbl_tts_voice: "🗣️ Voz de lectura del dispositivo",
+    lbl_sfx: "🔔 Efectos de sonido",
+    lbl_backup: "💾 Copia de seguridad",
+    btn_export: "📤 Exportar",
+    btn_import: "📥 Importar",
+    lbl_ai_tutor: "🤖 Tutor IA (Opcional · Google AI Studio)",
+    desc_ai_tutor: "Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.",
+    btn_disable_ai: "Desactivar IA",
+    btn_save: "Guardar",
+    btn_cancel: "Cancelar",
+    btn_accept: "Aceptar",
+    btn_guide: "📖 Guía",
+    skip_stage: "⚡ Saltar hasta aquí",
+    start_node: "EMPEZAR",
+    round_badge: "RONDA {a}/{b}",
+    goal_today: "Meta hoy: {a}/{b}",
+    day_one: "día",
+    day_many: "días",
+    active_words: "Activas:",
+    mastered_words: "dominadas",
+    offline_ready: "✓ Listo offline",
+    offline_save: "📥 Guardar offline",
+    offline_update: "🔄 Actualizar offline",
+    btn_next: "Siguiente",
+    srs_up_to_date: "Estás al día",
+    srs_practice_all: "⚡ Repasar adelantado ({n})",
+    srs_empty: "Aún no tienes palabras en tu cola de repaso. Completa el primer nodo para empezar.",
+    nb_empty_vocab: "Las palabras nuevas de este idioma aparecerán aquí.",
+    nb_empty_filter: "Sin palabras en este filtro.",
+    nb_empty_grammar: "Los verbos y reglas de este idioma aparecerán aquí.",
+    nb_empty_connectors: "Aún no has desbloqueado conectores en este idioma.",
+    drill_weak_btn: "⚡ Practicar estas {n} palabras débiles",
+    drill_verbs_btn: "⚡ Practicar estos verbos",
+    box_label: "Caja {n}",
+    exact_ok: "✅ ¡Exacto!",
+    almost_ok: "⚠️ ¡Casi! Pequeña errata",
+    almost_accents: "⚠️ ¡Casi! Revisa las tildes o signos",
+    review_points: "❌ Revisa estos puntos",
+    rule_summary: "📌 Ver regla gramatical",
+    back_to_path: "Volver a la Ruta",
+    next_round_btn: "Siguiente ronda ({a}/{b}) →",
+    stat_accuracy: "Precisión",
+    stat_rounds: "Rondas",
+    stat_new: "Nuevas"
+  },
+  en: {
+    tab_path: "Path",
+    tab_notebook: "Notebook",
+    tab_review: "Review",
+    loading_lesson: "Loading lesson...",
+    btn_hint: "💡 Hint",
+    btn_listen: "🔊 Listen",
+    btn_slow: "🐢 Slow",
+    wb_hint: "Arrange the tiles",
+    wb_clear: "↺ Clear",
+    ph_write_here: "Type here...",
+    btn_mic: "🎤 Tap to speak",
+    mic_ready: "Tap the mic to pronounce",
+    btn_check: "Check",
+    native_label: "💡 Native:",
+    btn_continue: "Continue",
+    ph_chat: "Type or speak...",
+    btn_send: "Send",
+    btn_finish_lesson: "Complete lesson",
+    nb_vocab: "Vocabulary",
+    nb_grammar: "Verbs & Rules",
+    nb_connectors: "Connectors",
+    ph_search: "Search word or meaning...",
+    filter_all: "All",
+    filter_weak: "⚠️ Weak",
+    filter_mastered: "🌟 Mastered",
+    btn_reset_progress: "Reset saved progress",
+    guide_title: "Unit guide",
+    settings_title: "Settings",
+    lbl_ui_lang: "🌐 Interface language",
+    lbl_theme: "🎨 Appearance",
+    theme_dark: "🌌 Deep night",
+    theme_light: "☀️ Light",
+    lbl_tts_voice: "🗣️ Device reading voice",
+    lbl_sfx: "🔔 Sound effects",
+    lbl_backup: "💾 Progress backup",
+    btn_export: "📤 Export",
+    btn_import: "📥 Import",
+    lbl_ai_tutor: "🤖 AI Tutor (Optional · Google AI Studio)",
+    desc_ai_tutor: "Enable it to evaluate creative sentences and open chats. Without a key, the app works 100% offline.",
+    btn_disable_ai: "Disable AI",
+    btn_save: "Save",
+    btn_cancel: "Cancel",
+    btn_accept: "Confirm",
+    btn_guide: "📖 Guide",
+    skip_stage: "⚡ Jump here",
+    start_node: "START",
+    round_badge: "ROUND {a}/{b}",
+    goal_today: "Today's goal: {a}/{b}",
+    day_one: "day",
+    day_many: "days",
+    active_words: "Active:",
+    mastered_words: "mastered",
+    offline_ready: "✓ Offline ready",
+    offline_save: "📥 Save offline",
+    offline_update: "🔄 Update offline",
+    btn_next: "Next",
+    srs_up_to_date: "You're all caught up",
+    srs_practice_all: "⚡ Practice ahead ({n})",
+    srs_empty: "No cards in your review queue yet. Complete the first node to start.",
+    nb_empty_vocab: "New words from this language will appear here.",
+    nb_empty_filter: "No words match this filter.",
+    nb_empty_grammar: "Verbs and grammar rules will appear here.",
+    nb_empty_connectors: "No connectors unlocked in this language yet.",
+    drill_weak_btn: "⚡ Practice these {n} weak words",
+    drill_verbs_btn: "⚡ Practice these verbs",
+    box_label: "Box {n}",
+    exact_ok: "✅ Spot on!",
+    almost_ok: "⚠️ Almost! Minor typo",
+    almost_accents: "⚠️ Almost! Watch accents/diacritics",
+    review_points: "❌ Check these points",
+    rule_summary: "📌 View grammar rule",
+    back_to_path: "Back to Path",
+    next_round_btn: "Next round ({a}/{b}) →",
+    stat_accuracy: "Accuracy",
+    stat_rounds: "Rounds",
+    stat_new: "New"
+  },
+  cs: {
+    tab_path: "Trasa",
+    tab_notebook: "Zápisník",
+    tab_review: "Opakování",
+    loading_lesson: "Načítání lekce...",
+    btn_hint: "💡 Nápověda",
+    btn_listen: "🔊 Poslechnout",
+    btn_slow: "🐢 Pomalu",
+    wb_hint: "Seřaď kartičky",
+    wb_clear: "↺ Vymazat",
+    ph_write_here: "Piš zde...",
+    btn_mic: "🎤 Klepni a mluv",
+    mic_ready: "Klepni na mikrofon a vyslov",
+    btn_check: "Zkontrolovat",
+    native_label: "💡 Rodilý mluvčí:",
+    btn_continue: "Pokračovat",
+    ph_chat: "Piš nebo mluv...",
+    btn_send: "Odeslat",
+    btn_finish_lesson: "Dokončit lekci",
+    nb_vocab: "Slovíčka",
+    nb_grammar: "Slovesa a pravidla",
+    nb_connectors: "Spojky",
+    ph_search: "Hledat slovo nebo význam...",
+    filter_all: "Vše",
+    filter_weak: "⚠️ Slabá",
+    filter_mastered: "🌟 Zvládnutá",
+    btn_reset_progress: "Resetovat uložený postup",
+    guide_title: "Průvodce lekcí",
+    settings_title: "Nastavení",
+    lbl_ui_lang: "🌐 Jazyk rozhraní",
+    lbl_theme: "🎨 Vzhled",
+    theme_dark: "🌌 Tmavý režim",
+    theme_light: "☀️ Světlý režim",
+    lbl_tts_voice: "🗣️ Hlas čtení zařízení",
+    lbl_sfx: "🔔 Zvukové efekty",
+    lbl_backup: "💾 Záloha postupu",
+    btn_export: "📤 Exportovat",
+    btn_import: "📥 Importovat",
+    lbl_ai_tutor: "🤖 AI lektor (Volitelné · Google AI Studio)",
+    desc_ai_tutor: "Aktivuj pro hodnocení volných vět a konverzaci. Bez klíče funguje aplikace 100% offline.",
+    btn_disable_ai: "Vypnout AI",
+    btn_save: "Uložit",
+    btn_cancel: "Zrušit",
+    btn_accept: "Potvrdit",
+    btn_guide: "📖 Průvodce",
+    skip_stage: "⚡ Přeskočit sem",
+    start_node: "ZAČÍT",
+    round_badge: "KOLO {a}/{b}",
+    goal_today: "Dnešní cíl: {a}/{b}",
+    day_one: "den",
+    day_many: "dní",
+    active_words: "Aktivní:",
+    mastered_words: "zvládnuto",
+    offline_ready: "✓ Připraveno offline",
+    offline_save: "📥 Uložit offline",
+    offline_update: "🔄 Aktualizovat offline",
+    btn_next: "Další",
+    srs_up_to_date: "Máš hotovo",
+    srs_practice_all: "⚡ Procvičit dopředu ({n})",
+    srs_empty: "Zatím nemáš žádná slovíčka k opakování. Dokonči první uzel.",
+    nb_empty_vocab: "Nová slovíčka z tohoto jazyka se zobrazí zde.",
+    nb_empty_filter: "Žádná slovíčka v tomto filtru.",
+    nb_empty_grammar: "Slovesa a pravidla se zobrazí zde.",
+    nb_empty_connectors: "Zatím žádné odemčené spojky.",
+    drill_weak_btn: "⚡ Procvičit {n} slabých slovíček",
+    drill_verbs_btn: "⚡ Procvičit tato slovesa",
+    box_label: "Box {n}",
+    exact_ok: "✅ Přesně tak!",
+    almost_ok: "⚠️ Skoro! Drobný překlep",
+    almost_accents: "⚠️ Skoro! Zkontroluj diakritiku",
+    review_points: "❌ Zkontroluj tyto body",
+    rule_summary: "📌 Zobrazit gramatické pravidlo",
+    back_to_path: "Zpět na trasu",
+    next_round_btn: "Další kolo ({a}/{b}) →",
+    stat_accuracy: "Přesnost",
+    stat_rounds: "Kola",
+    stat_new: "Nová"
+  }
+};
+
+function t(key, vars = {}) {
+  const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
+  let str = dict[key] || UI_STRINGS.es[key] || key;
+  Object.entries(vars).forEach(([k, v]) => {
+    str = str.replace(new RegExp(`\\{${k}\\}`, "g"), String(v));
+  });
+  return str;
+}
 
 const RUNTIME_ES_HINTS = new Set([
   "hola", "adios", "gracias", "por", "favor", "buenos", "buenas", "dias", "tardes", "noches",
@@ -18,59 +264,64 @@ const RUNTIME_ES_HINTS = new Set([
   "mucho", "gusto", "espana", "agua", "cafe", "tiempo", "hoy", "manana", "ayer"
 ]);
 
-const COMMON_EN_GLOSSARY = {
-  "in": { traduccion: "en / dentro de", ipa: "/ɪn/", aprox: "in", categoria: "Preposición", ejemplo: "I live in Spain.", ejemplo_es: "Vivo en España." },
-  "on": { traduccion: "en / sobre", ipa: "/ɒn/", aprox: "on", categoria: "Preposición", ejemplo: "The book is on the table.", ejemplo_es: "El libro está sobre la mesa." },
-  "at": { traduccion: "en / a", ipa: "/æt/", aprox: "at", categoria: "Preposición", ejemplo: "I am at home.", ejemplo_es: "Estoy en casa." },
-  "to": { traduccion: "a / hacia", ipa: "/tuː/", aprox: "tu", categoria: "Preposición", ejemplo: "Nice to meet you.", ejemplo_es: "Mucho gusto en conocerte." },
-  "for": { traduccion: "para / por", ipa: "/fɔː/", aprox: "for", categoria: "Preposición", ejemplo: "This is for you.", ejemplo_es: "Esto es para ti." },
-  "with": { traduccion: "con", ipa: "/wɪð/", aprox: "uid", categoria: "Preposición", ejemplo: "I am with my friend.", ejemplo_es: "Estoy con mi amigo." },
-  "without": { traduccion: "sin", ipa: "/wɪˈðaʊt/", aprox: "uidaut", categoria: "Preposición", ejemplo: "Coffee without sugar, please.", ejemplo_es: "Café sin azúcar, por favor." },
-  "of": { traduccion: "de", ipa: "/ɒv/", aprox: "ov", categoria: "Preposición", ejemplo: "A cup of tea.", ejemplo_es: "Una taza de té." },
-  "from": { traduccion: "de / desde", ipa: "/frɒm/", aprox: "from", categoria: "Preposición", ejemplo: "I am from Spain.", ejemplo_es: "Soy de España." },
-  "and": { traduccion: "y", ipa: "/ænd/", aprox: "and", categoria: "Conector", ejemplo: "You and I are friends.", ejemplo_es: "Tú y yo somos amigos." },
-  "but": { traduccion: "pero", ipa: "/bʌt/", aprox: "bat", categoria: "Conector", ejemplo: "I am tired, but happy.", ejemplo_es: "Estoy cansado, pero feliz." },
-  "or": { traduccion: "o", ipa: "/ɔː/", aprox: "or", categoria: "Conector", ejemplo: "Tea or coffee?", ejemplo_es: "¿Té o café?" },
-  "so": { traduccion: "así que / tan", ipa: "/səʊ/", aprox: "sou", categoria: "Conector", ejemplo: "It is cold, so I stay home.", ejemplo_es: "Hace frío, así que me quedo en casa." },
-  "because": { traduccion: "porque", ipa: "/bɪˈkɒz/", aprox: "bikoz", categoria: "Conector", ejemplo: "I study because I like it.", ejemplo_es: "Estudio porque me gusta." },
-  "if": { traduccion: "si", ipa: "/ɪf/", aprox: "if", categoria: "Conector", ejemplo: "Call me if you need help.", ejemplo_es: "Llámame si necesitas ayuda." },
-  "when": { traduccion: "cuando / cuándo", ipa: "/wen/", aprox: "uen", categoria: "Conector", ejemplo: "When are you free?", ejemplo_es: "¿Cuándo estás libre?" },
-  "where": { traduccion: "donde / dónde", ipa: "/weə/", aprox: "uea", categoria: "Adverbio", ejemplo: "Where are you from?", ejemplo_es: "¿De dónde eres?" },
-  "what": { traduccion: "qué / lo que", ipa: "/wɒt/", aprox: "uot", categoria: "Pronombre", ejemplo: "What is your name?", ejemplo_es: "¿Cómo te llamas?" },
-  "who": { traduccion: "quién", ipa: "/huː/", aprox: "ju", categoria: "Pronombre", ejemplo: "Who is he?", ejemplo_es: "¿Quién es él?" },
-  "why": { traduccion: "por qué", ipa: "/waɪ/", aprox: "uai", categoria: "Adverbio", ejemplo: "Why are you tired?", ejemplo_es: "¿Por qué estás cansado?" },
-  "how": { traduccion: "cómo", ipa: "/haʊ/", aprox: "jau", categoria: "Adverbio", ejemplo: "How are you?", ejemplo_es: "¿Cómo estás?" },
-  "a": { traduccion: "un / una", ipa: "/ə/", aprox: "a", categoria: "Artículo", ejemplo: "It is a nice day.", ejemplo_es: "Es un buen día." },
-  "an": { traduccion: "un / una", ipa: "/æn/", aprox: "an", categoria: "Artículo", ejemplo: "She is an engineer.", ejemplo_es: "Ella es ingeniera." },
-  "the": { traduccion: "el / la / los / las", ipa: "/ðə/", aprox: "de", categoria: "Artículo", ejemplo: "The city is very big.", ejemplo_es: "La ciudad es muy grande." },
-  "my": { traduccion: "mi / mis", ipa: "/maɪ/", aprox: "mai", categoria: "Determinante", ejemplo: "My name is Luis.", ejemplo_es: "Mi nombre es Luis." },
-  "your": { traduccion: "tu / tus", ipa: "/jɔː/", aprox: "yor", categoria: "Determinante", ejemplo: "What is your name?", ejemplo_es: "¿Cuál es tu nombre?" },
-  "his": { traduccion: "su (de él)", ipa: "/hɪz/", aprox: "jis", categoria: "Determinante", ejemplo: "His brother is here.", ejemplo_es: "Su hermano está aquí." },
-  "her": { traduccion: "su (de ella)", ipa: "/hɜː/", aprox: "jer", categoria: "Determinante", ejemplo: "Her city is Madrid.", ejemplo_es: "Su ciudad es Madrid." },
-  "our": { traduccion: "nuestro / nuestra", ipa: "/aʊə/", aprox: "aua", categoria: "Determinante", ejemplo: "Our house is small.", ejemplo_es: "Nuestra casa es pequeña." },
-  "their": { traduccion: "su (de ellos)", ipa: "/ðeə/", aprox: "dea", categoria: "Determinante", ejemplo: "Their car is new.", ejemplo_es: "Su coche es nuevo." },
-  "today": { traduccion: "hoy", ipa: "/təˈdeɪ/", aprox: "tudei", categoria: "Adverbio", ejemplo: "I am busy today.", ejemplo_es: "Estoy ocupado hoy." },
-  "tomorrow": { traduccion: "mañana", ipa: "/təˈmɒrəʊ/", aprox: "tumorou", categoria: "Adverbio", ejemplo: "See you tomorrow!", ejemplo_es: "¡Hasta mañana!" },
-  "yesterday": { traduccion: "ayer", ipa: "/ˈjestədeɪ/", aprox: "yesterdei", categoria: "Adverbio", ejemplo: "I was tired yesterday.", ejemplo_es: "Estaba cansado ayer." },
-  "now": { traduccion: "ahora", ipa: "/naʊ/", aprox: "nau", categoria: "Adverbio", ejemplo: "I am ready now.", ejemplo_es: "Estoy listo ahora." },
-  "here": { traduccion: "aquí", ipa: "/hɪə/", aprox: "jia", categoria: "Adverbio", ejemplo: "Come here, please.", ejemplo_es: "Ven aquí, por favor." },
-  "there": { traduccion: "allí / ahí", ipa: "/ðeə/", aprox: "dea", categoria: "Adverbio", ejemplo: "My friend is there.", ejemplo_es: "Mi amigo está allí." },
-  "very": { traduccion: "muy", ipa: "/ˈveri/", aprox: "veri", categoria: "Adverbio", ejemplo: "It is very good.", ejemplo_es: "Es muy bueno." },
-  "really": { traduccion: "realmente / muy", ipa: "/ˈrɪəli/", aprox: "riali", categoria: "Adverbio", ejemplo: "It is really nice.", ejemplo_es: "Es realmente agradable." },
-  "always": { traduccion: "siempre", ipa: "/ˈɔːlweɪz/", aprox: "olueis", categoria: "Adverbio", ejemplo: "She is always happy.", ejemplo_es: "Ella siempre está feliz." },
-  "never": { traduccion: "nunca", ipa: "/ˈnevə/", aprox: "neva", categoria: "Adverbio", ejemplo: "I am never late.", ejemplo_es: "Nunca llego tarde." },
-  "sometimes": { traduccion: "a veces", ipa: "/ˈsʌmtaɪmz/", aprox: "samtaims", categoria: "Adverbio", ejemplo: "Sometimes I work from home.", ejemplo_es: "A veces trabajo desde casa." },
-  "often": { traduccion: "a menudo", ipa: "/ˈɒfn/", aprox: "ofen", categoria: "Adverbio", ejemplo: "We often study together.", ejemplo_es: "A menudo estudiamos juntos." }
+const SRS_INSTRUCTION_PREFIX = /^(convierte|cambia|conjuga|transforma|pasa|escribe|exprésalo|completa)\b/i;
+
+const COMMON_GLOSSARIES_BY_LANG = {
+  en: {
+    "in": { traduccion: "en / dentro de", ipa: "/ɪn/", aprox: "in", categoria: "Preposición", ejemplo: "I live in Spain.", ejemplo_es: "Vivo en España." },
+    "on": { traduccion: "en / sobre", ipa: "/ɒn/", aprox: "on", categoria: "Preposición", ejemplo: "The book is on the table.", ejemplo_es: "El libro está sobre la mesa." },
+    "at": { traduccion: "en / a", ipa: "/æt/", aprox: "at", categoria: "Preposición", ejemplo: "I am at home.", ejemplo_es: "Estoy en casa." },
+    "to": { traduccion: "a / hacia", ipa: "/tuː/", aprox: "tu", categoria: "Preposición", ejemplo: "Nice to meet you.", ejemplo_es: "Mucho gusto en conocerte." },
+    "for": { traduccion: "para / por", ipa: "/fɔː/", aprox: "for", categoria: "Preposición", ejemplo: "This is for you.", ejemplo_es: "Esto es para ti." },
+    "with": { traduccion: "con", ipa: "/wɪð/", aprox: "uid", categoria: "Preposición", ejemplo: "I am with my friend.", ejemplo_es: "Estoy con mi amigo." },
+    "without": { traduccion: "sin", ipa: "/wɪˈðaʊt/", aprox: "uidaut", categoria: "Preposición", ejemplo: "Coffee without sugar, please.", ejemplo_es: "Café sin azúcar, por favor." },
+    "of": { traduccion: "de", ipa: "/ɒv/", aprox: "ov", categoria: "Preposición", ejemplo: "A cup of tea.", ejemplo_es: "Una taza de té." },
+    "from": { traduccion: "de / desde", ipa: "/frɒm/", aprox: "from", categoria: "Preposición", ejemplo: "I am from Spain.", ejemplo_es: "Soy de España." },
+    "and": { traduccion: "y", ipa: "/ænd/", aprox: "and", categoria: "Conector", ejemplo: "You and I are friends.", ejemplo_es: "Tú y yo somos amigos." },
+    "but": { traduccion: "pero", ipa: "/bʌt/", aprox: "bat", categoria: "Conector", ejemplo: "I am tired, but happy.", ejemplo_es: "Estoy cansado, pero feliz." },
+    "or": { traduccion: "o", ipa: "/ɔː/", aprox: "or", categoria: "Conector", ejemplo: "Tea or coffee?", ejemplo_es: "¿Té o café?" },
+    "so": { traduccion: "así que / tan", ipa: "/səʊ/", aprox: "sou", categoria: "Conector", ejemplo: "It is cold, so I stay home.", ejemplo_es: "Hace frío, así que me quedo en casa." },
+    "because": { traduccion: "porque", ipa: "/bɪˈkɒz/", aprox: "bikoz", categoria: "Conector", ejemplo: "I study because I like it.", ejemplo_es: "Estudio porque me gusta." },
+    "if": { traduccion: "si", ipa: "/ɪf/", aprox: "if", categoria: "Conector", ejemplo: "Call me if you need help.", ejemplo_es: "Llámame si necesitas ayuda." },
+    "when": { traduccion: "cuando / cuándo", ipa: "/wen/", aprox: "uen", categoria: "Conector", ejemplo: "When are you free?", ejemplo_es: "¿Cuándo estás libre?" },
+    "where": { traduccion: "donde / dónde", ipa: "/weə/", aprox: "uea", categoria: "Adverbio", ejemplo: "Where are you from?", ejemplo_es: "¿De dónde eres?" },
+    "what": { traduccion: "qué / lo que", ipa: "/wɒt/", aprox: "uot", categoria: "Pronombre", ejemplo: "What is your name?", ejemplo_es: "¿Cómo te llamas?" },
+    "who": { traduccion: "quién", ipa: "/huː/", aprox: "ju", categoria: "Pronombre", ejemplo: "Who is he?", ejemplo_es: "¿Quién es él?" },
+    "why": { traduccion: "por qué", ipa: "/waɪ/", aprox: "uai", categoria: "Adverbio", ejemplo: "Why are you tired?", ejemplo_es: "¿Por qué estás cansado?" },
+    "how": { traduccion: "cómo", ipa: "/haʊ/", aprox: "jau", categoria: "Adverbio", ejemplo: "How are you?", ejemplo_es: "¿Cómo estás?" },
+    "a": { traduccion: "un / una", ipa: "/ə/", aprox: "a", categoria: "Artículo", ejemplo: "It is a nice day.", ejemplo_es: "Es un buen día." },
+    "an": { traduccion: "un / una", ipa: "/æn/", aprox: "an", categoria: "Artículo", ejemplo: "She is an engineer.", ejemplo_es: "Ella es ingeniera." },
+    "the": { traduccion: "el / la / los / las", ipa: "/ðə/", aprox: "de", categoria: "Artículo", ejemplo: "The city is very big.", ejemplo_es: "La ciudad es muy grande." },
+    "my": { traduccion: "mi / mis", ipa: "/maɪ/", aprox: "mai", categoria: "Determinante", ejemplo: "My name is Luis.", ejemplo_es: "Mi nombre es Luis." },
+    "your": { traduccion: "tu / tus", ipa: "/jɔː/", aprox: "yor", categoria: "Determinante", ejemplo: "What is your name?", ejemplo_es: "¿Cuál es tu nombre?" },
+    "his": { traduccion: "su (de él)", ipa: "/hɪz/", aprox: "jis", categoria: "Determinante", ejemplo: "His brother is here.", ejemplo_es: "Su hermano está aquí." },
+    "her": { traduccion: "su (de ella)", ipa: "/hɜː/", aprox: "jer", categoria: "Determinante", ejemplo: "Her city is Madrid.", ejemplo_es: "Su ciudad es Madrid." },
+    "our": { traduccion: "nuestro / nuestra", ipa: "/aʊə/", aprox: "aua", categoria: "Determinante", ejemplo: "Our house is small.", ejemplo_es: "Nuestra casa es pequeña." },
+    "their": { traduccion: "su (de ellos)", ipa: "/ðeə/", aprox: "dea", categoria: "Determinante", ejemplo: "Their car is new.", ejemplo_es: "Su coche es nuevo." },
+    "today": { traduccion: "hoy", ipa: "/təˈdeɪ/", aprox: "tudei", categoria: "Adverbio", ejemplo: "I am busy today.", ejemplo_es: "Estoy ocupado hoy." },
+    "tomorrow": { traduccion: "mañana", ipa: "/təˈmɒrəʊ/", aprox: "tumorou", categoria: "Adverbio", ejemplo: "See you tomorrow!", ejemplo_es: "¡Hasta mañana!" },
+    "yesterday": { traduccion: "ayer", ipa: "/ˈjestədeɪ/", aprox: "yesterdei", categoria: "Adverbio", ejemplo: "I was tired yesterday.", ejemplo_es: "Estaba cansado ayer." },
+    "now": { traduccion: "ahora", ipa: "/naʊ/", aprox: "nau", categoria: "Adverbio", ejemplo: "I am ready now.", ejemplo_es: "Estoy listo ahora." },
+    "here": { traduccion: "aquí", ipa: "/hɪə/", aprox: "jia", categoria: "Adverbio", ejemplo: "Come here, please.", ejemplo_es: "Ven aquí, por favor." },
+    "there": { traduccion: "allí / ahí", ipa: "/ðeə/", aprox: "dea", categoria: "Adverbio", ejemplo: "My friend is there.", ejemplo_es: "Mi amigo está allí." },
+    "very": { traduccion: "muy", ipa: "/ˈveri/", aprox: "veri", categoria: "Adverbio", ejemplo: "It is very good.", ejemplo_es: "Es muy bueno." },
+    "really": { traduccion: "realmente / muy", ipa: "/ˈrɪəli/", aprox: "riali", categoria: "Adverbio", ejemplo: "It is really nice.", ejemplo_es: "Es realmente agradable." },
+    "always": { traduccion: "siempre", ipa: "/ˈɔːlweɪz/", aprox: "olueis", categoria: "Adverbio", ejemplo: "She is always happy.", ejemplo_es: "Ella siempre está feliz." },
+    "never": { traduccion: "nunca", ipa: "/ˈnevə/", aprox: "neva", categoria: "Adverbio", ejemplo: "I am never late.", ejemplo_es: "Nunca llego tarde." },
+    "sometimes": { traduccion: "a veces", ipa: "/ˈsʌmtaɪmz/", aprox: "samtaims", categoria: "Adverbio", ejemplo: "Sometimes I work from home.", ejemplo_es: "A veces trabajo desde casa." },
+    "often": { traduccion: "a menudo", ipa: "/ˈɒfn/", aprox: "ofen", categoria: "Adverbio", ejemplo: "We often study together.", ejemplo_es: "A menudo estudiamos juntos." }
+  }
 };
 
 const state = {
-  isOfflineOutdated: false,
-  
+  uiLang: localStorage.getItem("lc_ui_lang") || "es",
+  uiTheme: localStorage.getItem("lc_ui_theme") || "dark",
   catalog: [],
   activeCourseBase: "",
   course: null,
   unitCache: {},
   isCourseOfflineReady: false,
+  isOfflineOutdated: false,
   isDownloadingOffline: false,
   activeLangKey: "",
   activeUnit: null,
@@ -100,6 +351,7 @@ const state = {
   cantSpeakMode: false,
   cantListenMode: false,
   notebookTab: "vocab",
+  notebookFilter: "all",
   notebookSearch: "",
   chatLog: [],
   completedMissions: [],
@@ -203,13 +455,38 @@ const el = {
   guideModalTitle: document.getElementById("guide-modal-title"),
   guideModalBody: document.getElementById("guide-modal-body"),
   aiModal: document.getElementById("ai-modal"),
+  uiLangSelect: document.getElementById("ui-lang-select"),
+  uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
   aiModelSelect: document.getElementById("ai-model-select"),
   aiStatusMsg: document.getElementById("ai-status-msg")
 };
 
+function applyTheme(theme) {
+  const valid = theme === "light" ? "light" : "dark";
+  state.uiTheme = valid;
+  localStorage.setItem("lc_ui_theme", valid);
+  if (valid === "light") document.documentElement.setAttribute("data-theme", "light");
+  else document.documentElement.removeAttribute("data-theme");
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", valid === "light" ? "#f1f5fb" : "#080c15");
+}
+
+function applyTranslations() {
+  document.documentElement.lang = state.uiLang;
+  document.querySelectorAll("[data-i18n]").forEach(node => {
+    node.textContent = t(node.dataset.i18n);
+  });
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(node => {
+    node.placeholder = t(node.dataset.i18nPlaceholder);
+  });
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
+  applyTheme(state.uiTheme);
+  applyTranslations();
+
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
       .then((reg) => reg.update())
@@ -278,10 +555,6 @@ async function loadCourseIndex(basePath) {
     state.srsPracticeAll = false;
     state.srsIndex = 0;
 
-    if (el.btnClearData) {
-      el.btnClearData.textContent = `Reiniciar progreso de ${state.course.idioma_nombre}`;
-    }
-
     if (!el.activeLessonView.classList.contains("hidden")) {
       exitLesson();
     }
@@ -314,7 +587,7 @@ async function loadUnitData(unitMeta) {
   return merged;
 }
 
-// === GESTIÓN OFFLINE ===
+// === GESTIÓN OFFLINE CON CONTROL DE VERSIÓN ===
 async function checkOfflineStatus() {
   state.isCourseOfflineReady = false;
   state.isOfflineOutdated = false;
@@ -377,7 +650,7 @@ async function downloadCourseOffline() {
 }
 
 // =========================================================================
-// ALMACENAMIENTO AISLADO POR IDIOMA (CON RONDAS E HISTORIAL DE FRASES)
+// ALMACENAMIENTO POR IDIOMA Y HÁBITO DIARIO
 // =========================================================================
 
 function getLangBucketKey(langCode) {
@@ -411,8 +684,6 @@ function writeLangBucket(langCode, bucket) {
   if (!langCode) return;
   localStorage.setItem(getLangBucketKey(langCode), JSON.stringify(bucket));
 }
-
-const SRS_INSTRUCTION_PREFIX = /^(convierte|cambia|conjuga|transforma|pasa|escribe|exprésalo|completa)\b/i;
 
 function loadLanguageState(langCode) {
   state.activeLangKey = langCode;
@@ -493,13 +764,9 @@ function recordDailySession() {
     days[today] = Number(days[today] || 0) + 1;
 
     let streak = Number(raw.streak || 0);
-    if (raw.lastActiveDay === today) {
-      streak = Math.max(1, streak);
-    } else if (raw.lastActiveDay === yesterday) {
-      streak += 1;
-    } else {
-      streak = 1;
-    }
+    if (raw.lastActiveDay === today) streak = Math.max(1, streak);
+    else if (raw.lastActiveDay === yesterday) streak += 1;
+    else streak = 1;
 
     localStorage.setItem("lc_daily_activity", JSON.stringify({
       streak,
@@ -562,7 +829,7 @@ function getBaseGlossary() {
   return state.course?.glosario_base || {};
 }
 
-// === CONFETI DE CELEBRACIÓN ===
+// === CONFETI, SONIDOS, TOASTS Y COPIA DE SEGURIDAD ===
 function launchConfetti() {
   let layer = document.getElementById("confetti-layer");
   if (!layer) {
@@ -586,7 +853,7 @@ function launchConfetti() {
   }
   setTimeout(() => { if (layer) layer.innerHTML = ""; }, 3400);
 }
-// === MOTOR DE MICRO-SONIDOS (WEB AUDIO API · 0 KB · OFFLINE) ===
+
 let audioCtx = null;
 
 function isSfxEnabled() {
@@ -615,9 +882,8 @@ function playSfx(type) {
       osc.stop(now + startOffset + dur);
     };
 
-    if (type === "click") {
-      playTone(520, 0, 0.055, "sine", 0.045);
-    } else if (type === "ok") {
+    if (type === "click") playTone(520, 0, 0.055, "sine", 0.045);
+    else if (type === "ok") {
       playTone(587.33, 0, 0.11, "sine", 0.075);
       playTone(880, 0.08, 0.16, "sine", 0.08);
     } else if (type === "err") {
@@ -632,7 +898,6 @@ function playSfx(type) {
   } catch (e) {}
 }
 
-// === TOASTS Y MODAL DE CONFIRMACIÓN PROPIO (SIN alert/confirm NATIVOS) ===
 function showToast(msg, type = "info", duration = 2800) {
   const container = document.getElementById("toast-container");
   if (!container) return;
@@ -674,7 +939,6 @@ function showConfirmModal(message, title = "Confirmar") {
   });
 }
 
-// === EXPORTAR / IMPORTAR COPIA DE SEGURIDAD ===
 function exportProgressBackup() {
   const backup = { version: 1, exportedAt: new Date().toISOString(), data: {} };
   for (let i = 0; i < localStorage.length; i++) {
@@ -713,6 +977,7 @@ function importProgressBackup(file) {
   };
   reader.readAsText(file);
 }
+
 // === VOZ TTS ===
 function getVoicesForLang(langCode) {
   if (!("speechSynthesis" in window)) return [];
@@ -750,7 +1015,7 @@ function populateVoiceSelector() {
   const langCode = state.course ? state.course.idioma_codigo : "en-GB";
   const base = langCode.slice(0, 2).toLowerCase();
   const voices = getVoicesForLang(langCode);
-  el.ttsVoiceSelect.innerHTML = `<option value="">Automática (Nativa del dispositivo)</option>` +
+  el.ttsVoiceSelect.innerHTML = `<option value="">Automática</option>` +
     voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
   el.ttsVoiceSelect.value = state.selectedVoicesByLang[base] || "";
 }
@@ -818,28 +1083,6 @@ function setupTabs() {
   });
 }
 
-function startNotebookMiniDrill(title, customExercises) {
-  if (!customExercises.length) return showToast("No hay suficientes ejercicios para practicar aún.", "warn");
-  openLessonContainer();
-  state.sessionMode = "drill";
-  state.activeUnit = null;
-  state.activeUnitMeta = null;
-  state.activeNode = { titulo: title, rondas: 1 };
-  state.activeNodeMeta = null;
-  state.activeRoundNum = 1;
-  state.activeExercises = customExercises.slice(0, 8);
-  state.currentExerciseIndex = 0;
-  state.rafagaStepIndex = 0;
-  state.sessionHits = 0;
-  state.sessionErrors = 0;
-  state.sessionDiscoveredCount = 0;
-  state.missedExercises = [];
-  state.isRetryPass = false;
-  state.pendingDiscoveredWords.clear();
-  el.phaseExercise.classList.remove("hidden");
-  renderCurrentExercise();
-}
-
 function getFixedCourseUnitMetas() {
   const units = [];
   (state.course?.secciones || []).forEach((sec, secIdx) => {
@@ -861,7 +1104,7 @@ function getKnownAndLoadedVocab() {
 }
 
 // =========================================================================
-// DETECCIÓN ESTRICTA DE PALABRAS DESCONOCIDAS + AUTO-GUARDADO EN CUADERNO
+// DETECCIÓN DE PALABRAS DESCONOCIDAS + ENRIQUECIMIENTO DE GLOSARIO
 // =========================================================================
 
 function getKnownWordsSet() {
@@ -874,13 +1117,14 @@ function getKnownWordsSet() {
     });
   };
 
+  const suffixes = getLangRules().sufijos_flexion || ["s", "es"];
+
   state.vocabList.forEach(v => {
     addTokens(v.palabra);
     if (v.plural) addTokens(v.plural);
     const base = (v.palabra || "").replace(/[’']/g, "'").trim().toLowerCase();
     if (base && !base.includes(" ") && base.length > 2) {
-      known.add(`${base}s`);
-      known.add(`${base}es`);
+      suffixes.forEach(suf => known.add(`${base}${suf}`));
     }
   });
 
@@ -908,18 +1152,16 @@ function isWordKnownByUser(rawWord, knownSet, isFirstWord = false) {
   const low = clean.toLowerCase();
   if (knownSet.has(low)) return true;
 
-  // Ignorar nombres propios que el usuario haya escrito en el chat (ej. "Luis")
   const chatUserNames = new Set();
   state.chatLog.filter(m => m.role === "user").forEach(m => {
     m.text.split(/\s+/).forEach(tok => {
       const c = cleanToken(tok);
-      if (c && /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{1,}$/.test(c)) chatUserNames.add(c.toLowerCase());
+      if (c && /^[A-ZÁÉÍÓÚÑČŘŠŽÝŮÚĚĎŤŇ][a-záéíóúñčřšžýůúěďťň]{1,}$/.test(c)) chatUserNames.add(c.toLowerCase());
     });
   });
   if (chatUserNames.has(low)) return true;
 
-  // Ignorar nombres propios en mitad de frase que no pertenezcan al glosario del idioma
-  if (!isFirstWord && /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+$/.test(clean) && !getFallbackMeaning(low)) {
+  if (!isFirstWord && /^[A-ZÁÉÍÓÚÑČŘŠŽÝŮÚĚĎŤŇ][a-záéíóúñčřšžýůúěďťň]+$/.test(clean) && !getFallbackMeaning(low)) {
     return true;
   }
   return false;
@@ -952,14 +1194,17 @@ function getGlossaryEntry(lowWord) {
       ejemplo_es: raw.ejemplo_es || ""
     };
   }
-  if ((state.course?.idioma_codigo || "").toLowerCase().startsWith("en") && COMMON_EN_GLOSSARY[lowWord]) {
-    const c = COMMON_EN_GLOSSARY[lowWord];
+  const baseLang = (state.course?.idioma_codigo || "").slice(0, 2).toLowerCase();
+  const langDict = COMMON_GLOSSARIES_BY_LANG[baseLang];
+  if (langDict && langDict[lowWord]) {
+    const c = langDict[lowWord];
     return typeof c === "string"
       ? { traduccion: c, ipa: "", aprox: "", categoria: "Vocabulario", plural: "", ejemplo: "", ejemplo_es: "" }
       : { plural: "", ejemplo: "", ejemplo_es: "", ...c };
   }
   return null;
 }
+
 function getFallbackMeaning(lowWord) {
   const entry = getGlossaryEntry(lowWord);
   return entry ? entry.traduccion : "";
@@ -1181,7 +1426,7 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
   }
 
   const newBadge = isNew
-    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva · En Cuaderno" : "✨ Palabra nueva"}</div>`
+    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva" : "✨ Palabra nueva"}</div>`
     : "";
 
   if (!entry) {
@@ -1215,7 +1460,7 @@ function hideWordTooltip() {
 }
 
 // =========================================================================
-// RUTA VISUAL (CON 3 RONDAS POR NODO + SALTO DE ETAPA + OFFLINE)
+// RUTA VISUAL
 // =========================================================================
 
 function renderRoadmap() {
@@ -1230,24 +1475,24 @@ function renderRoadmap() {
 
   const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
   const offlineBtnLabel = state.isOfflineOutdated
-    ? "🔄 Actualizar offline"
+    ? t("offline_update")
     : state.isCourseOfflineReady
-      ? "✓ Listo offline"
-      : "📥 Guardar offline";
+      ? t("offline_ready")
+      : t("offline_save");
 
   const statusBar = document.createElement("div");
   statusBar.className = "course-status-bar";
   statusBar.innerHTML = `
     <div class="daily-strip">
-      <span class="streak-badge">🔥 ${daily.streak} ${daily.streak === 1 ? "día" : "días"}</span>
+      <span class="streak-badge">🔥 ${daily.streak} ${daily.streak === 1 ? t("day_one") : t("day_many")}</span>
       <span class="goal-badge ${daily.todayCount >= daily.dailyGoal ? "done" : ""}">
-        ${daily.todayCount >= daily.dailyGoal ? "✅" : "🎯"} Meta hoy: ${daily.todayCount}/${daily.dailyGoal}
+        ${daily.todayCount >= daily.dailyGoal ? "✅" : "🎯"} ${t("goal_today", { a: daily.todayCount, b: daily.dailyGoal })}
       </span>
     </div>
     <div class="vocab-goal-info">
       <div class="vocab-goal-text">
-        Activas: <strong>${knownCount}</strong> / ${goalWords}
-        ${masteredCount > 0 ? `<span style="color:var(--success);"> · 🌟 ${masteredCount} dominadas</span>` : ""}
+        ${t("active_words")} <strong>${knownCount}</strong> / ${goalWords}
+        ${masteredCount > 0 ? `<span style="color:var(--success);"> · 🌟 ${masteredCount} ${t("mastered_words")}</span>` : ""}
       </div>
       <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
     </div>
@@ -1271,7 +1516,7 @@ function renderRoadmap() {
     if (isStageLocked) {
       const skipBtn = document.createElement("button");
       skipBtn.className = "btn-skip-stage";
-      skipBtn.textContent = "⚡ Saltar hasta aquí";
+      skipBtn.textContent = t("skip_stage");
       skipBtn.addEventListener("click", () => startStagePlacement(secIdx));
       headerBar.appendChild(skipBtn);
     }
@@ -1286,7 +1531,7 @@ function renderRoadmap() {
           <h2>${escapeHtml(unitMeta.titulo)}</h2>
           <p>${escapeHtml(unitMeta.descripcion)}</p>
         </div>
-        <button class="btn-guide">📖 Guía</button>
+        <button class="btn-guide">${t("btn_guide")}</button>
       `;
       banner.querySelector(".btn-guide").addEventListener("click", () => openUnitGuide(unitMeta));
       secDiv.appendChild(banner);
@@ -1306,7 +1551,7 @@ function renderRoadmap() {
           foundFirstIncomplete = true;
         }
 
-        const tooltipText = doneR > 0 ? `RONDA ${doneR + 1}/${totalR}` : "EMPEZAR";
+        const tooltipText = doneR > 0 ? t("round_badge", { a: doneR + 1, b: totalR }) : t("start_node");
         const dotsHtml = totalR > 1 && status !== "locked"
           ? `<div class="node-rounds">${Array.from({ length: totalR }, (_, i) => `<span class="round-dot ${i < doneR ? "filled" : ""}"></span>`).join("")}</div>`
           : "";
@@ -1346,7 +1591,7 @@ async function openUnitGuide(unitMeta) {
       <p class="modal-desc">${escapeHtml(unit.teoria?.regla_clave || "")}</p>
       ${verbsHtml}
       ${unit.teoria?.conectores?.length ? `
-        <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">Conectores</h4>
+        <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">${t("nb_connectors")}</h4>
         ${unit.teoria.conectores.map(con => `
           <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
             <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(con.funcion)})</span> — "${escapeHtml(con.uso)}"
@@ -1356,7 +1601,7 @@ async function openUnitGuide(unitMeta) {
     `;
     el.guideModal.classList.remove("hidden");
   } catch (e) {
-    showToast("Esta unidad aún no está descargada offline. Conéctate a internet o pulsa '📥 Guardar offline'.");
+    showToast("Esta unidad aún no está descargada offline.", "warn");
   }
 }
 
@@ -1382,7 +1627,7 @@ function renderVerbsTablesHtml(unit) {
 
   if (unit.teoria?.tabla_verbo?.conjugaciones?.length) {
     return `
-      <h4 style="font-size:0.85rem; color:var(--accent); margin-bottom:0.4rem;">Verbo clave: ${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
+      <h4 style="font-size:0.85rem; color:var(--accent); margin-bottom:0.4rem;">${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
       <table class="conj-table">
         <tbody>
           ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
@@ -1597,12 +1842,11 @@ function isValidExercise(ex) {
     case "transformacion": return Boolean(ex.base && ex.orden && ex.solucion);
     case "rafaga": return Array.isArray(ex.pasos) && ex.pasos.length > 0;
     case "produccion_intencion": return Boolean(ex.situacion && ex.solucion);
+    case "banco_palabras": return Boolean(ex.situacion && ex.solucion && Array.isArray(ex.fichas) && ex.fichas.length >= 2);
     case "traduccion_lectura": return Boolean(ex.frase_objetivo && ex.solucion);
     case "dictado": return Boolean(ex.audio_texto && ex.solucion);
     case "pronunciacion": return Boolean(ex.audio_texto && ex.solucion);
     case "molde": return Boolean(ex.molde && ex.solucion);
-    case "banco_palabras":
-      return Boolean(ex.situacion && ex.solucion && Array.isArray(ex.fichas) && ex.fichas.length >= 2);
     default: return false;
   }
 }
@@ -1735,6 +1979,7 @@ function makeSentenceProduction(f) {
     version_nativa_es: f.nativa_es || ""
   };
 }
+
 function makeWordBankExercise(f, unitVocab = []) {
   if (!f || !f.objetivo || !f.es) return null;
   const words = f.objetivo.trim().split(/\s+/).map(cleanToken).filter(Boolean);
@@ -1812,9 +2057,7 @@ function getUnitSentences(unit) {
     list.push(clean);
   };
 
-  if (Array.isArray(unit.frases)) {
-    unit.frases.forEach(pushUnique);
-  }
+  if (Array.isArray(unit.frases)) unit.frases.forEach(pushUnique);
   (unit.vocabulario || []).forEach(v => {
     if (v.ejemplo && v.ejemplo_es) {
       pushUnique({ objetivo: v.ejemplo, es: v.ejemplo_es, nota: `'${v.palabra}' = ${v.traduccion}.` });
@@ -1910,7 +2153,6 @@ function composeNodeRoundExercises(unit, node, roundNum) {
 
   let sPtr = 0;
   const nextSentence = () => sentences[sPtr++];
-
   const rol = node.rol || "mixto";
 
   if (roundNum === 1) {
@@ -1990,9 +2232,8 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
       : (unit.verbos || []);
 
   el.phaseBriefing.innerHTML = `
-    <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(node.titulo)} · Ronda ${roundNum}/${getNodeTotalRounds(node)}</span>
+    <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(node.titulo)} · ${t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) })}</span>
     <h3 class="briefing-title">${escapeHtml(unit.titulo)}</h3>
-    <p class="modal-desc">Piezas nuevas que vas a conectar ahora. Cualquier palabra extra en <strong style="color:#fbbf24;">ámbar</strong> podrás tocarla y se guardará sola en tu Cuaderno.</p>
     <div class="briefing-list">
       ${slice.map(v => `
         <div class="briefing-row">
@@ -2012,7 +2253,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
       `).join("")}
     </div>
     ${verbsToShow.length ? renderVerbsTablesHtml({ verbos: verbsToShow }) : ""}
-    <button id="btn-start-from-briefing" class="btn-primary full-btn" style="margin-top:1.15rem;">Empezar práctica (${state.activeExercises.length} pasos)</button>
+    <button id="btn-start-from-briefing" class="btn-primary full-btn" style="margin-top:1.15rem;">${t("btn_continue")} (${state.activeExercises.length})</button>
   `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
@@ -2030,7 +2271,7 @@ async function startStagePlacement(targetSectionIndex) {
   const priorUnitMetas = getFixedCourseUnitMetas().filter(u => u.sectionIndex < targetSectionIndex);
   openLessonContainer();
   el.lessonLoading.classList.remove("hidden");
-  el.lessonLoadingText.textContent = "Preparando prueba de salto de etapa...";
+  el.lessonLoadingText.textContent = t("loading_lesson");
 
   try {
     const loadedUnits = await Promise.all(priorUnitMetas.map(loadUnitData));
@@ -2060,6 +2301,8 @@ async function startStagePlacement(targetSectionIndex) {
     state.rafagaStepIndex = 0;
     state.sessionHits = 0;
     state.sessionErrors = 0;
+    state.missedExercises = [];
+    state.isRetryPass = false;
     state.sessionDiscoveredCount = 0;
 
     el.lessonLoading.classList.add("hidden");
@@ -2067,7 +2310,7 @@ async function startStagePlacement(targetSectionIndex) {
     renderCurrentExercise();
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("No se pudieron cargar las unidades previas. Pulsa '📥 Guardar offline' con conexión.");
+    showToast("Pulsa '📥 Guardar offline' con conexión.", "warn");
     exitLesson();
   }
 }
@@ -2079,6 +2322,8 @@ async function finishPlacementTest() {
 
   if (passed) {
     launchConfetti();
+    playSfx("fanfare");
+    recordDailySession();
     const priorUnitMetas = getFixedCourseUnitMetas().filter(u => u.sectionIndex < state.placementTargetSection);
     for (const um of priorUnitMetas) {
       try {
@@ -2095,23 +2340,22 @@ async function finishPlacementTest() {
 
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🚀</div>
-      <h3 style="margin-bottom:0.35rem;">¡Etapa desbloqueada!</h3>
-      <p class="modal-desc">Has superado la prueba (${state.sessionHits}/${state.activeExercises.length}). El vocabulario y verbos previos se han añadido a tu Cuaderno.</p>
-      <button id="btn-summary-done" class="btn-primary full-btn">Ir a la Ruta</button>
+      <h3 style="margin-bottom:0.35rem;">¡Etapa desbloqueada! (${state.sessionHits}/${state.activeExercises.length})</h3>
+      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:1rem;">${t("back_to_path")}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🎯</div>
-      <h3 style="margin-bottom:0.35rem;">Casi lo logras (${state.sessionHits}/${state.activeExercises.length})</h3>
-      <p class="modal-desc">Necesitas al menos 4 aciertos para saltar la etapa.</p>
-      <button id="btn-summary-done" class="btn-primary full-btn">Volver a la Ruta</button>
+      <h3 style="margin-bottom:0.35rem;">${state.sessionHits}/${state.activeExercises.length}</h3>
+      <p class="modal-desc">Necesitas al menos 4 aciertos.</p>
+      <button id="btn-summary-done" class="btn-primary full-btn">${t("back_to_path")}</button>
     `;
   }
   document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
 }
 
 // =========================================================================
-// INICIO, CELEBRACIÓN Y CIERRE DE LECCIONES
+// INICIO, BUCLE DE RECUPERACIÓN Y CIERRE DE LECCIONES
 // =========================================================================
 
 function openLessonContainer() {
@@ -2137,7 +2381,7 @@ function queueMissedExerciseForRetry(rawEx) {
 async function startNode(unitMeta, nodeMeta) {
   openLessonContainer();
   el.lessonLoading.classList.remove("hidden");
-  el.lessonLoadingText.textContent = `Cargando ${unitMeta.titulo}...`;
+  el.lessonLoadingText.textContent = `${t("loading_lesson")} ${unitMeta.titulo}`;
 
   try {
     const unit = await loadUnitData(unitMeta);
@@ -2187,7 +2431,7 @@ async function startNode(unitMeta, nodeMeta) {
     }
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Esta unidad aún no está guardada offline. Pulsa '📥 Guardar offline' con conexión.", "warn");
+    showToast("Pulsa '📥 Guardar offline' con conexión.", "warn");
     exitLesson();
   }
 }
@@ -2225,7 +2469,6 @@ async function completeCurrentSession() {
     return;
   }
 
-  // Bucle de recuperación: repetir ejercicios fallados antes de cerrar la ronda
   if (state.sessionMode === "node" && state.missedExercises.length > 0) {
     state.isRetryPass = true;
     state.retryTotal = state.missedExercises.length;
@@ -2233,7 +2476,7 @@ async function completeCurrentSession() {
     state.missedExercises = [];
     state.currentExerciseIndex = 0;
     state.rafagaStepIndex = 0;
-    showToast(`🔄 Repasemos tus ${state.retryTotal} fallo(s) para fijarlos`, "warn", 2600);
+    showToast(`🔄 ${state.retryTotal} fallo(s) para repasar`, "warn", 2400);
     renderCurrentExercise();
     return;
   }
@@ -2242,7 +2485,7 @@ async function completeCurrentSession() {
   let updatedR = 1;
   let justCompletedNode = false;
 
-  if (state.activeNode) {
+  if (state.activeNode && state.sessionMode === "node") {
     totalR = getNodeTotalRounds(state.activeNode);
     const prev = getNodeCompletedRounds(state.activeNode);
     updatedR = Math.min(totalR, prev + 1);
@@ -2255,6 +2498,7 @@ async function completeCurrentSession() {
     }
     saveLanguageState();
   }
+
   recordDailySession();
   showLessonCompleteSummary(updatedR, totalR, justCompletedNode);
 }
@@ -2271,31 +2515,31 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 
   const totalAnswered = state.sessionHits + state.sessionErrors;
   const accuracy = totalAnswered > 0 ? Math.round((state.sessionHits / totalAnswered) * 100) : 100;
-  const title = nodeFinished ? "¡Nodo completado!" : `¡Ronda ${doneR}/${totalR} superada!`;
+  const title = nodeFinished ? "🏆 ¡Completado!" : `✨ ${t("round_badge", { a: doneR, b: totalR })}`;
   const trophy = nodeFinished ? "🏆" : accuracy >= 90 ? "🔥" : "✨";
-  const hasMoreRounds = !nodeFinished && doneR < totalR && state.activeUnitMeta && state.activeNodeMeta;
+  const hasMoreRounds = state.sessionMode === "node" && !nodeFinished && doneR < totalR && state.activeUnitMeta && state.activeNodeMeta;
 
   el.phaseSummary.innerHTML = `
     <div class="celebrate-trophy">${trophy}</div>
     <h3 style="font-size:1.3rem; margin-bottom:0.25rem;">${escapeHtml(title)}</h3>
-    <p class="modal-desc">${escapeHtml(state.activeNode?.titulo || "")}${state.isRetryPass ? " · Fallos corregidos ✓" : ""}</p>
+    <p class="modal-desc">${escapeHtml(state.activeNode?.titulo || "")}${state.isRetryPass ? " · ✓" : ""}</p>
     <div class="summary-stats-grid">
       <div class="stat-card stat-green">
         <div class="stat-value">${accuracy}%</div>
-        <div class="stat-label">Precisión</div>
+        <div class="stat-label">${t("stat_accuracy")}</div>
       </div>
       <div class="stat-card">
         <div class="stat-value">${doneR}/${totalR}</div>
-        <div class="stat-label">Rondas</div>
+        <div class="stat-label">${t("stat_rounds")}</div>
       </div>
       <div class="stat-card stat-amber">
         <div class="stat-value">+${state.sessionDiscoveredCount}</div>
-        <div class="stat-label">Nuevas</div>
+        <div class="stat-label">${t("stat_new")}</div>
       </div>
     </div>
     <div style="display:flex; flex-direction:column; gap:0.65rem;">
-      ${hasMoreRounds ? `<button id="btn-next-round-now" class="btn-primary full-btn">Siguiente ronda (${doneR + 1}/${totalR}) →</button>` : ""}
-      <button id="btn-summary-done" class="${hasMoreRounds ? "btn-secondary" : "btn-primary"} full-btn">Volver a la Ruta</button>
+      ${hasMoreRounds ? `<button id="btn-next-round-now" class="btn-primary full-btn">${t("next_round_btn", { a: doneR + 1, b: totalR })}</button>` : ""}
+      <button id="btn-summary-done" class="${hasMoreRounds ? "btn-secondary" : "btn-primary"} full-btn">${t("back_to_path")}</button>
     </div>
   `;
 
@@ -2305,42 +2549,8 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
   document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
 }
 
-function renderWordBankUI() {
-  el.wordBankAnswer.innerHTML = state.wbSelectedTokens.map((tok, idx) => `
-    <button type="button" class="wb-chip in-answer" data-ans-idx="${idx}">${escapeHtml(tok.text)}</button>
-  `).join("");
-
-  const usedIds = new Set(state.wbSelectedTokens.map(t => t.id));
-  el.wordBankPool.innerHTML = state.wbPoolTokens.map(tok => {
-    const isUsed = usedIds.has(tok.id);
-    return `<button type="button" class="wb-chip ${isUsed ? "used" : ""}" data-pool-id="${escapeHtml(tok.id)}" ${isUsed ? "disabled" : ""}>${escapeHtml(tok.text)}</button>`;
-  }).join("");
-
-  el.wordBankAnswer.querySelectorAll("[data-ans-idx]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      if (!el.feedbackPanel.classList.contains("hidden")) return;
-      playSfx("click");
-      const idx = Number(btn.dataset.ansIdx);
-      state.wbSelectedTokens.splice(idx, 1);
-      renderWordBankUI();
-    });
-  });
-
-  el.wordBankPool.querySelectorAll("[data-pool-id]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      if (!el.feedbackPanel.classList.contains("hidden")) return;
-      const tok = state.wbPoolTokens.find(t => t.id === btn.dataset.poolId);
-      if (!tok) return;
-      playSfx("click");
-      speakText(tok.text, 0.98);
-      state.wbSelectedTokens.push(tok);
-      renderWordBankUI();
-    });
-  });
-}
-
 // =========================================================================
-// TABLERO INTERACTIVO DE EMPAREJAR (TEXTO Y AUDIO)
+// TABLERO DE EMPAREJAR Y BANCO DE PALABRAS
 // =========================================================================
 
 function setBadgeStyle(text, cls = "") {
@@ -2427,7 +2637,7 @@ function handleMatchTileClick(ex, btn) {
         else state.sessionErrors++;
         el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
         el.feedbackPanel.classList.add("correct");
-        el.feedbackTitle.textContent = state.matchHadMistake ? "✅ Parejas completadas (repasa tus fallos)" : "✅ ¡Todas las parejas a la primera!";
+        el.feedbackTitle.textContent = t("exact_ok");
         el.diffOutput.innerHTML = ex.pares
           .map(p => `<div style="font-size:0.88rem;"><strong>${escapeHtml(p.audio)}</strong> — ${escapeHtml(p.traduccion)} ${p.aprox ? `<span class="aprox-sound">("${escapeHtml(p.aprox)}")</span>` : ""}</div>`)
           .join("");
@@ -2465,8 +2675,41 @@ function handleMatchTileClick(ex, btn) {
   }
 }
 
+function renderWordBankUI() {
+  el.wordBankAnswer.innerHTML = state.wbSelectedTokens.map((tok, idx) => `
+    <button type="button" class="wb-chip in-answer" data-ans-idx="${idx}">${escapeHtml(tok.text)}</button>
+  `).join("");
+
+  const usedIds = new Set(state.wbSelectedTokens.map(t => t.id));
+  el.wordBankPool.innerHTML = state.wbPoolTokens.map(tok => {
+    const isUsed = usedIds.has(tok.id);
+    return `<button type="button" class="wb-chip ${isUsed ? "used" : ""}" data-pool-id="${escapeHtml(tok.id)}" ${isUsed ? "disabled" : ""}>${escapeHtml(tok.text)}</button>`;
+  }).join("");
+
+  el.wordBankAnswer.querySelectorAll("[data-ans-idx]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (!el.feedbackPanel.classList.contains("hidden")) return;
+      playSfx("click");
+      state.wbSelectedTokens.splice(Number(btn.dataset.ansIdx), 1);
+      renderWordBankUI();
+    });
+  });
+
+  el.wordBankPool.querySelectorAll("[data-pool-id]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (!el.feedbackPanel.classList.contains("hidden")) return;
+      const tok = state.wbPoolTokens.find(t => t.id === btn.dataset.poolId);
+      if (!tok) return;
+      playSfx("click");
+      speakText(tok.text, 0.98);
+      state.wbSelectedTokens.push(tok);
+      renderWordBankUI();
+    });
+  });
+}
+
 // =========================================================================
-// RENDERIZADO DE EJERCICIOS (CON ANIMACIÓN DE TRANSICIÓN)
+// RENDERIZADO DE EJERCICIOS
 // =========================================================================
 
 function triggerStepAnimation() {
@@ -2491,7 +2734,7 @@ function renderCurrentExercise() {
 
   triggerStepAnimation();
   updateProgressBar(state.currentExerciseIndex + 1, list.length);
-  setBadgeStyle(state.isRetryPass ? "🔄 Repaso de fallos" : "Ejercicio", state.isRetryPass ? "tag-retry" : "");
+  setBadgeStyle(state.isRetryPass ? "🔄 Repaso" : "Ejercicio", state.isRetryPass ? "tag-retry" : "");
   el.exercisePrompt.textContent = "";
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
@@ -2500,7 +2743,7 @@ function renderCurrentExercise() {
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
   state.spokenText = "";
-  el.speechTranscript.textContent = "Pulsa el micrófono para pronunciar";
+  el.speechTranscript.textContent = t("mic_ready");
 
   el.introCardArea.classList.add("hidden");
   el.matchBox.classList.add("hidden");
@@ -2546,18 +2789,18 @@ function renderCurrentExercise() {
         <span class="aprox-sound">"${escapeHtml(rawEx.aprox || rawEx.palabra)}"</span>
       </div>
       <div class="audio-bar" style="justify-content:center;">
-        <button id="btn-intro-normal" class="pill-btn">🔊 Escuchar</button>
-        <button id="btn-intro-slow" class="pill-btn">🐢 Lento</button>
+        <button id="btn-intro-normal" class="pill-btn">${t("btn_listen")}</button>
+        <button id="btn-intro-slow" class="pill-btn">${t("btn_slow")}</button>
       </div>
-      <button id="btn-intro-continue" class="btn-primary full-btn">Continuar</button>
+      <button id="btn-intro-continue" class="btn-primary full-btn">${t("btn_continue")}</button>
     `;
     document.getElementById("btn-intro-normal").addEventListener("click", () => speakText(rawEx.palabra, 0.95));
     document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(rawEx.palabra, 0.65));
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
-    setBadgeStyle(state.isRetryPass ? "🔄 Oído" : (state.sessionMode === "placement" ? "Prueba · Oído" : "Oído"), state.isRetryPass ? "tag-retry" : "tag-audio");
-    el.exercisePrompt.textContent = rawEx.prompt || "Escucha y elige el significado:";
+    setBadgeStyle(state.isRetryPass ? "🔄 Oído" : "Oído", state.isRetryPass ? "tag-retry" : "tag-audio");
+    el.exercisePrompt.textContent = rawEx.prompt || "Escucha y elige su significado:";
     el.exerciseActionsBar.classList.add("hidden");
     el.btnCheckAnswer.classList.add("hidden");
 
@@ -2597,7 +2840,7 @@ function renderCurrentExercise() {
     renderClozeInteractive(el.clozeSentence, rawEx.frase_con_hueco, isVerb ? (rawEx.infinitivo || "") : "");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.setAttribute("autocapitalize", rawEx.frase_con_hueco.trim().startsWith("___") ? "sentences" : "off");
-    el.userAnswer.placeholder = isVerb ? "Escribe el verbo conjugado..." : "Escribe la palabra que falta...";
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "transformacion") {
     setBadgeStyle(state.isRetryPass ? "🔄 Transformación" : "Transformación", state.isRetryPass ? "tag-retry" : "tag-verb");
@@ -2608,14 +2851,14 @@ function renderCurrentExercise() {
     el.audioControls.classList.remove("hidden");
     el.btnCantListen.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
-    el.userAnswer.placeholder = `Escribe la frase transformada en ${state.course.idioma_nombre}...`;
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
     speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
     setBadgeStyle(state.isRetryPass ? "🔄 Ráfaga" : "Ráfaga verbal", state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = rawEx.titulo_rafaga || "Construye las variantes:";
     el.rafagaBox.classList.remove("hidden");
-    el.rafagaStepLabel.textContent = `Paso ${state.rafagaStepIndex + 1} de ${rawEx.pasos.length}`;
+    el.rafagaStepLabel.textContent = `${state.rafagaStepIndex + 1} / ${rawEx.pasos.length}`;
     el.rafagaDots.innerHTML = rawEx.pasos.map((_, idx) => {
       const cls = idx < state.rafagaStepIndex ? "done" : idx === state.rafagaStepIndex ? "active" : "";
       return `<span class="rafaga-dot ${cls}"></span>`;
@@ -2623,30 +2866,30 @@ function renderCurrentExercise() {
     el.rafagaPrompt.textContent = ex.prompt_es;
     el.rafagaHint.textContent = ex.pista_es || "";
     el.textInputArea.classList.remove("hidden");
-    el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "produccion_intencion") {
     setBadgeStyle(state.isRetryPass ? "🔄 Producir frase" : "Producir frase", state.isRetryPass ? "tag-retry" : "tag-prod");
     el.exercisePrompt.textContent = rawEx.situacion;
     el.textInputArea.classList.remove("hidden");
-    el.userAnswer.placeholder = `Escribe la frase completa en ${state.course.idioma_nombre}...`;
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "traduccion_lectura") {
     setBadgeStyle(state.isRetryPass ? "🔄 Traducir" : "Traducir", state.isRetryPass ? "tag-retry" : "tag-audio");
-    el.exercisePrompt.textContent = "Traduce al español (toca una palabra si dudas):";
+    el.exercisePrompt.textContent = "Traduce al español:";
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
     el.btnCantListen.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
-    el.userAnswer.placeholder = "Escribe en español...";
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
     speakText(rawEx.frase_objetivo, 1.0);
   } else if (rawEx.tipo === "dictado") {
     if (state.cantListenMode) {
       setBadgeStyle("Completar", "tag-prod");
-      el.exercisePrompt.textContent = `Completa la frase en ${state.course.idioma_nombre}:`;
-      el.moldBox.textContent = rawEx.solucion.replace(/[a-záéíóú]/gi, "_");
+      el.exercisePrompt.textContent = `Completa en ${state.course.idioma_nombre}:`;
+      el.moldBox.textContent = rawEx.solucion.replace(/[a-záéíóúčřšžýůúěďťň]/gi, "_");
       el.moldBox.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
     } else {
@@ -2655,7 +2898,7 @@ function renderCurrentExercise() {
       el.audioControls.classList.remove("hidden");
       el.btnCantListen.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
-      el.userAnswer.placeholder = "Escribe lo que oyes...";
+      el.userAnswer.placeholder = t("ph_write_here");
       speakText(rawEx.audio_texto, 1.0);
     }
     el.userAnswer.focus();
@@ -2678,7 +2921,7 @@ function renderCurrentExercise() {
         speakText(rawEx.audio_texto, 0.98);
       }
       el.textInputArea.classList.remove("hidden");
-      el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
+      el.userAnswer.placeholder = t("ph_write_here");
       el.userAnswer.focus();
     } else {
       el.targetSentenceBox.classList.remove("hidden");
@@ -2698,7 +2941,7 @@ function renderCurrentExercise() {
     el.moldBox.textContent = rawEx.molde;
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
-    el.userAnswer.placeholder = `Escribe en ${state.course.idioma_nombre}...`;
+    el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   }
 }
@@ -2721,13 +2964,13 @@ function handleAudioChoice(ex, pickedIndex) {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
-    el.feedbackTitle.textContent = "✅ Correcto";
+    el.feedbackTitle.textContent = t("exact_ok");
   } else {
     playSfx("err");
     if (!state.isRetryPass) state.sessionErrors++;
     queueMissedExerciseForRetry(ex);
     el.feedbackPanel.classList.add("incorrect");
-    el.feedbackTitle.textContent = "❌ No exactamente";
+    el.feedbackTitle.textContent = t("review_points");
     if (state.sessionMode !== "placement") {
       upsertSRSCard({
         id: `phrase::${ex.audio_texto.toLowerCase()}`,
@@ -2751,21 +2994,13 @@ function handleAudioChoice(ex, pickedIndex) {
   el.feedbackExplanation.textContent = ex.explicacion_error || "";
 }
 
-function normalizeSpokenNumbers(text) {
-  const mapEn = {
-    "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four",
-    "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"
-  };
-  return normalize(text).split(/\s+/).map(w => mapEn[w] || w).join(" ");
-}
-
 function showClozeHint() {
   const ex = getActiveExerciseStep();
   const target = ex.palabra_objetivo || "";
   state.clozeHintLevel++;
-  if (state.clozeHintLevel === 1) el.clozeHintText.textContent = `Empieza por "${target[0]}" (${target.length} letras)`;
-  else if (state.clozeHintLevel === 2) { el.clozeHintText.textContent = `Suena "${ex.aprox || target}" ${ex.ipa ? `(${ex.ipa})` : ""}`; speakText(target, 0.8); }
-  else el.clozeHintText.textContent = `Solución: "${target}"`;
+  if (state.clozeHintLevel === 1) el.clozeHintText.textContent = `"${target[0]}..." (${target.length})`;
+  else if (state.clozeHintLevel === 2) { el.clozeHintText.textContent = `"${ex.aprox || target}" ${ex.ipa ? `(${ex.ipa})` : ""}`; speakText(target, 0.8); }
+  else el.clozeHintText.textContent = `"${target}"`;
 }
 
 function getCurrentAudioText(ex) {
@@ -2781,12 +3016,12 @@ function toggleSpeechRecognition() {
   }, () => {
     state.isRecording = true;
     el.btnRecord.classList.add("recording");
-    el.btnRecord.textContent = "🛑 Escuchando...";
-    el.speechTranscript.textContent = "Habla ahora...";
+    el.btnRecord.textContent = "🛑 ...";
+    el.speechTranscript.textContent = "...";
   }, (errMsg) => {
     state.isRecording = false;
     el.btnRecord.classList.remove("recording");
-    el.btnRecord.textContent = "🎤 Pulsar y hablar";
+    el.btnRecord.textContent = t("btn_mic");
     if (errMsg) el.speechTranscript.textContent = errMsg;
   });
 }
@@ -2828,21 +3063,45 @@ function stopSpeechRecognition() {
   state.isRecording = false;
   state.isChatRecording = false;
   el.btnRecord?.classList.remove("recording");
-  if (el.btnRecord) el.btnRecord.textContent = "🎤 Pulsar y hablar";
+  if (el.btnRecord) el.btnRecord.textContent = t("btn_mic");
   el.btnChatMic?.classList.remove("recording");
 }
 
 // =========================================================================
-// EVALUACIÓN (LOCAL OFFLINE + IA OPCIONAL + TRADUCCIONES COMPLETAS)
+// MOTOR DE REGLAS Y EVALUACIÓN MULTIIDIOMA
 // =========================================================================
 
-function normalize(str) {
-  let s = str.toLowerCase().replace(/[’']/g, "'").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+function expandContractions(str) {
+  let s = str.toLowerCase().replace(/[’']/g, "'");
   const contractions = getLangRules().contracciones || {};
   Object.entries(contractions).forEach(([shortForm, fullForm]) => {
-    s = s.replace(new RegExp(`\\b${shortForm}\\b`, "g"), fullForm);
+    const escaped = shortForm.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    s = s.replace(new RegExp(`(?:^|\\b)${escaped}(?:\\b|$)`, "g"), fullForm);
   });
-  return s.replace(/[¿?¡!.,;:']/g, "").replace(/\s+/g, " ").trim();
+  return s;
+}
+
+function normalize(str) {
+  const expanded = expandContractions(str);
+  return expanded
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[¿?¡!.,;:']/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function normalizeKeepDiacritics(str) {
+  const expanded = expandContractions(str);
+  return expanded
+    .replace(/[¿?¡!.,;:']/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function hasDiacriticMismatch(userStr, solStr) {
+  return normalize(userStr) === normalize(solStr) &&
+    normalizeKeepDiacritics(userStr) !== normalizeKeepDiacritics(solStr);
 }
 
 function cleanToken(w) {
@@ -2948,6 +3207,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
   const isTargetAnswer = ex.tipo !== "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
   const rules = getLangRules();
+  const strictDiacritics = Boolean(rules.diacriticos_estrictos);
 
   const items = [];
   const diffHtmlParts = [];
@@ -2962,9 +3222,22 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
   const pronouns = rules.pronombres || [];
   const articles = rules.articulos || [];
   const preps = rules.preposiciones || [];
+  const suffixes = rules.sufijos_flexion || ["s", "es"];
 
   hunks.forEach(h => {
-    if (h.type === "equal") { diffHtmlParts.push(h.user.map(w => `<span class="word-ok">${escapeHtml(w)}</span>`).join(" ")); return; }
+    if (h.type === "equal") {
+      diffHtmlParts.push(h.user.map((w, idx) => {
+        const sW = h.sol[idx] || w;
+        if (isTargetAnswer && strictDiacritics && hasDiacriticMismatch(w, sW)) {
+          hasAnyDiff = true;
+          items.push(`<strong>Diacríticos:</strong> Revisa las tildes/signos en <code>${escapeHtml(cleanToken(sW))}</code>.`);
+          return `<span class="word-typo">${escapeHtml(w)}</span>`;
+        }
+        return `<span class="word-ok">${escapeHtml(w)}</span>`;
+      }).join(" "));
+      return;
+    }
+
     hasAnyDiff = true;
     if (h.type === "replace") {
       if (h.user.length === 1 && h.sol.length === 1) {
@@ -2978,9 +3251,21 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         onlyMinorTypos = false;
         diffHtmlParts.push(`<span class="word-err">${escapeHtml(uRaw)}</span>`);
         if (isPureOrderError) return;
-        if (isTargetAnswer && (sNorm === uNorm + "s" || sNorm === uNorm + "es")) { items.push(`<strong>Flexión (-s):</strong> Falta la <code>-s</code> final en <code>${escapeHtml(cleanToken(sRaw))}</code>.`); return; }
-        if (isTargetAnswer && (uNorm === sNorm + "s" || uNorm === sNorm + "es")) { items.push(`<strong>Forma base:</strong> Aquí sobra la <code>-s</code> (debe ser <code>${escapeHtml(cleanToken(sRaw))}</code>).`); return; }
-        if (isTargetAnswer && pronouns.includes(uNorm) && pronouns.includes(sNorm)) { items.push(`<strong>Persona:</strong> Has usado ${formatWordWithMeaning(uRaw, ex)} en lugar de ${formatWordWithMeaning(sRaw, ex)}.`); return; }
+
+        const missingSuffix = suffixes.find(suf => sNorm === uNorm + suf);
+        if (isTargetAnswer && missingSuffix) {
+          items.push(`<strong>Flexión (-${escapeHtml(missingSuffix)}):</strong> Falta la terminación en <code>${escapeHtml(cleanToken(sRaw))}</code>.`);
+          return;
+        }
+        const extraSuffix = suffixes.find(suf => uNorm === sNorm + suf);
+        if (isTargetAnswer && extraSuffix) {
+          items.push(`<strong>Forma base:</strong> Aquí sobra la terminación (debe ser <code>${escapeHtml(cleanToken(sRaw))}</code>).`);
+          return;
+        }
+        if (isTargetAnswer && pronouns.includes(uNorm) && pronouns.includes(sNorm)) {
+          items.push(`<strong>Persona:</strong> Has usado ${formatWordWithMeaning(uRaw, ex)} en lugar de ${formatWordWithMeaning(sRaw, ex)}.`);
+          return;
+        }
         items.push(`<strong>${ex.tipo === "hueco_verbo" ? "Conjugación" : "Vocabulario"}:</strong> Has puesto ${formatWordWithMeaning(uRaw, ex)} en lugar de ${formatWordWithMeaning(sRaw, ex)}.`);
       } else {
         onlyMinorTypos = false;
@@ -3027,9 +3312,9 @@ async function evaluateWithGeminiAI(rawInput, ex) {
 Frase con hueco: "${ex.frase_con_hueco}"${ex.infinitivo ? ` (verbo pedido: ${ex.infinitivo})` : ""}
 Frase resultante: "${filled}"
 Palabra orientativa: "${ex.palabra_objetivo || ex.solucion}"
-Si la respuesta del alumno completa el hueco de forma natural y gramaticalmente correcta (incluyendo sinónimos válidos como "thank you"/"thanks" o "bye"/"goodbye"), marca SIEMPRE "veredicto": "correcto".`;
+Si la respuesta del alumno completa el hueco de forma natural y gramaticalmente correcta, marca SIEMPRE "veredicto": "correcto".`;
   } else if (isToSpanish) {
-    extraRules = `TRADUCCIÓN AL ESPAÑOL: Si refleja el significado real de la frase en ${state.course.idioma_nombre}, marca "veredicto": "correcto". NO penalices tildes menores en español ni sinónimos naturales ("esto/este", "ahí/allí", "eres/estás"). Devuelve SIEMPRE "version_nativa": "", "version_nativa_es": "" y "traduccion_es": "".`;
+    extraRules = `TRADUCCIÓN AL ESPAÑOL: Si refleja el significado real de la frase en ${state.course.idioma_nombre}, marca "veredicto": "correcto". Devuelve SIEMPRE "version_nativa": "", "version_nativa_es": "" y "traduccion_es": "".`;
   }
 
   const systemPrompt = `Eres un tutor de idiomas práctico y directo. Evalúa ÚNICAMENTE la "Respuesta del alumno" para un hispanohablante que aprende ${state.course.idioma_nombre}.
@@ -3092,8 +3377,8 @@ function renderSolAudioRow(text, langCode, hideAudio = false, translationEs = ""
     <div class="sol-audio-row">
       <span class="word-ok">${escapeHtml(text)}</span>
       <div style="display:flex; gap:0.3rem;">
-        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar normal">🔊</button>
-        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" title="Escuchar despacio">🐢</button>
+        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}">🔊</button>
+        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}">🐢</button>
       </div>
     </div>
     ${transHtml}
@@ -3107,6 +3392,14 @@ function buildClozeFilledSentence(ex, rawWord) {
     word = word[0].toLowerCase() + word.slice(1);
   }
   return ex.frase_con_hueco.replace("___", word).replace(/\s+([.,!?;:])/g, "$1");
+}
+
+function normalizeSpokenNumbers(text) {
+  const mapEn = {
+    "0": "zero", "1": "one", "2": "two", "3": "three", "4": "four",
+    "5": "five", "6": "six", "7": "seven", "8": "eight", "9": "nine", "10": "ten"
+  };
+  return normalize(text).split(/\s+/).map(w => mapEn[w] || w).join(" ");
 }
 
 async function checkAnswer() {
@@ -3124,7 +3417,7 @@ async function checkAnswer() {
       ? state.wbSelectedTokens.map(t => t.text).join(" ")
       : el.userAnswer.value;
 
-  if (!rawInput.trim()) return showToast(isWordBank ? "Selecciona las fichas antes de comprobar." : "Responde antes de comprobar.", "warn", 1800);
+  if (!rawInput.trim()) return showToast("Responde antes de comprobar.", "warn", 1800);
 
   const isToSpanish = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
@@ -3146,10 +3439,9 @@ async function checkAnswer() {
 
   const generalRule = ex.nota_gramatical || ex.explicacion_error;
   const ruleHtml = generalRule
-    ? `<details class="rule-collapse"><summary>📌 Ver regla gramatical</summary><p>${escapeHtml(generalRule)}</p></details>`
+    ? `<details class="rule-collapse"><summary>${t("rule_summary")}</summary><p>${escapeHtml(generalRule)}</p></details>`
     : "";
 
-  // Tolerancia fonética/léxica para reconocimiento de voz (>= 80% de palabras acertadas)
   if (isVoice && !matchedCandidate) {
     const solWords = normalizeSpokenNumbers(displaySol).split(/\s+/).filter(Boolean);
     const { matchedCount } = alignWordHunks(normalizeSpokenNumbers(rawInput), normalizeSpokenNumbers(displaySol));
@@ -3158,8 +3450,8 @@ async function checkAnswer() {
       playSfx("ok");
       if (!state.isRetryPass) state.sessionHits++;
       el.feedbackPanel.classList.add("correct");
-      el.feedbackTitle.textContent = "✅ ¡Bien pronunciado!";
-      el.diffOutput.innerHTML = `<div style="font-size:0.84rem; color:var(--text-muted);">Escuchado: "${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
+      el.feedbackTitle.textContent = t("exact_ok");
+      el.diffOutput.innerHTML = `<div style="font-size:0.84rem; color:var(--text-muted);">"${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
       el.feedbackExplanation.innerHTML = ruleHtml;
       renderNativeBox("", "");
       return;
@@ -3167,10 +3459,11 @@ async function checkAnswer() {
   }
 
   if (matchedCandidate) {
+    const diacriticWarn = !isToSpanish && !isVoice && !isWordBank && getLangRules().diacriticos_estrictos && hasDiacriticMismatch(rawInput, matchedCandidate);
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
-    el.feedbackPanel.classList.add("correct");
-    el.feedbackTitle.textContent = "✅ ¡Exacto!";
+    el.feedbackPanel.classList.add(diacriticWarn ? "almost" : "correct");
+    el.feedbackTitle.textContent = diacriticWarn ? t("almost_accents") : t("exact_ok");
     el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToSpanish, solEs);
     el.feedbackExplanation.innerHTML = ruleHtml;
     if (!isToSpanish) speakText(displaySol, 0.95);
@@ -3188,7 +3481,7 @@ async function checkAnswer() {
   const localEval = runLocalPedagogicalEval(rawInput, compareTarget, ex);
 
   if (state.aiKey && navigator.onLine && !isWordBank) {
-    el.feedbackTitle.textContent = "🤖 Analizando...";
+    el.feedbackTitle.textContent = "🤖 ...";
     el.diffOutput.innerHTML = escapeHtml(rawInput);
     el.feedbackExplanation.innerHTML = "";
     el.nativeBox.classList.add("hidden");
@@ -3205,7 +3498,7 @@ async function checkAnswer() {
         const okDisplay = (isCloze && ex.frase_con_hueco && rawInput.trim().split(/\s+/).length <= 3)
           ? buildClozeFilledSentence(ex, rawInput)
           : rawInput;
-        el.feedbackTitle.textContent = "✅ ¡Correcto!";
+        el.feedbackTitle.textContent = t("exact_ok");
         el.diffOutput.innerHTML = renderSolAudioRow(okDisplay, answerLang, isToSpanish, finalSolEs);
         el.feedbackExplanation.innerHTML = ruleHtml;
         if (!isToSpanish) speakText(okDisplay, 0.95);
@@ -3220,7 +3513,7 @@ async function checkAnswer() {
         }
         const finalSol = ai.correccion || displaySol;
         const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
-        el.feedbackTitle.textContent = ai.veredicto === "casi" ? "⚠️ ¡Casi!" : "❌ Revisa estos puntos";
+        el.feedbackTitle.textContent = ai.veredicto === "casi" ? t("almost_ok") : t("review_points");
         el.diffOutput.innerHTML = `<div>${aiDiff.userDiffHtml}</div>${renderSolAudioRow(finalSol, answerLang, isToSpanish, finalSolEs)}`;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
@@ -3236,7 +3529,7 @@ async function checkAnswer() {
       return;
     } catch (err) {
       console.warn("Fallback offline local:", err);
-      showToast("IA no disponible ahora, evaluado en modo offline.", "warn");
+      showToast("IA no disponible ahora, evaluado offline.", "warn");
     }
   }
 
@@ -3244,13 +3537,13 @@ async function checkAnswer() {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("almost");
-    el.feedbackTitle.textContent = "⚠️ ¡Casi! Pequeña errata";
+    el.feedbackTitle.textContent = t("almost_ok");
   } else {
     playSfx("err");
     if (!state.isRetryPass) state.sessionErrors++;
     queueMissedExerciseForRetry(rawEx);
     el.feedbackPanel.classList.add("incorrect");
-    el.feedbackTitle.textContent = "❌ Revisa estos puntos";
+    el.feedbackTitle.textContent = t("review_points");
     if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
   }
 
@@ -3332,7 +3625,7 @@ function startConversationPhase() {
   state.completedMissions = [];
   state.localChatTurn = 0;
 
-  el.chatContextEs.textContent = conv.contexto_es || "Completa los objetivos de la charla:";
+  el.chatContextEs.textContent = conv.contexto_es || "";
   renderMissionsBar(conv.misiones || []);
   el.chatHistory.innerHTML = "";
   appendChatBubble("bot", conv.pregunta_inicial, conv.glosario || {});
@@ -3367,6 +3660,7 @@ function appendChatBubble(sender, text, glosario = {}) {
   el.chatHistory.appendChild(bubble);
   el.chatHistory.scrollTop = el.chatHistory.scrollHeight;
 }
+
 async function handleChatSubmit() {
   stopSpeechRecognition();
   commitPendingDiscoveredWords();
@@ -3428,7 +3722,7 @@ Responde SOLO JSON: {"respuesta_bot":"...","misiones_cumplidas_ids":[],"charla_t
     speakText(botReply, 0.98);
     const allDone = misiones.length > 0 && state.completedMissions.length >= misiones.length;
     if (allDone || state.localChatTurn >= localReplies.length) {
-      finishChatSession(`Has completado ${state.completedMissions.length} de ${misiones.length} objetivos.`, conv.ejemplo_nativo, conv.ejemplo_nativo_es || "");
+      finishChatSession(`${state.completedMissions.length}/${misiones.length}`, conv.ejemplo_nativo, conv.ejemplo_nativo_es || "");
     }
   }, 300);
 }
@@ -3437,7 +3731,7 @@ function finishChatSession(summaryEs, nativeExample, nativeExampleEs = "") {
   el.chatControlsRow.classList.add("hidden");
   el.chatFeedback.classList.remove("hidden");
   el.chatFeedback.innerHTML = `
-    <div style="font-weight:700; margin-bottom:0.35rem;">✅ Charla completada</div>
+    <div style="font-weight:700; margin-bottom:0.35rem;">✅ ${t("btn_finish_lesson")}</div>
     <div style="font-size:0.9rem; margin-bottom:0.5rem;">${escapeHtml(summaryEs || "")}</div>
     ${nativeExample ? renderSolAudioRow(nativeExample, state.course.idioma_codigo, false, nativeExampleEs) : ""}
   `;
@@ -3451,7 +3745,6 @@ function getDueSRSCards() {
 }
 
 function buildSRSClozeData(card) {
-  // Si es una palabra suelta con frase de ejemplo, ocultamos esa palabra en el ejemplo
   if (card.tipo !== "frase" && card.ejemplo) {
     const escaped = cleanToken(card.target).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     const regex = new RegExp(`\\b${escaped}\\b`, "i");
@@ -3466,7 +3759,6 @@ function buildSRSClozeData(card) {
     }
   }
 
-  // Si es una frase completa, ocultamos su palabra clave más larga (ignorando puntuación)
   const rawSentence = card.ejemplo || card.target || "";
   const tokens = rawSentence.trim().split(/\s+/);
   if (tokens.length >= 2) {
@@ -3567,7 +3859,8 @@ function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
 
   const exactHit = targets.find(t => t && normalize(t) === userNorm);
   if (exactHit) {
-    return { status: "correcto", matchedWord: exactHit, diffHtml: "", items: [] };
+    const diacriticWarn = getLangRules().diacriticos_estrictos && hasDiacriticMismatch(val, exactHit);
+    return { status: diacriticWarn ? "casi" : "correcto", matchedWord: exactHit, diffHtml: "", items: [] };
   }
 
   const bestTarget = clozeData
@@ -3587,16 +3880,16 @@ function renderSRSView() {
   const due = getDueSRSCards();
   const total = state.srsCards.length;
   if (!total) {
-    el.reviewSessionArea.innerHTML = `<p class="empty-state">Aún no tienes palabras en tu cola de repaso. Completa el primer nodo para empezar.</p>`;
+    el.reviewSessionArea.innerHTML = `<p class="empty-state">${t("srs_empty")}</p>`;
     return;
   }
   if (!due.length) {
     el.reviewSessionArea.innerHTML = `
       <div class="intro-card" style="text-align:center;">
         <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
-        <h3 style="margin-bottom:0.35rem;">Estás al día</h3>
-        <p class="modal-desc">Tienes ${total} elementos programados en ${escapeHtml(state.course?.idioma_nombre || "este idioma")}.</p>
-        <button id="btn-srs-practice-all" class="pill-btn">⚡ Repasar adelantado (${total})</button>
+        <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
+        <p class="modal-desc">${total}</p>
+        <button id="btn-srs-practice-all" class="pill-btn">${t("srs_practice_all", { n: total })}</button>
       </div>
     `;
     document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => { state.srsPracticeAll = true; state.srsIndex = 0; renderSRSView(); });
@@ -3611,9 +3904,8 @@ function renderSRSView() {
       el.reviewSessionArea.innerHTML = `
         <div class="intro-card" style="text-align:center;">
           <div class="celebrate-trophy">🎉</div>
-          <h3 style="margin-bottom:0.35rem;">¡Repaso completado!</h3>
-          <p class="modal-desc">Has repasado los ${total} elementos de ${escapeHtml(state.course?.idioma_nombre || "este idioma")}.</p>
-          <button id="btn-srs-finish-all" class="btn-primary full-btn">Volver a Repaso</button>
+          <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
+          <button id="btn-srs-finish-all" class="btn-primary full-btn" style="margin-top:0.8rem;">${t("btn_continue")}</button>
         </div>
       `;
       document.getElementById("btn-srs-finish-all")?.addEventListener("click", renderSRSView);
@@ -3625,13 +3917,7 @@ function renderSRSView() {
   const card = due[state.srsIndex];
   const box = card.box || 1;
   const clozeData = box === 2 ? buildSRSClozeData(card) : null;
-  const modeLabel = box === 1
-    ? "Caja 1 · Oído"
-    : (box === 2 && clozeData)
-      ? "Caja 2 · Hueco"
-      : box === 5
-        ? "Caja 5 · Dominada"
-        : `Caja ${box} · Producción`;
+  const modeLabel = t("box_label", { n: box });
 
   if (box === 1) {
     const distractors = getSRSDistractors(card);
@@ -3642,8 +3928,7 @@ function renderSRSView() {
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
-      <p class="prompt-text">Escucha y elige su significado:</p>
-      <div class="audio-bar"><button id="btn-srs-play" class="pill-btn">🔊 Escuchar</button><button id="btn-srs-slow" class="pill-btn">🐢 Lento</button></div>
+      <div class="audio-bar"><button id="btn-srs-play" class="pill-btn">${t("btn_listen")}</button><button id="btn-srs-slow" class="pill-btn">${t("btn_slow")}</button></div>
       <div class="choice-grid" id="srs-choices">
         ${options.map((op, i) => `<button class="choice-card" data-ok="${op.ok ? "1" : "0"}" data-idx="${i}"><span class="choice-label">${escapeHtml(op.label)}</span></button>`).join("")}
       </div>
@@ -3668,10 +3953,10 @@ function renderSRSView() {
   } else if (box === 2 && clozeData) {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
-      <p class="prompt-text">Completa la palabra que falta (${escapeHtml(clozeData.hintEs)}):</p>
+      <p class="prompt-text">${escapeHtml(clozeData.hintEs)}</p>
       <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
-      <textarea id="srs-text-input" rows="2" placeholder="Escribe la palabra que falta..."></textarea>
-      <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">Comprobar</button></div>
+      <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
+      <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
@@ -3685,10 +3970,9 @@ function renderSRSView() {
   } else {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
-      <p class="prompt-text">Produce en ${escapeHtml(state.course?.idioma_nombre || "este idioma")}:</p>
       <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(card.spanish)}</div></div>
-      <textarea id="srs-text-input" rows="2" placeholder="Escribe de memoria..."></textarea>
-      <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">Comprobar</button></div>
+      <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
+      <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
@@ -3706,6 +3990,7 @@ function handleSRSResult(card, evalResult, userText = "") {
   const status = typeof evalResult === "string" ? evalResult : evalResult.status;
   const isPass = status === "correcto" || status === "casi";
   playSfx(isPass ? "ok" : "err");
+  if (isPass) recordDailySession();
 
   const realIdx = state.srsCards.findIndex(c => c.id === card.id);
   let newBox = 1;
@@ -3733,10 +4018,10 @@ function handleSRSResult(card, evalResult, userText = "") {
 
   const nextIntervalDays = isPass ? Math.round(SRS_INTERVALS_MS[newBox] / (24 * 3600 * 1000)) : 0;
   const headerTitle = status === "correcto"
-    ? (newBox === 5 ? "🌟 ¡Palabra dominada! (Caja 5 · 30d)" : `✅ Subes a Caja ${newBox} (próximo repaso en ${nextIntervalDays}d)`)
+    ? `✅ ${t("box_label", { n: newBox })} (+${nextIntervalDays}d)`
     : status === "casi"
-      ? `⚠️ ¡Casi! Pequeña errata (mantienes Caja ${newBox} · ${nextIntervalDays}d)`
-      : "❌ Vuelve a Caja 1 para reforzar";
+      ? `${t("almost_ok")} (${t("box_label", { n: newBox })})`
+      : `❌ ${t("box_label", { n: 1 })}`;
 
   const usedSynonym = status === "correcto" && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
   const diffSection = evalResult.diffHtml ? `<div style="margin-bottom:0.35rem;">${evalResult.diffHtml}</div>` : "";
@@ -3749,11 +4034,11 @@ function handleSRSResult(card, evalResult, userText = "") {
     ${diffSection}
     ${renderSolAudioRow(card.target, card.langCode)}
     <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
-      ${usedSynonym ? `<span style="color:var(--success);">✓ Tu respuesta "${escapeHtml(userText)}" también es válida · </span>` : ""}
+      ${usedSynonym ? `<span style="color:var(--success);">✓ "${escapeHtml(userText)}" · </span>` : ""}
       ${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
     ${diagSection}
-    <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">Siguiente</button>
+    <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">${t("btn_next")}</button>
   `;
   document.getElementById("btn-srs-next").addEventListener("click", () => {
     if (state.srsPracticeAll || !isPass) state.srsIndex++;
@@ -3762,6 +4047,28 @@ function handleSRSResult(card, evalResult, userText = "") {
 }
 
 // === CUADERNO VIVO ===
+function startNotebookMiniDrill(title, customExercises) {
+  if (!customExercises.length) return showToast(t("nb_empty_filter"), "warn");
+  openLessonContainer();
+  state.sessionMode = "drill";
+  state.activeUnit = null;
+  state.activeUnitMeta = null;
+  state.activeNode = { titulo: title, rondas: 1 };
+  state.activeNodeMeta = null;
+  state.activeRoundNum = 1;
+  state.activeExercises = customExercises.slice(0, 8);
+  state.currentExerciseIndex = 0;
+  state.rafagaStepIndex = 0;
+  state.sessionHits = 0;
+  state.sessionErrors = 0;
+  state.sessionDiscoveredCount = 0;
+  state.missedExercises = [];
+  state.isRetryPass = false;
+  state.pendingDiscoveredWords.clear();
+  el.phaseExercise.classList.remove("hidden");
+  renderCurrentExercise();
+}
+
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
     const boxMap = new Map();
@@ -3778,12 +4085,12 @@ function renderNotebook() {
     });
 
     if (!filtered.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${query || state.notebookFilter !== "all" ? "Sin palabras en este filtro." : "Las palabras nuevas de este idioma aparecerán aquí."}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${query || state.notebookFilter !== "all" ? t("nb_empty_filter") : t("nb_empty_vocab")}</p>`;
       return;
     }
 
     const drillBtnHtml = (state.notebookFilter === "weak" && filtered.length >= 3)
-      ? `<button id="btn-drill-weak-vocab" class="btn-primary full-btn" style="margin-bottom:0.75rem; padding:0.65rem;">⚡ Practicar estas ${Math.min(8, filtered.length)} palabras débiles</button>`
+      ? `<button id="btn-drill-weak-vocab" class="btn-primary full-btn" style="margin-bottom:0.75rem; padding:0.65rem;">${t("drill_weak_btn", { n: Math.min(8, filtered.length) })}</button>`
       : "";
 
     el.notebookEntries.innerHTML = drillBtnHtml + filtered.map(v => {
@@ -3796,14 +4103,14 @@ function renderNotebook() {
             <div class="acc-title-group">
               <span class="acc-main">${escapeHtml(v.palabra)}</span>
               <span class="acc-sub">— ${escapeHtml(v.traduccion)}</span>
-              <span class="box-pill ${boxCls}">Caja ${box}</span>
+              <span class="box-pill ${boxCls}">${t("box_label", { n: box })}</span>
             </div>
             <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
           </div>
           <div class="acc-body">
             <div class="acc-meta-row">
               <span class="cat-chip">${escapeHtml(v.categoria)}</span>
-              ${(showGender && v.genero) ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
+              ${(showGender && v.genero) ? `<span class="cat-chip">${escapeHtml(v.genero)}</span>` : ""}
               ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
@@ -3828,14 +4135,14 @@ function renderNotebook() {
       slice.slice(0, 3).forEach(v => {
         exercises.push(makeSentenceProduction({ objetivo: v.palabra, es: v.traduccion }));
       });
-      startNotebookMiniDrill("Repaso de palabras débiles", exercises.filter(isValidExercise));
+      startNotebookMiniDrill(t("filter_weak"), exercises.filter(isValidExercise));
     });
     return;
   }
 
   if (state.notebookTab === "grammar") {
     if (!state.notebook.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">Los verbos y reglas de este idioma aparecerán aquí.</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${t("nb_empty_grammar")}</p>`;
       return;
     }
     el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => `
@@ -3850,7 +4157,7 @@ function renderNotebook() {
         <div class="acc-body">
           <p style="color:var(--text-muted); margin-bottom:0.5rem;">${escapeHtml(entry.teoria?.regla_clave || "")}</p>
           ${renderVerbsTablesHtml(entry)}
-          ${entry.verbos?.length ? `<button class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}" style="margin-top:0.75rem; padding:0.55rem; font-size:0.86rem;">⚡ Practicar estos verbos</button>` : ""}
+          ${entry.verbos?.length ? `<button class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}" style="margin-top:0.75rem; padding:0.55rem; font-size:0.86rem;">${t("drill_verbs_btn")}</button>` : ""}
         </div>
       </div>
     `).join("");
@@ -3860,7 +4167,7 @@ function renderNotebook() {
         const entry = state.notebook[Number(btn.dataset.nbIdx)];
         if (!entry) return;
         const verbExercises = shuffle(makeVerbClozesFromUnit(entry)).filter(isValidExercise);
-        startNotebookMiniDrill(`Gimnasio: ${entry.titulo}`, verbExercises);
+        startNotebookMiniDrill(entry.titulo, verbExercises);
       });
     });
     return;
@@ -3873,7 +4180,7 @@ function renderNotebook() {
       (entry.teoria?.conectores || []).forEach(c => allConnectors.push({ ...c, langCode }));
     });
     if (!allConnectors.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">Aún no has desbloqueado conectores en este idioma.</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${t("nb_empty_connectors")}</p>`;
       return;
     }
     el.notebookEntries.innerHTML = allConnectors.map(c => `
@@ -3911,17 +4218,9 @@ function setupEventListeners() {
   });
 
   window.addEventListener("popstate", () => {
-    if (!el.guideModal.classList.contains("hidden")) {
-      el.guideModal.classList.add("hidden");
-      return;
-    }
-    if (!el.aiModal.classList.contains("hidden")) {
-      el.aiModal.classList.add("hidden");
-      return;
-    }
-    if (!el.activeLessonView.classList.contains("hidden")) {
-      exitLesson();
-    }
+    if (!el.guideModal.classList.contains("hidden")) { el.guideModal.classList.add("hidden"); return; }
+    if (!el.aiModal.classList.contains("hidden")) { el.aiModal.classList.add("hidden"); return; }
+    if (!el.activeLessonView.classList.contains("hidden")) exitLesson();
   });
 
   el.userAnswer?.addEventListener("keydown", (e) => {
@@ -3934,8 +4233,15 @@ function setupEventListeners() {
     }
   });
 
+  document.getElementById("btn-wb-clear")?.addEventListener("click", () => {
+    if (!el.feedbackPanel.classList.contains("hidden")) return;
+    playSfx("click");
+    state.wbSelectedTokens = [];
+    renderWordBankUI();
+  });
+
   document.getElementById("btn-force-update")?.addEventListener("click", async () => {
-    if (!navigator.onLine) return showToast("Estás sin conexión. Usando la versión guardada offline.", "warn");
+    if (!navigator.onLine) return showToast("Offline", "warn");
     if ("serviceWorker" in navigator) {
       const regs = await navigator.serviceWorker.getRegistrations();
       await Promise.all(regs.map(r => r.update()));
@@ -3945,12 +4251,27 @@ function setupEventListeners() {
 
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
+    if (el.uiLangSelect) el.uiLangSelect.value = state.uiLang;
+    if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
     if (sfxEl) sfxEl.checked = isSfxEnabled();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
-    el.aiStatusMsg.textContent = state.aiKey ? "Tutor IA activo en este dispositivo." : "Modo 100 % offline activo.";
+    el.aiStatusMsg.textContent = state.aiKey ? "🤖 IA activa" : "Offline";
     el.aiModal.classList.remove("hidden");
+  });
+
+  el.uiLangSelect?.addEventListener("change", (e) => {
+    state.uiLang = e.target.value;
+    localStorage.setItem("lc_ui_lang", state.uiLang);
+    applyTranslations();
+    renderRoadmap();
+    renderNotebook();
+    renderSRSView();
+  });
+
+  el.uiThemeSelect?.addEventListener("change", (e) => {
+    applyTheme(e.target.value);
   });
 
   document.getElementById("toggle-sfx")?.addEventListener("change", (e) => {
@@ -3971,7 +4292,7 @@ function setupEventListeners() {
     const langCode = state.course ? state.course.idioma_codigo : "en-GB";
     const base = langCode.slice(0, 2).toLowerCase();
     state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
-    speakText(base === "es" ? "Hola, así suena esta voz en español." : "Hello, this is how this voice sounds.", 0.95);
+    speakText(base === "es" ? "Hola, así suena esta voz." : "Hello, this is how this voice sounds.", 0.95);
   });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
@@ -3989,7 +4310,7 @@ function setupEventListeners() {
     }
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
-    showToast("Ajustes guardados.", "ok", 1800);
+    showToast("✓", "ok", 1400);
   });
 
   document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
@@ -3998,7 +4319,6 @@ function setupEventListeners() {
     el.aiApiKeyInput.value = "";
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
-    showToast("Tutor IA desactivado.", "info", 1800);
   });
 
   el.langSelector.addEventListener("change", () => loadCourseIndex(el.langSelector.value));
@@ -4011,14 +4331,12 @@ function setupEventListeners() {
   el.btnCantListen.addEventListener("click", () => {
     state.cantListenMode = !state.cantListenMode;
     window.speechSynthesis.cancel();
-    showToast(state.cantListenMode ? "Audio desactivado temporalmente." : "Audio reactivado.", "info", 1800);
     renderCurrentExercise();
   });
 
   el.btnCantSpeak.addEventListener("click", () => {
     state.cantSpeakMode = !state.cantSpeakMode;
     stopSpeechRecognition();
-    showToast(state.cantSpeakMode ? "Micrófono desactivado temporalmente." : "Micrófono reactivado.", "info", 1800);
     renderCurrentExercise();
   });
 
@@ -4034,8 +4352,8 @@ function setupEventListeners() {
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
   el.btnClearData?.addEventListener("click", async () => {
-    const langName = state.course ? state.course.idioma_nombre : "este idioma";
-    const ok = await showConfirmModal(`Se borrará tu progreso, cuaderno y repaso solo de ${langName}.`, "Reiniciar progreso");
+    const langName = state.course ? state.course.idioma_nombre : "";
+    const ok = await showConfirmModal(`${t("btn_reset_progress")} (${langName})?`, t("btn_reset_progress"));
     if (!ok) return;
     state.completedNodes = [];
     state.nodeProgress = {};
@@ -4050,6 +4368,6 @@ function setupEventListeners() {
     renderNotebook();
     renderSRSView();
     renderRoadmap();
-    showToast(`Progreso de ${langName} reiniciado.`, "ok");
+    showToast("✓", "ok", 1500);
   });
 }

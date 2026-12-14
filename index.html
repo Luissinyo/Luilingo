@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LinguaCore</title>
-  <meta name="theme-color" content="#0b0f19" />
+  <meta name="theme-color" content="#090d16" />
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles.css?v=28" />
+  <link rel="stylesheet" href="styles.css?v=29" />
 </head>
 <body>
   <header class="topbar">
@@ -15,16 +15,18 @@
       <h1>LinguaCore</h1>
     </div>
     <div class="controls">
-      <select id="language-selector" aria-label="Idioma"></select>
-      <button id="btn-ai-settings" class="icon-btn" title="Ajustes de Voz e IA">⚙️</button>
+      <select id="language-selector" aria-label="Idioma objetivo"></select>
+      <button id="btn-ai-settings" class="icon-btn" title="Ajustes">⚙️</button>
       <button id="btn-force-update" class="icon-btn" title="Actualizar app">🔄</button>
     </div>
   </header>
 
   <nav class="tabs" id="main-tabs">
-    <button class="tab-btn active" data-tab="path-view">Ruta</button>
-    <button class="tab-btn" data-tab="notebook-view">Cuaderno <span id="notebook-count" class="badge">0</span></button>
-    <button class="tab-btn" data-tab="review-view">Repaso <span id="review-count" class="badge warning">0</span></button>
+    <div class="tabs-pill-bar">
+      <button class="tab-btn active" data-tab="path-view"><span data-i18n="tab_path">Ruta</span></button>
+      <button class="tab-btn" data-tab="notebook-view"><span data-i18n="tab_notebook">Cuaderno</span> <span id="notebook-count" class="badge">0</span></button>
+      <button class="tab-btn" data-tab="review-view"><span data-i18n="tab_review">Repaso</span> <span id="review-count" class="badge warning">0</span></button>
+    </div>
   </nav>
 
   <main class="container">
@@ -46,10 +48,10 @@
       <!-- CARGA -->
       <div id="lesson-loading" class="intro-card hidden">
         <div style="font-size:2rem; margin-bottom:0.5rem;">✨</div>
-        <p id="lesson-loading-text" style="font-weight:600;">Cargando lección...</p>
+        <p id="lesson-loading-text" style="font-weight:600;" data-i18n="loading_lesson">Cargando lección...</p>
       </div>
 
-      <!-- BRIEFING RÁPIDO DE NUEVAS PALABRAS / VERBOS (NO CONSUME PASOS) -->
+      <!-- BRIEFING RÁPIDO DE NUEVAS PALABRAS / VERBOS -->
       <div id="phase-briefing" class="briefing-card hidden"></div>
 
       <!-- FASE: EJERCICIOS -->
@@ -57,9 +59,9 @@
         <div class="stage-meta">
           <span id="exercise-type-badge" class="pill-tag">Ejercicio</span>
           <div class="quick-tools">
-            <button id="btn-cant-listen" class="mini-tool hidden" title="No puedo escuchar ahora">🔇</button>
-            <button id="btn-cant-speak" class="mini-tool hidden" title="No puedo hablar ahora">🙊</button>
-            <button id="btn-toggle-notebook-peek" class="mini-tool" title="Ver guía de la unidad">📖</button>
+            <button id="btn-cant-listen" class="mini-tool hidden" title="Silenciar audio">🔇</button>
+            <button id="btn-cant-speak" class="mini-tool hidden" title="Desactivar micrófono">🙊</button>
+            <button id="btn-toggle-notebook-peek" class="mini-tool" title="Ver guía">📖</button>
           </div>
         </div>
 
@@ -68,7 +70,7 @@
         <!-- TARJETA LEGACY INTRO -->
         <div id="intro-card-area" class="intro-card hidden"></div>
 
-        <!-- TABLERO DE EMPAREJAR (TEXTO O AUDIO) -->
+        <!-- TABLERO DE EMPAREJAR -->
         <div id="match-box" class="match-board hidden"></div>
 
         <!-- DISCRIMINACIÓN AUDITIVA -->
@@ -78,7 +80,7 @@
         <div id="cloze-box" class="cloze-box hidden">
           <div id="cloze-sentence" class="cloze-sentence"></div>
           <div class="cloze-hint-row">
-            <button id="btn-cloze-hint" class="link-btn">💡 Pista</button>
+            <button id="btn-cloze-hint" class="link-btn" data-i18n="btn_hint">💡 Pista</button>
             <span id="cloze-hint-text" class="hint-text"></span>
           </div>
         </div>
@@ -104,8 +106,8 @@
 
         <!-- CONTROLES DE AUDIO -->
         <div id="audio-controls" class="audio-bar hidden">
-          <button id="btn-play-normal" class="pill-btn">🔊 Escuchar</button>
-          <button id="btn-play-slow" class="pill-btn">🐢 Lento</button>
+          <button id="btn-play-normal" class="pill-btn" data-i18n="btn_listen">🔊 Escuchar</button>
+          <button id="btn-play-slow" class="pill-btn" data-i18n="btn_slow">🐢 Lento</button>
         </div>
 
         <!-- MOLDE SINTÁCTICO -->
@@ -113,23 +115,27 @@
 
         <!-- BANCO DE PALABRAS (FICHAS TÁCTILES) -->
         <div id="word-bank-box" class="word-bank-wrap hidden">
+          <div class="word-bank-toolbar">
+            <span class="wb-helper-label" data-i18n="wb_hint">Ordena las fichas</span>
+            <button type="button" id="btn-wb-clear" class="link-btn" style="font-size:0.78rem;" data-i18n="wb_clear">↺ Limpiar</button>
+          </div>
           <div id="word-bank-answer" class="word-bank-answer" aria-label="Frase construida"></div>
           <div id="word-bank-pool" class="word-bank-pool" aria-label="Fichas disponibles"></div>
         </div>
 
         <!-- INPUT DE TEXTO -->
         <div id="text-input-area">
-          <textarea id="user-answer" rows="2" placeholder="Escribe aquí..."></textarea>
+          <textarea id="user-answer" rows="2" placeholder="Escribe aquí..." data-i18n-placeholder="ph_write_here"></textarea>
         </div>
 
         <!-- INPUT DE VOZ -->
         <div id="speech-input-area" class="speech-box hidden">
-          <button id="btn-record" class="btn-mic">🎤 Pulsar y hablar</button>
-          <p id="speech-transcript" class="transcript-preview">Pulsa el micrófono para pronunciar</p>
+          <button id="btn-record" class="btn-mic" data-i18n="btn_mic">🎤 Pulsar y hablar</button>
+          <p id="speech-transcript" class="transcript-preview" data-i18n="mic_ready">Pulsa el micrófono para pronunciar</p>
         </div>
 
         <div id="exercise-actions-bar" class="actions-bottom">
-          <button id="btn-check-answer" class="btn-primary full-btn">Comprobar</button>
+          <button id="btn-check-answer" class="btn-primary full-btn" data-i18n="btn_check">Comprobar</button>
         </div>
 
         <!-- PANEL DE FEEDBACK -->
@@ -142,13 +148,13 @@
           <div id="native-box" class="native-strip hidden">
             <div class="native-strip-content">
               <div>
-                <span class="native-label">💡 Nativo:</span>
+                <span class="native-label" data-i18n="native_label">💡 Nativo:</span>
                 <span id="native-text"></span>
               </div>
-              <button id="btn-play-native" class="btn-audio-mini" title="Escuchar expresión nativa">🔊</button>
+              <button id="btn-play-native" class="btn-audio-mini" title="Escuchar">🔊</button>
             </div>
           </div>
-          <button id="btn-next-exercise" class="btn-primary full-btn" style="margin-top:1rem;">Continuar</button>
+          <button id="btn-next-exercise" class="btn-primary full-btn" style="margin-top:1rem;" data-i18n="btn_continue">Continuar</button>
         </div>
       </div>
 
@@ -161,31 +167,37 @@
         <div id="chat-missions-bar" class="missions-bar"></div>
         <div id="chat-history" class="chat-box"></div>
         <div id="chat-controls-row" class="chat-input-row">
-          <button id="btn-chat-mic" class="icon-btn" style="padding:0 0.75rem; font-size:1.1rem;" title="Hablar por micrófono">🎤</button>
-          <input type="text" id="chat-user-input" placeholder="Escribe o habla..." />
-          <button id="btn-send-chat" class="btn-primary">Enviar</button>
+          <button id="btn-chat-mic" class="icon-btn" style="padding:0 0.75rem; font-size:1.1rem;" title="Micrófono">🎤</button>
+          <input type="text" id="chat-user-input" placeholder="Escribe o habla..." data-i18n-placeholder="ph_chat" />
+          <button id="btn-send-chat" class="btn-primary" data-i18n="btn_send">Enviar</button>
         </div>
         <div id="chat-feedback" class="feedback-panel correct hidden" style="margin-top:1rem;"></div>
-        <button id="btn-finish-node" class="btn-primary full-btn hidden" style="margin-top:1rem;">Completar lección</button>
+        <button id="btn-finish-node" class="btn-primary full-btn hidden" style="margin-top:1rem;" data-i18n="btn_finish_lesson">Completar lección</button>
       </div>
     </section>
 
     <!-- PESTAÑA 2: CUADERNO VIVO -->
     <section id="notebook-view" class="tab-content">
       <div class="nb-subtabs">
-        <button class="nb-tab-btn active" data-nbtab="vocab">Vocabulario</button>
-        <button class="nb-tab-btn" data-nbtab="grammar">Verbos y Reglas</button>
-        <button class="nb-tab-btn" data-nbtab="connectors">Conectores</button>
+        <button class="nb-tab-btn active" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
+        <button class="nb-tab-btn" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
+        <button class="nb-tab-btn" data-nbtab="connectors" data-i18n="nb_connectors">Conectores</button>
       </div>
 
       <div id="nb-search-wrapper" class="nb-search-wrapper">
-        <input type="text" id="nb-search" placeholder="Buscar palabra o significado..." />
+        <input type="text" id="nb-search" placeholder="Buscar palabra o significado..." data-i18n-placeholder="ph_search" />
+      </div>
+
+      <div id="nb-filter-row" class="nb-filter-row">
+        <button class="nb-filter-btn active" data-nbfilter="all" data-i18n="filter_all">Todas</button>
+        <button class="nb-filter-btn" data-nbfilter="weak" data-i18n="filter_weak">⚠️ Débiles</button>
+        <button class="nb-filter-btn" data-nbfilter="mastered" data-i18n="filter_mastered">🌟 Dominadas</button>
       </div>
 
       <div id="notebook-entries" class="accordion-list"></div>
 
       <div class="footer-reset">
-        <button id="btn-clear-data" class="link-danger">Reiniciar progreso guardado</button>
+        <button id="btn-clear-data" class="link-danger" data-i18n="btn_reset_progress">Reiniciar progreso guardado</button>
       </div>
     </section>
 
@@ -201,7 +213,7 @@
   <div id="guide-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
-        <h3 id="guide-modal-title">Guía de unidad</h3>
+        <h3 id="guide-modal-title" data-i18n="guide_title">Guía de unidad</h3>
         <button id="btn-close-guide" class="btn-close">✕</button>
       </div>
       <div id="guide-modal-body"></div>
@@ -212,45 +224,69 @@
   <div id="ai-modal" class="modal hidden">
     <div class="modal-content">
       <div class="modal-header">
-        <h3>Ajustes de Voz e IA</h3>
+        <h3 data-i18n="settings_title">Ajustes</h3>
         <button id="btn-close-ai" class="btn-close">✕</button>
       </div>
 
-      <label class="modal-label">🗣️ Voz de lectura del dispositivo</label>
-      <div style="display:flex; gap:0.45rem; margin-bottom:1rem;">
-        <select id="tts-voice-select" style="flex:1;"></select>
-        <button id="btn-test-voice" class="pill-btn" title="Probar voz">🔊</button>
+      <div class="settings-group">
+        <label class="modal-label" data-i18n="lbl_ui_lang">🌐 Idioma de la interfaz</label>
+        <select id="ui-lang-select" style="width:100%; margin-bottom:0.85rem;">
+          <option value="es">🇪🇸 Español</option>
+          <option value="en">🇬🇧 English</option>
+          <option value="cs">🇨🇿 Čeština</option>
+        </select>
+
+        <label class="modal-label" data-i18n="lbl_theme">🎨 Apariencia</label>
+        <select id="ui-theme-select" style="width:100%;">
+          <option value="dark" data-i18n="theme_dark">🌌 Noche profunda</option>
+          <option value="light" data-i18n="theme_light">☀️ Claro</option>
+        </select>
       </div>
 
-      <label class="modal-label">🤖 Tutor IA (Opcional · Google AI Studio)</label>
-      <p class="modal-desc">
-        Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.
-      </p>
-      <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.65rem;" />
-      <select id="ai-model-select" style="width:100%; margin-bottom:0.75rem;">
-        <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Ligero · Recomendado)</option>
-        <option value="gemini-3.8-flash">gemini-3.8-flash (Equilibrado)</option>
-        <option value="gemini-4-neon">gemini-4-neon (Rápido)</option>
-      </select>
-      <p id="ai-status-msg" class="modal-status"></p>
-      <label class="modal-label" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.9rem; cursor:pointer;">
-        <span>🔔 Efectos de sonido</span>
-        <input type="checkbox" id="toggle-sfx" checked style="width:auto; transform:scale(1.2);" />
-      </label>
+      <div class="settings-group">
+        <label class="modal-label" data-i18n="lbl_tts_voice">🗣️ Voz de lectura del dispositivo</label>
+        <div style="display:flex; gap:0.45rem; margin-bottom:0.8rem;">
+          <select id="tts-voice-select" style="flex:1;"></select>
+          <button id="btn-test-voice" class="pill-btn" title="Probar voz">🔊</button>
+        </div>
 
-      <label class="modal-label">💾 Copia de seguridad de tu progreso</label>
-      <div style="display:flex; gap:0.5rem; margin-bottom:1rem;">
-        <button id="btn-export-backup" class="btn-secondary" style="flex:1; padding:0.5rem; font-size:0.84rem;">📤 Exportar</button>
-        <button id="btn-import-backup" class="btn-secondary" style="flex:1; padding:0.5rem; font-size:0.84rem;">📥 Importar</button>
-        <input type="file" id="input-import-file" accept=".json" class="hidden" />
+        <label class="modal-label" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0; cursor:pointer;">
+          <span data-i18n="lbl_sfx">🔔 Efectos de sonido</span>
+          <input type="checkbox" id="toggle-sfx" checked style="width:auto; transform:scale(1.2);" />
+        </label>
       </div>
+
+      <div class="settings-group">
+        <label class="modal-label" data-i18n="lbl_backup">💾 Copia de seguridad</label>
+        <div style="display:flex; gap:0.5rem;">
+          <button id="btn-export-backup" class="btn-secondary" style="flex:1; padding:0.52rem; font-size:0.84rem;" data-i18n="btn_export">📤 Exportar</button>
+          <button id="btn-import-backup" class="btn-secondary" style="flex:1; padding:0.52rem; font-size:0.84rem;" data-i18n="btn_import">📥 Importar</button>
+          <input type="file" id="input-import-file" accept=".json" class="hidden" />
+        </div>
+      </div>
+
+      <div class="settings-group" style="margin-bottom:0.9rem;">
+        <label class="modal-label" data-i18n="lbl_ai_tutor">🤖 Tutor IA (Opcional · Google AI Studio)</label>
+        <p class="modal-desc" data-i18n="desc_ai_tutor">
+          Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.
+        </p>
+        <input type="password" id="ai-api-key" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.6rem;" />
+        <select id="ai-model-select" style="width:100%; margin-bottom:0.55rem;">
+          <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite (Ligero · Recomendado)</option>
+          <option value="gemini-3.8-flash">gemini-3.8-flash (Equilibrado)</option>
+          <option value="gemini-4-neon">gemini-4-neon (Rápido)</option>
+        </select>
+        <p id="ai-status-msg" class="modal-status" style="margin-bottom:0;"></p>
+      </div>
+
       <div class="modal-actions">
-        <button id="btn-remove-ai" class="link-danger">Desactivar IA</button>
-        <button id="btn-save-ai" class="btn-primary">Guardar</button>
+        <button id="btn-remove-ai" class="link-danger" data-i18n="btn_disable_ai">Desactivar IA</button>
+        <button id="btn-save-ai" class="btn-primary" data-i18n="btn_save">Guardar</button>
       </div>
     </div>
   </div>
-<!-- TOASTS Y MODAL DE CONFIRMACIÓN -->
+
+  <!-- TOASTS Y MODAL DE CONFIRMACIÓN -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
   <div id="confirm-modal" class="modal hidden">
@@ -261,11 +297,12 @@
       </div>
       <p id="confirm-modal-msg" class="modal-desc" style="margin-bottom:1.2rem;"></p>
       <div class="modal-actions">
-        <button id="btn-confirm-cancel" class="btn-secondary" style="padding:0.6rem 1rem;">Cancelar</button>
-        <button id="btn-confirm-ok" class="btn-primary" style="padding:0.6rem 1.1rem;">Aceptar</button>
+        <button id="btn-confirm-cancel" class="btn-secondary" style="padding:0.6rem 1rem;" data-i18n="btn_cancel">Cancelar</button>
+        <button id="btn-confirm-ok" class="btn-primary" style="padding:0.6rem 1.1rem;" data-i18n="btn_accept">Aceptar</button>
       </div>
     </div>
   </div>
-  <script src="app.js?v=28"></script>
+
+  <script src="app.js?v=29"></script>
 </body>
 </html>
