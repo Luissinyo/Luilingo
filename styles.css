@@ -217,6 +217,14 @@ select {
 .goal-badge { color: var(--text-muted); }
 .goal-badge.done { color: var(--success); }
 
+.vocab-goal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  flex: 1;
+  min-width: 160px;
+}
+
 .vocab-goal-text {
   font-size: 0.8rem;
   color: var(--text-muted);
@@ -235,6 +243,13 @@ select {
   overflow: hidden;
   margin-top: 0.15rem;
 }
+.vocab-goal-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--purple));
+  border-radius: 99px;
+  transition: width 0.35s ease;
+}
+
 .btn-offline {
   background: rgba(56, 189, 248, 0.12);
   color: var(--accent);
@@ -819,6 +834,10 @@ textarea, input[type="text"], input[type="password"] {
 
 textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-color: var(--accent); }
 
+.secret-input {
+  -webkit-text-security: disc;
+}
+
 .speech-box { background: var(--surface); border: 1px solid var(--border); padding: 1.15rem; border-radius: var(--radius); text-align: center; box-shadow: var(--shadow-card); }
 .btn-mic {
   background: linear-gradient(135deg, #f43f5e, #ef4444);
@@ -1030,7 +1049,7 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus { border-
   background: #0f172a;
   color: #f8fafc;
   border: 1px solid rgba(56, 189, 248, 0.45);
-  border-left: 4pxbetween solid #38bdf8;
+  border-left: 4px solid #38bdf8;
   padding: 0.72rem 0.95rem;
   border-radius: 12px;
   font-size: 0.88rem;

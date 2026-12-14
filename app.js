@@ -8,6 +8,12 @@ const SRS_INTERVALS_MS = {
   5: 30 * 24 * 3600 * 1000   // Caja 5: 30 días (Dominada)
 };
 
+const UI_LANG_META = {
+  es: { name: "Spanish", flag: "🇪🇸", tts: "es-ES" },
+  en: { name: "English", flag: "🇬🇧", tts: "en-GB" },
+  cs: { name: "Czech (Čeština)", flag: "🇨🇿", tts: "cs-CZ" }
+};
+
 const UI_STRINGS = {
   es: {
     tab_path: "Ruta",
@@ -43,12 +49,13 @@ const UI_STRINGS = {
     theme_dark: "🌌 Noche profunda",
     theme_light: "☀️ Claro",
     lbl_tts_voice: "🗣️ Voz de lectura del dispositivo",
+    auto_voice: "Automática",
     lbl_sfx: "🔔 Efectos de sonido",
     lbl_backup: "💾 Copia de seguridad",
     btn_export: "📤 Exportar",
     btn_import: "📥 Importar",
     lbl_ai_tutor: "🤖 Tutor IA (Opcional · Google AI Studio)",
-    desc_ai_tutor: "Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.",
+    desc_ai_tutor: "Actívalo para evaluar frases creativas, sostener charlas abiertas y traducir el contenido del curso.",
     btn_disable_ai: "Desactivar IA",
     btn_save: "Guardar",
     btn_cancel: "Cancelar",
@@ -106,7 +113,7 @@ const UI_STRINGS = {
     prompt_listen_choose: "Escucha y elige su significado:",
     prompt_order_in: "Ordena en {lang}:",
     prompt_express_in: "Exprésalo en {lang}:",
-    prompt_translate_base: "Traduce:",
+    prompt_translate_base: "Traduce al español:",
     prompt_listen_write: "Escucha y escribe en {lang}:",
     prompt_read_speak: "Lee y repite en voz alta:",
     prompt_translate_to: "Traduce al {lang}:",
@@ -115,7 +122,9 @@ const UI_STRINGS = {
     node_bloque_2: "Bloque 2 · Estructuras",
     node_bloque_3: "Bloque 3 · Conexión",
     node_contexto: "Fluidez y Voz",
-    node_conversacion: "Charla práctica"
+    node_conversacion: "Charla práctica",
+    ai_needed_i18n: "Activa tu API Key en Ajustes para traducir también el contenido del curso.",
+    translating_content: "🌐 Traduciendo contenido..."
   },
   en: {
     tab_path: "Path",
@@ -151,12 +160,13 @@ const UI_STRINGS = {
     theme_dark: "🌌 Deep night",
     theme_light: "☀️ Light",
     lbl_tts_voice: "🗣️ Device reading voice",
+    auto_voice: "Automatic",
     lbl_sfx: "🔔 Sound effects",
     lbl_backup: "💾 Progress backup",
     btn_export: "📤 Export",
     btn_import: "📥 Import",
     lbl_ai_tutor: "🤖 AI Tutor (Optional · Google AI Studio)",
-    desc_ai_tutor: "Enable it to evaluate creative sentences and open chats. Without a key, the app works 100% offline.",
+    desc_ai_tutor: "Enable it for creative feedback, open chats, and translating course content.",
     btn_disable_ai: "Disable AI",
     btn_save: "Save",
     btn_cancel: "Cancel",
@@ -214,7 +224,7 @@ const UI_STRINGS = {
     prompt_listen_choose: "Listen and choose its meaning:",
     prompt_order_in: "Arrange in {lang}:",
     prompt_express_in: "Express in {lang}:",
-    prompt_translate_base: "Translate:",
+    prompt_translate_base: "Translate into English:",
     prompt_listen_write: "Listen and write in {lang}:",
     prompt_read_speak: "Read and repeat aloud:",
     prompt_translate_to: "Translate into {lang}:",
@@ -223,7 +233,9 @@ const UI_STRINGS = {
     node_bloque_2: "Block 2 · Structures",
     node_bloque_3: "Block 3 · Connection",
     node_contexto: "Fluency & Voice",
-    node_conversacion: "Practice chat"
+    node_conversacion: "Practice chat",
+    ai_needed_i18n: "Add your API Key in Settings to also translate course content.",
+    translating_content: "🌐 Translating content..."
   },
   cs: {
     tab_path: "Trasa",
@@ -259,12 +271,13 @@ const UI_STRINGS = {
     theme_dark: "🌌 Tmavý režim",
     theme_light: "☀️ Světlý režim",
     lbl_tts_voice: "🗣️ Hlas čtení zařízení",
+    auto_voice: "Automatický",
     lbl_sfx: "🔔 Zvukové efekty",
     lbl_backup: "💾 Záloha postupu",
     btn_export: "📤 Exportovat",
     btn_import: "📥 Importovat",
     lbl_ai_tutor: "🤖 AI lektor (Volitelné · Google AI Studio)",
-    desc_ai_tutor: "Aktivuj pro hodnocení volných vět a konverzaci. Bez klíče funguje aplikace 100% offline.",
+    desc_ai_tutor: "Aktivuj pro hodnocení volných vět, konverzaci a překlad obsahu kurzu.",
     btn_disable_ai: "Vypnout AI",
     btn_save: "Uložit",
     btn_cancel: "Zrušit",
@@ -322,7 +335,7 @@ const UI_STRINGS = {
     prompt_listen_choose: "Poslechni si a vyber význam:",
     prompt_order_in: "Seřaď v jazyce {lang}:",
     prompt_express_in: "Vyjádři v jazyce {lang}:",
-    prompt_translate_base: "Přelož:",
+    prompt_translate_base: "Přelož do češtiny:",
     prompt_listen_write: "Poslechni si a napiš v jazyce {lang}:",
     prompt_read_speak: "Přečti a zopakuj nahlas:",
     prompt_translate_to: "Přelož do jazyka {lang}:",
@@ -331,7 +344,9 @@ const UI_STRINGS = {
     node_bloque_2: "Blok 2 · Struktury",
     node_bloque_3: "Blok 3 · Propojení",
     node_contexto: "Plynulost a hlas",
-    node_conversacion: "Praktický rozhovor"
+    node_conversacion: "Praktický rozhovor",
+    ai_needed_i18n: "Přidej API klíč v Nastavení pro překlad obsahu kurzu.",
+    translating_content: "🌐 Překládání obsahu..."
   }
 };
 
@@ -344,22 +359,6 @@ const COURSE_LANG_NAMES = {
   pt: { es: "Portugués", en: "Portuguese", cs: "Portugalština" }
 };
 
-function getLocalizedCourseName(courseObj) {
-  if (!courseObj) return "";
-  const id = (courseObj.id || courseObj.idioma_codigo || "").slice(0, 2).toLowerCase();
-  const map = COURSE_LANG_NAMES[id];
-  if (map && map[state.uiLang]) return map[state.uiLang];
-  return courseObj.nombre || courseObj.idioma_nombre || "";
-}
-
-function getLocalizedNodeTitle(nodeMeta) {
-  if (!nodeMeta) return "";
-  const key = `node_${nodeMeta.rol || ""}`;
-  if (state.uiLang !== "es" && UI_STRINGS[state.uiLang]?.[key]) {
-    return UI_STRINGS[state.uiLang][key];
-  }
-  return nodeMeta.titulo || "";
-}
 const GRAMMAR_META_I18N = {
   "presente": { en: "Present", cs: "Přítomný čas" },
   "pasado": { en: "Past", cs: "Minulý čas" },
@@ -375,6 +374,7 @@ const GRAMMAR_META_I18N = {
   "determinante": { en: "Determiner", cs: "Determinant" },
   "expresión": { en: "Expression", cs: "Výraz" },
   "saludo": { en: "Greeting", cs: "Pozdrav" },
+  "vocabulario": { en: "Vocabulary", cs: "Slovíčko" },
   "descubierta": { en: "Discovered", cs: "Objeveno" }
 };
 
@@ -391,192 +391,20 @@ const PERSON_GLOSS_I18N = {
   "ellos/ellas": { en: "they", cs: "oni/ony" }
 };
 
-function translateMetaTerm(text = "") {
-  if (!text || state.uiLang === "es") return text;
-  const low = String(text).trim().toLowerCase();
-  return GRAMMAR_META_I18N[low]?.[state.uiLang] || text;
-}
-
-function translatePersonLabel(persona = "") {
-  if (!persona || state.uiLang === "es") return persona;
-  return persona.replace(/\(([^)]+)\)/g, (_, inner) => {
-    const mapped = PERSON_GLOSS_I18N[inner.trim().toLowerCase()];
-    if (!mapped) return `(${inner})`;
-    return state.uiLang === "en" ? "" : `(${mapped[state.uiLang]})`;
-  }).replace(/\s+/g, " ").trim();
-}
-
-function applyOfflineMetaLocalization(unit) {
-  if (!unit || state.uiLang === "es") return unit;
-  const copy = JSON.parse(JSON.stringify(unit));
-  if (Array.isArray(copy.verbos)) {
-    copy.verbos.forEach(vb => {
-      if (vb.tiempo) vb.tiempo = translateMetaTerm(vb.tiempo);
-      (vb.formas || []).forEach(f => {
-        if (f.persona) f.persona = translatePersonLabel(f.persona);
-      });
-    });
+const SRS_FALLBACKS_BY_UI = {
+  es: {
+    sentences: ["Hoy hace buen tiempo.", "Necesito un poco de agua.", "Ella trabaja en una oficina.", "No estoy cansado hoy.", "¿De dónde eres tú?", "Me gusta mucho esta ciudad."],
+    words: ["agua", "café", "tiempo", "trabajar", "necesitar", "hoy", "cerca", "amigo"]
+  },
+  en: {
+    sentences: ["The weather is nice today.", "I need some water.", "She works in an office.", "I am not tired today.", "Where are you from?", "I really like this city."],
+    words: ["water", "coffee", "time", "to work", "to need", "today", "near", "friend"]
+  },
+  cs: {
+    sentences: ["Dnes je hezké počasí.", "Potřebuji trochu vody.", "Pracuje v kanceláři.", "Dnes nejsem unavený.", "Odkud jsi?", "Toto město se mi moc líbí."],
+    words: ["voda", "káva", "čas", "pracovat", "potřebovat", "dnes", "blízko", "přítel"]
   }
-  if (Array.isArray(copy.vocabulario)) {
-    copy.vocabulario.forEach(v => {
-      if (v.categoria) v.categoria = translateMetaTerm(v.categoria);
-    });
-  }
-  return copy;
-}
-
-async function translatePayloadWithAI(payloadObj, targetLangCode) {
-  if (!state.aiKey || !navigator.onLine || targetLangCode === "es") return null;
-  const langNames = { en: "English", cs: "Czech (Čeština)" };
-  const targetName = langNames[targetLangCode] || targetLangCode;
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-
-  const prompt = `Translate ONLY the Spanish instructional/translation values in this JSON into natural ${targetName}.
-Keep ALL JSON keys, IDs, and target-language examples/words (${state.course?.idioma_nombre || "target language"}) completely unchanged.
-Return ONLY valid JSON with the exact same structure:
-${JSON.stringify(payloadObj)}`;
-
-  try {
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: prompt }] }],
-        generationConfig: { responseMimeType: "application/json", temperature: 0.1 }
-      })
-    });
-    if (!res.ok) return null;
-    const data = await res.json();
-    const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-    return JSON.parse(raw.replace(/^```json\s*|\s*```$/g, "").trim());
-  } catch (e) {
-    return null;
-  }
-}
-
-async function localizeCourseIndexIfNeeded() {
-  if (!state.course) return;
-  const baseLang = state.course.idioma_base || "es";
-  if (state.uiLang === baseLang) return;
-
-  const cacheKey = `lc_i18n_idx_${state.activeCourseBase}_${state.uiLang}`;
-  const applyIndexMap = (mapData) => {
-    if (!mapData) return;
-    (state.course.secciones || []).forEach((sec, sIdx) => {
-      if (mapData.secciones?.[sIdx]) sec.titulo = mapData.secciones[sIdx];
-      (sec.unidades || []).forEach(u => {
-        if (mapData.unidades?.[u.id]) {
-          u.titulo = mapData.unidades[u.id].titulo || u.titulo;
-          u.descripcion = mapData.unidades[u.id].descripcion || u.descripcion;
-        }
-      });
-    });
-  };
-
-  try {
-    const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
-    if (cached) {
-      applyIndexMap(cached);
-      return;
-    }
-  } catch (e) {}
-
-  if (!state.aiKey || !navigator.onLine) return;
-
-  const slimPayload = {
-    secciones: (state.course.secciones || []).map(s => s.titulo),
-    unidades: Object.fromEntries(
-      (state.course.secciones || []).flatMap(s => s.unidades || []).map(u => [u.id, { titulo: u.titulo, descripcion: u.descripcion }])
-    )
-  };
-
-  const translated = await translatePayloadWithAI(slimPayload, state.uiLang);
-  if (translated) {
-    localStorage.setItem(cacheKey, JSON.stringify(translated));
-    applyIndexMap(translated);
-    renderRoadmap();
-  }
-}
-
-async function localizeUnitIfNeeded(unit) {
-  const baseLang = state.course?.idioma_base || "es";
-  if (!unit || state.uiLang === baseLang) return unit;
-
-  let localized = applyOfflineMetaLocalization(unit);
-  const cacheKey = `lc_i18n_u_${state.activeCourseBase}_${unit.id}_${state.uiLang}`;
-
-  const mergeUnitTranslation = (uObj, tr) => {
-    if (!tr) return uObj;
-    if (tr.titulo) uObj.titulo = tr.titulo;
-    if (tr.descripcion) uObj.descripcion = tr.descripcion;
-    if (uObj.teoria && tr.regla_clave) uObj.teoria.regla_clave = tr.regla_clave;
-    if (Array.isArray(uObj.teoria?.conectores) && Array.isArray(tr.conectores)) {
-      uObj.teoria.conectores.forEach((c, i) => { if (tr.conectores[i]) c.funcion = tr.conectores[i]; });
-    }
-    if (Array.isArray(uObj.verbos) && Array.isArray(tr.verbos)) {
-      uObj.verbos.forEach((vb, i) => {
-        if (tr.verbos[i]?.traduccion) vb.traduccion = tr.verbos[i].traduccion;
-        (vb.formas || []).forEach((f, j) => {
-          if (tr.verbos[i]?.ejemplos?.[j]) f.ejemplo_es = tr.verbos[i].ejemplos[j];
-        });
-      });
-    }
-    if (Array.isArray(uObj.vocabulario) && Array.isArray(tr.vocabulario)) {
-      uObj.vocabulario.forEach((v, i) => {
-        if (tr.vocabulario[i]?.traduccion) v.traduccion = tr.vocabulario[i].traduccion;
-        if (tr.vocabulario[i]?.ejemplo_es) v.ejemplo_es = tr.vocabulario[i].ejemplo_es;
-      });
-    }
-    if (Array.isArray(uObj.frases) && Array.isArray(tr.frases)) {
-      uObj.frases.forEach((f, i) => {
-        if (tr.frases[i]?.es) f.es = tr.frases[i].es;
-        if (tr.frases[i]?.nota) f.nota = tr.frases[i].nota;
-      });
-    }
-    return uObj;
-  };
-
-  try {
-    const cached = JSON.parse(localStorage.getItem(cacheKey) || "null");
-    if (cached) return mergeUnitTranslation(localized, cached);
-  } catch (e) {}
-
-  if (!state.aiKey || !navigator.onLine) return localized;
-
-  const slimUnit = {
-    titulo: localized.titulo,
-    descripcion: localized.descripcion,
-    regla_clave: localized.teoria?.regla_clave || "",
-    conectores: (localized.teoria?.conectores || []).map(c => c.funcion),
-    verbos: (localized.verbos || []).map(vb => ({
-      traduccion: vb.traduccion || "",
-      ejemplos: (vb.formas || []).map(f => f.ejemplo_es || "")
-    })),
-    vocabulario: (localized.vocabulario || []).map(v => ({
-      traduccion: v.traduccion || "",
-      ejemplo_es: v.ejemplo_es || ""
-    })),
-    frases: (localized.frases || []).map(f => ({
-      es: f.es || "",
-      nota: f.nota || ""
-    }))
-  };
-
-  const translated = await translatePayloadWithAI(slimUnit, state.uiLang);
-  if (translated) {
-    localStorage.setItem(cacheKey, JSON.stringify(translated));
-    localized = mergeUnitTranslation(localized, translated);
-  }
-  return localized;
-}
-function t(key, vars = {}) {
-  const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
-  let str = dict[key] || UI_STRINGS.es[key] || key;
-  Object.entries(vars).forEach(([k, v]) => {
-    str = str.replace(new RegExp(`\\{${k}\\}`, "g"), String(v));
-  });
-  return str;
-}
+};
 
 const RUNTIME_ES_HINTS = new Set([
   "hola", "adios", "gracias", "por", "favor", "buenos", "buenas", "dias", "tardes", "noches",
@@ -640,6 +468,7 @@ const COMMON_GLOSSARIES_BY_LANG = {
 const state = {
   uiLang: localStorage.getItem("lc_ui_lang") || "es",
   uiTheme: localStorage.getItem("lc_ui_theme") || "dark",
+  contentDict: {},
   catalog: [],
   activeCourseBase: "",
   course: null,
@@ -787,6 +616,176 @@ const el = {
   aiStatusMsg: document.getElementById("ai-status-msg")
 };
 
+// =========================================================================
+// INTERNACIONALIZACIÓN (UI + DICCIONARIO DE CONTENIDOS EN CACHÉ)
+// =========================================================================
+
+function t(key, vars = {}) {
+  const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
+  let str = dict[key] || UI_STRINGS.es[key] || key;
+  Object.entries(vars).forEach(([k, v]) => {
+    str = str.replace(new RegExp(`\\{${k}\\}`, "g"), String(v));
+  });
+  return str;
+}
+
+function getLocalizedCourseName(courseObj) {
+  if (!courseObj) return "";
+  const id = (courseObj.id || courseObj.idioma_codigo || "").slice(0, 2).toLowerCase();
+  const map = COURSE_LANG_NAMES[id];
+  if (map && map[state.uiLang]) return map[state.uiLang];
+  return courseObj.nombre || courseObj.idioma_nombre || "";
+}
+
+function getLocalizedNodeTitle(nodeMeta) {
+  if (!nodeMeta) return "";
+  const key = `node_${nodeMeta.rol || ""}`;
+  if (state.uiLang !== "es" && UI_STRINGS[state.uiLang]?.[key]) {
+    return UI_STRINGS[state.uiLang][key];
+  }
+  return nodeMeta.titulo || "";
+}
+
+function translateMetaTerm(text = "") {
+  if (!text || state.uiLang === "es") return text;
+  const low = String(text).trim().toLowerCase();
+  return GRAMMAR_META_I18N[low]?.[state.uiLang] || text;
+}
+
+function translatePersonLabel(persona = "") {
+  if (!persona || state.uiLang === "es") return persona;
+  return persona.replace(/\(([^)]+)\)/g, (_, inner) => {
+    const mapped = PERSON_GLOSS_I18N[inner.trim().toLowerCase()];
+    if (!mapped) return `(${inner})`;
+    return state.uiLang === "en" ? "" : `(${mapped[state.uiLang]})`;
+  }).replace(/\s+/g, " ").trim();
+}
+
+function loadContentDict(lang = state.uiLang) {
+  if (lang === "es") return {};
+  try {
+    return JSON.parse(localStorage.getItem(`lc_i18n_dict_${lang}`) || "{}");
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveContentDict(dict, lang = state.uiLang) {
+  if (lang === "es") return;
+  try {
+    localStorage.setItem(`lc_i18n_dict_${lang}`, JSON.stringify(dict));
+  } catch (e) {}
+}
+
+function trContent(text = "") {
+  if (!text || state.uiLang === "es") return text;
+  const key = String(text).trim();
+  return state.contentDict[key] || text;
+}
+
+async function ensureContentTranslations(texts = []) {
+  const targetLang = state.uiLang;
+  if (targetLang === "es") return false;
+  state.contentDict = loadContentDict(targetLang);
+
+  const missing = [];
+  const seen = new Set();
+  texts.forEach(raw => {
+    const clean = String(raw || "").trim();
+    if (clean && !state.contentDict[clean] && !seen.has(clean)) {
+      seen.add(clean);
+      missing.push(clean);
+    }
+  });
+
+  if (!missing.length || !state.aiKey || !navigator.onLine) return false;
+
+  const targetName = UI_LANG_META[targetLang]?.name || targetLang;
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+
+  let updated = false;
+  for (let i = 0; i < missing.length; i += 60) {
+    const chunk = missing.slice(i, i + 60);
+    const payload = Object.fromEntries(chunk.map((txt, idx) => [String(idx), txt]));
+    const prompt = `Translate every Spanish string in this JSON object into natural ${targetName}.
+Return ONLY valid JSON with the exact same numeric keys ("0", "1", ...). Never leave any value in Spanish:
+${JSON.stringify(payload)}`;
+
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          contents: [{ role: "user", parts: [{ text: prompt }] }],
+          generationConfig: { responseMimeType: "application/json", temperature: 0.1 }
+        })
+      });
+      if (!res.ok) break;
+      const data = await res.json();
+      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+      const parsed = JSON.parse(raw.replace(/^```json\s*|\s*```$/g, "").trim());
+      chunk.forEach((orig, idx) => {
+        const translated = parsed[String(idx)];
+        if (typeof translated === "string" && translated.trim()) {
+          state.contentDict[orig] = translated.trim();
+          updated = true;
+        }
+      });
+    } catch (e) {
+      break;
+    }
+  }
+
+  if (updated) saveContentDict(state.contentDict, targetLang);
+  return updated;
+}
+
+function collectUnitTranslatableTexts(unit) {
+  if (!unit) return [];
+  const list = [unit.titulo, unit.descripcion, unit.teoria?.regla_clave];
+  (unit.teoria?.conectores || []).forEach(c => list.push(c.funcion));
+  (unit.verbos || []).forEach(vb => {
+    list.push(vb.traduccion);
+    (vb.formas || []).forEach(f => list.push(f.ejemplo_es));
+  });
+  (unit.vocabulario || []).forEach(v => list.push(v.traduccion, v.ejemplo_es));
+  (unit.frases || []).forEach(f => list.push(f.es, f.nota, f.nativa_es));
+  (unit.transformaciones || []).forEach(tr => list.push(tr.orden, tr.etiqueta, tr.solucion_es, tr.nota_gramatical));
+  (unit.rafagas || []).forEach(r => {
+    list.push(r.titulo_rafaga);
+    (r.pasos || []).forEach(p => list.push(p.prompt_es, p.pista_es));
+  });
+  if (unit.conversacion) {
+    list.push(unit.conversacion.contexto_es, unit.conversacion.ejemplo_nativo_es);
+    (unit.conversacion.misiones || []).forEach(m => list.push(m.texto));
+  }
+  return list;
+}
+
+async function syncAllVisibleTranslations(showHintIfNoKey = false) {
+  state.contentDict = loadContentDict(state.uiLang);
+  if (state.uiLang === "es") return;
+  if (!state.aiKey) {
+    if (showHintIfNoKey) showToast(t("ai_needed_i18n"), "warn", 3800);
+    return;
+  }
+
+  const texts = [];
+  (state.course?.secciones || []).forEach(sec => {
+    texts.push(sec.titulo);
+    (sec.unidades || []).forEach(u => texts.push(u.titulo, u.descripcion));
+  });
+  state.vocabList.forEach(v => texts.push(v.traduccion, v.ejemplo_es));
+  state.srsCards.forEach(c => texts.push(c.spanish, c.ejemplo_es));
+  state.notebook.forEach(n => {
+    texts.push(n.titulo, n.teoria?.regla_clave);
+    (n.verbos || []).forEach(vb => texts.push(vb.traduccion));
+    (n.teoria?.conectores || []).forEach(c => texts.push(c.funcion));
+  });
+
+  await ensureContentTranslations(texts);
+}
+
 function applyTheme(theme) {
   const valid = theme === "light" ? "light" : "dark";
   state.uiTheme = valid;
@@ -818,6 +817,7 @@ function applyTranslations() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
+  state.contentDict = loadContentDict(state.uiLang);
   applyTheme(state.uiTheme);
   applyTranslations();
 
@@ -864,7 +864,7 @@ async function loadCatalogAndActiveCourse() {
     el.langSelector.value = targetBase;
     await loadCourseIndex(targetBase);
   } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el catálogo de idiomas (idiomas/cursos.json).</p>`;
+    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar idiomas/cursos.json.</p>`;
   }
 }
 
@@ -876,30 +876,30 @@ async function loadCourseIndex(basePath) {
   try {
     const res = await fetch(`./${state.activeCourseBase}/index.json`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  state.course = await res.json();
-  await localizeCourseIndexIfNeeded();
+    state.course = await res.json();
 
-  const langKey = state.course.idioma_codigo || state.activeCourseBase;
-  loadLanguageState(langKey);
-  enrichSavedVocabFromGlossary();
+    const langKey = state.course.idioma_codigo || state.activeCourseBase;
+    loadLanguageState(langKey);
+    enrichSavedVocabFromGlossary();
+    await syncAllVisibleTranslations(false);
 
-  state.notebookSearch = "";
-  if (el.nbSearch) el.nbSearch.value = "";
-  state.srsPracticeAll = false;
-  state.srsIndex = 0;
+    state.notebookSearch = "";
+    if (el.nbSearch) el.nbSearch.value = "";
+    state.srsPracticeAll = false;
+    state.srsIndex = 0;
 
-  if (!el.activeLessonView.classList.contains("hidden")) {
-    exitLesson();
-  }
+    if (!el.activeLessonView.classList.contains("hidden")) {
+      exitLesson();
+    }
 
-  populateVoiceSelector();
-  updateBadges();
-  renderNotebook();
-  renderSRSView();
-  await checkOfflineStatus();
-  renderRoadmap();
+    populateVoiceSelector();
+    updateBadges();
+    renderNotebook();
+    renderSRSView();
+    await checkOfflineStatus();
+    renderRoadmap();
   } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el índice de este idioma. Conéctate a internet la primera vez para guardarlo.</p>`;
+    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el índice de este idioma.</p>`;
   }
 }
 
@@ -908,16 +908,22 @@ function getUnitFileUrl(unitMeta) {
 }
 
 async function loadUnitData(unitMeta) {
-  const cacheKey = `${unitMeta.id}::${state.uiLang}`;
-  if (!unitMeta.archivo) return localizeUnitIfNeeded(unitMeta);
-  if (state.unitCache[cacheKey]) return state.unitCache[cacheKey];
-
-  const url = getUnitFileUrl(unitMeta);
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`No se pudo descargar ${unitMeta.archivo}`);
-  const fullData = await res.json();
-  const merged = await localizeUnitIfNeeded({ ...unitMeta, ...fullData });
-  state.unitCache[cacheKey] = merged;
+  let merged = unitMeta;
+  if (unitMeta.archivo) {
+    if (state.unitCache[unitMeta.id]) {
+      merged = state.unitCache[unitMeta.id];
+    } else {
+      const url = getUnitFileUrl(unitMeta);
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`No se pudo descargar ${unitMeta.archivo}`);
+      const fullData = await res.json();
+      merged = { ...unitMeta, ...fullData };
+      state.unitCache[unitMeta.id] = merged;
+    }
+  }
+  if (state.uiLang !== "es") {
+    await ensureContentTranslations(collectUnitTranslatableTexts(merged));
+  }
   return merged;
 }
 
@@ -931,16 +937,12 @@ async function checkOfflineStatus() {
     const unitMetas = getFixedCourseUnitMetas().filter(u => u.archivo);
     if (!unitMetas.length) return;
     const checks = await Promise.all(unitMetas.map(u => cache.match(getUnitFileUrl(u), { ignoreSearch: true })));
-    const allCached = checks.every(Boolean);
-    if (!allCached) return;
+    if (!checks.every(Boolean)) return;
 
     const savedVer = localStorage.getItem(`lc_offline_ver_${state.activeCourseBase}`) || "";
     const remoteVer = state.course.version_curso || "";
-    if (remoteVer && savedVer && savedVer !== remoteVer) {
-      state.isOfflineOutdated = true;
-    } else {
-      state.isCourseOfflineReady = true;
-    }
+    if (remoteVer && savedVer && savedVer !== remoteVer) state.isOfflineOutdated = true;
+    else state.isCourseOfflineReady = true;
   } catch (e) {
     state.isCourseOfflineReady = false;
   }
@@ -948,7 +950,7 @@ async function checkOfflineStatus() {
 
 async function downloadCourseOffline() {
   if (state.isDownloadingOffline || !state.course) return;
-  if (!("caches" in window)) return showToast("Tu navegador no permite caché offline.", "warn");
+  if (!("caches" in window)) return showToast("Offline no soportado.", "warn");
 
   const unitMetas = getFixedCourseUnitMetas().filter(u => u.archivo);
   const urls = ["./idiomas/cursos.json", `./${state.activeCourseBase}/index.json`, ...unitMetas.map(getUnitFileUrl)];
@@ -974,9 +976,9 @@ async function downloadCourseOffline() {
     }
     state.isCourseOfflineReady = true;
     state.isOfflineOutdated = false;
-    showToast("Curso guardado offline con la última versión.", "ok", 2200);
+    showToast(t("offline_ready"), "ok", 2000);
   } catch (e) {
-    showToast("No se pudo completar la descarga offline.", "err");
+    showToast("Error offline.", "err");
   } finally {
     state.isDownloadingOffline = false;
     renderRoadmap();
@@ -998,9 +1000,7 @@ function readLangBucket(langCode) {
       const parsed = JSON.parse(raw);
       const completed = Array.isArray(parsed.completedNodes) ? parsed.completedNodes : [];
       const progress = (parsed.nodeProgress && typeof parsed.nodeProgress === "object") ? parsed.nodeProgress : {};
-      completed.forEach(id => {
-        if (!progress[id]) progress[id] = 3;
-      });
+      completed.forEach(id => { if (!progress[id]) progress[id] = 3; });
       return {
         completedNodes: completed,
         nodeProgress: progress,
@@ -1024,9 +1024,7 @@ function loadLanguageState(langCode) {
   const bucket = readLangBucket(langCode);
   const cleanVocab = bucket.vocabList.filter(v => v.traduccion && !v.traduccion.startsWith("("));
   const cleanSrs = bucket.srsCards.filter(c =>
-    c.spanish &&
-    !c.spanish.startsWith("(") &&
-    !SRS_INSTRUCTION_PREFIX.test(c.spanish.trim())
+    c.spanish && !c.spanish.startsWith("(") && !SRS_INSTRUCTION_PREFIX.test(c.spanish.trim())
   );
   const hadDirty = cleanVocab.length !== bucket.vocabList.length || cleanSrs.length !== bucket.srsCards.length;
 
@@ -1080,9 +1078,7 @@ function readDailyStats() {
     const yesterday = getYesterdayKey();
     const todayCount = Number(raw.days?.[today] || 0);
     let streak = Number(raw.streak || 0);
-    if (raw.lastActiveDay !== today && raw.lastActiveDay !== yesterday) {
-      streak = 0;
-    }
+    if (raw.lastActiveDay !== today && raw.lastActiveDay !== yesterday) streak = 0;
     return { streak, todayCount, dailyGoal: 2 };
   } catch (e) {
     return { streak: 0, todayCount: 0, dailyGoal: 2 };
@@ -1102,11 +1098,7 @@ function recordDailySession() {
     else if (raw.lastActiveDay === yesterday) streak += 1;
     else streak = 1;
 
-    localStorage.setItem("lc_daily_activity", JSON.stringify({
-      streak,
-      lastActiveDay: today,
-      days
-    }));
+    localStorage.setItem("lc_daily_activity", JSON.stringify({ streak, lastActiveDay: today, days }));
   } catch (e) {}
 }
 
@@ -1129,20 +1121,20 @@ function shuffle(arr) {
 
 function formatConjugationCell(raiz = "", terminacion = "") {
   const r = String(raiz || "").trim();
-  const t = String(terminacion || "").trim();
-  if (!r) return `<span class="ending-part">${escapeHtml(t)}</span>`;
-  if (!t) return `<strong>${escapeHtml(r)}</strong>`;
+  const tStr = String(terminacion || "").trim();
+  if (!r) return `<span class="ending-part">${escapeHtml(tStr)}</span>`;
+  if (!tStr) return `<strong>${escapeHtml(r)}</strong>`;
 
   const rLow = r.toLowerCase();
-  const tLow = t.toLowerCase();
+  const tLow = tStr.toLowerCase();
   if (
-    t.startsWith("(") || t.startsWith("->") || t.includes(" ") || r.includes("/") ||
+    tStr.startsWith("(") || tStr.startsWith("->") || tStr.includes(" ") || r.includes("/") ||
     tLow.startsWith(rLow) || rLow === "be" ||
     /^(am|is|are|was|were|has|have|had|do|does|did|don't|doesn't|didn't|went|can|will)$/.test(tLow)
   ) {
-    return `<span class="ending-part">${escapeHtml(t)}</span>`;
+    return `<span class="ending-part">${escapeHtml(tStr)}</span>`;
   }
-  const cleanEnding = t.startsWith("-") ? t.slice(1) : t;
+  const cleanEnding = tStr.startsWith("-") ? tStr.slice(1) : tStr;
   return `<strong>${escapeHtml(r)}</strong><span class="ending-part">${escapeHtml(cleanEnding)}</span>`;
 }
 
@@ -1288,7 +1280,7 @@ function exportProgressBackup() {
   a.download = `linguacore-backup-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
-  showToast("Copia de seguridad descargada.", "ok");
+  showToast("✓", "ok");
 }
 
 function importProgressBackup(file) {
@@ -1297,16 +1289,16 @@ function importProgressBackup(file) {
   reader.onload = () => {
     try {
       const parsed = JSON.parse(String(reader.result || ""));
-      if (!parsed || typeof parsed.data !== "object") throw new Error("Formato inválido");
+      if (!parsed || typeof parsed.data !== "object") throw new Error("Invalid");
       Object.entries(parsed.data).forEach(([k, v]) => {
         if (k.startsWith("lc_") && k !== "lc_gemini_key" && typeof v === "string") {
           localStorage.setItem(k, v);
         }
       });
-      showToast("Progreso restaurado. Recargando...", "ok");
-      setTimeout(() => window.location.reload(), 900);
+      showToast("✓", "ok");
+      setTimeout(() => window.location.reload(), 800);
     } catch (e) {
-      showToast("El archivo de copia no es válido.", "err");
+      showToast("Error", "err");
     }
   };
   reader.readAsText(file);
@@ -1349,7 +1341,7 @@ function populateVoiceSelector() {
   const langCode = state.course ? state.course.idioma_codigo : "en-GB";
   const base = langCode.slice(0, 2).toLowerCase();
   const voices = getVoicesForLang(langCode);
-  el.ttsVoiceSelect.innerHTML = `<option value="">Automática</option>` +
+  el.ttsVoiceSelect.innerHTML = `<option value="">${escapeHtml(t("auto_voice"))}</option>` +
     voices.map(v => `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join("");
   el.ttsVoiceSelect.value = state.selectedVoicesByLang[base] || "";
 }
@@ -1445,8 +1437,8 @@ function getKnownWordsSet() {
   const known = new Set();
   const addTokens = (str) => {
     if (!str) return;
-    String(str).replace(/[’']/g, "'").toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(t => {
-      const clean = cleanToken(t);
+    String(str).replace(/[’']/g, "'").toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(tok => {
+      const clean = cleanToken(tok);
       if (clean) known.add(clean);
     });
   };
@@ -1759,23 +1751,21 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
     commitPendingDiscoveredWords();
   }
 
-  const newBadge = isNew
-    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva" : "✨ Palabra nueva"}</div>`
-    : "";
+  const newBadge = isNew ? `<div class="tt-new-badge">✨ ${escapeHtml(t("badge_new_word"))}</div>` : "";
 
   if (!entry) {
     el.wordTooltip.innerHTML = fallback
-      ? `${newBadge}<div class="tt-trans">${escapeHtml(fallback)}</div>`
+      ? `${newBadge}<div class="tt-trans">${escapeHtml(trContent(fallback))}</div>`
       : `${newBadge}<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
   } else if (typeof entry === "string") {
-    el.wordTooltip.innerHTML = `${newBadge}<div class="tt-trans">${escapeHtml(entry)}</div>`;
+    el.wordTooltip.innerHTML = `${newBadge}<div class="tt-trans">${escapeHtml(trContent(entry))}</div>`;
   } else {
     const phonParts = [];
     if (entry.ipa) phonParts.push(escapeHtml(entry.ipa));
     if (entry.aprox) phonParts.push(`"${escapeHtml(entry.aprox)}"`);
     el.wordTooltip.innerHTML = `
       ${newBadge}
-      <div class="tt-trans">${escapeHtml(entry.traduccion)}</div>
+      <div class="tt-trans">${escapeHtml(trContent(entry.traduccion))}</div>
       ${phonParts.length ? `<div class="tt-phon">${phonParts.join(" · ")}</div>` : ""}
     `;
   }
@@ -1794,7 +1784,7 @@ function hideWordTooltip() {
 }
 
 // =========================================================================
-// RUTA VISUAL
+// RUTA VISUAL Y GUÍA
 // =========================================================================
 
 function renderRoadmap() {
@@ -1825,8 +1815,8 @@ function renderRoadmap() {
     </div>
     <div class="vocab-goal-info">
       <div class="vocab-goal-text">
-        ${t("active_words")} <strong>${knownCount}</strong> / ${goalWords}
-        ${masteredCount > 0 ? `<span style="color:var(--success);"> · 🌟 ${masteredCount} ${t("mastered_words")}</span>` : ""}
+        <span>${t("active_words")} <strong>${knownCount}</strong> / ${goalWords}</span>
+        ${masteredCount > 0 ? `<span style="color:var(--success);">· 🌟 ${masteredCount} ${t("mastered_words")}</span>` : ""}
       </div>
       <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
     </div>
@@ -1845,7 +1835,7 @@ function renderRoadmap() {
 
     const headerBar = document.createElement("div");
     headerBar.className = "section-header-bar";
-    headerBar.innerHTML = `<div class="section-divider">${escapeHtml(sec.titulo)}</div>`;
+    headerBar.innerHTML = `<div class="section-divider">${escapeHtml(trContent(sec.titulo))}</div>`;
 
     if (isStageLocked) {
       const skipBtn = document.createElement("button");
@@ -1862,8 +1852,8 @@ function renderRoadmap() {
       banner.style.background = unitMeta.color || "#3b82f6";
       banner.innerHTML = `
         <div>
-          <h2>${escapeHtml(unitMeta.titulo)}</h2>
-          <p>${escapeHtml(unitMeta.descripcion)}</p>
+          <h2>${escapeHtml(trContent(unitMeta.titulo))}</h2>
+          <p>${escapeHtml(trContent(unitMeta.descripcion))}</p>
         </div>
         <button class="btn-guide">${t("btn_guide")}</button>
       `;
@@ -1918,24 +1908,24 @@ async function openUnitGuide(unitMeta) {
   if (!unitMeta) return;
   try {
     const unit = await loadUnitData(unitMeta);
-    el.guideModalTitle.textContent = unit.titulo;
+    el.guideModalTitle.textContent = trContent(unit.titulo);
 
     const verbsHtml = renderVerbsTablesHtml(unit);
     el.guideModalBody.innerHTML = `
-      <p class="modal-desc">${escapeHtml(unit.teoria?.regla_clave || "")}</p>
+      <p class="modal-desc">${escapeHtml(trContent(unit.teoria?.regla_clave || ""))}</p>
       ${verbsHtml}
       ${unit.teoria?.conectores?.length ? `
         <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">${t("nb_connectors")}</h4>
         ${unit.teoria.conectores.map(con => `
           <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
-            <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(con.funcion)})</span> — "${escapeHtml(con.uso)}"
+            <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(trContent(con.funcion))})</span> — "${escapeHtml(con.uso)}"
           </div>
         `).join("")}
       ` : ""}
     `;
     el.guideModal.classList.remove("hidden");
   } catch (e) {
-    showToast("Esta unidad aún no está descargada offline.", "warn");
+    showToast("Offline", "warn");
   }
 }
 
@@ -1943,13 +1933,13 @@ function renderVerbsTablesHtml(unit) {
   if (Array.isArray(unit.verbos) && unit.verbos.length) {
     return unit.verbos.map(vb => `
       <h4 style="font-size:0.85rem; color:var(--accent); margin:0.9rem 0 0.35rem;">
-        ${escapeHtml(vb.infinitivo)} ${vb.traduccion ? `(${escapeHtml(vb.traduccion)})` : ""} ${vb.tiempo ? `· ${escapeHtml(vb.tiempo)}` : ""}
+        ${escapeHtml(vb.infinitivo)} ${vb.traduccion ? `(${escapeHtml(trContent(vb.traduccion))})` : ""} ${vb.tiempo ? `· ${escapeHtml(translateMetaTerm(vb.tiempo))}` : ""}
       </h4>
       <table class="conj-table">
         <tbody>
           ${(vb.formas || []).map(f => `
             <tr>
-              <td style="color:var(--text-muted);">${escapeHtml(f.persona)}</td>
+              <td style="color:var(--text-muted);">${escapeHtml(translatePersonLabel(f.persona))}</td>
               <td><span class="ending-part">${escapeHtml(f.forma)}</span></td>
               <td>${escapeHtml(f.ejemplo || "")}</td>
             </tr>
@@ -1966,7 +1956,7 @@ function renderVerbsTablesHtml(unit) {
         <tbody>
           ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
             <tr>
-              <td style="color:var(--text-muted);">${escapeHtml(c.persona)}</td>
+              <td style="color:var(--text-muted);">${escapeHtml(translatePersonLabel(c.persona))}</td>
               <td>${formatConjugationCell(unit.teoria.tabla_verbo.raiz, c.terminacion)}</td>
               <td>${escapeHtml(c.ejemplo)}</td>
             </tr>
@@ -2111,18 +2101,14 @@ function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
 function scoreSpanishRuntime(text = "") {
   if (!text) return 0;
   let score = /[áéíóúñ¿¡]/i.test(text) ? 3 : 0;
-  normalize(text).split(/\s+/).forEach(w => {
-    if (RUNTIME_ES_HINTS.has(w)) score += 2;
-  });
+  normalize(text).split(/\s+/).forEach(w => { if (RUNTIME_ES_HINTS.has(w)) score += 2; });
   return score;
 }
 
 function scoreTargetRuntime(text = "", targetSet) {
   if (!text) return 0;
   let score = 0;
-  normalize(text).split(/\s+/).forEach(w => {
-    if (w && targetSet.has(w) && !RUNTIME_ES_HINTS.has(w)) score += 2;
-  });
+  normalize(text).split(/\s+/).forEach(w => { if (w && targetSet.has(w) && !RUNTIME_ES_HINTS.has(w)) score += 2; });
   return score;
 }
 
@@ -2159,7 +2145,6 @@ function sanitizeSentencePair(f, targetSet) {
   if ((esInObj > esInEs && tgtInEs >= tgtInObj) || (tgtInEs > tgtInObj && esInObj >= esInEs)) {
     return { ...f, objetivo: es, es: obj, es_alt: [] };
   }
-
   if (esInEs === 0 && tgtInEs >= 4) return null;
   return f;
 }
@@ -2191,10 +2176,10 @@ function makeMatchExercise(vocabPool, modo = "texto_traduccion") {
   const seenT = new Set();
   shuffle(vocabPool).forEach(v => {
     const w = (v.palabra || "").trim();
-    const t = (v.traduccion || "").trim();
-    if (w && t && !t.startsWith("(") && !seenW.has(w.toLowerCase()) && !seenT.has(t.toLowerCase())) {
+    const tStr = (v.traduccion || "").trim();
+    if (w && tStr && !tStr.startsWith("(") && !seenW.has(w.toLowerCase()) && !seenT.has(tStr.toLowerCase())) {
       seenW.add(w.toLowerCase());
-      seenT.add(t.toLowerCase());
+      seenT.add(tStr.toLowerCase());
       unique.push(v);
     }
   });
@@ -2205,13 +2190,10 @@ function makeMatchExercise(vocabPool, modo = "texto_traduccion") {
   return {
     tipo: "emparejar",
     modo: actualMode,
-    prompt: actualMode === "audio_texto"
-      ? "Escucha cada audio y únelo con su palabra escrita:"
-      : "Une cada palabra con su significado:",
     pares: picked.map((v, i) => ({
       id: `p${i}`,
       izquierda: v.palabra,
-      derecha: actualMode === "audio_texto" ? v.palabra : v.traduccion,
+      derecha: actualMode === "audio_texto" ? v.palabra : trContent(v.traduccion),
       audio: v.palabra,
       traduccion: v.traduccion,
       ipa: v.ipa || "",
@@ -2222,14 +2204,14 @@ function makeMatchExercise(vocabPool, modo = "texto_traduccion") {
 
 function makeOidoFromVocab(v, allVocab) {
   const distractors = shuffle(
-    allVocab.filter(x => x.palabra.toLowerCase() !== v.palabra.toLowerCase() && x.traduccion)
+    allVocab.filter(x => x.palabra.toLowerCase() !== v.palabra.toLowerCase() && x.traduccion && !x.traduccion.startsWith("("))
   ).slice(0, 2);
-  const fallbacks = [{ traduccion: "tiempo" }, { traduccion: "trabajo" }, { traduccion: "libro" }];
+  const fallbacks = (SRS_FALLBACKS_BY_UI[state.uiLang] || SRS_FALLBACKS_BY_UI.es).words.map(w => ({ traduccion: w }));
   while (distractors.length < 2) distractors.push(fallbacks[distractors.length]);
 
   const opciones = shuffle([
-    { icono: "", etiqueta: v.traduccion, correcta: true },
-    ...distractors.map(d => ({ icono: "", etiqueta: d.traduccion, correcta: false }))
+    { icono: "", etiqueta: trContent(v.traduccion), correcta: true },
+    ...distractors.map(d => ({ icono: "", etiqueta: trContent(d.traduccion), correcta: false }))
   ]);
 
   return {
@@ -2237,9 +2219,8 @@ function makeOidoFromVocab(v, allVocab) {
     audio_texto: v.palabra,
     ipa: v.ipa || "",
     aprox: v.aprox || "",
-    prompt: "Escucha y elige su significado:",
     opciones,
-    explicacion_error: `'${v.palabra}' (${v.ipa || ""}) significa '${v.traduccion}'.`
+    explicacion_error: `'${v.palabra}' = ${trContent(v.traduccion)}`
   };
 }
 
@@ -2250,14 +2231,14 @@ function makeClozeFromVocab(v) {
   if (masked === v.ejemplo || !masked.includes("___")) return null;
   return {
     tipo: "hueco_activo",
-    prompt: `Completa: "${v.ejemplo_es || v.traduccion}"`,
+    prompt: `"${trContent(v.ejemplo_es || v.traduccion)}"`,
     frase_con_hueco: masked,
     palabra_objetivo: v.palabra,
     solucion: v.ejemplo,
-    solucion_es: v.ejemplo_es || "",
+    solucion_es: v.ejemplo_es || v.traduccion || "",
     ipa: v.ipa || "",
     aprox: v.aprox || "",
-    nota_gramatical: `'${v.palabra}' significa '${v.traduccion}'.`
+    nota_gramatical: `'${v.palabra}' = ${trContent(v.traduccion)}`
   };
 }
 
@@ -2304,7 +2285,7 @@ function makeSentenceProduction(f) {
   if (!f || !f.objetivo || !f.es) return null;
   return {
     tipo: "produccion_intencion",
-    situacion: `Exprésalo en ${state.course.idioma_nombre}: "${f.es}"`,
+    situacion: `${t("prompt_express_in", { lang: getLocalizedCourseName(state.course) })} "${trContent(f.es)}"`,
     solucion: f.objetivo,
     solucion_es: f.es,
     soluciones_alternativas: f.objetivo_alt || [],
@@ -2331,14 +2312,11 @@ function makeWordBankExercise(f, unitVocab = []) {
     }
   });
 
-  const allChips = shuffle([...words, ...uniqueDistractors]).map((text, idx) => ({
-    id: `wb_${idx}`,
-    text
-  }));
+  const allChips = shuffle([...words, ...uniqueDistractors]).map((text, idx) => ({ id: `wb_${idx}`, text }));
 
   return {
     tipo: "banco_palabras",
-    situacion: `Ordena en ${state.course.idioma_nombre}: "${f.es}"`,
+    situacion: `${t("prompt_order_in", { lang: getLocalizedCourseName(state.course) })} "${trContent(f.es)}"`,
     solucion: f.objetivo,
     solucion_es: f.es,
     fichas: allChips,
@@ -2363,13 +2341,13 @@ function makeVerbClozesFromUnit(unit) {
       if (masked !== f.ejemplo && masked.includes("___")) {
         list.push({
           tipo: "hueco_verbo",
-          prompt: `Conjuga (${f.persona}${vb.tiempo ? ` · ${vb.tiempo}` : ""}): "${f.ejemplo_es || ""}"`,
+          prompt: f.ejemplo_es ? `"${trContent(f.ejemplo_es)}"` : `${translatePersonLabel(f.persona)}`,
           frase_con_hueco: masked,
           infinitivo: inf || vb.infinitivo,
           palabra_objetivo: formWord,
           solucion: f.ejemplo,
           solucion_es: f.ejemplo_es || "",
-          nota_gramatical: `${vb.infinitivo} (${f.persona}) → ${f.forma}.`
+          nota_gramatical: `${vb.infinitivo} (${translatePersonLabel(f.persona)}) → ${f.forma}.`
         });
       }
     });
@@ -2394,7 +2372,7 @@ function getUnitSentences(unit) {
   if (Array.isArray(unit.frases)) unit.frases.forEach(pushUnique);
   (unit.vocabulario || []).forEach(v => {
     if (v.ejemplo && v.ejemplo_es) {
-      pushUnique({ objetivo: v.ejemplo, es: v.ejemplo_es, nota: `'${v.palabra}' = ${v.traduccion}.` });
+      pushUnique({ objetivo: v.ejemplo, es: v.ejemplo_es, nota: `'${v.palabra}' = ${trContent(v.traduccion)}` });
     }
   });
   return list;
@@ -2465,7 +2443,7 @@ function composeNodeRoundExercises(unit, node, roundNum) {
   const prodPool = safeProdSentences.length >= 4 ? safeProdSentences : sentences;
 
   const verbClozes = shuffle(makeVerbClozesFromUnit(unit));
-  const transforms = shuffle((unit.transformaciones || []).map(t => ({ tipo: "transformacion", ...t })));
+  const transforms = shuffle((unit.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr })));
   const rafagas = shuffle((unit.rafagas || []).map(r => ({ tipo: "rafaga", ...r })));
 
   const session = [];
@@ -2566,15 +2544,15 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
       : (unit.verbos || []);
 
   el.phaseBriefing.innerHTML = `
-    <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(node.titulo)} · ${t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) })}</span>
-    <h3 class="briefing-title">${escapeHtml(unit.titulo)}</h3>
+    <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(getLocalizedNodeTitle(node))} · ${t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) })}</span>
+    <h3 class="briefing-title">${escapeHtml(trContent(unit.titulo))}</h3>
     <div class="briefing-list">
       ${slice.map(v => `
         <div class="briefing-row">
           <div>
             <div>
               <span class="briefing-word">${escapeHtml(v.palabra)}</span>
-              <span class="briefing-trans">— ${escapeHtml(v.traduccion)}</span>
+              <span class="briefing-trans">— ${escapeHtml(trContent(v.traduccion))}</span>
             </div>
             <div class="briefing-phon">
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
@@ -2610,7 +2588,7 @@ async function startStagePlacement(targetSectionIndex) {
   try {
     const loadedUnits = await Promise.all(priorUnitMetas.map(loadUnitData));
     const priorSentences = shuffle(loadedUnits.flatMap(getUnitSentences));
-    const priorTransforms = shuffle(loadedUnits.flatMap(u => (u.transformaciones || []).map(t => ({ tipo: "transformacion", ...t }))));
+    const priorTransforms = shuffle(loadedUnits.flatMap(u => (u.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr }))));
     const priorVerbs = shuffle(loadedUnits.flatMap(makeVerbClozesFromUnit));
 
     const testExercises = [];
@@ -2644,7 +2622,7 @@ async function startStagePlacement(targetSectionIndex) {
     renderCurrentExercise();
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Pulsa '📥 Guardar offline' con conexión.", "warn");
+    showToast("Offline", "warn");
     exitLesson();
   }
 }
@@ -2674,15 +2652,14 @@ async function finishPlacementTest() {
 
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🚀</div>
-      <h3 style="margin-bottom:0.35rem;">¡Etapa desbloqueada! (${state.sessionHits}/${state.activeExercises.length})</h3>
+      <h3 style="margin-bottom:0.35rem;">✓ (${state.sessionHits}/${state.activeExercises.length})</h3>
       <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:1rem;">${t("back_to_path")}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🎯</div>
       <h3 style="margin-bottom:0.35rem;">${state.sessionHits}/${state.activeExercises.length}</h3>
-      <p class="modal-desc">Necesitas al menos 4 aciertos.</p>
-      <button id="btn-summary-done" class="btn-primary full-btn">${t("back_to_path")}</button>
+      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:1rem;">${t("back_to_path")}</button>
     `;
   }
   document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
@@ -2715,7 +2692,7 @@ function queueMissedExerciseForRetry(rawEx) {
 async function startNode(unitMeta, nodeMeta) {
   openLessonContainer();
   el.lessonLoading.classList.remove("hidden");
-  el.lessonLoadingText.textContent = `${t("loading_lesson")} ${unitMeta.titulo}`;
+  el.lessonLoadingText.textContent = `${t("loading_lesson")} ${trContent(unitMeta.titulo)}`;
 
   try {
     const unit = await loadUnitData(unitMeta);
@@ -2765,7 +2742,7 @@ async function startNode(unitMeta, nodeMeta) {
     }
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Pulsa '📥 Guardar offline' con conexión.", "warn");
+    showToast("Offline", "warn");
     exitLesson();
   }
 }
@@ -2810,7 +2787,7 @@ async function completeCurrentSession() {
     state.missedExercises = [];
     state.currentExerciseIndex = 0;
     state.rafagaStepIndex = 0;
-    showToast(`🔄 ${state.retryTotal} fallo(s) para repasar`, "warn", 2400);
+    showToast(`${t("badge_retry")} (${state.retryTotal})`, "warn", 2200);
     renderCurrentExercise();
     return;
   }
@@ -2849,14 +2826,14 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 
   const totalAnswered = state.sessionHits + state.sessionErrors;
   const accuracy = totalAnswered > 0 ? Math.round((state.sessionHits / totalAnswered) * 100) : 100;
-  const title = nodeFinished ? "🏆 ¡Completado!" : `✨ ${t("round_badge", { a: doneR, b: totalR })}`;
+  const title = nodeFinished ? "🏆" : `✨ ${t("round_badge", { a: doneR, b: totalR })}`;
   const trophy = nodeFinished ? "🏆" : accuracy >= 90 ? "🔥" : "✨";
   const hasMoreRounds = state.sessionMode === "node" && !nodeFinished && doneR < totalR && state.activeUnitMeta && state.activeNodeMeta;
 
   el.phaseSummary.innerHTML = `
     <div class="celebrate-trophy">${trophy}</div>
     <h3 style="font-size:1.3rem; margin-bottom:0.25rem;">${escapeHtml(title)}</h3>
-    <p class="modal-desc">${escapeHtml(state.activeNode?.titulo || "")}${state.isRetryPass ? " · ✓" : ""}</p>
+    <p class="modal-desc">${escapeHtml(getLocalizedNodeTitle(state.activeNode))}${state.isRetryPass ? " · ✓" : ""}</p>
     <div class="summary-stats-grid">
       <div class="stat-card stat-green">
         <div class="stat-value">${accuracy}%</div>
@@ -2973,7 +2950,7 @@ function handleMatchTileClick(ex, btn) {
         el.feedbackPanel.classList.add("correct");
         el.feedbackTitle.textContent = t("exact_ok");
         el.diffOutput.innerHTML = ex.pares
-          .map(p => `<div style="font-size:0.88rem;"><strong>${escapeHtml(p.audio)}</strong> — ${escapeHtml(p.traduccion)} ${p.aprox ? `<span class="aprox-sound">("${escapeHtml(p.aprox)}")</span>` : ""}</div>`)
+          .map(p => `<div style="font-size:0.88rem;"><strong>${escapeHtml(p.audio)}</strong> — ${escapeHtml(trContent(p.traduccion))} ${p.aprox ? `<span class="aprox-sound">("${escapeHtml(p.aprox)}")</span>` : ""}</div>`)
           .join("");
         el.feedbackExplanation.innerHTML = "";
         el.nativeBox.classList.add("hidden");
@@ -3014,7 +2991,7 @@ function renderWordBankUI() {
     <button type="button" class="wb-chip in-answer" data-ans-idx="${idx}">${escapeHtml(tok.text)}</button>
   `).join("");
 
-  const usedIds = new Set(state.wbSelectedTokens.map(t => t.id));
+  const usedIds = new Set(state.wbSelectedTokens.map(tok => tok.id));
   el.wordBankPool.innerHTML = state.wbPoolTokens.map(tok => {
     const isUsed = usedIds.has(tok.id);
     return `<button type="button" class="wb-chip ${isUsed ? "used" : ""}" data-pool-id="${escapeHtml(tok.id)}" ${isUsed ? "disabled" : ""}>${escapeHtml(tok.text)}</button>`;
@@ -3032,7 +3009,7 @@ function renderWordBankUI() {
   el.wordBankPool.querySelectorAll("[data-pool-id]").forEach(btn => {
     btn.addEventListener("click", () => {
       if (!el.feedbackPanel.classList.contains("hidden")) return;
-      const tok = state.wbPoolTokens.find(t => t.id === btn.dataset.poolId);
+      const tok = state.wbPoolTokens.find(item => item.id === btn.dataset.poolId);
       if (!tok) return;
       playSfx("click");
       speakText(tok.text, 0.98);
@@ -3104,7 +3081,7 @@ function renderCurrentExercise() {
     renderMatchExercise(rawEx);
   } else if (rawEx.tipo === "banco_palabras") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_order"), state.isRetryPass ? "tag-retry" : "tag-prod");
-    el.exercisePrompt.textContent = `${t("prompt_order_in", { lang: targetLangName })} "${rawEx.solucion_es || ""}"`;
+    el.exercisePrompt.textContent = `${t("prompt_order_in", { lang: targetLangName })} "${trContent(rawEx.solucion_es || "")}"`;
     state.wbSelectedTokens = [];
     state.wbPoolTokens = shuffle(rawEx.fichas);
     el.wordBankBox.classList.remove("hidden");
@@ -3117,7 +3094,7 @@ function renderCurrentExercise() {
     el.introCardArea.innerHTML = `
       <div class="intro-emoji">${rawEx.icono || "✨"}</div>
       <div class="intro-word">${escapeHtml(rawEx.palabra)}</div>
-      <div class="intro-translation">${escapeHtml(rawEx.traduccion)}</div>
+      <div class="intro-translation">${escapeHtml(trContent(rawEx.traduccion))}</div>
       <div class="phonetic-pill">
         <span class="ipa-code">${escapeHtml(rawEx.ipa || "")}</span>
         <span>·</span>
@@ -3153,7 +3130,7 @@ function renderCurrentExercise() {
     el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
       <button class="choice-card" data-idx="${idx}">
         ${(!hasSpoilerIcons && op.icono) ? `<span class="choice-emoji">${op.icono}</span>` : ""}
-        <span class="choice-label">${escapeHtml(op.etiqueta)}</span>
+        <span class="choice-label">${escapeHtml(trContent(op.etiqueta))}</span>
       </button>
     `).join("");
 
@@ -3163,11 +3140,8 @@ function renderCurrentExercise() {
   } else if (rawEx.tipo === "hueco_activo" || rawEx.tipo === "hueco_verbo") {
     const isVerb = rawEx.tipo === "hueco_verbo";
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : (isVerb ? t("badge_verb") : t("badge_cloze")), state.isRetryPass ? "tag-retry" : (isVerb ? "tag-verb" : "tag-prod"));
-    let cleanPrompt = rawEx.prompt || "";
-    if ((isVerb && /\([^)]+\)\s*\.\.\./.test(cleanPrompt)) || state.uiLang !== "es") {
-      cleanPrompt = rawEx.solucion_es ? `"${rawEx.solucion_es}"` : "";
-    }
-    el.exercisePrompt.textContent = cleanPrompt;
+    const hintText = rawEx.solucion_es ? `"${trContent(rawEx.solucion_es)}"` : trContent(rawEx.prompt || "");
+    el.exercisePrompt.textContent = hintText;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
     renderClozeInteractive(el.clozeSentence, rawEx.frase_con_hueco, isVerb ? (rawEx.infinitivo || "") : "");
@@ -3177,9 +3151,9 @@ function renderCurrentExercise() {
     el.userAnswer.focus();
   } else if (rawEx.tipo === "transformacion") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_transform"), state.isRetryPass ? "tag-retry" : "tag-verb");
-    el.exercisePrompt.textContent = rawEx.orden;
+    el.exercisePrompt.textContent = trContent(rawEx.orden);
     el.transformBox.classList.remove("hidden");
-    el.transformBadge.textContent = `↳ ${rawEx.etiqueta || ""}`;
+    el.transformBadge.textContent = `↳ ${trContent(rawEx.etiqueta || "")}`;
     renderInteractiveSentence(el.transformBase, rawEx.base, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
     el.btnCantListen.classList.remove("hidden");
@@ -3189,23 +3163,23 @@ function renderCurrentExercise() {
     speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_burst"), state.isRetryPass ? "tag-retry" : "tag-verb");
-    el.exercisePrompt.textContent = state.uiLang === "es" ? (rawEx.titulo_rafaga || "") : t("prompt_produce_in", { lang: targetLangName });
+    el.exercisePrompt.textContent = trContent(rawEx.titulo_rafaga || "") || t("prompt_produce_in", { lang: targetLangName });
     el.rafagaBox.classList.remove("hidden");
     el.rafagaStepLabel.textContent = `${state.rafagaStepIndex + 1} / ${rawEx.pasos.length}`;
     el.rafagaDots.innerHTML = rawEx.pasos.map((_, idx) => {
       const cls = idx < state.rafagaStepIndex ? "done" : idx === state.rafagaStepIndex ? "active" : "";
       return `<span class="rafaga-dot ${cls}"></span>`;
     }).join("");
-    el.rafagaPrompt.textContent = ex.prompt_es;
-    el.rafagaHint.textContent = ex.pista_es || "";
+    el.rafagaPrompt.textContent = trContent(ex.prompt_es);
+    el.rafagaHint.textContent = trContent(ex.pista_es || "");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
   } else if (rawEx.tipo === "produccion_intencion") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_produce"), state.isRetryPass ? "tag-retry" : "tag-prod");
     el.exercisePrompt.textContent = rawEx.solucion_es
-      ? `${t("prompt_express_in", { lang: targetLangName })} "${rawEx.solucion_es}"`
-      : rawEx.situacion;
+      ? `${t("prompt_express_in", { lang: targetLangName })} "${trContent(rawEx.solucion_es)}"`
+      : trContent(rawEx.situacion);
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
     el.userAnswer.focus();
@@ -3244,7 +3218,7 @@ function renderCurrentExercise() {
       if (spanishHint) {
         setBadgeStyle(t("badge_translate"), "tag-prod");
         el.exercisePrompt.textContent = t("prompt_translate_to", { lang: targetLangName });
-        el.moldBox.textContent = spanishHint;
+        el.moldBox.textContent = trContent(spanishHint);
         el.moldBox.classList.remove("hidden");
       } else {
         setBadgeStyle(t("badge_dictation"), "tag-audio");
@@ -3272,7 +3246,7 @@ function renderCurrentExercise() {
     }
   } else if (rawEx.tipo === "molde") {
     setBadgeStyle(t("badge_build"), "tag-prod");
-    el.exercisePrompt.textContent = rawEx.prompt || t("prompt_produce_in", { lang: targetLangName });
+    el.exercisePrompt.textContent = trContent(rawEx.prompt || "") || t("prompt_produce_in", { lang: targetLangName });
     el.moldBox.textContent = rawEx.molde;
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
@@ -3326,7 +3300,7 @@ function handleAudioChoice(ex, pickedIndex) {
       <button class="btn-audio-mini" data-speak="${escapeHtml(ex.audio_texto)}" data-lang="${escapeHtml(state.course.idioma_codigo)}">🔊</button>
     </div>
   `;
-  el.feedbackExplanation.textContent = ex.explicacion_error || "";
+  el.feedbackExplanation.textContent = trContent(ex.explicacion_error || "");
 }
 
 function showClozeHint() {
@@ -3374,7 +3348,7 @@ function toggleChatMic() {
 
 function startRecognitionInstance(onResultText, onStartUI, onEndUI) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) { onEndUI("Micrófono no disponible aquí."); return; }
+  if (!SR) { onEndUI("Micrófono no disponible."); return; }
   try {
     if (state.activeRecognition) state.activeRecognition.abort();
     const rec = new SR();
@@ -3383,9 +3357,9 @@ function startRecognitionInstance(onResultText, onStartUI, onEndUI) {
     rec.interimResults = true;
     rec.onstart = onStartUI;
     rec.onresult = (e) => {
-      let t = "";
-      for (let i = e.resultIndex; i < e.results.length; i++) t += e.results[i][0].transcript;
-      onResultText(t);
+      let text = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) text += e.results[i][0].transcript;
+      onResultText(text);
     };
     rec.onerror = (e) => onEndUI(`Error (${e.error})`);
     rec.onend = () => onEndUI("");
@@ -3462,11 +3436,12 @@ function lookupMeaning(word, ex) {
   if (!key) return null;
   if (ex && ex.glosario && ex.glosario[key]) {
     const entry = ex.glosario[key];
-    return typeof entry === "string" ? entry : entry.traduccion;
+    return trContent(typeof entry === "string" ? entry : entry.traduccion);
   }
   const hit = getKnownAndLoadedVocab().find(v => v.palabra.toLowerCase() === key);
-  if (hit && hit.traduccion) return hit.traduccion;
-  return getFallbackMeaning(key) || null;
+  if (hit && hit.traduccion) return trContent(hit.traduccion);
+  const fb = getFallbackMeaning(key);
+  return fb ? trContent(fb) : null;
 }
 
 function formatWordWithMeaning(word, ex) {
@@ -3552,7 +3527,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
   const allExtra = hunks.filter(h => h.type !== "equal").flatMap(h => h.user).map(normalize).filter(Boolean);
   const allMissing = hunks.filter(h => h.type !== "equal").flatMap(h => h.sol).map(normalize).filter(Boolean);
   const isPureOrderError = allExtra.length > 0 && allExtra.length === allMissing.length && [...allExtra].sort().join("|") === [...allMissing].sort().join("|");
-  if (isPureOrderError) { items.push("<strong>Orden:</strong> Tienes las palabras correctas, pero cambia su posición."); onlyMinorTypos = false; }
+  if (isPureOrderError) { items.push("<strong>Orden:</strong> <code>⇄</code>"); onlyMinorTypos = false; }
 
   const pronouns = rules.pronombres || [];
   const articles = rules.articulos || [];
@@ -3565,7 +3540,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         const sW = h.sol[idx] || w;
         if (isTargetAnswer && strictDiacritics && hasDiacriticMismatch(w, sW)) {
           hasAnyDiff = true;
-          items.push(`<strong>Diacríticos:</strong> Revisa las tildes/signos en <code>${escapeHtml(cleanToken(sW))}</code>.`);
+          items.push(`<strong>Diacríticos:</strong> <code>${escapeHtml(cleanToken(sW))}</code>`);
           return `<span class="word-typo">${escapeHtml(w)}</span>`;
         }
         return `<span class="word-ok">${escapeHtml(w)}</span>`;
@@ -3580,7 +3555,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         const uNorm = normalize(uRaw), sNorm = normalize(sRaw);
         if (isTypo(uRaw, sRaw)) {
           diffHtmlParts.push(`<span class="word-typo">${escapeHtml(uRaw)}</span>`);
-          items.push(`<strong>Ortografía:</strong> Has escrito <code>${escapeHtml(cleanToken(uRaw))}</code> en lugar de <code>${escapeHtml(cleanToken(sRaw))}</code>.`);
+          items.push(`<code>${escapeHtml(cleanToken(uRaw))}</code> → <code>${escapeHtml(cleanToken(sRaw))}</code>`);
           return;
         }
         onlyMinorTypos = false;
@@ -3589,41 +3564,39 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
 
         const missingSuffix = suffixes.find(suf => sNorm === uNorm + suf);
         if (isTargetAnswer && missingSuffix) {
-          items.push(`<strong>Flexión (-${escapeHtml(missingSuffix)}):</strong> Falta la terminación en <code>${escapeHtml(cleanToken(sRaw))}</code>.`);
+          items.push(`<strong>-${escapeHtml(missingSuffix)}:</strong> <code>${escapeHtml(cleanToken(sRaw))}</code>`);
           return;
         }
         const extraSuffix = suffixes.find(suf => uNorm === sNorm + suf);
         if (isTargetAnswer && extraSuffix) {
-          items.push(`<strong>Forma base:</strong> Aquí sobra la terminación (debe ser <code>${escapeHtml(cleanToken(sRaw))}</code>).`);
+          items.push(`<code>${escapeHtml(cleanToken(uRaw))}</code> → <code>${escapeHtml(cleanToken(sRaw))}</code>`);
           return;
         }
         if (isTargetAnswer && pronouns.includes(uNorm) && pronouns.includes(sNorm)) {
-          items.push(`<strong>Persona:</strong> Has usado ${formatWordWithMeaning(uRaw, ex)} en lugar de ${formatWordWithMeaning(sRaw, ex)}.`);
+          items.push(`${formatWordWithMeaning(uRaw, ex)} → ${formatWordWithMeaning(sRaw, ex)}`);
           return;
         }
-        items.push(`<strong>${ex.tipo === "hueco_verbo" ? "Conjugación" : "Vocabulario"}:</strong> Has puesto ${formatWordWithMeaning(uRaw, ex)} en lugar de ${formatWordWithMeaning(sRaw, ex)}.`);
+        items.push(`${formatWordWithMeaning(uRaw, ex)} → ${formatWordWithMeaning(sRaw, ex)}`);
       } else {
         onlyMinorTypos = false;
         diffHtmlParts.push(h.user.map(w => `<span class="word-err">${escapeHtml(w)}</span>`).join(" "));
-        if (!isPureOrderError) items.push(`<strong>Expresión:</strong> Has escrito <code>${escapeHtml(h.user.join(" "))}</code> donde se esperaba <code>${escapeHtml(h.sol.join(" "))}</code>.`);
+        if (!isPureOrderError) items.push(`<code>${escapeHtml(h.user.join(" "))}</code> → <code>${escapeHtml(h.sol.join(" "))}</code>`);
       }
     } else if (h.type === "extra") {
       onlyMinorTypos = false;
       diffHtmlParts.push(h.user.map(w => `<span class="word-err">${escapeHtml(w)}</span>`).join(" "));
-      if (!isPureOrderError) items.push(`<strong>Sobra:</strong> <code>${escapeHtml(h.user.join(" "))}</code> no es necesario aquí.`);
+      if (!isPureOrderError) items.push(`<strong>−</strong> <code>${escapeHtml(h.user.join(" "))}</code>`);
     } else if (h.type === "missing") {
       onlyMinorTypos = false;
       if (!isPureOrderError) {
         const missingClean = h.sol.map(cleanToken);
         const firstNorm = normalize(missingClean[0] || "");
         if (isTargetAnswer && rules.sujeto_obligatorio && missingClean.length === 1 && pronouns.includes(firstNorm) && !isCloze) {
-          items.push(`<strong>Sujeto omitido:</strong> En ${escapeHtml(state.course.idioma_nombre)} es obligatorio incluir ${formatWordWithMeaning(missingClean[0], ex)}.`);
-        } else if (isTargetAnswer && missingClean.length === 1 && articles.includes(firstNorm)) {
-          items.push(`<strong>Artículo:</strong> Falta <code>${escapeHtml(missingClean[0])}</code>.`);
-        } else if (isTargetAnswer && missingClean.length === 1 && preps.includes(firstNorm)) {
-          items.push(`<strong>Preposición:</strong> Falta <code>${escapeHtml(missingClean[0])}</code>.`);
+          items.push(`<strong>+</strong> ${formatWordWithMeaning(missingClean[0], ex)}`);
+        } else if (isTargetAnswer && missingClean.length === 1 && (articles.includes(firstNorm) || preps.includes(firstNorm))) {
+          items.push(`<strong>+</strong> <code>${escapeHtml(missingClean[0])}</code>`);
         } else {
-          items.push(`<strong>Falta:</strong> ${missingClean.map(w => formatWordWithMeaning(w, ex)).join(", ")}.`);
+          items.push(`<strong>+</strong> ${missingClean.map(w => formatWordWithMeaning(w, ex)).join(", ")}`);
         }
       }
     }
@@ -3635,40 +3608,41 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
 
 async function evaluateWithGeminiAI(rawInput, ex) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-  const isToSpanish = ex.tipo === "traduccion_lectura";
+  const isToUiLang = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
+  const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
 
   let extraRules = "";
   if (isCloze) {
     const filled = ex.frase_con_hueco
       ? ex.frase_con_hueco.replace("___", rawInput.trim()).replace(/\s+([.,!?;:])/g, "$1")
       : rawInput;
-    extraRules = `EJERCICIO DE HUECO: El alumno SOLO rellena "___".
-Frase con hueco: "${ex.frase_con_hueco}"${ex.infinitivo ? ` (verbo pedido: ${ex.infinitivo})` : ""}
-Frase resultante: "${filled}"
-Palabra orientativa: "${ex.palabra_objetivo || ex.solucion}"
-Si la respuesta del alumno completa el hueco de forma natural y gramaticalmente correcta, marca SIEMPRE "veredicto": "correcto".`;
-  } else if (isToSpanish) {
-    extraRules = `TRADUCCIÓN AL ESPAÑOL: Si refleja el significado real de la frase en ${state.course.idioma_nombre}, marca "veredicto": "correcto". Devuelve SIEMPRE "version_nativa": "", "version_nativa_es": "" y "traduccion_es": "".`;
+    extraRules = `CLOZE EXERCISE: The student ONLY fills "___".
+Sentence with blank: "${ex.frase_con_hueco}"${ex.infinitivo ? ` (requested verb: ${ex.infinitivo})` : ""}
+Resulting sentence: "${filled}"
+Reference word: "${ex.palabra_objetivo || ex.solucion}"
+If the student's answer completes the blank naturally and grammatically, ALWAYS set "veredicto": "correcto".`;
+  } else if (isToUiLang) {
+    extraRules = `TRANSLATION INTO ${uiLangName.toUpperCase()}: If the student's answer accurately conveys the meaning of the ${state.course.idioma_nombre} sentence, set "veredicto": "correcto". Always return empty strings for "version_nativa", "version_nativa_es", and "traduccion_es".`;
   }
 
-  const systemPrompt = `Eres un tutor de idiomas práctico y directo. Evalúa ÚNICAMENTE la "Respuesta del alumno" para un hispanohablante que aprende ${state.course.idioma_nombre}.
-Habla SIEMPRE en segunda persona ("Has escrito...", "Falta..."), NUNCA en tercera persona.
+  const systemPrompt = `You are a concise language tutor. Evaluate ONLY the "Student answer" for a ${uiLangName} speaker learning ${state.course.idioma_nombre}.
+Write ALL explanations in ${uiLangName}, directly addressing the student in 2nd person.
 ${extraRules}
-Responde SOLO en JSON:
+Return ONLY valid JSON:
 {
   "veredicto": "correcto" | "casi" | "incorrecto",
-  "errores": [{ "categoria": "Conjugación | Tiempo verbal | Plural/Género | Vocabulario | Gramática | Ortografía", "explicacion": "1 frase directa en español en 2ª persona" }],
-  "correccion": "Frase completa corregida",
-  "traduccion_es": "${isToSpanish ? "" : "Traducción natural al español de la frase corregida completa"}",
-  "version_nativa": "${isToSpanish ? "" : `Variante más natural en ${state.course.idioma_nombre} (o cadena vacía si ya es natural)`}",
-  "version_nativa_es": "${isToSpanish ? "" : "Traducción al español de version_nativa (o cadena vacía si version_nativa está vacía)"}"
+  "errores": [{ "categoria": "Grammar | Conjugation | Vocabulary | Spelling", "explicacion": "1 direct sentence in ${uiLangName}" }],
+  "correccion": "Full corrected sentence",
+  "traduccion_es": "${isToUiLang ? "" : `Natural ${uiLangName} translation of the corrected sentence`}",
+  "version_nativa": "${isToUiLang ? "" : `More natural variant in ${state.course.idioma_nombre} (or empty string if already natural)`}",
+  "version_nativa_es": "${isToUiLang ? "" : `${uiLangName} translation of version_nativa (or empty string)`}"
 }`;
 
-  const userPayload = `Tipo: ${ex.tipo}
-Consigna: ${ex.orden ? `${ex.orden} (Base: ${ex.base})` : (ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || "")}
-Modelo de referencia: ${ex.solucion}
-Respuesta del alumno: ${rawInput}`;
+  const userPayload = `Type: ${ex.tipo}
+Prompt: ${ex.orden ? `${trContent(ex.orden)} (Base: ${ex.base})` : (ex.situacion || ex.prompt || ex.frase_objetivo || ex.audio_texto || "")}
+Reference model: ${isToUiLang ? trContent(ex.solucion) : ex.solucion}
+Student answer: ${rawInput}`;
 
   const res = await fetch(url, {
     method: "POST",
@@ -3700,9 +3674,10 @@ function getExerciseSpanishTranslation(ex) {
   return "";
 }
 
-function renderSolAudioRow(text, langCode, hideAudio = false, translationEs = "") {
-  const transHtml = (!hideAudio && translationEs)
-    ? `<div class="sol-translation-es">🇪🇸 ${escapeHtml(translationEs)}</div>`
+function renderSolAudioRow(text, langCode, hideAudio = false, translationText = "") {
+  const flag = UI_LANG_META[state.uiLang]?.flag || "🇪🇸";
+  const transHtml = (!hideAudio && translationText)
+    ? `<div class="sol-translation-es">${flag} ${escapeHtml(trContent(translationText))}</div>`
     : "";
 
   if (hideAudio) {
@@ -3749,30 +3724,34 @@ async function checkAnswer() {
   const rawInput = isVoice
     ? state.spokenText
     : isWordBank
-      ? state.wbSelectedTokens.map(t => t.text).join(" ")
+      ? state.wbSelectedTokens.map(tok => tok.text).join(" ")
       : el.userAnswer.value;
 
-  if (!rawInput.trim()) return showToast("Responde antes de comprobar.", "warn", 1800);
+  if (!rawInput.trim()) return showToast("...", "warn", 1500);
 
-  const isToSpanish = ex.tipo === "traduccion_lectura";
+  const isToUiLang = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
-  const displaySol = (isCloze && ex.frase_con_hueco && ex.solucion.trim().split(/\s+/).length === 1)
-    ? buildClozeFilledSentence(ex, ex.solucion)
-    : ex.solucion;
+  const displaySol = isToUiLang
+    ? trContent(ex.solucion)
+    : (isCloze && ex.frase_con_hueco && ex.solucion.trim().split(/\s+/).length === 1)
+      ? buildClozeFilledSentence(ex, ex.solucion)
+      : ex.solucion;
 
   const solEs = getExerciseSpanishTranslation(ex);
-  const candidates = [displaySol, ex.solucion, ...(ex.soluciones_alternativas || [])];
+  const candidates = isToUiLang
+    ? [trContent(ex.solucion), ex.solucion, ...(ex.soluciones_alternativas || []).map(trContent)]
+    : [displaySol, ex.solucion, ...(ex.soluciones_alternativas || [])];
   if (isCloze && ex.palabra_objetivo) candidates.unshift(ex.palabra_objetivo);
 
   const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput);
   const matchedCandidate = candidates.find(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
-  const answerLang = isToSpanish ? "es-ES" : state.course.idioma_codigo;
+  const answerLang = isToUiLang ? (UI_LANG_META[state.uiLang]?.tts || "es-ES") : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
   el.speechInputArea.classList.add("hidden");
   el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
 
-  const generalRule = ex.nota_gramatical || ex.explicacion_error;
+  const generalRule = trContent(ex.nota_gramatical || ex.explicacion_error || "");
   const ruleHtml = generalRule
     ? `<details class="rule-collapse"><summary>${t("rule_summary")}</summary><p>${escapeHtml(generalRule)}</p></details>`
     : "";
@@ -3794,15 +3773,15 @@ async function checkAnswer() {
   }
 
   if (matchedCandidate) {
-    const diacriticWarn = !isToSpanish && !isVoice && !isWordBank && getLangRules().diacriticos_estrictos && hasDiacriticMismatch(rawInput, matchedCandidate);
+    const diacriticWarn = !isToUiLang && !isVoice && !isWordBank && getLangRules().diacriticos_estrictos && hasDiacriticMismatch(rawInput, matchedCandidate);
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add(diacriticWarn ? "almost" : "correct");
     el.feedbackTitle.textContent = diacriticWarn ? t("almost_accents") : t("exact_ok");
-    el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToSpanish, solEs);
+    el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs);
     el.feedbackExplanation.innerHTML = ruleHtml;
-    if (!isToSpanish) speakText(displaySol, 0.95);
-    const showNat = !isToSpanish && ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol);
+    if (!isToUiLang) speakText(displaySol, 0.95);
+    const showNat = !isToUiLang && ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol);
     renderNativeBox(showNat ? ex.version_nativa : "", showNat ? (ex.version_nativa_es || solEs) : "");
     return;
   }
@@ -3834,9 +3813,9 @@ async function checkAnswer() {
           ? buildClozeFilledSentence(ex, rawInput)
           : rawInput;
         el.feedbackTitle.textContent = t("exact_ok");
-        el.diffOutput.innerHTML = renderSolAudioRow(okDisplay, answerLang, isToSpanish, finalSolEs);
+        el.diffOutput.innerHTML = renderSolAudioRow(okDisplay, answerLang, isToUiLang, finalSolEs);
         el.feedbackExplanation.innerHTML = ruleHtml;
-        if (!isToSpanish) speakText(okDisplay, 0.95);
+        if (!isToUiLang) speakText(okDisplay, 0.95);
       } else {
         if (ai.veredicto === "casi") {
           playSfx("ok");
@@ -3849,7 +3828,7 @@ async function checkAnswer() {
         const finalSol = ai.correccion || displaySol;
         const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
         el.feedbackTitle.textContent = ai.veredicto === "casi" ? t("almost_ok") : t("review_points");
-        el.diffOutput.innerHTML = `<div>${aiDiff.userDiffHtml}</div>${renderSolAudioRow(finalSol, answerLang, isToSpanish, finalSolEs)}`;
+        el.diffOutput.innerHTML = `<div>${aiDiff.userDiffHtml}</div>${renderSolAudioRow(finalSol, answerLang, isToUiLang, finalSolEs)}`;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
           .join("");
@@ -3857,14 +3836,14 @@ async function checkAnswer() {
         if (ai.veredicto === "incorrecto" && state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
       }
 
-      const nativeFinal = isToSpanish ? "" : (ai.version_nativa || ex.version_nativa || "");
+      const nativeFinal = isToUiLang ? "" : (ai.version_nativa || ex.version_nativa || "");
       const showNat = nativeFinal && normalize(nativeFinal) !== normalize(displaySol);
       const nativeEsFinal = ai.version_nativa_es || ex.version_nativa_es || finalSolEs;
       renderNativeBox(showNat ? nativeFinal : "", showNat ? nativeEsFinal : "");
       return;
     } catch (err) {
       console.warn("Fallback offline local:", err);
-      showToast("IA no disponible ahora, evaluado offline.", "warn");
+      showToast("Offline", "warn", 1800);
     }
   }
 
@@ -3882,13 +3861,13 @@ async function checkAnswer() {
     if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
   }
 
-  el.diffOutput.innerHTML = `<div>${localEval.userDiffHtml}</div>${renderSolAudioRow(displaySol, answerLang, isToSpanish, solEs)}`;
+  el.diffOutput.innerHTML = `<div>${localEval.userDiffHtml}</div>${renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)}`;
   el.feedbackExplanation.innerHTML = `<ul class="diag-list">${localEval.items.map(it => `<li>${it}</li>`).join("")}</ul>${ruleHtml}`;
-  const showNat = !isToSpanish && ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol);
+  const showNat = !isToUiLang && ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol);
   renderNativeBox(showNat ? ex.version_nativa : "", showNat ? (ex.version_nativa_es || solEs) : "");
 }
 
-function renderNativeBox(text, translationEs = "") {
+function renderNativeBox(text, translationText = "") {
   if (text) {
     el.nativeBox.classList.remove("hidden");
     el.nativeText.textContent = text;
@@ -3900,8 +3879,9 @@ function renderNativeBox(text, translationEs = "") {
       el.nativeText.parentElement.appendChild(transEl);
     }
     if (transEl) {
-      if (translationEs) {
-        transEl.textContent = `↳ ${translationEs}`;
+      const loc = trContent(translationText);
+      if (loc) {
+        transEl.textContent = `↳ ${loc}`;
         transEl.classList.remove("hidden");
       } else {
         transEl.textContent = "";
@@ -3960,7 +3940,7 @@ function startConversationPhase() {
   state.completedMissions = [];
   state.localChatTurn = 0;
 
-  el.chatContextEs.textContent = conv.contexto_es || "";
+  el.chatContextEs.textContent = trContent(conv.contexto_es || "");
   renderMissionsBar(conv.misiones || []);
   el.chatHistory.innerHTML = "";
   appendChatBubble("bot", conv.pregunta_inicial, conv.glosario || {});
@@ -3972,7 +3952,7 @@ function renderMissionsBar(misiones) {
   el.chatMissionsBar.classList.remove("hidden");
   el.chatMissionsBar.innerHTML = misiones.map(m => {
     const done = state.completedMissions.includes(m.id);
-    return `<div class="mission-item ${done ? "done" : ""}">${done ? "✓" : "○"} ${escapeHtml(m.texto)}</div>`;
+    return `<div class="mission-item ${done ? "done" : ""}">${done ? "✓" : "○"} ${escapeHtml(trContent(m.texto))}</div>`;
   }).join("");
 }
 
@@ -4019,14 +3999,16 @@ async function handleChatSubmit() {
 
   if (state.aiKey && navigator.onLine) {
     el.btnSendChat.disabled = true;
+    const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
     try {
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
-      const prompt = `Eres un interlocutor nativo de ${state.course.idioma_nombre} en una charla práctica breve.
-Contexto: ${conv.contexto_es}
-Misiones: ${JSON.stringify(misiones)}
-Cumplidas: ${JSON.stringify(state.completedMissions)}
-Historial: ${JSON.stringify(state.chatLog)}
-Responde SOLO JSON: {"respuesta_bot":"...","misiones_cumplidas_ids":[],"charla_terminada":false,"resumen_es":"...","version_nativa":"...","version_nativa_es":"traducción al español de version_nativa"}`;
+      const prompt = `You are a native ${state.course.idioma_nombre} speaker in a brief practical chat.
+Context: ${conv.contexto_es}
+Missions: ${JSON.stringify(misiones)}
+Completed: ${JSON.stringify(state.completedMissions)}
+History: ${JSON.stringify(state.chatLog)}
+Return ONLY JSON (write resumen_es and version_nativa_es in ${uiLangName}):
+{"respuesta_bot":"...","misiones_cumplidas_ids":[],"charla_terminada":false,"resumen_es":"...","version_nativa":"...","version_nativa_es":"translation in ${uiLangName}"}`;
       const res = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -4067,7 +4049,7 @@ function finishChatSession(summaryEs, nativeExample, nativeExampleEs = "") {
   el.chatFeedback.classList.remove("hidden");
   el.chatFeedback.innerHTML = `
     <div style="font-weight:700; margin-bottom:0.35rem;">✅ ${t("btn_finish_lesson")}</div>
-    <div style="font-size:0.9rem; margin-bottom:0.5rem;">${escapeHtml(summaryEs || "")}</div>
+    <div style="font-size:0.9rem; margin-bottom:0.5rem;">${escapeHtml(trContent(summaryEs || ""))}</div>
     ${nativeExample ? renderSolAudioRow(nativeExample, state.course.idioma_codigo, false, nativeExampleEs) : ""}
   `;
   el.btnFinishNode.classList.remove("hidden");
@@ -4126,7 +4108,9 @@ function buildSRSClozeData(card) {
 function getSRSDistractors(card) {
   const targetWords = card.target.trim().split(/\s+/).length;
   const isSentence = card.tipo === "frase" || targetWords >= 3;
-  const correctNorm = normalize(card.spanish);
+  const correctLocalized = trContent(card.spanish);
+  const correctNorm = normalize(correctLocalized);
+  const fallbacks = SRS_FALLBACKS_BY_UI[state.uiLang] || SRS_FALLBACKS_BY_UI.es;
 
   if (isSentence) {
     const sentencePool = [];
@@ -4139,20 +4123,9 @@ function getSRSDistractors(card) {
         sentencePool.push(clean);
       }
     };
-
-    state.srsCards.forEach(c => { if (c.tipo === "frase") pushSent(c.spanish); });
-    state.vocabList.forEach(v => pushSent(v.ejemplo_es));
-    Object.values(state.unitCache).forEach(u => (u.frases || []).forEach(f => pushSent(f.es)));
-
-    [
-      "Hoy hace buen tiempo.",
-      "Necesito un poco de agua.",
-      "Ella trabaja en una oficina.",
-      "No estoy cansado hoy.",
-      "¿De dónde eres tú?",
-      "Me gusta mucho esta ciudad."
-    ].forEach(pushSent);
-
+    state.srsCards.forEach(c => { if (c.tipo === "frase") pushSent(trContent(c.spanish)); });
+    state.vocabList.forEach(v => pushSent(trContent(v.ejemplo_es)));
+    fallbacks.sentences.forEach(pushSent);
     return shuffle(sentencePool).slice(0, 2);
   }
 
@@ -4166,9 +4139,8 @@ function getSRSDistractors(card) {
       wordPool.push(clean);
     }
   };
-
-  state.vocabList.forEach(v => pushWord(v.traduccion));
-  ["agua", "café", "tiempo", "trabajar", "necesitar", "hoy", "cerca", "amigo"].forEach(pushWord);
+  state.vocabList.forEach(v => pushWord(trContent(v.traduccion)));
+  fallbacks.words.forEach(pushWord);
   return shuffle(wordPool).slice(0, 2);
 }
 
@@ -4192,7 +4164,7 @@ function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
     }
   }
 
-  const exactHit = targets.find(t => t && normalize(t) === userNorm);
+  const exactHit = targets.find(item => item && normalize(item) === userNorm);
   if (exactHit) {
     const diacriticWarn = getLangRules().diacriticos_estrictos && hasDiacriticMismatch(val, exactHit);
     return { status: diacriticWarn ? "casi" : "correcto", matchedWord: exactHit, diffHtml: "", items: [] };
@@ -4261,7 +4233,7 @@ function renderSRSView() {
   if (box === 1) {
     const distractors = getSRSDistractors(card);
     const options = shuffle([
-      { label: card.spanish, ok: true },
+      { label: trContent(card.spanish), ok: true },
       ...distractors.map(d => ({ label: d, ok: false }))
     ]);
 
@@ -4293,7 +4265,7 @@ function renderSRSView() {
   } else if (box === 2 && clozeData) {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
-      <p class="prompt-text">${escapeHtml(clozeData.hintEs)}</p>
+      <p class="prompt-text">${escapeHtml(trContent(clozeData.hintEs))}</p>
       <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
       <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
@@ -4311,7 +4283,7 @@ function renderSRSView() {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
       <p class="prompt-text">${t("prompt_produce_in", { lang: getLocalizedCourseName(state.course) })}</p>
-      <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(card.spanish)}</div></div>
+      <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(trContent(card.spanish))}</div></div>
       <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
@@ -4376,7 +4348,7 @@ function handleSRSResult(card, evalResult, userText = "") {
     ${renderSolAudioRow(card.target, card.langCode)}
     <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
       ${usedSynonym ? `<span style="color:var(--success);">✓ "${escapeHtml(userText)}" · </span>` : ""}
-      ${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
+      ${escapeHtml(trContent(card.spanish))} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
     ${diagSection}
     <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">${t("btn_next")}</button>
@@ -4417,7 +4389,8 @@ function renderNotebook() {
 
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v => {
-      const matchesText = !query || v.palabra.toLowerCase().includes(query) || v.traduccion.toLowerCase().includes(query);
+      const locTrans = trContent(v.traduccion || "");
+      const matchesText = !query || v.palabra.toLowerCase().includes(query) || locTrans.toLowerCase().includes(query);
       if (!matchesText) return false;
       const box = boxMap.get(v.key) || 1;
       if (state.notebookFilter === "weak") return box === 1;
@@ -4443,7 +4416,7 @@ function renderNotebook() {
           <div class="acc-header">
             <div class="acc-title-group">
               <span class="acc-main">${escapeHtml(v.palabra)}</span>
-              <span class="acc-sub">— ${escapeHtml(v.traduccion)}</span>
+              <span class="acc-sub">— ${escapeHtml(trContent(v.traduccion))}</span>
               <span class="box-pill ${boxCls}">${t("box_label", { n: box })}</span>
             </div>
             <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
@@ -4451,12 +4424,12 @@ function renderNotebook() {
           <div class="acc-body">
             <div class="acc-meta-row">
               <span class="cat-chip">${escapeHtml(translateMetaTerm(v.categoria))}</span>
-              ${(showGender && v.genero) ? `<span class="cat-chip">${escapeHtml(v.genero)}</span>` : ""}
+              ${(showGender && v.genero) ? `<span class="cat-chip">${escapeHtml(trContent(v.genero))}</span>` : ""}
               ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
             </div>
-            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(v.ejemplo_es || "")}</small></div><button class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}">🔊</button></div>` : ""}
+            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(trContent(v.ejemplo_es || ""))}</small></div><button class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}">🔊</button></div>` : ""}
           </div>
         </div>
       `;
@@ -4490,13 +4463,13 @@ function renderNotebook() {
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group">
-            <span class="acc-main">${escapeHtml(entry.titulo)}</span>
+            <span class="acc-main">${escapeHtml(trContent(entry.titulo))}</span>
             <span class="acc-sub">${entry.verbos?.length ? `· ${entry.verbos.map(v => escapeHtml(v.infinitivo)).join(", ")}` : (entry.teoria?.tabla_verbo?.infinitivo ? `· ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}` : "")}</span>
           </div>
           <div class="acc-right"><span class="acc-chevron">▾</span></div>
         </div>
         <div class="acc-body">
-          <p style="color:var(--text-muted); margin-bottom:0.5rem;">${escapeHtml(entry.teoria?.regla_clave || "")}</p>
+          <p style="color:var(--text-muted); margin-bottom:0.5rem;">${escapeHtml(trContent(entry.teoria?.regla_clave || ""))}</p>
           ${renderVerbsTablesHtml(entry)}
           ${entry.verbos?.length ? `<button class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}" style="margin-top:0.75rem; padding:0.55rem; font-size:0.86rem;">${t("drill_verbs_btn")}</button>` : ""}
         </div>
@@ -4508,7 +4481,7 @@ function renderNotebook() {
         const entry = state.notebook[Number(btn.dataset.nbIdx)];
         if (!entry) return;
         const verbExercises = shuffle(makeVerbClozesFromUnit(entry)).filter(isValidExercise);
-        startNotebookMiniDrill(entry.titulo, verbExercises);
+        startNotebookMiniDrill(trContent(entry.titulo), verbExercises);
       });
     });
     return;
@@ -4527,7 +4500,7 @@ function renderNotebook() {
     el.notebookEntries.innerHTML = allConnectors.map(c => `
       <div class="acc-item">
         <div class="acc-header">
-          <div class="acc-title-group"><span class="acc-main" style="color:var(--accent);">${escapeHtml(c.palabra)}</span><span class="acc-sub">— ${escapeHtml(c.funcion)}</span></div>
+          <div class="acc-title-group"><span class="acc-main" style="color:var(--accent);">${escapeHtml(c.palabra)}</span><span class="acc-sub">— ${escapeHtml(trContent(c.funcion))}</span></div>
           <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(c.palabra)}" data-lang="${escapeHtml(c.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
         </div>
         <div class="acc-body">
@@ -4598,16 +4571,20 @@ function setupEventListeners() {
     if (sfxEl) sfxEl.checked = isSfxEnabled();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
-    el.aiStatusMsg.textContent = state.aiKey ? "🤖 IA activa" : "Offline";
+    el.aiStatusMsg.textContent = state.aiKey ? "🤖 IA" : "Offline";
     el.aiModal.classList.remove("hidden");
   });
 
   el.uiLangSelect?.addEventListener("change", async (e) => {
     state.uiLang = e.target.value;
     localStorage.setItem("lc_ui_lang", state.uiLang);
-    state.unitCache = {};
     applyTranslations();
-    await loadCourseIndex(state.activeCourseBase);
+    populateVoiceSelector();
+    if (state.uiLang !== "es" && state.aiKey) showToast(t("translating_content"), "info", 2200);
+    await syncAllVisibleTranslations(true);
+    renderRoadmap();
+    renderNotebook();
+    renderSRSView();
   });
 
   el.uiThemeSelect?.addEventListener("change", (e) => {
@@ -4636,7 +4613,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
-  document.getElementById("btn-save-ai")?.addEventListener("click", () => {
+  document.getElementById("btn-save-ai")?.addEventListener("click", async () => {
     const langCode = state.course ? state.course.idioma_codigo : "en-GB";
     const base = langCode.slice(0, 2).toLowerCase();
     state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
@@ -4650,6 +4627,14 @@ function setupEventListeners() {
     }
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
+
+    if (state.uiLang !== "es" && state.aiKey) {
+      showToast(t("translating_content"), "info", 2200);
+      await syncAllVisibleTranslations(false);
+      renderRoadmap();
+      renderNotebook();
+      renderSRSView();
+    }
     showToast("✓", "ok", 1400);
   });
 
@@ -4692,7 +4677,7 @@ function setupEventListeners() {
   document.getElementById("btn-close-guide").addEventListener("click", () => el.guideModal.classList.add("hidden"));
 
   el.btnClearData?.addEventListener("click", async () => {
-    const langName = state.course ? state.course.idioma_nombre : "";
+    const langName = getLocalizedCourseName(state.course);
     const ok = await showConfirmModal(`${t("btn_reset_progress")} (${langName})?`, t("btn_reset_progress"));
     if (!ok) return;
     state.completedNodes = [];
