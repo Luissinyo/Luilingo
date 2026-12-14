@@ -353,11 +353,17 @@ function writeLangBucket(langCode, bucket) {
   localStorage.setItem(getLangBucketKey(langCode), JSON.stringify(bucket));
 }
 
+const SRS_INSTRUCTION_PREFIX = /^(convierte|cambia|conjuga|transforma|pasa|escribe|exprésalo|completa)\b/i;
+
 function loadLanguageState(langCode) {
   state.activeLangKey = langCode;
   const bucket = readLangBucket(langCode);
   const cleanVocab = bucket.vocabList.filter(v => v.traduccion && !v.traduccion.startsWith("("));
-  const cleanSrs = bucket.srsCards.filter(c => c.spanish && !c.spanish.startsWith("("));
+  const cleanSrs = bucket.srsCards.filter(c =>
+    c.spanish &&
+    !c.spanish.startsWith("(") &&
+    !SRS_INSTRUCTION_PREFIX.test(c.spanish.trim())
+  );
   const hadDirty = cleanVocab.length !== bucket.vocabList.length || cleanSrs.length !== bucket.srsCards.length;
 
   state.completedNodes = bucket.completedNodes;
@@ -2533,8 +2539,9 @@ function getExerciseSpanishTranslation(ex) {
   if (ex.nota_gramatical && /^Significado:\s*"(.+)"$/i.test(ex.nota_gramatical.trim())) {
     return ex.nota_gramatical.trim().replace(/^Significado:\s*"(.+)"$/i, "$1");
   }
-  if (ex.prompt) {
-    const m = ex.prompt.match(/["'«]([^"'»]+)["'»]/);
+  const sourceText = ex.situacion || ex.prompt || "";
+  if (sourceText) {
+    const m = sourceText.match(/["'«]([^"'»]+)["'»]/);
     if (m) return m[1];
   }
   return "";
@@ -2712,11 +2719,17 @@ function renderNativeBox(text, translationEs = "") {
 function registerFailedExerciseSRS(ex) {
   const isSpanishTarget = ex.tipo === "traduccion_lectura";
   const target = isSpanishTarget ? ex.frase_objetivo : ex.solucion;
-  const spanish = isSpanishTarget ? ex.solucion : (ex.solucion_es || ex.orden || ex.prompt || ex.situacion || "");
-  if (!target || !spanish) return;
+  const spanish = isSpanishTarget ? ex.solucion : getExerciseSpanishTranslation(ex);
+  if (!target || !spanish || SRS_INSTRUCTION_PREFIX.test(spanish.trim())) return;
+
   upsertSRSCard({
-    id: `phrase::${target.toLowerCase()}`, tipo: "frase",
-    langCode: state.course.idioma_codigo, target, spanish, ejemplo: target, ejemplo_es: spanish
+    id: `phrase::${target.toLowerCase()}`,
+    tipo: "frase",
+    langCode: state.course.idioma_codigo,
+    target,
+    spanish,
+    ejemplo: target,
+    ejemplo_es: spanish
   }, true);
 }
 
@@ -2869,26 +2882,100 @@ function getDueSRSCards() {
   return state.srsCards.filter(c => state.srsPracticeAll || c.dueAt <= now);
 }
 
-function isSRSInputCorrect(val, card, mode = "prod") {
-  const userNorm = normalize(val);
-  if (!userNorm) return false;
-  if (userNorm === normalize(card.target)) return true;
-  if (mode === "cloze" && card.ejemplo && userNorm === normalize(card.ejemplo)) return true;
+function buildSRSClozeData(card) {
+  // Si es una palabra suelta con frase de ejemplo, ocultamos esa palabra en el ejemplo
+  if (card.tipo !== "frase" && card.ejemplo) {
+    const escaped = cleanToken(card.target).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const regex = new RegExp(`\\b${escaped}\\b`, "i");
+    const masked = card.ejemplo.replace(regex, "____");
+    if (masked !== card.ejemplo && masked.includes("____")) {
+      return {
+        masked,
+        answerWord: cleanToken(card.target),
+        fullSentence: card.ejemplo,
+        hintEs: card.ejemplo_es || card.spanish
+      };
+    }
+  }
 
-  const cardSpanNorm = normalize(card.spanish || "");
-  if (!cardSpanNorm) return false;
+  // Si es una frase completa, ocultamos su palabra clave más larga (ignorando puntuación)
+  const rawSentence = card.ejemplo || card.target || "";
+  const tokens = rawSentence.trim().split(/\s+/);
+  if (tokens.length >= 2) {
+    const stopWords = new Set(["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"]);
+    let bestWord = "";
+    tokens.forEach(tok => {
+      const clean = cleanToken(tok);
+      if (clean.length < 2) return;
+      const isBetter = (!stopWords.has(clean.toLowerCase()) && stopWords.has(bestWord.toLowerCase())) ||
+        (stopWords.has(clean.toLowerCase()) === stopWords.has(bestWord.toLowerCase()) && clean.length > bestWord.length);
+      if (!bestWord || isBetter) bestWord = clean;
+    });
 
-  const synonyms = new Set();
-  state.vocabList.forEach(v => {
-    if (normalize(v.traduccion || "") === cardSpanNorm) synonyms.add(normalize(v.palabra));
-  });
-  state.srsCards.forEach(c => {
-    if (normalize(c.spanish || "") === cardSpanNorm) synonyms.add(normalize(c.target));
-  });
-
-  return synonyms.has(userNorm);
+    if (bestWord) {
+      const escaped = bestWord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      const masked = rawSentence.replace(new RegExp(`\\b${escaped}\\b`, "i"), "____");
+      if (masked !== rawSentence && masked.includes("____")) {
+        return {
+          masked,
+          answerWord: bestWord,
+          fullSentence: rawSentence,
+          hintEs: card.ejemplo_es || card.spanish
+        };
+      }
+    }
+  }
+  return null;
 }
 
+function getSRSDistractors(card) {
+  const targetWords = card.target.trim().split(/\s+/).length;
+  const isSentence = card.tipo === "frase" || targetWords >= 3;
+  const correctNorm = normalize(card.spanish);
+
+  if (isSentence) {
+    const sentencePool = [];
+    const seen = new Set([correctNorm]);
+    const pushSent = (s) => {
+      const clean = String(s || "").trim();
+      const n = normalize(clean);
+      if (clean && n.split(/\s+/).length >= 2 && !seen.has(n) && !SRS_INSTRUCTION_PREFIX.test(clean)) {
+        seen.add(n);
+        sentencePool.push(clean);
+      }
+    };
+
+    state.srsCards.forEach(c => { if (c.tipo === "frase") pushSent(c.spanish); });
+    state.vocabList.forEach(v => pushSent(v.ejemplo_es));
+    Object.values(state.unitCache).forEach(u => (u.frases || []).forEach(f => pushSent(f.es)));
+
+    [
+      "Hoy hace buen tiempo.",
+      "Necesito un poco de agua.",
+      "Ella trabaja en una oficina.",
+      "No estoy cansado hoy.",
+      "¿De dónde eres tú?",
+      "Me gusta mucho esta ciudad."
+    ].forEach(pushSent);
+
+    return shuffle(sentencePool).slice(0, 2);
+  }
+
+  const wordPool = [];
+  const seen = new Set([correctNorm]);
+  const pushWord = (w) => {
+    const clean = String(w || "").trim();
+    const n = normalize(clean);
+    if (clean && n.split(/\s+/).length <= 3 && !seen.has(n)) {
+      seen.add(n);
+      wordPool.push(clean);
+    }
+  };
+
+  state.vocabList.forEach(v => pushWord(v.traduccion));
+  ["agua", "café", "tiempo", "trabajar", "necesitar", "hoy", "cerca", "amigo"].forEach(pushWord);
+  return shuffle(wordPool).slice(0, 2);
+}
 function renderSRSView() {
   const due = getDueSRSCards();
   const total = state.srsCards.length;
@@ -2929,12 +3016,15 @@ function renderSRSView() {
 
   const card = due[state.srsIndex];
   const box = card.box || 1;
-  const modeLabel = box === 1 ? "Caja 1 · Oído" : box === 2 ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
+  const clozeData = box === 2 ? buildSRSClozeData(card) : null;
+  const modeLabel = box === 1 ? "Caja 1 · Oído" : (box === 2 && clozeData) ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
 
   if (box === 1) {
-    const pool = state.vocabList.filter(v => v.traduccion && v.traduccion.toLowerCase() !== card.spanish.toLowerCase()).map(v => v.traduccion);
-    ["agua", "café", "tiempo", "trabajar", "necesitar", "hoy"].forEach(f => { if (f !== card.spanish.toLowerCase() && !pool.includes(f)) pool.push(f); });
-    const options = shuffle([{ label: card.spanish, ok: true }, ...shuffle(pool).slice(0, 2).map(d => ({ label: d, ok: false }))]);
+    const distractors = getSRSDistractors(card);
+    const options = shuffle([
+      { label: card.spanish, ok: true },
+      ...distractors.map(d => ({ label: d, ok: false }))
+    ]);
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
@@ -2961,14 +3051,12 @@ function renderSRSView() {
         handleSRSResult(card, isOk);
       });
     });
-  } else if (box === 2 && card.ejemplo && card.ejemplo.toLowerCase().includes(card.target.toLowerCase())) {
-    const regex = new RegExp(`\\b${card.target.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-    const masked = card.ejemplo.replace(regex, "____");
+  } else if (box === 2 && clozeData) {
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
-      <p class="prompt-text">Completa la palabra que falta (${escapeHtml(card.ejemplo_es || card.spanish)}):</p>
-      <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
-      <textarea id="srs-text-input" rows="2" placeholder="Escribe la palabra..."></textarea>
+      <p class="prompt-text">Completa la palabra que falta (${escapeHtml(clozeData.hintEs)}):</p>
+      <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
+      <textarea id="srs-text-input" rows="2" placeholder="Escribe la palabra que falta..."></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">Comprobar</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
@@ -2978,7 +3066,7 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, isSRSInputCorrect(val, card, "cloze"), val);
+      handleSRSResult(card, isSRSInputCorrect(val, card, clozeData), val);
     });
   } else {
     el.reviewSessionArea.innerHTML = `
@@ -2995,9 +3083,33 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, isSRSInputCorrect(val, card, "prod"), val);
+      handleSRSResult(card, isSRSInputCorrect(val, card, null), val);
     });
   }
+}
+
+function isSRSInputCorrect(val, card, clozeData = null) {
+  const userNorm = normalize(val);
+  if (!userNorm) return false;
+  if (userNorm === normalize(card.target)) return true;
+
+  if (clozeData) {
+    if (userNorm === normalize(clozeData.answerWord)) return true;
+    if (userNorm === normalize(clozeData.fullSentence)) return true;
+    return false;
+  }
+
+  const cardSpanNorm = normalize(card.spanish || "");
+  if (!cardSpanNorm) return false;
+
+  const synonyms = new Set();
+  state.vocabList.forEach(v => {
+    if (normalize(v.traduccion || "") === cardSpanNorm) synonyms.add(normalize(v.palabra));
+  });
+  state.srsCards.forEach(c => {
+    if (normalize(c.spanish || "") === cardSpanNorm) synonyms.add(normalize(c.target));
+  });
+  return synonyms.has(userNorm);
 }
 
 function handleSRSResult(card, isOk, userText = "") {
@@ -3019,7 +3131,7 @@ function handleSRSResult(card, isOk, userText = "") {
   fb.classList.remove("hidden", "correct", "incorrect");
   fb.classList.add(isOk ? "correct" : "incorrect");
   const nextIntervalDays = isOk ? Math.round(SRS_INTERVALS_MS[state.srsCards[realIdx]?.box || 2] / (24 * 3600 * 1000)) : 0;
-  const usedSynonym = isOk && userText && normalize(userText) !== normalize(card.target);
+  const usedSynonym = isOk && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
   fb.innerHTML = `
     <div class="feedback-header"><h4>${isOk ? `✅ Subes a Caja ${state.srsCards[realIdx]?.box} (próximo repaso en ${nextIntervalDays}d)` : "❌ Vuelve a Caja 1 para reforzar"}</h4></div>
     ${renderSolAudioRow(card.target, card.langCode)}
@@ -3034,6 +3146,7 @@ function handleSRSResult(card, isOk, userText = "") {
     renderSRSView();
   });
 }
+
 // === CUADERNO VIVO ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
