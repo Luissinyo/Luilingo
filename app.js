@@ -2869,6 +2869,26 @@ function getDueSRSCards() {
   return state.srsCards.filter(c => state.srsPracticeAll || c.dueAt <= now);
 }
 
+function isSRSInputCorrect(val, card, mode = "prod") {
+  const userNorm = normalize(val);
+  if (!userNorm) return false;
+  if (userNorm === normalize(card.target)) return true;
+  if (mode === "cloze" && card.ejemplo && userNorm === normalize(card.ejemplo)) return true;
+
+  const cardSpanNorm = normalize(card.spanish || "");
+  if (!cardSpanNorm) return false;
+
+  const synonyms = new Set();
+  state.vocabList.forEach(v => {
+    if (normalize(v.traduccion || "") === cardSpanNorm) synonyms.add(normalize(v.palabra));
+  });
+  state.srsCards.forEach(c => {
+    if (normalize(c.spanish || "") === cardSpanNorm) synonyms.add(normalize(c.target));
+  });
+
+  return synonyms.has(userNorm);
+}
+
 function renderSRSView() {
   const due = getDueSRSCards();
   const total = state.srsCards.length;
@@ -2889,7 +2909,24 @@ function renderSRSView() {
     return;
   }
 
-  if (state.srsIndex >= due.length) state.srsIndex = 0;
+  if (state.srsIndex >= due.length) {
+    if (state.srsPracticeAll) {
+      state.srsPracticeAll = false;
+      state.srsIndex = 0;
+      el.reviewSessionArea.innerHTML = `
+        <div class="intro-card" style="text-align:center;">
+          <div class="celebrate-trophy">🎉</div>
+          <h3 style="margin-bottom:0.35rem;">¡Repaso completado!</h3>
+          <p class="modal-desc">Has repasado los ${total} elementos de ${escapeHtml(state.course?.idioma_nombre || "este idioma")}.</p>
+          <button id="btn-srs-finish-all" class="btn-primary full-btn">Volver a Repaso</button>
+        </div>
+      `;
+      document.getElementById("btn-srs-finish-all")?.addEventListener("click", renderSRSView);
+      return;
+    }
+    state.srsIndex = 0;
+  }
+
   const card = due[state.srsIndex];
   const box = card.box || 1;
   const modeLabel = box === 1 ? "Caja 1 · Oído" : box === 2 ? "Caja 2 · Hueco" : `Caja ${box} · Producción`;
@@ -2941,7 +2978,7 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, normalize(val) === normalize(card.target) || normalize(val) === normalize(card.ejemplo));
+      handleSRSResult(card, isSRSInputCorrect(val, card, "cloze"), val);
     });
   } else {
     el.reviewSessionArea.innerHTML = `
@@ -2958,12 +2995,12 @@ function renderSRSView() {
       const val = inputEl.value.trim();
       if (!val) return;
       document.getElementById("btn-srs-check").classList.add("hidden");
-      handleSRSResult(card, normalize(val) === normalize(card.target));
+      handleSRSResult(card, isSRSInputCorrect(val, card, "prod"), val);
     });
   }
 }
 
-function handleSRSResult(card, isOk) {
+function handleSRSResult(card, isOk, userText = "") {
   const realIdx = state.srsCards.findIndex(c => c.id === card.id);
   if (realIdx >= 0) {
     if (isOk) {
@@ -2982,15 +3019,21 @@ function handleSRSResult(card, isOk) {
   fb.classList.remove("hidden", "correct", "incorrect");
   fb.classList.add(isOk ? "correct" : "incorrect");
   const nextIntervalDays = isOk ? Math.round(SRS_INTERVALS_MS[state.srsCards[realIdx]?.box || 2] / (24 * 3600 * 1000)) : 0;
+  const usedSynonym = isOk && userText && normalize(userText) !== normalize(card.target);
   fb.innerHTML = `
     <div class="feedback-header"><h4>${isOk ? `✅ Subes a Caja ${state.srsCards[realIdx]?.box} (próximo repaso en ${nextIntervalDays}d)` : "❌ Vuelve a Caja 1 para reforzar"}</h4></div>
     ${renderSolAudioRow(card.target, card.langCode)}
-    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}</div>
+    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
+      ${usedSynonym ? `<span style="color:var(--success);">✓ Tu respuesta "${escapeHtml(userText)}" también es válida · </span>` : ""}
+      ${escapeHtml(card.spanish)} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
+    </div>
     <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">Siguiente</button>
   `;
-  document.getElementById("btn-srs-next").addEventListener("click", () => { if (!isOk) state.srsIndex++; renderSRSView(); });
+  document.getElementById("btn-srs-next").addEventListener("click", () => {
+    if (state.srsPracticeAll || !isOk) state.srsIndex++;
+    renderSRSView();
+  });
 }
-
 // === CUADERNO VIVO ===
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
