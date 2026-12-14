@@ -109,158 +109,1374 @@
     ]
   },
   "glosario_base": {
-    "hello": "hola",
-    "hi": "hola",
-    "good morning": "buenos días",
-    "name": "nombre",
-    "i": "yo",
-    "you": "tú / usted",
-    "he": "él",
-    "she": "ella",
-    "it": "ello",
-    "friend": "amigo / amiga",
-    "here": "aquí",
-    "fine": "bien / bien de salud",
-    "tired": "cansado / cansada",
-    "from": "de (origen)",
-    "country": "país",
-    "city": "ciudad",
-    "nice": "agradable / simpático",
-    "meet": "conocer",
-    "too": "también",
-    "today": "hoy",
-    "this": "esto / este / esta",
-    "that": "eso / ese / esa",
-    "good": "bueno / buena",
-    "bad": "malo / mala",
-    "happy": "feliz",
-    "sad": "triste",
-    "busy": "ocupado / ocupada",
-    "yes": "sí",
-    "no": "no",
-    "not": "no",
-    "big": "grande",
-    "small": "pequeño / pequeña",
-    "hot": "caliente / caluroso",
-    "cold": "frío / fría",
-    "new": "nuevo / nueva",
-    "old": "viejo / antiguo / mayor",
-    "ready": "listo / lista",
-    "sure": "seguro / segura",
-    "what": "qué",
-    "who": "quién",
-    "water": "agua",
-    "coffee": "café",
-    "help": "ayuda",
-    "food": "comida",
-    "time": "tiempo",
-    "money": "dinero",
-    "please": "por favor",
-    "map": "mapa",
-    "key": "llave",
-    "phone": "teléfono",
-    "table": "mesa",
-    "room": "habitación",
-    "ticket": "billete / entrada",
-    "car": "coche / carro",
-    "now": "ahora",
-    "tomorrow": "mañana (el día de mañana)",
-    "thanks": "gracias",
-    "clean": "limpio",
-    "my": "mi",
-    "your": "tu",
-    "one": "uno",
-    "two": "dos",
-    "three": "tres",
-    "four": "cuatro",
-    "five": "cinco",
-    "six": "seis",
-    "seven": "siete",
-    "eight": "ocho",
-    "nine": "nueve",
-    "ten": "diez",
-    "there": "allí",
-    "some": "algunos / algo de",
-    "any": "ningún / alguno",
-    "family": "familia",
-    "house": "casa",
-    "dog": "perro",
-    "dogs": "perros",
-    "rooms": "habitaciones",
-    "work": "trabajo / trabajar",
-    "speak": "hablar",
-    "know": "saber / conocer",
-    "see": "ver",
-    "go": "ir",
-    "have": "tener",
-    "like": "gustar",
-    "person": "persona",
-    "job": "empleo / trabajo",
-    "problem": "problema",
-    "question": "pregunta",
-    "day": "día",
-    "night": "noche",
-    "always": "siempre",
-    "never": "nunca",
-    "often": "a menudo",
-    "very": "muy",
-    "english": "inglés",
-    "tea": "té",
-    "milk": "leche",
-    "bread": "pan",
-    "apple": "manzana",
-    "book": "libro",
-    "music": "música",
-    "and": "y",
-    "movie": "película",
-    "game": "juego / partido",
-    "but": "pero",
-    "or": "o",
-    "cat": "gato",
-    "because": "porque",
-    "to play": "jugar / tocar (instrumento)",
-    "to eat": "comer",
-    "to drink": "beber",
-    "home": "casa (hogar)",
-    "store": "tienda",
-    "office": "oficina",
-    "station": "estación",
-    "university": "universidad",
-    "to walk": "caminar / andar",
-    "to travel": "viajar",
-    "street": "calle",
-    "door": "puerta",
-    "bus": "autobús",
-    "train": "tren",
-    "to arrive": "llegar",
-    "fast": "rápido",
-    "airport": "aeropuerto",
-    "hotel": "hotel",
-    "to leave": "irse / salir",
-    "near": "cerca",
-    "far": "lejos",
-    "open": "abierto",
-    "late": "tarde",
-    "morning": "mañana",
-    "afternoon": "tarde",
-    "evening": "tarde-noche",
-    "week": "semana",
-    "monday": "lunes",
-    "tuesday": "martes",
-    "wednesday": "miércoles",
-    "thursday": "jueves",
-    "friday": "viernes",
-    "saturday": "sábado",
-    "sunday": "domingo",
-    "to study": "estudiar",
-    "test": "prueba",
-    "class": "clase",
-    "lesson": "lección",
-    "student": "estudiante",
-    "teacher": "profesor",
-    "language": "idioma",
-    "quiet": "tranquilo",
-    "hard": "duro"
+    "hello": {
+      "traduccion": "hola",
+      "ipa": "/həˈləʊ/",
+      "aprox": "jelou",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Hello, nice to meet you.",
+      "ejemplo_es": "Hola, mucho gusto."
+    },
+    "hi": {
+      "traduccion": "hola",
+      "ipa": "/haɪ/",
+      "aprox": "jai",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Hi, how are you?",
+      "ejemplo_es": "Hola, ¿cómo estás?"
+    },
+    "good morning": {
+      "traduccion": "buenos días",
+      "ipa": "/ɡʊd ˈmɔːnɪŋ/",
+      "aprox": "gud moning",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Good morning, team.",
+      "ejemplo_es": "Buenos días, equipo."
+    },
+    "name": {
+      "traduccion": "nombre",
+      "ipa": "/neɪm/",
+      "aprox": "neim",
+      "categoria": "Sustantivo",
+      "plural": "names",
+      "ejemplo": "My name is John.",
+      "ejemplo_es": "Mi nombre es John."
+    },
+    "i": {
+      "traduccion": "yo",
+      "ipa": "/aɪ/",
+      "aprox": "ai",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "I am a student.",
+      "ejemplo_es": "Soy estudiante."
+    },
+    "you": {
+      "traduccion": "tú / usted",
+      "ipa": "/juː/",
+      "aprox": "yu",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "You are very kind.",
+      "ejemplo_es": "Eres muy amable."
+    },
+    "he": {
+      "traduccion": "él",
+      "ipa": "/hiː/",
+      "aprox": "ji",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "He is my brother.",
+      "ejemplo_es": "Él es mi hermano."
+    },
+    "she": {
+      "traduccion": "ella",
+      "ipa": "/ʃiː/",
+      "aprox": "shi",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "She is a doctor.",
+      "ejemplo_es": "Ella es médica."
+    },
+    "it": {
+      "traduccion": "ello",
+      "ipa": "/ɪt/",
+      "aprox": "it",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "It is a new car.",
+      "ejemplo_es": "Es un coche nuevo."
+    },
+    "friend": {
+      "traduccion": "amigo / amiga",
+      "ipa": "/frend/",
+      "aprox": "frend",
+      "categoria": "Sustantivo",
+      "plural": "friends",
+      "ejemplo": "He is a good friend.",
+      "ejemplo_es": "Él es un buen amigo."
+    },
+    "here": {
+      "traduccion": "aquí",
+      "ipa": "/hɪə(r)/",
+      "aprox": "jia",
+      "categoria": "Preposición",
+      "plural": "",
+      "ejemplo": "I am here today.",
+      "ejemplo_es": "Estoy aquí hoy."
+    },
+    "fine": {
+      "traduccion": "bien / bien de salud",
+      "ipa": "/faɪn/",
+      "aprox": "fain",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I am fine, thank you.",
+      "ejemplo_es": "Estoy bien, gracias."
+    },
+    "tired": {
+      "traduccion": "cansado / cansada",
+      "ipa": "/ˈtaɪəd/",
+      "aprox": "taiard",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "You look tired.",
+      "ejemplo_es": "Pareces cansado."
+    },
+    "from": {
+      "traduccion": "de (origen)",
+      "ipa": "/frɒm/",
+      "aprox": "from",
+      "categoria": "Preposición",
+      "plural": "",
+      "ejemplo": "I am from Spain.",
+      "ejemplo_es": "Soy de España."
+    },
+    "country": {
+      "traduccion": "país",
+      "ipa": "/ˈkʌntri/",
+      "aprox": "cantri",
+      "categoria": "Sustantivo",
+      "plural": "countries",
+      "ejemplo": "Spain is a nice country.",
+      "ejemplo_es": "España es un país bonito."
+    },
+    "city": {
+      "traduccion": "ciudad",
+      "ipa": "/ˈsɪti/",
+      "aprox": "siti",
+      "categoria": "Sustantivo",
+      "plural": "cities",
+      "ejemplo": "London is a big city.",
+      "ejemplo_es": "Londres es una gran ciudad."
+    },
+    "nice": {
+      "traduccion": "agradable / simpático",
+      "ipa": "/naɪs/",
+      "aprox": "nais",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "Nice to meet you.",
+      "ejemplo_es": "Mucho gusto en conocerte."
+    },
+    "meet": {
+      "traduccion": "conocer",
+      "ipa": "/miːt/",
+      "aprox": "mit",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "too": {
+      "traduccion": "también",
+      "ipa": "/tuː/",
+      "aprox": "tu",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "today": {
+      "traduccion": "hoy",
+      "ipa": "/təˈdeɪ/",
+      "aprox": "tudei",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "this": {
+      "traduccion": "esto / este / esta",
+      "ipa": "/ðɪs/",
+      "aprox": "zis",
+      "categoria": "Pronombre",
+      "plural": "these",
+      "ejemplo": "This is good.",
+      "ejemplo_es": "Esto es bueno."
+    },
+    "that": {
+      "traduccion": "eso / ese / esa",
+      "ipa": "/ðæt/",
+      "aprox": "zat",
+      "categoria": "Pronombre",
+      "plural": "those",
+      "ejemplo": "That is nice.",
+      "ejemplo_es": "Eso es agradable."
+    },
+    "good": {
+      "traduccion": "bueno / buena",
+      "ipa": "/ɡʊd/",
+      "aprox": "gud",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "You are good.",
+      "ejemplo_es": "Tú eres bueno."
+    },
+    "bad": {
+      "traduccion": "malo / mala",
+      "ipa": "/bæd/",
+      "aprox": "bad",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "That is bad.",
+      "ejemplo_es": "Eso es malo."
+    },
+    "happy": {
+      "traduccion": "feliz",
+      "ipa": "/ˈhæpi/",
+      "aprox": "hapi",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "She is happy.",
+      "ejemplo_es": "Ella está feliz."
+    },
+    "sad": {
+      "traduccion": "triste",
+      "ipa": "/sæd/",
+      "aprox": "sad",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "He is sad.",
+      "ejemplo_es": "Él está triste."
+    },
+    "busy": {
+      "traduccion": "ocupado / ocupada",
+      "ipa": "/ˈbɪzi/",
+      "aprox": "bizi",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I am busy.",
+      "ejemplo_es": "Estoy ocupado."
+    },
+    "yes": {
+      "traduccion": "sí",
+      "ipa": "/jɛs/",
+      "aprox": "yes",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Yes, it is here.",
+      "ejemplo_es": "Sí, está aquí."
+    },
+    "no": {
+      "traduccion": "no",
+      "ipa": "/noʊ/",
+      "aprox": "no",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "No, I am not.",
+      "ejemplo_es": "No, no lo estoy."
+    },
+    "not": {
+      "traduccion": "no",
+      "ipa": "/nɒt/",
+      "aprox": "not",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "She is not tired.",
+      "ejemplo_es": "Ella no está cansada."
+    },
+    "big": {
+      "traduccion": "grande",
+      "ipa": "/bɪɡ/",
+      "aprox": "big",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "That city is big.",
+      "ejemplo_es": "Esa ciudad es grande."
+    },
+    "small": {
+      "traduccion": "pequeño / pequeña",
+      "ipa": "/smɔːl/",
+      "aprox": "smol",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "This country is small.",
+      "ejemplo_es": "Este país es pequeño."
+    },
+    "hot": {
+      "traduccion": "caliente / caluroso",
+      "ipa": "/hɒt/",
+      "aprox": "hot",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "It is hot here.",
+      "ejemplo_es": "Aquí hace calor."
+    },
+    "cold": {
+      "traduccion": "frío / fría",
+      "ipa": "/koʊld/",
+      "aprox": "cold",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "You are cold.",
+      "ejemplo_es": "Tienes frío."
+    },
+    "new": {
+      "traduccion": "nuevo / nueva",
+      "ipa": "/nuː/",
+      "aprox": "nu",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "This friend is new.",
+      "ejemplo_es": "Este amigo es nuevo."
+    },
+    "old": {
+      "traduccion": "viejo / antiguo / mayor",
+      "ipa": "/oʊld/",
+      "aprox": "old",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "That is old.",
+      "ejemplo_es": "Eso es viejo."
+    },
+    "ready": {
+      "traduccion": "listo / lista",
+      "ipa": "/ˈrɛdi/",
+      "aprox": "redi",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I am ready.",
+      "ejemplo_es": "Estoy listo."
+    },
+    "sure": {
+      "traduccion": "seguro / segura",
+      "ipa": "/ʃʊər/",
+      "aprox": "shur",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "Are you sure?",
+      "ejemplo_es": "¿Estás seguro?"
+    },
+    "what": {
+      "traduccion": "qué",
+      "ipa": "/wɒt/",
+      "aprox": "uot",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "who": {
+      "traduccion": "quién",
+      "ipa": "/huː/",
+      "aprox": "ju",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "water": {
+      "traduccion": "agua",
+      "ipa": "/ˈwɔːtə/",
+      "aprox": "uota",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I need water.",
+      "ejemplo_es": "Necesito agua."
+    },
+    "coffee": {
+      "traduccion": "café",
+      "ipa": "/ˈkɒfi/",
+      "aprox": "kofi",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "You want coffee.",
+      "ejemplo_es": "Quieres café."
+    },
+    "help": {
+      "traduccion": "ayuda",
+      "ipa": "/hɛlp/",
+      "aprox": "jelp",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "She needs help.",
+      "ejemplo_es": "Ella necesita ayuda."
+    },
+    "food": {
+      "traduccion": "comida",
+      "ipa": "/fuːd/",
+      "aprox": "fud",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "We need food.",
+      "ejemplo_es": "Necesitamos comida."
+    },
+    "time": {
+      "traduccion": "tiempo",
+      "ipa": "/taɪm/",
+      "aprox": "taim",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I want time.",
+      "ejemplo_es": "Quiero tiempo."
+    },
+    "money": {
+      "traduccion": "dinero",
+      "ipa": "/ˈmʌni/",
+      "aprox": "mani",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "You need money.",
+      "ejemplo_es": "Necesitas dinero."
+    },
+    "please": {
+      "traduccion": "por favor",
+      "ipa": "/pliːz/",
+      "aprox": "plis",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Water, please.",
+      "ejemplo_es": "Agua, por favor."
+    },
+    "map": {
+      "traduccion": "mapa",
+      "ipa": "/mæp/",
+      "aprox": "map",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "He needs a map.",
+      "ejemplo_es": "Él necesita un mapa."
+    },
+    "key": {
+      "traduccion": "llave",
+      "ipa": "/kiː/",
+      "aprox": "kii",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "Where is the key?",
+      "ejemplo_es": "¿Dónde está la llave?"
+    },
+    "phone": {
+      "traduccion": "teléfono",
+      "ipa": "/fəʊn/",
+      "aprox": "foun",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I need a phone.",
+      "ejemplo_es": "Necesito un teléfono."
+    },
+    "table": {
+      "traduccion": "mesa",
+      "ipa": "/ˈteɪbl/",
+      "aprox": "teibl",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The table is big.",
+      "ejemplo_es": "La mesa es grande."
+    },
+    "room": {
+      "traduccion": "habitación",
+      "ipa": "/ruːm/",
+      "aprox": "rum",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The room is clean.",
+      "ejemplo_es": "La habitación está limpia."
+    },
+    "ticket": {
+      "traduccion": "billete / entrada",
+      "ipa": "/ˈtɪkɪt/",
+      "aprox": "tikit",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I need a ticket.",
+      "ejemplo_es": "Necesito un billete."
+    },
+    "car": {
+      "traduccion": "coche / carro",
+      "ipa": "/kɑː/",
+      "aprox": "car",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The car is new.",
+      "ejemplo_es": "El coche es nuevo."
+    },
+    "now": {
+      "traduccion": "ahora",
+      "ipa": "/naʊ/",
+      "aprox": "nau",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "I need help now.",
+      "ejemplo_es": "Necesito ayuda ahora."
+    },
+    "tomorrow": {
+      "traduccion": "mañana (el día de mañana)",
+      "ipa": "/təˈmɒrəʊ/",
+      "aprox": "tumorou",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "I want coffee tomorrow.",
+      "ejemplo_es": "Quiero café mañana."
+    },
+    "thanks": {
+      "traduccion": "gracias",
+      "ipa": "/θæŋks/",
+      "aprox": "zanks",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Thanks, friend.",
+      "ejemplo_es": "Gracias, amigo."
+    },
+    "clean": {
+      "traduccion": "limpio",
+      "ipa": "/kliːn/",
+      "aprox": "klin",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "my": {
+      "traduccion": "mi",
+      "ipa": "/maɪ/",
+      "aprox": "mai",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "My car is big.",
+      "ejemplo_es": "Mi coche es grande."
+    },
+    "your": {
+      "traduccion": "tu",
+      "ipa": "/jɔːr/",
+      "aprox": "yor",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Your key is here.",
+      "ejemplo_es": "Tu llave está aquí."
+    },
+    "one": {
+      "traduccion": "uno",
+      "ipa": "/wʌn/",
+      "aprox": "wán",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I have one ticket.",
+      "ejemplo_es": "Tengo un billete."
+    },
+    "two": {
+      "traduccion": "dos",
+      "ipa": "/tuː/",
+      "aprox": "tu",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "You have two cars.",
+      "ejemplo_es": "Tienes dos coches."
+    },
+    "three": {
+      "traduccion": "tres",
+      "ipa": "/θriː/",
+      "aprox": "zri",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "There are three rooms.",
+      "ejemplo_es": "Hay tres habitaciones."
+    },
+    "four": {
+      "traduccion": "cuatro",
+      "ipa": "/fɔːr/",
+      "aprox": "for",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I have four friends.",
+      "ejemplo_es": "Tengo cuatro amigos."
+    },
+    "five": {
+      "traduccion": "cinco",
+      "ipa": "/faɪv/",
+      "aprox": "faiv",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "There are five tables.",
+      "ejemplo_es": "Hay cinco mesas."
+    },
+    "six": {
+      "traduccion": "seis",
+      "ipa": "/sɪks/",
+      "aprox": "siks",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "She has six keys.",
+      "ejemplo_es": "Ella tiene seis llaves."
+    },
+    "seven": {
+      "traduccion": "siete",
+      "ipa": "/ˈsev.ən/",
+      "aprox": "sév-en",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "There are seven phones.",
+      "ejemplo_es": "Hay siete teléfonos."
+    },
+    "eight": {
+      "traduccion": "ocho",
+      "ipa": "/eɪt/",
+      "aprox": "eit",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I have eight tickets.",
+      "ejemplo_es": "Tengo ocho billetes."
+    },
+    "nine": {
+      "traduccion": "nueve",
+      "ipa": "/naɪn/",
+      "aprox": "nain",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "You have nine cars.",
+      "ejemplo_es": "Tienes nueve coches."
+    },
+    "ten": {
+      "traduccion": "diez",
+      "ipa": "/ten/",
+      "aprox": "ten",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "There are ten rooms.",
+      "ejemplo_es": "Hay diez habitaciones."
+    },
+    "there": {
+      "traduccion": "allí",
+      "ipa": "/ðeər/",
+      "aprox": "déer",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "My friend is there.",
+      "ejemplo_es": "Mi amigo está allí."
+    },
+    "some": {
+      "traduccion": "algunos / algo de",
+      "ipa": "/sʌm/",
+      "aprox": "sám",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I have some money.",
+      "ejemplo_es": "Tengo algo de dinero."
+    },
+    "any": {
+      "traduccion": "ningún / alguno",
+      "ipa": "/ˈen.i/",
+      "aprox": "én-i",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "I do not have any water.",
+      "ejemplo_es": "No tengo agua."
+    },
+    "family": {
+      "traduccion": "familia",
+      "ipa": "/ˈfæm.əl.i/",
+      "aprox": "fám-ili",
+      "categoria": "Sustantivo",
+      "plural": "families",
+      "ejemplo": "My family is here.",
+      "ejemplo_es": "Mi familia está aquí."
+    },
+    "house": {
+      "traduccion": "casa",
+      "ipa": "/haʊs/",
+      "aprox": "jaus",
+      "categoria": "Sustantivo",
+      "plural": "houses",
+      "ejemplo": "Your house is big.",
+      "ejemplo_es": "Tu casa es grande."
+    },
+    "dog": {
+      "traduccion": "perro",
+      "ipa": "/dɒɡ/",
+      "aprox": "dog",
+      "categoria": "Sustantivo",
+      "plural": "dogs",
+      "ejemplo": "I have one dog.",
+      "ejemplo_es": "Tengo un perro."
+    },
+    "dogs": {
+      "traduccion": "perros",
+      "ipa": "/dɒɡz/",
+      "aprox": "dogz",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "rooms": {
+      "traduccion": "habitaciones",
+      "ipa": "/ruːmz/",
+      "aprox": "rumz",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "work": {
+      "traduccion": "trabajo / trabajar",
+      "ipa": "/wɜːk/",
+      "aprox": "güerk",
+      "categoria": "Verbo",
+      "plural": "works",
+      "ejemplo": "I work here.",
+      "ejemplo_es": "Trabajo aquí."
+    },
+    "speak": {
+      "traduccion": "hablar",
+      "ipa": "/spiːk/",
+      "aprox": "spiik",
+      "categoria": "Verbo",
+      "plural": "speaks",
+      "ejemplo": "You speak English.",
+      "ejemplo_es": "Hablas inglés."
+    },
+    "know": {
+      "traduccion": "saber / conocer",
+      "ipa": "/nəʊ/",
+      "aprox": "nou",
+      "categoria": "Verbo",
+      "plural": "knows",
+      "ejemplo": "I know that.",
+      "ejemplo_es": "Sé eso."
+    },
+    "see": {
+      "traduccion": "ver",
+      "ipa": "/siː/",
+      "aprox": "sii",
+      "categoria": "Verbo",
+      "plural": "sees",
+      "ejemplo": "I see the car.",
+      "ejemplo_es": "Veo el coche."
+    },
+    "go": {
+      "traduccion": "ir",
+      "ipa": "/ɡəʊ/",
+      "aprox": "gou",
+      "categoria": "Verbo",
+      "plural": "goes",
+      "ejemplo": "I go there.",
+      "ejemplo_es": "Voy allí."
+    },
+    "have": {
+      "traduccion": "tener",
+      "ipa": "/hæv/",
+      "aprox": "jav",
+      "categoria": "Verbo",
+      "plural": "has",
+      "ejemplo": "I have a car.",
+      "ejemplo_es": "Tengo un coche."
+    },
+    "like": {
+      "traduccion": "gustar",
+      "ipa": "/laɪk/",
+      "aprox": "laik",
+      "categoria": "Verbo",
+      "plural": "likes",
+      "ejemplo": "I like this food.",
+      "ejemplo_es": "Me gusta esta comida."
+    },
+    "person": {
+      "traduccion": "persona",
+      "ipa": "/ˈpɜːsn/",
+      "aprox": "pérsn",
+      "categoria": "Sustantivo",
+      "plural": "people",
+      "ejemplo": "He is a good person.",
+      "ejemplo_es": "Él es una buena persona."
+    },
+    "job": {
+      "traduccion": "empleo / trabajo",
+      "ipa": "/dʒɒb/",
+      "aprox": "yob",
+      "categoria": "Sustantivo",
+      "plural": "jobs",
+      "ejemplo": "I have a new job.",
+      "ejemplo_es": "Tengo un nuevo empleo."
+    },
+    "problem": {
+      "traduccion": "problema",
+      "ipa": "/ˈprɒbləm/",
+      "aprox": "problam",
+      "categoria": "Sustantivo",
+      "plural": "problems",
+      "ejemplo": "There is no problem.",
+      "ejemplo_es": "No hay problema."
+    },
+    "question": {
+      "traduccion": "pregunta",
+      "ipa": "/ˈkwestʃən/",
+      "aprox": "kuéstchan",
+      "categoria": "Sustantivo",
+      "plural": "questions",
+      "ejemplo": "I have a question.",
+      "ejemplo_es": "Tengo una pregunta."
+    },
+    "day": {
+      "traduccion": "día",
+      "ipa": "/deɪ/",
+      "aprox": "dei",
+      "categoria": "Sustantivo",
+      "plural": "days",
+      "ejemplo": "Today is a good day.",
+      "ejemplo_es": "Hoy es un buen día."
+    },
+    "night": {
+      "traduccion": "noche",
+      "ipa": "/naɪt/",
+      "aprox": "nait",
+      "categoria": "Sustantivo",
+      "plural": "nights",
+      "ejemplo": "I am tired tonight.",
+      "ejemplo_es": "Estoy cansado esta noche."
+    },
+    "always": {
+      "traduccion": "siempre",
+      "ipa": "/ˈɔːlweɪz/",
+      "aprox": "ólweis",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "I am always here.",
+      "ejemplo_es": "Siempre estoy aquí."
+    },
+    "never": {
+      "traduccion": "nunca",
+      "ipa": "/ˈnevə(r)/",
+      "aprox": "néver",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "I never go there.",
+      "ejemplo_es": "Nunca voy allí."
+    },
+    "often": {
+      "traduccion": "a menudo",
+      "ipa": "/ˈɒfn/",
+      "aprox": "ófn",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "You speak often.",
+      "ejemplo_es": "Hablas a menudo."
+    },
+    "very": {
+      "traduccion": "muy",
+      "ipa": "/ˈveri/",
+      "aprox": "veri",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "She is very happy.",
+      "ejemplo_es": "Ella es muy feliz."
+    },
+    "english": {
+      "traduccion": "inglés",
+      "ipa": "/ˈɪŋɡlɪʃ/",
+      "aprox": "ínglish",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "tea": {
+      "traduccion": "té",
+      "ipa": "/tiː/",
+      "aprox": "tí",
+      "categoria": "Sustantivo",
+      "plural": "teas",
+      "ejemplo": "I like hot tea.",
+      "ejemplo_es": "Me gusta el té caliente."
+    },
+    "milk": {
+      "traduccion": "leche",
+      "ipa": "/mɪlk/",
+      "aprox": "milk",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "You like cold milk.",
+      "ejemplo_es": "Te gusta la leche fría."
+    },
+    "bread": {
+      "traduccion": "pan",
+      "ipa": "/brɛd/",
+      "aprox": "bred",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I like good bread.",
+      "ejemplo_es": "Me gusta el buen pan."
+    },
+    "apple": {
+      "traduccion": "manzana",
+      "ipa": "/ˈæp.əl/",
+      "aprox": "ápel",
+      "categoria": "Sustantivo",
+      "plural": "apples",
+      "ejemplo": "She likes this apple.",
+      "ejemplo_es": "A ella le gusta esta manzana."
+    },
+    "book": {
+      "traduccion": "libro",
+      "ipa": "/bʊk/",
+      "aprox": "buk",
+      "categoria": "Sustantivo",
+      "plural": "books",
+      "ejemplo": "I like this new book.",
+      "ejemplo_es": "Me gusta este libro nuevo."
+    },
+    "music": {
+      "traduccion": "música",
+      "ipa": "/ˈmjuː.zɪk/",
+      "aprox": "miúsik",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "We like music.",
+      "ejemplo_es": "Nos gusta la música."
+    },
+    "and": {
+      "traduccion": "y",
+      "ipa": "/ænd/",
+      "aprox": "and",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "I like coffee and tea.",
+      "ejemplo_es": "Me gusta el café y el té."
+    },
+    "movie": {
+      "traduccion": "película",
+      "ipa": "/ˈmuː.vi/",
+      "aprox": "múvi",
+      "categoria": "Sustantivo",
+      "plural": "movies",
+      "ejemplo": "You like this movie.",
+      "ejemplo_es": "Te gusta esta película."
+    },
+    "game": {
+      "traduccion": "juego / partido",
+      "ipa": "/ɡeɪm/",
+      "aprox": "guéim",
+      "categoria": "Sustantivo",
+      "plural": "games",
+      "ejemplo": "He likes this game.",
+      "ejemplo_es": "A él le gusta este juego."
+    },
+    "but": {
+      "traduccion": "pero",
+      "ipa": "/bʌt/",
+      "aprox": "bat",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "I like coffee, but I prefer tea.",
+      "ejemplo_es": "Me gusta el café, pero prefiero el té."
+    },
+    "or": {
+      "traduccion": "o",
+      "ipa": "/ɔːr/",
+      "aprox": "or",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "Water or milk?",
+      "ejemplo_es": "¿Agua o leche?"
+    },
+    "cat": {
+      "traduccion": "gato",
+      "ipa": "/kæt/",
+      "aprox": "cat",
+      "categoria": "Sustantivo",
+      "plural": "cats",
+      "ejemplo": "She likes cats.",
+      "ejemplo_es": "A ella le gustan los gatos."
+    },
+    "because": {
+      "traduccion": "porque",
+      "ipa": "/bɪˈkɒz/",
+      "aprox": "bikós",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "I like it because it is good.",
+      "ejemplo_es": "Me gusta porque es bueno."
+    },
+    "to play": {
+      "traduccion": "jugar / tocar (instrumento)",
+      "ipa": "/pleɪ/",
+      "aprox": "pléim",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "I like to play games.",
+      "ejemplo_es": "Me gusta jugar."
+    },
+    "to eat": {
+      "traduccion": "comer",
+      "ipa": "/iːt/",
+      "aprox": "iit",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "You like to eat bread.",
+      "ejemplo_es": "Te gusta comer pan."
+    },
+    "to drink": {
+      "traduccion": "beber",
+      "ipa": "/drɪŋk/",
+      "aprox": "drink",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "We like to drink water.",
+      "ejemplo_es": "Nos gusta beber agua."
+    },
+    "home": {
+      "traduccion": "casa (hogar)",
+      "ipa": "/hoʊm/",
+      "aprox": "jóum",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "I go home now.",
+      "ejemplo_es": "Voy a casa ahora."
+    },
+    "store": {
+      "traduccion": "tienda",
+      "ipa": "/stɔːr/",
+      "aprox": "stóor",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The store is big.",
+      "ejemplo_es": "La tienda es grande."
+    },
+    "office": {
+      "traduccion": "oficina",
+      "ipa": "/ˈɒfɪs/",
+      "aprox": "ófis",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "My office is here.",
+      "ejemplo_es": "Mi oficina está aquí."
+    },
+    "station": {
+      "traduccion": "estación",
+      "ipa": "/ˈsteɪʃən/",
+      "aprox": "stéishan",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The station is old.",
+      "ejemplo_es": "La estación es vieja."
+    },
+    "university": {
+      "traduccion": "universidad",
+      "ipa": "/ˌjuːnɪˈvɜːsɪti/",
+      "aprox": "iunivérsiti",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "She is at the university.",
+      "ejemplo_es": "Ella está en la universidad."
+    },
+    "to walk": {
+      "traduccion": "caminar / andar",
+      "ipa": "/wɔːk/",
+      "aprox": "uók",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "I walk to work.",
+      "ejemplo_es": "Camino al trabajo."
+    },
+    "to travel": {
+      "traduccion": "viajar",
+      "ipa": "/ˈtrævəl/",
+      "aprox": "trável",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "We travel today.",
+      "ejemplo_es": "Viajamos hoy."
+    },
+    "street": {
+      "traduccion": "calle",
+      "ipa": "/striːt/",
+      "aprox": "stríit",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "This street is big.",
+      "ejemplo_es": "Esta calle es grande."
+    },
+    "door": {
+      "traduccion": "puerta",
+      "ipa": "/dɔːr/",
+      "aprox": "dóor",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The door is open.",
+      "ejemplo_es": "La puerta está abierta."
+    },
+    "bus": {
+      "traduccion": "autobús",
+      "ipa": "/bʌs/",
+      "aprox": "bas",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The bus is here.",
+      "ejemplo_es": "El autobús está aquí."
+    },
+    "train": {
+      "traduccion": "tren",
+      "ipa": "/treɪn/",
+      "aprox": "tréin",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The train is fast.",
+      "ejemplo_es": "El tren es rápido."
+    },
+    "to arrive": {
+      "traduccion": "llegar",
+      "ipa": "/əˈraɪv/",
+      "aprox": "aráiv",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "I arrive home late.",
+      "ejemplo_es": "Llego a casa tarde."
+    },
+    "fast": {
+      "traduccion": "rápido",
+      "ipa": "/fɑːst/",
+      "aprox": "fást",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "Your car is fast.",
+      "ejemplo_es": "Tu coche es rápido."
+    },
+    "airport": {
+      "traduccion": "aeropuerto",
+      "ipa": "/ˈeəpɔːt/",
+      "aprox": "éarpoot",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "We go to the airport.",
+      "ejemplo_es": "Vamos al aeropuerto."
+    },
+    "hotel": {
+      "traduccion": "hotel",
+      "ipa": "/həʊˈtel/",
+      "aprox": "jotél",
+      "categoria": "Sustantivo",
+      "plural": "",
+      "ejemplo": "The hotel is nice.",
+      "ejemplo_es": "El hotel es agradable."
+    },
+    "to leave": {
+      "traduccion": "irse / salir",
+      "ipa": "/liːv/",
+      "aprox": "líiv",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "I leave home today.",
+      "ejemplo_es": "Me voy de casa hoy."
+    },
+    "near": {
+      "traduccion": "cerca",
+      "ipa": "/nɪər/",
+      "aprox": "níar",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "The store is near.",
+      "ejemplo_es": "La tienda está cerca."
+    },
+    "far": {
+      "traduccion": "lejos",
+      "ipa": "/fɑːr/",
+      "aprox": "fár",
+      "categoria": "Adjetivo",
+      "plural": "",
+      "ejemplo": "The station is far.",
+      "ejemplo_es": "La estación está lejos."
+    },
+    "open": {
+      "traduccion": "abierto",
+      "ipa": "/ˈəʊpən/",
+      "aprox": "óupen",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "late": {
+      "traduccion": "tarde",
+      "ipa": "/leɪt/",
+      "aprox": "léit",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "morning": {
+      "traduccion": "mañana",
+      "ipa": "/ˈmɔːnɪŋ/",
+      "aprox": "morning",
+      "categoria": "Sustantivo",
+      "plural": "mornings",
+      "ejemplo": "Good morning, friend.",
+      "ejemplo_es": "Buenos días, amigo."
+    },
+    "afternoon": {
+      "traduccion": "tarde",
+      "ipa": "/ˌɑːftəˈnuːn/",
+      "aprox": "afternun",
+      "categoria": "Sustantivo",
+      "plural": "afternoons",
+      "ejemplo": "I work in the afternoon.",
+      "ejemplo_es": "Trabajo por la tarde."
+    },
+    "evening": {
+      "traduccion": "tarde-noche",
+      "ipa": "/ˈiːvnɪŋ/",
+      "aprox": "ivning",
+      "categoria": "Sustantivo",
+      "plural": "evenings",
+      "ejemplo": "We study in the evening.",
+      "ejemplo_es": "Estudiamos por la tarde-noche."
+    },
+    "week": {
+      "traduccion": "semana",
+      "ipa": "/wiːk/",
+      "aprox": "wik",
+      "categoria": "Sustantivo",
+      "plural": "weeks",
+      "ejemplo": "This week is busy.",
+      "ejemplo_es": "Esta semana está ocupada."
+    },
+    "monday": {
+      "traduccion": "lunes",
+      "ipa": "/ˈmʌndeɪ/",
+      "aprox": "móndei",
+      "categoria": "Sustantivo",
+      "plural": "Mondays",
+      "ejemplo": "I work on Monday.",
+      "ejemplo_es": "Trabajo el lunes."
+    },
+    "tuesday": {
+      "traduccion": "martes",
+      "ipa": "/ˈtjuːzdeɪ/",
+      "aprox": "tiúsdei",
+      "categoria": "Sustantivo",
+      "plural": "Tuesdays",
+      "ejemplo": "You study on Tuesday.",
+      "ejemplo_es": "Estudias el martes."
+    },
+    "wednesday": {
+      "traduccion": "miércoles",
+      "ipa": "/ˈwenzdeɪ/",
+      "aprox": "uénsdei",
+      "categoria": "Sustantivo",
+      "plural": "Wednesdays",
+      "ejemplo": "She works on Wednesday.",
+      "ejemplo_es": "Ella trabaja el miércoles."
+    },
+    "thursday": {
+      "traduccion": "jueves",
+      "ipa": "/ˈθɜːzdeɪ/",
+      "aprox": "zérsdei",
+      "categoria": "Sustantivo",
+      "plural": "Thursdays",
+      "ejemplo": "We do the work on Thursday.",
+      "ejemplo_es": "Hacemos el trabajo el jueves."
+    },
+    "friday": {
+      "traduccion": "viernes",
+      "ipa": "/ˈfraɪdeɪ/",
+      "aprox": "fráidei",
+      "categoria": "Sustantivo",
+      "plural": "Fridays",
+      "ejemplo": "Friday is a good day.",
+      "ejemplo_es": "El viernes es un buen día."
+    },
+    "saturday": {
+      "traduccion": "sábado",
+      "ipa": "/ˈsætədeɪ/",
+      "aprox": "sáturdei",
+      "categoria": "Sustantivo",
+      "plural": "Saturdays",
+      "ejemplo": "I never work on Saturday.",
+      "ejemplo_es": "Nunca trabajo el sábado."
+    },
+    "sunday": {
+      "traduccion": "domingo",
+      "ipa": "/ˈsʌndeɪ/",
+      "aprox": "sóndei",
+      "categoria": "Sustantivo",
+      "plural": "Sundays",
+      "ejemplo": "Sunday is a quiet day.",
+      "ejemplo_es": "El domingo es un día tranquilo."
+    },
+    "to study": {
+      "traduccion": "estudiar",
+      "ipa": "/ˈstʌdi/",
+      "aprox": "stádi",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "I study at the university.",
+      "ejemplo_es": "Estudio en la universidad."
+    },
+    "test": {
+      "traduccion": "prueba",
+      "ipa": "/test/",
+      "aprox": "test",
+      "categoria": "Sustantivo",
+      "plural": "tests",
+      "ejemplo": "The test is very big.",
+      "ejemplo_es": "La prueba es muy grande."
+    },
+    "class": {
+      "traduccion": "clase",
+      "ipa": "/klɑːs/",
+      "aprox": "klas",
+      "categoria": "Sustantivo",
+      "plural": "classes",
+      "ejemplo": "My class is here.",
+      "ejemplo_es": "Mi clase está aquí."
+    },
+    "lesson": {
+      "traduccion": "lección",
+      "ipa": "/ˈlesn/",
+      "aprox": "lésn",
+      "categoria": "Sustantivo",
+      "plural": "lessons",
+      "ejemplo": "This lesson is good.",
+      "ejemplo_es": "Esta lección es buena."
+    },
+    "student": {
+      "traduccion": "estudiante",
+      "ipa": "/ˈstjuːdnt/",
+      "aprox": "stiúdnt",
+      "categoria": "Sustantivo",
+      "plural": "students",
+      "ejemplo": "You are a new student.",
+      "ejemplo_es": "Eres un estudiante nuevo."
+    },
+    "teacher": {
+      "traduccion": "profesor",
+      "ipa": "/ˈtiːtʃə(r)/",
+      "aprox": "tíicher",
+      "categoria": "Sustantivo",
+      "plural": "teachers",
+      "ejemplo": "The teacher is very nice.",
+      "ejemplo_es": "El profesor es muy simpático."
+    },
+    "language": {
+      "traduccion": "idioma",
+      "ipa": "/ˈlæŋɡwɪdʒ/",
+      "aprox": "lánguich",
+      "categoria": "Sustantivo",
+      "plural": "languages",
+      "ejemplo": "I speak a new language.",
+      "ejemplo_es": "Hablo un idioma nuevo."
+    },
+    "quiet": {
+      "traduccion": "tranquilo",
+      "ipa": "/ˈkwaɪət/",
+      "aprox": "kuáiet",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    },
+    "hard": {
+      "traduccion": "duro",
+      "ipa": "/hɑːd/",
+      "aprox": "jard",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
+    }
   },
   "secciones": [
     {

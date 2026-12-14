@@ -19,16 +19,48 @@ const RUNTIME_ES_HINTS = new Set([
 ]);
 
 const COMMON_EN_GLOSSARY = {
-  "in": "en / dentro de", "on": "en / sobre", "at": "en / a", "to": "a / hacia",
-  "for": "para / por", "with": "con", "without": "sin", "of": "de", "from": "de / desde",
-  "and": "y", "but": "pero", "or": "o", "so": "así que / tan", "because": "porque",
-  "if": "si", "when": "cuando", "where": "donde", "what": "qué", "who": "quién",
-  "why": "por qué", "how": "cómo", "a": "un / una", "an": "un / una",
-  "the": "el / la / los / las", "my": "mi / mis", "your": "tu / tus",
-  "his": "su (de él)", "her": "su (de ella)", "our": "nuestro/a", "their": "su (de ellos)",
-  "today": "hoy", "tomorrow": "mañana", "yesterday": "ayer", "now": "ahora",
-  "here": "aquí", "there": "allí / ahí", "very": "muy", "really": "realmente / muy",
-  "always": "siempre", "never": "nunca", "sometimes": "a veces", "often": "a menudo"
+  "in": { traduccion: "en / dentro de", ipa: "/ɪn/", aprox: "in", categoria: "Preposición", ejemplo: "I live in Spain.", ejemplo_es: "Vivo en España." },
+  "on": { traduccion: "en / sobre", ipa: "/ɒn/", aprox: "on", categoria: "Preposición", ejemplo: "The book is on the table.", ejemplo_es: "El libro está sobre la mesa." },
+  "at": { traduccion: "en / a", ipa: "/æt/", aprox: "at", categoria: "Preposición", ejemplo: "I am at home.", ejemplo_es: "Estoy en casa." },
+  "to": { traduccion: "a / hacia", ipa: "/tuː/", aprox: "tu", categoria: "Preposición", ejemplo: "Nice to meet you.", ejemplo_es: "Mucho gusto en conocerte." },
+  "for": { traduccion: "para / por", ipa: "/fɔː/", aprox: "for", categoria: "Preposición", ejemplo: "This is for you.", ejemplo_es: "Esto es para ti." },
+  "with": { traduccion: "con", ipa: "/wɪð/", aprox: "uid", categoria: "Preposición", ejemplo: "I am with my friend.", ejemplo_es: "Estoy con mi amigo." },
+  "without": { traduccion: "sin", ipa: "/wɪˈðaʊt/", aprox: "uidaut", categoria: "Preposición", ejemplo: "Coffee without sugar, please.", ejemplo_es: "Café sin azúcar, por favor." },
+  "of": { traduccion: "de", ipa: "/ɒv/", aprox: "ov", categoria: "Preposición", ejemplo: "A cup of tea.", ejemplo_es: "Una taza de té." },
+  "from": { traduccion: "de / desde", ipa: "/frɒm/", aprox: "from", categoria: "Preposición", ejemplo: "I am from Spain.", ejemplo_es: "Soy de España." },
+  "and": { traduccion: "y", ipa: "/ænd/", aprox: "and", categoria: "Conector", ejemplo: "You and I are friends.", ejemplo_es: "Tú y yo somos amigos." },
+  "but": { traduccion: "pero", ipa: "/bʌt/", aprox: "bat", categoria: "Conector", ejemplo: "I am tired, but happy.", ejemplo_es: "Estoy cansado, pero feliz." },
+  "or": { traduccion: "o", ipa: "/ɔː/", aprox: "or", categoria: "Conector", ejemplo: "Tea or coffee?", ejemplo_es: "¿Té o café?" },
+  "so": { traduccion: "así que / tan", ipa: "/səʊ/", aprox: "sou", categoria: "Conector", ejemplo: "It is cold, so I stay home.", ejemplo_es: "Hace frío, así que me quedo en casa." },
+  "because": { traduccion: "porque", ipa: "/bɪˈkɒz/", aprox: "bikoz", categoria: "Conector", ejemplo: "I study because I like it.", ejemplo_es: "Estudio porque me gusta." },
+  "if": { traduccion: "si", ipa: "/ɪf/", aprox: "if", categoria: "Conector", ejemplo: "Call me if you need help.", ejemplo_es: "Llámame si necesitas ayuda." },
+  "when": { traduccion: "cuando / cuándo", ipa: "/wen/", aprox: "uen", categoria: "Conector", ejemplo: "When are you free?", ejemplo_es: "¿Cuándo estás libre?" },
+  "where": { traduccion: "donde / dónde", ipa: "/weə/", aprox: "uea", categoria: "Adverbio", ejemplo: "Where are you from?", ejemplo_es: "¿De dónde eres?" },
+  "what": { traduccion: "qué / lo que", ipa: "/wɒt/", aprox: "uot", categoria: "Pronombre", ejemplo: "What is your name?", ejemplo_es: "¿Cómo te llamas?" },
+  "who": { traduccion: "quién", ipa: "/huː/", aprox: "ju", categoria: "Pronombre", ejemplo: "Who is he?", ejemplo_es: "¿Quién es él?" },
+  "why": { traduccion: "por qué", ipa: "/waɪ/", aprox: "uai", categoria: "Adverbio", ejemplo: "Why are you tired?", ejemplo_es: "¿Por qué estás cansado?" },
+  "how": { traduccion: "cómo", ipa: "/haʊ/", aprox: "jau", categoria: "Adverbio", ejemplo: "How are you?", ejemplo_es: "¿Cómo estás?" },
+  "a": { traduccion: "un / una", ipa: "/ə/", aprox: "a", categoria: "Artículo", ejemplo: "It is a nice day.", ejemplo_es: "Es un buen día." },
+  "an": { traduccion: "un / una", ipa: "/æn/", aprox: "an", categoria: "Artículo", ejemplo: "She is an engineer.", ejemplo_es: "Ella es ingeniera." },
+  "the": { traduccion: "el / la / los / las", ipa: "/ðə/", aprox: "de", categoria: "Artículo", ejemplo: "The city is very big.", ejemplo_es: "La ciudad es muy grande." },
+  "my": { traduccion: "mi / mis", ipa: "/maɪ/", aprox: "mai", categoria: "Determinante", ejemplo: "My name is Luis.", ejemplo_es: "Mi nombre es Luis." },
+  "your": { traduccion: "tu / tus", ipa: "/jɔː/", aprox: "yor", categoria: "Determinante", ejemplo: "What is your name?", ejemplo_es: "¿Cuál es tu nombre?" },
+  "his": { traduccion: "su (de él)", ipa: "/hɪz/", aprox: "jis", categoria: "Determinante", ejemplo: "His brother is here.", ejemplo_es: "Su hermano está aquí." },
+  "her": { traduccion: "su (de ella)", ipa: "/hɜː/", aprox: "jer", categoria: "Determinante", ejemplo: "Her city is Madrid.", ejemplo_es: "Su ciudad es Madrid." },
+  "our": { traduccion: "nuestro / nuestra", ipa: "/aʊə/", aprox: "aua", categoria: "Determinante", ejemplo: "Our house is small.", ejemplo_es: "Nuestra casa es pequeña." },
+  "their": { traduccion: "su (de ellos)", ipa: "/ðeə/", aprox: "dea", categoria: "Determinante", ejemplo: "Their car is new.", ejemplo_es: "Su coche es nuevo." },
+  "today": { traduccion: "hoy", ipa: "/təˈdeɪ/", aprox: "tudei", categoria: "Adverbio", ejemplo: "I am busy today.", ejemplo_es: "Estoy ocupado hoy." },
+  "tomorrow": { traduccion: "mañana", ipa: "/təˈmɒrəʊ/", aprox: "tumorou", categoria: "Adverbio", ejemplo: "See you tomorrow!", ejemplo_es: "¡Hasta mañana!" },
+  "yesterday": { traduccion: "ayer", ipa: "/ˈjestədeɪ/", aprox: "yesterdei", categoria: "Adverbio", ejemplo: "I was tired yesterday.", ejemplo_es: "Estaba cansado ayer." },
+  "now": { traduccion: "ahora", ipa: "/naʊ/", aprox: "nau", categoria: "Adverbio", ejemplo: "I am ready now.", ejemplo_es: "Estoy listo ahora." },
+  "here": { traduccion: "aquí", ipa: "/hɪə/", aprox: "jia", categoria: "Adverbio", ejemplo: "Come here, please.", ejemplo_es: "Ven aquí, por favor." },
+  "there": { traduccion: "allí / ahí", ipa: "/ðeə/", aprox: "dea", categoria: "Adverbio", ejemplo: "My friend is there.", ejemplo_es: "Mi amigo está allí." },
+  "very": { traduccion: "muy", ipa: "/ˈveri/", aprox: "veri", categoria: "Adverbio", ejemplo: "It is very good.", ejemplo_es: "Es muy bueno." },
+  "really": { traduccion: "realmente / muy", ipa: "/ˈrɪəli/", aprox: "riali", categoria: "Adverbio", ejemplo: "It is really nice.", ejemplo_es: "Es realmente agradable." },
+  "always": { traduccion: "siempre", ipa: "/ˈɔːlweɪz/", aprox: "olueis", categoria: "Adverbio", ejemplo: "She is always happy.", ejemplo_es: "Ella siempre está feliz." },
+  "never": { traduccion: "nunca", ipa: "/ˈnevə/", aprox: "neva", categoria: "Adverbio", ejemplo: "I am never late.", ejemplo_es: "Nunca llego tarde." },
+  "sometimes": { traduccion: "a veces", ipa: "/ˈsʌmtaɪmz/", aprox: "samtaims", categoria: "Adverbio", ejemplo: "Sometimes I work from home.", ejemplo_es: "A veces trabajo desde casa." },
+  "often": { traduccion: "a menudo", ipa: "/ˈɒfn/", aprox: "ofen", categoria: "Adverbio", ejemplo: "We often study together.", ejemplo_es: "A menudo estudiamos juntos." }
 };
 
 const state = {
@@ -239,6 +271,7 @@ async function loadCourseIndex(basePath) {
 
     const langKey = state.course.idioma_codigo || state.activeCourseBase;
     loadLanguageState(langKey);
+    enrichSavedVocabFromGlossary();
 
     state.notebookSearch = "";
     if (el.nbSearch) el.nbSearch.value = "";
@@ -903,13 +936,33 @@ function countUnknownWords(sentence) {
   return count;
 }
 
-function getFallbackMeaning(lowWord) {
-  const base = getBaseGlossary()[lowWord];
-  if (base) return base;
-  if ((state.course?.idioma_codigo || "").toLowerCase().startsWith("en")) {
-    return COMMON_EN_GLOSSARY[lowWord] || "";
+function getGlossaryEntry(lowWord) {
+  const raw = getBaseGlossary()[lowWord];
+  if (raw) {
+    if (typeof raw === "string") {
+      return { traduccion: raw, ipa: "", aprox: "", categoria: "Vocabulario", plural: "", ejemplo: "", ejemplo_es: "" };
+    }
+    return {
+      traduccion: raw.traduccion || "",
+      ipa: raw.ipa || "",
+      aprox: raw.aprox || "",
+      categoria: raw.categoria || "Vocabulario",
+      plural: raw.plural || "",
+      ejemplo: raw.ejemplo || "",
+      ejemplo_es: raw.ejemplo_es || ""
+    };
   }
-  return "";
+  if ((state.course?.idioma_codigo || "").toLowerCase().startsWith("en") && COMMON_EN_GLOSSARY[lowWord]) {
+    const c = COMMON_EN_GLOSSARY[lowWord];
+    return typeof c === "string"
+      ? { traduccion: c, ipa: "", aprox: "", categoria: "Vocabulario", plural: "", ejemplo: "", ejemplo_es: "" }
+      : { plural: "", ejemplo: "", ejemplo_es: "", ...c };
+  }
+  return null;
+}
+function getFallbackMeaning(lowWord) {
+  const entry = getGlossaryEntry(lowWord);
+  return entry ? entry.traduccion : "";
 }
 
 function buildGlossaryForSentence(sentence) {
@@ -921,13 +974,23 @@ function buildGlossaryForSentence(sentence) {
     const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
     if (!clean) return;
     const hit = loadedVocab.find(v => v.palabra.replace(/[’']/g, "'").toLowerCase() === clean);
-    if (hit && hit.traduccion && !hit.traduccion.startsWith("(")) {
-      glosario[clean] = { traduccion: hit.traduccion, ipa: hit.ipa || "", aprox: hit.aprox || "" };
+    if (hit && hit.traduccion && !hit.traduccion.startsWith("(") && (hit.ipa || hit.categoria !== "Descubierta")) {
+      glosario[clean] = {
+        traduccion: hit.traduccion,
+        ipa: hit.ipa || "",
+        aprox: hit.aprox || "",
+        categoria: hit.categoria || "Vocabulario",
+        plural: hit.plural || "",
+        ejemplo: hit.ejemplo || "",
+        ejemplo_es: hit.ejemplo_es || ""
+      };
     } else if (extraGloss[clean]) {
-      glosario[clean] = extraGloss[clean];
+      glosario[clean] = typeof extraGloss[clean] === "string"
+        ? { traduccion: extraGloss[clean], categoria: "Vocabulario" }
+        : { categoria: "Vocabulario", ...extraGloss[clean] };
     } else {
-      const fb = getFallbackMeaning(clean);
-      if (fb) glosario[clean] = { traduccion: fb };
+      const fb = getGlossaryEntry(clean);
+      if (fb) glosario[clean] = fb;
     }
   });
   return glosario;
@@ -938,19 +1001,62 @@ function registerPendingDiscoveredWord(rawWord, entry) {
   const low = clean.toLowerCase();
   if (!low || state.pendingDiscoveredWords.has(low)) return;
 
-  const traduccion = typeof entry === "string"
+  const rich = (entry && typeof entry === "object" && (entry.ipa || entry.ejemplo || entry.categoria))
     ? entry
-    : (entry?.traduccion || getFallbackMeaning(low) || "");
+    : (getGlossaryEntry(low) || entry);
+
+  const traduccion = typeof rich === "string"
+    ? rich
+    : (rich?.traduccion || getFallbackMeaning(low) || "");
 
   if (!traduccion || traduccion.startsWith("(")) return;
 
   state.pendingDiscoveredWords.set(low, {
     palabra: clean.length > 1 && clean === clean.toUpperCase() ? clean : (clean === "I" ? "I" : low),
     traduccion,
-    ipa: typeof entry === "object" ? (entry?.ipa || "") : "",
-    aprox: typeof entry === "object" ? (entry?.aprox || "") : "",
-    categoria: "Descubierta"
+    ipa: typeof rich === "object" ? (rich?.ipa || "") : "",
+    aprox: typeof rich === "object" ? (rich?.aprox || "") : "",
+    categoria: (typeof rich === "object" && rich?.categoria) ? rich.categoria : "Vocabulario",
+    plural: typeof rich === "object" ? (rich?.plural || "") : "",
+    ejemplo: typeof rich === "object" ? (rich?.ejemplo || "") : "",
+    ejemplo_es: typeof rich === "object" ? (rich?.ejemplo_es || "") : ""
   });
+}
+
+function enrichSavedVocabFromGlossary() {
+  let changed = false;
+  state.vocabList = state.vocabList.map(v => {
+    const low = (v.palabra || "").replace(/[’']/g, "'").toLowerCase();
+    const rich = getGlossaryEntry(low);
+    if (!rich) return v;
+
+    const needsUpdate = v.categoria === "Descubierta" || !v.ipa || !v.aprox || !v.ejemplo;
+    if (!needsUpdate) return v;
+
+    changed = true;
+    const srsHit = state.srsCards.find(c => c.id === v.key);
+    if (srsHit) {
+      if (!srsHit.ipa && rich.ipa) srsHit.ipa = rich.ipa;
+      if (!srsHit.aprox && rich.aprox) srsHit.aprox = rich.aprox;
+      if (!srsHit.ejemplo && rich.ejemplo) {
+        srsHit.ejemplo = rich.ejemplo;
+        srsHit.ejemplo_es = rich.ejemplo_es || "";
+      }
+    }
+
+    return {
+      ...v,
+      traduccion: rich.traduccion || v.traduccion,
+      ipa: rich.ipa || v.ipa || "",
+      aprox: rich.aprox || v.aprox || "",
+      categoria: (v.categoria && v.categoria !== "Descubierta") ? v.categoria : (rich.categoria || "Vocabulario"),
+      plural: rich.plural || v.plural || "",
+      ejemplo: rich.ejemplo || v.ejemplo || "",
+      ejemplo_es: rich.ejemplo_es || v.ejemplo_es || ""
+    };
+  });
+
+  if (changed) saveLanguageState();
 }
 
 function commitPendingDiscoveredWords() {

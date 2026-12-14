@@ -471,13 +471,40 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
             w = (v.get("palabra") or "").strip().lower()
             t = (v.get("traduccion") or "").strip()
             if w and t and w not in glosario_base:
-                glosario_base[w] = t
+                glosario_base[w] = {
+                    "traduccion": t,
+                    "ipa": (v.get("ipa") or "").strip(),
+                    "aprox": (v.get("aprox") or "").strip(),
+                    "categoria": (v.get("categoria") or "Vocabulario").strip(),
+                    "plural": (v.get("plural") or "").strip(),
+                    "ejemplo": (v.get("ejemplo") or "").strip(),
+                    "ejemplo_es": (v.get("ejemplo_es") or "").strip()
+                }
 
         for k_extra, val_extra in (u.get("glosario_extra") or {}).items():
             w = k_extra.strip().lower()
-            t = val_extra.get("traduccion", "") if isinstance(val_extra, dict) else str(val_extra)
-            if w and t and w not in glosario_base:
-                glosario_base[w] = t.strip()
+            if not w or w in glosario_base:
+                continue
+            if isinstance(val_extra, dict) and val_extra.get("traduccion"):
+                glosario_base[w] = {
+                    "traduccion": val_extra["traduccion"].strip(),
+                    "ipa": (val_extra.get("ipa") or "").strip(),
+                    "aprox": (val_extra.get("aprox") or "").strip(),
+                    "categoria": (val_extra.get("categoria") or "Vocabulario").strip(),
+                    "plural": "",
+                    "ejemplo": "",
+                    "ejemplo_es": ""
+                }
+            elif isinstance(val_extra, str) and val_extra.strip():
+                glosario_base[w] = {
+                    "traduccion": val_extra.strip(),
+                    "ipa": "",
+                    "aprox": "",
+                    "categoria": "Vocabulario",
+                    "plural": "",
+                    "ejemplo": "",
+                    "ejemplo_es": ""
+                }
 
         nodos_ligeros = []
         for n in u.get("nodos", []):
