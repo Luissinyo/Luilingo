@@ -35,6 +35,7 @@ IDIOMAS_CONFIG = {
         ],
         "reglas_motor": {
             "sujeto_obligatorio": True,
+            "tiene_genero": False,
             "detectar_tiempos_en": True,
             "contracciones": {
                 "i'm": "i am", "you're": "you are", "he's": "he is", "she's": "she is",
@@ -407,6 +408,8 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
 
     reparados = 0
     for v in vocab:
+        if not cfg.get("reglas_motor", {}).get("tiene_genero", True):
+         v["genero"] = ""
         if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo):
             v["ejemplo"], v["ejemplo_es"] = v["ejemplo_es"], v["ejemplo"]
             reparados += 1

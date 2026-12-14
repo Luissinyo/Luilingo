@@ -869,19 +869,36 @@ function getKnownWordsSet() {
   return known;
 }
 
-function isWordKnownByUser(rawWord, knownSet) {
+function isWordKnownByUser(rawWord, knownSet, isFirstWord = false) {
   const clean = cleanToken(rawWord).replace(/[’']/g, "'");
   if (!clean || /^\d+$/.test(clean)) return true;
-  return knownSet.has(clean.toLowerCase());
+  const low = clean.toLowerCase();
+  if (knownSet.has(low)) return true;
+
+  // Ignorar nombres propios que el usuario haya escrito en el chat (ej. "Luis")
+  const chatUserNames = new Set();
+  state.chatLog.filter(m => m.role === "user").forEach(m => {
+    m.text.split(/\s+/).forEach(tok => {
+      const c = cleanToken(tok);
+      if (c && /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{1,}$/.test(c)) chatUserNames.add(c.toLowerCase());
+    });
+  });
+  if (chatUserNames.has(low)) return true;
+
+  // Ignorar nombres propios en mitad de frase que no pertenezcan al glosario del idioma
+  if (!isFirstWord && /^[A-ZÁÉÍÓÚÑ][a-záéíóúñ]+$/.test(clean) && !getFallbackMeaning(low)) {
+    return true;
+  }
+  return false;
 }
 
 function countUnknownWords(sentence) {
   if (!sentence) return 0;
   const knownSet = getKnownWordsSet();
   let count = 0;
-  sentence.trim().split(/\s+/).forEach(tok => {
+  sentence.trim().split(/\s+/).forEach((tok, idx) => {
     const clean = cleanToken(tok);
-    if (clean && !isWordKnownByUser(clean, knownSet)) count++;
+    if (clean && !isWordKnownByUser(clean, knownSet, idx === 0)) count++;
   });
   return count;
 }
@@ -962,6 +979,7 @@ function renderInteractiveSentence(container, sentence, glosario = {}, trackNew 
   container.innerHTML = "";
   const mergedGlossary = { ...buildGlossaryForSentence(sentence), ...(glosario || {}) };
   const knownSet = getKnownWordsSet();
+  let wordIdx = 0;
 
   sentence.split(/(\s+)/).forEach(part => {
     if (/^\s+$/.test(part)) { container.appendChild(document.createTextNode(part)); return; }
@@ -974,7 +992,8 @@ function renderInteractiveSentence(container, sentence, glosario = {}, trackNew 
     if (coreWord) {
       const lookupKey = coreWord.replace(/[’']/g, "'").toLowerCase();
       const entry = mergedGlossary[lookupKey] || null;
-      const isNew = !isWordKnownByUser(coreWord, knownSet);
+      const isNew = !isWordKnownByUser(coreWord, knownSet, wordIdx === 0);
+      wordIdx++;
       if (isNew && trackNew) registerPendingDiscoveredWord(coreWord, entry);
 
       const span = document.createElement("span");
@@ -996,6 +1015,7 @@ function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "") {
   const segments = cleanText.split("___");
   const mergedGlossary = buildGlossaryForSentence(cleanText.replace(/___/g, " "));
   const knownSet = getKnownWordsSet();
+  let wordIdx = 0;
 
   segments.forEach((seg, sIdx) => {
     seg.split(/(\s+)/).forEach(part => {
@@ -1009,7 +1029,8 @@ function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "") {
       if (coreWord) {
         const lookupKey = coreWord.replace(/[’']/g, "'").toLowerCase();
         const entry = mergedGlossary[lookupKey] || null;
-        const isNew = !isWordKnownByUser(coreWord, knownSet);
+        const isNew = !isWordKnownByUser(coreWord, knownSet, wordIdx === 0);
+        wordIdx++;
         if (isNew) registerPendingDiscoveredWord(coreWord, entry);
 
         const span = document.createElement("span");
@@ -1046,8 +1067,15 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
   const lookupKey = rawWord.replace(/[’']/g, "'").toLowerCase();
   const fallback = getFallbackMeaning(lookupKey);
   const hasRealTranslation = Boolean(entry || fallback);
+  const inChat = !el.phaseConversation.classList.contains("hidden");
+
+  if (isNew && inChat && hasRealTranslation) {
+    registerPendingDiscoveredWord(rawWord, entry || fallback);
+    commitPendingDiscoveredWords();
+  }
+
   const newBadge = isNew
-    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva · Se guarda en Cuaderno" : "✨ Palabra nueva"}</div>`
+    ? `<div class="tt-new-badge">${hasRealTranslation ? "✨ Nueva · En Cuaderno" : "✨ Palabra nueva"}</div>`
     : "";
 
   if (!entry) {
@@ -1069,9 +1097,9 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
 
   el.wordTooltip.classList.remove("hidden");
   const rect = targetEl.getBoundingClientRect();
-  const clampedX = Math.max(140, Math.min(rect.left + rect.width / 2, window.innerWidth - 140));
+  const clampedX = Math.max(135, Math.min(rect.left + rect.width / 2, window.innerWidth - 135));
   el.wordTooltip.style.left = `${clampedX}px`;
-  el.wordTooltip.style.top = `${rect.top - 10}px`;
+  el.wordTooltip.style.top = `${Math.max(68, rect.top - 8)}px`;
   speakText(rawWord, 0.9);
 }
 
@@ -1322,7 +1350,10 @@ function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
   if (!item || !item.palabra) return;
   const langCode = state.course ? state.course.idioma_codigo : state.activeLangKey;
   const key = `${langCode}::${item.palabra.toLowerCase()}`;
-  if (!state.vocabList.some(v => v.key === key)) {
+  const hasGender = getLangRules().tiene_genero !== false && !langCode.toLowerCase().startsWith("en");
+  const existingIdx = state.vocabList.findIndex(v => v.key === key);
+
+  if (existingIdx < 0) {
     state.vocabList.unshift({
       key,
       idioma: state.course ? state.course.idioma_nombre : "",
@@ -1333,10 +1364,23 @@ function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
       aprox: item.aprox || "",
       categoria: item.categoria || "Vocabulario",
       plural: item.plural || "",
-      genero: item.genero || "",
+      genero: hasGender ? (item.genero || "") : "",
       ejemplo: item.ejemplo || "",
       ejemplo_es: item.ejemplo_es || ""
     });
+  } else {
+    const prev = state.vocabList[existingIdx];
+    state.vocabList[existingIdx] = {
+      ...prev,
+      traduccion: item.traduccion || prev.traduccion,
+      ipa: item.ipa || prev.ipa || "",
+      aprox: item.aprox || prev.aprox || "",
+      categoria: (item.categoria && item.categoria !== "Descubierta") ? item.categoria : prev.categoria,
+      plural: item.plural || prev.plural || "",
+      genero: hasGender ? (item.genero || prev.genero || "") : "",
+      ejemplo: item.ejemplo || prev.ejemplo || "",
+      ejemplo_es: item.ejemplo_es || prev.ejemplo_es || ""
+    };
   }
 
   upsertSRSCard({
@@ -3203,7 +3247,7 @@ function appendChatBubble(sender, text, glosario = {}) {
   bubble.className = `chat-msg ${sender}`;
   if (sender === "bot") {
     const textWrap = document.createElement("div");
-    renderInteractiveSentence(textWrap, text, glosario, true);
+    renderInteractiveSentence(textWrap, text, glosario, false);
     const audioBtn = document.createElement("button");
     audioBtn.className = "btn-audio-mini";
     audioBtn.textContent = "🔊";
@@ -3217,7 +3261,6 @@ function appendChatBubble(sender, text, glosario = {}) {
   el.chatHistory.appendChild(bubble);
   el.chatHistory.scrollTop = el.chatHistory.scrollHeight;
 }
-
 async function handleChatSubmit() {
   stopSpeechRecognition();
   commitPendingDiscoveredWords();
@@ -3640,6 +3683,7 @@ function renderNotebook() {
     el.notebookEntries.innerHTML = drillBtnHtml + filtered.map(v => {
       const box = boxMap.get(v.key) || 1;
       const boxCls = box >= 4 ? "b45" : box >= 2 ? "b23" : "b1";
+      const showGender = getLangRules().tiene_genero !== false && !(v.langCode || "").toLowerCase().startsWith("en");
       return `
         <div class="acc-item">
           <div class="acc-header">
@@ -3653,7 +3697,7 @@ function renderNotebook() {
           <div class="acc-body">
             <div class="acc-meta-row">
               <span class="cat-chip">${escapeHtml(v.categoria)}</span>
-              ${v.genero ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
+              ${(showGender && v.genero) ? `<span class="cat-chip">Gén: ${escapeHtml(v.genero)}</span>` : ""}
               ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
