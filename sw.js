@@ -1,4 +1,4 @@
-const CACHE_NAME = "luilingo-offline-v1";
+const CACHE_NAME = "Luilingo-offline-v1";
 const CORE_ASSETS = [
   "./",
   "./index.html",

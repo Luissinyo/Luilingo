@@ -1,4 +1,4 @@
-const OFFLINE_CACHE_NAME = "luilingo-offline-v1";
+const OFFLINE_CACHE_NAME = "Luilingo-offline-v1";
 
 const SRS_INTERVALS_MS = {
   1: 24 * 3600 * 1000,       // Caja 1: 1 día
@@ -1306,7 +1306,7 @@ function exportProgressBackup() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = `luilingo-backup-${new Date().toISOString().slice(0, 10)}.json`;
+  a.download = `Luilingo-backup-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
   showToast("✓", "ok");

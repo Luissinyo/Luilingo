@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generador modular v2 para luilingo:
+Generador modular v2 para Luilingo:
 Unidades cohesivas en 3 bloques (20 palabras + verbos + 16 frases completas + glosario puente + traducciones nativas).
 """
 
@@ -556,7 +556,7 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generador modular v2 para luilingo")
+    parser = argparse.ArgumentParser(description="Generador modular v2 para Luilingo")
     parser.add_argument("--idioma", default="en", choices=list(IDIOMAS_CONFIG.keys()))
     parser.add_argument("--desde", type=int, default=1)
     parser.add_argument("--hasta", type=int, default=6)
