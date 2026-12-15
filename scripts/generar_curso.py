@@ -174,9 +174,9 @@ TEMARIO_BASE = [
 ]
 
 TEMARIO_CS = [
-    (1, 1, "Pozdravy, představení a sloveso být", "být (jsem, jsi, je, jsme, jste, jsou)", "Základní pozdravy, představování, původ, nálady a kladné věty se slovesem být."),
-    (2, 1, "Tady, tam, zápor a otázky", "zápor s ne- a otázky (být)", "Ukazovací zájmena (tohle/tenhle), místa, zápor ne- a jednoduché otázky."),
-    (3, 1, "Chtít a potřebovat v běžném dni", "chtít, potřebovat", "Objednávání a běžné potřeby (voda, káva, čas, pomoc) v přítomném čase."),
+    (1, 1, "Primeros saludos y ser/estar (singular)", "být solo en singular (jsem, jsi, je)", "Nivel cero absoluto: saludos básicos (ahoj, dobrý den), cortesía (prosím, děkuji, ano, ne) y frases cortas de 2-4 palabras con jsem/jsi/je. NO usar jmenovat se ni plurales ni casos complejos."),
+    (2, 1, "Presentarse, negar y preguntar", "být negativo (nejsem, nejsi, není) y jmenovat se (singular)", "Decir cómo te llamas (jmenuju se, jmenuješ se, jmenuje se), preguntar (jak se máš, kdo jsi, odkud jsi) y negar con ne-."),
+    (3, 1, "Plurales, trato formal y tener", "být plural (jsme, jste, jsou) y mít (mám, máš, má)", "Hablar en plural y formal (vy/jste), expresar lo que tienes con mít y vocabulario básico (voda, káva, čas, práce)."),
     (4, 1, "Mít, vlastnictví a čísla 1–10", "mít (mám, máš, má, máme, máte, mají)", "Vyjádření toho, co mám, přivlastňovací zájmena a základní číslovky."),
     (5, 1, "Běžná slovesa v přítomném čase", "mluvit, rozumět, vědět", "Komunikace, prosba o zopakování a základní tázací slova (co, kde, kdo, jak)."),
     (6, 1, "Obliba, preference a spojky", "mít rád / chtít raději + spojky", "Vyjádření toho, co se mi líbí, jídlo a spojování vět (a, nebo, ale, protože)."),

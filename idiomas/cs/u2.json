@@ -2,21 +2,21 @@
   "id": "cs-u2",
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
-  "titulo": "Unidad 2: Tady, tam, zápor a otázky",
-  "descripcion": "Aprende a ubicar cosas, decir lo que no eres y formular preguntas básicas.",
+  "titulo": "Unidad 2: Presentarse, negar y preguntar",
+  "descripcion": "Aprende a presentarte, negar con ne- y hacer preguntas básicas en checo.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "El checo forma la negación añadiendo el prefijo 'ne-' directamente al verbo (ej. nejsem = no soy). Los pronombres personales suelen omitirse porque la terminación del verbo ya indica la persona.",
+    "regla_clave": "El pronombre sujeto se suele omitir porque la terminación del verbo ya indica la persona. La negación se forma añadiendo el prefijo ne- directamente al verbo sin dejar espacio.",
     "conectores": [
       {
         "palabra": "ale",
         "funcion": "pero",
-        "uso": "Jsem unavený, ale připravený."
+        "uso": "Jsem kolega, ale nejsem přítel."
       },
       {
-        "palabra": "kde",
-        "funcion": "dónde",
-        "uso": "Kde jsi?"
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Já se také jmenuji Petr."
       }
     ]
   },
@@ -29,216 +29,133 @@
         {
           "persona": "Já (yo)",
           "forma": "jsem",
-          "ejemplo": "Já jsem cizinec.",
-          "ejemplo_es": "Yo soy extranjero."
+          "ejemplo": "Já jsem Petr.",
+          "ejemplo_es": "Yo soy Pedro."
         },
         {
           "persona": "Ty (tú)",
           "forma": "jsi",
-          "ejemplo": "Ty jsi unavený.",
-          "ejemplo_es": "Tú estás cansado."
+          "ejemplo": "Ty jsi kolega.",
+          "ejemplo_es": "Tú eres colega."
         },
         {
-          "persona": "Negativo (yo)",
+          "persona": "On / Ona / Ono (él / ella / ello)",
+          "forma": "je",
+          "ejemplo": "Ona je tady.",
+          "ejemplo_es": "Ella está aquí."
+        },
+        {
+          "persona": "Já negativo",
           "forma": "nejsem",
-          "ejemplo": "Nejsem unavený.",
-          "ejemplo_es": "No estoy cansado."
+          "ejemplo": "Já nejsem pán.",
+          "ejemplo_es": "Yo no soy señor."
         },
         {
-          "persona": "Negativo (tú)",
+          "persona": "Ty negativo",
           "forma": "nejsi",
-          "ejemplo": "Nejsi cizinec?",
-          "ejemplo_es": "¿No eres extranjero?"
+          "ejemplo": "Ty nejsi špatný.",
+          "ejemplo_es": "Tú no eres malo."
+        },
+        {
+          "persona": "On / Ona / Ono negativo",
+          "forma": "není",
+          "ejemplo": "Ono to není velkého.",
+          "ejemplo_es": "Eso no es grande."
         }
       ]
     },
     {
-      "infinitivo": "mít",
-      "traduccion": "tener",
+      "infinitivo": "jmenovat se",
+      "traduccion": "llamarse",
       "tiempo": "Presente",
       "formas": [
         {
           "persona": "Já (yo)",
-          "forma": "mám",
-          "ejemplo": "Mám to.",
-          "ejemplo_es": "Lo tengo."
+          "forma": "jmenuju se",
+          "ejemplo": "Já se jmenuju Anna.",
+          "ejemplo_es": "Yo me llamo Ana."
         },
         {
           "persona": "Ty (tú)",
-          "forma": "máš",
-          "ejemplo": "Máš čas?",
-          "ejemplo_es": "¿Tienes tiempo?"
+          "forma": "jmenuješ se",
+          "ejemplo": "Jak se jmenuješ?",
+          "ejemplo_es": "¿Cómo te llamas?"
         },
         {
-          "persona": "Negativo (yo)",
-          "forma": "nemám",
-          "ejemplo": "Nemám problém.",
-          "ejemplo_es": "No tengo problema."
-        },
-        {
-          "persona": "Negativo (tú)",
-          "forma": "nemáš",
-          "ejemplo": "Nemáš pravdu.",
-          "ejemplo_es": "No tienes razón."
+          "persona": "On / Ona (él / ella)",
+          "forma": "jmenuje se",
+          "ejemplo": "Ona se jmenuje Marie.",
+          "ejemplo_es": "Ella se llama María."
         }
       ]
     }
   ],
   "vocabulario": [
     {
-      "palabra": "tam",
-      "traduccion": "allí / allá",
-      "ipa": "/tam/",
-      "aprox": "tam",
+      "palabra": "já",
+      "traduccion": "yo",
+      "ipa": "/jaː/",
+      "aprox": "ia",
       "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "ejemplo": "Jsem tam.",
-      "ejemplo_es": "Estoy allí."
+      "ejemplo": "Já jsem nová.",
+      "ejemplo_es": "Yo soy nueva."
     },
     {
-      "palabra": "kde",
-      "traduccion": "dónde",
-      "ipa": "/ɡdɛ/",
-      "aprox": "gde",
+      "palabra": "ty",
+      "traduccion": "tú",
+      "ipa": "/tɪ/",
+      "aprox": "ti",
       "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "ejemplo": "Kde jsi?",
-      "ejemplo_es": "¿Dónde estás?"
+      "ejemplo": "Ty jsi přítel.",
+      "ejemplo_es": "Tú eres amigo."
     },
     {
-      "palabra": "tohle",
-      "traduccion": "esto",
-      "ipa": "/ˈtoxlɛ/",
-      "aprox": "tojle",
+      "palabra": "kdo",
+      "traduccion": "quién",
+      "ipa": "/ɡdo/",
+      "aprox": "gdo",
       "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "ejemplo": "Tohle je dobře.",
-      "ejemplo_es": "Esto está bien."
+      "ejemplo": "Kdo jsi?",
+      "ejemplo_es": "¿Quién eres?"
     },
     {
-      "palabra": "tenhle",
-      "traduccion": "este",
-      "ipa": "/ˈtɛnhlɛ/",
-      "aprox": "tenjle",
-      "categoria": "Pronombre",
-      "genero": "masculino",
-      "plural": "tihle",
-      "ejemplo": "Tenhle cizinec je tady.",
-      "ejemplo_es": "Este extranjero está aquí."
-    },
-    {
-      "palabra": "kancelář",
-      "traduccion": "oficina",
-      "ipa": "/ˈkantɛlaːř/",
-      "aprox": "kantselar",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "kanceláře",
-      "ejemplo": "Kancelář je tady.",
-      "ejemplo_es": "La oficina está aquí."
-    },
-    {
-      "palabra": "hotel",
-      "traduccion": "hotel",
-      "ipa": "/ˈhotɛl/",
-      "aprox": "hothel",
-      "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
-      "plural": "hotely",
-      "ejemplo": "Hotel je tam.",
-      "ejemplo_es": "El hotel está allí."
-    },
-    {
-      "palabra": "restaurace",
-      "traduccion": "restaurante",
-      "ipa": "/ˈrɛstauratsɛ/",
-      "aprox": "restauratse",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "restaurace",
-      "ejemplo": "Restaurace je tady.",
-      "ejemplo_es": "El restaurante está aquí."
-    },
-    {
-      "palabra": "kavárna",
-      "traduccion": "cafetería",
-      "ipa": "/ˈkavaːrna/",
-      "aprox": "kavarna",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "kavárny",
-      "ejemplo": "Kde je kavárna?",
-      "ejemplo_es": "¿Dónde está la cafetería?"
-    },
-    {
-      "palabra": "doma",
-      "traduccion": "en casa",
-      "ipa": "/ˈdoma/",
-      "aprox": "doma",
-      "categoria": "Pronombre",
+      "palabra": "jak",
+      "traduccion": "cómo",
+      "ipa": "/jak/",
+      "aprox": "iak",
+      "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "Jsem doma.",
-      "ejemplo_es": "Estoy en casa."
+      "ejemplo": "Jak se máš?",
+      "ejemplo_es": "¿Cómo estás?"
     },
     {
-      "palabra": "práce",
-      "traduccion": "trabajo",
-      "ipa": "/ˈpratsɛ/",
-      "aprox": "pratse",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "práce",
-      "ejemplo": "Jsem v práci.",
-      "ejemplo_es": "Estoy en el trabajo."
+      "palabra": "odkud",
+      "traduccion": "de dónde",
+      "ipa": "/ˈɔtɡud/",
+      "aprox": "ótgut",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Odkud jsi?",
+      "ejemplo_es": "¿De dónde eres?"
     },
     {
-      "palabra": "město",
-      "trudccion": "ciudad",
-      "traduccion": "ciudad",
-      "ipa": "/ˈmɲɛsto/",
-      "aprox": "ñesto",
-      "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "města",
-      "ejemplo": "Tohle je velké město.",
-      "ejemplo_es": "Esta es una ciudad grande."
-    },
-    {
-      "palabra": "auto",
-      "traduccion": "coche",
-      "ipa": "/ˈauto/",
-      "aprox": "auto",
-      "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "auta",
-      "ejemplo": "Tenhle auto je tam.",
-      "ejemplo_es": "Este coche está allí."
-    },
-    {
-      "palabra": "pivo",
-      "traduccion": "cerveza",
-      "ipa": "/ˈpɪvo/",
-      "aprox": "pivo",
-      "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "piva",
-      "ejemplo": "Dobré pivo prosím.",
-      "ejemplo_es": "Una buena cerveza por favor."
-    },
-    {
-      "palabra": "voda",
-      "traduccion": "agua",
-      "ipa": "/ˈvoda/",
-      "aprox": "voda",
-      "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "vody",
-      "ejemplo": "Voda je tady.",
-      "ejemplo_es": "El agua está aquí."
+      "palabra": "taky",
+      "traduccion": "también",
+      "ipa": "/ˈtakɪ/",
+      "aprox": "taki",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Já taky.",
+      "ejemplo_es": "Yo también."
     },
     {
       "palabra": "ale",
@@ -248,334 +165,439 @@
       "categoria": "Conector",
       "genero": "",
       "plural": "",
-      "ejemplo": "Jsem unavený, ale připravený.",
-      "ejemplo_es": "Estoy cansado, pero preparado."
+      "ejemplo": "Dobrý, ale malý.",
+      "ejemplo_es": "Bueno, pero pequeño."
     },
     {
-      "palabra": "co",
-      "traduccion": "qué",
-      "ipa": "/tsɔ/",
-      "aprox": "tso",
+      "palabra": "jméno",
+      "traduccion": "nombre",
+      "ipa": "/ˈjmeːnɔ/",
+      "aprox": "imeno",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "jména",
+      "ejemplo": "Moje jméno je Petr.",
+      "ejemplo_es": "Mi nombre es Pedro."
+    },
+    {
+      "palabra": "pan",
+      "traduccion": "señor",
+      "ipa": "/pan/",
+      "aprox": "pan",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "páni",
+      "ejemplo": "Tady je pan Novák.",
+      "ejemplo_es": "Aquí está el señor Novák."
+    },
+    {
+      "palabra": "dobře",
+      "traduccion": "bien",
+      "ipa": "/ˈdobr̝ɛ/",
+      "aprox": "dobrzhe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mám se dobře.",
+      "ejemplo_es": "Estoy bien."
+    },
+    {
+      "palabra": "špatně",
+      "traduccion": "mal",
+      "ipa": "/ˈʃpatnɛ/",
+      "aprox": "shpatne",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Není to špatně.",
+      "ejemplo_es": "No está mal."
+    },
+    {
+      "palabra": "moc",
+      "traduccion": "mucho",
+      "ipa": "/mots/",
+      "aprox": "mots",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Děkuji moc.",
+      "ejemplo_es": "Muchas gracias."
+    },
+    {
+      "palabra": "proč",
+      "traduccion": "por qué",
+      "ipa": "/protʃ/",
+      "aprox": "protch",
       "categoria": "Pronombre",
       "genero": "",
       "plural": "",
-      "ejemplo": "Co je to?",
-      "ejemplo_es": "¿Qué es esto?"
+      "ejemplo": "Proč ne?",
+      "ejemplo_es": "¿Por qué no?"
     },
     {
-      "palabra": "velký",
-      "traduccion": "grande",
-      "ipa": "/ˈvɛlkiː/",
-      "aprox": "velkii",
-      "categoria": "Adjetivo",
-      "genero": "masculino",
-      "plural": "velcí",
-      "ejemplo": "Tohle město je velké.",
-      "ejemplo_es": "Esta ciudad es grande."
+      "palabra": "už",
+      "traduccion": "ya",
+      "ipa": "/uʃ/",
+      "aprox": "ush",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Už je to dobré.",
+      "ejemplo_es": "Ya está bien."
     },
     {
-      "palabra": "dobrý",
-      "traduccion": "bueno",
-      "ipa": "/ˈdobriː/",
-      "aprox": "dobrii",
-      "categoria": "Adjetivo",
-      "genero": "masculino",
-      "plural": "dobří",
-      "ejemplo": "Tenhle hotel je dobrý.",
-      "ejemplo_es": "Este hotel es bueno."
+      "palabra": "teď",
+      "traduccion": "ahora",
+      "ipa": "/tɛc/",
+      "aprox": "tietsch",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Teď jsem tady.",
+      "ejemplo_es": "Ahora estoy aquí."
+    },
+    {
+      "palabra": "tadyhle",
+      "traduccion": "por aquí mismito",
+      "ipa": "/ˈtadɪhlɛ/",
+      "aprox": "tadihle",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tadyhle je káva.",
+      "ejemplo_es": "Aquí mismo está el café."
+    },
+    {
+      "palabra": "také",
+      "traduccion": "asimismo",
+      "ipa": "/ˈtakɛ/",
+      "aprox": "take",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Já jsem také nový.",
+      "ejemplo_es": "Yo soy asimismo nuevo."
+    },
+    {
+      "palabra": "samozřejmě",
+      "traduccion": "por supuesto",
+      "ipa": "/ˈsamozr̝ɛvnjɛ/",
+      "aprox": "samozrzhevnie",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Samozřejmě, ano.",
+      "ejemplo_es": "Por supuesto, sí."
+    },
+    {
+      "palabra": "promiňte",
+      "traduccion": "disculpe",
+      "ipa": "/ˈpromɪɲtɛ/",
+      "aprox": "prominte",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Promiňte, kdo jsi?",
+      "ejemplo_es": "Disculpe, ¿quién eres?"
     }
   ],
   "glosario_extra": {
-    "v": {
-      "traduccion": "en",
-      "ipa": "/f/",
-      "aprox": "f"
+    "mám": {
+      "traduccion": "tengo",
+      "ipa": "/mam/",
+      "aprox": "mam"
     }
   },
   "frases": [
     {
       "bloque": 1,
-      "objetivo": "Tady je hotel.",
-      "es": "Aquí está el hotel.",
+      "objetivo": "Jmenuju se Petr.",
+      "es": "Me llamo Pedro.",
       "es_alt": [
-        "Aquí hay un hotel."
+        "Yo me llamo Pedro"
       ],
-      "nota": "Uso básico de ubicación con 'tady'.",
-      "nativa": "Tohle je hotel.",
-      "nativa_es": "Esto es un hotel."
+      "nota": "Presentación personal básica.",
+      "nativa": "Jmenuju se Petr.",
+      "nativa_es": "Me llamo Pedro."
     },
     {
       "bloque": 1,
-      "objetivo": "Kde je restaurace?",
-      "es": "¿Dónde está el restaurante?",
+      "objetivo": "Jak se jmenuješ?",
+      "es": "¿Cómo te llamas?",
       "es_alt": [
-        "¿Dónde queda el restaurante?"
+        "¿Cuál es tu nombre?"
       ],
-      "nota": "Pregunta esencial de ubicación.",
-      "nativa": "Kde máme restauraci?",
-      "nativa_es": "¿Dónde tenemos el restaurante?"
+      "nota": "Pregunta informal de nombre.",
+      "nativa": "Copak se jmenuješ?",
+      "nativa_es": "¿Cómo dijiste que te llamas?"
     },
     {
       "bloque": 1,
-      "objetivo": "Tenhle cizinec je tady.",
-      "es": "Este extranjero está aquí.",
+      "objetivo": "Já jsem nová kolegyně.",
+      "es": "Yo soy una colega nueva.",
       "es_alt": [
-        "Este extranjero se encuentra aquí."
+        "Soy nueva aquí"
       ],
-      "nota": "Uso del demostrativo 'tenhle' para masculino.",
+      "nota": "Uso de adjetivo en femenino.",
+      "nativa": "Jsem nová kolega.",
+      "nativa_es": "Soy nueva."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ona se jmenuje Anna.",
+      "es": "Ella se llama Ana.",
+      "es_alt": [
+        "Su nombre es Ana"
+      ],
+      "nota": "Tercera persona singular.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 1,
-      "objetivo": "Kancelář je tam.",
-      "es": "La oficina está allí.",
+      "objetivo": "Dobrý den, pane příteli.",
+      "es": "Buenos días, señor amigo.",
       "es_alt": [
-        "La oficina queda allá."
+        "Hola, estimado amigo"
       ],
-      "nota": "Contraste entre tady (aquí) y tam (allí).",
-      "nativa": "",
-      "nativa_es": ""
-    },
-    {
-      "bloque": 1,
-      "objetivo": "Co je to?",
-      "es": "¿Qué es esto?",
-      "es_alt": [
-        "¿Qué es aquello?"
-      ],
-      "nota": "Pregunta fija para identificar objetos.",
-      "nativa": "Co to je?",
-      "nativa_es": "¿Qué es eso?"
+      "nota": "Vocativo formal con pán.",
+      "nativa": "Ahoj příteli.",
+      "nativa_es": "Hola, amigo."
     },
     {
       "bloque": 2,
-      "objetivo": "Nejsem unavený.",
-      "es": "No estoy cansado.",
+      "objetivo": "Já nejsem špatný.",
+      "es": "Yo no soy malo.",
       "es_alt": [
-        "No me encuentro cansado."
+        "No soy malo"
       ],
-      "nota": "Negación con el prefijo 'ne-' unido al verbo.",
-      "nativa": "Nejsem unavenej.",
-      "nativa_es": "No estoy cansado (coloquial)."
+      "nota": "Negación con el verbo být.",
+      "nativa": "Nejsem špatnej.",
+      "nativa_es": "No soy malo."
     },
     {
       "bloque": 2,
-      "objetivo": "Jsem připravený, ale unavený.",
-      "es": "Estoy preparado, pero cansado.",
+      "objetivo": "Ty nejsi velký.",
+      "es": "Tú no eres grande.",
       "es_alt": [
-        "Estoy listo, pero cansado."
+        "No eres grande"
       ],
-      "nota": "Uso del conector 'ale' (pero).",
+      "nota": "Segunda persona negativa.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 2,
-      "objetivo": "Ty nejsi cizinec.",
-      "es": "Tú no eres extranjero.",
+      "objetivo": "To není nový čaj.",
+      "es": "Eso no es té nuevo.",
       "es_alt": [
-        "Vos no sos extranjero."
+        "Este no es té nuevo"
       ],
-      "nota": "Negación en segunda persona del singular.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "Demostrativo con negación.",
+      "nativa": "Není to novej čaj.",
+      "nativa_es": "No es té nuevo."
     },
     {
       "bloque": 2,
-      "objetivo": "Jsem doma.",
-      "es": "Estoy en casa.",
+      "objetivo": "Kdo jsi?",
+      "es": "¿Quién eres?",
       "es_alt": [
-        "Me encuentro en mi hogar."
+        "¿Quién es usted?"
       ],
-      "nota": "Expresión fija de lugar sin preposición.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "Pregunta de identidad.",
+      "nativa": "Kdopak ty jsi?",
+      "nativa_es": "¿Quién eres tú?"
     },
     {
       "bloque": 2,
-      "objetivo": "Kde je kavárna?",
-      "es": "¿Dónde está la cafetería?",
+      "objetivo": "Odkud jsi?",
+      "es": "¿De dónde eres?",
       "es_alt": [
-        "¿Dónde queda la cafetería?"
+        "¿De dónde es usted?"
       ],
-      "nota": "Vocabulario de espacios urbanos.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "Pregunta de origen.",
+      "nativa": "Odkudpak jsi?",
+      "nativa_es": "¿De dónde eres exactamente?"
     },
     {
       "bloque": 3,
-      "objetivo": "Tohle město je velké.",
-      "es": "Esta ciudad es grande.",
+      "objetivo": "Jak se máš?",
+      "es": "¿Cómo estás?",
       "es_alt": [
-        "Esta urbe es grande."
+        "¿Qué tal?"
       ],
-      "nota": "Uso del demostrativo neutro 'tohle' con adjetivo.",
-      "nativa": "Tohle je velký město.",
-      "nativa_es": "Esta es una gran ciudad."
+      "nota": "Saludo común informal.",
+      "nativa": "Jak to jde?",
+      "nativa_es": "¿Cómo va eso?"
     },
     {
       "bloque": 3,
-      "objetivo": "Tenhle hotel je dobrý.",
-      "es": "Este hotel es bueno.",
+      "objetivo": "Mám se dobře, děkuji.",
+      "es": "Estoy bien, gracias.",
       "es_alt": [
-        "Este hotel está bien."
+        "Voy bien, gracias"
       ],
-      "nota": "Concordancia con adjetivo masculino.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "Respuesta estándar de bienestar.",
+      "nativa": "Dobrý, dík.",
+      "nativa_es": "Bien, gracias."
     },
     {
       "bloque": 3,
-      "objetivo": "Kdo je tady?",
-      "es": "¿Quién está aquí?",
+      "objetivo": "Já jsem tady taky.",
+      "es": "Yo también estoy aquí.",
       "es_alt": [
-        "¿Quién se encuentra aquí?"
+        "Yo estoy aquí también"
       ],
-      "nota": "Pregunta de identidad con pronombre interrogativo.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "Uso del conector taky.",
+      "nativa": "Taky jsem tady.",
+      "nativa_es": "También estoy aquí."
     },
     {
       "bloque": 3,
-      "objetivo": "Nemám čas.",
-      "es": "No tengo tiempo.",
+      "objetivo": "Je to dobré, ale malé.",
+      "es": "Está bien, pero es pequeño.",
       "es_alt": [
-        "Carezco de tiempo."
+        "Es bueno pero pequeño"
       ],
-      "nota": "Negación del verbo 'mít' (tener).",
-      "nativa": "Nemám čas.",
-      "nativa_es": "No tengo tiempo."
+      "nota": "Contraste con ale.",
+      "nativa": "Dobrý, ale malý.",
+      "nativa_es": "Bien, pero pequeño."
     },
     {
       "bloque": 3,
-      "objetivo": "Dobré pivo prosím.",
-      "es": "Una buena cerveza por favor.",
+      "objetivo": "Promiňte, nejsem pán.",
+      "es": "Disculpe, no soy un señor.",
       "es_alt": [
-        "Una cerveza buena por favor."
+        "Perdone, no soy señor"
       ],
-      "nota": "Pedido natural en hostelería.",
-      "nativa": "Jedno dobrý pivo.",
-      "nativa_es": "Una cerveza buena."
+      "nota": "Forma formal de disculpa y negación.",
+      "nativa": "Pardon, nejsem pán.",
+      "nativa_es": "Perdón, no soy señor."
     },
     {
       "bloque": 3,
-      "objetivo": "Jsem v práci.",
-      "es": "Estoy en el trabajo.",
+      "objetivo": "Teď už je to špatně.",
+      "es": "Ahora ya está mal.",
       "es_alt": [
-        "Me encuentro trabajando."
+        "Ya está mal ahora"
       ],
-      "nota": "Uso de la preposición 'v' con locativo.",
-      "nativa": "Makám.",
-      "nativa_es": "Estoy dándole duro al trabajo."
+      "nota": "Combinación temporal teď + už.",
+      "nativa": "Teď je to špatný.",
+      "nativa_es": "Ahora está mal."
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para 'yo' (ser/estar)",
-      "frase_con_hueco": "Já ___ cizinec.",
+      "prompt": "Conjuga para já ('yo')",
+      "frase_con_hueco": "Já ___ Petr.",
       "infinitivo": "být",
       "palabra_objetivo": "jsem",
-      "solucion": "Já jsem cizinec.",
-      "solucion_es": "Yo soy extranjero.",
+      "solucion": "Já jsem Petr.",
+      "solucion_es": "Yo soy Pedro.",
       "soluciones_alternativas": [
-        "Jsem cizinec."
+        "Jsem Petr."
       ],
-      "nota_gramatical": "El pronombre 'já' se puede omitir."
+      "nota_gramatical": "El verbo byť en primera persona."
     },
     {
-      "prompt": "Conjuga en negativo para 'tú' (no ser/estar)",
-      "frase_con_hueco": "Ty ___ unavený.",
+      "prompt": "Conjuga para ty ('tú')",
+      "frase_con_hueco": "Ty ___ kolega.",
       "infinitivo": "být",
-      "palabra_objetivo": "nejsi",
-      "solucion": "Ty nejsi unavený.",
-      "solucion_es": "Tú no estás cansado.",
+      "palabra_objetivo": "jsi",
+      "solucion": "Ty jsi kolega.",
+      "solucion_es": "Tú eres colega.",
       "soluciones_alternativas": [
-        "Nejsi unavený."
+        "Jsi kolega."
       ],
-      "nota_gramatical": "La negación 'ne-' se pega al verbo."
+      "nota_gramatical": "El verbo byť en segunda persona."
     },
     {
-      "prompt": "Conjuga para 'tú' (tener)",
-      "frase_con_hueco": "Ty ___ čas?",
-      "infinitivo": "mít",
-      "palabra_objetivo": "máš",
-      "solucion": "Ty máš čas?",
-      "solucion_es": "¿Tienes tiempo?",
-      "soluciones_alternativas": [
-        "Máš čas?"
-      ],
-      "nota_gramatical": "Pregunta directa con el verbo tener."
-    },
-    {
-      "prompt": "Conjuga en negativo para 'yo' (no tener)",
-      "frase_con_hueco": "Já ___ problém.",
-      "infinitivo": "mít",
-      "palabra_objetivo": "nemám",
-      "solucion": "Já nemám problém.",
-      "solucion_es": "Yo no tengo problema.",
-      "soluciones_alternativas": [
-        "Nemám problém."
-      ],
-      "nota_gramatical": "Negación estándar de 'mít'."
-    },
-    {
-      "prompt": "Conjuga en negativo para 'yo' (no ser/estar)",
-      "frase_con_hueco": "Já ___ unavený.",
+      "prompt": "Conjuga la negación para já ('yo')",
+      "frase_con_hueco": "Já ___ špatný.",
       "infinitivo": "být",
       "palabra_objetivo": "nejsem",
-      "solucion": "Já nejsem unavený.",
-      "solucion_es": "Yo no estoy cansado.",
+      "solucion": "Já nejsem špatný.",
+      "solucion_es": "Yo no soy malo.",
       "soluciones_alternativas": [
-        "Nejsem unavený."
+        "Nejsem špatný."
       ],
-      "nota_gramatical": "Forma negativa de 'jsem'."
+      "nota_gramatical": "Negación con ne- pegada al verbo."
+    },
+    {
+      "prompt": "Conjuga la negación para ty ('tú')",
+      "frase_con_hueco": "Ty ___ nový.",
+      "infinitivo": "být",
+      "palabra_objetivo": "nejsi",
+      "solucion": "Ty nejsi nový.",
+      "solucion_es": "Tú no eres nuevo.",
+      "soluciones_alternativas": [
+        "Nejsi nový."
+      ],
+      "nota_gramatical": "Segunda persona negativa."
+    },
+    {
+      "prompt": "Conjuga jmenovat se para já ('yo')",
+      "frase_con_hueco": "Já se ___ Anna.",
+      "infinitivo": "jmenovat se",
+      "palabra_objetivo": "jmenuju",
+      "solucion": "Já se jmenuju Anna.",
+      "solucion_es": "Yo me llamo Ana.",
+      "soluciones_alternativas": [
+        "Jmenuju se Anna."
+      ],
+      "nota_gramatical": "Verbo reflexivo para presentarse."
     }
   ],
   "transformaciones": [
     {
-      "base": "Jsem unavený.",
-      "orden": "Cambia la frase a negativa.",
+      "base": "Já jsem přítel.",
+      "orden": "Cambia la frase a negativo.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "Nejsem unavený.",
-      "solucion_es": "No estoy cansado.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se antepone 'ne-' al verbo.",
-      "version_nativa": "Nejsem unavenej.",
-      "version_nativa_es": "No estoy cansado."
+      "solucion": "Já nejsem přítel.",
+      "solucion_es": "Yo no soy amigo.",
+      "soluciones_alternativas": [
+        "Nejsem přítel."
+      ],
+      "nota_gramatical": "Uso de nejsem.",
+      "version_nativa": "Nejsem přítel.",
+      "version_nativa_es": "No soy amigo."
     },
     {
-      "base": "Hotel je tady.",
-      "orden": "Cambia la ubicación a 'allí'.",
-      "etiqueta": "Ubicación: tady → tam",
-      "solucion": "Hotel je tam.",
-      "solucion_es": "El hotel está allí.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Sustitución de adverbio de lugar.",
-      "version_nativa": "",
-      "version_nativa_es": ""
-    },
-    {
-      "base": "Tohle je hotel.",
-      "orden": "Cambia el sujeto a 'restaurante'.",
-      "etiqueta": "Sustitución léxica",
-      "solucion": "Tohle je restaurace.",
-      "solucion_es": "Esto es un restaurante.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Mantiene el demostrativo neutro.",
-      "version_nativa": "",
-      "version_nativa_es": ""
-    },
-    {
-      "base": "Mám čas.",
-      "orden": "Cambia la frase a negativa.",
+      "base": "Ty jsi kolega.",
+      "orden": "Cambia la frase a negativo.",
       "etiqueta": "Afirmativo → Negativo",
-      "solucion": "Nemám čas.",
-      "solucion_es": "No tengo tiempo.",
+      "solucion": "Ty nejsi kolega.",
+      "solucion_es": "Tú no eres colega.",
+      "soluciones_alternativas": [
+        "Nejsi kolega."
+      ],
+      "nota_gramatical": "Uso de nejsi.",
+      "version_nativa": "Nejsi kolega.",
+      "version_nativa_es": "No eres colega."
+    },
+    {
+      "base": "Jmenuju se Petr.",
+      "orden": "Añade el pronombre 'já' al inicio.",
+      "etiqueta": "Implícito → Explícito",
+      "solucion": "Já se jmenuju Petr.",
+      "solucion_es": "Yo me llamo Pedro.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Prefijo 'ne-' en el verbo 'mám'.",
-      "version_nativa": "",
-      "version_nativa_es": ""
+      "nota_gramatical": "El pronombre refuerza el sujeto.",
+      "version_nativa": "Já se jmenuju Petr.",
+      "version_nativa_es": "Yo me llamo Pedro."
+    },
+    {
+      "base": "To je dobré.",
+      "orden": "Cambia la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "To není dobré.",
+      "solucion_es": "Eso no es bueno.",
+      "soluciones_alternativas": [
+        "Není to dobré."
+      ],
+      "nota_gramatical": "Negación de je con není.",
+      "version_nativa": "Není to dobrý.",
+      "version_nativa_es": "No está bien."
     }
   ],
   "rafagas": [
@@ -583,72 +605,76 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Estoy cansado.",
-          "pista_es": "Afirmativo yo",
-          "solucion": "Jsem unavený.",
-          "soluciones_alternativas": [],
-          "version_nativa": "",
-          "version_nativa_es": ""
-        },
-        {
-          "prompt_es": "No estoy cansado.",
-          "pista_es": "Negativo yo",
-          "solucion": "Nejsem unavený.",
-          "soluciones_alternativas": [],
-          "version_nativa": "",
-          "version_nativa_es": ""
-        },
-        {
-          "prompt_es": "Tú estás cansado.",
-          "pista_es": "Afirmativo tú",
-          "solucion": "Ty jsi unavený.",
+          "prompt_es": "Yo soy nuevo",
+          "pista_es": "Afirmativo já",
+          "solucion": "Já jsem nový",
           "soluciones_alternativas": [
-            "Jsi unavený."
+            "Jsem nový"
           ],
-          "version_nativa": "",
-          "version_nativa_es": ""
+          "version_nativa": "Jsem novej",
+          "version_nativa_es": "Soy nuevo"
         },
         {
-          "prompt_es": "Tú no estás cansado.",
-          "pista_es": "Negativo tú",
-          "solucion": "Ty nejsi unavený.",
+          "prompt_es": "Yo no soy nuevo",
+          "pista_es": "Negativo já",
+          "solucion": "Já nejsem nový",
           "soluciones_alternativas": [
-            "Nejsi unavený."
+            "Nejsem nový"
           ],
-          "version_nativa": "",
-          "version_nativa_es": ""
+          "version_nativa": "Nejsem novej",
+          "version_nativa_es": "No soy nuevo"
+        },
+        {
+          "prompt_es": "Tú no eres nuevo",
+          "pista_es": "Negativo ty",
+          "solucion": "Ty nejsi nový",
+          "soluciones_alternativas": [
+            "Nejsi nový"
+          ],
+          "version_nativa": "Nejsi novej",
+          "version_nativa_es": "No eres nuevo"
+        },
+        {
+          "prompt_es": "¿Quién eres?",
+          "pista_es": "Pregunta kdo",
+          "solucion": "Kdo jsi?",
+          "soluciones_alternativas": [
+            "Kdo jsi"
+          ],
+          "version_nativa": "Kdopak jsi?",
+          "version_nativa_es": "¿Quién eres tú?"
         }
       ]
     }
   ],
   "conversacion": {
-    "contexto_es": "Te encuentras en una ciudad checa y le preguntas a alguien por la ubicación de la cafetería y el hotel.",
+    "contexto_es": "Te encuentras con alguien en un café y os presentáis mutuamente.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Pregunta dónde está la cafetería",
+        "texto": "Saluda y di cómo te llamas",
         "keywords": [
-          "kde",
-          "kavárna"
+          "dobrý den",
+          "jmenuju se"
         ]
       },
       {
         "id": "m2",
-        "texto": "Indica que no estás cansado pero tienes prisa",
+        "texto": "Pregunta cómo está y responde que estás bien",
         "keywords": [
-          "nejsem",
-          "unavený"
+          "jak se máš",
+          "dobře"
         ]
       }
     ],
-    "pregunta_inicial": "Dobrý den! Kde je kavárna?",
+    "pregunta_inicial": "Dobrý den, kdo jsi?",
     "turnos_locales": [
-      "Kavárna je tady, vedle hotelu.",
-      "A ty jsi cizinec?",
+      "Jmenuju se Anna, a ty?",
+      "Jak se máš?",
       "Na shledanou!"
     ],
-    "ejemplo_nativo": "Ano, jsem cizinec, ale nejsem unavený. Děkuju!",
-    "ejemplo_nativo_es": "Sí, soy extranjero, pero no estoy cansado. ¡Gracias!"
+    "ejemplo_nativo": "Dobrý den, já jsem Petr. Mám se dobře, děkuji.",
+    "ejemplo_nativo_es": "Buenos días, yo soy Pedro. Estoy bien, gracias."
   },
   "nodos": [
     {
@@ -691,33 +717,33 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Te encuentras en una ciudad checa y le preguntas a alguien por la ubicación de la cafetería y el hotel.",
+        "contexto_es": "Te encuentras con alguien en un café y os presentáis mutuamente.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Pregunta dónde está la cafetería",
+            "texto": "Saluda y di cómo te llamas",
             "keywords": [
-              "kde",
-              "kavárna"
+              "dobrý den",
+              "jmenuju se"
             ]
           },
           {
             "id": "m2",
-            "texto": "Indica que no estás cansado pero tienes prisa",
+            "texto": "Pregunta cómo está y responde que estás bien",
             "keywords": [
-              "nejsem",
-              "unavený"
+              "jak se máš",
+              "dobře"
             ]
           }
         ],
-        "pregunta_inicial": "Dobrý den! Kde je kavárna?",
+        "pregunta_inicial": "Dobrý den, kdo jsi?",
         "turnos_locales": [
-          "Kavárna je tady, vedle hotelu.",
-          "A ty jsi cizinec?",
+          "Jmenuju se Anna, a ty?",
+          "Jak se máš?",
           "Na shledanou!"
         ],
-        "ejemplo_nativo": "Ano, jsem cizinec, ale nejsem unavený. Děkuju!",
-        "ejemplo_nativo_es": "Sí, soy extranjero, pero no estoy cansado. ¡Gracias!"
+        "ejemplo_nativo": "Dobrý den, já jsem Petr. Mám se dobře, děkuji.",
+        "ejemplo_nativo_es": "Buenos días, yo soy Pedro. Estoy bien, gracias."
       }
     }
   ]

@@ -468,6 +468,24 @@ const COMMON_GLOSSARIES_BY_LANG = {
     "never": { traduccion: "nunca", ipa: "/ˈnevə/", aprox: "neva", categoria: "Adverbio", ejemplo: "I am never late.", ejemplo_es: "Nunca llego tarde." },
     "sometimes": { traduccion: "a veces", ipa: "/ˈsʌmtaɪmz/", aprox: "samtaims", categoria: "Adverbio", ejemplo: "Sometimes I work from home.", ejemplo_es: "A veces trabajo desde casa." },
     "often": { traduccion: "a menudo", ipa: "/ˈɒfn/", aprox: "ofen", categoria: "Adverbio", ejemplo: "We often study together.", ejemplo_es: "A menudo estudiamos juntos." }
+  },
+  
+  cs: {
+    "já": { traduccion: "yo", ipa: "/jaː/", aprox: "yaa", categoria: "Pronombre" },
+    "ty": { traduccion: "tú", ipa: "/tɪ/", aprox: "ti", categoria: "Pronombre" },
+    "on": { traduccion: "él", ipa: "/on/", aprox: "on", categoria: "Pronombre" },
+    "ona": { traduccion: "ella", ipa: "/ona/", aprox: "ona", categoria: "Pronombre" },
+    "my": { traduccion: "nosotros", ipa: "/mɪ/", aprox: "mi", categoria: "Pronombre" },
+    "vy": { traduccion: "vosotros / usted", ipa: "/vɪ/", aprox: "vi", categoria: "Pronombre" },
+    "oni": { traduccion: "ellos", ipa: "/oɲɪ/", aprox: "oñi", categoria: "Pronombre" },
+    "se": { traduccion: "se / te / me (reflexivo)", ipa: "/sɛ/", aprox: "se", categoria: "Pronombre" },
+    "z": { traduccion: "de (origen)", ipa: "/z/", aprox: "z", categoria: "Preposición" },
+    "ze": { traduccion: "de (origen, antes de s/z/š/ž)", ipa: "/zɛ/", aprox: "ze", categoria: "Preposición" },
+    "v": { traduccion: "en", ipa: "/v/", aprox: "v", categoria: "Preposición" },
+    "ve": { traduccion: "en (antes de v/f)", ipa: "/vɛ/", aprox: "ve", categoria: "Preposición" },
+    "a": { traduccion: "y", ipa: "/a/", aprox: "a", categoria: "Conector" },
+    "jak": { traduccion: "cómo", ipa: "/jak/", aprox: "yak", categoria: "Adverbio" },
+    "máš": { traduccion: "tienes / estás (en 'jak se máš')", ipa: "/maːʃ/", aprox: "maash", categoria: "Verbo" }
   }
 };
 
@@ -1570,8 +1588,28 @@ function getFallbackMeaning(lowWord) {
 function buildGlossaryForSentence(sentence) {
   const loadedVocab = getKnownAndLoadedVocab();
   const extraGloss = state.activeUnit?.glosario_extra || {};
-  const glosario = {};
+  const verbFormsMap = {};
 
+  const unitsToScan = [state.activeUnit, ...Object.values(state.unitCache)].filter(Boolean);
+  unitsToScan.forEach(u => {
+    (u.verbos || []).forEach(vb => {
+      (vb.formas || []).forEach(f => {
+        const cleanForm = String(f.forma || "").trim();
+        const words = cleanForm.split(/\s+/).filter(w => !/^(se|si|to)$/i.test(w));
+        const mainWord = (words[0] || cleanForm).toLowerCase();
+        if (mainWord && !verbFormsMap[mainWord]) {
+          verbFormsMap[mainWord] = {
+            traduccion: `${vb.infinitivo} (${vb.traduccion || ""}) · ${translatePersonLabel(f.persona)}`.trim(),
+            ipa: "",
+            aprox: "",
+            categoria: "Verbo"
+          };
+        }
+      });
+    });
+  });
+
+  const glosario = {};
   sentence.split(/\s+/).forEach(tok => {
     const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
     if (!clean) return;
@@ -1586,6 +1624,8 @@ function buildGlossaryForSentence(sentence) {
         ejemplo: hit.ejemplo || "",
         ejemplo_es: hit.ejemplo_es || ""
       };
+    } else if (verbFormsMap[clean]) {
+      glosario[clean] = verbFormsMap[clean];
     } else if (extraGloss[clean]) {
       glosario[clean] = typeof extraGloss[clean] === "string"
         ? { traduccion: extraGloss[clean], categoria: "Vocabulario" }
@@ -2074,7 +2114,7 @@ function saveProgressiveNodeContent(unit, node) {
 
   const existingIdx = state.notebook.findIndex(item => item.id === unit.id);
   const allVerbs = Array.isArray(unit.verbos) ? unit.verbos : [];
-  let unlockedVerbs = allVerbs;
+  const verbsToShow = unit.verbos || [];
   if (node.rol === "bloque_1" && allVerbs.length > 1) unlockedVerbs = allVerbs.slice(0, 1);
 
   const prevEntry = existingIdx >= 0 ? state.notebook[existingIdx] : null;
@@ -2413,7 +2453,8 @@ function makeVerbClozesFromUnit(unit) {
     const inf = (vb.infinitivo || "").replace(/^to\s+/i, "").trim();
     (vb.formas || []).forEach(f => {
       if (!f.ejemplo || !f.forma) return;
-      const formWord = f.forma.trim().split(/\s+/).pop();
+      const formParts = f.forma.trim().split(/\s+/).filter(w => !/^(se|si)$/i.test(w));
+      const formWord = formParts[formParts.length - 1] || f.forma.trim().split(/\s+/)[0];
       const regex = new RegExp(`\\b${formWord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
       const masked = f.ejemplo.replace(regex, "___");
       if (masked !== f.ejemplo && masked.includes("___")) {

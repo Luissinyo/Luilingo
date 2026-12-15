@@ -2,316 +2,266 @@
   "id": "cs-u3",
   "etapa_num": 1,
   "etapa_titulo": "Fase 1: Kit de Conversación Base",
-  "titulo": "Unidad 3: Chtít a potřebovat v běžném dni",
-  "descripcion": "Aprende a expresar deseos y necesidades básicas en situaciones cotidianas.",
+  "titulo": "Unidad 3: Plurales, trato formal y tener",
+  "descripcion": "Aprende el trato formal con vy, los plurales de být y a expresar posesión con mít.",
   "color": "#8b5cf6",
   "teoria": {
-    "regla_clave": "Los verbos 'chtít' (querer) y 'potřebovat' (necesitar) se conjugan según la persona. Al igual que en unidades anteriores, el pronombre sujeto se suele omitir porque la terminación del verbo ya indica quién realiza la acción.",
+    "regla_clave": "En checo, el pronombre 'vy' se utiliza tanto para vosotros como para el trato formal (usted / ustedes), y siempre concuerda con el verbo en segunda persona plural ('jste', 'máte'). Para negar un verbo, basta con añadir el prefijo 'ne-' directamente a la forma verbal conjugada sin espacios ('mám' → 'nemám', 'jsme' → 'nejsme').",
     "conectores": [
       {
-        "palabra": "také",
-        "funcion": "también",
-        "uso": "Já chci také vodu."
+        "palabra": "nebo",
+        "funcion": "presentar alternativas (o)",
+        "uso": "Máš hlad, nebo žízeň?"
+      },
+      {
+        "palabra": "ale",
+        "funcion": "contrastar ideas (pero)",
+        "uso": "Máme čas, ale nemáme auto."
       }
     ]
   },
   "verbos": [
     {
-      "infinitivo": "chtít",
-      "traduccion": "querer",
+      "infinitivo": "být",
+      "traduccion": "ser / estar",
       "tiempo": "Presente",
       "formas": [
         {
           "persona": "Já (yo)",
-          "forma": "chci",
-          "ejemplo": "Chci kávu.",
-          "ejemplo_es": "Quiero café."
+          "forma": "jsem",
+          "ejemplo": "Já jsem tady.",
+          "ejemplo_es": "Yo estoy aquí."
         },
         {
           "persona": "Ty (tú)",
-          "forma": "chceš",
-          "ejemplo": "Co chceš?",
-          "ejemplo_es": "¿Qué quieres?"
+          "forma": "jsi",
+          "ejemplo": "Ty jsi kamarád.",
+          "ejemplo_es": "Tú eres un amigo."
         },
         {
-          "persona": "On / Ona (él / ella)",
-          "forma": "chce",
-          "ejemplo": "Ona chce vodu.",
-          "ejemplo_es": "Ella quiere agua."
+          "persona": "On/Ona/Ono (él/ella/ello)",
+          "forma": "je",
+          "ejemplo": "On je student.",
+          "ejemplo_es": "Él es estudiante."
         },
         {
-          "persona": "My (nosotros)",
-          "forma": "chceme",
-          "ejemplo": "Chceme pivo.",
-          "ejemplo_es": "Queremos cerveza."
+          "persona": "My (nosotros/as)",
+          "forma": "jsme",
+          "ejemplo": "My jsme připraveni.",
+          "ejemplo_es": "Nosotros estamos listos."
         },
         {
-          "persona": "Vy (vosotros / usted)",
-          "forma": "chcete",
-          "ejemplo": "Chcete pomoct?",
-          "ejemplo_es": "¿Queréis ayudar?"
+          "persona": "Vy (vosotros/as / usted / ustedes)",
+          "forma": "jste",
+          "ejemplo": "Vy jste pan Dvořák?",
+          "ejemplo_es": "¿Usted es el señor Dvořák?"
         },
         {
-          "persona": " Oni / Ony (ellos / ellas)",
-          "forma": "chtějí",
-          "ejemplo": "Chtějí jít domů.",
-          "ejemplo_es": "Quieren ir a casa."
+          "persona": "Oni (ellos/as)",
+          "forma": "jsou",
+          "ejemplo": "Oni jsou v práci.",
+          "ejemplo_es": "Ellos están en el trabajo."
         }
       ]
     },
     {
-      "infinitivo": "potřebovat",
-      "traduccion": "necesitar",
+      "infinitivo": "mít",
+      "traduccion": "tener",
       "tiempo": "Presente",
       "formas": [
         {
           "persona": "Já (yo)",
-          "forma": "potřebuji",
-          "ejemplo": "Potřebuji čas.",
-          "ejemplo_es": "Necesito tiempo."
+          "forma": "mám",
+          "ejemplo": "Mám otázku.",
+          "ejemplo_es": "Tengo una pregunta."
         },
         {
           "persona": "Ty (tú)",
-          "forma": "potřebuješ",
-          "ejemplo": "Potřebuješ pomoc?",
-          "ejemplo_es": "¿Necesitas ayuda?"
+          "forma": "máš",
+          "ejemplo": "Máš čas?",
+          "ejemplo_es": "¿Tienes tiempo?"
         },
         {
-          "persona": "On / Ona (él / ella)",
-          "forma": "potřebuje",
-          "ejemplo": "Potřebuje auto.",
-          "ejemplo_es": "Necesita un coche."
+          "persona": "On/Ona/Ono (él/ella/ello)",
+          "forma": "má",
+          "ejemplo": "Ona má nové auto.",
+          "ejemplo_es": "Ella tiene un coche nuevo."
         },
         {
-          "persona": "My (nosotros)",
-          "forma": "potřebujeme",
-          "ejemplo": "Potřebujeme klid.",
-          "ejemplo_es": "Necesitamos tranquilidad."
+          "persona": "My (nosotros/as)",
+          "forma": "máme",
+          "ejemplo": "Máme velký problém.",
+          "ejemplo_es": "Tenemos un gran problema."
         },
         {
-          "persona": "Vy (vosotros / usted)",
-          "forma": "potřebujete",
-          "ejemplo": "Potřebujete něco?",
-          "ejemplo_es": "¿Necesitáis algo?"
+          "persona": "Vy (vosotros/as / usted / ustedes)",
+          "forma": "máte",
+          "ejemplo": "Máte vodu, prosím?",
+          "ejemplo_es": "¿Tiene agua, por favor?"
         },
         {
-          "persona": " Oni / Ony (ellos / ellas)",
-          "forma": "potřebují",
-          "ejemplo": "Potřebují lístky.",
-          "ejemplo_es": "Necesitan billetes."
+          "persona": "Oni (ellos/as)",
+          "forma": "mají",
+          "ejemplo": "Mají dnes schůzku.",
+          "ejemplo_es": "Ellos tienen una reunión hoy."
         }
       ]
     }
   ],
   "vocabulario": [
     {
+      "palabra": "my",
+      "traduccion": "nosotros / nosotras",
+      "ipa": "/mɪ/",
+      "aprox": "mi",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "My jsme tady noví.",
+      "ejemplo_es": "Nosotros somos nuevos aquí."
+    },
+    {
+      "palabra": "vy",
+      "traduccion": "vosotros / usted / ustedes",
+      "ipa": "/vɪ/",
+      "aprox": "vi",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdo jste vy?",
+      "ejemplo_es": "¿Quién es usted?"
+    },
+    {
+      "palabra": "oni",
+      "traduccion": "ellos",
+      "ipa": "/ˈoɲɪ/",
+      "aprox": "oñi",
+      "categoria": "Pronombre",
+      "genero": "Masc. animado",
+      "plural": "",
+      "ejemplo": "Oni jsou studenti.",
+      "ejemplo_es": "Ellos son estudiantes."
+    },
+    {
+      "palabra": "student",
+      "traduccion": "estudiante (hombre)",
+      "ipa": "/ˈstudɛnt/",
+      "aprox": "student",
+      "categoria": "Sustantivo",
+      "genero": "Masc. animado",
+      "plural": "studenti",
+      "ejemplo": "On je student.",
+      "ejemplo_es": "Él es estudiante."
+    },
+    {
+      "palabra": "kamarád",
+      "traduccion": "amigo / compañero",
+      "ipa": "/ˈkamarad/",
+      "aprox": "kamarad",
+      "categoria": "Sustantivo",
+      "genero": "Masc. animado",
+      "plural": "kamarádi",
+      "ejemplo": "Petr je dobrý kamarád.",
+      "ejemplo_es": "Petr es un buen amigo."
+    },
+    {
       "palabra": "čas",
       "traduccion": "tiempo",
-      "ipa": "/tʃas/",
+      "ipa": "/t͡ʃas/",
       "aprox": "chas",
       "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
+      "genero": "Masc. inanimado",
       "plural": "časy",
-      "ejemplo": "Nemám čas.",
-      "ejemplo_es": "No tengo tiempo."
+      "ejemplo": "Máš teď čas?",
+      "ejemplo_es": "¿Tienes tiempo ahora?"
     },
     {
-      "palabra": "pomoc",
-      "traduccion": "ayuda",
-      "ipa": "/pomots/",
-      "aprox": "pomots",
+      "palabra": "práce",
+      "traduccion": "trabajo",
+      "ipa": "/ˈpraːt͡sɛ/",
+      "aprox": "praatse",
       "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "pomoci",
-      "ejemplo": "Potřebuji pomoc.",
-      "ejemplo_es": "Necesito ayuda."
+      "genero": "Femenino",
+      "plural": "práce",
+      "ejemplo": "To je dobrá práce.",
+      "ejemplo_es": "Ese es un buen trabajo."
     },
     {
-      "palabra": "kofola",
-      "traduccion": "Kofola (refresco checo)",
-      "ipa": "/kofola/",
-      "aprox": "kófola",
+      "palabra": "voda",
+      "traduccion": "agua",
+      "ipa": "/ˈvoda/",
+      "aprox": "voda",
       "categoria": "Sustantivo",
-      "genero": "femenino",
-      "plural": "kofoly",
-      "ejemplo": "Chci kofolu.",
-      "ejemplo_es": "Quiero una Kofola."
+      "genero": "Femenino",
+      "plural": "vody",
+      "ejemplo": "Tady je voda, prosím.",
+      "ejemplo_es": "Aquí tiene agua, por favor."
     },
     {
-      "palabra": "čaj",
-      "traduccion": "té",
-      "ipa": "/tʃaj/",
-      "aprox": "chái",
+      "palabra": "hlad",
+      "traduccion": "hambre",
+      "ipa": "/ɦlat/",
+      "aprox": "hlat",
       "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
-      "plural": "čaje",
-      "ejemplo": "Dobrý den, chci čaj.",
-      "ejemplo_es": "Buenos días, quiero un té."
+      "genero": "Masc. inanimado",
+      "plural": "hlady",
+      "ejemplo": "Mám velký hlad.",
+      "ejemplo_es": "Tengo mucha hambre."
     },
     {
-      "palabra": "jídlo",
-      "traduccion": "comida",
-      "ipa": "/jiːdlo/",
-      "aprox": "yídlo",
+      "palabra": "žízeň",
+      "traduccion": "sed",
+      "ipa": "/ˈʒiːzɛɲ/",
+      "aprox": "zhiizeñ",
       "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "jídla",
-      "ejemplo": "Tohle jídlo je dobré.",
-      "ejemplo_es": "Esta comida es buena."
+      "genero": "Femenino",
+      "plural": "žízně",
+      "ejemplo": "Máš žízeň?",
+      "ejemplo_es": "¿Tienes sed?"
     },
     {
-      "palabra": "peníze",
-      "traduccion": "dinero",
-      "ipa": "/pɛɲiːzɛ/",
-      "aprox": "peñíze",
+      "palabra": "otázka",
+      "traduccion": "pregunta",
+      "ipa": "/ˈotaːska/",
+      "aprox": "otaaska",
       "categoria": "Sustantivo",
-      "genero": "masculino inanimado (plural)",
-      "plural": "peníze",
-      "ejemplo": "Potřebuji peníze.",
-      "ejemplo_es": "Necesito dinero."
+      "genero": "Femenino",
+      "plural": "otázky",
+      "ejemplo": "Mám jednu otázku.",
+      "ejemplo_es": "Tengo una pregunta."
     },
     {
-      "palabra": "také",
-      "traduccion": "también",
-      "ipa": "/takɛ/",
-      "aprox": "také",
-      "categoria": "Conector",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Já chci také kávu.",
-      "ejemplo_es": "Yo también quiero café."
-    },
-    {
-      "palabra": "mléko",
-      "traduccion": "leche",
-      "ipa": "/mlɛːko/",
-      "aprox": "mléko",
+      "palabra": "problém",
+      "traduccion": "problema",
+      "ipa": "/ˈproblɛːm/",
+      "aprox": "probleem",
       "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "mléka",
-      "ejemplo": "Chci kávu s mlékem.",
-      "ejemplo_es": "Quiero café con leche."
+      "genero": "Masc. inanimado",
+      "plural": "problémy",
+      "ejemplo": "To není problém.",
+      "ejemplo_es": "Eso no es un problema."
     },
     {
-      "palabra": "cukr",
-      "traduccion": "azúcar",
-      "ipa": "/tsukr/",
-      "aprox": "tsukr",
-      "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
-      "plural": "cukry",
-      "ejemplo": "Prosím cukr.",
-      "ejemplo_es": "Azúcar por favor."
-    },
-    {
-      "palabra": "menu",
-      "traduccion": "menú",
-      "ipa": "/mɛnu/",
-      "aprox": "menu",
-      "categoria": "Sustantivo",
-      "genero": "neutro",
-      "plural": "menu",
-      "ejemplo": "Prosím menu.",
-      "ejemplo_es": "El menú por favor."
-    },
-    {
-      "palabra": "účet",
-      "traduccion": "cuenta (de pago)",
-      "ipa": "/uːtʃɛt/",
-      "aprox": "úchet",
-      "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
-      "plural": "účty",
-      "ejemplo": "Prosím účet.",
-      "ejemplo_es": "La cuenta por favor."
-    },
-    {
-      "palabra": "stol",
-      "traduccion": "mesa",
-      "ipa": "/stɔl/",
-      "aprox": "stol",
-      "categoria": "Sustantivo",
-      "genero": "masculino inanimado",
-      "plural": "stoly",
-      "ejemplo": "Tenhle stůl je volný.",
-      "ejemplo_es": "Esta mesa está libre."
-    },
-    {
-      "palabra": "přítel",
-      "traduccion": "amigo / novio",
-      "ipa": "/r̝̊iːtɛl/",
-      "aprox": "rzhítel",
-      "categoria": "Sustantivo",
-      "genero": "masculino animado",
-      "plural": "přátelé",
-      "ejemplo": "Můj přítel chce pivo.",
-      "ejemplo_es": "Mi amigo quiere cerveza."
-    },
-    {
-      "palabra": "hodně",
-      "traduccion": "mucho / muchos",
-      "ipa": "/ɦodɲɛ/",
-      "aprox": "hodñe",
-      "categoria": "Adverbio",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Potřebuji hodně času.",
-      "ejemplo_es": "Necesito mucho tiempo."
-    },
-    {
-      "palabra": "kupovat",
-      "traduccion": "comprar",
-      "ipa": "/kupovat/",
-      "aprox": "kupovat",
+      "palabra": "mít",
+      "traduccion": "tener",
+      "ipa": "/miːt/",
+      "aprox": "miit",
       "categoria": "Verbo",
       "genero": "",
       "plural": "",
-      "ejemplo": "Chci kupovat auto.",
-      "ejemplo_es": "Quiero comprar un coche."
+      "ejemplo": "Mít čas je důležité.",
+      "ejemplo_es": "Tener tiempo es importante."
     },
     {
-      "palabra": "pít",
-      "traduccion": "beber",
-      "ipa": "/piːt/",
-      "aprox": "pít",
-      "categoria": "Verbo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Co chceš pít?",
-      "ejemplo_es": "¿Qué quieres beber?"
-    },
-    {
-      "palabra": "jíst",
-      "traduccion": "comer",
-      "ipa": "/jiːst/",
-      "aprox": "jíst",
-      "categoria": "Verbo",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Chci něco jíst.",
-      "ejemplo_es": "Quiero comer algo."
-    },
-    {
-      "palabra": "něco",
-      "traduccion": "algo",
-      "ipa": "/ɲɛtso/",
-      "aprox": "ñetso",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Potřebuji něco na pití.",
-      "ejemplo_es": "Necesito algo de beber."
-    },
-    {
-      "palabra": "nic",
-      "traduccion": "nada",
-      "ipa": "/nits/",
-      "aprox": "nits",
-      "categoria": "Pronombre",
-      "genero": "",
-      "plural": "",
-      "ejemplo": "Nechci nic.",
-      "ejemplo_es": "No quiero nada."
+      "palabra": "auto",
+      "traduccion": "coche / auto",
+      "ipa": "/ˈawto/",
+      "aprox": "auto",
+      "categoria": "Sustantivo",
+      "genero": "Neutro",
+      "plural": "auta",
+      "ejemplo": "To je nové auto.",
+      "ejemplo_es": "Ese es un coche nuevo."
     },
     {
       "palabra": "dnes",
@@ -321,296 +271,372 @@
       "categoria": "Adverbio",
       "genero": "",
       "plural": "",
-      "ejemplo": "Dnes pracuji doma.",
-      "ejemplo_es": "Hoy trabajo en casa."
+      "ejemplo": "Dnes máme schůzku.",
+      "ejemplo_es": "Hoy tenemos una reunión."
+    },
+    {
+      "palabra": "zítra",
+      "traduccion": "mañana (el día siguiente)",
+      "ipa": "/ˈziːtra/",
+      "aprox": "ziitra",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zítra nemám čas.",
+      "ejemplo_es": "Mañana no tengo tiempo."
+    },
+    {
+      "palabra": "peníze",
+      "traduccion": "dinero",
+      "ipa": "/ˈpɛɲiːzɛ/",
+      "aprox": "peñiize",
+      "categoria": "Sustantivo",
+      "genero": "Masc. inanimado pl.",
+      "plural": "peníze",
+      "ejemplo": "Máte peníze?",
+      "ejemplo_es": "¿Tiene dinero?"
+    },
+    {
+      "palabra": "všichni",
+      "traduccion": "todos",
+      "ipa": "/ˈfʃɪxɲɪ/",
+      "aprox": "fshijñi",
+      "categoria": "Pronombre",
+      "genero": "Masc. animado pl.",
+      "plural": "",
+      "ejemplo": "Všichni jsou tady.",
+      "ejemplo_es": "Todos están aquí."
+    },
+    {
+      "palabra": "schůzka",
+      "traduccion": "reunión / cita",
+      "ipa": "/ˈsxuːska/",
+      "aprox": "sjuuska",
+      "categoria": "Sustantivo",
+      "genero": "Femenino",
+      "plural": "schůzky",
+      "ejemplo": "Kdy je ta schůzka?",
+      "ejemplo_es": "¿Cuándo es esa reunión?"
     }
   ],
   "glosario_extra": {
-    "volný": {
-      "traduccion": "libre",
-      "ipa": "/volniː/",
-      "aprox": "volní"
+    "nebo": {
+      "traduccion": "o (conjunción)",
+      "ipa": "/ˈnɛbo/",
+      "aprox": "nebo"
     },
-    "můj": {
-      "traduccion": "mi / mío",
-      "ipa": "/muːj/",
-      "aprox": "múy"
+    "v": {
+      "traduccion": "en",
+      "ipa": "/f/",
+      "aprox": "f"
+    },
+    "připraveni": {
+      "traduccion": "listos / preparados",
+      "ipa": "/ˈpr̝̊ɪpravɛɲɪ/",
+      "aprox": "przhipraveñi"
+    },
+    "důležité": {
+      "traduccion": "importante",
+      "ipa": "/ˈduːlɛʒɪteː/",
+      "aprox": "duulezhitee"
+    },
+    "kdy": {
+      "traduccion": "cuándo",
+      "ipa": "/gdɪ/",
+      "aprox": "gdi"
+    },
+    "těší": {
+      "traduccion": "alegra (těší mě = encantado de conocerle)",
+      "ipa": "/ˈcɛʃiː/",
+      "aprox": "tieshii"
+    },
+    "skvělé": {
+      "traduccion": "genial / excelente",
+      "ipa": "/ˈskvjɛleː/",
+      "aprox": "skvielee"
     }
   },
   "frases": [
     {
       "bloque": 1,
-      "objetivo": "Chci vodu a kávu.",
-      "es": "Quiero agua y café.",
+      "objetivo": "Vy jste pan Novák?",
+      "es": "¿Usted es el señor Novák?",
       "es_alt": [
-        "Quiero agua y un café."
+        "¿Es usted el señor Novák?"
       ],
-      "nota": "Uso básico del verbo chtít con dos sustantivos.",
-      "nativa": "Dám si vodu a kafe.",
-      "nativa_es": "Me pondré agua y un café."
+      "nota": "El pronombre vy denota cortesía y respeto; el verbo va en plural.",
+      "nativa": "Vy jste pan Novák, že?",
+      "nativa_es": "¿Usted es el señor Novák, verdad?"
     },
     {
       "bloque": 1,
-      "objetivo": "Potřebuji čas a peníze.",
-      "es": "Necesito tiempo y dinero.",
+      "objetivo": "My jsme tady noví.",
+      "es": "Nosotros somos nuevos aquí.",
       "es_alt": [
-        "Me hace falta tiempo y dinero."
+        "Somos nuevos aquí."
       ],
-      "nota": "Combinación del verbo potřebovat con sustantivos cotidianos.",
-      "nativa": "",
-      "nativa_es": ""
+      "nota": "El adjetivo adopta la terminación de nominativo plural masculino animado -í.",
+      "nativa": "Jsme tady noví.",
+      "nativa_es": "Somos nuevos aquí."
     },
     {
       "bloque": 1,
-      "objetivo": "Co chceš pít?",
-      "es": "¿Qué quieres beber?",
+      "objetivo": "Kdo jste?",
+      "es": "¿Quién es usted?",
       "es_alt": [
-        "¿Qué te apetece beber?"
+        "¿Quiénes son ustedes?",
+        "¿Quiénes sois?"
       ],
-      "nota": "Pregunta frecuente combinando chtít con pít.",
-      "nativa": "Co si dáš k pití?",
-      "nativa_es": "¿Qué vas a tomar para beber?"
-    },
-    {
-      "bloque": 1,
-      "objetivo": "Potřebuji pomoc tady.",
-      "es": "Necesito ayuda aquí.",
-      "es_alt": [
-        "Me hace falta ayuda aquí."
-      ],
-      "nota": "Uso de un adverbio conocido (tady) con el verbo de necesidad.",
+      "nota": "Pregunta directa que sirve para una persona en trato formal o varias personas.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 1,
-      "objetivo": "Chci kofolu také.",
-      "es": "Quiero una Kofola también.",
+      "objetivo": "Oni jsou studenti.",
+      "es": "Ellos son estudiantes.",
       "es_alt": [
-        "Yo también quiero una Kofola."
+        "Son estudiantes."
       ],
-      "nota": "Incorporación del conector 'také'.",
-      "nativa": "Já chci taky kofolu.",
-      "nativa_es": "Yo también quiero Kofola."
+      "nota": "Oni se refiere a un grupo masculino o mixto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jsme dobří kamarádi.",
+      "es": "Somos buenos amigos.",
+      "es_alt": [
+        "Nosotros somos buenos amigos."
+      ],
+      "nota": "Se suele prescindir del pronombre my cuando el contexto es transparente.",
+      "nativa": "Jsme kámoši.",
+      "nativa_es": "Somos compas."
     },
     {
       "bloque": 2,
-      "objetivo": "Chci kávu s mlékem a cukrem.",
-      "es": "Quiero café con leche y azúcar.",
+      "objetivo": "Máte čas?",
+      "es": "¿Tiene usted tiempo?",
       "es_alt": [
-        "Quiero un café con leche y azúcar por favor."
+        "¿Tienen tiempo?",
+        "¿Tenéis tiempo?"
       ],
-      "nota": "Uso de la preposición 's' (con) seguida del instrumental.",
+      "nota": "Fórmula estándar de cortesía para consultar disponibilidad.",
+      "nativa": "Máte chvilku?",
+      "nativa_es": "¿Tiene un momentito?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nemám čas.",
+      "es": "No tengo tiempo.",
+      "es_alt": [
+        "No dispongo de tiempo."
+      ],
+      "nota": "La partícula ne- se prefija directamente a mám.",
+      "nativa": "Teď fakt nemám čas.",
+      "nativa_es": "Ahora de verdad que no tengo tiempo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Máme velký problém.",
+      "es": "Tenemos un gran problema.",
+      "es_alt": [
+        "Nosotros tenemos un gran problema."
+      ],
+      "nota": "Problém es masculino inanimado; en acusativo mantiene la misma forma.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 2,
-      "objetivo": "Prosím menu a účet.",
-      "es": "El menú y la cuenta, por favor.",
+      "objetivo": "Máš hlad, nebo žízeň?",
+      "es": "¿Tienes hambre o sed?",
       "es_alt": [
-        "Tráigame el menú y la cuenta, por favor."
+        "¿Tienes hambre o tienes sed?"
       ],
-      "nota": "Frase esencial para restaurantes y cafeterías.",
+      "nota": "En checo se usa el verbo tener (mít) tanto para el hambre como para la sed.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 2,
-      "objetivo": "Tenhle stůl je volný.",
-      "es": "Esta mesa está libre.",
+      "objetivo": "Máte vodu, prosím?",
+      "es": "¿Tiene agua, por favor?",
       "es_alt": [
-        "Este sitio está libre."
+        "¿Tienen agua, por favor?"
       ],
-      "nota": "Combinación de demostrativo y adjetivo.",
-      "nativa": "Tohle místo je volný.",
-      "nativa_es": "Este lugar está libre."
-    },
-    {
-      "bloque": 2,
-      "objetivo": "Můj přítel chce pivo.",
-      "es": "Mi amigo quiere cerveza.",
-      "es_alt": [
-        "Mi novio quiere una cerveza."
-      ],
-      "nota": "Sujeto ampliado con sustantivos de la unidad.",
-      "nativa": "Kámoš chce pivo.",
-      "nativa_es": "El colega quiere cerveza."
-    },
-    {
-      "bloque": 2,
-      "objetivo": "Potřebuji hodně času dnes.",
-      "es": "Necesito mucho tiempo hoy.",
-      "es_alt": [
-        "Hoy necesito bastante tiempo."
-      ],
-      "nota": "Integración de adverbios de cantidad y tiempo.",
-      "nativa": "Dneska potřebuju spoustu času.",
-      "nativa_es": "Hoy necesito un montón de tiempo."
+      "nota": "Voda pasa a vodu en acusativo femenino singular tras el verbo mít.",
+      "nativa": "Máte prosím vodu?",
+      "nativa_es": "¿Tiene agua, por favor?"
     },
     {
       "bloque": 3,
-      "objetivo": "Chci jíst něco dobrého.",
-      "es": "Quiero comer algo bueno.",
+      "objetivo": "Dnes máme práci.",
+      "es": "Hoy tenemos trabajo.",
       "es_alt": [
-        "Quiero comer algo rico."
+        "Hoy nos toca trabajar."
       ],
-      "nota": "Estructura avanzada con infinitivo y adjetivo.",
-      "nativa": "Dám si něco dobrýho k jídlu.",
-      "nativa_es": "Me pediré algo bueno de comer."
-    },
-    {
-      "bloque": 3,
-      "objetivo": "Nechci nic kupovat tady.",
-      "es": "No quiero comprar nada aquí.",
-      "es_alt": [
-        "No me apetece comprar nada aquí."
-      ],
-      "nota": "Doble negación natural en checo (nechci nic).",
+      "nota": "Práce pasa a práci en acusativo tras el verbo mít.",
       "nativa": "",
       "nativa_es": ""
     },
     {
       "bloque": 3,
-      "objetivo": "Potřebuješ auto do práce?",
-      "es": "¿Necesitas el coche para el trabajo?",
+      "objetivo": "Máte dnes schůzku?",
+      "es": "¿Tiene usted una reunión hoy?",
       "es_alt": [
-        "¿Te hace falta el coche para ir a trabajar?"
+        "¿Tienen una reunión hoy?",
+        "¿Tenéis hoy reunión?"
       ],
-      "nota": "Pregunta dirigida a la segunda persona.",
-      "nativa": "Potřebuješ fáro do práce?",
-      "nativa_es": "¿Necesitas el coche para currar?"
+      "nota": "Schůzka pasa a schůzku en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
     },
     {
       "bloque": 3,
-      "objetivo": "Ona nechce pít čaj.",
-      "es": "Ella no quiere beber té.",
+      "objetivo": "Zítra nemáme čas.",
+      "es": "Mañana no tenemos tiempo.",
       "es_alt": [
-        "Ella no quiere té."
+        "No tenemos tiempo mañana."
       ],
-      "nota": "Negación en tercera persona femenina.",
-      "nativa": "Ona čaj nechce.",
-      "nativa_es": "Ella té no quiere."
+      "nota": "El adverbio zítra puede ir al inicio para enfatizar el marco temporal.",
+      "nativa": "",
+      "nativa_es": ""
     },
     {
       "bloque": 3,
-      "objetivo": "Queremos ir a casa ahora.",
-      "es": "Chceme jít domů teď.",
-      "es_alt": [],
-      "nota": "Primera persona del plural con verbo de movimiento.",
-      "nativa": "Už chceme jít domů.",
-      "nativa_es": "Ya queremos irnos a casa."
+      "objetivo": "Oni mají nové auto.",
+      "es": "Ellos tienen un coche nuevo.",
+      "es_alt": [
+        "Tienen un auto nuevo."
+      ],
+      "nota": "Auto es neutro; el adjetivo adopta la terminación neutra -é.",
+      "nativa": "Mají nový auto.",
+      "nativa_es": "Tienen coche nuevo."
     },
     {
       "bloque": 3,
-      "objetivo": "Chtějí vědět, co to je?",
-      "es": "¿Quieren saber qué es esto?",
+      "objetivo": "Všichni jsou tady.",
+      "es": "Todos están aquí.",
       "es_alt": [
-        "¿Ellos quieren saber qué es esto?"
+        "Están todos aquí."
       ],
-      "nota": "Tercera persona del plural con interrogativa indirecta.",
-      "nativa": "Vědí, co to je?",
-      "nativa_es": "¿Saben qué es eso?"
+      "nota": "Všichni es el plural masculino animado para referirse a toda la gente presente.",
+      "nativa": "Už jsou tady všichni.",
+      "nativa_es": "Ya están todos aquí."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mám otázku.",
+      "es": "Tengo una pregunta.",
+      "es_alt": [
+        "Tengo una duda."
+      ],
+      "nota": "Otázka pasa a otázku como objeto directo de mít.",
+      "nativa": "Mám jednu otázku.",
+      "nativa_es": "Tengo una sola pregunta."
     }
   ],
   "ejercicios_verbo": [
     {
-      "prompt": "Conjuga para 'já' ('yo') el verbo chtít",
-      "frase_con_hueco": "___ kávu.",
-      "infinitivo": "chtít",
-      "palabra_objetivo": "Chci",
-      "solucion": "Chci kávu.",
-      "solucion_es": "Quiero café.",
+      "prompt": "Conjuga para vy formal ('¿Usted es el señor Dvořák?')",
+      "frase_con_hueco": "Vy ___ pan Dvořák?",
+      "infinitivo": "být",
+      "palabra_objetivo": "jste",
+      "solucion": "Vy jste pan Dvořák?",
+      "solucion_es": "¿Usted es el señor Dvořák?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "La primera persona de chtít es 'chci'."
+      "nota_gramatical": "Vy siempre concierta con la segunda persona del plural: jste."
     },
     {
-      "prompt": "Conjuga para 'ty' ('tú') el verbo potřebovat",
-      "frase_con_hueco": "___ pomoc?",
-      "infinitivo": "potřebovat",
-      "palabra_objetivo": "Potřebuješ",
-      "solucion": "Potřebuješ pomoc?",
-      "solucion_es": "¿Necesitas ayuda?",
+      "prompt": "Conjuga para my ('Nosotros somos nuevos aquí')",
+      "frase_con_hueco": "My ___ tady noví.",
+      "infinitivo": "být",
+      "palabra_objetivo": "jsme",
+      "solucion": "My jsme tady noví.",
+      "solucion_es": "Nosotros somos nuevos aquí.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "Los verbos en -ovat cambian a -uješ en la segunda persona."
+      "nota_gramatical": "La primera persona del plural de být es jsme."
     },
     {
-      "prompt": "Conjuga para 'my' ('nosotros') el verbo chtít",
-      "frase_con_hueco": "___ pivo.",
-      "infinitivo": "chtít",
-      "palabra_objetivo": "Chceme",
-      "solucion": "Chceme pivo.",
-      "solucion_es": "Queremos cerveza.",
+      "prompt": "Conjuga para já en negativo ('Hoy no tengo tiempo')",
+      "frase_con_hueco": "Dnes ___ čas.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "nemám",
+      "solucion": "Dnes nemám čas.",
+      "solucion_es": "Hoy no tengo tiempo.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "La primera persona del plural de chtít es 'chceme'."
+      "nota_gramatical": "La negación se une al verbo: ne- + mám = nemám."
     },
     {
-      "prompt": "Conjuga para 'vy' ('vosotros') el verbo potřebovat",
-      "frase_con_hueco": "___ peníze?",
-      "infinitivo": "potřebovat",
-      "palabra_objetivo": "Potřebujete",
-      "solucion": "Potřebujete peníze?",
-      "solucion_es": "¿Necesitáis dinero?",
+      "prompt": "Conjuga para vy formal ('¿Tiene usted agua, por favor?')",
+      "frase_con_hueco": "___ vodu, prosím?",
+      "infinitivo": "mít",
+      "palabra_objetivo": "Máte",
+      "solucion": "Máte vodu, prosím?",
+      "solucion_es": "¿Tiene usted agua, por favor?",
       "soluciones_alternativas": [],
-      "nota_gramatical": "La segunda persona del plural de los verbos en -ovat termina en -ujete."
+      "nota_gramatical": "La segunda persona del plural del presente de mít es máte."
     },
     {
-      "prompt": "Conjuga para 'oni' ('ellos') el verbo chtít",
-      "frase_con_hueco": "___ jít domů.",
-      "infinitivo": "chtít",
-      "palabra_objetivo": "Chtějí",
-      "solucion": "Chtějí jít domů.",
-      "solucion_es": "Quieren ir a casa.",
+      "prompt": "Conjuga para oni ('Ellos tienen un gran problema')",
+      "frase_con_hueco": "Oni ___ velký problém.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "mají",
+      "solucion": "Oni mají velký problém.",
+      "solucion_es": "Ellos tienen un gran problema.",
       "soluciones_alternativas": [],
-      "nota_gramatical": "La tercera persona del plural de chtít es 'chtějí'."
+      "nota_gramatical": "La tercera persona del plural de mít es mají."
     }
   ],
   "transformaciones": [
     {
-      "base": "Chci kávu.",
-      "orden": "Pásala a negativo",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "Nechci kávu.",
-      "solucion_es": "No quiero café.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Se añade el prefijo ne- directamente al verbo.",
-      "version_nativa": "Kafe nechci.",
-      "version_nativa_es": "Café no quiero."
-    },
-    {
-      "base": "Potřebuješ pomoc.",
-      "orden": "Pásala a negativo",
-      "etiqueta": "Afirmativo → Negativo",
-      "solucion": "Nepotřebuješ pomoc.",
-      "solucion_es": "No necesitas ayuda.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "Negación del verbo potřebovat con ne-.",
-      "version_nativa": "",
-      "version_nativa_es": ""
-    },
-    {
-      "base": "Chci pít čaj.",
-      "orden": "Cambia el sujeto a 'my' (nosotros)",
-      "etiqueta": "Cambio de persona",
-      "solucion": "Chceme pít čaj.",
-      "solucion_es": "Queremos beber té.",
-      "soluciones_alternativas": [],
-      "nota_gramatical": "El verbo cambia de 'chci' a 'chceme'.",
-      "version_nativa": "",
-      "version_nativa_es": ""
-    },
-    {
-      "base": "Potřebuji auto.",
-      "orden": "Cambia el sujeto a 'ona' (ella)",
-      "etiqueta": "Cambio de persona",
-      "solucion": "Ona potřebuje auto.",
-      "solucion_es": "Ella necesita un coche.",
+      "base": "Já jsem tady.",
+      "orden": "Transforma al plural con nosotros (my)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "My jsme tady.",
+      "solucion_es": "Nosotros estamos aquí.",
       "soluciones_alternativas": [
-        "Potřebuje auto."
+        "Jsme tady."
       ],
-      "nota_gramatical": "La tercera persona singular de potřebovat es 'potřebuje'.",
-      "version_nativa": "",
-      "version_nativa_es": ""
+      "nota_gramatical": "Jsem cambia a jsme.",
+      "version_nativa": "Jsme tady.",
+      "version_nativa_es": "Estamos aquí."
+    },
+    {
+      "base": "Ty jsi pan Novák.",
+      "orden": "Transforma al trato formal de cortesía (usted)",
+      "etiqueta": "Informal → Formal",
+      "solucion": "Vy jste pan Novák.",
+      "solucion_es": "Usted es el señor Novák.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Para hablar de usted se utiliza vy junto con la forma plural jste.",
+      "version_nativa": "Vy jste pan Novák, že?",
+      "version_nativa_es": "Usted es el señor Novák, ¿verdad?"
+    },
+    {
+      "base": "Mám dnes čas.",
+      "orden": "Transforma a frase negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemám dnes čas.",
+      "solucion_es": "No tengo tiempo hoy.",
+      "soluciones_alternativas": [
+        "Dnes nemám čas."
+      ],
+      "nota_gramatical": "Se añade el prefijo ne- a mám para obtener nemám.",
+      "version_nativa": "Dneska nemám čas.",
+      "version_nativa_es": "Hoy no tengo nada de tiempo."
+    },
+    {
+      "base": "Jsme tady.",
+      "orden": "Transforma a frase negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nejsme tady.",
+      "solucion_es": "No estamos aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación de jsme es nejsme.",
+      "version_nativa": "Tady nejsme.",
+      "version_nativa_es": "Aquí no estamos."
     }
   ],
   "rafagas": [
@@ -618,34 +644,42 @@
       "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
       "pasos": [
         {
-          "prompt_es": "Yo quiero café.",
-          "pista_es": "chtít (yo)",
-          "solucion": "Chci kávu.",
-          "soluciones_alternativas": [],
+          "prompt_es": "Yo tengo tiempo.",
+          "pista_es": "1.ª persona singular",
+          "solucion": "Mám čas.",
+          "soluciones_alternativas": [
+            "Já mám čas."
+          ],
           "version_nativa": "",
           "version_nativa_es": ""
         },
         {
-          "prompt_es": "¿Qué quieres tú?",
-          "pista_es": "chtít (tú)",
-          "solucion": "Co chceš?",
-          "soluciones_alternativas": [],
+          "prompt_es": "¿Tienes tiempo?",
+          "pista_es": "2.ª persona singular",
+          "solucion": "Máš čas?",
+          "soluciones_alternativas": [
+            "Ty máš čas?"
+          ],
           "version_nativa": "",
           "version_nativa_es": ""
         },
         {
-          "prompt_es": "Nosotros queremos agua.",
-          "pista_es": "chtít (nosotros)",
-          "solucion": "Chceme vodu.",
-          "soluciones_alternativas": [],
+          "prompt_es": "Nosotros tenemos tiempo.",
+          "pista_es": "1.ª persona plural",
+          "solucion": "Máme čas.",
+          "soluciones_alternativas": [
+            "My máme čas."
+          ],
           "version_nativa": "",
           "version_nativa_es": ""
         },
         {
-          "prompt_es": "Ellos no quieren nada.",
-          "pista_es": "chtít (ellos) + negativo",
-          "solucion": "Nechtějí nic.",
-          "soluciones_alternativas": [],
+          "prompt_es": "Nosotros no tenemos tiempo.",
+          "pista_es": "1.ª persona plural negativa",
+          "solucion": "Nemáme čas.",
+          "soluciones_alternativas": [
+            "My nemáme čas."
+          ],
           "version_nativa": "",
           "version_nativa_es": ""
         }
@@ -653,34 +687,37 @@
     }
   ],
   "conversacion": {
-    "contexto_es": "Estás en una cafetería en Praga y el camarero te pregunta qué deseas.",
+    "contexto_es": "Estás en una recepción de negocios en Praga, te presentas ante un socio local y confirmas los preparativos de la reunión.",
     "misiones": [
       {
         "id": "m1",
-        "texto": "Pide una bebida y algo para comer",
+        "texto": "Confirma formalmente tu identidad y pregunta si tienen tiempo hoy.",
         "keywords": [
-          "chci",
-          "kávu",
-          "jíst"
+          "jsem",
+          "máte",
+          "čas",
+          "dnes"
         ]
       },
       {
         "id": "m2",
-        "texto": "Pide la cuenta por favor",
+        "texto": "Indica que tienes una pregunta o solicita agua educadamente.",
         "keywords": [
-          "účet",
+          "mám",
+          "otázku",
+          "vodu",
           "prosím"
         ]
       }
     ],
-    "pregunta_inicial": "Dobrý den! Co si dáte?",
+    "pregunta_inicial": "Dobrý den! Vy jste pan Novák?",
     "turnos_locales": [
-      "Chcete kávu s mlékem?",
-      "Tady je menu. Chcete ještě něco?",
-      "Dobře, hned to bude."
+      "Ano, těší mě! Máte dnes čas na schůzku?",
+      "Výborně. Máte otázku, nebo máte žízeň?",
+      "Skvělé, tady je voda i káva. Děkuji a na shledanou!"
     ],
-    "ejemplo_nativo": "Dobrý den, chci kávu a něco malého k jídlu.",
-    "ejemplo_nativo_es": "Buenos días, quiero un café y algo pequeño para comer."
+    "ejemplo_nativo": "Dobrý den! Ano, já jsem Novák. Dnes máme čas a mám jednu otázku, prosím.",
+    "ejemplo_nativo_es": "¡Buenos días! Sí, yo soy Novák. Hoy tenemos tiempo y tengo una pregunta, por favor."
   },
   "nodos": [
     {
@@ -723,34 +760,37 @@
       "rol": "conversacion",
       "rondas": 1,
       "conversacion": {
-        "contexto_es": "Estás en una cafetería en Praga y el camarero te pregunta qué deseas.",
+        "contexto_es": "Estás en una recepción de negocios en Praga, te presentas ante un socio local y confirmas los preparativos de la reunión.",
         "misiones": [
           {
             "id": "m1",
-            "texto": "Pide una bebida y algo para comer",
+            "texto": "Confirma formalmente tu identidad y pregunta si tienen tiempo hoy.",
             "keywords": [
-              "chci",
-              "kávu",
-              "jíst"
+              "jsem",
+              "máte",
+              "čas",
+              "dnes"
             ]
           },
           {
             "id": "m2",
-            "texto": "Pide la cuenta por favor",
+            "texto": "Indica que tienes una pregunta o solicita agua educadamente.",
             "keywords": [
-              "účet",
+              "mám",
+              "otázku",
+              "vodu",
               "prosím"
             ]
           }
         ],
-        "pregunta_inicial": "Dobrý den! Co si dáte?",
+        "pregunta_inicial": "Dobrý den! Vy jste pan Novák?",
         "turnos_locales": [
-          "Chcete kávu s mlékem?",
-          "Tady je menu. Chcete ještě něco?",
-          "Dobře, hned to bude."
+          "Ano, těší mě! Máte dnes čas na schůzku?",
+          "Výborně. Máte otázku, nebo máte žízeň?",
+          "Skvělé, tady je voda i káva. Děkuji a na shledanou!"
         ],
-        "ejemplo_nativo": "Dobrý den, chci kávu a něco malého k jídlu.",
-        "ejemplo_nativo_es": "Buenos días, quiero un café y algo pequeño para comer."
+        "ejemplo_nativo": "Dobrý den! Ano, já jsem Novák. Dnes máme čas a mám jednu otázku, prosím.",
+        "ejemplo_nativo_es": "¡Buenos días! Sí, yo soy Novák. Hoy tenemos tiempo y tengo una pregunta, por favor."
       }
     }
   ]
