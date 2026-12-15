@@ -1,4 +1,4 @@
-const OFFLINE_CACHE_NAME = "linguacore-offline-v1";
+const OFFLINE_CACHE_NAME = "luilingo-offline-v1";
 
 const SRS_INTERVALS_MS = {
   1: 24 * 3600 * 1000,       // Caja 1: 1 día
