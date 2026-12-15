@@ -14,6 +14,12 @@ const UI_LANG_META = {
   cs: { name: "Czech (Čeština)", flag: "🇨🇿", tts: "cs-CZ" }
 };
 
+const WEEK_DAY_LABELS = {
+  es: ["L", "M", "X", "J", "V", "S", "D"],
+  en: ["M", "T", "W", "T", "F", "S", "S"],
+  cs: ["P", "Ú", "S", "Č", "P", "S", "N"]
+};
+
 const UI_STRINGS = {
   es: {
     tab_path: "Ruta",
@@ -793,7 +799,7 @@ function applyTheme(theme) {
   if (valid === "light") document.documentElement.setAttribute("data-theme", "light");
   else document.documentElement.removeAttribute("data-theme");
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", valid === "light" ? "#f1f5fb" : "#080c15");
+  if (meta) meta.setAttribute("content", valid === "light" ? "#eef3fb" : "#060913");
 }
 
 function refreshCourseSelectorLabels() {
@@ -1076,13 +1082,36 @@ function readDailyStats() {
     const raw = JSON.parse(localStorage.getItem("lc_daily_activity") || "{}");
     const today = getTodayKey();
     const yesterday = getYesterdayKey();
-    const todayCount = Number(raw.days?.[today] || 0);
+    const days = (raw.days && typeof raw.days === "object") ? raw.days : {};
+    const todayCount = Number(days[today] || 0);
     let streak = Number(raw.streak || 0);
     if (raw.lastActiveDay !== today && raw.lastActiveDay !== yesterday) streak = 0;
-    return { streak, todayCount, dailyGoal: 2 };
+    return { streak, todayCount, dailyGoal: 2, days };
   } catch (e) {
-    return { streak: 0, todayCount: 0, dailyGoal: 2 };
+    return { streak: 0, todayCount: 0, dailyGoal: 2, days: {} };
   }
+}
+
+function renderWeekStreakHtml(daysMap = {}) {
+  const labels = WEEK_DAY_LABELS[state.uiLang] || WEEK_DAY_LABELS.es;
+  const now = new Date();
+  const todayKey = getTodayKey();
+  const dayOfWeek = (now.getDay() + 6) % 7;
+  const monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - dayOfWeek);
+
+  return `<div class="week-streak-row">` + labels.map((lbl, idx) => {
+    const d = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + idx);
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const isDone = Number(daysMap[key] || 0) > 0;
+    const isToday = key === todayKey;
+    return `<div class="day-pill ${isDone ? "done" : ""} ${isToday ? "today" : ""}"><span>${lbl}</span><span class="day-dot"></span></div>`;
+  }).join("") + `</div>`;
+}
+
+function renderBoxMeter(box = 1) {
+  const level = Math.max(1, Math.min(5, Number(box) || 1));
+  const bars = Array.from({ length: 5 }, (_, i) => `<span class="box-bar ${i < level ? "on" : ""}"></span>`).join("");
+  return `<span class="box-meter" aria-hidden="true">${bars}</span>`;
 }
 
 function recordDailySession() {
@@ -1373,7 +1402,9 @@ function speakText(text, rate = 1.0) {
 function activateMainTab(tabId) {
   el.tabs.forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
   el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
-  if (tabId === "review-view") {
+  if (tabId === "path-view") {
+    requestAnimationFrame(drawCurvedPathLines);
+  } else if (tabId === "review-view") {
     state.srsPracticeAll = false;
     renderSRSView();
   }
@@ -1784,8 +1815,44 @@ function hideWordTooltip() {
 }
 
 // =========================================================================
-// RUTA VISUAL Y GUÍA
+// RUTA VISUAL CON CURVAS SVG Y GUÍA
 // =========================================================================
+
+function drawCurvedPathLines() {
+  document.querySelectorAll(".nodes-path").forEach(pathDiv => {
+    const svg = pathDiv.querySelector(".path-svg");
+    const wrappers = Array.from(pathDiv.querySelectorAll(".node-wrapper"));
+    if (!svg || wrappers.length < 2) return;
+
+    const pRect = pathDiv.getBoundingClientRect();
+    if (pRect.width === 0 || pRect.height === 0) return;
+
+    svg.setAttribute("viewBox", `0 0 ${pRect.width} ${pRect.height}`);
+    const points = wrappers.map(w => {
+      const btn = w.querySelector(".node-btn");
+      const r = (btn || w).getBoundingClientRect();
+      return {
+        x: (r.left - pRect.left) + r.width / 2,
+        y: (r.top - pRect.top) + r.height / 2,
+        completed: btn?.classList.contains("completed")
+      };
+    });
+
+    let pathsHtml = "";
+    for (let i = 0; i < points.length - 1; i++) {
+      const a = points[i];
+      const b = points[i + 1];
+      const midY = (a.y + b.y) / 2;
+      const d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${a.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
+      if (a.completed) {
+        pathsHtml += `<path d="${d}" fill="none" stroke="rgba(16, 185, 129, 0.55)" stroke-width="4" stroke-linecap="round" />`;
+      } else {
+        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round" />`;
+      }
+    }
+    svg.innerHTML = pathsHtml;
+  });
+}
 
 function renderRoadmap() {
   el.roadmapContainer.innerHTML = "";
@@ -1813,6 +1880,7 @@ function renderRoadmap() {
         ${daily.todayCount >= daily.dailyGoal ? "✅" : "🎯"} ${t("goal_today", { a: daily.todayCount, b: daily.dailyGoal })}
       </span>
     </div>
+    ${renderWeekStreakHtml(daily.days)}
     <div class="vocab-goal-info">
       <div class="vocab-goal-text">
         <span>${t("active_words")} <strong>${knownCount}</strong> / ${goalWords}</span>
@@ -1847,23 +1915,31 @@ function renderRoadmap() {
     secDiv.appendChild(headerBar);
 
     sec.unidades.forEach(unitMeta => {
+      const unitNodes = unitMeta.nodos || [];
+      const unitTotalRounds = unitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
+      const unitDoneRounds = unitNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
+      const unitPct = unitTotalRounds > 0 ? Math.round((unitDoneRounds / unitTotalRounds) * 100) : 0;
+
       const banner = document.createElement("div");
       banner.className = "unit-banner";
       banner.style.background = unitMeta.color || "#3b82f6";
       banner.innerHTML = `
         <div>
+          <span class="unit-progress-pill">${unitDoneRounds}/${unitTotalRounds} · ${unitPct}%</span>
           <h2>${escapeHtml(trContent(unitMeta.titulo))}</h2>
           <p>${escapeHtml(trContent(unitMeta.descripcion))}</p>
         </div>
         <button class="btn-guide">${t("btn_guide")}</button>
+        <div class="unit-banner-progress"><div class="unit-banner-progress-fill" style="width:${unitPct}%;"></div></div>
       `;
       banner.querySelector(".btn-guide").addEventListener("click", () => openUnitGuide(unitMeta));
       secDiv.appendChild(banner);
 
       const pathDiv = document.createElement("div");
       pathDiv.className = "nodes-path";
+      pathDiv.innerHTML = `<svg class="path-svg" aria-hidden="true"></svg>`;
 
-      (unitMeta.nodos || []).forEach(nodeMeta => {
+      unitNodes.forEach(nodeMeta => {
         const totalR = getNodeTotalRounds(nodeMeta);
         const doneR = getNodeCompletedRounds(nodeMeta);
         const completed = doneR >= totalR;
@@ -1902,6 +1978,8 @@ function renderRoadmap() {
 
     el.roadmapContainer.appendChild(secDiv);
   });
+
+  requestAnimationFrame(drawCurvedPathLines);
 }
 
 async function openUnitGuide(unitMeta) {
@@ -4228,7 +4306,7 @@ function renderSRSView() {
   const card = due[state.srsIndex];
   const box = card.box || 1;
   const clozeData = box === 2 ? buildSRSClozeData(card) : null;
-  const modeLabel = t("box_label", { n: box });
+  const modeLabel = `${t("box_label", { n: box })} ${renderBoxMeter(box)}`;
 
   if (box === 1) {
     const distractors = getSRSDistractors(card);
@@ -4417,7 +4495,7 @@ function renderNotebook() {
             <div class="acc-title-group">
               <span class="acc-main">${escapeHtml(v.palabra)}</span>
               <span class="acc-sub">— ${escapeHtml(trContent(v.traduccion))}</span>
-              <span class="box-pill ${boxCls}">${t("box_label", { n: box })}</span>
+              <span class="box-pill ${boxCls}">${t("box_label", { n: box })} ${renderBoxMeter(box)}</span>
             </div>
             <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
           </div>
@@ -4521,6 +4599,12 @@ function updateBadges() {
 
 // === EVENTOS ===
 function setupEventListeners() {
+  window.addEventListener("resize", () => {
+    if (document.getElementById("path-view")?.classList.contains("active")) {
+      requestAnimationFrame(drawCurvedPathLines);
+    }
+  });
+
   document.addEventListener("click", (e) => {
     const speakBtn = e.target.closest("[data-speak]");
     if (speakBtn) { e.stopPropagation(); speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.94); return; }
