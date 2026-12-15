@@ -5,6 +5,7 @@ Unidades cohesivas en 3 bloques (20 palabras + verbos + 16 frases completas + gl
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
@@ -13,7 +14,6 @@ import time
 import urllib.error
 import urllib.request
 from pathlib import Path
-import hashlib
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 IDIOMAS_DIR = ROOT_DIR / "idiomas"
@@ -36,6 +36,7 @@ IDIOMAS_CONFIG = {
         "reglas_motor": {
             "sujeto_obligatorio": True,
             "tiene_genero": False,
+            "diacriticos_estrictos": False,
             "detectar_tiempos_en": True,
             "contracciones": {
                 "i'm": "i am", "you're": "you are", "he's": "he is", "she's": "she is",
@@ -52,7 +53,39 @@ IDIOMAS_CONFIG = {
                 ["am", "is"], ["am", "are"], ["is", "are"], ["was", "were"],
                 ["do not", "does not"], ["i", "he"], ["he", "she"]
             ],
-         "stop_words": ["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"],
+            "stop_words": ["i", "a", "an", "the", "to", "is", "am", "are", "it", "in", "on", "at"]
+        }
+    },
+    "cs": {
+        "id": "cs",
+        "nombre": "Checo",
+        "bandera": "🇨🇿",
+        "codigo": "cs-CZ",
+        "objetivo_palabras": 1500,
+        "notas_idioma": "El checo tiene 3 géneros gramaticales (masculino animado/inanimado, femenino, neutro), 7 casos y diacríticos estrictos (á, č, ď, é, ě, í, ň, ó, ř, š, ť, ú, ů, ý, ž). El pronombre sujeto suele omitirse porque la terminación verbal ya indica la persona. La negación se forma con el prefijo 'ne-' pegado al verbo.",
+        "pistas_idioma": [
+            "ahoj", "dobrý", "den", "děkuji", "prosím", "ano", "ne", "jsem", "jsi", "je",
+            "jsme", "jste", "jsou", "já", "ty", "on", "ona", "ono", "my", "vy", "oni",
+            "tady", "tam", "tohle", "tenhle", "kde", "co", "kdo", "jak", "proč", "chci",
+            "potřebuji", "mám", "rád", "ráda", "můžu", "mluvím", "rozumím", "dnes", "tady"
+        ],
+        "reglas_motor": {
+            "sujeto_obligatorio": False,
+            "tiene_genero": True,
+            "diacriticos_estrictos": True,
+            "detectar_tiempos_en": False,
+            "contracciones": {},
+            "pronombres": ["já", "ty", "on", "ona", "ono", "my", "vy", "oni", "ony", "ona"],
+            "articulos": [],
+            "preposiciones": ["v", "ve", "na", "do", "z", "ze", "s", "se", "u", "o", "pro", "od"],
+            "sufijos_flexion": ["u", "e", "í", "á", "ou", "eme", "ete", "ají", "ou"],
+            "pares_morfologicos": [
+                ["jsem", "jsi"], ["jsi", "je"], ["jsem", "je"], ["jsme", "jste"], ["je", "jsou"],
+                ["mám", "máš"], ["máš", "má"], ["mám", "má"], ["máme", "máte"], ["má", "mají"],
+                ["chci", "chceš"], ["chceš", "chce"], ["chci", "chce"], ["chceme", "chcete"], ["chce", "chtějí"],
+                ["rád", "ráda"], ["unavený", "unavená"]
+            ],
+            "stop_words": ["já", "ty", "on", "ona", "to", "je", "jsem", "jsi", "v", "na", "do", "a"]
         }
     }
 }
@@ -140,6 +173,21 @@ TEMARIO_BASE = [
     (65, 4, "Fluidez abierta y registro nativo", "síntesis integral de modismos y tiempos", "Integración completa de tiempos, conectores, phrasal verbs y charla libre.")
 ]
 
+TEMARIO_CS = [
+    (1, 1, "Pozdravy, představení a sloveso být", "být (jsem, jsi, je, jsme, jste, jsou)", "Základní pozdravy, představování, původ, nálady a kladné věty se slovesem být."),
+    (2, 1, "Tady, tam, zápor a otázky", "zápor s ne- a otázky (být)", "Ukazovací zájmena (tohle/tenhle), místa, zápor ne- a jednoduché otázky."),
+    (3, 1, "Chtít a potřebovat v běžném dni", "chtít, potřebovat", "Objednávání a běžné potřeby (voda, káva, čas, pomoc) v přítomném čase."),
+    (4, 1, "Mít, vlastnictví a čísla 1–10", "mít (mám, máš, má, máme, máte, mají)", "Vyjádření toho, co mám, přivlastňovací zájmena a základní číslovky."),
+    (5, 1, "Běžná slovesa v přítomném čase", "mluvit, rozumět, vědět", "Komunikace, prosba o zopakování a základní tázací slova (co, kde, kdo, jak)."),
+    (6, 1, "Obliba, preference a spojky", "mít rád / chtít raději + spojky", "Vyjádření toho, co se mi líbí, jídlo a spojování vět (a, nebo, ale, protože)."),
+    (7, 1, "Chodit, jet a pohyb po městě", "jít / jet, přijít / přijet", "Každodenní přesuny (domů, do práce, do obchodu) a předložky do / na / v."),
+    (8, 1, "Dělat, pracovat a studovat", "dělat, pracovat, studovat", "Denní rutina, dny v týdnu a části dne v checo."),
+    (9, 1, "Moci a zdvořilé prosby", "moci (můžu, můžeš, může...)", "Žádost o pomoc, povolení a schopnosti v každodenních situacích."),
+    (10, 1, "Rodina, přátelé a třetí osoba", "třetí osoba jednotného čísla (on, ona)", "Mluvení o lidech kolem sebe a základní shoda rodu a čísla."),
+    (11, 1, "Čas, rozvrhy a frekvence", "začínat, končit, vstávat", "Časové údaje, vždy / někdy / nikdy a plánování dne."),
+    (12, 1, "Shrnutí základu a plynulá konverzace", "přehled přítomného času", "Propojení základních sloves, otázek a odpovědí v přirozeném rozhovoru."),
+]
+
 SPANISH_HINTS = {
     "hola", "adios", "adiós", "gracias", "por", "favor", "buenos", "buenas", "dias", "días",
     "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "tu", "él",
@@ -168,7 +216,7 @@ def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
     if not texto:
         return 0
     return sum(
-        2 for p in re.findall(r"[a-zA-ZÀ-ÿ']+", texto.lower())
+        2 for p in re.findall(r"[^\W\d_']+", texto.lower())
         if p in vocab_objetivo and p not in SPANISH_HINTS
     )
 
@@ -184,32 +232,60 @@ def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> b
 def es_sin_traducir(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
     if not texto_obj or not texto_es:
         return True
-    t1 = re.sub(r"[^a-z0-9]+", " ", texto_obj.lower()).strip()
-    t2 = re.sub(r"[^a-z0-9]+", " ", texto_es.lower()).strip()
+    t1 = re.sub(r"[^\w\s]+", " ", texto_obj.lower()).strip()
+    t2 = re.sub(r"[^\w\s]+", " ", texto_es.lower()).strip()
     if t1 == t2 and len(t1.split()) >= 2:
         return True
     return puntaje_espanol(texto_es) == 0 and puntaje_objetivo(texto_es, vocab_objetivo) >= 4
 
 
+MODELOS_RESPALDO = [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+]
+
+
 def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={api_key}"
-    payload = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {
+    candidatos = [modelo] + [m for m in MODELOS_RESPALDO if m != modelo]
+    ultimo_error = None
+
+    for mod in candidatos:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{mod}:generateContent?key={api_key}"
+        gen_cfg = {
             "responseMimeType": "application/json",
             "temperature": 0.35,
-            "maxOutputTokens": 8192
+            "maxOutputTokens": 16384,
         }
-    }
-    req = urllib.request.Request(
-        url, data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"}, method="POST"
-    )
-    with urllib.request.urlopen(req, timeout=110) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
-    raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
-    cleaned = re.sub(r"^```json\s*|\s*```$", "", raw_text.strip())
-    return json.loads(cleaned)
+
+        payload = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": gen_cfg,
+        }
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
+            cleaned = re.sub(r"^```json\s*|\s*```$", "", raw_text.strip())
+            if mod != modelo:
+                print(f"[usando {mod}] ", end="", flush=True)
+            return json.loads(cleaned)
+        except urllib.error.HTTPError as e:
+            detalle = e.read().decode("utf-8", errors="ignore").strip()
+            ultimo_error = RuntimeError(f"HTTP {e.code} ({mod}): {detalle[:180]}")
+            if e.code in (400, 404, 429, 500, 503):
+                continue
+            raise ultimo_error from e
+        except (TimeoutError, urllib.error.URLError) as e:
+            ultimo_error = RuntimeError(f"Timeout/Red ({mod}): {e}")
+            continue
+
+    raise ultimo_error or RuntimeError("Ningún modelo respondió correctamente.")
 
 
 def cargar_vocabulario_previo(lang_dir: Path, hasta_unidad: int) -> list[str]:
@@ -230,10 +306,19 @@ def cargar_vocabulario_previo(lang_dir: Path, hasta_unidad: int) -> list[str]:
     return conocidas
 
 
-def obtener_spec_unidad(num: int) -> tuple[int, int, str, str, str]:
-    for item in TEMARIO_BASE:
-        if item[0] == num:
-            return item
+def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, str, str]:
+    if idioma == "cs":
+        for item in TEMARIO_CS:
+            if item[0] == num:
+                return item
+        for item in TEMARIO_BASE:
+            if item[0] == num:
+                return (num, item[1], item[2], "slovesa a tvary dle tématu", item[4])
+    else:
+        for item in TEMARIO_BASE:
+            if item[0] == num:
+                return item
+
     temas_extra = [
         ("Noticias, sociedad y debate", "verbos de opinión y matiz", "Vocabulario actual, argumentación y matices avanzados."),
         ("Ciencia, tecnología y proyectos", "verbos técnicos y procesos", "Explicar problemas técnicos, soluciones y sistemas."),
@@ -263,7 +348,7 @@ CONTEXTO:
   {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}
 
 REGLAS CRÍTICAS DE CALIDAD:
-1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas como "I am name", "No, hi.", "Yes, hello." o "Hello, please.".
+1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
 2. IDIOMA ESTRICTO POR CAMPO: NUNCA escribas {cfg['nombre']} dentro de los campos "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" o "ejemplo_nativo_es": esos campos van SIEMPRE en español natural sin notas entre paréntesis como "(primitivo)" o "(literal)".
 3. PROTOCOLO COHESIVO EN 3 BLOQUES: Ordena las 18-20 palabras NUEVAS de "vocabulario" en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio.
 4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
@@ -283,18 +368,18 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
   "descripcion": "1 frase concisa en español (máx 95 caracteres)",
   "color": "{color}",
   "teoria": {{
-    "regla_clave": "Explicación práctica y clara en español (2-3 frases). Si hablas de 'to be', indica ser Y estar.",
+    "regla_clave": "Explicación práctica y clara en español (2-3 frases).",
     "conectores": [
       {{ "palabra": "conector o marcador EN {cfg['nombre']}", "funcion": "función en español", "uso": "frase natural EN {cfg['nombre']}" }}
     ]
   }},
   "verbos": [
     {{
-      "infinitivo": "to ...",
+      "infinitivo": "...",
       "traduccion": "en español",
       "tiempo": "Presente | Pasado | Futuro | ...",
       "formas": [
-        {{ "persona": "I (yo)", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "traducción AL ESPAÑOL" }}
+        {{ "persona": "Já (yo)", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "traducción AL ESPAÑOL" }}
       ]
     }}
   ],
@@ -341,7 +426,7 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
     {{
       "base": "frase base EN {cfg['nombre']}",
       "orden": "orden clara en español",
-      "etiqueta": "ej. I → She | Afirmativo → Negativo | Singular → Plural",
+      "etiqueta": "ej. Afirmativo → Negativo | Singular → Plural",
       "solucion": "frase transformada EN {cfg['nombre']}",
       "solucion_es": "traducción completa AL ESPAÑOL de solucion",
       "soluciones_alternativas": [],
@@ -403,13 +488,13 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
 
     vocab_objetivo = set(vocab_extra or set()) | set(cfg.get("pistas_idioma") or [])
     for v in vocab:
-        for tok in re.findall(r"[a-zA-ZÀ-ÿ']+", (v.get("palabra") or "").lower()):
+        for tok in re.findall(r"[^\W\d_']+", (v.get("palabra") or "").lower()):
             vocab_objetivo.add(tok)
 
     reparados = 0
     for v in vocab:
         if not cfg.get("reglas_motor", {}).get("tiene_genero", True):
-         v["genero"] = ""
+            v["genero"] = ""
         if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo):
             v["ejemplo"], v["ejemplo_es"] = v["ejemplo_es"], v["ejemplo"]
             reparados += 1
@@ -469,10 +554,10 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
 
         for v in u.get("vocabulario", []):
             w = (v.get("palabra") or "").strip().lower()
-            t = (v.get("traduccion") or "").strip()
-            if w and t and w not in glosario_base:
+            t_val = (v.get("traduccion") or "").strip()
+            if w and t_val and w not in glosario_base:
                 glosario_base[w] = {
-                    "traduccion": t,
+                    "traduccion": t_val,
                     "ipa": (v.get("ipa") or "").strip(),
                     "aprox": (v.get("aprox") or "").strip(),
                     "categoria": (v.get("categoria") or "Vocabulario").strip(),
@@ -527,6 +612,7 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
             "archivo": ufile.name,
             "nodos": nodos_ligeros
         })
+
     hasher = hashlib.sha1()
     for ufile in archivos:
         hasher.update(ufile.read_bytes())
@@ -539,9 +625,8 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
         "objetivo_palabras": cfg["objetivo_palabras"],
         "reglas_motor": cfg["reglas_motor"],
         "glosario_base": glosario_base,
-        "secciones": [secciones_map[k] for k in sorted(secciones_map.keys())] ,
+        "secciones": [secciones_map[k] for k in sorted(secciones_map.keys())],
         "version_curso": version_curso
-        
     }
     (lang_dir / "index.json").write_text(json.dumps(index_data, ensure_ascii=False, indent=2), encoding="utf-8")
 
@@ -635,7 +720,7 @@ def main():
     print(f"🚀 Generando {cfg['nombre']} v2 · Unidades {args.desde} a {args.hasta} ({args.modelo})...\n")
 
     for num in range(args.desde, args.hasta + 1):
-        _, fase, titulo, verbos_clave, foco = obtener_spec_unidad(num)
+        _, fase, titulo, verbos_clave, foco = obtener_spec_unidad(num, args.idioma)
         ufile = lang_dir / f"u{num}.json"
         if ufile.exists() and not args.forzar:
             print(f"⏭️  u{num}.json ya existe (usa --forzar para regenerar).")
@@ -655,9 +740,14 @@ def main():
                 print(f"OK ({len(unidad['vocabulario'])} pal., {len(unidad['frases'])} frases, {len(unidad['verbos'])} verbos){nota}")
                 exito = True
                 break
-            except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError) as err:
-                print(f"Error: {err}")
-                time.sleep(3)
+            except urllib.error.HTTPError as err:
+                espera = 10 * intento if err.code == 503 else 4
+                print(f"Error: HTTP Error {err.code}: {err.reason} (esperando {espera}s)")
+                time.sleep(espera)
+            except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError, RuntimeError) as err:
+                espera = 25 if "429" in str(err) else 6
+                print(f"Error: {err} (esperando {espera}s)")
+                time.sleep(espera)
 
         if not exito:
             print(f"❌ No se pudo generar u{num}.json tras 3 intentos.")

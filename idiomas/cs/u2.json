@@ -1,0 +1,724 @@
+{
+  "id": "cs-u2",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 2: Tady, tam, zápor a otázky",
+  "descripcion": "Aprende a ubicar cosas, decir lo que no eres y formular preguntas básicas.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "El checo forma la negación añadiendo el prefijo 'ne-' directamente al verbo (ej. nejsem = no soy). Los pronombres personales suelen omitirse porque la terminación del verbo ya indica la persona.",
+    "conectores": [
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Jsem unavený, ale připravený."
+      },
+      {
+        "palabra": "kde",
+        "funcion": "dónde",
+        "uso": "Kde jsi?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "být",
+      "traduccion": "ser / estar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "jsem",
+          "ejemplo": "Já jsem cizinec.",
+          "ejemplo_es": "Yo soy extranjero."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "jsi",
+          "ejemplo": "Ty jsi unavený.",
+          "ejemplo_es": "Tú estás cansado."
+        },
+        {
+          "persona": "Negativo (yo)",
+          "forma": "nejsem",
+          "ejemplo": "Nejsem unavený.",
+          "ejemplo_es": "No estoy cansado."
+        },
+        {
+          "persona": "Negativo (tú)",
+          "forma": "nejsi",
+          "ejemplo": "Nejsi cizinec?",
+          "ejemplo_es": "¿No eres extranjero?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "mít",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "mám",
+          "ejemplo": "Mám to.",
+          "ejemplo_es": "Lo tengo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "máš",
+          "ejemplo": "Máš čas?",
+          "ejemplo_es": "¿Tienes tiempo?"
+        },
+        {
+          "persona": "Negativo (yo)",
+          "forma": "nemám",
+          "ejemplo": "Nemám problém.",
+          "ejemplo_es": "No tengo problema."
+        },
+        {
+          "persona": "Negativo (tú)",
+          "forma": "nemáš",
+          "ejemplo": "Nemáš pravdu.",
+          "ejemplo_es": "No tienes razón."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tam",
+      "traduccion": "allí / allá",
+      "ipa": "/tam/",
+      "aprox": "tam",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jsem tam.",
+      "ejemplo_es": "Estoy allí."
+    },
+    {
+      "palabra": "kde",
+      "traduccion": "dónde",
+      "ipa": "/ɡdɛ/",
+      "aprox": "gde",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kde jsi?",
+      "ejemplo_es": "¿Dónde estás?"
+    },
+    {
+      "palabra": "tohle",
+      "traduccion": "esto",
+      "ipa": "/ˈtoxlɛ/",
+      "aprox": "tojle",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tohle je dobře.",
+      "ejemplo_es": "Esto está bien."
+    },
+    {
+      "palabra": "tenhle",
+      "traduccion": "este",
+      "ipa": "/ˈtɛnhlɛ/",
+      "aprox": "tenjle",
+      "categoria": "Pronombre",
+      "genero": "masculino",
+      "plural": "tihle",
+      "ejemplo": "Tenhle cizinec je tady.",
+      "ejemplo_es": "Este extranjero está aquí."
+    },
+    {
+      "palabra": "kancelář",
+      "traduccion": "oficina",
+      "ipa": "/ˈkantɛlaːř/",
+      "aprox": "kantselar",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kanceláře",
+      "ejemplo": "Kancelář je tady.",
+      "ejemplo_es": "La oficina está aquí."
+    },
+    {
+      "palabra": "hotel",
+      "traduccion": "hotel",
+      "ipa": "/ˈhotɛl/",
+      "aprox": "hothel",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "hotely",
+      "ejemplo": "Hotel je tam.",
+      "ejemplo_es": "El hotel está allí."
+    },
+    {
+      "palabra": "restaurace",
+      "traduccion": "restaurante",
+      "ipa": "/ˈrɛstauratsɛ/",
+      "aprox": "restauratse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "restaurace",
+      "ejemplo": "Restaurace je tady.",
+      "ejemplo_es": "El restaurante está aquí."
+    },
+    {
+      "palabra": "kavárna",
+      "traduccion": "cafetería",
+      "ipa": "/ˈkavaːrna/",
+      "aprox": "kavarna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kavárny",
+      "ejemplo": "Kde je kavárna?",
+      "ejemplo_es": "¿Dónde está la cafetería?"
+    },
+    {
+      "palabra": "doma",
+      "traduccion": "en casa",
+      "ipa": "/ˈdoma/",
+      "aprox": "doma",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jsem doma.",
+      "ejemplo_es": "Estoy en casa."
+    },
+    {
+      "palabra": "práce",
+      "traduccion": "trabajo",
+      "ipa": "/ˈpratsɛ/",
+      "aprox": "pratse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "práce",
+      "ejemplo": "Jsem v práci.",
+      "ejemplo_es": "Estoy en el trabajo."
+    },
+    {
+      "palabra": "město",
+      "trudccion": "ciudad",
+      "traduccion": "ciudad",
+      "ipa": "/ˈmɲɛsto/",
+      "aprox": "ñesto",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "města",
+      "ejemplo": "Tohle je velké město.",
+      "ejemplo_es": "Esta es una ciudad grande."
+    },
+    {
+      "palabra": "auto",
+      "traduccion": "coche",
+      "ipa": "/ˈauto/",
+      "aprox": "auto",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "auta",
+      "ejemplo": "Tenhle auto je tam.",
+      "ejemplo_es": "Este coche está allí."
+    },
+    {
+      "palabra": "pivo",
+      "traduccion": "cerveza",
+      "ipa": "/ˈpɪvo/",
+      "aprox": "pivo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "piva",
+      "ejemplo": "Dobré pivo prosím.",
+      "ejemplo_es": "Una buena cerveza por favor."
+    },
+    {
+      "palabra": "voda",
+      "traduccion": "agua",
+      "ipa": "/ˈvoda/",
+      "aprox": "voda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vody",
+      "ejemplo": "Voda je tady.",
+      "ejemplo_es": "El agua está aquí."
+    },
+    {
+      "palabra": "ale",
+      "traduccion": "pero",
+      "ipa": "/ˈalɛ/",
+      "aprox": "ale",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jsem unavený, ale připravený.",
+      "ejemplo_es": "Estoy cansado, pero preparado."
+    },
+    {
+      "palabra": "co",
+      "traduccion": "qué",
+      "ipa": "/tsɔ/",
+      "aprox": "tso",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Co je to?",
+      "ejemplo_es": "¿Qué es esto?"
+    },
+    {
+      "palabra": "velký",
+      "traduccion": "grande",
+      "ipa": "/ˈvɛlkiː/",
+      "aprox": "velkii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "velcí",
+      "ejemplo": "Tohle město je velké.",
+      "ejemplo_es": "Esta ciudad es grande."
+    },
+    {
+      "palabra": "dobrý",
+      "traduccion": "bueno",
+      "ipa": "/ˈdobriː/",
+      "aprox": "dobrii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "dobří",
+      "ejemplo": "Tenhle hotel je dobrý.",
+      "ejemplo_es": "Este hotel es bueno."
+    }
+  ],
+  "glosario_extra": {
+    "v": {
+      "traduccion": "en",
+      "ipa": "/f/",
+      "aprox": "f"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Tady je hotel.",
+      "es": "Aquí está el hotel.",
+      "es_alt": [
+        "Aquí hay un hotel."
+      ],
+      "nota": "Uso básico de ubicación con 'tady'.",
+      "nativa": "Tohle je hotel.",
+      "nativa_es": "Esto es un hotel."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kde je restaurace?",
+      "es": "¿Dónde está el restaurante?",
+      "es_alt": [
+        "¿Dónde queda el restaurante?"
+      ],
+      "nota": "Pregunta esencial de ubicación.",
+      "nativa": "Kde máme restauraci?",
+      "nativa_es": "¿Dónde tenemos el restaurante?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tenhle cizinec je tady.",
+      "es": "Este extranjero está aquí.",
+      "es_alt": [
+        "Este extranjero se encuentra aquí."
+      ],
+      "nota": "Uso del demostrativo 'tenhle' para masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kancelář je tam.",
+      "es": "La oficina está allí.",
+      "es_alt": [
+        "La oficina queda allá."
+      ],
+      "nota": "Contraste entre tady (aquí) y tam (allí).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Co je to?",
+      "es": "¿Qué es esto?",
+      "es_alt": [
+        "¿Qué es aquello?"
+      ],
+      "nota": "Pregunta fija para identificar objetos.",
+      "nativa": "Co to je?",
+      "nativa_es": "¿Qué es eso?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nejsem unavený.",
+      "es": "No estoy cansado.",
+      "es_alt": [
+        "No me encuentro cansado."
+      ],
+      "nota": "Negación con el prefijo 'ne-' unido al verbo.",
+      "nativa": "Nejsem unavenej.",
+      "nativa_es": "No estoy cansado (coloquial)."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jsem připravený, ale unavený.",
+      "es": "Estoy preparado, pero cansado.",
+      "es_alt": [
+        "Estoy listo, pero cansado."
+      ],
+      "nota": "Uso del conector 'ale' (pero).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ty nejsi cizinec.",
+      "es": "Tú no eres extranjero.",
+      "es_alt": [
+        "Vos no sos extranjero."
+      ],
+      "nota": "Negación en segunda persona del singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jsem doma.",
+      "es": "Estoy en casa.",
+      "es_alt": [
+        "Me encuentro en mi hogar."
+      ],
+      "nota": "Expresión fija de lugar sin preposición.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kde je kavárna?",
+      "es": "¿Dónde está la cafetería?",
+      "es_alt": [
+        "¿Dónde queda la cafetería?"
+      ],
+      "nota": "Vocabulario de espacios urbanos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tohle město je velké.",
+      "es": "Esta ciudad es grande.",
+      "es_alt": [
+        "Esta urbe es grande."
+      ],
+      "nota": "Uso del demostrativo neutro 'tohle' con adjetivo.",
+      "nativa": "Tohle je velký město.",
+      "nativa_es": "Esta es una gran ciudad."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tenhle hotel je dobrý.",
+      "es": "Este hotel es bueno.",
+      "es_alt": [
+        "Este hotel está bien."
+      ],
+      "nota": "Concordancia con adjetivo masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdo je tady?",
+      "es": "¿Quién está aquí?",
+      "es_alt": [
+        "¿Quién se encuentra aquí?"
+      ],
+      "nota": "Pregunta de identidad con pronombre interrogativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nemám čas.",
+      "es": "No tengo tiempo.",
+      "es_alt": [
+        "Carezco de tiempo."
+      ],
+      "nota": "Negación del verbo 'mít' (tener).",
+      "nativa": "Nemám čas.",
+      "nativa_es": "No tengo tiempo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dobré pivo prosím.",
+      "es": "Una buena cerveza por favor.",
+      "es_alt": [
+        "Una cerveza buena por favor."
+      ],
+      "nota": "Pedido natural en hostelería.",
+      "nativa": "Jedno dobrý pivo.",
+      "nativa_es": "Una cerveza buena."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jsem v práci.",
+      "es": "Estoy en el trabajo.",
+      "es_alt": [
+        "Me encuentro trabajando."
+      ],
+      "nota": "Uso de la preposición 'v' con locativo.",
+      "nativa": "Makám.",
+      "nativa_es": "Estoy dándole duro al trabajo."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' (ser/estar)",
+      "frase_con_hueco": "Já ___ cizinec.",
+      "infinitivo": "být",
+      "palabra_objetivo": "jsem",
+      "solucion": "Já jsem cizinec.",
+      "solucion_es": "Yo soy extranjero.",
+      "soluciones_alternativas": [
+        "Jsem cizinec."
+      ],
+      "nota_gramatical": "El pronombre 'já' se puede omitir."
+    },
+    {
+      "prompt": "Conjuga en negativo para 'tú' (no ser/estar)",
+      "frase_con_hueco": "Ty ___ unavený.",
+      "infinitivo": "být",
+      "palabra_objetivo": "nejsi",
+      "solucion": "Ty nejsi unavený.",
+      "solucion_es": "Tú no estás cansado.",
+      "soluciones_alternativas": [
+        "Nejsi unavený."
+      ],
+      "nota_gramatical": "La negación 'ne-' se pega al verbo."
+    },
+    {
+      "prompt": "Conjuga para 'tú' (tener)",
+      "frase_con_hueco": "Ty ___ čas?",
+      "infinitivo": "mít",
+      "palabra_objetivo": "máš",
+      "solucion": "Ty máš čas?",
+      "solucion_es": "¿Tienes tiempo?",
+      "soluciones_alternativas": [
+        "Máš čas?"
+      ],
+      "nota_gramatical": "Pregunta directa con el verbo tener."
+    },
+    {
+      "prompt": "Conjuga en negativo para 'yo' (no tener)",
+      "frase_con_hueco": "Já ___ problém.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "nemám",
+      "solucion": "Já nemám problém.",
+      "solucion_es": "Yo no tengo problema.",
+      "soluciones_alternativas": [
+        "Nemám problém."
+      ],
+      "nota_gramatical": "Negación estándar de 'mít'."
+    },
+    {
+      "prompt": "Conjuga en negativo para 'yo' (no ser/estar)",
+      "frase_con_hueco": "Já ___ unavený.",
+      "infinitivo": "být",
+      "palabra_objetivo": "nejsem",
+      "solucion": "Já nejsem unavený.",
+      "solucion_es": "Yo no estoy cansado.",
+      "soluciones_alternativas": [
+        "Nejsem unavený."
+      ],
+      "nota_gramatical": "Forma negativa de 'jsem'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Jsem unavený.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nejsem unavený.",
+      "solucion_es": "No estoy cansado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone 'ne-' al verbo.",
+      "version_nativa": "Nejsem unavenej.",
+      "version_nativa_es": "No estoy cansado."
+    },
+    {
+      "base": "Hotel je tady.",
+      "orden": "Cambia la ubicación a 'allí'.",
+      "etiqueta": "Ubicación: tady → tam",
+      "solucion": "Hotel je tam.",
+      "solucion_es": "El hotel está allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de adverbio de lugar.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Tohle je hotel.",
+      "orden": "Cambia el sujeto a 'restaurante'.",
+      "etiqueta": "Sustitución léxica",
+      "solucion": "Tohle je restaurace.",
+      "solucion_es": "Esto es un restaurante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mantiene el demostrativo neutro.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Mám čas.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemám čas.",
+      "solucion_es": "No tengo tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo 'ne-' en el verbo 'mám'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Estoy cansado.",
+          "pista_es": "Afirmativo yo",
+          "solucion": "Jsem unavený.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No estoy cansado.",
+          "pista_es": "Negativo yo",
+          "solucion": "Nejsem unavený.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú estás cansado.",
+          "pista_es": "Afirmativo tú",
+          "solucion": "Ty jsi unavený.",
+          "soluciones_alternativas": [
+            "Jsi unavený."
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú no estás cansado.",
+          "pista_es": "Negativo tú",
+          "solucion": "Ty nejsi unavený.",
+          "soluciones_alternativas": [
+            "Nejsi unavený."
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Te encuentras en una ciudad checa y le preguntas a alguien por la ubicación de la cafetería y el hotel.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta dónde está la cafetería",
+        "keywords": [
+          "kde",
+          "kavárna"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que no estás cansado pero tienes prisa",
+        "keywords": [
+          "nejsem",
+          "unavený"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Kde je kavárna?",
+    "turnos_locales": [
+      "Kavárna je tady, vedle hotelu.",
+      "A ty jsi cizinec?",
+      "Na shledanou!"
+    ],
+    "ejemplo_nativo": "Ano, jsem cizinec, ale nejsem unavený. Děkuju!",
+    "ejemplo_nativo_es": "Sí, soy extranjero, pero no estoy cansado. ¡Gracias!"
+  },
+  "nodos": [
+    {
+      "id": "cs-u2-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u2-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u2-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u2-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u2-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Te encuentras en una ciudad checa y le preguntas a alguien por la ubicación de la cafetería y el hotel.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta dónde está la cafetería",
+            "keywords": [
+              "kde",
+              "kavárna"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que no estás cansado pero tienes prisa",
+            "keywords": [
+              "nejsem",
+              "unavený"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Kde je kavárna?",
+        "turnos_locales": [
+          "Kavárna je tady, vedle hotelu.",
+          "A ty jsi cizinec?",
+          "Na shledanou!"
+        ],
+        "ejemplo_nativo": "Ano, jsem cizinec, ale nejsem unavený. Děkuju!",
+        "ejemplo_nativo_es": "Sí, soy extranjero, pero no estoy cansado. ¡Gracias!"
+      }
+    }
+  ]
+}
