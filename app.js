@@ -1623,6 +1623,30 @@ function buildGlossaryForSentence(sentence) {
     });
   });
 
+  // Indexa palabras clave de expresiones de varias palabras presentes en la frase (ej. "v pořádku")
+  const sentenceLow = sentence.replace(/[’']/g, "'").toLowerCase();
+  const phraseWordMap = {};
+  loadedVocab.forEach(v => {
+    const phrase = (v.palabra || "").replace(/[’']/g, "'").trim();
+    const phraseLow = phrase.toLowerCase();
+    if (!phraseLow.includes(" ") || !v.traduccion || v.traduccion.startsWith("(")) return;
+    if (!sentenceLow.includes(phraseLow)) return;
+    phraseLow.split(/\s+/).forEach(w => {
+      const cw = cleanToken(w);
+      if (cw.length >= 3 && !phraseWordMap[cw]) {
+        phraseWordMap[cw] = {
+          traduccion: `${phrase} → ${v.traduccion}`,
+          ipa: v.ipa || "",
+          aprox: v.aprox || "",
+          categoria: v.categoria || "Expresión",
+          plural: v.plural || "",
+          ejemplo: v.ejemplo || "",
+          ejemplo_es: v.ejemplo_es || ""
+        };
+      }
+    });
+  });
+
   const glosario = {};
   sentence.split(/\s+/).forEach(tok => {
     const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
@@ -1640,6 +1664,8 @@ function buildGlossaryForSentence(sentence) {
       };
     } else if (verbFormsMap[clean]) {
       glosario[clean] = verbFormsMap[clean];
+    } else if (phraseWordMap[clean]) {
+      glosario[clean] = phraseWordMap[clean];
     } else if (extraGloss[clean]) {
       glosario[clean] = typeof extraGloss[clean] === "string"
         ? { traduccion: extraGloss[clean], categoria: "Vocabulario" }
@@ -2549,23 +2575,28 @@ function getNodeVocabSlice(unit, node) {
 function getBlockSentences(unit, node) {
   const all = getUnitSentences(unit);
   const rol = node.rol || "";
-  let filtered = all;
-
-  if (rol === "bloque_1") {
-    const b1 = all.filter(f => Number(f.bloque) === 1);
-    if (b1.length >= 6) filtered = b1;
-  } else if (rol === "bloque_2") {
-    const b12 = all.filter(f => Number(f.bloque) <= 2);
-    if (b12.length >= 8) filtered = b12;
-  }
-
   const recentSet = new Set(state.recentSentences);
-  return shuffle(filtered).sort((a, b) => {
+
+  const sortPool = (arr) => shuffle(arr).sort((a, b) => {
     const recA = recentSet.has(normalize(a.objetivo)) ? 1 : 0;
     const recB = recentSet.has(normalize(b.objetivo)) ? 1 : 0;
     if (recA !== recB) return recA - recB;
     return countUnknownWords(a.objetivo) - countUnknownWords(b.objetivo);
   });
+
+  const targetBlock = rol === "bloque_1" ? 1 : rol === "bloque_2" ? 2 : rol === "bloque_3" ? 3 : 0;
+  if (!targetBlock) return sortPool(all);
+
+  const current = sortPool(all.filter(f => Number(f.bloque) === targetBlock));
+  if (!current.length) return sortPool(all);
+
+  // En Bloque 1, solo frases estrictamente de Bloque 1
+  if (targetBlock === 1) return current;
+
+  // En Bloques 2 y 3, prioriza el bloque actual y añade ~30% de repaso de bloques previos
+  const prev = sortPool(all.filter(f => Number(f.bloque) >= 1 && Number(f.bloque) < targetBlock));
+  const reviewLimit = Math.max(2, Math.round(current.length * 0.3));
+  return [...current, ...prev.slice(0, reviewLimit)];
 }
 
 function composeNodeRoundExercises(unit, node, roundNum) {
@@ -3842,7 +3873,7 @@ async function evaluateWithGeminiAI(rawInput, ex) {
 Sentence with blank: "${ex.frase_con_hueco}"${ex.infinitivo ? ` (requested verb: ${ex.infinitivo})` : ""}
 Resulting sentence: "${filled}"
 Reference word: "${ex.palabra_objetivo || ex.solucion}"
-If the student's answer completes the blank naturally and grammatically, ALWAYS set "veredicto": "correcto".`;
+If the student's answer completes the blank naturally, grammatically AND matches the exact meaning/person of the prompt, set "veredicto": "correcto". Otherwise set "incorrecto".
   } else if (isToUiLang) {
     extraRules = `TRANSLATION INTO ${uiLangName.toUpperCase()}: If the student's answer accurately conveys the meaning of the ${state.course.idioma_nombre} sentence, set "veredicto": "correcto". Always return empty strings for "version_nativa", "version_nativa_es", and "traduccion_es".`;
   }
@@ -4228,6 +4259,7 @@ Context: ${conv.contexto_es}
 Missions: ${JSON.stringify(misiones)}
 Completed: ${JSON.stringify(state.completedMissions)}
 History: ${JSON.stringify(state.chatLog)}
+ONLY mark a mission ID in misiones_cumplidas_ids if the USER (role: "user") explicitly said it. Never credit the user for things the assistant said. Never use Spanish punctuation (¿, ¡) in ${state.course.idioma_nombre}.
 Return ONLY JSON (write resumen_es and version_nativa_es in ${uiLangName}):
 {"respuesta_bot":"...","misiones_cumplidas_ids":[],"charla_terminada":false,"resumen_es":"...","version_nativa":"...","version_nativa_es":"translation in ${uiLangName}"}`;
       const res = await fetch(url, {
