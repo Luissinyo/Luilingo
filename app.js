@@ -1,5 +1,19 @@
 const OFFLINE_CACHE_NAME = "Luilingo-offline-v1";
 
+const GEMINI_PROXY_URL = "https://luilingo-proxy.lmartineztorralba183.workers.dev";
+
+function getGeminiUrl(model) {
+  const m = encodeURIComponent(model || state.aiModel);
+  const userKey = (state.aiKey || "").trim();
+  return userKey
+    ? `https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${encodeURIComponent(userKey)}`
+    : `${GEMINI_PROXY_URL}/v1beta/models/${m}:generateContent`;
+}
+
+function hasAI() {
+  return Boolean((state.aiKey || "").trim() || GEMINI_PROXY_URL);
+}
+
 const SRS_INTERVALS_MS = {
   1: 24 * 3600 * 1000,       // Caja 1: 1 día
   2: 3 * 24 * 3600 * 1000,   // Caja 2: 3 días
@@ -722,10 +736,10 @@ async function ensureContentTranslations(texts = []) {
     }
   });
 
-  if (!missing.length || !state.aiKey || !navigator.onLine) return false;
+  if (!missing.length || !hasAI() || !navigator.onLine) return false;
 
   const targetName = UI_LANG_META[targetLang]?.name || targetLang;
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+  const url = getGeminiUrl(state.aiModel);
 
   let updated = false;
   for (let i = 0; i < missing.length; i += 60) {
@@ -789,7 +803,7 @@ function collectUnitTranslatableTexts(unit) {
 async function syncAllVisibleTranslations(showHintIfNoKey = false) {
   state.contentDict = loadContentDict(state.uiLang);
   if (state.uiLang === "es") return;
-  if (!state.aiKey) {
+  if (!hasAI()) {
     if (showHintIfNoKey) showToast(t("ai_needed_i18n"), "warn", 3800);
     return;
   }
@@ -1187,7 +1201,7 @@ function formatConjugationCell(raiz = "", terminacion = "") {
 
 function updateAiButtonUI() {
   if (!el.btnAiSettings) return;
-  el.btnAiSettings.classList.toggle("ai-active-btn", Boolean(state.aiKey));
+  el.btnAiSettings.classList.toggle("ai-active-btn", Boolean(hasAI()));
   el.btnAiSettings.textContent = "⚙️";
 }
 
@@ -2119,8 +2133,7 @@ function saveProgressiveNodeContent(unit, node) {
 
   const existingIdx = state.notebook.findIndex(item => item.id === unit.id);
   const allVerbs = Array.isArray(unit.verbos) ? unit.verbos : [];
-  const verbsToShow = unit.verbos || [];
-  if (node.rol === "bloque_1" && allVerbs.length > 1) unlockedVerbs = allVerbs.slice(0, 1);
+  const unlockedVerbs = allVerbs;
 
   const prevEntry = existingIdx >= 0 ? state.notebook[existingIdx] : null;
   const mergedVerbs = prevEntry && (prevEntry.verbos?.length || 0) > unlockedVerbs.length
@@ -3815,7 +3828,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
 }
 
 async function evaluateWithGeminiAI(rawInput, ex) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+  const url = getGeminiUrl(state.aiModel);
   const isToUiLang = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
   const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
@@ -4002,7 +4015,7 @@ async function checkAnswer() {
 
   const localEval = runLocalPedagogicalEval(rawInput, compareTarget, ex);
 
-  if (state.aiKey && navigator.onLine && !isWordBank) {
+  if (hasAI() && navigator.onLine && !isWordBank) {
     el.feedbackTitle.textContent = "🤖 ...";
     el.diffOutput.innerHTML = escapeHtml(rawInput);
     el.feedbackExplanation.innerHTML = "";
@@ -4205,11 +4218,11 @@ async function handleChatSubmit() {
   });
   renderMissionsBar(misiones);
 
-  if (state.aiKey && navigator.onLine) {
+  if (hasAI() && navigator.onLine) {
     el.btnSendChat.disabled = true;
     const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
     try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(state.aiModel)}:generateContent?key=${encodeURIComponent(state.aiKey)}`;
+      const url = getGeminiUrl(state.aiModel);
       const prompt = `You are a native ${state.course.idioma_nombre} speaker in a brief practical chat.
 Context: ${conv.contexto_es}
 Missions: ${JSON.stringify(misiones)}
@@ -4785,9 +4798,9 @@ function setupEventListeners() {
     if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
     if (sfxEl) sfxEl.checked = isSfxEnabled();
-    el.aiApiKeyInput.value = state.aiKey;
+    el.aiApiKeyInput.value = state.aiKey();
     el.aiModelSelect.value = state.aiModel;
-    el.aiStatusMsg.textContent = state.aiKey ? "🤖 IA" : "Offline";
+    el.aiStatusMsg.textContent = hasAI() ? "🤖 IA" : "Offline";
     el.aiModal.classList.remove("hidden");
   });
 
@@ -4796,7 +4809,7 @@ function setupEventListeners() {
     localStorage.setItem("lc_ui_lang", state.uiLang);
     applyTranslations();
     populateVoiceSelector();
-    if (state.uiLang !== "es" && state.aiKey) showToast(t("translating_content"), "info", 2200);
+    if (state.uiLang !== "es" && hasAI()) showToast(t("translating_content"), "info", 2200);
     await syncAllVisibleTranslations(true);
     renderRoadmap();
     renderNotebook();
@@ -4836,7 +4849,7 @@ function setupEventListeners() {
     localStorage.setItem("lc_voices_by_lang", JSON.stringify(state.selectedVoicesByLang));
     const key = el.aiApiKeyInput.value.trim();
     if (key) {
-      state.aiKey = key;
+      state.aiKey() = key;
       state.aiModel = el.aiModelSelect.value;
       localStorage.setItem("lc_gemini_key", key);
       localStorage.setItem("lc_gemini_model", state.aiModel);
@@ -4844,7 +4857,7 @@ function setupEventListeners() {
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
 
-    if (state.uiLang !== "es" && state.aiKey) {
+    if (state.uiLang !== "es" && hasAI()) {
       showToast(t("translating_content"), "info", 2200);
       await syncAllVisibleTranslations(false);
       renderRoadmap();
@@ -4855,7 +4868,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
-    state.aiKey = "";
+    state.hasAI = "";
     localStorage.removeItem("lc_gemini_key");
     el.aiApiKeyInput.value = "";
     updateAiButtonUI();
