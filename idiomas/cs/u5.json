@@ -1,0 +1,863 @@
+{
+  "id": "cs-u5",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 5: Gustos, preferencias y conectores",
+  "descripcion": "Expresa tus gustos y une frases con conectores esenciales en checo.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Para decir que algo te gusta en checo se usa el verbo 'mít' (tener) junto con el adjetivo 'rád' (si quien habla o el sujeto es hombre) o 'ráda' (si es mujer). Los conectores unen ideas y casi siempre van precedidos de una coma en la escritura.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Gustos básicos: mít rád / ráda",
+        "formula": "[mít conjugado] + rád (hombre) / ráda (mujer) + [objeto]",
+        "ejemplos": [
+          "Mám rád čaj. (Me gusta el té. [habla un hombre])",
+          "Mám ráda kávu. (Me gusta el café. [habla una mujer])"
+        ],
+        "excepcion": "Para negar, el prefijo ne- se une siempre al verbo mít: 'nemám rád' / 'nemám ráda'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Explicar razones con 'protože' (porque)",
+        "formula": "[Frase 1] + , protože + [Frase 2]",
+        "ejemplos": [
+          "Nejím maso, protože nechci. (No como carne porque no quiero.)",
+          "Mám rád sport, protože je fajn. (Me gusta el deporte porque está bien.)"
+        ],
+        "excepcion": "En checo es obligatorio poner una coma antes de 'protože' y 'ale'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntar 'proč' y preferir con 'raději'",
+        "formula": "Proč + [verbo]...? / [mít] + raději + [objeto]",
+        "ejemplos": [
+          "Proč nepiješ víno? (¿Por qué no bebes vino?)",
+          "Mám raději kávu. (Prefiero el café.)"
+        ],
+        "excepcion": "'Raději' no cambia según el género de la persona, sirve igual para hombres y mujeres."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "a",
+        "funcion": "Une elementos afines (y)",
+        "uso": "Mám rád čaj a kávu."
+      },
+      {
+        "palabra": "ale",
+        "funcion": "Introduce un contraste (pero)",
+        "uso": "Mám rád film, ale nemám čas."
+      },
+      {
+        "palabra": "nebo",
+        "funcion": "Presenta alternativas (o)",
+        "uso": "Chceš čaj, nebo víno?"
+      },
+      {
+        "palabra": "protože",
+        "funcion": "Indica causa o justificación (porque)",
+        "uso": "Dnes nejím, protože nemám hlad."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "mít rád",
+      "traduccion": "gustar / querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo masc.)",
+          "forma": "mám rád",
+          "ejemplo": "Mám rád dobrý čaj.",
+          "ejemplo_es": "Me gusta el buen té."
+        },
+        {
+          "persona": "Já (yo fem.)",
+          "forma": "mám ráda",
+          "ejemplo": "Mám ráda kávu.",
+          "ejemplo_es": "Me gusta el café."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "máš rád / ráda",
+          "ejemplo": "Máš rád sport?",
+          "ejemplo_es": "¿Te gusta el deporte?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "má rád / ráda",
+          "ejemplo": "On má rád filmy.",
+          "ejemplo_es": "A él le gustan las películas."
+        },
+        {
+          "persona": "My (nosotros/-as)",
+          "forma": "máme rádi",
+          "ejemplo": "Máme rádi pizzu.",
+          "ejemplo_es": "Nos gusta la pizza."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "máte rádi / rád / ráda",
+          "ejemplo": "Máte rádi hudbu?",
+          "ejemplo_es": "¿Os gusta la música?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "mají rádi",
+          "ejemplo": "Oni mají rádi psy.",
+          "ejemplo_es": "A ellos les gustan los perros."
+        }
+      ]
+    },
+    {
+      "infinitivo": "jíst",
+      "traduccion": "comer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "jím",
+          "ejemplo": "Dnes jím doma.",
+          "ejemplo_es": "Hoy como en casa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "jíš",
+          "ejemplo": "Co teď jíš?",
+          "ejemplo_es": "¿Qué estás comiendo ahora?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "jí",
+          "ejemplo": "Ona jí jídlo v jídelně.",
+          "ejemplo_es": "Ella come comida en el comedor."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "jíme",
+          "ejemplo": "Dnes jíme pizzu.",
+          "ejemplo_es": "Hoy comemos pizza."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "jíte",
+          "ejemplo": "Jíte často maso?",
+          "ejemplo_es": "¿Coméis a menudo carne?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "jedí",
+          "ejemplo": "Oni jedí málo.",
+          "ejemplo_es": "Ellos comen poco."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rád",
+      "traduccion": "con agrado (masculino)",
+      "ipa": "/raːt/",
+      "aprox": "raat",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "rádi",
+      "ejemplo": "Jsem rád tady.",
+      "ejemplo_es": "Estoy contento aquí."
+    },
+    {
+      "palabra": "ráda",
+      "traduccion": "con agrado (femenino)",
+      "ipa": "/ˈraːda/",
+      "aprox": "rada",
+      "categoria": "Adjetivo",
+      "genero": "f",
+      "plural": "rády",
+      "ejemplo": "Jsem ráda doma.",
+      "ejemplo_es": "Estoy contenta en casa."
+    },
+    {
+      "palabra": "nebo",
+      "traduccion": "o",
+      "ipa": "/ˈnɛbo/",
+      "aprox": "nebo",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Káva, nebo čaj?",
+      "ejemplo_es": "¿Café o té?"
+    },
+    {
+      "palabra": "hudba",
+      "traduccion": "música",
+      "ipa": "/ˈhudba/",
+      "aprox": "judba",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "hudby",
+      "ejemplo": "Hudba je dobrá.",
+      "ejemplo_es": "La música es buena."
+    },
+    {
+      "palabra": "víno",
+      "traduccion": "vino",
+      "ipa": "/ˈviːno/",
+      "aprox": "viino",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "vína",
+      "ejemplo": "Mám rád bílé víno.",
+      "ejemplo_es": "Me gusta el vino blanco."
+    },
+    {
+      "palabra": "film",
+      "traduccion": "película",
+      "ipa": "/fɪlm/",
+      "aprox": "film",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "filmy",
+      "ejemplo": "Tento film je dobrý.",
+      "ejemplo_es": "Esta película es buena."
+    },
+    {
+      "palabra": "číst",
+      "traduccion": "leer",
+      "ipa": "/t͡ʃiːst/",
+      "aprox": "chiist",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci číst knihu.",
+      "ejemplo_es": "Quiero leer un libro."
+    },
+    {
+      "palabra": "protože",
+      "traduccion": "porque",
+      "ipa": "/ˈprotoʒɛ/",
+      "aprox": "protozhe",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejsem tam, protože pracuju.",
+      "ejemplo_es": "No estoy allí porque trabajo."
+    },
+    {
+      "palabra": "jíst",
+      "traduccion": "comer",
+      "ipa": "/jiːst/",
+      "aprox": "yiist",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Teď chci jíst.",
+      "ejemplo_es": "Ahora quiero comer."
+    },
+    {
+      "palabra": "maso",
+      "traduccion": "carne",
+      "ipa": "/ˈmaso/",
+      "aprox": "maso",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "masa",
+      "ejemplo": "Maso je hotovo.",
+      "ejemplo_es": "La carne está lista."
+    },
+    {
+      "palabra": "pizza",
+      "traduccion": "pizza",
+      "ipa": "/ˈpɪt͡sa/",
+      "aprox": "pitsa",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "pizzy",
+      "ejemplo": "Pizza je tady.",
+      "ejemplo_es": "La pizza está aquí."
+    },
+    {
+      "palabra": "sport",
+      "traduccion": "deporte",
+      "ipa": "/sport/",
+      "aprox": "sport",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "sporty",
+      "ejemplo": "Sport je práce.",
+      "ejemplo_es": "El deporte es trabajo."
+    },
+    {
+      "palabra": "rádi",
+      "traduccion": "con agrado (plural)",
+      "ipa": "/ˈraːɟɪ/",
+      "aprox": "raadii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "rádi",
+      "ejemplo": "Máme rádi Prahu.",
+      "ejemplo_es": "Nos gusta Praga."
+    },
+    {
+      "palabra": "pes",
+      "traduccion": "perro",
+      "ipa": "/pɛs/",
+      "aprox": "pes",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "psi",
+      "ejemplo": "Pes je doma.",
+      "ejemplo_es": "El perro está en casa."
+    },
+    {
+      "palabra": "kočka",
+      "traduccion": "gato",
+      "ipa": "/ˈkot͡ʃka/",
+      "aprox": "kochka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "kočky",
+      "ejemplo": "Kočka je tamhle.",
+      "ejemplo_es": "El gato está por allá."
+    },
+    {
+      "palabra": "poslouchat",
+      "traduccion": "escuchar",
+      "ipa": "/ˈposlou̯xat/",
+      "aprox": "poslouxat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rád poslouchám.",
+      "ejemplo_es": "Escucho con agrado."
+    },
+    {
+      "palabra": "proč",
+      "traduccion": "por qué",
+      "ipa": "/prot͡ʃ/",
+      "aprox": "proch",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Proč jsi tady?",
+      "ejemplo_es": "¿Por qué estás aquí?"
+    },
+    {
+      "palabra": "raději",
+      "traduccion": "preferiblemente / mejor",
+      "ipa": "/ˈraɟɛjɪ/",
+      "aprox": "radielli",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mám raději čaj.",
+      "ejemplo_es": "Prefiero el té."
+    },
+    {
+      "palabra": "klasický",
+      "traduccion": "clásico",
+      "ipa": "/ˈklasɪt͡skiː/",
+      "aprox": "klasitskii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "klasičtí",
+      "ejemplo": "Klasický film je dobrý.",
+      "ejemplo_es": "La película clásica es buena."
+    },
+    {
+      "palabra": "moderní",
+      "traduccion": "moderno",
+      "ipa": "/ˈmodɛrniː/",
+      "aprox": "modernii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "moderní",
+      "ejemplo": "To je moderní auto.",
+      "ejemplo_es": "Ese es un coche moderno."
+    }
+  ],
+  "glosario_extra": {
+    "hudbu": {
+      "traduccion": "música (en acusativo)",
+      "ipa": "/ˈhudbu/",
+      "aprox": "judbu"
+    },
+    "kávu": {
+      "traduccion": "café (en acusativo)",
+      "ipa": "/ˈkaːvu/",
+      "aprox": "kaavu"
+    },
+    "knihu": {
+      "traduccion": "libro (en acusativo)",
+      "ipa": "/ˈkɲɪhu/",
+      "aprox": "kñiju"
+    },
+    "pizzu": {
+      "traduccion": "pizza (en acusativo)",
+      "ipa": "/ˈpɪt͡su/",
+      "aprox": "pitsu"
+    },
+    "kočku": {
+      "traduccion": "gato (en acusativo)",
+      "ipa": "/ˈkot͡ʃku/",
+      "aprox": "kochku"
+    },
+    "psa": {
+      "traduccion": "perro (en acusativo)",
+      "ipa": "/psa/",
+      "aprox": "psa"
+    },
+    "klasickou": {
+      "traduccion": "clásica (acusativo femenino)",
+      "ipa": "/ˈklasɪt͡skou̯/",
+      "aprox": "klasitskou"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Mám rád čaj a kávu.",
+      "es": "Me gusta el té y el café.",
+      "es_alt": [
+        "A mí me gusta el té y el café."
+      ],
+      "nota": "Quien habla es hombre ('rád'). Para mujer sería 'mám ráda'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Máš ráda víno, nebo pivo?",
+      "es": "¿Te gusta el vino o la cerveza?",
+      "es_alt": [
+        "¿Prefieres vino o cerveza?"
+      ],
+      "nota": "Se dirige a una mujer ('ráda').",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nemám rád kávu, ale chci čaj.",
+      "es": "No me gusta el café, pero quiero té.",
+      "es_alt": [
+        "No me agrada el café, pero quiero té."
+      ],
+      "nota": "Lleva coma antes del conector 'ale'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mám ráda tento film.",
+      "es": "Me gusta esta película.",
+      "es_alt": [
+        "A mí me gusta esta película."
+      ],
+      "nota": "Forma femenina de primera persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dnes chci číst doma.",
+      "es": "Hoy quiero leer en casa.",
+      "es_alt": [
+        "Hoy me apetece leer en casa."
+      ],
+      "nota": "Combinación del verbo modal chtít con infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mám rád sport, ale nemám čas.",
+      "es": "Me gusta el deporte, pero no tengo tiempo.",
+      "es_alt": [
+        "Me agradan los deportes, pero me falta tiempo."
+      ],
+      "nota": "Contraste claro con conector 'ale'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nos gusta la pizza.",
+      "es": "Máme rádi pizzu.",
+      "es_alt": [],
+      "nota": "En plural masculino/mixto se usa 'rádi'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nejím maso, protože nechci.",
+      "es": "No como carne porque no quiero.",
+      "es_alt": [
+        "No consumo carne porque no me apetece."
+      ],
+      "nota": "Coma obligatoria antes de 'protože'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chceš dnes jíst maso, nebo pizzu?",
+      "es": "¿Quieres comer carne o pizza hoy?",
+      "es_alt": [
+        "¿Hoy quieres comer carne o pizza?"
+      ],
+      "nota": "Pregunta de opción con 'nebo'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pes je doma, protože tam má jídlo.",
+      "es": "El perro está en casa porque allí tiene comida.",
+      "es_alt": [
+        "El perro se queda en casa porque tiene comida allí."
+      ],
+      "nota": "Frase coordinada de causa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Proč nechceš poslouchat hudbu?",
+      "es": "¿Por qué no quieres escuchar música?",
+      "es_alt": [
+        "¿Por qué no deseas oír música?"
+      ],
+      "nota": "'Proč' inicia la pregunta causal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mám rád psa, ale nemám rád kočku.",
+      "es": "Me gusta el perro, pero no me gusta el gato.",
+      "es_alt": [
+        "Me gustan los perros, pero no los gatos."
+      ],
+      "nota": "Tanto 'pes' como 'kočka' pasan a acusativo por ser objetos directos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mám raději moderní hudbu.",
+      "es": "Prefiero la música moderna.",
+      "es_alt": [
+        "Me gusta más la música moderna."
+      ],
+      "nota": "'Mít raději' expresa preferencia comparativa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Poslouchám klasickou hudbu, protože mám čas.",
+      "es": "Escucho música clásica porque tengo tiempo.",
+      "es_alt": [
+        "Oigo música clásica porque dispongo de tiempo."
+      ],
+      "nota": "Causa explicada de forma natural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Proč máš raději čaj?",
+      "es": "¿Por qué prefieres el té?",
+      "es_alt": [
+        "¿Por qué te gusta más el té?"
+      ],
+      "nota": "Pregunta directa sobre preferencias.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dnes nechci poslouchat hudbu, chci číst knihu.",
+      "es": "Hoy no quiero escuchar música, quiero leer un libro.",
+      "es_alt": [
+        "Hoy no me apetece oír música, prefiero leer un libro."
+      ],
+      "nota": "Alternativa de planes en estilo natural.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga 'mít rád' para Já (hombre) ('Me gusta el café')",
+      "frase_con_hueco": "Já ___ kávu.",
+      "infinitivo": "mít rád",
+      "palabra_objetivo": "mám rád",
+      "solucion": "Já mám rád kávu.",
+      "solucion_es": "A mí me gusta el café.",
+      "soluciones_alternativas": [
+        "Mám rád kávu."
+      ],
+      "nota_gramatical": "Para un hombre se usa 'mám rád'."
+    },
+    {
+      "prompt": "Conjuga 'mít rád' para Ty (mujer) ('¿Te gusta el té?')",
+      "frase_con_hueco": "___ čaj?",
+      "infinitivo": "mít rád",
+      "palabra_objetivo": "Máš ráda",
+      "solucion": "Máš ráda čaj?",
+      "solucion_es": "¿Te gusta el té?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con una mujer se usa la forma 'ráda'."
+    },
+    {
+      "prompt": "Conjuga 'jíst' para Já ('Como hoy en casa')",
+      "frase_con_hueco": "Dnes ___ doma.",
+      "infinitivo": "jíst",
+      "palabra_objetivo": "jím",
+      "solucion": "Dnes jím doma.",
+      "solucion_es": "Hoy como en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La primera persona singular de jíst es irregular: jím."
+    },
+    {
+      "prompt": "Conjuga 'jíst' para My ('Comemos pizza')",
+      "frase_con_hueco": "My ___ pizzu.",
+      "infinitivo": "jíst",
+      "palabra_objetivo": "jíme",
+      "solucion": "My jíme pizzu.",
+      "solucion_es": "Nosotros comemos pizza.",
+      "soluciones_alternativas": [
+        "Jíme pizzu."
+      ],
+      "nota_gramatical": "Primera persona plural: jíme."
+    },
+    {
+      "prompt": "Conjuga 'poslouchat' para Já ('Escucho música')",
+      "frase_con_hueco": "___ hudbu.",
+      "infinitivo": "poslouchat",
+      "palabra_objetivo": "Poslouchám",
+      "solucion": "Poslouchám hudbu.",
+      "solucion_es": "Escucho música.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular de primera conjugación: poslouchám."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Mám rád pivo.",
+      "orden": "Pasa a negación (habla un hombre)",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemám rád pivo.",
+      "solucion_es": "No me gusta la cerveza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone el prefijo ne- al verbo mít.",
+      "version_nativa": "Pivo moc nemusím.",
+      "version_nativa_es": "La cerveza no me hace mucha gracia."
+    },
+    {
+      "base": "Mám ráda víno.",
+      "orden": "Cambia a preferencia usando raději",
+      "etiqueta": "Gusto → Preferencia",
+      "solucion": "Mám raději víno.",
+      "solucion_es": "Prefiero el vino.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Raději' sustituye a 'rád/ráda' para expresar mayor gusto.",
+      "version_nativa": "Radši mám víno.",
+      "version_nativa_es": "Prefiero más bien el vino."
+    },
+    {
+      "base": "Jím maso.",
+      "orden": "Convierte en pregunta para Ty",
+      "etiqueta": "Declarativa → Pregunta",
+      "solucion": "Jíš maso?",
+      "solucion_es": "¿Comes carne?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se cambia la terminación verbal de -m a -š.",
+      "version_nativa": "Dáš si maso?",
+      "version_nativa_es": "¿Te apetece carne?"
+    },
+    {
+      "base": "Mám rád film a hudbu.",
+      "orden": "Cambia el conector 'a' por 'nebo'",
+      "etiqueta": "Unión → Alternativa",
+      "solucion": "Mám rád film, nebo hudbu?",
+      "solucion_es": "¿Me gusta la película o la música?",
+      "soluciones_alternativas": [
+        "Mám rád film nebo hudbu."
+      ],
+      "nota_gramatical": "'Nebo' marca elección exclusiva o alternativa.",
+      "version_nativa": "Mám rád film i hudbu.",
+      "version_nativa_es": "Me gusta tanto el cine como la música."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Me gusta (habla hombre)",
+          "pista_es": "Primera persona masc.",
+          "solucion": "Mám rád",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No me gusta (habla hombre)",
+          "pista_es": "Negación con prefijo ne-",
+          "solucion": "Nemám rád",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Me gusta (habla mujer)",
+          "pista_es": "Terminación femenina en -a",
+          "solucion": "Mám ráda",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nos gusta (plural)",
+          "pista_es": "Forma plural en -i",
+          "solucion": "Máme rádi",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás charlando con un colega checo en una cafetería sobre lo que os gusta comer y hacer en el tiempo libre.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di si te gusta más el café o el té y pregunta qué prefiere él",
+        "keywords": [
+          "mám",
+          "raději",
+          "káva",
+          "čaj"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica si comes carne o pizza y por qué",
+        "keywords": [
+          "jím",
+          "protože",
+          "maso",
+          "pizza"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona qué tipo de música te gusta escuchar",
+        "keywords": [
+          "poslouchám",
+          "hudba",
+          "rád"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Dáš si kávu, nebo čaj?",
+    "turnos_locales": [
+      "Já mám také rád kávu. A co jídlo, jíš rád maso, nebo raději pizzu?",
+      "To je fajn! A co děláš večer, posloucháš rád hudbu?",
+      "Super, to máme podobně! Tak na shledanou zítra."
+    ],
+    "ejemplo_nativo": "Mám raději kávu, protože čaj moc nepiju. Dnes jím raději pizzu, protože maso nechci, a večer rád poslouchám moderní hudbu.",
+    "ejemplo_nativo_es": "Prefiero el café, porque té no bebo mucho. Hoy prefiero comer pizza porque no quiero carne, y por la noche me gusta escuchar música moderna."
+  },
+  "nodos": [
+    {
+      "id": "cs-u5-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u5-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u5-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u5-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u5-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás charlando con un colega checo en una cafetería sobre lo que os gusta comer y hacer en el tiempo libre.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di si te gusta más el café o el té y pregunta qué prefiere él",
+            "keywords": [
+              "mám",
+              "raději",
+              "káva",
+              "čaj"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica si comes carne o pizza y por qué",
+            "keywords": [
+              "jím",
+              "protože",
+              "maso",
+              "pizza"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona qué tipo de música te gusta escuchar",
+            "keywords": [
+              "poslouchám",
+              "hudba",
+              "rád"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Dáš si kávu, nebo čaj?",
+        "turnos_locales": [
+          "Já mám také rád kávu. A co jídlo, jíš rád maso, nebo raději pizzu?",
+          "To je fajn! A co děláš večer, posloucháš rád hudbu?",
+          "Super, to máme podobně! Tak na shledanou zítra."
+        ],
+        "ejemplo_nativo": "Mám raději kávu, protože čaj moc nepiju. Dnes jím raději pizzu, protože maso nechci, a večer rád poslouchám moderní hudbu.",
+        "ejemplo_nativo_es": "Prefiero el café, porque té no bebo mucho. Hoy prefiero comer pizza porque no quiero carne, y por la noche me gusta escuchar música moderna."
+      }
+    }
+  ]
+}

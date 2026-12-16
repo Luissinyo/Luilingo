@@ -1,0 +1,748 @@
+{
+  "id": "cs-u4",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 4: Querer, necesitar y pedir cosas",
+  "descripcion": "Aprende a expresar deseos, necesidades y pedir consumiciones o ayuda.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "En checo, los sustantivos femeninos que terminan en -a cambian su final a -u cuando son objeto directo de un verbo como 'querer' o 'necesitar'. Además, el pronombre personal suele omitirse.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El verbo querer (chtít)",
+        "formula": "chci, chceš, chce + objeto (-u)",
+        "ejemplos": [
+          "Chci kávu (Quiero café)",
+          "Chceš vodu? (¿Quieres agua?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "El verbo necesitar (potřebovat)",
+        "formula": "potřebuju / potřebuji + objeto",
+        "ejemplos": [
+          "Potřebuju čas (Necesito tiempo)",
+          "Potřebuju peníze (Necesito dinero)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "La negación y cortesía",
+        "formula": "ne- + verbo + prosím",
+        "ejemplos": [
+          "Nechci kávu, prosím (No quiero café, por favor)",
+          "Neznám to (No lo conozco)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Já chci také vodu."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "chtít",
+      "traduccion": "querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "chci",
+          "ejemplo": "Chci kávu.",
+          "ejemplo_es": "Quiero café."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "chceš",
+          "ejemplo": "Chceš vodu?",
+          "ejemplo_es": "¿Quieres agua?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "chce",
+          "ejemplo": "Ona chce čas.",
+          "ejemplo_es": "Ella quiere tiempo."
+        }
+      ]
+    },
+    {
+      "infinitivo": "potřebovat",
+      "traduccion": "necesitar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "potřebuju",
+          "ejemplo": "Potřebuju peníze.",
+          "ejemplo_es": "Necesito dinero."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "potřebuješ",
+          "ejemplo": "Potřebuješ auto?",
+          "ejemplo_es": "¿Necesites coche?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "potřebuje",
+          "ejemplo": "Ona potřebuje dům.",
+          "ejemplo_es": "Ella necesita casa."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chci",
+      "traduccion": "quiero",
+      "ipa": "/xtsɪ/",
+      "aprox": "jtsi",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci kávu.",
+      "ejemplo_es": "Quiero café."
+    },
+    {
+      "palabra": "chceš",
+      "traduccion": "quieres",
+      "ipa": "/xtsɛʃ/",
+      "aprox": "chtsesh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chceš vodu?",
+      "ejemplo_es": "¿Quieres agua?"
+    },
+    {
+      "palabra": "chce",
+      "traduccion": "quiere",
+      "ipa": "/xtsɛ/",
+      "aprox": "chtse",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pán chce lístek.",
+      "ejemplo_es": "El señor quiere un billete."
+    },
+    {
+      "palabra": "potřebuju",
+      "traduccion": "necesito",
+      "ipa": "/potr̝ɛbuju/",
+      "aprox": "potrzebuyu",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potřebuju čas.",
+      "ejemplo_es": "Necesito tiempo."
+    },
+    {
+      "palabra": "potřebuješ",
+      "traduccion": "necesitas",
+      "ipa": "/potr̝ɛbujɛʃ/",
+      "aprox": "potrzebuyesh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potřebuješ pomoc?",
+      "ejemplo_es": "¿Necesitas ayuda?"
+    },
+    {
+      "palabra": "pomoc",
+      "traduccion": "ayuda",
+      "ipa": "/pomots/",
+      "aprox": "pomots",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pomoci",
+      "ejemplo": "Potřebuju pomoc.",
+      "ejemplo_es": "Necesito ayuda."
+    },
+    {
+      "palabra": "pivo",
+      "traduccion": "cerveza",
+      "ipa": "/pɪvo/",
+      "aprox": "pivo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "piva",
+      "ejemplo": "Chci pivo.",
+      "ejemplo_es": "Quiero una cerveza."
+    },
+    {
+      "palabra": "čaj",
+      "traduccion": "té",
+      "ipa": "/tʃaj/",
+      "aprox": "chay",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "čaje",
+      "ejemplo": "Chci čaj.",
+      "ejemplo_es": "Quiero té."
+    },
+    {
+      "palabra": "jídlo",
+      "traduccion": "comida",
+      "ipa": "/jiːdlo/",
+      "aprox": "yidlo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "jídla",
+      "ejemplo": "Potřebuju jídlo.",
+      "ejemplo_es": "Necesito comida."
+    },
+    {
+      "palabra": "jídelna",
+      "traduccion": "comedor",
+      "ipa": "/jiːdɛlna/",
+      "aprox": "yidelna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "jídelny",
+      "ejemplo": "Tady je jídelna.",
+      "ejemplo_es": "Aquí está el comedor."
+    },
+    {
+      "palabra": "pult",
+      "traduccion": "mostrador",
+      "ipa": "/pult/",
+      "aprox": "pult",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pulty",
+      "ejemplo": "Pán je tady u pultu.",
+      "ejemplo_es": "El señor está aquí en el mostrador."
+    },
+    {
+      "palabra": "účet",
+      "traduccion": "cuenta",
+      "ipa": "/uːtʃɛt/",
+      "aprox": "uchet",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "účty",
+      "ejemplo": "Chci účet, prosím.",
+      "ejemplo_es": "Quiero la cuenta, por favor."
+    },
+    {
+      "palabra": "koruna",
+      "traduccion": "corona (moneda)",
+      "ipa": "/koruna/",
+      "aprox": "koruna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "koruny",
+      "ejemplo": "Tady jsou peníze.",
+      "ejemplo_es": "Aquí está el dinero."
+    },
+    {
+      "palabra": "doktor",
+      "traduccion": "médico",
+      "ipa": "/doktor/",
+      "aprox": "doktor",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "doktoři",
+      "ejemplo": "Potřebuju doktora.",
+      "ejemplo_es": "Necesito un médico."
+    },
+    {
+      "palabra": "nechci",
+      "traduccion": "no quiero",
+      "ipa": "/nɛxtsɪ/",
+      "aprox": "nechtsi",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nechci pivo.",
+      "ejemplo_es": "No quiero cerveza."
+    },
+    {
+      "palabra": "nepotřebuju",
+      "traduccion": "no necesito",
+      "ipa": "/nɛpotr̝ɛbuju/",
+      "aprox": "nepotrzebuyu",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nepotřebuju pomoc.",
+      "ejemplo_es": "No necesito ayuda."
+    },
+    {
+      "palabra": "hodně",
+      "traduccion": "mucho",
+      "ipa": "/ɦodɲɛ/",
+      "aprox": "hodñe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potřebuju hodně času.",
+      "ejemplo_es": "Necesito mucho tiempo."
+    },
+    {
+      "palabra": "málo",
+      "traduccion": "poco",
+      "ipa": "/maːlo/",
+      "aprox": "malo",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tady je málo peněz.",
+      "ejemplo_es": "Aquí hay poco dinero."
+    },
+    {
+      "palabra": "ještě",
+      "traduccion": "todavía / más",
+      "ipa": "/jɛʃtɛ/",
+      "aprox": "yeshte",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci ještě kávu.",
+      "ejemplo_es": "Quiero más café."
+    },
+    {
+      "palabra": "hotovo",
+      "traduccion": "listo / terminado",
+      "ipa": "/hotovo/",
+      "aprox": "hotovo",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je to hotovo.",
+      "ejemplo_es": "Está listo."
+    }
+  ],
+  "glosario_extra": {
+    "doktora": {
+      "traduccion": "médico (acusativo)",
+      "ipa": "/doktora/",
+      "aprox": "doktora"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Chci kávu.",
+      "es": "Quiero café.",
+      "es_alt": [
+        "Quiero un café."
+      ],
+      "nota": "El femenino voda o káva cambia a vodu / kávu tras el verbo querer.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Chceš vodu?",
+      "es": "¿Quieres agua?",
+      "es_alt": [
+        "¿Deseas agua?"
+      ],
+      "nota": "Pregunta directa con el verbo chtít.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Chci pivo.",
+      "es": "Quiero cerveza.",
+      "es_alt": [
+        "Quiero una cerveza."
+      ],
+      "nota": "Pivo es neutro y no cambia en el acusativo singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pán chce čaj.",
+      "es": "El señor quiere té.",
+      "es_alt": [
+        "El caballero quiere té."
+      ],
+      "nota": "Čaj es masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Chci lístek.",
+      "es": "Quiero un billete.",
+      "es_alt": [
+        "Quiero una entrada."
+      ],
+      "nota": "Lístek es billete o entrada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potřebuju čas.",
+      "es": "Necesito tiempo.",
+      "es_alt": [
+        "Me hace falta tiempo."
+      ],
+      "nota": "Uso del verbo necesitar en primera persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potřebuješ pomoc?",
+      "es": "¿Necesitas ayuda?",
+      "es_alt": [
+        "¿Te hace falta ayuda?"
+      ],
+      "nota": "Pomoc es un sustantivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potřebuju peníze.",
+      "es": "Necesito dinero.",
+      "es_alt": [
+        "Me hace falta dinero."
+      ],
+      "nota": "Peníze se usa en plural en checo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ona potřebuje jídlo.",
+      "es": "Ella necesita comida.",
+      "es_alt": [
+        "Ella precisa comida."
+      ],
+      "nota": "Jídlo es neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potřebuju doktora.",
+      "es": "Necesito un médico.",
+      "es_alt": [
+        "Me hace falta un doctor."
+      ],
+      "nota": "Doktor es masculino animado y añade -a en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nechci kávu, prosím.",
+      "es": "No quiero café, por favor.",
+      "es_alt": [
+        "No deseo café, por favor."
+      ],
+      "nota": "Negación con el prefijo ne- pegado al verbo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nepotřebuju pomoc.",
+      "es": "No necesito ayuda.",
+      "es_alt": [
+        "No me hace falta ayuda."
+      ],
+      "nota": "Negación de necesitar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci ještě čaj.",
+      "es": "Quiero más té.",
+      "es_alt": [
+        "Quiero otro té."
+      ],
+      "nota": "Ještě significa todavía o más en este contexto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je to hotovo.",
+      "es": "Está listo.",
+      "es_alt": [
+        "Ya está terminado."
+      ],
+      "nota": "Hotovo indica que algo ha concluido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci účet, prosím.",
+      "es": "Quiero la cuenta, por favor.",
+      "es_alt": [
+        "La cuenta, por favor."
+      ],
+      "nota": "Frase muy útil en restaurantes y cafeterías.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nechci pivo, chci vodu.",
+      "es": "No quiero cerveza, quiero agua.",
+      "es_alt": [
+        "No deseo cerveza, prefiero agua."
+      ],
+      "nota": "Contraste directo usando negación y afirmación.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' el verbo querer",
+      "frase_con_hueco": "___ kávu.",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "Chci",
+      "solucion": "Chci kávu.",
+      "solucion_es": "Quiero café.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona de chtít."
+    },
+    {
+      "prompt": "Conjuga para 'tú' el verbo querer",
+      "frase_con_hueco": "___ vodu?",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "Chceš",
+      "solucion": "Chceš vodu?",
+      "solucion_es": "¿Quieres agua?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de chtít."
+    },
+    {
+      "prompt": "Conjuga para 'él' el verbo querer",
+      "frase_con_hueco": "Pán ___ lístek.",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "chce",
+      "solucion": "Pán chce lístek.",
+      "solucion_es": "El señor quiere un billete.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'yo' el verbo necesitar",
+      "frase_con_hueco": "___ čas.",
+      "infinitivo": "potřebovat",
+      "palabra_objetivo": "Potřebuju",
+      "solucion": "Potřebuju čas.",
+      "solucion_es": "Necesito tiempo.",
+      "soluciones_alternativas": [
+        "Potřebuji čas."
+      ],
+      "nota_gramatical": "Primera persona de potřebovat."
+    },
+    {
+      "prompt": "Conjuga para 'tú' el verbo necesitar",
+      "frase_con_hueco": "___ pomoc?",
+      "infinitivo": "potřebovat",
+      "palabra_objetivo": "Potřebuješ",
+      "solucion": "Potřebuješ pomoc?",
+      "solucion_es": "¿Necesitas ayuda?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de potřebovat."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Chci kávu.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nechci kávu.",
+      "solucion_es": "No quiero café.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade ne- al verbo.",
+      "version_nativa": "Nechci.",
+      "version_nativa_es": "No quiero."
+    },
+    {
+      "base": "Potřebuju pomoc.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nepotřebuju pomoc.",
+      "solucion_es": "No necesito ayuda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con nepotřebuju.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Chceš čaj?",
+      "orden": "Responde negativamente con 'no quiero'",
+      "etiqueta": "Pregunta → Negación",
+      "solucion": "Ne, nechci čaj.",
+      "solucion_es": "No, no quiero té.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso combinando ne y nechci.",
+      "version_nativa": "Ne, nechci.",
+      "version_nativa_es": "No, no quiero."
+    },
+    {
+      "base": "Chci pivo.",
+      "orden": "Cambia el objeto a agua",
+      "etiqueta": "Sustitución",
+      "solucion": "Chci vodu.",
+      "solucion_es": "Quiero agua.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Voda pasa a vodu en acusativo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Quiero café",
+          "pista_es": "yo + querer + káva",
+          "solucion": "Chci kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Quieres café?",
+          "pista_es": "tú + querer + káva",
+          "solucion": "Chceš kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No quiero café",
+          "pista_es": "negativa",
+          "solucion": "Nechci kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Quiero agua",
+          "pista_es": "yo + querer + voda",
+          "solucion": "Chci vodu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una cafetería pidiendo una consumición y luego la cuenta.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide un café y agua",
+        "keywords": [
+          "Chci kávu",
+          "vodu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide la cuenta por favor",
+        "keywords": [
+          "účet",
+          "prosím"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Co chcete?",
+    "turnos_locales": [
+      "Chci kávu a vodu, prosím.",
+      "Tady je to.",
+      "Děkuji. Chci účet."
+    ],
+    "ejemplo_nativo": "Dobrý den, chci kávu, prosím.",
+    "ejemplo_nativo_es": "Buenos días, quiero un café, por favor."
+  },
+  "nodos": [
+    {
+      "id": "cs-u4-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u4-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u4-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u4-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u4-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una cafetería pidiendo una consumición y luego la cuenta.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide un café y agua",
+            "keywords": [
+              "Chci kávu",
+              "vodu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide la cuenta por favor",
+            "keywords": [
+              "účet",
+              "prosím"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Co chcete?",
+        "turnos_locales": [
+          "Chci kávu a vodu, prosím.",
+          "Tady je to.",
+          "Děkuji. Chci účet."
+        ],
+        "ejemplo_nativo": "Dobrý den, chci kávu, prosím.",
+        "ejemplo_nativo_es": "Buenos días, quiero un café, por favor."
+      }
+    }
+  ]
+}

@@ -1,0 +1,798 @@
+{
+  "id": "cs-u7",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 7: Ir a pie, ir en transporte y lugares",
+  "descripcion": "Aprende a diferenciar el movimiento a pie (jít) o en transporte (jet) y destinos.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "El checo distingue si te desplazas caminando (jít) o utilizando un vehículo (jet). Además, los lugares suelen requerir la preposición 'do' con genitivo (para entrar) o 'na' (para superficies o eventos).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Movimiento a pie (jít)",
+        "formula": "jít + destino (do + genitivo)",
+        "ejemplos": [
+          "Jdu do obchodu. (Voy a la tienda a pie.)",
+          "Jdu domů. (Voy a casa.)"
+        ],
+        "excepcion": "domů (a casa) no lleva preposición."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Movimiento en transporte (jet)",
+        "formula": "jet + vehículo o destino (do / na)",
+        "ejemplos": [
+          "Jedu autem do práce. (Voy en coche al trabajo.)",
+          "Jedu na nádraží. (Voy a la estación en transporte.)"
+        ],
+        "excepcion": "jet se usa para cualquier vehículo (coche, tren, bus)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Destinos urbanos y cotidianos",
+        "formula": "do / na + lugar en caso adecuado",
+        "ejemplos": [
+          "Jdu do školy. (Voy a la escuela.)",
+          "Jedu na letiště. (Voy al aeropuerto.)"
+        ],
+        "excepcion": "Algunos sitios usan 'na' en lugar de 'do' por tradición idiomática."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "kam",
+        "funcion": "adonde",
+        "uso": "Kam jdeš?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "jít",
+      "traduccion": "ir a pie",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "jdu",
+          "ejemplo": "Jdu domů.",
+          "ejemplo_es": "Voy a casa a pie."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "jdeš",
+          "ejemplo": "Kam jdeš?",
+          "ejemplo_es": "¿Adónde vas a pie?"
+        },
+        {
+          "persona": "Ono (él/ella/ello)",
+          "forma": "jde",
+          "ejemplo": "Pavel jde do obchodu.",
+          "ejemplo_es": "Pavel va a la tienda a pie."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "jdeme",
+          "ejemplo": "Jdeme tam.",
+          "ejemplo_es": "Vamos allí a pie."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "jdete",
+          "ejemplo": "Jdete pozdě.",
+          "ejemplo_es": "Llegáis tarde a pie."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "jdou",
+          "ejemplo": "Jdou do práce.",
+          "ejemplo_es": "Van al trabajo a pie."
+        }
+      ]
+    },
+    {
+      "infinitivo": "jet",
+      "traduccion": "ir en transporte",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "jedu",
+          "ejemplo": "Jedu autem.",
+          "ejemplo_es": "Voy en coche."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "jedeš",
+          "ejemplo": "Jedeš autobusem?",
+          "ejemplo_es": "¿Vas en autobús?"
+        },
+        {
+          "persona": "Ono (él/ella/ello)",
+          "forma": "jede",
+          "ejemplo": "Vlak jede.",
+          "ejemplo_es": "El tren va en marcha."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "jedeme",
+          "ejemplo": "Jedeme domů.",
+          "ejemplo_es": "Vamos a casa en vehículo."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "jedete",
+          "ejemplo": "Jedete na nádraží?",
+          "ejemplo_es": "¿Vais a la estación en transporte?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "jedou",
+          "ejemplo": "Jedou do Prahy.",
+          "ejemplo_es": "Van a Praga en transporte."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "jít",
+      "traduccion": "ir a pie",
+      "ipa": "/jiːt/",
+      "apros": "yit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci jít domů.",
+      "ejemplo_es": "Quiero ir a casa a pie."
+    },
+    {
+      "palabra": "jet",
+      "traduccion": "ir en transporte",
+      "ipa": "/jɛt/",
+      "aprox": "yet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím jet autem.",
+      "ejemplo_es": "Tengo que ir en coche."
+    },
+    {
+      "palabra": "kam",
+      "traduccion": "adónde",
+      "ipa": "/kam/",
+      "aprox": "kam",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kam jdeš?",
+      "ejemplo_es": "¿Adónde vas?"
+    },
+    {
+      "palabra": "domů",
+      "traduccion": "a casa",
+      "ipa": "/domuː/",
+      "aprox": "domuu",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jdu domů.",
+      "ejemplo_es": "Voy a casa."
+    },
+    {
+      "palabra": "obchod",
+      "traduccion": "tienda",
+      "ipa": "/ˈopxot/",
+      "aprox": "ojot",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "obchody",
+      "ejemplo": "Jdu do obchodu.",
+      "ejemplo_es": "Voy a la tienda."
+    },
+    {
+      "palabra": "nádraží",
+      "traduccion": "estación de tren",
+      "ipa": "/ˈnaːdraʒiː/",
+      "aprox": "nadrazhi",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "nádraží",
+      "ejemplo": "Jedu na nádraží.",
+      "ejemplo_es": "Voy a la estación."
+    },
+    {
+      "palabra": "autobus",
+      "traduccion": "autobús",
+      "ipa": "/ˈautobus/",
+      "aprox": "autobus",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "autobusy",
+      "ejemplo": "Jedu autobusem.",
+      "ejemplo_es": "Voy en autobús."
+    },
+    {
+      "palabra": "vlak",
+      "traduccion": "tren",
+      "ipa": "/vlak/",
+      "aprox": "vlak",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "vlaky",
+      "ejemplo": "Jedu vlakem.",
+      "ejemplo_es": "Voy en tren."
+    },
+    {
+      "palabra": "město",
+      "traduccion": "ciudad",
+      "ipa": "/ˈmɲɛsto/",
+      "aprox": "mnesto",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "města",
+      "ejemplo": "Jedu do města.",
+      "ejemplo_es": "Voy a la ciudad."
+    },
+    {
+      "palabra": "škola",
+      "traduccion": "escuela",
+      "ipa": "/ˈʃkola/",
+      "aprox": "škola",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "školy",
+      "ejemplo": "Jdu do školy.",
+      "ejemplo_es": "Voy a la escuela."
+    },
+    {
+      "palabra": "nemocnice",
+      "traduccion": "hospital",
+      "ipa": "/ˈnɛmot͡snit͡sɛ/",
+      "aprox": "nemotsnitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nemocnice",
+      "ejemplo": "Jdu do nemocnice.",
+      "ejemplo_es": "Voy al hospital."
+    },
+    {
+      "palabra": "restaurace",
+      "traduccion": "restaurante",
+      "ipa": "/ˈrɛstaurat͡sɛ/",
+      "aprox": "restauratse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "restaurace",
+      "ejemplo": "Jdu do restaurace.",
+      "ejemplo_es": "Voy al restaurante."
+    },
+    {
+      "palabra": "kavárna",
+      "traduccion": "cafetería",
+      "ipa": "/ˈkavaːrna/",
+      "aprox": "kavarna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kavárny",
+      "ejemplo": "Jdu do kavárny.",
+      "ejemplo_es": "Voy a la cafetería."
+    },
+    {
+      "palabra": "hotel",
+      "traduccion": "hotel",
+      "ipa": "/ˈhotɛl/",
+      "aprox": "hotel",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "hotely",
+      "ejemplo": "Voy al hotel.",
+      "ejemplo_es": "Jdu do hotelu."
+    },
+    {
+      "palabra": "ulice",
+      "traduccion": "calle",
+      "ipa": "/ˈulit͡sɛ/",
+      "aprox": "ulitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ulice",
+      "ejemplo": "Tady je ulice.",
+      "ejemplo_es": "Aquí está la calle."
+    },
+    {
+      "palabra": "park",
+      "traduccion": "parque",
+      "ipa": "/park/",
+      "aprox": "park",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "parky",
+      "ejemplo": "Jdu do parku.",
+      "ejemplo_es": "Voy al parque."
+    },
+    {
+      "palabra": "letiště",
+      "traduccion": "aeropuerto",
+      "ipa": "/ˈlɛtiʃtɛ/",
+      "aprox": "letishte",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "letiště",
+      "ejemplo": "Jedu na letiště.",
+      "ejemplo_es": "Voy al aeropuerto."
+    },
+    {
+      "palabra": "centru",
+      "traduccion": "centro",
+      "ipa": "/ˈt͡sɛntru/",
+      "aprox": "tsentru",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "centra",
+      "ejemplo": "Jdu do centra.",
+      "ejemplo_es": "Voy al centro."
+    },
+    {
+      "palabra": "daleko",
+      "traduccion": "lejos",
+      "ipa": "/ˈdalɛko/",
+      "aprox": "daleko",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Není to daleko.",
+      "ejemplo_es": "No está lejos."
+    },
+    {
+      "palabra": "blízko",
+      "traduccion": "cerca",
+      "ipa": "/ˈbliːzko/",
+      "aprox": "blízko",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je to blízko.",
+      "ejemplo_es": "Está cerca."
+    }
+  ],
+  "glosario_extra": {
+    "tramvaj": {
+      "traduccion": "tranvía",
+      "ipa": "/ˈtramvaj/",
+      "aprox": "tramvay"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Jdu domů.",
+      "es": "Voy a casa a pie.",
+      "es_alt": [
+        "Me voy a casa andando."
+      ],
+      "nota": "Uso básico de jít para ir andando.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kam jdeš?",
+      "es": "¿Adónde vas a pie?",
+      "es_alt": [
+        "¿Adónde vas andando?"
+      ],
+      "nota": "Pregunta frecuente en la calle.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jdu do obchodu.",
+      "es": "Voy a la tienda.",
+      "es_alt": [
+        "Voy a la tienda a pie."
+      ],
+      "nota": "do + genitivo para entrar en un lugar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jedu na nádraží.",
+      "es": "Voy a la estación en transporte.",
+      "es_alt": [
+        "Voy a la estación."
+      ],
+      "nota": "na + acusativo/locativo para estaciones o superficies.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Autobus jede.",
+      "es": "El autobús está en marcha.",
+      "es_alt": [
+        "El autobús se mueve."
+      ],
+      "nota": "Uso del verbo jet para vehículos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jedu autobusem do města.",
+      "es": "Voy en autobús a la ciudad.",
+      "es_alt": [
+        "Voy a la ciudad en bus."
+      ],
+      "nota": "Medio de transporte en instrumental (-em).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jdu do školy.",
+      "es": "Voy a la escuela a pie.",
+      "es_alt": [
+        "Voy al colegio."
+      ],
+      "nota": "Destino escolar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy al trabajo.",
+      "es": "Jdu do práce.",
+      "es_alt": [],
+      "nota": "práce ya era conocida.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vlak jede do Prahy.",
+      "es": "El tren va a Praga.",
+      "es_alt": [
+        "El tren se dirige a Praga."
+      ],
+      "nota": "Destinos de larga distancia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jedu autem.",
+      "es": "Voy en coche.",
+      "es_alt": [
+        "Voy conduciendo."
+      ],
+      "nota": "auto conocido previamente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je to daleko?",
+      "es": "¿Está lejos?",
+      "es_alt": [
+        "¿Queda lejos?"
+      ],
+      "nota": "Preguntar por la distancia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Není to daleko, je to blízko.",
+      "es": "No está lejos, está cerca.",
+      "es_alt": [
+        "No queda lejos, está cerca."
+      ],
+      "nota": "Combinación de dalekó y blízko.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jdu do nemocnice.",
+      "es": "Voy al hospital.",
+      "es_alt": [
+        "Me dirijo al hospital a pie."
+      ],
+      "nota": "Destino médico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jedu na letiště.",
+      "es": "Voy al aeropuerto.",
+      "es_alt": [
+        "Voy hacia el aeropuerto en transporte."
+      ],
+      "nota": "letistě usa la preposición na.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jdu do parku.",
+      "es": "Voy al parque.",
+      "es_alt": [
+        "Voy a dar un paseo al parque."
+      ],
+      "nota": "Recreación al aire libre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kam jedeme?",
+      "es": "¿Adónde vamos en transporte?",
+      "es_alt": [
+        "¿A dónde nos dirigimos en coche/bus?"
+      ],
+      "nota": "Pregunta plural con jet.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' con jít ('ir a pie')",
+      "frase_con_hueco": "___ do obchodu.",
+      "infinitivo": "jít",
+      "palabra_objetivo": "Jdu",
+      "solucion": "Jdu do obchodu.",
+      "solucion_es": "Voy a la tienda a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona de singular de jít."
+    },
+    {
+      "prompt": "Conjuga para 'tú' con jet ('ir en transporte')",
+      "frase_con_hueco": "Kam ___?",
+      "infinitivo": "jet",
+      "palabra_objetivo": "jedeš",
+      "solucion": "Kam jedeš?",
+      "solucion_es": "¿Adónde vas en transporte?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de singular de jet."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' con jít ('ir a pie')",
+      "frase_con_hueco": "___ domů.",
+      "infinitivo": "jít",
+      "palabra_objetivo": "Jdeme",
+      "solucion": "Jdeme domů.",
+      "solucion_es": "Vamos a casa a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona de plural de jít."
+    },
+    {
+      "prompt": "Conjuga para 'él' con jet ('ir en transporte')",
+      "frase_con_hueco": "Vlak ___ do Prahy.",
+      "infinitivo": "jet",
+      "palabra_objetivo": "jede",
+      "solucion": "Vlak jede do Prahy.",
+      "solucion_es": "El tren va a Praga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona de singular de jet."
+    },
+    {
+      "prompt": "Conjuga para 'ellos' con jít ('ir a pie')",
+      "frase_con_hueco": "Oni ___ do školy.",
+      "infinitivo": "jít",
+      "palabra_objetivo": "jdou",
+      "solucion": "Oni jdou do školy.",
+      "solucion_es": "Ellos van a la escuela a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona de plural de jít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Jdu do obchodu.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nejdu do obchodu.",
+      "solucion_es": "No voy a la tienda a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al verbo jdu.",
+      "version_nativa": "Nejdu nikam.",
+      "version_nativa_es": "No voy a ninguna parte."
+    },
+    {
+      "base": "Jedu autobusem.",
+      "orden": "Cambia a primera persona del plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Jedeme autobusem.",
+      "solucion_es": "Vamos en autobús.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de jedu a jedeme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Je to daleko.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Není to daleko.",
+      "solucion_es": "No está lejos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de není para la negación de je.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Kam jdeš?",
+      "orden": "Cambia el sujeto a vosotros",
+      "etiqueta": "Tú → Vosotros",
+      "solucion": "Kam jdete?",
+      "solucion_es": "¿Adónde vais a pie?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de jdeš a jdete.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Voy a casa a pie",
+          "pista_es": "yo / jít",
+          "solucion": "Jdu domů.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Adónde vas a pie?",
+          "pista_es": "tú / jít",
+          "solucion": "Kam jdeš?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vamos a casa a pie",
+          "pista_es": "nosotros / jít",
+          "solucion": "Jdeme domů.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No voy a casa a pie",
+          "pista_es": "negativo",
+          "solucion": "Nejdu domů.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en la calle y preguntas por las direcciones a un lugar y el medio de transporte adecuado.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta adónde va tu interlocutor.",
+        "keywords": [
+          "kam",
+          "jdeš"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que vas al centro en autobús.",
+        "keywords": [
+          "jedu",
+          "autobusem",
+          "centru"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta si está lejos.",
+        "keywords": [
+          "daleko",
+          "je"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Kam jdeš?",
+    "turnos_locales": [
+      "Jdu do obchodu.",
+      "A kam jedeš ty?",
+      "Jedu do centra."
+    ],
+    "ejemplo_nativo": "Jedu autobusem do centra, není to daleko.",
+    "ejemplo_nativo_es": "Voy en autobús al centro, no está lejos."
+  },
+  "nodos": [
+    {
+      "id": "cs-u7-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u7-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u7-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u7-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u7-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en la calle y preguntas por las direcciones a un lugar y el medio de transporte adecuado.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta adónde va tu interlocutor.",
+            "keywords": [
+              "kam",
+              "jdeš"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que vas al centro en autobús.",
+            "keywords": [
+              "jedu",
+              "autobusem",
+              "centru"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta si está lejos.",
+            "keywords": [
+              "daleko",
+              "je"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Kam jdeš?",
+        "turnos_locales": [
+          "Jdu do obchodu.",
+          "A kam jedeš ty?",
+          "Jedu do centra."
+        ],
+        "ejemplo_nativo": "Jedu autobusem do centra, není to daleko.",
+        "ejemplo_nativo_es": "Voy en autobús al centro, no está lejos."
+      }
+    }
+  ]
+}

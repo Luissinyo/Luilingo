@@ -1,0 +1,807 @@
+{
+  "id": "cs-u11",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 11: Familia, amigos y describir personas",
+  "descripcion": "Habla de tu familia, amigos y describe cómo son utilizando adjetivos básicos.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Para describir personas se usan adjetivos que concuerdan en género (masculino/femenino). Los verbos 'bydlet' (vivir) y 'znát' (conocer) son esenciales en 3ª persona.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Familia y el verbo vivir",
+        "formula": "Bydlím (vivo) / Bydlí (vive) + kde / kde žijí",
+        "ejemplos": [
+          "Otec bydlí tady. (El padre vive aquí.)",
+          "Matka bydlí tam. (La madre vive allí.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Conocer gente y adjetivos básicos",
+        "formula": "Znám (conozco) / Zná (conoce) + adjetivo (dobrý / dobrá)",
+        "ejemplos": [
+          "Bratr je dobrý. (El hermano es bueno.)",
+          "Sestra je dobrá. (La hermana es buena.)"
+        ],
+        "excepcion": "Los adjetivos cambian su terminación según el género del sujeto."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Plural y descripciones complejas",
+        "formula": "Oni bydlí / oni znají + adjetivos en plural",
+        "ejemplos": [
+          "Rodiče bydlí tady. (Los padres viven aquí.)",
+          "Přátelé jsou unavení. (Los amigos están cansados.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Bratr bydlí tady také."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "bydlet",
+      "traduccion": "vivir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "bydlím",
+          "ejemplo": "Bydlím doma.",
+          "ejemplo_es": "Vivo en casa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "bydliš",
+          "ejemplo": "Bydlíš tady?",
+          "ejemplo_es": "¿Vives aquí?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "bydlí",
+          "ejemplo": "Otec bydlí tam.",
+          "ejemplo_es": "El padre vive allí."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "bydlíme",
+          "ejemplo": "Bydlíme doma.",
+          "ejemplo_es": "Vivimos en casa."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "bydlíte",
+          "ejemplo": "Bydlíte tady?",
+          "ejemplo_es": "¿Vivís aquí?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "bydlí",
+          "ejemplo": "Rodina bydlí tam.",
+          "ejemplo_es": "La familia vive allí."
+        }
+      ]
+    },
+    {
+      "infinitivo": "znát",
+      "traduccion": "conocer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "znám",
+          "ejemplo": "Znám ho.",
+          "ejemplo_es": "Lo conozco."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "znáš",
+          "ejemplo": "Znáš ho?",
+          "ejemplo_es": "¿Lo conoces?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "zná",
+          "ejemplo": "Zná to.",
+          "ejemplo_es": "Él lo conoce."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "známe",
+          "ejemplo": "Známe ho.",
+          "ejemplo_es": "Lo conocemos."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "znáte",
+          "ejemplo": "Znáte to?",
+          "ejemplo_es": "¿Lo conocéis?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "znají",
+          "ejemplo": "Vědí a znají.",
+          "ejemplo_es": "Saben y conocen."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "otec",
+      "traduccion": "padre",
+      "ipa": "/ˈotsɛt/",
+      "aprox": "ótset",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "otcové",
+      "ejemplo": "Můj otec bydlí tady.",
+      "ejemplo_es": "Mi padre vive aquí."
+    },
+    {
+      "palabra": "matka",
+      "traduccion": "madre",
+      "ipa": "/ˈmatka/",
+      "aprox": "mátka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "matky",
+      "ejemplo": "Moje matka je doma.",
+      "ejemplo_es": "Mi madre está en casa."
+    },
+    {
+      "palabra": "bratr",
+      "traduccion": "hermano",
+      "ipa": "/ˈbratr/",
+      "aprox": "bratr",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "bratři",
+      "ejemplo": "Bratr je v pořádku.",
+      "ejemplo_es": "El hermano está bien."
+    },
+    {
+      "palabra": "sestra",
+      "traduccion": "hermana",
+      "ipa": "/ˈsɛstra/",
+      "aprox": "sestra",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sestry",
+      "ejemplo": "Sestra zná pana.",
+      "ejemplo_es": "La hermana conoce al señor."
+    },
+    {
+      "palabra": "rodina",
+      "traduccion": "familia",
+      "ipa": "/ˈrodɪna/",
+      "aprox": "ródina",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "rodiny",
+      "ejemplo": "Moje rodina bydlí tady.",
+      "ejemplo_es": "Mi familia vive aquí."
+    },
+    {
+      "palabra": "syn",
+      "traduccion": "hijo",
+      "ipa": "/sɪn/",
+      "aprox": "sin",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "synové",
+      "ejemplo": "Syn je doma.",
+      "ejemplo_es": "El hijo está en casa."
+    },
+    {
+      "palabra": "dcera",
+      "traduccion": "hija",
+      "ipa": "/ˈdtsɛra/",
+      "aprox": "dtsera",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dcery",
+      "ejemplo": "Dcera bydlí tam.",
+      "ejemplo_es": "La hija vive allí."
+    },
+    {
+      "palabra": "dobrý",
+      "traduccion": "bueno (masculino)",
+      "ipa": "/ˈdobriː/",
+      "aprox": "dóbri",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "dobří",
+      "ejemplo": "Otec je dobrý.",
+      "ejemplo_es": "El padre es bueno."
+    },
+    {
+      "palabra": "dobrá",
+      "traduccion": "buena (femenino)",
+      "ipa": "/ˈdobraː/",
+      "aprox": "dobrá",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "dobré",
+      "ejemplo": "Matka je dobrá.",
+      "ejemplo_es": "La madre es buena."
+    },
+    {
+      "palabra": "unavený",
+      "traduccion": "cansado (masculino)",
+      "ipa": "/ˈunaˌvɛniː/",
+      "aprox": "unavéni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "unavení",
+      "ejemplo": "Bratr je unavený.",
+      "ejemplo_es": "El hermano está cansado."
+    },
+    {
+      "palabra": "unavená",
+      "traduccion": "cansada (femenino)",
+      "ipa": "/ˈunaˌvɛnaː/",
+      "aprox": "unavená",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "unavené",
+      "ejemplo": "Sestra je unavená.",
+      "ejemplo_es": "La hermana está cansada."
+    },
+    {
+      "palabra": "mladý",
+      "traduccion": "joven (masculino)",
+      "ipa": "/ˈmladiː/",
+      "aprox": "mládi",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "mladí",
+      "ejemplo": "Syn je mladý.",
+      "ejemplo_es": "El hijo es joven."
+    },
+    {
+      "palabra": "mladá",
+      "traduccion": "joven (femenino)",
+      "ipa": "/ˈmladaː/",
+      "aprox": "mladá",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "mladé",
+      "ejemplo": "Dcera je mladá.",
+      "ejemplo_es": "La hija es joven."
+    },
+    {
+      "palabra": "starý",
+      "traduccion": "viejo (masculino)",
+      "ipa": "/ˈstariː/",
+      "aprox": "stári",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "starí",
+      "ejemplo": "Pán je starý.",
+      "ejemplo_es": "El señor es viejo."
+    },
+    {
+      "palabra": "stará",
+      "traduccion": "vieja (femenino)",
+      "ipa": "/ˈstaraː/",
+      "aprox": "stará",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "staré",
+      "ejemplo": "Paní je stará.",
+      "ejemplo_es": "La señora es vieja."
+    },
+    {
+      "palabra": "velký",
+      "traduccion": "grande (masculino)",
+      "ipa": "/ˈvɛlkiː/",
+      "aprox": "vélki",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "velcí",
+      "ejemplo": "Dům je velký.",
+      "ejemplo_es": "La casa es grande."
+    },
+    {
+      "palabra": "velká",
+      "traduccion": "grande (femenino)",
+      "ipa": "/ˈvɛlkaː/",
+      "aprox": "vélká",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "velké",
+      "ejemplo": "Rodina je velká.",
+      "ejemplo_es": "La familia es grande."
+    },
+    {
+      "palabra": "malý",
+      "traduccion": "pequeño (masculino)",
+      "ipa": "/ˈmaliː/",
+      "aprox": "mali",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "malí",
+      "ejemplo": "Auto je malé.",
+      "ejemplo_es": "El coche es pequeño."
+    },
+    {
+      "palabra": "malá",
+      "traduccion": "pequeña (femenino)",
+      "ipa": "/ˈmalaː/",
+      "aprox": "malá",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "malé",
+      "ejemplo": "Kniha je malá.",
+      "ejemplo_es": "El libro es pequeño."
+    },
+    {
+      "palabra": "známý",
+      "traduccion": "conocido",
+      "ipa": "/ˈznaːmiː/",
+      "aprox": "známi",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "známi",
+      "ejemplo": "Je to můj známý.",
+      "ejemplo_es": "Es un conocido mío."
+    }
+  ],
+  "glosario_extra": {
+    "můj": {
+      "traduccion": "mi",
+      "ipa": "/muj/",
+      "aprox": "muy"
+    },
+    "moje": {
+      "traduccion": "mi / mis",
+      "ipa": "/ˈmojɛ/",
+      "aprox": "moye"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Otec bydlí tady.",
+      "es": "El padre vive aquí.",
+      "es_alt": [
+        "Papá vive aquí."
+      ],
+      "nota": "Uso del verbo bydlet en 3ª persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Matka bydlí doma.",
+      "es": "La madre vive en casa.",
+      "es_alt": [
+        "Mamá está en casa."
+      ],
+      "nota": "Combinación con 'doma'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Bratr bydlí tam.",
+      "es": "El hermano vive allí.",
+      "es_alt": [
+        "Mi hermano vive allá."
+      ],
+      "nota": "Uso del adverbio 'tam'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Sestra bydlí také tady.",
+      "es": "La hermana también vive aquí.",
+      "es_alt": [
+        "La hermana vive aquí también."
+      ],
+      "nota": "Incorporación del conector 'také'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Rodina bydlí v pořádku.",
+      "es": "La familia vive bien.",
+      "es_alt": [
+        "La familia está en orden."
+      ],
+      "nota": "Frase básica con rodina.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Otec je dobrý.",
+      "es": "El padre es bueno.",
+      "es_alt": [
+        "Papá es bueno."
+      ],
+      "nota": "Concordancia de adjetivo masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Matka je dobrá.",
+      "es": "La madre es buena.",
+      "es_alt": [
+        "Mamá es buena."
+      ],
+      "nota": "Concordancia de adjetivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Bratr je unavený.",
+      "es": "El hermano está cansado.",
+      "es_alt": [
+        "Mi hermano está cansado."
+      ],
+      "nota": "Adjetivo de estado masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sestra je unavená.",
+      "es": "La hermana está cansada.",
+      "es_alt": [
+        "Mi hermana está cansada."
+      ],
+      "nota": "Adjetivo de estado femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Znáš ho?",
+      "es": "¿Lo conoces?",
+      "es_alt": [
+        "¿Le conoces?"
+      ],
+      "nota": "Uso del verbo znát con pronombre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Syn je mladý.",
+      "es": "El hijo es joven.",
+      "es_alt": [
+        "El muchacho es joven."
+      ],
+      "nota": "Adjetivo para describir edad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dcera je mladá.",
+      "es": "La hija es joven.",
+      "es_alt": [
+        "La muchacha es joven."
+      ],
+      "nota": "Femenino de mladý.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dům je velký.",
+      "es": "La casa es grande.",
+      "es_alt": [
+        "El edificio es grande."
+      ],
+      "nota": "Descripción de objetos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Rodina je velká.",
+      "es": "La familia es grande.",
+      "es_alt": [
+        "Es una gran familia."
+      ],
+      "nota": "Femenino de velký.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Otec zná pana.",
+      "es": "El padre conoce al señor.",
+      "es_alt": [
+        "Papá conoce al señor."
+      ],
+      "nota": "Sujeto, verbo y objeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Matka zná paní.",
+      "es": "La madre conoce a la señora.",
+      "es_alt": [
+        "Mamá conoce a la señora."
+      ],
+      "nota": "Conocer en femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para otec ('el padre')",
+      "frase_con_hueco": "Otec ___ tady.",
+      "infinitivo": "bydlet",
+      "palabra_objetivo": "bydlí",
+      "solucion": "Otec bydlí tady.",
+      "solucion_es": "El padre vive aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular para el padre."
+    },
+    {
+      "prompt": "Conjuga para matka ('la madre')",
+      "frase_con_hueco": "Matka ___ tam.",
+      "infinitivo": "bydlet",
+      "palabra_objetivo": "bydlí",
+      "solucion": "Matka bydlí tam.",
+      "solucion_es": "La madre vive allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular."
+    },
+    {
+      "prompt": "Conjuga para ty ('tú')",
+      "frase_con_hueco": "___ to?",
+      "infinitivo": "znát",
+      "palabra_objetivo": "Znáš",
+      "solucion": "Znáš to?",
+      "solucion_es": "¿Lo conoces?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona singular de znát."
+    },
+    {
+      "prompt": "Conjuga para já ('yo')",
+      "frase_con_hueco": "___ ho.",
+      "infinitivo": "znát",
+      "palabra_objetivo": "Znám",
+      "solucion": "Znám ho.",
+      "solucion_es": "Lo conozco.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona singular de znát."
+    },
+    {
+      "prompt": "Conjuga para bratr ('el hermano')",
+      "frase_con_hueco": "Bratr ___ pana.",
+      "infinitivo": "znát",
+      "palabra_objetivo": "zná",
+      "solucion": "Bratr zná pana.",
+      "solucion_es": "El hermano conoce al señor.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Otec bydlí tady.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Otec nebydlí tady.",
+      "solucion_es": "El padre no vive aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al verbo.",
+      "version_nativa": "Otec tady nebydlí.",
+      "version_nativa_es": "El padre no vive aquí."
+    },
+    {
+      "base": "Bratr je unavený.",
+      "orden": "Cambia al femenino (sestra)",
+      "etiqueta": "Masculino → Femenino",
+      "solucion": "Sestra je unavená.",
+      "solucion_es": "La hermana está cansada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de unavený a unavená.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Syn je mladý.",
+      "orden": "Cambia al femenino (dcera)",
+      "etiqueta": "Masculino → Femenino",
+      "solucion": "Dcera je mladá.",
+      "solucion_es": "La hija es joven.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de mladý a mladá.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dům je velký.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Dům není velký.",
+      "solucion_es": "La casa no es grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de není para la negación con el verbo ser.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Vivo aquí.",
+          "pista_es": "bydlet (yo)",
+          "solucion": "Bydlím tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vives aquí.",
+          "pista_es": "bydlet (tú)",
+          "solucion": "Bydlíš tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vive aquí.",
+          "pista_es": "bydlet (él)",
+          "solucion": "Bydlí tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No vive aquí.",
+          "pista_es": "bydlet (negativo)",
+          "solucion": "Nebydlí tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un conocido sobre dónde viven los miembros de tu familia.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que tu padre vive aquí.",
+        "keywords": [
+          "otec",
+          "bydlí",
+          "tady"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que tu madre vive allí.",
+        "keywords": [
+          "matka",
+          "bydlí",
+          "tam"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Indica que tu hermano está cansado.",
+        "keywords": [
+          "bratr",
+          "unavený"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Kdo bydlí tady?",
+    "turnos_locales": [
+      "Můj otec bydlí tady a matka bydlí tam.",
+      "A co tvůj bratr?",
+      "Bratr je unavený, ale je v pořádku."
+    ],
+    "ejemplo_nativo": "Otec bydlí tady a bratr je unavený.",
+    "ejemplo_nativo_es": "El padre vive aquí y el hermano está cansado."
+  },
+  "nodos": [
+    {
+      "id": "cs-u11-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u11-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u11-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u11-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u11-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un conocido sobre dónde viven los miembros de tu familia.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que tu padre vive aquí.",
+            "keywords": [
+              "otec",
+              "bydlí",
+              "tady"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que tu madre vive allí.",
+            "keywords": [
+              "matka",
+              "bydlí",
+              "tam"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Indica que tu hermano está cansado.",
+            "keywords": [
+              "bratr",
+              "unavený"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Kdo bydlí tady?",
+        "turnos_locales": [
+          "Můj otec bydlí tady a matka bydlí tam.",
+          "A co tvůj bratr?",
+          "Bratr je unavený, ale je v pořádku."
+        ],
+        "ejemplo_nativo": "Otec bydlí tady a bratr je unavený.",
+        "ejemplo_nativo_es": "El padre vive aquí y el hermano está cansado."
+      }
+    }
+  ]
+}

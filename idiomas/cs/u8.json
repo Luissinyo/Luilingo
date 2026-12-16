@@ -1,0 +1,818 @@
+{
+  "id": "cs-u8",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 8: Trabajo, estudios y rutina diaria",
+  "descripcion": "Aprende a hablar de tu rutina, tu trabajo y tus estudios en checo cotidiano.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "En checo, el sujeto (como 'já' o 'ty') suele omitirse porque la terminación del verbo ya indica claramente quién realiza la acción. Para las actividades diarias, los verbos como dělat (hacer), pracovat (trabajar) y studovat (estudiar) siguen patrones regulares en presente.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Verbos de la rutina y partes del día",
+        "formula": "dělat / pracovat / studovat + ráno / večer",
+        "ejemplos": [
+          "Já pracuji ráno. (Trabajo por la mañana.)",
+          "Studuješ večer? (¿Estudias por la tarde-noche?)"
+        ],
+        "excepcion": "Las partes del día van en acusativo o con locativo según la preposición, pero ráno y večer se usan directamente como adverbios de tiempo."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Días de la semana y frecuencia",
+        "formula": "v pondělí / v úterý + verbos habituales",
+        "ejemplos": [
+          "Pracuji dnes. (Trabajo hoy.)",
+          "Děláte to zítra? (¿Hacéis eso mañana?)"
+        ],
+        "excepcion": "La preposición 'v' o 've' se usa con los días de la semana para indicar 'el lunes', 'el martes'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Negación y preguntas temporales",
+        "formula": "ne- + verbo conjugado + kdy / kde",
+        "ejemplos": [
+          "Nepracuji dnes. (No trabajo hoy.)",
+          "Kdy studuješ? (¿Cuándo estudias?)"
+        ],
+        "excepcion": "El prefijo negativo 'ne-' se une directamente al verbo sin espacios."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "potom",
+        "funcion": "luego / después",
+        "uso": "Pracuji a potom studuji. (Trabajo y luego estudio.)"
+      },
+      {
+        "palabra": "každý",
+        "funcion": "cada",
+        "uso": "Každý den pracuji. (Trabajo cada día.)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pracovat",
+      "traduccion": "trabajar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "pracuji",
+          "ejemplo": "Já pracuji v kanceláři.",
+          "ejemplo_es": "Yo trabajo en la oficina."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "pracuješ",
+          "ejemplo": "Pracuješ dnes?",
+          "ejemplo_es": "¿Trabajas hoy?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "pracuje",
+          "ejemplo": "Ona pracuje ráno.",
+          "ejemplo_es": "Ella trabaja por la mañana."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "pracujeme",
+          "ejemplo": "Pracujeme tady.",
+          "ejemplo_es": "Trabajamos aquí."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "pracujete",
+          "ejemplo": "Pracujete v centru?",
+          "ejemplo_es": "¿Trabajáis en el centro?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "pracují",
+          "ejemplo": "Oni pracují hodně.",
+          "ejemplo_es": "Ellos trabajan mucho."
+        }
+      ]
+    },
+    {
+      "infinitivo": "studovat",
+      "traduccion": "estudiar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "studuji",
+          "ejemplo": "Studuji česky.",
+          "ejemplo_es": "Estudio checo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "studuješ",
+          "ejemplo": "Studuješ ve škole?",
+          "ejemplo_es": "¿Estudias en la escuela?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "studuje",
+          "ejemplo": "Studuje anglicky.",
+          "ejemplo_es": "Estudia en inglés."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "studujeme",
+          "ejemplo": "Studujeme spolu.",
+          "ejemplo_es": "Estudiamos juntos."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "studujete",
+          "ejemplo": "Studujete tady?",
+          "ejemplo_es": "¿Estudiáis aquí?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "studují",
+          "ejemplo": "Studují v knihovně.",
+          "ejemplo_es": "Estudian en la biblioteca."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ráno",
+      "traduccion": "por la mañana",
+      "ipa": "/ˈraːno/",
+      "aprox": "rano",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "rána",
+      "ejemplo": "Ráno pracuji.",
+      "ejemplo_es": "Por la mañana trabajo."
+    },
+    {
+      "palabra": "večer",
+      "traduccion": "por la tarde-noche",
+      "ipa": "/ˈvɛtʃɛr/",
+      "aprox": "vetcher",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "večery",
+      "ejemplo": "Večer studuji.",
+      "ejemplo_es": "Por la tarde estudio."
+    },
+    {
+      "palabra": "odpoledne",
+      "traduccion": "por la tarde",
+      "ipa": "/ˈodpolɛdnɛ/",
+      "aprox": "odpoledne",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "odpoledne",
+      "ejemplo": "Odpoledne jdu domů.",
+      "ejemplo_es": "Por la tarde voy a casa."
+    },
+    {
+      "palabra": "den",
+      "traduccion": "día",
+      "ipa": "/dɛn/",
+      "aprox": "den",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "dny",
+      "ejemplo": "Dobrý den.",
+      "ejemplo_es": "Buenos días."
+    },
+    {
+      "palabra": "týden",
+      "traduccion": "semana",
+      "ipa": "/ˈtiːdɛn/",
+      "aprox": "tiden",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "týdny",
+      "ejemplo": "Každý týden pracuji.",
+      "ejemplo_es": "Cada semana trabajo."
+    },
+    {
+      "palabra": "pondělí",
+      "traduccion": "lunes",
+      "ipa": "/ˈpondɛliː/",
+      "aprox": "pondeli",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "pondělí",
+      "ejemplo": "V pondělí pracuji.",
+      "ejemplo_es": "El lunes trabajo."
+    },
+    {
+      "palabra": "úterý",
+      "traduccion": "martes",
+      "ipa": "/ˈuːtɛriː/",
+      "aprox": "uteri",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "úterý",
+      "ejemplo": "V úterý studuji.",
+      "ejemplo_es": "El martes estudio."
+    },
+    {
+      "palabra": "středa",
+      "traduccion": "miércoles",
+      "ipa": "/ˈstr̝ɛda/",
+      "aprox": "streda",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "středy",
+      "ejemplo": "Ve středu pracuji.",
+      "ejemplo_es": "El miércoles trabajo."
+    },
+    {
+      "palabra": "čtvrtek",
+      "traduccion": "jueves",
+      "ipa": "/ˈtʃtvrtɛk/",
+      "aprox": "tchvurtek",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "čtvrtky",
+      "ejemplo": "Ve čtvrtek studuji.",
+      "ejemplo_es": "El jueves estudio."
+    },
+    {
+      "palabra": "pátek",
+      "traduccion": "viernes",
+      "ipa": "/ˈpaːtɛk/",
+      "aprox": "patek",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "pátky",
+      "ejemplo": "V pátek pracuji.",
+      "ejemplo_es": "El viernes trabajo."
+    },
+    {
+      "palabra": "sobota",
+      "traduccion": "sábado",
+      "ipa": "/ˈsobota/",
+      "aprox": "sobota",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "soboty",
+      "ejemplo": "V sobotu odpočívám.",
+      "ejemplo_es": "El sábado descanso."
+    },
+    {
+      "palabra": "neděle",
+      "traduccion": "domingo",
+      "ipa": "/ˈnɛdɛlɛ/",
+      "aprox": "nedele",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "neděle",
+      "ejemplo": "V neděli jsem doma.",
+      "ejemplo_es": "El domingo estoy en casa."
+    },
+    {
+      "palabra": "víkend",
+      "traduccion": "fin de semana",
+      "ipa": "/ˈviːkɛnt/",
+      "aprox": "vikent",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "víkendy",
+      "ejemplo": "Víkend je tady.",
+      "ejemplo_es": "El fin de semana está aquí."
+    },
+    {
+      "palabra": "rutina",
+      "traduccion": "rutina",
+      "ipa": "/ˈrutina/",
+      "aprox": "rutina",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "rutiny",
+      "ejemplo": "Moje rutina je dobrá.",
+      "ejemplo_es": "Mi rutina es buena."
+    },
+    {
+      "palabra": "kancelář",
+      "traduccion": "oficina",
+      "ipa": "/ˈkantɛlaːř/",
+      "aprox": "kantelar",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "kanceláře",
+      "ejemplo": "Pracuji v kanceláři.",
+      "ejemplo_es": "Trabajo en la oficina."
+    },
+    {
+      "palabra": "úkol",
+      "traduccion": "tarea / deber",
+      "ipa": "/ˈuːkol/",
+      "aprox": "ukol",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "úkoly",
+      "ejemplo": "Mám úkol.",
+      "ejemplo_es": "Tengo una tarea."
+    },
+    {
+      "palabra": "zase",
+      "traduccion": "otra vez / de nuevo",
+      "ipa": "/ˈzasɛ/",
+      "aprox": "zase",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pracuji zase.",
+      "ejemplo_es": "Trabajo otra vez."
+    },
+    {
+      "palabra": "každý",
+      "traduccion": "cada",
+      "ipa": "/ˈkaʒdiː/",
+      "aprox": "kazhdi",
+      "categoria": "Adjetivo",
+      "genero": "masculine",
+      "plural": "každí",
+      "ejemplo": "Každý den pracuji.",
+      "ejemplo_es": "Cada día trabajo."
+    },
+    {
+      "palabra": "odpočívat",
+      "traduccion": "descansar",
+      "ipa": "/ˈodpotʃiːvat/",
+      "aprox": "odpochivat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Večer odpočívám.",
+      "ejemplo_es": "Por la tarde descanso."
+    },
+    {
+      "palabra": "dělat",
+      "traduccion": "hacer",
+      "ipa": "/ˈdɛlat/",
+      "aprox": "delat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Co děláš?",
+      "ejemplo_es": "¿Qué haces?"
+    }
+  ],
+  "glosario_extra": {
+    "kanceláři": {
+      "traduccion": "en la oficina",
+      "ipa": "/ˈkantɛlaːřɪ/",
+      "aprox": "kantelari"
+    },
+    "odpočívám": {
+      "traduccion": "descanso",
+      "ipa": "/ˈodpotʃiːvaːm/",
+      "aprox": "odpochivam"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Pracuji ráno.",
+      "es": "Trabajo por la mañana.",
+      "es_alt": [
+        "Trabajo de mañana."
+      ],
+      "nota": "Uso básico del verbo pracovat con ráno.",
+      "nativa": "Já pracuji hned ráno.",
+      "nativa_es": "Yo trabajo nada más empezar la mañana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Studuješ večer?",
+      "es": "¿Estudias por la tarde?",
+      "es_alt": [
+        "¿Estudias por la noche?"
+      ],
+      "nota": "Pregunta directa usando la forma de tú.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dělám to odpoledne.",
+      "es": "Hago eso por la tarde.",
+      "es_alt": [
+        "Lo hago por la tarde."
+      ],
+      "nota": "Empleo del verbo dělat con odpoledne.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pracuji a potom studuji.",
+      "es": "Trabajo y luego estudio.",
+      "es_alt": [
+        "Trabajo y después estudio."
+      ],
+      "nota": "Conexión de dos acciones cotidianas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Každý den pracuji.",
+      "es": "Trabajo cada día.",
+      "es_alt": [
+        "Trabajo todos los días."
+      ],
+      "nota": "Expresión de frecuencia básica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "V pondělí pracuji v kanceláři.",
+      "es": "El lunes trabajo en la oficina.",
+      "es_alt": [
+        "Trabajo en la oficina el lunes."
+      ],
+      "nota": "Uso de la preposición v con los días de la semana.",
+      "nativa": "V pondělí jsem v kanceláři.",
+      "nativa_es": "El lunes estoy en la oficina."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Studuješ v úterý?",
+      "es": "¿Estudias el martes?",
+      "es_alt": [
+        "¿Vas a estudiar el martes?"
+      ],
+      "nota": "Pregunta sobre el día martes.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "V sobotu odpočívám doma.",
+      "es": "El sábado descanso en casa.",
+      "es_alt": [
+        "Descanso en casa el sábado."
+      ],
+      "nota": "Combinación de fin de semana y descanso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mám nový úkol dnes.",
+      "es": "Tengo una nueva tarea hoy.",
+      "es_alt": [
+        "Hoy tengo una tarea nueva."
+      ],
+      "nota": "Uso de úkol con el verbo tener (mít).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Týden je dlouhý, ale zvládnu to.",
+      "es": "La semana es larga, pero puedo con ello.",
+      "es_alt": [
+        "La semana es larga, pero lo haré."
+      ],
+      "nota": "Uso de la palabra týden con contraste.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nepracuji v neděli.",
+      "es": "No trabajo el domingo.",
+      "es_alt": [
+        "El domingo no trabajo."
+      ],
+      "nota": "Negación con ne- antes del verbo.",
+      "nativa": "V neděli vůbec nepracuji.",
+      "nativa_es": "El domingo no trabajo para nada."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdy studuješ česky?",
+      "es": "¿Cuándo estudias checo?",
+      "es_alt": [
+        "¿A qué hora estudias checo?"
+      ],
+      "nota": "Pregunta con la partícula interrogativa kdy.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nezpracovávám to dnes, dělám to zítra.",
+      "es": "No proceso eso hoy, lo hago mañana.",
+      "es_alt": [
+        "No lo hago hoy, lo haré mañana."
+      ],
+      "nota": "Contraste temporal entre hoy y mañana.",
+      "nativa": "Dnes nic nedělám, zítra zase.",
+      "nativa_es": "Hoy no hago nada, mañana otra vez."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Moje rutina je v pořádku.",
+      "es": "Mi rutina está bien.",
+      "es_alt": [
+        "Mi rutina está en orden."
+      ],
+      "nota": "Evaluación positiva de la rutina diaria.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Proč studuješ každý den?",
+      "es": "¿Por qué estudias cada día?",
+      "es_alt": [
+        "¿Por qué estudias todos los días?"
+      ],
+      "nota": "Uso de proč con frecuencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "V neděli večer odpočívám a v pondělí zase pracuji.",
+      "es": "El domingo por la noche descanso y el lunes vuelvo a trabajar.",
+      "es_alt": [
+        "El domingo por la noche descanso y el lunes trabajo otra vez."
+      ],
+      "nota": "Oración compleja que une rutina semanal completa.",
+      "nativa": "V neděli večer relaxuju a v pondělí zase makám.",
+      "nativa_es": "El domingo por la noche me relajo y el lunes vuelvo a currar."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'já' ('yo') con pracovat",
+      "frase_con_hueco": "___ ráno v kanceláři.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "pracuji",
+      "solucion": "Pracuji ráno v kanceláři.",
+      "solucion_es": "Trabajo por la mañana en la oficina.",
+      "soluciones_alternativas": [
+        "Pracuju ráno v kanceláři."
+      ],
+      "nota_gramatical": "La primera persona del singular para verbos en -ovat termina en -uji o -uju."
+    },
+    {
+      "prompt": "Conjuga para 'ty' ('tú') con studovat",
+      "frase_con_hueco": "Kdy ___ ve škole?",
+      "infinitivo": "studovat",
+      "palabra_objetivo": "studuješ",
+      "solucion": "Kdy studuješ ve škole?",
+      "solucion_es": "¿Cuándo estudias en la escuela?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La segunda persona del singular añade -eš."
+    },
+    {
+      "prompt": "Conjuga para 'my' ('nosotros') con dělat",
+      "frase_con_hueco": "___ to odpoledne.",
+      "infinitivo": "dělat",
+      "palabra_objetivo": "děláme",
+      "solucion": "Děláme to odpoledne.",
+      "solucion_es": "Hacemos eso por la tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La primera persona del plural termina en -me."
+    },
+    {
+      "prompt": "Forma la negación con 'já' ('yo') para pracovat",
+      "frase_con_hueco": "___ v pondělí.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "nepracuji",
+      "solucion": "Nepracuji v pondělí.",
+      "solucion_es": "No trabajo el lunes.",
+      "soluciones_alternativas": [
+        "Nepracuju v pondělí."
+      ],
+      "nota_gramatical": "Se antepone el prefijo ne- al verbo conjugado."
+    },
+    {
+      "prompt": "Conjuga para 'vy' ('vosotros') con studovat",
+      "frase_con_hueco": "___ česky?",
+      "infinitivo": "studovat",
+      "palabra_objetivo": "studujete",
+      "solucion": "Studujete česky?",
+      "solucion_es": "¿Estudiáis checo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La segunda persona del plural termina en -te."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Pracuji ráno.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nepracuji ráno.",
+      "solucion_es": "No trabajo por la mañana.",
+      "soluciones_alternativas": [
+        "Nepracuju ráno."
+      ],
+      "nota_gramatical": "Añadir ne- al principio del verbo.",
+      "version_nativa": "Ráno vůbec nepracuji.",
+      "version_nativa_es": "Por la mañana no trabajo nada."
+    },
+    {
+      "base": "Studuješ v pondělí?",
+      "orden": "Cambia el sujeto a la primera persona del plural (nosotros).",
+      "etiqueta": "Tú → Nosotros",
+      "solucion": "Studujeme v pondělí?",
+      "solucion_es": "¿Estudiamos el lunes?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambiar la terminación de -eš a -eme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dělám to večer.",
+      "orden": "Cambia la frase a la segunda persona del singular (tú).",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Děláš to večer?",
+      "solucion_es": "¿Haces eso por la tarde?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambiar dělám por děláš.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Nepracuji v neděli.",
+      "orden": "Cambia la frase a afirmativa.",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "Pracuji v neděli.",
+      "solucion_es": "Trabajo el domingo.",
+      "soluciones_alternativas": [
+        "Pracuju v neděli."
+      ],
+      "nota_gramatical": "Eliminar el prefijo ne-.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — conjugación rápida de pracovat:",
+      "pasos": [
+        {
+          "prompt_es": "Yo trabajo",
+          "pista_es": "já",
+          "solucion": "Pracuji",
+          "soluciones_alternativas": [
+            "Pracuju"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú trabajas",
+          "pista_es": "ty",
+          "solucion": "Pracuješ",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros trabajamos",
+          "pista_es": "my",
+          "solucion": "Pracujeme",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vosotros trabajáis",
+          "pista_es": "vy",
+          "solucion": "Pracujete",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero sobre tu rutina de trabajo y estudios durante la semana.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que trabajas por la mañana.",
+        "keywords": [
+          "pracuji",
+          "ráno"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si estudia el lunes.",
+        "keywords": [
+          "studuješ",
+          "pondělí"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Responde que el fin de semana descansas.",
+        "keywords": [
+          "víkend",
+          "odpočívám"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Kdy pracuješ?",
+    "turnos_locales": [
+      "Pracuji v kanceláři ráno.",
+      "A studuješ v pondělí?",
+      "Skvělé. Hezký víkend!"
+    ],
+    "ejemplo_nativo": "Pracuji ráno a v pondělí studuji česky. O víkendu odpočívám doma.",
+    "ejemplo_nativo_es": "Trabajo por la mañana y el lunes estudio checo. El fin de semana descanso en casa."
+  },
+  "nodos": [
+    {
+      "id": "cs-u8-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u8-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u8-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u8-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u8-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero sobre tu rutina de trabajo y estudios durante la semana.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que trabajas por la mañana.",
+            "keywords": [
+              "pracuji",
+              "ráno"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si estudia el lunes.",
+            "keywords": [
+              "studuješ",
+              "pondělí"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Responde que el fin de semana descansas.",
+            "keywords": [
+              "víkend",
+              "odpočívám"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Kdy pracuješ?",
+        "turnos_locales": [
+          "Pracuji v kanceláři ráno.",
+          "A studuješ v pondělí?",
+          "Skvělé. Hezký víkend!"
+        ],
+        "ejemplo_nativo": "Pracuji ráno a v pondělí studuji česky. O víkendu odpočívám doma.",
+        "ejemplo_nativo_es": "Trabajo por la mañana y el lunes estudio checo. El fin de semana descanso en casa."
+      }
+    }
+  ]
+}

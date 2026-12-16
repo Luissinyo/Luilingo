@@ -1,0 +1,815 @@
+{
+  "id": "cs-u12",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 12: Conversación completa de Fase 1",
+  "descripcion": "Integra saludos, rutinas, gustos y planes en una charla natural utilizando todos los verbos motor.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Consolida las estructuras aprendidas aplicando el repaso activo de los verbos motor en presente y conectando frases sin introducir gramática nueva.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Integración de saludos y rutinas básicas",
+        "formula": "Sujeto implícito + Verbo principal + Complemento",
+        "ejemplos": [
+          "Dobrý den, já jsem tady. (Buenos días, estoy aquí.)",
+          "Mluvím česky ráda. (Hablo checo con gusto.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expresar necesidades y deseos cotidianos",
+        "formula": "Chci / Potřebuju + Infinitivo",
+        "ejemplos": [
+          "Chci pít kávu. (Quiero beber café.)",
+          "Potřebuju pracovat doma. (Necesito trabajar en casa.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Formular planes y preguntas directas",
+        "formula": "Kdy / Kde + Verbo conjugado + Complemento",
+        "ejemplos": [
+          "Kdy jdeme domů? (¿Cuándo vamos a casa?)",
+          "Můžeme mluvit teď? (¿Podemos hablar ahora?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Mluvím česky, ale pomalu."
+      },
+      {
+        "palabra": "protože",
+        "funcion": "porque",
+        "uso": "Piju kávu, protože chci pracovat."
+      },
+      {
+        "palabra": "nebo",
+        "funcion": "o",
+        "uso": "Chceš pivo nebo čaj?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "mluvit",
+      "traduccion": "hablar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "mluvím",
+          "ejemplo": "Mluvím česky.",
+          "ejemplo_es": "Hablo en checo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "mluvíš",
+          "ejemplo": "Mluvíš anglicky?",
+          "ejemplo_es": "¿Hablas en inglés?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "mluví",
+          "ejemplo": "Ona mluví dobře.",
+          "ejemplo_es": "Ella habla bien."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "mluvíme",
+          "ejemplo": "Mluvíme spolu.",
+          "ejemplo_es": "Hablamos juntos."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "mluvíte",
+          "ejemplo": "Mluvíte pomalu?",
+          "ejemplo_es": "¿Habláis despacio?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "mluví",
+          "ejemplo": "Oni mluví česky.",
+          "ejemplo_es": "Ellos hablan en checo."
+        }
+      ]
+    },
+    {
+      "infinitivo": "dělat",
+      "traduccion": "hacer / trabajar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "dělám",
+          "ejemplo": "Dělám doma.",
+          "ejemplo_es": "Trabajo en casa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "děláš",
+          "ejemplo": "Co děláš?",
+          "ejemplo_es": "¿Qué haces?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "dělá",
+          "ejemplo": "Ona dělá v práci.",
+          "ejemplo_es": "Ella trabaja en el trabajo."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "děláme",
+          "ejemplo": "Děláme to.",
+          "ejemplo_es": "Lo hacemos."
+        },
+        {
+          "persona": "Vy (vosotros / usted)",
+          "forma": "děláte",
+          "ejemplo": "Co děláte tady?",
+          "ejemplo_es": "¿Qué hacéis aquí?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "dělají",
+          "ejemplo": "Oni dělají všechno.",
+          "ejemplo_es": "Ellos hacen todo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "přivítat",
+      "traduccion": "dar la bienvenida",
+      "ipa": "/ˈpr̝̊iːviːtat/",
+      "aprox": "prí-vi-tat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci tě přivítat.",
+      "ejemplo_es": "Quiero darte la bienvenida."
+    },
+    {
+      "palabra": "začít",
+      "traduccion": "empezar",
+      "ipa": "/ˈza.t͡ʃiːt/",
+      "aprox": "zá-chit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíme začít teď.",
+      "ejemplo_es": "Tenemos que empezar ahora."
+    },
+    {
+      "palabra": "končit",
+      "traduccion": "terminar",
+      "ipa": "/ˈkont͡ʃɪt/",
+      "aprox": "kón-chit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El trabajo termina pronto.",
+      "ejemplo_es": "Práce končí brzy."
+    },
+    {
+      "palabra": "přemýšlet",
+      "traduccion": "pensar",
+      "ipa": "/ˈpr̝̊ɛmiːʃlɛt/",
+      "aprox": "prrié-mish-let",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím přemýšlet.",
+      "ejemplo_es": "Tengo que pensar."
+    },
+    {
+      "palabra": "vysvětlit",
+      "traduccion": "explicar",
+      "ipa": "/ˈvɪsjɛtlit/",
+      "aprox": "vis-iet-lit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeš mi to vysvětlit?",
+      "ejemplo_es": "¿Puedes explicármelo?"
+    },
+    {
+      "palabra": "pochopit",
+      "traduccion": "comprender",
+      "ipa": "/ˈpoxopɪt/",
+      "aprox": "pó-jo-pit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci tomu pochopit.",
+      "ejemplo_es": "Quiero comprender esto."
+    },
+    {
+      "palabra": "pamatovat",
+      "traduccion": "recordar",
+      "ipa": "/ˈpamatɔvat/",
+      "aprox": "pá-ma-to-vat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím si to pamatovat.",
+      "ejemplo_es": "Tengo que recordarlo."
+    },
+    {
+      "palabra": "zopakovat",
+      "traduccion": "repetir",
+      "ipa": "/ˈzopakovat/",
+      "aprox": "zó-pa-ko-vat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeš to zopakovat?",
+      "ejemplo_es": "¿Puedes repetirlo?"
+    },
+    {
+      "palabra": "ukázat",
+      "traduccion": "mostrar",
+      "ipa": "/ˈuːkazat/",
+      "aprox": "ú-ka-zat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeš mi to ukázat?",
+      "ejemplo_es": "¿Puedes mostrármelo?"
+    },
+    {
+      "palabra": "najít",
+      "traduccion": "encontrar",
+      "ipa": "/ˈnaJiːt/",
+      "aprox": "ná-yit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci najít práci.",
+      "ejemplo_es": "Quiero encontrar trabajo."
+    },
+    {
+      "palabra": "ztratit",
+      "traduccion": "perder",
+      "ipa": "/ˈstratɪt/",
+      "aprox": "strá-tit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nechci ztratit čas.",
+      "ejemplo_es": "No quiero perder tiempo."
+    },
+    {
+      "palabra": "vybrat",
+      "traduccion": "elegir",
+      "ipa": "/ˈvɪbrat/",
+      "aprox": "ví-brat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci si vybrat knihu.",
+      "ejemplo_es": "Quiero elegir un libro."
+    },
+    {
+      "palabra": "rozhodnout",
+      "traduccion": "decidir",
+      "ipa": "/ˈrozɦodnout/",
+      "aprox": "ró-jod-nout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím se rozhodnout.",
+      "ejemplo_es": "Tengo que decidirme."
+    },
+    {
+      "palabra": "pokračovat",
+      "traduccion": "continuar",
+      "ipa": "/ˈpokraat͡ʃovat/",
+      "aprox": "pó-kra-cho-vat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeme pokračovat?",
+      "ejemplo_es": "¿Podemos continuar?"
+    },
+    {
+      "palabra": "zastavit",
+      "traduccion": "parar",
+      "ipa": "/ˈzastavɪt/",
+      "aprox": "zás-ta-vit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíme tady zastavit.",
+      "ejemplo_es": "Tenemos que parar aquí."
+    },
+    {
+      "palabra": "připravit",
+      "traduccion": "preparar",
+      "ipa": "/ˈpr̝̊ipravɪt/",
+      "aprox": "prri-pra-vit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci připravit jídlo.",
+      "ejemplo_es": "Quiero preparar comida."
+    },
+    {
+      "palabra": "zkusit",
+      "traduccion": "probar",
+      "ipa": "/ˈskusɪt/",
+      "aprox": "skú-sit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci zkusit pivo.",
+      "ejemplo_es": "Quiero probar cerveza."
+    },
+    {
+      "palabra": "oslavit",
+      "traduccion": "celebrar",
+      "ipa": "/ˈoslaviːt/",
+      "aprox": "ós-la-vit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chceme to oslavit.",
+      "ejemplo_es": "Queremos celebrarlo."
+    },
+    {
+      "palabra": "mluvit",
+      "traduccion": "conversar",
+      "ipa": "/ˈmluvɪt/",
+      "aprox": "mlú-vit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci s tebou mluvit.",
+      "ejemplo_es": "Quiero hablar contigo."
+    }
+  ],
+  "glosario_extra": {
+    "spolu": {
+      "traduccion": "juntos",
+      "ipa": "/ˈspolu/",
+      "aprox": "spó-lu"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Dobrý den, já jsem tady připraven.",
+      "es": "Buenos días, estoy aquí preparado.",
+      "es_alt": [
+        "Hola, estoy listo aquí."
+      ],
+      "nota": "Saludo formal combinado con estado.",
+      "nativa": "Ahoj, jsem tady připraven.",
+      "nativa_es": "Hola, estoy listo aquí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Chci začít mluvit česky.",
+      "es": "Quiero empezar a hablar en checo.",
+      "es_alt": [
+        "Quiero hablar checo ya."
+      ],
+      "nota": "Uso de dos verbos seguidos.",
+      "nativa": "Chci mluvit česky.",
+      "nativa_es": "Quiero hablar checo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mluvím pomalu, ale dobře.",
+      "es": "Hablo despacio, pero bien.",
+      "es_alt": [
+        "Hablo lento, pero correctamente."
+      ],
+      "nota": "Contraste con conector.",
+      "nativa": "Mluvím pomalu, ale jde to.",
+      "nativa_es": "Hablo despacio, pero va bien."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Potřebuju pracovat doma.",
+      "es": "Necesito trabajar en casa.",
+      "es_alt": [
+        "Tengo que trabajar desde casa."
+      ],
+      "nota": "Necesidad y ubicación.",
+      "nativa": "Musím pracovat doma.",
+      "nativa_es": "Tengo que trabajar en casa."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Můžeš mi to vysvětlit?",
+      "es": "¿Puedes explicármelo?",
+      "es_alt": [
+        "¿Me lo puedes explicar?"
+      ],
+      "nota": "Petición educada.",
+      "nativa": "Vysvětlíš mi to?",
+      "nativa_es": "¿Me lo explicas?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chci najít dobrou práci teď.",
+      "es": "Quiero encontrar un buen trabajo ahora.",
+      "es_alt": [
+        "Quiero buscar trabajo ya."
+      ],
+      "nota": "Objetivo laboral.",
+      "nativa": "Hledám dobrou práci.",
+      "nativa_es": "Busco un buen trabajo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Musím si to pamatovat.",
+      "es": "Tengo que recordarlo.",
+      "es_alt": [
+        "Debo acordarme de esto."
+      ],
+      "nota": "Obligación personal.",
+      "nativa": "Nezapomenu na to.",
+      "nativa_es": "No me olvidaré de esto."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Můžeš to zopakovat pomalu?",
+      "es": "¿Puedes repetirlo despacio?",
+      "es_alt": [
+        "¿Lo repites más lento por favor?"
+      ],
+      "nota": "Petición de claridad.",
+      "nativa": "Zopakuješ to?",
+      "nativa_es": "¿Lo repites?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chci si vybrat knihu.",
+      "es": "Quiero elegir un libro.",
+      "es_alt": [
+        "Quiero escoger un libro."
+      ],
+      "nota": "Preferencia personal.",
+      "nativa": "Vyberu si knihu.",
+      "nativa_es": "Elegiré un libro."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nechci ztratit čas dnes.",
+      "es": "No quiero perder tiempo hoy.",
+      "es_alt": [
+        "No quiero desperdiciar el día hoy."
+      ],
+      "nota": "Negación con tiempo.",
+      "nativa": "Nechci ztrácet čas.",
+      "nativa_es": "No quiero perder el tiempo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Můžeme pokračovat v práci?",
+      "es": "¿Podemos continuar con el trabajo?",
+      "es_alt": [
+        "¿Seguimos trabajando?"
+      ],
+      "nota": "Propuesta de continuidad.",
+      "nativa": "Pokračujeme?",
+      "nativa_es": "¿Continuamos?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Musíme tady zastavit auto.",
+      "es": "Tenemos que parar el coche aquí.",
+      "es_alt": [
+        "Hay que detener el carro aquí."
+      ],
+      "nota": "Obligación externa con lugar.",
+      "nativa": "Zastavíme tady.",
+      "nativa_es": "Paramos aquí."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci připravit dobrou kávu.",
+      "es": "Quiero preparar un buen café.",
+      "es_alt": [
+        "Quiero hacer un café rico."
+      ],
+      "nota": "Deseo cotidiano.",
+      "nativa": "Uvařím kávu.",
+      "nativa_es": "Haré café."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chceme oslavit úspěch spolu.",
+      "es": "Queremos celebrar el éxito juntos.",
+      "es_alt": [
+        "Queremos festejar juntos."
+      ],
+      "nota": "Planes en grupo.",
+      "nativa": "Oslavíme to.",
+      "nativa_es": "Lo celebraremos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdy můžeme začít mluvit?",
+      "es": "¿Cuándo podemos empezar a hablar?",
+      "es_alt": [
+        "¿A qué hora empezamos a charlar?"
+      ],
+      "nota": "Pregunta con interrogativo.",
+      "nativa": "Kdy začneme?",
+      "nativa_es": "¿Cuándo empezamos?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Všechno je v pořádku, můžeme jít.",
+      "es": "Todo está bien, podemos irnos.",
+      "es_alt": [
+        "Todo en orden, ya podemos marchar."
+      ],
+      "nota": "Cierre de conversación.",
+      "nativa": "Je to OK, jdeme.",
+      "nativa_es": "Está OK, nos vamos."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para mluvím ('hablo')",
+      "frase_con_hueco": "Já ___ česky.",
+      "infinitivo": "mluvit",
+      "palabra_objetivo": "mluvím",
+      "solucion": "Já mluvím česky.",
+      "solucion_es": "Hablo en checo.",
+      "soluciones_alternativas": [
+        "Mluvím česky."
+      ],
+      "nota_gramatical": "El pronombre já se puede omitir."
+    },
+    {
+      "prompt": "Conjuga para mluvíš ('hablas')",
+      "frase_con_hueco": "Ty ___ anglicky?",
+      "infinitivo": "mluvit",
+      "palabra_objetivo": "mluvíš",
+      "solucion": "Ty mluvíš anglicky?",
+      "solucion_es": "¿Hablas en inglés?",
+      "soluciones_alternativas": [
+        "Mluvíš anglicky?"
+      ],
+      "nota_gramatical": "Terminación -íš para la segunda persona."
+    },
+    {
+      "prompt": "Conjuga para dělám ('trabajo')",
+      "frase_con_hueco": "Já ___ doma.",
+      "infinitivo": "dělar",
+      "palabra_objetivo": "dělám",
+      "solucion": "Já dělám doma.",
+      "solucion_es": "Trabajo en casa.",
+      "soluciones_alternativas": [
+        "Dělám doma."
+      ],
+      "nota_gramatical": "Verbo regular de la primera conjugación."
+    },
+    {
+      "prompt": "Conjuga para děláš ('haces')",
+      "frase_con_hueco": "Co ___ teď?",
+      "infinitivo": "dělat",
+      "palabra_objetivo": "děláš",
+      "solucion": "Co děláš teď?",
+      "solucion_es": "¿Qué haces ahora?",
+      "soluciones_alternativas": [
+        "Co teď děláš?"
+      ],
+      "nota_gramatical": "Pregunta directa sobre acción actual."
+    },
+    {
+      "prompt": "Conjuga para můžeme ('podemos')",
+      "frase_con_hueco": "My ___ pokračovat.",
+      "infinitivo": "moci",
+      "palabra_objetivo": "můžeme",
+      "solucion": "My můžeme pokračovat.",
+      "solucion_es": "Podemos continuar.",
+      "soluciones_alternativas": [
+        "Můžeme pokračovat."
+      ],
+      "nota_gramatical": "Verbo modal seguido de infinitivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Mluvím česky.",
+      "orden": "Pasa la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemluvím česky.",
+      "solucion_es": "No hablo en checo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo.",
+      "version_nativa": "Nemluvím.",
+      "version_nativa_es": "No hablo."
+    },
+    {
+      "base": "Chci pracovat doma.",
+      "orden": "Cambia el sujeto a la primera persona del plural (my).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Chceme pracovat doma.",
+      "solucion_es": "Queremos trabajar en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo querer cambia a chceme.",
+      "version_nativa": "Pracujeme doma.",
+      "version_nativa_es": "Trabajamos en casa."
+    },
+    {
+      "base": "Můžeš mi to vysvětlit?",
+      "orden": "Pasa la frase al plural (vosotros / usted formal).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Můžete mi to vysvětlit?",
+      "solucion_es": "¿Podéis explicármelo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de můžete para plural formal.",
+      "version_nativa": "Vysvětlíte mi to?",
+      "version_nativa_es": "¿Me lo explicáis?"
+    },
+    {
+      "base": "Dělám dobrou práci.",
+      "orden": "Pasa la frase a pregunta.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Dělám dobrou práci?",
+      "solucion_es": "¿Hago un buen trabajo?",
+      "soluciones_alternativas": [
+        "Děláš dobrou práci?"
+      ],
+      "nota_gramatical": "Entonación ascendente.",
+      "version_nativa": "Dělám to dobře?",
+      "version_nativa_es": "¿Lo hago bien?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad:",
+      "pasos": [
+        {
+          "prompt_es": "Hablo checo.",
+          "pista_es": "já (afirmativo)",
+          "solucion": "Mluvím česky.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No hablo checo.",
+          "pista_es": "já (negativo)",
+          "solucion": "Nemluvím česky.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Hablas checo?",
+          "pista_es": "ty (interrogativo)",
+          "solucion": "Mluvíš česky?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Hablamos checo.",
+          "pista_es": "my (afirmativo)",
+          "solucion": "Mluvíme česky.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Simula una charla completa de presentación, rutina y planes con un hablante nativo.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda y preséntate diciendo que estás listo.",
+        "keywords": [
+          "ahoj",
+          "jsem",
+          "připraven"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica que hablas un poco de checo y necesitas practicar.",
+        "keywords": [
+          "mluvím",
+          "česky",
+          "potřebuju"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta si podéis continuar y despídete.",
+        "keywords": [
+          "můžeme",
+          "pokračovat",
+          "všechno"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, jsi připraven mluvit česky?",
+    "turnos_locales": [
+      "Výborně, tak začneme.",
+      "Mluvíš moc dobře, pokračujeme?",
+      "Skvělá práce, měj se hezky!"
+    ],
+    "ejemplo_nativo": "Ahoj, jsem tady připraven. Mluvím česky pomalu, ale chci pracovat a mluvit s tebou.",
+    "ejemplo_nativo_es": "Hola, estoy listo aquí. Hablo checo despacio, pero quiero trabajar y hablar contigo."
+  },
+  "nodos": [
+    {
+      "id": "cs-u12-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u12-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u12-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u12-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u12-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Simula una charla completa de presentación, rutina y planes con un hablante nativo.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda y preséntate diciendo que estás listo.",
+            "keywords": [
+              "ahoj",
+              "jsem",
+              "připraven"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica que hablas un poco de checo y necesitas practicar.",
+            "keywords": [
+              "mluvím",
+              "česky",
+              "potřebuju"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta si podéis continuar y despídete.",
+            "keywords": [
+              "můžeme",
+              "pokračovat",
+              "všechno"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, jsi připraven mluvit česky?",
+        "turnos_locales": [
+          "Výborně, tak začneme.",
+          "Mluvíš moc dobře, pokračujeme?",
+          "Skvělá práce, měj se hezky!"
+        ],
+        "ejemplo_nativo": "Ahoj, jsem tady připraven. Mluvím česky pomalu, ale chci pracovat a mluvit s tebou.",
+        "ejemplo_nativo_es": "Hola, estoy listo aquí. Hablo checo despacio, pero quiero trabajar y hablar contigo."
+      }
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "id": "cs-u6",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 6: Hablar, entender y sobrevivir",
+  "descripcion": "Domina frases clave para hablar, preguntar y sobrevivir en situaciones reales.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "El checo omite frecuentemente el pronombre sujeto porque la terminación del verbo ya indica quién habla. La negación se crea añadiendo el prefijo ne- directamente al verbo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Cómo decir que no entiendes",
+        "formula": "ne- + verbo (ej. rozumět → nerozumím)",
+        "ejemplos": [
+          "Nerozumím. (No entiendo)",
+          "Mluvím pomalu. (Hablo despacio)"
+        ],
+        "excepcion": "El prefijo ne- se pega sin espacios al inicio del verbo conjugado."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Hacer preguntas directas",
+        "formula": "Palabra interrogativa (Co, Kde) + Verbo",
+        "ejemplos": [
+          "Co to je? (¿Qué es esto?)",
+          "Kde to je? (¿Dónde está esto?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expresar conocimiento y dudas",
+        "formula": "Vím / Nevím + oración",
+        "ejemplos": [
+          "Vím, co to je. (Sé qué es esto)",
+          "Nevím, kde to je. (No sé dónde está esto)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Mluvím česky, ale málo."
+      },
+      {
+        "palabra": "nebo",
+        "funcion": "o",
+        "uso": "Česky nebo anglicky?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "mluvit",
+      "traduccion": "hablar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "mluvím",
+          "ejemplo": "Mluvím česky.",
+          "ejemplo_es": "Hablo checo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "mluvíš",
+          "ejemplo": "Mluvíš anglicky?",
+          "ejemplo_es": "¿Hablas inglés?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "mluví",
+          "ejemplo": "Mluví pomalu.",
+          "ejemplo_es": "Habla despacio."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "mluvíme",
+          "ejemplo": "Mluvímé spolu.",
+          "ejemplo_es": "Hablamos juntos."
+        },
+        {
+          "persona": "Vy (vosotros/usted)",
+          "forma": "mluvíte",
+          "ejemplo": "Mluvíte česky?",
+          "ejemplo_es": "¿Habla usted checo?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "mluví",
+          "ejemplo": "Mluví moc rychle.",
+          "ejemplo_es": "Hablan muy rápido."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rozumět",
+      "traduccion": "entender",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "rozumím",
+          "ejemplo": "Nerozumím.",
+          "ejemplo_es": "No entiendo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "rozumíš",
+          "ejemplo": "Rozumíš tomu?",
+          "ejemplo_es": "¿Entiendes esto?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "rozumí",
+          "ejemplo": "Ona rozumí.",
+          "ejemplo_es": "Ella entiende."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "rozumíme",
+          "ejemplo": "Rozumíme ti.",
+          "ejemplo_es": "Te entendemos."
+        },
+        {
+          "persona": "Vy (vosotros/usted)",
+          "forma": "rozumíte",
+          "ejemplo": "Rozumíte mi?",
+          "ejemplo_es": "¿Me entiende?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "rozumějí",
+          "ejemplo": "Oni nerozumějí.",
+          "ejemplo_es": "Ellos no entienden."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pomalu",
+      "traduccion": "despacio",
+      "ipa": "/ˈpomalu/",
+      "aprox": "pomalu",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvte prosím pomalu.",
+      "ejemplo_es": "Hable más despacio por favor."
+    },
+    {
+      "palabra": "trochu",
+      "traduccion": "un poco",
+      "ipa": "/ˈtroxu/",
+      "aprox": "troju",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvím česky trochu.",
+      "ejemplo_es": "Hablo un poco de checo."
+    },
+    {
+      "palabra": "co",
+      "traduccion": "qué",
+      "ipa": "/tso/",
+      "aprox": "tso",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Co to je?",
+      "ejemplo_es": "¿Qué es esto?"
+    },
+    {
+      "palabra": "znamenat",
+      "traduccion": "significar",
+      "ipa": "/ˈznamenat/",
+      "aprox": "znamenat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Co to znamená?",
+      "ejemplo_es": "¿Qué significa esto?"
+    },
+    {
+      "palabra": "anglicky",
+      "traduccion": "en inglés",
+      "ipa": "/ˈaŋɡlɪtski/",
+      "aprox": "anglistki",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvíte anglicky?",
+      "ejemplo_es": "¿Habla usted inglés?"
+    },
+    {
+      "palabra": "česky",
+      "traduccion": "en checo",
+      "ipa": "/ˈtʃɛski/",
+      "aprox": "cheski",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvím česky.",
+      "ejemplo_es": "Hablo checo."
+    },
+    {
+      "palabra": "slovo",
+      "traduccion": "palabra",
+      "ipa": "/ˈslovo/",
+      "aprox": "slovo",
+      "categoria": "Sustantivo",
+      "genero": "Neutro",
+      "plural": "slova",
+      "ejemplo": "Nové slovo.",
+      "ejemplo_es": "Palabra nueva."
+    },
+    {
+      "palabra": "vědět",
+      "traduccion": "saber",
+      "ipa": "/ˈvɟɛdɛt/",
+      "aprox": "viedet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nevím.",
+      "ejemplo_es": "No sé."
+    },
+    {
+      "palabra": "kdy",
+      "traduccion": "cuándo",
+      "ipa": "/ɡdɪ/",
+      "aprox": "gdi",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdy?",
+      "ejemplo_es": "¿Cuándo?"
+    },
+    {
+      "palabra": "opakovat",
+      "traduccion": "repetir",
+      "ipa": "/opakovat/",
+      "aprox": "opakovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prosím, opakujte to.",
+      "ejemplo_es": "Por favor, repítalo."
+    },
+    {
+      "palabra": "jasně",
+      "traduccion": "claramente / claro",
+      "ipa": "/ˈjasnɛ/",
+      "aprox": "iasne",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jasně, rozumím.",
+      "ejemplo_es": "Claro, entiendo."
+    },
+    {
+      "palabra": "otázka",
+      "traduccion": "pregunta",
+      "ipa": "/ˈotazka/",
+      "aprox": "otaska",
+      "categoria": "Sustantivo",
+      "genero": "Femenino",
+      "plural": "otázky",
+      "ejemplo": "Mám otázku.",
+      "ejemplo_es": "Tengo una pregunta."
+    },
+    {
+      "palabra": "odpověď",
+      "traduccion": "respuesta",
+      "ipa": "/ˈodpovɟɛt/",
+      "aprox": "odpovied",
+      "categoria": "Sustantivo",
+      "genero": "Femenino",
+      "plural": "odpovědi",
+      "ejemplo": "Nevím odpověď.",
+      "ejemplo_es": "No sé la respuesta."
+    },
+    {
+      "palabra": "všechno",
+      "traduccion": "todo",
+      "ipa": "/ˈfʃɛxno/",
+      "aprox": "fsexno",
+      "categoria": "Pronombre",
+      "genero": "Neutro",
+      "plural": "",
+      "ejemplo": "Rozumím všemu.",
+      "ejemplo_es": "Entiendo todo."
+    },
+    {
+      "palabra": "zase",
+      "traduccion": "otra vez / de nuevo",
+      "ipa": "/ˈzasɛ/",
+      "aprox": "zase",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zase pomalu.",
+      "ejemplo_es": "Otra vez despacio."
+    },
+    {
+      "palabra": "jazyk",
+      "traduccion": "idioma / lengua",
+      "ipa": "/ˈjazɪk/",
+      "aprox": "yazik",
+      "categoria": "Sustantivo",
+      "genero": "Masculino inanimado",
+      "plural": "jazyky",
+      "ejemplo": "Český jazyk.",
+      "ejemplo_es": "El idioma checo."
+    },
+    {
+      "palabra": "rozumět",
+      "traduccion": "entender",
+      "ipa": "/ˈrozumɛt/",
+      "aprox": "rozumet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rozumím.",
+      "ejemplo_es": "Entiendo."
+    },
+    {
+      "palabra": "mluvit",
+      "traduccion": "hablar",
+      "ipa": "/ˈmluvɪt/",
+      "aprox": "mluvit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvím.",
+      "ejemplo_es": "Hablo."
+    },
+    {
+      "palabra": "překlad",
+      "traduccion": "traducción",
+      "ipa": "/ˈprɛklad/",
+      "aprox": "preklad",
+      "categoria": "Sustantivo",
+      "genero": "Masculino inanimado",
+      "plural": "překlady",
+      "ejemplo": "Dobrý překlad.",
+      "ejemplo_es": "Buena traducción."
+    },
+    {
+      "palabra": "rychle",
+      "traduccion": "rápido",
+      "ipa": "/ˈrɪxlɛ/",
+      "aprox": "rixle",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mluvíte rychle.",
+      "ejemplo_es": "Habla rápido."
+    }
+  ],
+  "glosario_extra": {
+    "tomu": {
+      "traduccion": "a esto / de esto",
+      "ipa": "/ˈtomu/",
+      "aprox": "tomu"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "No entiendo.",
+      "es": "Nerozumím.",
+      "es_alt": [],
+      "nota": "Frase de supervivencia básica.",
+      "nativa": "Nerozumím tomu.",
+      "nativa_es": "No entiendo esto."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mluvím česky trochu.",
+      "es": "Hablo un poco de checo.",
+      "es_alt": [
+        "Hablo checo un poco."
+      ],
+      "nota": "Útil para gestionar expectativas.",
+      "nativa": "Mluvím česky jenom trochu.",
+      "nativa_es": "Solo hablo un poco de checo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mluvte prosím pomalu.",
+      "es": "Hable más despacio por favor.",
+      "es_alt": [
+        "Por favor, hable despacio."
+      ],
+      "nota": "Forma formal de pedir calma.",
+      "nativa": "Prosím vás, mluvte pomalu.",
+      "nativa_es": "Por favor, hable despacio."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mluvíte anglicky?",
+      "es": "¿Habla usted inglés?",
+      "es_alt": [
+        "¿Hablas inglés?"
+      ],
+      "nota": "Pregunta frecuente para cambiar de idioma.",
+      "nativa": "Mluvíš anglicky?",
+      "nativa_es": "¿Hablas inglés?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mluvím česky, ale málo.",
+      "es": "Hablo checo, pero poco.",
+      "es_alt": [
+        "Hablo checo pero muy poco."
+      ],
+      "nota": "Combinación con 'ale'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Co to znamená?",
+      "es": "¿Qué significa esto?",
+      "es_alt": [
+        "¿Qué quiere decir esto?"
+      ],
+      "nota": "Imprescindible para vocabulario nuevo.",
+      "nativa": "Co tohle znamená?",
+      "nativa_es": "¿Qué significa esto exactamente?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Co to je?",
+      "es": "¿Qué es esto?",
+      "es_alt": [
+        "¿Qué es aquello?"
+      ],
+      "nota": "Uso de 'co' con 'je'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kde to je?",
+      "es": "¿Dónde está esto?",
+      "es_alt": [
+        "¿Dónde queda?"
+      ],
+      "nota": "Uso de 'kde' con 'je'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mám otázku.",
+      "es": "Tengo una pregunta.",
+      "es_alt": [
+        "Tengo una duda."
+      ],
+      "nota": "Verbo 'mít' integrado.",
+      "nativa": "Já mám otázku.",
+      "nativa_es": "Yo tengo una pregunta."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Prosím, opakujte to.",
+      "es": "Por favor, repítalo.",
+      "es_alt": [
+        "Repítalo por favor."
+      ],
+      "nota": "Para pedir que repitan algo.",
+      "nativa": "Můžete to opakovat?",
+      "nativa_es": "¿Puede repetirlo?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nevím.",
+      "es": "No sé.",
+      "es_alt": [
+        "No lo sé."
+      ],
+      "nota": "Negación del verbo 'vědět'.",
+      "nativa": "Já nevím.",
+      "nativa_es": "Yo no sé."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vím, co to je.",
+      "es": "Sé qué es esto.",
+      "es_alt": [
+        "Conozco qué es esto."
+      ],
+      "nota": "Oración subordinada simple.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nevím, kde to je.",
+      "es": "No sé dónde está esto.",
+      "es_alt": [
+        "No sé dónde queda."
+      ],
+      "nota": "Combinación clave.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Rozumím všemu.",
+      "es": "Entiendo todo.",
+      "es_alt": [
+        "Comprendo todo perfectamente."
+      ],
+      "nota": "Uso de 'všechno' declinado.",
+      "nativa": "Už rozumím všemu.",
+      "nativa_es": "Ya entiendo todo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdy?",
+      "es": "¿Cuándo?",
+      "es_alt": [
+        "¿En qué momento?"
+      ],
+      "nota": "Pregunta temporal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jasně, rozumím.",
+      "es": "Claro, entiendo.",
+      "es_alt": [
+        "Por supuesto, comprendo."
+      ],
+      "nota": "Respuesta rápida de confirmación.",
+      "nativa": "Jasně, už chápu.",
+      "nativa_es": "Claro, ya capto."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'já' (yo)",
+      "frase_con_hueco": "___ česky trochu.",
+      "infinitivo": "mluvit",
+      "palabra_objetivo": "Mluvím",
+      "solucion": "Mluvím česky trochu.",
+      "solucion_es": "Hablo un poco de checo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La primera persona del singular añade -ím."
+    },
+    {
+      "prompt": "Conjuga para 'vy' (usted/vosotros)",
+      "frase_con_hueco": "___ anglicky?",
+      "infinitivo": "mluvit",
+      "palabra_objetivo": "Mluvíte",
+      "solucion": "Mluvíte anglicky?",
+      "solucion_es": "¿Habla usted inglés?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La forma formal/plural añade -íte."
+    },
+    {
+      "prompt": "Conjuga para la negación en 'já' (yo)",
+      "frase_con_hueco": "___ tomu.",
+      "infinitivo": "rozumět",
+      "palabra_objetivo": "Nerozumím",
+      "solucion": "Nerozumím tomu.",
+      "solucion_es": "No entiendo esto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- más la forma verbal."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú)",
+      "frase_con_hueco": "Co ___?",
+      "infinitivo": "znamenat",
+      "palabra_objetivo": "znamenáš",
+      "solucion": "Co znamenáš?",
+      "solucion_es": "¿Qué significas?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona añade -áš."
+    },
+    {
+      "prompt": "Conjuga para la negación en 'já' (yo)",
+      "frase_con_hueco": "___, kde to je.",
+      "infinitivo": "vědět",
+      "palabra_objetivo": "Nevím",
+      "solucion": "Nevím, kde to je.",
+      "solucion_es": "No sé dónde está esto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo vědět irregular niega como nevím."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Mluvím česky.",
+      "orden": "Pásalo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemluvím česky.",
+      "solucion_es": "No hablo checo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone ne- al verbo mluvím.",
+      "version_nativa": "Vůbec nemluvím česky.",
+      "version_nativa_es": "No hablo nada de checo."
+    },
+    {
+      "base": "Rozumím.",
+      "orden": "Pásalo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nerozumím.",
+      "solucion_es": "No entiendo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Transformación directa con ne-.",
+      "version_nativa": "Vůbec nerozumím.",
+      "version_nativa_es": "No entiendo nada."
+    },
+    {
+      "base": "Mluvíte česky?",
+      "orden": "Cambia el sujeto a la primera persona (afirmativo)",
+      "etiqueta": "Pregunta → Afirmación",
+      "solucion": "Mluvím česky.",
+      "solucion_es": "Hablo checo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de terminación -íte por -ím.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Vím, co to je.",
+      "orden": "Pásalo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nevím, co to je.",
+      "solucion_es": "No sé qué es esto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se niega el verbo principal vím.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo hablo",
+          "pista_es": "infinitivo mluvit",
+          "solucion": "Mluvím",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú hablas",
+          "pista_es": "infinitivo mluvit",
+          "solucion": "Mluvíš",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No entiendo",
+          "pista_es": "infinitivo rozumět",
+          "solucion": "Nerozumím",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No sé",
+          "pista_es": "infinitivo vědět",
+          "solucion": "Nevím",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una tienda o cafetería en Praga y necesitas pedir que hablen más despacio y aclarar dudas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que hablas un poco de checo.",
+        "keywords": [
+          "Mluvím",
+          "trochu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide que hablen más despacio.",
+        "keywords": [
+          "pomalu"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta qué significa una palabra.",
+        "keywords": [
+          "Co",
+          "znamená"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, mluvíte česky?",
+    "turnos_locales": [
+      "Mluvím česky trochu, ale pomalu prosím.",
+      "Co to znamená?",
+      "Aha, už rozumím. Děkuji!"
+    ],
+    "ejemplo_nativo": "Dobrý den, mluvím česky jenom trochu. Mluvte prosím pomalu. Co to znamená?",
+    "ejemplo_nativo_es": "Buenos días, solo hablo un poco de checo. Hable más despacio por favor. ¿Qué significa esto?"
+  },
+  "nodos": [
+    {
+      "id": "cs-u6-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u6-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u6-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u6-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u6-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una tienda o cafetería en Praga y necesitas pedir que hablen más despacio y aclarar dudas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que hablas un poco de checo.",
+            "keywords": [
+              "Mluvím",
+              "trochu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide que hablen más despacio.",
+            "keywords": [
+              "pomalu"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta qué significa una palabra.",
+            "keywords": [
+              "Co",
+              "znamená"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, mluvíte česky?",
+        "turnos_locales": [
+          "Mluvím česky trochu, ale pomalu prosím.",
+          "Co to znamená?",
+          "Aha, už rozumím. Děkuji!"
+        ],
+        "ejemplo_nativo": "Dobrý den, mluvím česky jenom trochu. Mluvte prosím pomalu. Co to znamená?",
+        "ejemplo_nativo_es": "Buenos días, solo hablo un poco de checo. Hable más despacio por favor. ¿Qué significa esto?"
+      }
+    }
+  ]
+}

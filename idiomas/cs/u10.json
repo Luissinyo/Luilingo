@@ -1,0 +1,855 @@
+{
+  "id": "cs-u10",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 10: La hora, números y quedar con alguien",
+  "descripcion": "Aprende a decir la hora, usa los números del 1 al 20 y queda con alguien.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Para decir la hora se usa 'V kolik hodin?' (¿A qué hora?) y se responde con 'V' más el número en caso acusativo (ej. 'v jednu hodinu'). Los verbos como začínat (empezar), končit (terminar) y čekat (esperar) estructuran la rutina diaria y las citas.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Números del 1 al 10 y frecuencias básicas",
+        "formula": "número + vždy (siempre) / občas (a veces) / nikdy (nunca)",
+        "ejemplos": [
+          "Vždycky čekám tady. (Siempre espero aquí.)",
+          "Nikdy nejsem pozdě. (Nunca llego tarde.)"
+        ],
+        "excepcion": "Los adverbios de frecuencia suelen colocarse antes del verbo principal."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Números del 11 al 20 y la hora",
+        "formula": "V + [número] + hodin",
+        "ejemplos": [
+          "Začínáme v deset hodin. (Empezamos a las diez.)",
+          "Končím v patnáct hodin. (Termino a las quince horas.)"
+        ],
+        "excepcion": "Para la una se dice 've jednu hodinu'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Quedar y planificar con los verbos začínat, končit, čekat",
+        "formula": "Čekám na tebe v [hora].",
+        "ejemplos": [
+          "Čekám na tebe v pět hodin. (Te espero a las cinco.)",
+          "Film začíná v osm hodin. (La película empieza a las ocho.)"
+        ],
+        "excepcion": "El verbo 'čekat' rige el caso acusativo con la preposición 'na' (čekat na + 4. pádu)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "vždy",
+        "funcion": "siempre",
+        "uso": "Vždy čekám na tebe."
+      },
+      {
+        "palabra": "občas",
+        "funcion": "a veces",
+        "uso": "Občas končím pozdě."
+      },
+      {
+        "palabra": "nikdy",
+        "funcion": "nunca",
+        "uso": "Nikdy nejsem doma."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "začínat",
+      "traduccion": "empezar / comenzar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "začínám",
+          "ejemplo": "Začínám pracovat.",
+          "ejemplo_es": "Empiezo a trabajar."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "začínáš",
+          "ejemplo": "Kdy začínáš?",
+          "ejemplo_es": "¿Cuándo empiezas?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "začíná",
+          "ejemplo": "Film začíná.",
+          "ejemplo_es": "La película empieza."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "začínáme",
+          "ejemplo": "Začínáme teď.",
+          "ejemplo_es": "Empezamos ahora."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "začínáte",
+          "ejemplo": "Začínáte brzy?",
+          "ejemplo_es": "¿Empezáis pronto?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "začínají",
+          "ejemplo": "Kurzy začínají.",
+          "ejemplo_es": "Los cursos empiezan."
+        }
+      ]
+    },
+    {
+      "infinitivo": "končit",
+      "traduccion": "terminar / finalizar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "končím",
+          "ejemplo": "Končím v pět.",
+          "ejemplo_es": "Termino a las cinco."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "končíš",
+          "ejemplo": "Kdy končíš?",
+          "ejemplo_es": "¿Cuándo terminas?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "končí",
+          "ejemplo": "Práce končí.",
+          "ejemplo_es": "El trabajo termina."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "končíme",
+          "ejemplo": "Končíme brzy.",
+          "ejemplo_es": "Terminamos pronto."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "končíte",
+          "ejemplo": "Končíte už?",
+          "ejemplo_es": "¿Ya termináis?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "končí",
+          "ejemplo": "Obchody končí.",
+          "ejemplo_es": "Las tiendas cierran."
+        }
+      ]
+    },
+    {
+      "infinitivo": "čekat",
+      "traduccion": "esperar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "čekám",
+          "ejemplo": "Čekám tady.",
+          "ejemplo_es": "Espero aquí."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "čekáš",
+          "ejemplo": "Na koho čekáš?",
+          "ejemplo_es": "¿A quién esperas?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "čeká",
+          "ejemplo": "Ona čeká.",
+          "ejemplo_es": "Ella espera."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "čekáme",
+          "ejemplo": "Čekáme na autobus.",
+          "ejemplo_es": "Esperamos el autobús."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "čekáte",
+          "ejemplo": "Čekáte dlouho?",
+          "ejemplo_es": "¿Esperáis mucho?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "čekají",
+          "ejemplo": "Oni čekají.",
+          "ejemplo_es": "Ellos esperan."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "vždy",
+      "traduccion": "siempre",
+      "ipa": "/ˈvʒdɪ/",
+      "aprox": "vshdi",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vždy čekám na tebe.",
+      "ejemplo_es": "Siempre te espero."
+    },
+    {
+      "palabra": "občas",
+      "traduccion": "a veces",
+      "ipa": "/ˈoptʃas/",
+      "aprox": "opchas",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Občas končím pozdě.",
+      "ejemplo_es": "A veces termino tarde."
+    },
+    {
+      "palabra": "nikdy",
+      "traduccion": "nunca",
+      "ipa": "/ˈnɪkdɪ/",
+      "aprox": "nikdi",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nikdy nejsem doma.",
+      "ejemplo_es": "Nunca estoy en casa."
+    },
+    {
+      "palabra": "jeden",
+      "traduccion": "uno",
+      "ipa": "/ˈjɛdɛn/",
+      "aprox": "yeden",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Mám jeden problém.",
+      "ejemplo_es": "Tengo un problema."
+    },
+    {
+      "palabra": "dva",
+      "traduccion": "dos",
+      "ipa": "/dva/",
+      "aprox": "dva",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Mám dvě piva.",
+      "ejemplo_es": "Tengo dos cervezas."
+    },
+    {
+      "palabra": "tři",
+      "traduccion": "tres",
+      "ipa": "/tr̩j/",
+      "aprox": "tri",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tři lístky, prosím.",
+      "ejemplo_es": "Tres entradas, por favor."
+    },
+    {
+      "palabra": "čtyři",
+      "traduccion": "cuatro",
+      "ipa": "/ˈtʃtɪr̝ɪ/",
+      "aprox": "chtjiri",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Čtyři lidé.",
+      "ejemplo_es": "Cuatro personas."
+    },
+    {
+      "palabra": "pět",
+      "traduccion": "cinco",
+      "ipa": "/pɲɛt/",
+      "aprox": "pyet",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Končím v pět.",
+      "ejemplo_es": "Termino a las cinco."
+    },
+    {
+      "palabra": "šest",
+      "traduccion": "seis",
+      "ipa": "/ʃɛst/",
+      "aprox": "shest",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Začínáme v šest.",
+      "ejemplo_es": "Empezamos a las seis."
+    },
+    {
+      "palabra": "sedm",
+      "traduccion": "siete",
+      "ipa": "/sɛdm̩/",
+      "aprox": "sedm",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Sedm korun.",
+      "ejemplo_es": "Siete coronas."
+    },
+    {
+      "palabra": "osm",
+      "traduccion": "ocho",
+      "ipa": "/osm̩/",
+      "aprox": "osm",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Film začíná v osm.",
+      "ejemplo_es": "La película empieza a las ocho."
+    },
+    {
+      "palabra": "devět",
+      "traduccion": "nueve",
+      "ipa": "/ˈdɛvjɛt/",
+      "aprox": "devyet",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Devět hodin.",
+      "ejemplo_es": "Nueve horas."
+    },
+    {
+      "palabra": "deset",
+      "traduccion": "diez",
+      "ipa": "/ˈdɛsɛt/",
+      "aprox": "deset",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Deset minut.",
+      "ejemplo_es": "Diez minutos."
+    },
+    {
+      "palabra": "hodina",
+      "traduccion": "hora",
+      "ipa": "/ˈɦodɪna/",
+      "aprox": "hodina",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hodiny",
+      "ejemplo": "Kolik je hodin?",
+      "ejemplo_es": "¿Qué hora es?"
+    },
+    {
+      "palabra": "patnáct",
+      "traduccion": "quince",
+      "ipa": "/ˈpatnaːst/",
+      "aprox": "patnast",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Patnáct minut.",
+      "ejemplo_es": "Quince minutos."
+    },
+    {
+      "palabra": "dvacet",
+      "traduccion": "veinte",
+      "ipa": "/ˈdvat͡sɛt/",
+      "aprox": "dvatset",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dvacet korun.",
+      "ejemplo_es": "Veinte coronas."
+    },
+    {
+      "palabra": "minuta",
+      "traduccion": "minuto",
+      "ipa": "/ˈmɪnuta/",
+      "aprox": "minuta",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "minuty",
+      "ejemplo": "Ještě jednu minutu.",
+      "ejemplo_es": "Un minuto más."
+    },
+    {
+      "palabra": "pozdě",
+      "traduccion": "tarde (adverbio)",
+      "ipa": "/ˈpozdɛ/",
+      "aprox": "pozde",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jsem pozdě.",
+      "ejemplo_es": "Voy tarde."
+    },
+    {
+      "palabra": "brzy",
+      "traduccion": "pronto / temprano",
+      "ipa": "/br̩zɪ/",
+      "aprox": "brzi",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Začínáme brzy.",
+      "ejemplo_es": "Empezamos pronto."
+    },
+    {
+      "palabra": "kdy",
+      "traduccion": "cuándo",
+      "ipa": "/kdɪ/",
+      "aprox": "kdi",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdy začínáme?",
+      "ejemplo_es": "¿Cuándo empezamos?"
+    }
+  ],
+  "glosario_extra": {
+    "pozdě": {
+      "traduccion": "tarde",
+      "ipa": "/ˈpozdɛ/",
+      "aprox": "pozde"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Vždy čekám tady.",
+      "es": "Siempre espero aquí.",
+      "es_alt": [
+        "Yo siempre espero aquí."
+      ],
+      "nota": "Uso de adverbio de frecuencia y verbo čekat.",
+      "nativa": "Tady vždycky čekám.",
+      "nativa_es": "Aquí siempre espero."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nikdy nejsem pozdě.",
+      "es": "Nunca llego tarde.",
+      "es_alt": [
+        "Nunca voy tarde."
+      ],
+      "nota": "Negación con el verbo byť.",
+      "nativa": "Nikdy nejdu pozdě.",
+      "nativa_es": "Nunca voy tarde."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mám jeden problém.",
+      "es": "Tengo un problema.",
+      "es_alt": [
+        "Tengo una dificultad."
+      ],
+      "nota": "Uso del número uno con acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Občas končím brzy.",
+      "es": "A veces termino pronto.",
+      "es_alt": [
+        "A veces finalizo temprano."
+      ],
+      "nota": "Combinación de frecuencia y verbo končit.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Čekáš tady?",
+      "es": "¿Esperas aquí?",
+      "es_alt": [
+        "¿Estás esperando aquí?"
+      ],
+      "nota": "Pregunta simple con segunda persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kolik je hodin?",
+      "es": "¿Qué hora es?",
+      "es_alt": [
+        "¿Qué hora tienes?"
+      ],
+      "nota": "Pregunta básica para la hora.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Začínáme v deset hodin.",
+      "es": "Empezamos a las diez.",
+      "es_alt": [
+        "Comenzamos a las diez horas."
+      ],
+      "nota": "Uso de la preposición 'v' para indicar hora exacta.",
+      "nativa": "Začínáme v deset.",
+      "nativa_es": "Empezamos a las diez."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Končím v patnáct hodin.",
+      "es": "Termino a las quince horas.",
+      "es_alt": [
+        "Finalizo a las tres."
+      ],
+      "nota": "Uso de patnáct (15).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mám dvacet minut.",
+      "es": "Tengo veinte minutos.",
+      "es_alt": [
+        "Disponemos de veinte minutos."
+      ],
+      "nota": "Uso de dvacet (20).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Film začíná v osm hodin.",
+      "es": "La película empieza a las ocho.",
+      "es_alt": [
+        "El filme comienza a las ocho."
+      ],
+      "nota": "Combinación de sujeto y hora.",
+      "nativa": "Film začíná v osm.",
+      "nativa_es": "La peli empieza a las ocho."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdy začínáme pracovat?",
+      "es": "¿Cuándo empezamos a trabajar?",
+      "es_alt": [
+        "¿A qué hora comenzamos a currar?"
+      ],
+      "nota": "Pregunta con 'kdy' y verbo modal/infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Čekám na tebe v pět hodin.",
+      "es": "Te espero a las cinco.",
+      "es_alt": [
+        "Estoy esperando por ti a las cinco."
+      ],
+      "nota": "Estructura de cita: čekat na + acusativo.",
+      "nativa": "Čekám na tebe v pět.",
+      "nativa_es": "Te espero a las cinco."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kurz končí v šest hodin.",
+      "es": "El curso termina a las seis.",
+      "es_alt": [
+        "La clase finaliza a las seis."
+      ],
+      "nota": "Uso de končit con hora.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nemůžu čekat dvacet minut.",
+      "es": "No puedo esperar veinte minutos.",
+      "es_alt": [
+        "No tengo veinte minutos para esperar."
+      ],
+      "nota": "Negación del verbo modal moci y números.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Občas začínáme v sedm hodin.",
+      "es": "A veces empezamos a las siete.",
+      "es_alt": [
+        "A veces comenzamos a las siete."
+      ],
+      "nota": "Frecuencia combinada con hora.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vždycky čekám tady na tebe.",
+      "es": "Siempre te espero aquí.",
+      "es_alt": [
+        "Siempre estoy esperando aquí por ti."
+      ],
+      "nota": "Frase completa de encuentro.",
+      "nativa": "Čekám tu na tebe.",
+      "nativa_es": "Te espero aquí."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo)",
+      "frase_con_hueco": "___ v pět hodin.",
+      "infinitivo": "končit",
+      "palabra_objetivo": "končím",
+      "solucion": "Končím v pět hodin.",
+      "solucion_es": "Termino a las cinco horas.",
+      "soluciones_alternativas": [
+        "Končím v pět."
+      ],
+      "nota_gramatical": "Primera persona del singular de končit."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú)",
+      "frase_con_hueco": "Kdy ___?",
+      "infinitivo": "začínat",
+      "palabra_objetivo": "začínáš",
+      "solucion": "Kdy začínáš?",
+      "solucion_es": "¿Cuándo empiezas?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular de začínat."
+    },
+    {
+      "prompt": "Conjuga para 'my' (nosotros)",
+      "frase_con_hueco": "___ na tebe.",
+      "infinitivo": "čekat",
+      "palabra_objetivo": "čekáme",
+      "solucion": "Čekáme na tebe.",
+      "solucion_es": "Te esperamos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural de čekat."
+    },
+    {
+      "prompt": "Conjuga para 'vy' (vosotros)",
+      "frase_con_hueco": "___ v deset hodin?",
+      "infinitivo": "začínat",
+      "palabra_objetivo": "začínáte",
+      "solucion": "Začínáte v deset hodin?",
+      "solucion_es": "¿Empezáis a las diez?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural de začínat."
+    },
+    {
+      "prompt": "Conjuga para 'oni' (ellos)",
+      "frase_con_hueco": "Oni ___ pozdě.",
+      "infinitivo": "končit",
+      "palabra_objetivo": "končí",
+      "solucion": "Oni končí pozdě.",
+      "solucion_es": "Ellos terminan tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del plural de končit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Začínám v deset hodin.",
+      "orden": "Cambia a la segunda persona (ty)",
+      "etiqueta": "1ª persona → 2ª persona",
+      "solucion": "Začínáš v deset hodin.",
+      "solucion_es": "Empiezas a las diez horas.",
+      "soluciones_alternativas": [
+        "Začínáš v deset."
+      ],
+      "nota_gramatical": "Cambio de sujeto de ja a ty.",
+      "version_nativa": "V kolik začínáš?",
+      "version_nativa_es": "¿A qué hora empiezas?"
+    },
+    {
+      "base": "Čekám tady.",
+      "orden": "Añade la negación",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nečekám tady.",
+      "solucion_es": "No espero aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo.",
+      "version_nativa": "Tady nečekám.",
+      "version_nativa_es": "Aquí no espero."
+    },
+    {
+      "base": "Končím brzy.",
+      "orden": "Cambia el adverbio por tarde (pozdě)",
+      "etiqueta": "Pronto → Tarde",
+      "solucion": "Končím pozdě.",
+      "solucion_es": "Termino tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de adverbio de tiempo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Film začíná v osm.",
+      "orden": "Haz la pregunta correspondiente con 'kdy'",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Kdy začíná film?",
+      "solucion_es": "¿Cuándo empieza la película?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión para pregunta directa.",
+      "version_nativa": "Kdy to začíná?",
+      "version_nativa_es": "¿Cuándo empieza eso?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y hora:",
+      "pasos": [
+        {
+          "prompt_es": "Empiezo a las cinco",
+          "pista_es": "začínat (ja)",
+          "solucion": "Začínám v pět.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Cuándo empiezas?",
+          "pista_es": "kdy + začínat (ty)",
+          "solucion": "Kdy začínáš?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Empezamos a las diez",
+          "pista_es": "začínat (my)",
+          "solucion": "Začínáme v deset.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Terminan a las ocho",
+          "pista_es": "končit (oni)",
+          "solucion": "Končí v osm.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Quedas con un amigo para ver una película y acordáis la hora exacta.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta la hora.",
+        "keywords": [
+          "kolik",
+          "hodin"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica a qué hora empieza la película.",
+        "keywords": [
+          "začíná",
+          "v"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que le esperas allí.",
+        "keywords": [
+          "čekám",
+          "tady"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Kdy začíná film?",
+    "turnos_locales": [
+      "Film začíná v osm hodin.",
+      "Dobře, čekám na tebe tady.",
+      "Skvěle, uvidíme se!"
+    ],
+    "ejemplo_nativo": "Ahoj, film začíná v osm. Čekám tady na tebe!",
+    "ejemplo_nativo_es": "Hola, la película empieza a las ocho. ¡Te espero aquí!"
+  },
+  "nodos": [
+    {
+      "id": "cs-u10-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u10-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u10-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u10-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u10-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Quedas con un amigo para ver una película y acordáis la hora exacta.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta la hora.",
+            "keywords": [
+              "kolik",
+              "hodin"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica a qué hora empieza la película.",
+            "keywords": [
+              "začíná",
+              "v"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que le esperas allí.",
+            "keywords": [
+              "čekám",
+              "tady"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Kdy začíná film?",
+        "turnos_locales": [
+          "Film začíná v osm hodin.",
+          "Dobře, čekám na tebe tady.",
+          "Skvěle, uvidíme se!"
+        ],
+        "ejemplo_nativo": "Ahoj, film začíná v osm. Čekám tady na tebe!",
+        "ejemplo_nativo_es": "Hola, la película empieza a las ocho. ¡Te espero aquí!"
+      }
+    }
+  ]
+}
