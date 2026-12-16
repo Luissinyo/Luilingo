@@ -4798,7 +4798,7 @@ function setupEventListeners() {
     if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
     if (sfxEl) sfxEl.checked = isSfxEnabled();
-    el.aiApiKeyInput.value = state.aiKey();
+    el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
     el.aiStatusMsg.textContent = hasAI() ? "🤖 IA" : "Offline";
     el.aiModal.classList.remove("hidden");
@@ -4849,7 +4849,7 @@ function setupEventListeners() {
     localStorage.setItem("lc_voices_by_lang", JSON.stringify(state.selectedVoicesByLang));
     const key = el.aiApiKeyInput.value.trim();
     if (key) {
-      state.aiKey() = key;
+      state.aiKey = key;
       state.aiModel = el.aiModelSelect.value;
       localStorage.setItem("lc_gemini_key", key);
       localStorage.setItem("lc_gemini_model", state.aiModel);
@@ -4868,7 +4868,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
-    state.hasAI = "";
+    state.aiKey = "";
     localStorage.removeItem("lc_gemini_key");
     el.aiApiKeyInput.value = "";
     updateAiButtonUI();
