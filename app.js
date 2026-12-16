@@ -523,6 +523,8 @@ const state = {
   activeExercises: [],
   sessionMode: "node",
   placementTargetSection: -1,
+  placementTargetSection: -1,
+  placementTargetUnitId: "",
   sessionHits: 0,
   sessionErrors: 0,
   missedExercises: [],
@@ -1712,7 +1714,7 @@ function enrichSavedVocabFromGlossary() {
     const rich = getGlossaryEntry(low);
     if (!rich) return v;
 
-    const needsUpdate = v.categoria === "Descubierta" || !v.ipa || !v.aprox || !v.ejemplo;
+    const needsUpdate = v.categoria === "Descubierta" || !v.ipa || !v.aprox || !v.ejemplo || (v.traduccion || "").startsWith("/");
     if (!needsUpdate) return v;
 
     changed = true;
@@ -1999,6 +2001,7 @@ function renderRoadmap() {
       const unitTotalRounds = unitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
       const unitDoneRounds = unitNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
       const unitPct = unitTotalRounds > 0 ? Math.round((unitDoneRounds / unitTotalRounds) * 100) : 0;
+      const isUnitLocked = foundFirstIncomplete && unitDoneRounds === 0;
 
       const banner = document.createElement("div");
       banner.className = "unit-banner";
@@ -2009,10 +2012,14 @@ function renderRoadmap() {
           <h2>${escapeHtml(trContent(unitMeta.titulo))}</h2>
           <p>${escapeHtml(trContent(unitMeta.descripcion))}</p>
         </div>
-        <button class="btn-guide">${t("btn_guide")}</button>
+        <div style="display:flex; gap:0.4rem; align-items:center; flex-wrap:wrap;">
+          ${isUnitLocked ? `<button class="btn-guide btn-skip-unit">⚡ Saltar</button>` : ""}
+          <button class="btn-guide btn-open-guide">${t("btn_guide")}</button>
+        </div>
         <div class="unit-banner-progress"><div class="unit-banner-progress-fill" style="width:${unitPct}%;"></div></div>
       `;
-      banner.querySelector(".btn-guide").addEventListener("click", () => openUnitGuide(unitMeta));
+      banner.querySelector(".btn-open-guide").addEventListener("click", () => openUnitGuide(unitMeta));
+      banner.querySelector(".btn-skip-unit")?.addEventListener("click", () => startUnitPlacement(unitMeta.id));
       secDiv.appendChild(banner);
 
       const pathDiv = document.createElement("div");
@@ -2832,6 +2839,17 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
 
 async function startStagePlacement(targetSectionIndex) {
   const priorUnitMetas = getFixedCourseUnitMetas().filter(u => u.sectionIndex < targetSectionIndex);
+  await runPlacementTest(priorUnitMetas, targetSectionIndex, "");
+}
+
+async function startUnitPlacement(targetUnitId) {
+  const allUnits = getFixedCourseUnitMetas();
+  const targetIdx = allUnits.findIndex(u => u.id === targetUnitId);
+  if (targetIdx <= 0) return;
+  await runPlacementTest(allUnits.slice(0, targetIdx), -1, targetUnitId);
+}
+
+async function runPlacementTest(priorUnitMetas, targetSectionIndex, targetUnitId) {
   openLessonContainer();
   el.lessonLoading.classList.remove("hidden");
   el.lessonLoadingText.textContent = t("loading_lesson");
@@ -2857,6 +2875,7 @@ async function startStagePlacement(targetSectionIndex) {
 
     state.sessionMode = "placement";
     state.placementTargetSection = targetSectionIndex;
+    state.placementTargetUnitId = targetUnitId;
     state.activeUnit = loadedUnits[loadedUnits.length - 1] || null;
     state.activeNode = null;
     state.activeExercises = testExercises.slice(0, 5);
@@ -2887,7 +2906,11 @@ async function finishPlacementTest() {
     launchConfetti();
     playSfx("fanfare");
     recordDailySession();
-    const priorUnitMetas = getFixedCourseUnitMetas().filter(u => u.sectionIndex < state.placementTargetSection);
+    const allUnits = getFixedCourseUnitMetas();
+    const priorUnitMetas = state.placementTargetUnitId
+      ? allUnits.slice(0, Math.max(0, allUnits.findIndex(u => u.id === state.placementTargetUnitId)))
+      : allUnits.filter(u => u.sectionIndex < state.placementTargetSection);
+
     for (const um of priorUnitMetas) {
       try {
         const fullU = await loadUnitData(um);
