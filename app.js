@@ -2028,9 +2028,14 @@ async function openUnitGuide(unitMeta) {
     const unit = await loadUnitData(unitMeta);
     el.guideModalTitle.textContent = trContent(unit.titulo);
 
+    const activeNodeForGuide = (el.activeLessonView && !el.activeLessonView.classList.contains("hidden"))
+      ? state.activeNode
+      : null;
+    const rulesHtml = renderBlockRulesHtml(unit, activeNodeForGuide);
     const verbsHtml = renderVerbsTablesHtml(unit);
+
     el.guideModalBody.innerHTML = `
-      <p class="modal-desc">${escapeHtml(trContent(unit.teoria?.regla_clave || ""))}</p>
+      ${rulesHtml}
       ${verbsHtml}
       ${unit.teoria?.conectores?.length ? `
         <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">${t("nb_connectors")}</h4>
@@ -2558,12 +2563,48 @@ function composeNodeRoundExercises(unit, node, roundNum) {
   const mixPool = [...sliceVocab, ...shuffle(priorVocab).slice(0, 4)];
 
   const sentences = getBlockSentences(unit, node);
-  const safeProdSentences = sentences.filter(f => countUnknownWords(f.objetivo) <= 1);
-  const prodPool = safeProdSentences.length >= 4 ? safeProdSentences : sentences;
+  const knownSet = new Set([
+    ...allKnown.map(v => cleanToken(v.palabra).toLowerCase()),
+    ...sliceVocab.map(v => cleanToken(v.palabra).toLowerCase())
+  ]);
+  (unit.verbos || []).forEach(vb => {
+    (vb.formas || []).forEach(f => {
+      String(f.forma || "").split(/\s+/).forEach(w => {
+        const cw = cleanToken(w).toLowerCase();
+        if (cw) knownSet.add(cw);
+      });
+    });
+  });
 
-  const verbClozes = shuffle(makeVerbClozesFromUnit(unit));
-  const transforms = shuffle((unit.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr })));
-  const rafagas = shuffle((unit.rafagas || []).map(r => ({ tipo: "rafaga", ...r })));
+  const countUnseen = (text) => String(text || "")
+    .split(/\s+/)
+    .map(t => cleanToken(t).toLowerCase())
+    .filter(w => w.length > 1 && !knownSet.has(w)).length;
+
+  // Producción libre (escribir sin fichas): CERO palabras sin enseñar
+  const strictProdPool = sentences.filter(f => countUnseen(f.objetivo) === 0);
+  // Banco de palabras (guiado): como máximo 1 palabra nueva
+  const guidedPool = sentences.filter(f => countUnseen(f.objetivo) <= 1);
+  const prodPool = guidedPool.length ? guidedPool : sentences;
+
+const isSafeText = (txt) => countUnseen(txt) === 0;
+
+  // Solo verbos, transformaciones y ráfagas cuyas palabras ya conozca el alumno
+  const allVerbClozes = makeVerbClozesFromUnit(unit);
+  const safeVerbClozes = allVerbClozes.filter(ex => isSafeText(ex.solucion || ex.frase_con_hueco));
+  const verbClozes = shuffle(safeVerbClozes.length ? safeVerbClozes : allVerbClozes);
+
+  const allTransforms = (unit.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr }));
+  const safeTransforms = allTransforms.filter(tr => isSafeText(tr.base) && isSafeText(tr.solucion));
+  const transforms = shuffle(safeTransforms);
+
+  const allRafagas = (unit.rafagas || []).map(r => ({ tipo: "rafaga", ...r }));
+  const safeRafagas = allRafagas.filter(r => (r.pasos || []).every(p => isSafeText(p.solucion)));
+  const rafagas = shuffle(safeRafagas);
+
+  // Pool seguro para dictados (solo frases 100% conocidas)
+  let dictPtr = 0;
+  const nextSafeDictation = () => strictProdPool[dictPtr++];
 
   const session = [];
   const usedSigs = new Set();
@@ -2607,7 +2648,7 @@ function composeNodeRoundExercises(unit, node, roundNum) {
       add(makeMatchExercise(mixPool, "audio_texto"));
       verbClozes.slice(0, 2).forEach(ex => add(ex));
       transforms.slice(0, 2).forEach(ex => add(ex));
-      for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
+      for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSafeDictation()));
       prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
     } else {
       add(makeMatchExercise(mixPool, "audio_texto"));
@@ -2619,12 +2660,14 @@ function composeNodeRoundExercises(unit, node, roundNum) {
     }
   } else {
     // ESCALÓN 3 · PRODUCCIÓN ACTIVA (Escribir frases, dictado, ráfagas y pronunciación)
-    for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
+    for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSafeDictation()));
     if (rafagas[0]) add(rafagas[0]);
     transforms.slice(0, 2).forEach(ex => add(ex));
     verbClozes.slice(0, 2).forEach(ex => add(ex));
     for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
-    prodPool.forEach(f => { if (session.length < 10) add(makeSentenceProduction(f)); });
+    strictProdPool.forEach(f => { if (session.length < 10) add(makeSentenceProduction(f)); });
+    // Si no hay suficientes frases 100% conocidas para escribir desde cero, rellena con fichas (nunca a ciegas)
+    prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
   }
 
   const fallbackPool = [
@@ -2732,6 +2775,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
   `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
+    slice.forEach(v => saveVocabItem(v));
     el.phaseBriefing.classList.add("hidden");
     el.phaseExercise.classList.remove("hidden");
     onStart();
@@ -3362,7 +3406,7 @@ function renderCurrentExercise() {
     if (state.cantListenMode) {
       setBadgeStyle(t("badge_cloze"), "tag-prod");
       el.exercisePrompt.textContent = t("prompt_produce_in", { lang: targetLangName });
-      el.moldBox.textContent = rawEx.solucion.replace(/[a-záéíóúčřšžýůúěďťň]/gi, "_");
+      el.moldBox.textContent = rawEx.solucion.replace(/\p{L}/gu, "_");
       el.moldBox.classList.remove("hidden");
       el.textInputArea.classList.remove("hidden");
     } else {
