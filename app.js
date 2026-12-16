@@ -3873,9 +3873,8 @@ async function evaluateWithGeminiAI(rawInput, ex) {
 Sentence with blank: "${ex.frase_con_hueco}"${ex.infinitivo ? ` (requested verb: ${ex.infinitivo})` : ""}
 Resulting sentence: "${filled}"
 Reference word: "${ex.palabra_objetivo || ex.solucion}"
-If the student's answer completes the blank naturally, grammatically AND matches the exact meaning/person of the prompt, set "veredicto": "correcto". Otherwise set "incorrecto".
   } else if (isToUiLang) {
-    extraRules = `TRANSLATION INTO ${uiLangName.toUpperCase()}: If the student's answer accurately conveys the meaning of the ${state.course.idioma_nombre} sentence, set "veredicto": "correcto". Always return empty strings for "version_nativa", "version_nativa_es", and "traduccion_es".`;
+    If the student's answer completes the blank naturally, grammatically AND matches the exact meaning/person of the prompt, set "veredicto": "correcto". Otherwise set "incorrecto".`;
   }
 
   const systemPrompt = `You are a concise language tutor. Evaluate ONLY the "Student answer" for a ${uiLangName} speaker learning ${state.course.idioma_nombre}.
