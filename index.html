@@ -279,12 +279,12 @@
         </div>
       </div>
 
-      <button id="btn-remove-ai" class="link-danger hidden" data-i18n="btn_disable_ai">Desactivar IA</button>
+      <div class="settings-group" style="display:none;">
         <label class="modal-label" data-i18n="lbl_ai_tutor">🤖 Tutor IA (Opcional · Google AI Studio)</label>
         <p class="modal-desc" data-i18n="desc_ai_tutor">
           Actívalo para evaluar frases creativas y sostener charlas abiertas. Sin clave la app funciona 100 % offline.
         </p>
-        <input type="text" id="ai-api-key" class="secret-input" autocomplete="off" spellcheck="false" placeholder="API Key (AIzaSy...)" style="margin-bottom:0.6rem;" />
+        <input type="text" id="ai-api-key" class="secret-input" autocomplete="off" spellcheck="false" placeholder="API Key (AIzaSy...)" />
         <select id="ai-model-select" style="width:100%; margin-bottom:0.55rem;">
           <option value="gemini-3.5-flash-lite">gemini-3.5-flash-lite · Fast</option>
           <option value="gemini-3.8-flash">gemini-3.8-flash · Balanced</option>
@@ -294,7 +294,7 @@
       </div>
 
       <div class="modal-actions">
-        <button id="btn-remove-ai" class="link-danger hidden" data-i18n="btn_disable_ai">Desactivar IA</button>
+        <button id="btn-remove-ai" class="link-danger" style="display:none;" data-i18n="btn_disable_ai">Desactivar IA</button>
         <button id="btn-save-ai" class="btn-primary" data-i18n="btn_save">Guardar</button>
       </div>
     </div>
