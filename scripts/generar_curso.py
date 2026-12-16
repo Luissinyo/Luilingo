@@ -174,18 +174,25 @@ TEMARIO_BASE = [
 ]
 
 TEMARIO_CS = [
+    # BLOQUE INICIAL: Cero absoluto (U1-U3)
     (1, 1, "Primeros saludos y ser/estar (singular)", "být solo en singular (jsem, jsi, je)", "Nivel cero absoluto: saludos básicos (ahoj, dobrý den), cortesía (prosím, děkuji, ano, ne) y frases cortas de 2-4 palabras con jsem/jsi/je. NO usar jmenovat se ni plurales ni casos complejos."),
     (2, 1, "Presentarse, negar y preguntar", "být negativo (nejsem, nejsi, není) y jmenovat se (singular)", "Decir cómo te llamas (jmenuju se, jmenuješ se, jmenuje se), preguntar (jak se máš, kdo jsi, odkud jsi) y negar con ne-."),
-    (3, 1, "Plurales, trato formal y tener", "být plural (jsme, jste, jsou) y mít (mám, máš, má)", "Hablar en plural y formal (vy/jste), expresar lo que tienes con mít y vocabulario básico (voda, káva, čas, práce)."),
-    (4, 1, "Mít, vlastnictví a čísla 1–10", "mít (mám, máš, má, máme, máte, mají)", "Vyjádření toho, co mám, přivlastňovací zájmena a základní číslovky."),
-    (5, 1, "Běžná slovesa v přítomném čase", "mluvit, rozumět, vědět", "Komunikace, prosba o zopakování a základní tázací slova (co, kde, kdo, jak)."),
-    (6, 1, "Obliba, preference a spojky", "mít rád / chtít raději + spojky", "Vyjádření toho, co se mi líbí, jídlo a spojování vět (a, nebo, ale, protože)."),
-    (7, 1, "Chodit, jet a pohyb po městě", "jít / jet, přijít / přijet", "Každodenní přesuny (domů, do práce, do obchodu) a předložky do / na / v."),
-    (8, 1, "Dělat, pracovat a studovat", "dělat, pracovat, studovat", "Denní rutina, dny v týdnu a části dne v checo."),
-    (9, 1, "Moci a zdvořilé prosby", "moci (můžu, můžeš, může...)", "Žádost o pomoc, povolení a schopnosti v každodenních situacích."),
-    (10, 1, "Rodina, přátelé a třetí osoba", "třetí osoba jednotného čísla (on, ona)", "Mluvení o lidech kolem sebe a základní shoda rodu a čísla."),
-    (11, 1, "Čas, rozvrhy a frekvence", "začínat, končit, vstávat", "Časové údaje, vždy / někdy / nikdy a plánování dne."),
-    (12, 1, "Shrnutí základu a plynulá konverzace", "přehled přítomného času", "Propojení základních sloves, otázek a odpovědí v přirozeném rozhovoru."),
+    (3, 1, "Plurales, trato formal y tener", "být plural (jsme, jste, jsou) y mít (mám, máš, má)", "Hablar en plural y formal (vy/jste), expresar lo que tienes con mít y sustantivos cotidianos (voda, káva, čas, práce)."),
+
+    # BLOQUE MOTOR: Necesidades y acción diaria (U4-U6)
+    (4, 1, "Querer, necesitar y pedir cosas", "chtít (chci, chceš, chce) y potřebovat", "Pedir cosas reales en cafetería o día a día (agua, café, ayuda, billete). Introducir el acusativo femenino (-a -> -u: vodu, kávu) de forma natural y sin jerga."),
+    (5, 1, "Gustos, preferencias y conectores", "mít rád / ráda + conectores (a, ale, nebo, protože)", "Expresar qué te gusta o no te gusta (comida, música, planes) y unir dos frases cortas con y, pero, o, porque."),
+    (6, 1, "Hablar, entender y sobrevivir", "mluvit, rozumět, vědět", "Frases de supervivencia al hablar checo: no entiendo, más despacio, hablo un poco, ¿qué significa esto? y preguntas (co, kde, kdy, proč)."),
+
+    # BLOQUE ESPACIO Y RUTINA: Moverse y hacer (U7-U9)
+    (7, 1, "Ir a pie, ir en transporte y lugares", "jít (a pie) vs. jet (en transporte)", "Diferencia clave del checo entre ir andando e ir en coche/tren/bus. Lugares básicos (domů, práce, obchod, nádraží) con preposición do / na."),
+    (8, 1, "Trabajo, estudios y rutina diaria", "dělat, pracovat, studovat", "Hablar de qué haces cada día, días de la semana y partes del día (ráno, odpoledne, večer, dnes, zítra)."),
+    (9, 1, "Poder, deber y peticiones educadas", "moci (můžu, můžeš...) y muset (musím...)", "Pedir favores con educación, preguntar si puedes hacer algo y expresar obligaciones sencillas."),
+
+    # BLOQUE CONSOLIDACIÓN: Tiempo, personas y fluidez base (U10-U12)
+    (10, 1, "La hora, números y quedar con alguien", "začínat, končit, čekat", "Números 1–20, decir la hora básica, siempre/a veces/nunca y quedar a una hora concreta."),
+    (11, 1, "Familia, amigos y describir personas", "bydlet, znát + adjetivos básicos", "Hablar de familia y amigos usando 3ª persona singular/plural y concordancia básica masculino/femenino (dobrý/dobrá, unavený/unavená)."),
+    (12, 1, "Conversación completa de Fase 1", "repaso activo de todos los verbos motor en presente", "Integrar saludos, presentación, rutina, gustos y planes en una charla natural de 3 misiones sin introducir gramática nueva."),
 ]
 
 SPANISH_HINTS = {
@@ -358,6 +365,8 @@ REGLAS CRÍTICAS DE CALIDAD:
 8. En "transformaciones", incluye 4 transformaciones claras (con "solucion_es" y "version_nativa_es" en español).
 9. En "rafagas", incluye 1 ráfaga de 4 pasos cambiando persona, polaridad o tiempo del mismo verbo.
 10. En "conversacion", incluye una charla de {misiones_cnt} misiones adaptada a la Unidad {num} con 3 "turnos_locales", "ejemplo_nativo" y "ejemplo_nativo_es".
+11. AISLAMIENTO ESTRICTO POR BLOQUE (i+1): Las 5 frases con "bloque": 1 SOLO pueden usar las palabras 1-7 de "vocabulario" (más palabras ya conocidas de unidades anteriores). Las de "bloque": 2 solo usan 1-14, y las de "bloque": 3 usan 1-20. En Unidades 1 a 3, mantén las frases entre 2 y 5 palabras como máximo.
+12. MICRO-FÓRMULAS JUST-IN-TIME ("reglas_bloque"): En "teoria.reglas_bloque", incluye 1 tarjeta breve por cada bloque que introduzca una mecánica nueva (cómo negar, cómo preguntar, orden de palabras, cambio de terminación, etc.). Cada tarjeta debe leerse en 10 segundos: "titulo", "formula" (esquema visual corto), "ejemplos" (2 ejemplos claros con traducción) y "excepcion" (o "" si no hay).
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
@@ -369,6 +378,15 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
   "color": "{color}",
   "teoria": {{
     "regla_clave": "Explicación práctica y clara en español (2-3 frases).",
+    "reglas_bloque": [
+      {{
+        "bloque": 1,
+        "titulo": "Cómo funciona X en este bloque",
+        "formula": "esquema visual corto (ej. ne- + verbo)",
+        "ejemplos": ["ejemplo 1 EN {cfg['nombre']} (traducción)", "ejemplo 2 EN {cfg['nombre']} (traducción)"],
+        "excepcion": "excepción clave en español o vacío"
+      }}
+    ],
     "conectores": [
       {{ "palabra": "conector o marcador EN {cfg['nombre']}", "funcion": "función en español", "uso": "frase natural EN {cfg['nombre']}" }}
     ]
@@ -528,6 +546,8 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
     data.setdefault("transformaciones", [])
     data.setdefault("ejercicios_verbo", [])
     data.setdefault("rafagas", [])
+    data.setdefault("teoria", {})
+    data["teoria"].setdefault("reglas_bloque", [])
     return data, reparados
 
 

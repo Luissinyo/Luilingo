@@ -2587,30 +2587,38 @@ function composeNodeRoundExercises(unit, node, roundNum) {
   const rol = node.rol || "mixto";
 
   if (roundNum === 1) {
+    // ESCALÓN 1 · ANCLAJE (Solo reconocimiento pasivo: asociar forma, sonido y significado)
     if (rol === "contexto") {
       add(makeMatchExercise(mixPool, "audio_texto"));
-      for (let i = 0; i < 3; i++) add(makeSentenceRead(nextSentence()));
-      for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
-      for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
+      for (let i = 0; i < 4; i++) add(makeSentenceRead(nextSentence()));
       prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
     } else {
       add(makeMatchExercise(sliceVocab.slice(0, 5), "texto_traduccion"));
       if (sliceVocab.length > 5) add(makeMatchExercise([...sliceVocab.slice(3, 7), ...shuffle(priorVocab).slice(0, 2)], "texto_traduccion"));
-      shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeOidoFromVocab(v, allKnown)));
-      verbClozes.slice(0, 2).forEach(ex => add(ex));
-      for (let i = 0; i < 3; i++) add(makeSentenceRead(nextSentence()));
-      shuffle(sliceVocab).forEach(v => { if (session.length < 10) add(makeClozeFromVocab(v)); });
+      shuffle(sliceVocab).slice(0, 3).forEach(v => add(makeOidoFromVocab(v, allKnown)));
+      for (let i = 0; i < 4; i++) add(makeSentenceRead(nextSentence()));
+      // Relleno seguro de reconocimiento si faltan ejercicios hasta 10
+      shuffle(sliceVocab).forEach(v => { if (session.length < 10) add(makeOidoFromVocab(v, allKnown)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
     }
   } else if (roundNum === 2) {
-    add(makeMatchExercise(mixPool, "audio_texto"));
-    verbClozes.slice(0, 2).forEach(ex => add(ex));
-    transforms.slice(0, 2).forEach(ex => add(ex));
-    if (rol === "bloque_3" && rafagas[0]) add(rafagas[0]);
-    for (let i = 0; i < 2; i++) add(makeSentenceRead(nextSentence()));
-    for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
-    prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+    // ESCALÓN 2 · CONSTRUCCIÓN GUIADA (Ordenar fichas, huecos con pista y conjugación)
+    if (rol === "contexto") {
+      add(makeMatchExercise(mixPool, "audio_texto"));
+      verbClozes.slice(0, 2).forEach(ex => add(ex));
+      transforms.slice(0, 2).forEach(ex => add(ex));
+      for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+    } else {
+      add(makeMatchExercise(mixPool, "audio_texto"));
+      prodPool.slice(0, 3).forEach(f => add(makeWordBankExercise(f, unitVocab)));
+      verbClozes.slice(0, 2).forEach(ex => add(ex));
+      shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeClozeFromVocab(v)));
+      transforms.slice(0, 2).forEach(ex => add(ex));
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+    }
   } else {
-    add(makeMatchExercise(mixPool, "texto_traduccion"));
+    // ESCALÓN 3 · PRODUCCIÓN ACTIVA (Escribir frases, dictado, ráfagas y pronunciación)
     for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSentence()));
     if (rafagas[0]) add(rafagas[0]);
     transforms.slice(0, 2).forEach(ex => add(ex));
@@ -2649,6 +2657,44 @@ function composeNodeRoundExercises(unit, node, roundNum) {
 // BRIEFING RÁPIDO INICIAL
 // =========================================================================
 
+function renderBlockRulesHtml(unit, node) {
+  const rol = node?.rol || "";
+  const blockNum = rol === "bloque_1" ? 1 : rol === "bloque_2" ? 2 : rol === "bloque_3" ? 3 : null;
+  const allRules = unit?.teoria?.reglas_bloque || [];
+  const rules = blockNum ? allRules.filter(r => Number(r.bloque) === blockNum) : allRules;
+
+  const lblFormula = typeof t === "function" && t("rule_formula") !== "rule_formula" ? t("rule_formula") : "Fórmula";
+  const lblExcep = typeof t === "function" && t("rule_exception") !== "rule_exception" ? t("rule_exception") : "Ojo";
+
+  if (rules.length) {
+    return `
+      <div class="briefing-rules" style="margin:0.85rem 0; display:flex; flex-direction:column; gap:0.6rem;">
+        ${rules.map(r => `
+          <div style="background:rgba(139,92,246,0.12); border:1px solid rgba(139,92,246,0.35); border-radius:12px; padding:0.8rem 0.95rem;">
+            <div style="font-weight:700; margin-bottom:0.3rem;">💡 ${escapeHtml(trContent(r.titulo || ""))}</div>
+            ${r.formula ? `<div style="font-size:0.9rem; margin-bottom:0.35rem;"><strong>${escapeHtml(lblFormula)}:</strong> <code>${escapeHtml(trContent(r.formula))}</code></div>` : ""}
+            ${(r.ejemplos || []).length ? `
+              <ul style="margin:0.25rem 0 0 1.1rem; padding:0; font-size:0.88rem; opacity:0.92;">
+                ${r.ejemplos.map(ej => `<li>${escapeHtml(trContent(ej))}</li>`).join("")}
+              </ul>
+            ` : ""}
+            ${r.excepcion ? `<div style="font-size:0.84rem; margin-top:0.4rem; color:#fbbf24;">⚠️ <strong>${escapeHtml(lblExcep)}:</strong> ${escapeHtml(trContent(r.excepcion))}</div>` : ""}
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  if (unit?.teoria?.regla_clave) {
+    return `
+      <div style="background:rgba(59,130,246,0.1); border:1px solid rgba(59,130,246,0.3); border-radius:12px; padding:0.75rem 0.9rem; margin:0.85rem 0; font-size:0.9rem;">
+        💡 ${escapeHtml(trContent(unit.teoria.regla_clave))}
+      </div>
+    `;
+  }
+  return "";
+}
+
 function showNodeBriefing(unit, node, roundNum, onStart) {
   el.phaseExercise.classList.add("hidden");
   el.phaseBriefing.classList.remove("hidden");
@@ -2656,15 +2702,13 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
 
   const slice = getNodeVocabSlice(unit, node);
   const langCode = state.course.idioma_codigo;
-  const verbsToShow = node.rol === "bloque_1"
-    ? (unit.verbos || []).slice(0, 1)
-    : node.rol === "bloque_2"
-      ? (unit.verbos || []).slice(1, 2)
-      : (unit.verbos || []);
+  const verbsToShow = unit.verbos || [];
+  const rulesHtml = renderBlockRulesHtml(unit, node);
 
   el.phaseBriefing.innerHTML = `
     <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(getLocalizedNodeTitle(node))} · ${t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) })}</span>
     <h3 class="briefing-title">${escapeHtml(trContent(unit.titulo))}</h3>
+    ${rulesHtml}
     <div class="briefing-list">
       ${slice.map(v => `
         <div class="briefing-row">
@@ -3173,6 +3217,7 @@ function renderCurrentExercise() {
   el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || !state.activeUnit);
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
+  el.userAnswer.setAttribute("lang", rawEx.tipo === "traduccion_lectura" ? state.uiLang : state.course.idioma_codigo);
   state.spokenText = "";
   el.speechTranscript.textContent = t("mic_ready");
 
@@ -4391,6 +4436,7 @@ function renderSRSView() {
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
     inputEl.focus();
     document.getElementById("btn-srs-check").addEventListener("click", () => {
       const val = inputEl.value.trim();
@@ -4408,6 +4454,7 @@ function renderSRSView() {
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
     inputEl.focus();
     document.getElementById("btn-srs-check").addEventListener("click", () => {
       const val = inputEl.value.trim();

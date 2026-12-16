@@ -135,43 +135,16 @@
   "glosario_base": {
     "ahoj": {
       "traduccion": "hola / adiós",
-      "ipa": "/ˈahɔj/",
+      "ipa": "/ˈaɦɔj/",
       "aprox": "ajoi",
       "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "Ahoj, jak se máš?",
-      "ejemplo_es": "Hola, ¿cómo estás?"
-    },
-    "dobrý den": {
-      "traduccion": "buenos días / hola",
-      "ipa": "/ˈdobriː ˈdɛn/",
-      "aprox": "dobrii den",
-      "categoria": "Expresión",
-      "plural": "",
-      "ejemplo": "Dobrý den, pane Nováku.",
-      "ejemplo_es": "Buenos días, señor Novák."
-    },
-    "prosím": {
-      "traduccion": "por favor / de nada",
-      "ipa": "/ˈprosiːm/",
-      "aprox": "prosim",
-      "categoria": "Expresión",
-      "plural": "",
-      "ejemplo": "Kávu, prosím.",
-      "ejemplo_es": "Un café, por favor."
-    },
-    "děkuji": {
-      "traduccion": "gracias",
-      "ipa": "/ˈɟɛkuji/",
-      "aprox": "diekui",
-      "categoria": "Expresión",
-      "plural": "",
-      "ejemplo": "Děkuji za pomoc.",
-      "ejemplo_es": "Gracias por la ayuda."
+      "ejemplo": "Ahoj, jsem tady.",
+      "ejemplo_es": "Hola, estoy aquí."
     },
     "ano": {
       "traduccion": "sí",
-      "ipa": "/ˈano/",
+      "ipa": "/ˈanɔ/",
       "aprox": "ano",
       "categoria": "Expresión",
       "plural": "",
@@ -184,23 +157,32 @@
       "aprox": "ne",
       "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "Ne, nejsem unavený.",
-      "ejemplo_es": "No, no estoy cansado."
+      "ejemplo": "Ne, jsem tam.",
+      "ejemplo_es": "No, estoy allí."
     },
-    "na shledanou": {
-      "traduccion": "adiós / hasta luego",
-      "ipa": "/na ˈsxledanow/",
-      "aprox": "na shledanou",
-      "categoria": "Expresión",
+    "jsem": {
+      "traduccion": "soy / estoy",
+      "ipa": "/jsɛm/",
+      "aprox": "sem",
+      "categoria": "Verbo",
       "plural": "",
-      "ejemplo": "Na shledanou zítra.",
-      "ejemplo_es": "Hasta mañana."
+      "ejemplo": "Jsem tady.",
+      "ejemplo_es": "Estoy aquí."
+    },
+    "jsi": {
+      "traduccion": "eres / estás",
+      "ipa": "/jsɪ/",
+      "aprox": "si",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Jsi tady?",
+      "ejemplo_es": "¿Estás aquí?"
     },
     "tady": {
       "traduccion": "aquí",
-      "ipa": "/ˈtadi/",
+      "ipa": "/ˈtaɟɪ/",
       "aprox": "tadi",
-      "categoria": "Adjetivo",
+      "categoria": "Expresión",
       "plural": "",
       "ejemplo": "Jsem tady.",
       "ejemplo_es": "Estoy aquí."
@@ -209,55 +191,136 @@
       "traduccion": "allí",
       "ipa": "/tam/",
       "aprox": "tam",
-      "categoria": "Adjetivo",
+      "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "Káva je tam.",
-      "ejemplo_es": "El café está allí."
+      "ejemplo": "Jsi tam?",
+      "ejemplo_es": "¿Estás allí?"
     },
-    "dobrý": {
-      "traduccion": "bueno",
-      "ipa": "/ˈdobriː/",
-      "aprox": "dobrii",
-      "categoria": "Adjetivo",
+    "dobrý den": {
+      "traduccion": "buenos días / hola formal",
+      "ipa": "/ˈdobriː dɛn/",
+      "aprox": "dobrí den",
+      "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "To je dobrý nápad.",
-      "ejemplo_es": "Es una buena idea."
+      "ejemplo": "Dobrý den, prosím.",
+      "ejemplo_es": "Buenos días, por favor."
     },
-    "špatný": {
-      "traduccion": "malo",
-      "ipa": "/ˈšpatniː/",
-      "aprox": "shpatnii",
-      "categoria": "Adjetivo",
+    "je": {
+      "traduccion": "es / está",
+      "ipa": "/jɛ/",
+      "aprox": "ye",
+      "categoria": "Verbo",
       "plural": "",
-      "ejemplo": "To je špatný den.",
-      "ejemplo_es": "Es un mal día."
+      "ejemplo": "Je doma.",
+      "ejemplo_es": "Está en casa."
     },
-    "velký": {
-      "traduccion": "grande",
-      "ipa": "/ˈvɛlkiː/",
-      "aprox": "velkii",
-      "categoria": "Adjetivo",
+    "děkuji": {
+      "traduccion": "gracias",
+      "ipa": "/ˈɟɛkujɪ/",
+      "aprox": "diekuyi",
+      "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "Byt je velký.",
-      "ejemplo_es": "El piso es grande."
+      "ejemplo": "Děkuji, jsem doma.",
+      "ejemplo_es": "Gracias, estoy en casa."
     },
-    "malý": {
-      "traduccion": "pequeño",
-      "ipa": "/ˈmaliː/",
-      "aprox": "malii",
-      "categoria": "Adjetivo",
+    "prosím": {
+      "traduccion": "por favor / de nada",
+      "ipa": "/ˈprosiːm/",
+      "aprox": "prosiim",
+      "categoria": "Expresión",
       "plural": "",
-      "ejemplo": "Pes je malý.",
-      "ejemplo_es": "El perro es pequeño."
+      "ejemplo": "Dobrý den, prosím.",
+      "ejemplo_es": "Buenos días, por favor."
     },
-    "nový": {
-      "traduccion": "nuevo",
-      "ipa": "/ˈnoviː/",
-      "aprox": "novii",
+    "doma": {
+      "traduccion": "en casa",
+      "ipa": "/ˈdoma/",
+      "aprox": "doma",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Je doma.",
+      "ejemplo_es": "Está en casa."
+    },
+    "kdo": {
+      "traduccion": "quién",
+      "ipa": "/gdo/",
+      "aprox": "gdo",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Kdo je tam?",
+      "ejemplo_es": "¿Quién está allí?"
+    },
+    "kde": {
+      "traduccion": "dónde",
+      "ipa": "/gdɛ/",
+      "aprox": "gde",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Kde jsi?",
+      "ejemplo_es": "¿Dónde estás?"
+    },
+    "a": {
+      "traduccion": "y",
+      "ipa": "/a/",
+      "aprox": "a",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "Jsem tady a jsem připraven.",
+      "ejemplo_es": "Estoy aquí y estoy listo."
+    },
+    "ale": {
+      "traduccion": "pero",
+      "ipa": "/ˈalɛ/",
+      "aprox": "ale",
+      "categoria": "Conector",
+      "plural": "",
+      "ejemplo": "Jsem doma, ale nejsem připraven.",
+      "ejemplo_es": "Estoy en casa, pero no estoy listo."
+    },
+    "není": {
+      "traduccion": "no es / no está",
+      "ipa": "/ˈnɛɲiː/",
+      "aprox": "nenyí",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Není tady.",
+      "ejemplo_es": "No está aquí."
+    },
+    "nejsem": {
+      "traduccion": "no soy / no estoy",
+      "ipa": "/ˈnɛjsɛm/",
+      "aprox": "neisem",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Nejsem doma.",
+      "ejemplo_es": "No estoy en casa."
+    },
+    "připraven": {
+      "traduccion": "listo / preparado",
+      "ipa": "/ˈpr̝̊ɪpravɛn/",
+      "aprox": "przhípraven",
       "categoria": "Adjetivo",
       "plural": "",
-      "ejemplo": "Auto je nové.",
-      "ejemplo_es": "El coche es nuevo."
+      "ejemplo": "Jsem připraven.",
+      "ejemplo_es": "Estoy listo."
+    },
+    "v pořádku": {
+      "traduccion": "bien / en orden",
+      "ipa": "/ˈfpor̝atku/",
+      "aprox": "fporzhadku",
+      "categoria": "Expresión",
+      "plural": "",
+      "ejemplo": "Jsem v pořádku.",
+      "ejemplo_es": "Estoy bien."
+    },
+    "dnes": {
+      "traduccion": "hoy",
+      "ipa": "/dnɛs/",
+      "aprox": "dnes",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
     },
     "pán": {
       "traduccion": "señor",
@@ -274,143 +337,26 @@
       "aprox": "panii",
       "categoria": "Sustantivo",
       "plural": "paní",
-      "ejemplo": "Paní je doma.",
-      "ejemplo_es": "La señora está en casa."
-    },
-    "kolega": {
-      "traduccion": "colega",
-      "ipa": "/ˈkolɛɡa/",
-      "aprox": "kolega",
-      "categoria": "Sustantivo",
-      "plural": "kolegové",
-      "ejemplo": "On je můj kolega.",
-      "ejemplo_es": "Él es mi colega."
-    },
-    "přítel": {
-      "traduccion": "amigo",
-      "ipa": "/ˈr̝iːtɛl/",
-      "aprox": "rzitel",
-      "categoria": "Sustantivo",
-      "plural": "přátelé",
-      "ejemplo": "To je můj přítel.",
-      "ejemplo_es": "Este es mi amigo."
-    },
-    "čaj": {
-      "traduccion": "té",
-      "ipa": "/tʃaj/",
-      "aprox": "chai",
-      "categoria": "Sustantivo",
-      "plural": "čaje",
-      "ejemplo": "Horký čaj, prosím.",
-      "ejemplo_es": "Té caliente, por favor."
-    },
-    "káva": {
-      "traduccion": "café",
-      "ipa": "/ˈkaːva/",
-      "aprox": "kava",
-      "categoria": "Sustantivo",
-      "plural": "kávy",
-      "ejemplo": "Káva je dobrá.",
-      "ejemplo_es": "El café es bueno."
-    },
-    "doma": {
-      "traduccion": "en casa",
-      "ipa": "/ˈdoma/",
-      "aprox": "doma",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "horký": {
-      "traduccion": "caliente",
-      "ipa": "/ˈɦorkiː/",
-      "aprox": "horkii",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "já": {
-      "traduccion": "yo",
-      "ipa": "/jaː/",
-      "aprox": "ia",
-      "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Já jsem nová.",
-      "ejemplo_es": "Yo soy nueva."
-    },
-    "ty": {
-      "traduccion": "tú",
-      "ipa": "/tɪ/",
-      "aprox": "ti",
-      "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Ty jsi přítel.",
-      "ejemplo_es": "Tú eres amigo."
-    },
-    "kdo": {
-      "traduccion": "quién",
-      "ipa": "/ɡdo/",
-      "aprox": "gdo",
-      "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Kdo jsi?",
-      "ejemplo_es": "¿Quién eres?"
+      "ejemplo": "Dobrý den, paní.",
+      "ejemplo_es": "Buenos días, señora."
     },
     "jak": {
       "traduccion": "cómo",
       "ipa": "/jak/",
       "aprox": "iak",
-      "categoria": "Adverbio",
+      "categoria": "Pronombre",
       "plural": "",
       "ejemplo": "Jak se máš?",
       "ejemplo_es": "¿Cómo estás?"
     },
-    "odkud": {
-      "traduccion": "de dónde",
-      "ipa": "/ˈɔtɡud/",
-      "aprox": "ótgut",
+    "také": {
+      "traduccion": "también",
+      "ipa": "/ˈtakɛː/",
+      "aprox": "takee",
       "categoria": "Adverbio",
       "plural": "",
-      "ejemplo": "Odkud jsi?",
-      "ejemplo_es": "¿De dónde eres?"
-    },
-    "taky": {
-      "traduccion": "también",
-      "ipa": "/ˈtakɪ/",
-      "aprox": "taki",
-      "categoria": "Conector",
-      "plural": "",
-      "ejemplo": "Já taky.",
+      "ejemplo": "Já také.",
       "ejemplo_es": "Yo también."
-    },
-    "ale": {
-      "traduccion": "pero",
-      "ipa": "/ˈalɛ/",
-      "aprox": "ale",
-      "categoria": "Conector",
-      "plural": "",
-      "ejemplo": "Dobrý, ale malý.",
-      "ejemplo_es": "Bueno, pero pequeño."
-    },
-    "jméno": {
-      "traduccion": "nombre",
-      "ipa": "/ˈjmeːnɔ/",
-      "aprox": "imeno",
-      "categoria": "Sustantivo",
-      "plural": "jména",
-      "ejemplo": "Moje jméno je Petr.",
-      "ejemplo_es": "Mi nombre es Pedro."
-    },
-    "pan": {
-      "traduccion": "señor",
-      "ipa": "/pan/",
-      "aprox": "pan",
-      "categoria": "Sustantivo",
-      "plural": "páni",
-      "ejemplo": "Tady je pan Novák.",
-      "ejemplo_es": "Aquí está el señor Novák."
     },
     "dobře": {
       "traduccion": "bien",
@@ -422,157 +368,166 @@
       "ejemplo_es": "Estoy bien."
     },
     "špatně": {
-      "traduccion": "mal",
+      "traduccion": "/ˈʃpatnɛ/",
       "ipa": "/ˈʃpatnɛ/",
       "aprox": "shpatne",
       "categoria": "Adverbio",
       "plural": "",
-      "ejemplo": "Není to špatně.",
-      "ejemplo_es": "No está mal."
-    },
-    "moc": {
-      "traduccion": "mucho",
-      "ipa": "/mots/",
-      "aprox": "mots",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Děkuji moc.",
-      "ejemplo_es": "Muchas gracias."
-    },
-    "proč": {
-      "traduccion": "por qué",
-      "ipa": "/protʃ/",
-      "aprox": "protch",
-      "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Proč ne?",
-      "ejemplo_es": "¿Por qué no?"
-    },
-    "už": {
-      "traduccion": "ya",
-      "ipa": "/uʃ/",
-      "aprox": "ush",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Už je to dobré.",
-      "ejemplo_es": "Ya está bien."
-    },
-    "teď": {
-      "traduccion": "ahora",
-      "ipa": "/tɛc/",
-      "aprox": "tietsch",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Teď jsem tady.",
-      "ejemplo_es": "Ahora estoy aquí."
-    },
-    "tadyhle": {
-      "traduccion": "por aquí mismito",
-      "ipa": "/ˈtadɪhlɛ/",
-      "aprox": "tadihle",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Tadyhle je káva.",
-      "ejemplo_es": "Aquí mismo está el café."
-    },
-    "také": {
-      "traduccion": "asimismo",
-      "ipa": "/ˈtakɛ/",
-      "aprox": "take",
-      "categoria": "Conector",
-      "plural": "",
-      "ejemplo": "Já jsem také nový.",
-      "ejemplo_es": "Yo soy asimismo nuevo."
-    },
-    "samozřejmě": {
-      "traduccion": "por supuesto",
-      "ipa": "/ˈsamozr̝ɛvnjɛ/",
-      "aprox": "samozrzhevnie",
-      "categoria": "Expresión",
-      "plural": "",
-      "ejemplo": "Samozřejmě, ano.",
-      "ejemplo_es": "Por supuesto, sí."
+      "ejemplo": "Nejsem špatně.",
+      "ejemplo_es": "No estoy mal."
     },
     "promiňte": {
       "traduccion": "disculpe",
-      "ipa": "/ˈpromɪɲtɛ/",
+      "ipa": "/ˈpromiɲtɛ/",
       "aprox": "prominte",
       "categoria": "Expresión",
       "plural": "",
       "ejemplo": "Promiňte, kdo jsi?",
       "ejemplo_es": "Disculpe, ¿quién eres?"
     },
+    "jméno": {
+      "traduccion": "nombre",
+      "ipa": "/ˈjmeːno/",
+      "aprox": "imeno",
+      "categoria": "Sustantivo",
+      "plural": "jména",
+      "ejemplo": "Jaké je vaše jméno?",
+      "ejemplo_es": "¿Cuál es su nombre?"
+    },
+    "příjmení": {
+      "traduccion": "apellido",
+      "ipa": "/ˈpr̝iːjmɛɲiː/",
+      "aprox": "priimenii",
+      "categoria": "Sustantivo",
+      "plural": "příjmení",
+      "ejemplo": "Moje příjmení.",
+      "ejemplo_es": "Mi apellido."
+    },
+    "člověk": {
+      "traduccion": "persona",
+      "ipa": "/ˈtʃlovɛk/",
+      "aprox": "chlovek",
+      "categoria": "Sustantivo",
+      "plural": "lidé",
+      "ejemplo": "Jsi dobrý člověk.",
+      "ejemplo_es": "Eres una buena persona."
+    },
+    "přítel": {
+      "traduccion": "amigo",
+      "ipa": "/ˈpr̝̊iːtɛl/",
+      "aprox": "pshiitel",
+      "categoria": "Sustantivo",
+      "plural": "přátelé",
+      "ejemplo": "Tady je přítel.",
+      "ejemplo_es": "Aquí está el amigo."
+    },
+    "kolega": {
+      "traduccion": "colega",
+      "ipa": "/ˈkolɛɡa/",
+      "aprox": "kolega",
+      "categoria": "Sustantivo",
+      "plural": "kolegové",
+      "ejemplo": "On je kolega.",
+      "ejemplo_es": "Él es colega."
+    },
+    "odkud": {
+      "traduccion": "de dónde",
+      "ipa": "/ˈodkut/",
+      "aprox": "odkut",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Odkud jsi?",
+      "ejemplo_es": "¿De dónde eres?"
+    },
+    "tadyhle": {
+      "traduccion": "por aquí / aquí mismo",
+      "ipa": "/ˈtadɪɦlɛ/",
+      "aprox": "tadihle",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "Jsem tadyhle.",
+      "ejemplo_es": "Estoy aquí mismo."
+    },
+    "zítra": {
+      "traduccion": "mañana",
+      "ipa": "/ˈziːtra/",
+      "aprox": "ziitra",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "Zítra doma.",
+      "ejemplo_es": "Mañana en casa."
+    },
+    "teď": {
+      "traduccion": "ahora",
+      "ipa": "/tec/",
+      "aprox": "tets",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "Teď nejsem doma.",
+      "ejemplo_es": "Ahora no estoy en casa."
+    },
+    "možná": {
+      "traduccion": "tal vez",
+      "ipa": "/ˈmoʒnaː/",
+      "aprox": "mozhna",
+      "categoria": "Adverbio",
+      "plural": "",
+      "ejemplo": "Možná ano.",
+      "ejemplo_es": "Tal vez sí."
+    },
+    "nic": {
+      "traduccion": "nada",
+      "ipa": "/nit͡s/",
+      "aprox": "nits",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Nic není.",
+      "ejemplo_es": "No pasa nada."
+    },
+    "všechno": {
+      "traduccion": "todo",
+      "ipa": "/ˈfsɛxno/",
+      "aprox": "fsehno",
+      "categoria": "Pronombre",
+      "plural": "",
+      "ejemplo": "Všechno v pořádku.",
+      "ejemplo_es": "Todo en orden."
+    },
     "mám": {
       "traduccion": "tengo",
-      "ipa": "/mam/",
-      "aprox": "mam",
+      "ipa": "/maːm/",
+      "aprox": "maam",
       "categoria": "Vocabulario",
       "plural": "",
       "ejemplo": "",
       "ejemplo_es": ""
     },
     "my": {
-      "traduccion": "nosotros / nosotras",
+      "traduccion": "nosotros",
       "ipa": "/mɪ/",
       "aprox": "mi",
       "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "My jsme tady noví.",
-      "ejemplo_es": "Nosotros somos nuevos aquí."
+      "plural": "my",
+      "ejemplo": "My jsme doma.",
+      "ejemplo_es": "Nosotros estamos en casa."
     },
     "vy": {
-      "traduccion": "vosotros / usted / ustedes",
+      "traduccion": "vosotros / usted",
       "ipa": "/vɪ/",
       "aprox": "vi",
       "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Kdo jste vy?",
-      "ejemplo_es": "¿Quién es usted?"
+      "plural": "vy",
+      "ejemplo": "Vy jste tady.",
+      "ejemplo_es": "Usted está aquí."
     },
     "oni": {
       "traduccion": "ellos",
-      "ipa": "/ˈoɲɪ/",
-      "aprox": "oñi",
+      "ipa": "/ˈonɪ/",
+      "aprox": "oni",
       "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Oni jsou studenti.",
-      "ejemplo_es": "Ellos son estudiantes."
-    },
-    "student": {
-      "traduccion": "estudiante (hombre)",
-      "ipa": "/ˈstudɛnt/",
-      "aprox": "student",
-      "categoria": "Sustantivo",
-      "plural": "studenti",
-      "ejemplo": "On je student.",
-      "ejemplo_es": "Él es estudiante."
-    },
-    "kamarád": {
-      "traduccion": "amigo / compañero",
-      "ipa": "/ˈkamarad/",
-      "aprox": "kamarad",
-      "categoria": "Sustantivo",
-      "plural": "kamarádi",
-      "ejemplo": "Petr je dobrý kamarád.",
-      "ejemplo_es": "Petr es un buen amigo."
-    },
-    "čas": {
-      "traduccion": "tiempo",
-      "ipa": "/t͡ʃas/",
-      "aprox": "chas",
-      "categoria": "Sustantivo",
-      "plural": "časy",
-      "ejemplo": "Máš teď čas?",
-      "ejemplo_es": "¿Tienes tiempo ahora?"
-    },
-    "práce": {
-      "traduccion": "trabajo",
-      "ipa": "/ˈpraːt͡sɛ/",
-      "aprox": "praatse",
-      "categoria": "Sustantivo",
-      "plural": "práce",
-      "ejemplo": "To je dobrá práce.",
-      "ejemplo_es": "Ese es un buen trabajo."
+      "plural": "oni",
+      "ejemplo": "Oni jsou tam.",
+      "ejemplo_es": "Ellos están allí."
     },
     "voda": {
       "traduccion": "agua",
@@ -580,35 +535,89 @@
       "aprox": "voda",
       "categoria": "Sustantivo",
       "plural": "vody",
-      "ejemplo": "Tady je voda, prosím.",
-      "ejemplo_es": "Aquí tiene agua, por favor."
+      "ejemplo": "Mám vodu.",
+      "ejemplo_es": "Tengo agua."
     },
-    "hlad": {
-      "traduccion": "hambre",
-      "ipa": "/ɦlat/",
-      "aprox": "hlat",
+    "káva": {
+      "traduccion": "café",
+      "ipa": "/ˈkaːva/",
+      "aprox": "kava",
       "categoria": "Sustantivo",
-      "plural": "hlady",
-      "ejemplo": "Mám velký hlad.",
-      "ejemplo_es": "Tengo mucha hambre."
+      "plural": "kávy",
+      "ejemplo": "Ona má kávu.",
+      "ejemplo_es": "Ella tiene café."
     },
-    "žízeň": {
-      "traduccion": "sed",
-      "ipa": "/ˈʒiːzɛɲ/",
-      "aprox": "zhiizeñ",
+    "čas": {
+      "traduccion": "tiempo",
+      "ipa": "/tʃas/",
+      "aprox": "chas",
       "categoria": "Sustantivo",
-      "plural": "žízně",
-      "ejemplo": "Máš žízeň?",
-      "ejemplo_es": "¿Tienes sed?"
+      "plural": "časy",
+      "ejemplo": "Mám čas.",
+      "ejemplo_es": "Tengo tiempo."
     },
-    "otázka": {
-      "traduccion": "pregunta",
-      "ipa": "/ˈotaːska/",
-      "aprox": "otaaska",
+    "práce": {
+      "traduccion": "trabajo",
+      "ipa": "/ˈpraːtsɛ/",
+      "aprox": "pratse",
       "categoria": "Sustantivo",
-      "plural": "otázky",
-      "ejemplo": "Mám jednu otázku.",
-      "ejemplo_es": "Tengo una pregunta."
+      "plural": "práce",
+      "ejemplo": "Tady je práce.",
+      "ejemplo_es": "Aquí hay trabajo."
+    },
+    "peníze": {
+      "traduccion": "dinero",
+      "ipa": "/ˈpɛniːzɛ/",
+      "aprox": "penise",
+      "categoria": "Sustantivo",
+      "plural": "peníze",
+      "ejemplo": "Nemám peníze.",
+      "ejemplo_es": "No tengo dinero."
+    },
+    "auto": {
+      "traduccion": "coche",
+      "ipa": "/ˈauto/",
+      "aprox": "auto",
+      "categoria": "Sustantivo",
+      "plural": "auta",
+      "ejemplo": "Tady je auto.",
+      "ejemplo_es": "Aquí hay un coche."
+    },
+    "dům": {
+      "traduccion": "casa",
+      "ipa": "/duːm/",
+      "aprox": "dum",
+      "categoria": "Sustantivo",
+      "plural": "domy",
+      "ejemplo": "Tam je dům.",
+      "ejemplo_es": "Allí hay una casa."
+    },
+    "telefon": {
+      "traduccion": "teléfono",
+      "ipa": "/ˈtɛlɛfon/",
+      "aprox": "telefon",
+      "categoria": "Sustantivo",
+      "plural": "telefony",
+      "ejemplo": "Mám telefon.",
+      "ejemplo_es": "Tengo teléfono."
+    },
+    "kniha": {
+      "traduccion": "libro",
+      "ipa": "/ˈkɲɪha/",
+      "aprox": "kniha",
+      "categoria": "Sustantivo",
+      "plural": "knihy",
+      "ejemplo": "Ona má knihu.",
+      "ejemplo_es": "Ella tiene un libro."
+    },
+    "lístek": {
+      "traduccion": "billete / entrada",
+      "ipa": "/ˈliːstɛk/",
+      "aprox": "listek",
+      "categoria": "Sustantivo",
+      "plural": "lístky",
+      "ejemplo": "Mám lístek.",
+      "ejemplo_es": "Tengo un billete."
     },
     "problém": {
       "traduccion": "problema",
@@ -616,8 +625,53 @@
       "aprox": "probleem",
       "categoria": "Sustantivo",
       "plural": "problémy",
-      "ejemplo": "To není problém.",
-      "ejemplo_es": "Eso no es un problema."
+      "ejemplo": "Není problém.",
+      "ejemplo_es": "No hay problema."
+    },
+    "chvíle": {
+      "traduccion": "momento / rato",
+      "ipa": "/ˈxviːlɛ/",
+      "aprox": "jvíle",
+      "categoria": "Sustantivo",
+      "plural": "chvíle",
+      "ejemplo": "Mám chvíli.",
+      "ejemplo_es": "Tengo un momento."
+    },
+    "mluvit": {
+      "traduccion": "hablar",
+      "ipa": "/ˈmlubɪt/",
+      "aprox": "mlubit",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Mluvím.",
+      "ejemplo_es": "Hablo."
+    },
+    "dělat": {
+      "traduccion": "hacer",
+      "ipa": "/ˈɟɛlat/",
+      "aprox": "dielat",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Hago.",
+      "ejemplo_es": "Dělám."
+    },
+    "vědět": {
+      "traduccion": "saber",
+      "ipa": "/ˈvɟɛdɛt/",
+      "aprox": "viedet",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Vím.",
+      "ejemplo_es": "Sé."
+    },
+    "chtít": {
+      "traduccion": "querer",
+      "ipa": "/xtiːt/",
+      "aprox": "jtiit",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Chci.",
+      "ejemplo_es": "Quiero."
     },
     "mít": {
       "traduccion": "tener",
@@ -625,121 +679,13 @@
       "aprox": "miit",
       "categoria": "Verbo",
       "plural": "",
-      "ejemplo": "Mít čas je důležité.",
-      "ejemplo_es": "Tener tiempo es importante."
+      "ejemplo": "Mám čas.",
+      "ejemplo_es": "Tengo tiempo."
     },
-    "auto": {
-      "traduccion": "coche / auto",
-      "ipa": "/ˈawto/",
-      "aprox": "auto",
-      "categoria": "Sustantivo",
-      "plural": "auta",
-      "ejemplo": "To je nové auto.",
-      "ejemplo_es": "Ese es un coche nuevo."
-    },
-    "dnes": {
-      "traduccion": "hoy",
-      "ipa": "/dnɛs/",
-      "aprox": "dnes",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Dnes máme schůzku.",
-      "ejemplo_es": "Hoy tenemos una reunión."
-    },
-    "zítra": {
-      "traduccion": "mañana (el día siguiente)",
-      "ipa": "/ˈziːtra/",
-      "aprox": "ziitra",
-      "categoria": "Adverbio",
-      "plural": "",
-      "ejemplo": "Zítra nemám čas.",
-      "ejemplo_es": "Mañana no tengo tiempo."
-    },
-    "peníze": {
-      "traduccion": "dinero",
-      "ipa": "/ˈpɛɲiːzɛ/",
-      "aprox": "peñiize",
-      "categoria": "Sustantivo",
-      "plural": "peníze",
-      "ejemplo": "Máte peníze?",
-      "ejemplo_es": "¿Tiene dinero?"
-    },
-    "všichni": {
-      "traduccion": "todos",
-      "ipa": "/ˈfʃɪxɲɪ/",
-      "aprox": "fshijñi",
-      "categoria": "Pronombre",
-      "plural": "",
-      "ejemplo": "Všichni jsou tady.",
-      "ejemplo_es": "Todos están aquí."
-    },
-    "schůzka": {
-      "traduccion": "reunión / cita",
-      "ipa": "/ˈsxuːska/",
-      "aprox": "sjuuska",
-      "categoria": "Sustantivo",
-      "plural": "schůzky",
-      "ejemplo": "Kdy je ta schůzka?",
-      "ejemplo_es": "¿Cuándo es esa reunión?"
-    },
-    "nebo": {
-      "traduccion": "o (conjunción)",
-      "ipa": "/ˈnɛbo/",
-      "aprox": "nebo",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "v": {
-      "traduccion": "en",
-      "ipa": "/f/",
-      "aprox": "f",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "připraveni": {
-      "traduccion": "listos / preparados",
-      "ipa": "/ˈpr̝̊ɪpravɛɲɪ/",
-      "aprox": "przhipraveñi",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "důležité": {
-      "traduccion": "importante",
-      "ipa": "/ˈduːlɛʒɪteː/",
-      "aprox": "duulezhitee",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "kdy": {
-      "traduccion": "cuándo",
-      "ipa": "/gdɪ/",
-      "aprox": "gdi",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "těší": {
-      "traduccion": "alegra (těší mě = encantado de conocerle)",
-      "ipa": "/ˈcɛʃiː/",
-      "aprox": "tieshii",
-      "categoria": "Vocabulario",
-      "plural": "",
-      "ejemplo": "",
-      "ejemplo_es": ""
-    },
-    "skvělé": {
-      "traduccion": "genial / excelente",
-      "ipa": "/ˈskvjɛleː/",
-      "aprox": "skvielee",
+    "chvíli": {
+      "traduccion": "un momento",
+      "ipa": "/ˈxviːlɪ/",
+      "aprox": "jvíli",
       "categoria": "Vocabulario",
       "plural": "",
       "ejemplo": "",
@@ -754,7 +700,7 @@
         {
           "id": "cs-u1",
           "titulo": "Unidad 1: Primeros saludos y ser/estar (singular)",
-          "descripcion": "Domina los saludos esenciales y el verbo ser/estar en singular.",
+          "descripcion": "Aprende los saludos esenciales y a usar el verbo ser/estar en singular.",
           "color": "#8b5cf6",
           "archivo": "u1.json",
           "nodos": [
@@ -803,7 +749,7 @@
         {
           "id": "cs-u2",
           "titulo": "Unidad 2: Presentarse, negar y preguntar",
-          "descripcion": "Aprende a presentarte, negar con ne- y hacer preguntas básicas en checo.",
+          "descripcion": "Aprende a presentarte, negar acciones y hacer preguntas básicas en checo.",
           "color": "#8b5cf6",
           "archivo": "u2.json",
           "nodos": [
@@ -852,7 +798,7 @@
         {
           "id": "cs-u3",
           "titulo": "Unidad 3: Plurales, trato formal y tener",
-          "descripcion": "Aprende el trato formal con vy, los plurales de být y a expresar posesión con mít.",
+          "descripcion": "Domina el plural, el trato formal con 'vy' y expresa posesión básica con 'mít'.",
           "color": "#8b5cf6",
           "archivo": "u3.json",
           "nodos": [
@@ -901,5 +847,5 @@
       ]
     }
   ],
-  "version_curso": "d9e2be43a1"
+  "version_curso": "a7eba3cdd9"
 }
