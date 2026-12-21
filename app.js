@@ -122,6 +122,18 @@ const UI_STRINGS = {
     placement_failed_desc: "Necesitas al menos {min}/{total} aciertos para saltar. ¡Inténtalo de nuevo o repasa las unidades previas!",
     placement_retry: "🔄 Reintentar prueba",
     placement_unavailable: "No hay suficientes ejercicios para la prueba.",
+    course_switcher_title: "Cambiar curso",
+    btn_change_course: "Cambiar",
+    course_active_badge: "Activo",
+    course_progress_label: "Progreso del curso",
+    onboarding_badge: "✨ Diagnóstico inicial",
+    onboarding_title: "¿Ya tienes base en {lang}?",
+    onboarding_desc: "Haz una prueba opcional de {n} preguntas para ubicarte en tu unidad ideal, o empieza desde cero.",
+    onboarding_start: "🎯 Hacer prueba de nivel",
+    onboarding_skip: "Empezar desde Unidad 1",
+    initial_placement_title: "Nivel estimado listo",
+    initial_placement_from_u1: "Te recomendamos empezar desde la Unidad 1 para construir una base sólida.",
+    initial_placement_unlocked: "Empezarás en {unit}. Hemos completado {u} unidades previas y guardado {w} palabras en tu Cuaderno (Caja 2).",
     back_to_path: "Volver a la Ruta",
     next_round_btn: "Siguiente ronda ({a}/{b}) →",
     stat_accuracy: "Precisión",
@@ -247,6 +259,18 @@ const UI_STRINGS = {
     placement_failed_desc: "You need at least {min}/{total} correct answers to jump ahead. Try again or practice earlier units!",
     placement_retry: "🔄 Retry test",
     placement_unavailable: "Not enough exercises for the placement test.",
+    course_switcher_title: "Switch course",
+    btn_change_course: "Switch",
+    course_active_badge: "Active",
+    course_progress_label: "Course progress",
+    onboarding_badge: "✨ Level check",
+    onboarding_title: "Already know some {lang}?",
+    onboarding_desc: "Take an optional {n}-question placement check to jump to your level, or start from scratch.",
+    onboarding_start: "🎯 Take placement test",
+    onboarding_skip: "Start from Unit 1",
+    initial_placement_title: "Your level is ready",
+    initial_placement_from_u1: "We recommend starting at Unit 1 to build a strong foundation.",
+    initial_placement_unlocked: "You will start at {unit}. We unlocked {u} previous units and saved {w} words in your Notebook (Box 2).",
     back_to_path: "Back to Path",
     next_round_btn: "Next round ({a}/{b}) →",
     stat_accuracy: "Accuracy",
@@ -372,6 +396,18 @@ const UI_STRINGS = {
     placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí lekce!",
     placement_retry: "🔄 Zkusit znovu",
     placement_unavailable: "Pro rozřazovací test není dostatek cvičení.",
+    course_switcher_title: "Změnit kurz",
+    btn_change_course: "Změnit",
+    course_active_badge: "Aktivní",
+    course_progress_label: "Postup kurzu",
+    onboarding_badge: "✨ Vstupní test",
+    onboarding_title: "Už trochu umíš {lang}?",
+    onboarding_desc: "Udělej si nepovinný test o {n} otázkách pro zařazení na správnou úroveň, nebo začni od začátku.",
+    onboarding_start: "🎯 Spustit rozřazovací test",
+    onboarding_skip: "Začít od 1. lekce",
+    initial_placement_title: "Odhad úrovně hotov",
+    initial_placement_from_u1: "Doporučujeme začít od 1. lekce pro pevný základ.",
+    initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích lekcí a uložili {w} slovíček do Zápisníku (Box 2).",
     back_to_path: "Zpět na trasu",
     next_round_btn: "Další kolo ({a}/{b}) →",
     stat_accuracy: "Přesnost",
@@ -648,6 +684,13 @@ const state = {
 const el = {
   langSelector: document.getElementById("language-selector"),
   btnAiSettings: document.getElementById("btn-ai-settings"),
+  btnCourseSwitcher: document.getElementById("btn-course-switcher"),
+  coursePillFlag: document.getElementById("course-pill-flag"),
+  coursePillCode: document.getElementById("course-pill-code"),
+  coursePillName: document.getElementById("course-pill-name"),
+  courseSwitcherModal: document.getElementById("course-switcher-modal"),
+  courseSwitcherList: document.getElementById("course-switcher-list"),
+  btnCloseCourseSwitcher: document.getElementById("btn-close-course-switcher"),
   mainTabs: document.getElementById("main-tabs"),
   tabs: document.querySelectorAll(".tab-btn"),
   tabContents: document.querySelectorAll(".tab-content"),
@@ -1089,6 +1132,47 @@ async function loadCatalogAndActiveCourse() {
   }
 }
 
+function updateCourseIdentityUI() {
+  const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
+  const rawCode = (activeEntry?.id || state.course?.idioma_codigo || "en").slice(0, 2).toLowerCase();
+  document.documentElement.dataset.course = rawCode;
+  if (el.coursePillFlag) el.coursePillFlag.textContent = activeEntry?.bandera || (rawCode === "cs" ? "🇨🇿" : rawCode === "fr" ? "🇫🇷" : "🇬🇧");
+  if (el.coursePillCode) el.coursePillCode.textContent = rawCode.toUpperCase();
+  if (el.coursePillName) el.coursePillName.textContent = getLocalizedCourseName(activeEntry || state.course);
+}
+
+function openCourseSwitcherModal() {
+  if (!el.courseSwitcherModal || !el.courseSwitcherList) return;
+  el.courseSwitcherList.innerHTML = (state.catalog || []).map(c => {
+    const isActive = c.ruta === state.activeCourseBase;
+    const code = (c.id || c.codigo || "").slice(0, 2).toUpperCase();
+    return `
+      <button type="button" class="course-option-card ${isActive ? "active" : ""}" data-course-ruta="${escapeHtml(c.ruta)}">
+        <span class="course-option-left">
+          <span class="course-option-flag">${c.bandera || "🌐"}</span>
+          <span>
+            <div class="course-option-name">${escapeHtml(getLocalizedCourseName(c))}</div>
+            <div class="course-option-meta">${escapeHtml(code)} · ${escapeHtml(c.codigo || "")}</div>
+          </span>
+        </span>
+        ${isActive ? `<span class="course-option-check">✓ ${escapeHtml(t("course_active_badge"))}</span>` : ""}
+      </button>
+    `;
+  }).join("");
+
+  el.courseSwitcherList.querySelectorAll(".course-option-card").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const ruta = btn.dataset.courseRuta;
+      el.courseSwitcherModal.classList.add("hidden");
+      if (ruta && ruta !== state.activeCourseBase) {
+        if (el.langSelector) el.langSelector.value = ruta;
+        loadCourseIndex(ruta);
+      }
+    });
+  });
+  el.courseSwitcherModal.classList.remove("hidden");
+}
+
 async function loadCourseIndex(basePath) {
   state.activeCourseBase = basePath.replace(/\/$/, "");
   localStorage.setItem("lc_active_course_dir", state.activeCourseBase);
@@ -1101,6 +1185,7 @@ async function loadCourseIndex(basePath) {
 
     const langKey = state.course.idioma_codigo || state.activeCourseBase;
     loadLanguageState(langKey);
+    updateCourseIdentityUI();
     enrichSavedVocabFromGlossary();
     await syncAllVisibleTranslations(false);
 
@@ -2196,6 +2281,69 @@ function renderRoadmap() {
   const masteredCount = state.srsCards.filter(c => c.tipo === "vocab" && (c.box || 1) >= 4).length;
   const pctGoal = Math.min(100, Math.round((knownCount / goalWords) * 100));
   const daily = readDailyStats();
+
+  const allUnits = getFixedCourseUnitMetas();
+  const allNodes = allUnits.flatMap(u => u.nodos || []);
+  const totalCourseRounds = allNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
+  const doneCourseRounds = allNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
+  const coursePct = totalCourseRounds > 0 ? Math.round((doneCourseRounds / totalCourseRounds) * 100) : 0;
+
+  const activeUnitObj = allUnits.find(u => (u.nodos || []).some(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n))) || allUnits[allUnits.length - 1];
+  const activeSec = activeUnitObj ? (state.course.secciones || [])[activeUnitObj.sectionIndex] : null;
+  const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
+  const courseCode = (activeEntry?.id || state.course.idioma_codigo || "en").slice(0, 2).toUpperCase();
+  const courseFlag = activeEntry?.bandera || (courseCode === "CS" ? "🇨🇿" : courseCode === "FR" ? "🇫🇷" : "🇬🇧");
+  const courseDisplayName = getLocalizedCourseName(activeEntry || state.course);
+
+  const heroCard = document.createElement("div");
+  heroCard.className = "course-hero-card";
+  heroCard.innerHTML = `
+    <div class="course-hero-top">
+      <div class="course-hero-identity">
+        <div class="course-hero-emblem" aria-hidden="true">${courseFlag}</div>
+        <div>
+          <div class="course-hero-eyebrow">${escapeHtml(courseCode)} · ${escapeHtml(trContent(activeSec?.titulo || ""))}</div>
+          <div class="course-hero-title">${escapeHtml(courseDisplayName)}</div>
+          <div class="course-hero-sub">${escapeHtml(trContent(activeUnitObj?.titulo || ""))}</div>
+        </div>
+      </div>
+      <button type="button" id="btn-hero-switch-course" class="btn-hero-switch">⇄ ${escapeHtml(t("btn_change_course"))}</button>
+    </div>
+    <div class="course-hero-progress">
+      <div class="course-hero-progress-meta">
+        <span>${escapeHtml(t("course_progress_label"))} (${doneCourseRounds}/${totalCourseRounds})</span>
+        <span class="course-hero-pct">${coursePct}%</span>
+      </div>
+      <div class="course-hero-track"><div class="course-hero-fill" style="width:${coursePct}%;"></div></div>
+    </div>
+  `;
+  el.roadmapContainer.appendChild(heroCard);
+  document.getElementById("btn-hero-switch-course")?.addEventListener("click", openCourseSwitcherModal);
+
+  // Prueba de nivel inicial opcional cuando el curso no tiene ninguna lección completada
+  const langKey = state.course.idioma_codigo || state.activeCourseBase;
+  const hasAnyCourseProgress = doneCourseRounds > 0 || state.completedNodes.length > 0;
+  const onboardingDismissed = localStorage.getItem(`lc_onboarding_dismissed_${langKey}`) === "1";
+  if (!hasAnyCourseProgress && !onboardingDismissed && allUnits.length >= 2) {
+    const qCount = Math.min(6, allUnits.length);
+    const onboardCard = document.createElement("div");
+    onboardCard.className = "onboarding-placement-card";
+    onboardCard.innerHTML = `
+      <span class="onboarding-badge">${escapeHtml(t("onboarding_badge"))}</span>
+      <div class="onboarding-title">${escapeHtml(t("onboarding_title", { lang: courseDisplayName }))}</div>
+      <p class="onboarding-desc">${escapeHtml(t("onboarding_desc", { n: qCount }))}</p>
+      <div class="onboarding-actions">
+        <button type="button" id="btn-start-initial-placement" class="btn-primary">${escapeHtml(t("onboarding_start"))}</button>
+        <button type="button" id="btn-skip-initial-placement" class="btn-secondary">${escapeHtml(t("onboarding_skip"))}</button>
+      </div>
+    `;
+    el.roadmapContainer.appendChild(onboardCard);
+    document.getElementById("btn-start-initial-placement")?.addEventListener("click", () => runInitialPlacementTest());
+    document.getElementById("btn-skip-initial-placement")?.addEventListener("click", () => {
+      localStorage.setItem(`lc_onboarding_dismissed_${langKey}`, "1");
+      onboardCard.remove();
+    });
+  }
 
   const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
   const offlineBtnLabel = state.isOfflineOutdated
@@ -3405,6 +3553,141 @@ async function finishPlacementTest() {
   document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
 }
 
+async function runInitialPlacementTest() {
+  const allUnits = getFixedCourseUnitMetas();
+  if (allUnits.length < 2) {
+    showToast(t("placement_unavailable"), "warn");
+    return;
+  }
+
+  openLessonContainer();
+  el.lessonLoading.classList.remove("hidden");
+  el.lessonLoadingText.textContent = t("loading_lesson");
+
+  try {
+    const qCount = Math.min(6, allUnits.length);
+    const sampledIndices = [];
+    for (let i = 0; i < qCount; i++) {
+      const idx = qCount === 1
+        ? 0
+        : Math.round((i / (qCount - 1)) * (allUnits.length - 1));
+      if (!sampledIndices.includes(idx)) sampledIndices.push(idx);
+    }
+
+    const loadedCheckpoints = await Promise.all(
+      sampledIndices.map(async (uIdx) => ({
+        unitIndex: uIdx,
+        unitMeta: allUnits[uIdx],
+        unitData: await loadUnitData(allUnits[uIdx])
+      }))
+    );
+
+    const testExercises = [];
+    const used = new Set();
+    for (const cp of loadedCheckpoints) {
+      const u = cp.unitData;
+      const candidates = [
+        ...makeVerbClozesFromUnit(u),
+        ...(u.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr })),
+        ...getUnitSentences(u).map(makeSentenceProduction),
+        ...getUnitSentences(u).map(makeSentenceRead)
+      ];
+      const picked = candidates.find(ex => isValidExercise(ex) && !used.has(exerciseSignature(ex)));
+      if (picked) {
+        used.add(exerciseSignature(picked));
+        testExercises.push({ ...picked, _placementUnitIndex: cp.unitIndex });
+      }
+    }
+
+    if (!testExercises.length) {
+      el.lessonLoading.classList.add("hidden");
+      showToast(t("placement_unavailable"), "warn");
+      exitLesson();
+      return;
+    }
+
+    state.sessionMode = "initial_placement";
+    state.activeUnit = loadedCheckpoints[0]?.unitData || null;
+    state.activeNode = null;
+    state.activeExercises = testExercises;
+    state.currentExerciseIndex = 0;
+    state.rafagaStepIndex = 0;
+    state.sessionHits = 0;
+    state.sessionErrors = 0;
+    state.missedExercises = [];
+    state.isRetryPass = false;
+    state.sessionDiscoveredCount = 0;
+
+    el.lessonLoading.classList.add("hidden");
+    el.phaseExercise.classList.remove("hidden");
+    renderCurrentExercise();
+  } catch (e) {
+    el.lessonLoading.classList.add("hidden");
+    showToast("Offline", "warn");
+    exitLesson();
+  }
+}
+
+async function finishInitialPlacementTest() {
+  const total = state.activeExercises.length;
+  const hits = state.sessionHits;
+  const ratio = total > 0 ? hits / total : 0;
+  const allUnits = getFixedCourseUnitMetas();
+  const langKey = state.course?.idioma_codigo || state.activeCourseBase;
+  localStorage.setItem(`lc_onboarding_dismissed_${langKey}`, "1");
+
+  el.phaseExercise.classList.add("hidden");
+  el.phaseSummary.classList.remove("hidden");
+  updateProgressBar(total, Math.max(1, total));
+
+  // Calcula cuántas unidades iniciales desbloquear según el nivel demostrado (siempre dejando al menos 1 unidad activa)
+  let unlockCount = 0;
+  if (hits >= 2 && allUnits.length >= 2) {
+    const maxUnlock = allUnits.length - 1;
+    if (ratio >= 0.9) unlockCount = maxUnlock;
+    else unlockCount = Math.min(maxUnlock, Math.max(1, Math.floor(ratio * maxUnlock)));
+  }
+
+  const priorUnitMetas = allUnits.slice(0, unlockCount);
+  const startUnitMeta = allUnits[Math.min(unlockCount, allUnits.length - 1)];
+
+  if (unlockCount > 0) {
+    launchConfetti();
+    playSfx("fanfare");
+    recordDailySession();
+    const vocabKeysSet = new Set();
+
+    for (const um of priorUnitMetas) {
+      try {
+        const fullU = await loadUnitData(um);
+        (fullU.vocabulario || []).forEach(v => { if (v.palabra) vocabKeysSet.add(v.palabra.toLowerCase()); });
+        saveUnitToNotebook(fullU, 2);
+      } catch (e) {}
+      (um.nodos || []).forEach(n => {
+        state.nodeProgress[n.id] = getNodeTotalRounds(n);
+        if (!state.completedNodes.includes(n.id)) state.completedNodes.push(n.id);
+      });
+    }
+    saveLanguageState();
+    updateBadges();
+
+    el.phaseSummary.innerHTML = `
+      <div class="celebrate-trophy">🚀</div>
+      <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
+      <p class="modal-desc">${escapeHtml(t("initial_placement_unlocked", { unit: trContent(startUnitMeta?.titulo || ""), u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
+      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
+    `;
+  } else {
+    el.phaseSummary.innerHTML = `
+      <div class="celebrate-trophy">🌱</div>
+      <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
+      <p class="modal-desc">${escapeHtml(t("initial_placement_from_u1"))}</p>
+      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
+    `;
+  }
+  document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
+}
+
 // =========================================================================
 // INICIO, BUCLE DE RECUPERACIÓN Y CIERRE DE LECCIONES
 // =========================================================================
@@ -3524,6 +3807,10 @@ async function completeCurrentSession() {
   commitPendingDiscoveredWords();
   if (state.sessionMode === "placement") {
     await finishPlacementTest();
+    return;
+  }
+  if (state.sessionMode === "initial_placement") {
+    await finishInitialPlacementTest();
     return;
   }
 
@@ -3971,7 +4258,7 @@ function renderCurrentExercise() {
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
   el.btnCheckAnswer.classList.remove("hidden");
-  el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || !state.activeUnit);
+  el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || state.sessionMode === "initial_placement" || !state.activeUnit);
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
   const expectsTargetLangInput = rawEx.tipo !== "traduccion_lectura";
@@ -5667,6 +5954,11 @@ function setupEventListeners() {
   el.aiModal?.addEventListener("click", (e) => {
     if (e.target === el.aiModal) el.aiModal.classList.add("hidden");
   });
+  el.btnCourseSwitcher?.addEventListener("click", openCourseSwitcherModal);
+  el.btnCloseCourseSwitcher?.addEventListener("click", () => el.courseSwitcherModal?.classList.add("hidden"));
+  el.courseSwitcherModal?.addEventListener("click", (e) => {
+    if (e.target === el.courseSwitcherModal) el.courseSwitcherModal.classList.add("hidden");
+  });
 
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (!el.btnCheckAnswer.classList.contains("hidden")) checkAnswer(); }
@@ -5684,16 +5976,18 @@ function setupEventListeners() {
     const confirmOpen = !document.getElementById("confirm-modal")?.classList.contains("hidden");
     const guideOpen = !el.guideModal.classList.contains("hidden");
     const aiOpen = !el.aiModal.classList.contains("hidden");
+    const switcherOpen = !el.courseSwitcherModal?.classList.contains("hidden");
 
     if (e.key === "Escape") {
       if (confirmOpen) return;
+      if (switcherOpen) { el.courseSwitcherModal.classList.add("hidden"); return; }
       if (guideOpen) { el.guideModal.classList.add("hidden"); return; }
       if (aiOpen) { el.aiModal.classList.add("hidden"); return; }
       hideWordTooltip();
       return;
     }
 
-    if (confirmOpen || guideOpen || aiOpen) return;
+    if (confirmOpen || guideOpen || aiOpen || switcherOpen) return;
 
     if (e.key === "Enter" && !el.activeLessonView.classList.contains("hidden")) {
       if (!el.feedbackPanel.classList.contains("hidden") && document.activeElement !== el.userAnswer) {

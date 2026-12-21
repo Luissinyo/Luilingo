@@ -21,6 +21,25 @@
   --path-line: rgba(56, 189, 248, 0.34);
   --shadow-card: 0 14px 34px rgba(0, 0, 0, 0.38), var(--inner-glow);
   --radius: 18px;
+  --course-accent: #38bdf8;
+  --course-accent-2: #6366f1;
+  --course-glow: rgba(56, 189, 248, 0.22);
+  --course-glow-2: rgba(99, 102, 241, 0.18);
+  --dot-tint: rgba(148, 163, 184, 0.06);
+}
+
+:root[data-course="cs"] {
+  --course-accent: #10b981;
+  --course-accent-2: #0ea5e9;
+  --course-glow: rgba(16, 185, 129, 0.22);
+  --course-glow-2: rgba(14, 165, 233, 0.16);
+}
+
+:root[data-course="fr"] {
+  --course-accent: #a855f7;
+  --course-accent-2: #ec4899;
+  --course-glow: rgba(168, 85, 247, 0.22);
+  --course-glow-2: rgba(236, 72, 153, 0.16);
 }
 
 :root[data-theme="light"] {
@@ -45,6 +64,25 @@
   --purple: #7c3aed;
   --path-line: rgba(37, 99, 235, 0.28);
   --shadow-card: 0 10px 26px rgba(30, 58, 138, 0.08), var(--inner-glow);
+  --course-accent: #2563eb;
+  --course-accent-2: #4f46e5;
+  --course-glow: rgba(37, 99, 235, 0.14);
+  --course-glow-2: rgba(79, 70, 229, 0.1);
+  --dot-tint: rgba(15, 23, 42, 0.045);
+}
+
+:root[data-theme="light"][data-course="cs"] {
+  --course-accent: #059669;
+  --course-accent-2: #0284c7;
+  --course-glow: rgba(5, 150, 105, 0.14);
+  --course-glow-2: rgba(2, 132, 199, 0.1);
+}
+
+:root[data-theme="light"][data-course="fr"] {
+  --course-accent: #7c3aed;
+  --course-accent-2: #db2777;
+  --course-glow: rgba(124, 58, 237, 0.14);
+  --course-glow-2: rgba(219, 39, 119, 0.1);
 }
 
 * {
@@ -58,9 +96,10 @@
 body {
   background-color: var(--bg);
   background-image:
-    radial-gradient(ellipse 80% 45% at 15% -5%, rgba(56, 189, 248, 0.18), transparent 60%),
-    radial-gradient(ellipse 70% 50% at 90% 5%, rgba(168, 85, 247, 0.18), transparent 60%),
-    radial-gradient(ellipse 60% 40% at 50% 100%, rgba(16, 185, 129, 0.08), transparent 65%);
+    radial-gradient(ellipse 80% 45% at 12% -5%, var(--course-glow), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 92% 5%, var(--course-glow-2), transparent 60%),
+    radial-gradient(circle at 1px 1px, var(--dot-tint) 1px, transparent 0);
+  background-size: auto, auto, 24px 24px;
   background-attachment: fixed;
   color: var(--text);
   line-height: 1.5;
@@ -1545,6 +1584,290 @@ textarea:focus, input[type="text"]:focus, input[type="password"]:focus {
 .srs-meta-row { font-size: 0.88rem; color: var(--text-muted); margin-top: 0.35rem; }
 .srs-synonym-ok { color: var(--success); }
 .srs-next-btn { margin-top: 0.9rem; }
+
+/* === IDENTIDAD LUILINGO: INDICADOR DE CURSO, HERO Y ONBOARDING === */
+.sr-only-select {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.course-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  min-height: 44px;
+  padding: 0.35rem 0.78rem 0.35rem 0.56rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--surface-elevated), var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--course-accent) 48%, var(--border-strong));
+  color: var(--text);
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18), 0 0 0 1px color-mix(in srgb, var(--course-accent) 18%, transparent);
+  transition: transform 0.12s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.course-pill-btn:hover {
+  border-color: var(--course-accent);
+  box-shadow: 0 6px 18px var(--course-glow);
+}
+.course-pill-btn:active { transform: scale(0.96); }
+.course-pill-flag { font-size: 1.05rem; line-height: 1; }
+.course-pill-code {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.12rem 0.36rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--course-accent) 18%, transparent);
+  color: var(--course-accent);
+}
+.course-pill-name { letter-spacing: -0.01em; }
+.course-pill-caret { color: var(--text-muted); font-size: 0.78rem; margin-left: 0.05rem; }
+
+@media (max-width: 400px) {
+  .course-pill-name { display: none; }
+}
+
+.course-hero-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  padding: 1.15rem 1.2rem;
+  margin-bottom: 1.05rem;
+  background:
+    radial-gradient(ellipse 90% 80% at 100% 0%, var(--course-glow), transparent 65%),
+    linear-gradient(155deg, var(--surface-elevated), var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--course-accent) 34%, var(--border));
+  box-shadow: var(--shadow-card);
+}
+.course-hero-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--course-accent), var(--course-accent-2));
+}
+.course-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+.course-hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.78rem;
+  min-width: 0;
+}
+.course-hero-emblem {
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.65rem;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--course-accent) 22%, var(--surface)), var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--course-accent) 42%, var(--border));
+  box-shadow: 0 6px 16px var(--course-glow);
+  flex-shrink: 0;
+}
+.course-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--course-accent);
+  margin-bottom: 0.12rem;
+}
+.course-hero-title {
+  font-size: 1.32rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--text);
+}
+.course-hero-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 0.16rem;
+}
+.btn-hero-switch {
+  min-height: 44px;
+  padding: 0.42rem 0.78rem;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--course-accent) 14%, var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--course-accent) 36%, var(--border-strong));
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 0.1s ease, background 0.15s ease;
+}
+.btn-hero-switch:hover { background: color-mix(in srgb, var(--course-accent) 24%, var(--surface)); }
+.btn-hero-switch:active { transform: scale(0.96); }
+
+.course-hero-progress {
+  margin-top: 0.25rem;
+}
+.course-hero-progress-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 0.36rem;
+  font-variant-numeric: tabular-nums;
+}
+.course-hero-pct {
+  color: var(--course-accent);
+  font-weight: 800;
+  font-size: 0.86rem;
+}
+.course-hero-track {
+  height: 9px;
+  border-radius: 99px;
+  background: rgba(148, 163, 184, 0.16);
+  overflow: hidden;
+}
+.course-hero-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--course-accent), var(--course-accent-2));
+  box-shadow: 0 0 12px var(--course-glow);
+  transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.onboarding-placement-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 1.15rem 1.2rem;
+  margin-bottom: 1.2rem;
+  background:
+    radial-gradient(ellipse 80% 70% at 95% 15%, var(--course-glow-2), transparent 65%),
+    linear-gradient(155deg, var(--surface-elevated), var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--course-accent-2) 40%, var(--border));
+  box-shadow: var(--shadow-card);
+  animation: feedbackPop 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.onboarding-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--course-accent);
+  background: color-mix(in srgb, var(--course-accent) 16%, transparent);
+  border: 1px solid color-mix(in srgb, var(--course-accent) 34%, transparent);
+  padding: 0.2rem 0.65rem;
+  border-radius: 99px;
+  margin-bottom: 0.55rem;
+}
+.onboarding-title {
+  font-size: 1.12rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 0.28rem;
+}
+.onboarding-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 0.92rem;
+}
+.onboarding-actions {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+.onboarding-actions .btn-primary {
+  flex: 1 1 190px;
+}
+.onboarding-actions .btn-secondary {
+  flex: 1 1 140px;
+  min-height: 46px;
+}
+
+.course-switcher-content { max-width: 440px; }
+.course-switcher-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.62rem;
+}
+.course-option-card {
+  width: 100%;
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.82rem 0.98rem;
+  border-radius: 16px;
+  background: var(--surface-elevated);
+  border: 1.5px solid var(--border-strong);
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.16s ease, background 0.16s ease;
+}
+.course-option-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--course-accent);
+}
+.course-option-card:active { transform: scale(0.98); }
+.course-option-card.active {
+  border-color: var(--course-accent);
+  background: color-mix(in srgb, var(--course-accent) 13%, var(--surface-elevated));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--course-accent) 22%, transparent);
+}
+.course-option-left {
+  display: flex;
+  align-items: center;
+  gap: 0.78rem;
+}
+.course-option-flag {
+  font-size: 1.55rem;
+  line-height: 1;
+}
+.course-option-name {
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+}
+.course-option-meta {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-family: "JetBrains Mono", monospace;
+}
+.course-option-check {
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--course-accent);
+  padding: 0.2rem 0.55rem;
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--course-accent) 16%, transparent);
+}
 
 @keyframes orbSpin { to { transform: rotate(360deg); } }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }

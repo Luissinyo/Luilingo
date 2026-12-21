@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=40" />
+  <link rel="stylesheet" href="styles.css?v=41" />
 </head>
 <body>
   <header class="topbar">
@@ -23,7 +23,13 @@
       <h1>Luilingo</h1>
     </div>
     <div class="controls">
-      <select id="language-selector" aria-label="Idioma objetivo"></select>
+      <button id="btn-course-switcher" class="course-pill-btn" type="button" aria-haspopup="dialog" aria-label="Cambiar curso">
+        <span id="course-pill-flag" class="course-pill-flag">🇬🇧</span>
+        <span id="course-pill-code" class="course-pill-code">EN</span>
+        <span id="course-pill-name" class="course-pill-name">Inglés</span>
+        <span class="course-pill-caret" aria-hidden="true">▾</span>
+      </button>
+      <select id="language-selector" class="sr-only-select" aria-label="Idioma objetivo"></select>
       <button id="btn-ai-settings" class="icon-btn" title="Ajustes">⚙️</button>
       <button id="btn-force-update" class="icon-btn" title="Actualizar app">🔄</button>
     </div>
@@ -324,6 +330,17 @@
     </div>
   </div>
 
-  <script src="app.js?v=40"></script>
+  <!-- MODAL DE CAMBIO DE CURSO -->
+  <div id="course-switcher-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="course-switcher-title">
+    <div class="modal-content course-switcher-content">
+      <div class="modal-header">
+        <h3 id="course-switcher-title" data-i18n="course_switcher_title">Cambiar curso</h3>
+        <button id="btn-close-course-switcher" class="btn-close" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="course-switcher-list" class="course-switcher-list"></div>
+    </div>
+  </div>
+
+  <script src="app.js?v=41"></script>
 </body>
 </html>
