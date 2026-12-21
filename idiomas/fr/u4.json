@@ -1,0 +1,746 @@
+{
+  "id": "fr-u4",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 4: Pedir comida y artículos partitivos",
+  "descripcion": "Artículos partitivos (du, de la, de l', des), cortesía con je voudrais y verbos vouloir/prendre/boire.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Para cantidades no contables de comida o bebida el francés exige artículo partitivo: du (masc.), de la (fem.), de l' (vocal).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Artículos partitivos (algo de...)",
+        "formula": "du café (m) · de la soupe (f) · de l'eau (vocal) · des croissants (pl)",
+        "ejemplos": [
+          "Je bois du café. (Bebo café.)",
+          "Je voudrais de l'eau. (Quisiera agua.)"
+        ],
+        "excepcion": "En español decimos 'quiero pan', pero en francés NUNCA omitas el partitivo: 'Je veux du pain'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Pedir con educación: je voudrais vs. je veux",
+        "formula": "Je voudrais + artículo + comida, s'il vous plaît",
+        "ejemplos": [
+          "Je voudrais un croissant, s'il vous plaît. (Quisiera un cruasán, por favor.)",
+          "L'addition, s'il vous plaît. (La cuenta, por favor.)"
+        ],
+        "excepcion": "'Je veux' suena demasiado brusco con camareros; usa siempre 'Je voudrais' o 'Je prends'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Verbos prendre (tomar) y boire (beber)",
+        "formula": "je prends / tu prends / il prend · je bois / tu bois / il boit",
+        "ejemplos": [
+          "Je prends un thé chaud. (Tomo un té caliente.)",
+          "Nous buvons de l'eau. (Bebemos agua.)"
+        ],
+        "excepcion": "En plural cambia la raíz de boire: nous buvons, vous buvez, ils boivent."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "s'il vous plaît",
+        "funcion": "pedir con cortesía",
+        "uso": "Un café, s'il vous plaît."
+      },
+      {
+        "palabra": "sans",
+        "funcion": "excluir",
+        "uso": "Un café sans sucre."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vouloir",
+      "traduccion": "querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "veux",
+          "ejemplo": "Je veux du pain."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "veux",
+          "ejemplo": "Tu veux du thé ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "veut",
+          "ejemplo": "Il veut un café."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "voulons",
+          "ejemplo": "Nous voulons manger."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "voulez",
+          "ejemplo": "Vous voulez de l'eau ?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "prendre",
+      "traduccion": "tomar / pedir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "prends",
+          "ejemplo": "Je prends un croissant."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "prends",
+          "ejemplo": "Tu prends du fromage ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "prend",
+          "ejemplo": "Elle prend une salade."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "prenons",
+          "ejemplo": "Nous prenons du vin."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "prenez",
+          "ejemplo": "Vous prenez un dessert ?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "café",
+      "traduccion": "café",
+      "ipa": "/ka.fe/",
+      "aprox": "kafé",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "cafés",
+      "ejemplo": "Je voudrais un café, s'il vous plaît.",
+      "ejemplo_es": "Quisiera un café, por favor."
+    },
+    {
+      "palabra": "thé",
+      "traduccion": "té",
+      "ipa": "/te/",
+      "aprox": "te",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "thés",
+      "ejemplo": "Tu prends du thé chaud ?",
+      "ejemplo_es": "¿Tomas té caliente?"
+    },
+    {
+      "palabra": "eau",
+      "traduccion": "agua",
+      "ipa": "/o/",
+      "aprox": "o",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "eaux",
+      "ejemplo": "Je bois de l'eau fraîche.",
+      "ejemplo_es": "Bebo agua fresca."
+    },
+    {
+      "palabra": "pain",
+      "traduccion": "pan",
+      "ipa": "/pɛ̃/",
+      "aprox": "pan",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "pains",
+      "ejemplo": "Nous voulons du pain.",
+      "ejemplo_es": "Queremos pan."
+    },
+    {
+      "palabra": "fromage",
+      "traduccion": "queso",
+      "ipa": "/fʁɔ.maʒ/",
+      "aprox": "fromázh",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "fromages",
+      "ejemplo": "J'aime le fromage français.",
+      "ejemplo_es": "Me gusta el queso francés."
+    },
+    {
+      "palabra": "croissant",
+      "traduccion": "cruasán",
+      "ipa": "/kʁwa.sɑ̃/",
+      "aprox": "kruasán",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "croissants",
+      "ejemplo": "Je prends un croissant.",
+      "ejemplo_es": "Tomo un cruasán."
+    },
+    {
+      "palabra": "salade",
+      "traduccion": "ensalada",
+      "ipa": "/sa.lad/",
+      "aprox": "salád",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "salades",
+      "ejemplo": "Elle prend une salade verte.",
+      "ejemplo_es": "Ella toma una ensalada verde."
+    },
+    {
+      "palabra": "soupe",
+      "traduccion": "sopa",
+      "ipa": "/sup/",
+      "aprox": "sup",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "soupes",
+      "ejemplo": "La soupe est très chaude.",
+      "ejemplo_es": "La sopa está muy caliente."
+    },
+    {
+      "palabra": "vin",
+      "traduccion": "vino",
+      "ipa": "/vɛ̃/",
+      "aprox": "van",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "vins",
+      "ejemplo": "Ils prennent du vin rouge.",
+      "ejemplo_es": "Ellos toman vino tinto."
+    },
+    {
+      "palabra": "bière",
+      "traduccion": "cerveza",
+      "ipa": "/bjɛʁ/",
+      "aprox": "bier",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "bières",
+      "ejemplo": "Je voudrais une bière.",
+      "ejemplo_es": "Quisiera una cerveza."
+    },
+    {
+      "palabra": "sucre",
+      "traduccion": "azúcar",
+      "ipa": "/sykʁ/",
+      "aprox": "sükr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "sucres",
+      "ejemplo": "Un café sans sucre, merci.",
+      "ejemplo_es": "Un café sin azúcar, gracias."
+    },
+    {
+      "palabra": "lait",
+      "traduccion": "leche",
+      "ipa": "/lɛ/",
+      "aprox": "le",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "laits",
+      "ejemplo": "Tu veux du lait ?",
+      "ejemplo_es": "¿Quieres leche?"
+    },
+    {
+      "palabra": "addition",
+      "traduccion": "cuenta (restaurante)",
+      "ipa": "/a.di.sjɔ̃/",
+      "aprox": "adisión",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "additions",
+      "ejemplo": "L'addition, s'il vous plaît.",
+      "ejemplo_es": "La cuenta, por favor."
+    },
+    {
+      "palabra": "du",
+      "traduccion": "del / algo de (masc.)",
+      "ipa": "/dy/",
+      "aprox": "dü",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je prends du pain.",
+      "ejemplo_es": "Tomo pan."
+    },
+    {
+      "palabra": "voudrais",
+      "traduccion": "quisiera",
+      "ipa": "/vu.dʁɛ/",
+      "aprox": "vudré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je voudrais de l'eau.",
+      "ejemplo_es": "Quisiera agua."
+    },
+    {
+      "palabra": "boire",
+      "traduccion": "beber",
+      "ipa": "/bwaʁ/",
+      "aprox": "buar",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux boire du thé.",
+      "ejemplo_es": "Quiero beber té."
+    },
+    {
+      "palabra": "manger",
+      "traduccion": "comer",
+      "ipa": "/mɑ̃.ʒe/",
+      "aprox": "manzhé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous voulons manger ici.",
+      "ejemplo_es": "Queremos comer aquí."
+    },
+    {
+      "palabra": "chaud",
+      "traduccion": "caliente",
+      "ipa": "/ʃo/",
+      "aprox": "sho",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "chauds",
+      "ejemplo": "Le café est chaud.",
+      "ejemplo_es": "El café está caliente."
+    },
+    {
+      "palabra": "froid",
+      "traduccion": "frío",
+      "ipa": "/fʁwa/",
+      "aprox": "fruá",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "froids",
+      "ejemplo": "Le thé est froid.",
+      "ejemplo_es": "El té está frío."
+    },
+    {
+      "palabra": "sans",
+      "traduccion": "sin",
+      "ipa": "/sɑ̃/",
+      "aprox": "san",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je bois du café sans sucre.",
+      "ejemplo_es": "Bebo café sin azúcar."
+    }
+  ],
+  "glosario_extra": {
+    "bois": {
+      "traduccion": "bebo / bebes",
+      "ipa": "/bwa/",
+      "aprox": "bua"
+    },
+    "fraîche": {
+      "traduccion": "fresca",
+      "ipa": "/fʁɛʃ/",
+      "aprox": "fresh"
+    },
+    "verte": {
+      "traduccion": "verde",
+      "ipa": "/vɛʁt/",
+      "aprox": "vert"
+    },
+    "chaude": {
+      "traduccion": "caliente (f.)",
+      "ipa": "/ʃod/",
+      "aprox": "shod"
+    },
+    "s'il vous plaît": {
+      "traduccion": "por favor",
+      "ipa": "/sil vu plɛ/",
+      "aprox": "sil vu ple"
+    },
+    "menu": {
+      "traduccion": "menú",
+      "ipa": "/mə.ny/",
+      "aprox": "menü"
+    },
+    "délicieux": {
+      "traduccion": "delicioso",
+      "ipa": "/de.li.sjø/",
+      "aprox": "delisié"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Je voudrais un café, s'il vous plaît.",
+      "es": "Quisiera un café, por favor.",
+      "es_alt": [
+        "Me gustaría un café, por favor."
+      ],
+      "ipa": "/ʒə vu.dʁɛ œ̃ ka.fe sil vu plɛ/",
+      "aprox": "zhe vudré an kafé sil vu ple"
+    },
+    {
+      "objetivo": "Je prends un croissant et du thé.",
+      "es": "Tomo un cruasán y té.",
+      "es_alt": [
+        "Pido un cruasán y té."
+      ],
+      "ipa": "/ʒə pʁɑ̃ œ̃ kʁwa.sɑ̃ e dy te/",
+      "aprox": "zhe pran an kruasán e dü te"
+    },
+    {
+      "objetivo": "Tu veux de l'eau ?",
+      "es": "¿Quieres agua?",
+      "es_alt": [
+        "¿Quieres un poco de agua?"
+      ],
+      "ipa": "/ty vø də lo/",
+      "aprox": "tü ve de lo"
+    },
+    {
+      "objetivo": "Oui, de l'eau fraîche, merci.",
+      "es": "Sí, agua fresca, gracias.",
+      "es_alt": [
+        "Sí, agua fría, gracias."
+      ],
+      "ipa": "/wi də lo fʁɛʃ mɛʁ.si/",
+      "aprox": "uí de lo fresh mersí"
+    },
+    {
+      "objetivo": "Je bois du café sans sucre.",
+      "es": "Bebo café sin azúcar.",
+      "es_alt": [
+        "Tomo café sin azúcar."
+      ],
+      "ipa": "/ʒə bwa dy ka.fe sɑ̃ sykʁ/",
+      "aprox": "zhe bua dü kafé san sükr"
+    },
+    {
+      "objetivo": "Elle prend une salade et du pain.",
+      "es": "Ella toma una ensalada y pan.",
+      "es_alt": [
+        "Pide una ensalada y pan."
+      ],
+      "ipa": "/ɛl pʁɑ̃ yn sa.lad e dy pɛ̃/",
+      "aprox": "el pran ün salád e dü pan"
+    },
+    {
+      "objetivo": "Nous voulons du fromage.",
+      "es": "Queremos queso.",
+      "es_alt": [
+        "Nosotros queremos queso."
+      ],
+      "ipa": "/nu vu.lɔ̃ dy fʁɔ.maʒ/",
+      "aprox": "nu vulón dü fromázh"
+    },
+    {
+      "objetivo": "Vous voulez du vin rouge ?",
+      "es": "¿Quiere vino tinto?",
+      "es_alt": [
+        "¿Queréis vino tinto?"
+      ],
+      "ipa": "/vu vu.le dy vɛ̃ ʁuʒ/",
+      "aprox": "vu vulé dü van ruzh"
+    },
+    {
+      "objetivo": "Non, je préfère une bière.",
+      "es": "No, prefiero una cerveza.",
+      "es_alt": [
+        "No, prefiero cerveza."
+      ],
+      "ipa": "/nɔ̃ ʒə pʁe.fɛʁ yn bjɛʁ/",
+      "aprox": "non zhe prefér ün bier"
+    },
+    {
+      "objetivo": "La soupe est très chaude.",
+      "es": "La sopa está muy caliente.",
+      "es_alt": [
+        "La sopa está bien caliente."
+      ],
+      "ipa": "/la sup ɛ tʁɛ ʃod/",
+      "aprox": "la sup e tre shod"
+    },
+    {
+      "objetivo": "Le café est froid maintenant.",
+      "es": "El café está frío ahora.",
+      "es_alt": [
+        "Ahora el café está frío."
+      ],
+      "ipa": "/lə ka.fe ɛ fʁwa mɛ̃t.nɑ̃/",
+      "aprox": "le kafé e fruá mantnán"
+    },
+    {
+      "objetivo": "Tu prends du lait avec le thé ?",
+      "es": "¿Tomas leche con el té?",
+      "es_alt": [
+        "¿Le pones leche al té?"
+      ],
+      "ipa": "/ty pʁɑ̃ dy lɛ a.vɛk lə te/",
+      "aprox": "tü pran dü le avék le te"
+    },
+    {
+      "objetivo": "Nous voulons manger ici.",
+      "es": "Queremos comer aquí.",
+      "es_alt": [
+        "Deseamos comer aquí."
+      ],
+      "ipa": "/nu vu.lɔ̃ mɑ̃.ʒe i.si/",
+      "aprox": "nu vulón manzhé isí"
+    },
+    {
+      "objetivo": "Je voudrais boire de l'eau.",
+      "es": "Quisiera beber agua.",
+      "es_alt": [
+        "Me gustaría beber agua."
+      ],
+      "ipa": "/ʒə vu.dʁɛ bwaʁ də lo/",
+      "aprox": "zhe vudré buar de lo"
+    },
+    {
+      "objetivo": "C'est délicieux, merci !",
+      "es": "¡Está delicioso, gracias!",
+      "es_alt": [
+        "Es delicioso, gracias."
+      ],
+      "ipa": "/sɛ de.li.sjø mɛʁ.si/",
+      "aprox": "se delisié mersí"
+    },
+    {
+      "objetivo": "L'addition, s'il vous plaît.",
+      "es": "La cuenta, por favor.",
+      "es_alt": [
+        "¿Me trae la cuenta, por favor?"
+      ],
+      "ipa": "/la.di.sjɔ̃ sil vu plɛ/",
+      "aprox": "ladisión sil vu ple"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "vouloir",
+      "frase_con_hueco": "Je ___ du pain.",
+      "respuesta": "veux",
+      "solucion_es": "Quiero pan."
+    },
+    {
+      "infinitivo": "vouloir",
+      "frase_con_hueco": "Nous ___ manger ici.",
+      "respuesta": "voulons",
+      "solucion_es": "Queremos comer aquí."
+    },
+    {
+      "infinitivo": "vouloir",
+      "frase_con_hueco": "Vous ___ de l'eau ?",
+      "respuesta": "voulez",
+      "solucion_es": "¿Quiere usted agua?"
+    },
+    {
+      "infinitivo": "prendre",
+      "frase_con_hueco": "Je ___ un croissant.",
+      "respuesta": "prends",
+      "solucion_es": "Tomo un cruasán."
+    },
+    {
+      "infinitivo": "prendre",
+      "frase_con_hueco": "Elle ___ une salade.",
+      "respuesta": "prend",
+      "solucion_es": "Ella toma una ensalada."
+    },
+    {
+      "infinitivo": "prendre",
+      "frase_con_hueco": "Nous ___ du vin.",
+      "respuesta": "prenons",
+      "solucion_es": "Nosotros tomamos vino."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Cortesía",
+      "orden": "Haz la petición más educada con Je voudrais",
+      "base": "Je veux un café.",
+      "solucion": "Je voudrais un café.",
+      "solucion_es": "Quisiera un café."
+    },
+    {
+      "etiqueta": "Cambia a 'nous'",
+      "orden": "Cambia el sujeto a nous",
+      "base": "Je prends du pain.",
+      "solucion": "Nous prenons du pain.",
+      "solucion_es": "Nosotros tomamos pan."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "Je veux du sucre.",
+      "solucion": "Je ne veux pas de sucre.",
+      "solucion_es": "No quiero azúcar."
+    },
+    {
+      "etiqueta": "Cambia a 'vous'",
+      "orden": "Cambia a usted (vous)",
+      "base": "Tu veux du thé ?",
+      "solucion": "Vous voulez du thé ?",
+      "solucion_es": "¿Quiere usted té?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "En la cafetería",
+      "pasos": [
+        {
+          "prompt_es": "Quisiera un café.",
+          "solucion": "Je voudrais un café.",
+          "pista_es": "je voudrais"
+        },
+        {
+          "prompt_es": "Tomo un cruasán.",
+          "solucion": "Je prends un croissant.",
+          "pista_es": "je prends"
+        },
+        {
+          "prompt_es": "La cuenta, por favor.",
+          "solucion": "L'addition, s'il vous plaît.",
+          "pista_es": "l'addition"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Partitivos rápidos",
+      "pasos": [
+        {
+          "prompt_es": "Quiero pan.",
+          "solucion": "Je veux du pain.",
+          "pista_es": "du pain"
+        },
+        {
+          "prompt_es": "Quisiera agua.",
+          "solucion": "Je voudrais de l'eau.",
+          "pista_es": "de l'eau"
+        },
+        {
+          "prompt_es": "Un café sin azúcar.",
+          "solucion": "Un café sans sucre.",
+          "pista_es": "sans sucre"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en un bistró en París y vas a pedir desayuno o comida al camarero.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide una bebida o comida con 'Je voudrais' o 'Je prends'",
+        "keywords": [
+          "voudrais",
+          "prends",
+          "café",
+          "thé",
+          "eau",
+          "croissant",
+          "salade"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Usa cortesía ('s'il vous plaît' o 'merci') o pide la cuenta",
+        "keywords": [
+          "plaît",
+          "merci",
+          "addition"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Qu'est-ce que vous prenez aujourd'hui ?",
+    "turnos_locales": [
+      "Très bien ! Vous voulez du pain ou de l'eau avec ça ?",
+      "Parfait, je vous apporte ça tout de suite. Merci !"
+    ],
+    "ejemplo_nativo": "Bonjour ! Je voudrais un café sans sucre et un croissant, s'il vous plaît.",
+    "ejemplo_nativo_es": "¡Buenos días! Quisiera un café sin azúcar y un cruasán, por favor."
+  },
+  "nodos": [
+    {
+      "id": "fr-u4-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u4-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u4-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u4-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u4-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Estás en un bistró en París y vas a pedir desayuno o comida al camarero.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide una bebida o comida con 'Je voudrais' o 'Je prends'",
+            "keywords": [
+              "voudrais",
+              "prends",
+              "café",
+              "thé",
+              "eau",
+              "croissant",
+              "salade"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Usa cortesía ('s'il vous plaît' o 'merci') o pide la cuenta",
+            "keywords": [
+              "plaît",
+              "merci",
+              "addition"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Qu'est-ce que vous prenez aujourd'hui ?",
+        "turnos_locales": [
+          "Très bien ! Vous voulez du pain ou de l'eau avec ça ?",
+          "Parfait, je vous apporte ça tout de suite. Merci !"
+        ],
+        "ejemplo_nativo": "Bonjour ! Je voudrais un café sans sucre et un croissant, s'il vous plaît.",
+        "ejemplo_nativo_es": "¡Buenos días! Quisiera un café sin azúcar y un cruasán, por favor."
+      }
+    }
+  ]
+}

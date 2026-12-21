@@ -1,0 +1,756 @@
+{
+  "id": "fr-u5",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 5: Verbos regulares en -er y rutina",
+  "descripcion": "Conjugación del 1er grupo (-er) con sus terminaciones silenciosas (-e, -es, -e, -ent) y vida diaria.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Más del 80 % de los verbos franceses terminan en -er: quita -er y añade -e, -es, -e, -ons, -ez, -ent (¡-e, -es y -ent suenan igual!).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Regla de oro de los verbos -er",
+        "formula": "parler → je parle, tu parles, il parle, ils parlent (/paʁl/)",
+        "ejemplos": [
+          "Je parle français. (Hablo francés.)",
+          "Ils travaillent ici. (Ellos trabajan aquí.)"
+        ],
+        "excepcion": "La terminación -ent de ils/elles NUNCA se pronuncia: 'ils parlent' suena exactamente igual que 'il parle'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Nous (-ons) y Vous (-ez)",
+        "formula": "nous parlons (/paʁ.lɔ̃/) · vous parlez (/paʁ.le/)",
+        "ejemplos": [
+          "Nous habitons à Madrid. (Vivimos en Madrid.)",
+          "Vous aimez la musique ? (¿Os gusta la música?)"
+        ],
+        "excepcion": "En j'habite y j'aime se aplica elisión obligatoria ante h muda o vocal."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Hablar de gustos y rutina",
+        "formula": "aimer / adorer / détester + artículo definido (le, la, les)",
+        "ejemplos": [
+          "J'aime le café. (Me gusta el café.)",
+          "Je travaille tous les jours. (Trabajo todos los días.)"
+        ],
+        "excepcion": "Con aimer se usa artículo definido (le/la/les), NO partitivo: 'J'aime le fromage'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "parce que",
+        "funcion": "dar razón",
+        "uso": "J'étudie le français parce que j'aime voyager."
+      },
+      {
+        "palabra": "souvent",
+        "funcion": "frecuencia",
+        "uso": "Je travaille souvent ici."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "parler",
+      "traduccion": "hablar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "parle",
+          "ejemplo": "Je parle un peu français."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "parles",
+          "ejemplo": "Tu parles espagnol ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "parle",
+          "ejemplo": "Elle parle très vite."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "parlons",
+          "ejemplo": "Nous parlons ensemble."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "parlez",
+          "ejemplo": "Vous parlez anglais ?"
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "forma": "parlent",
+          "ejemplo": "Ils parlent bien."
+        }
+      ]
+    },
+    {
+      "infinitivo": "habiter",
+      "traduccion": "vivir / habitar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "habite",
+          "ejemplo": "J'habite à Madrid."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "habites",
+          "ejemplo": "Tu habites ici ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "habite",
+          "ejemplo": "Il habite à Lyon."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "habitons",
+          "ejemplo": "Nous habitons en Espagne."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "habitez",
+          "ejemplo": "Vous habitez loin ?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "parler",
+      "traduccion": "hablar",
+      "ipa": "/paʁ.le/",
+      "aprox": "parlé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux parler français.",
+      "ejemplo_es": "Quiero hablar francés."
+    },
+    {
+      "palabra": "habiter",
+      "traduccion": "vivir (residir)",
+      "ipa": "/a.bi.te/",
+      "aprox": "abité",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'aime habiter ici.",
+      "ejemplo_es": "Me gusta vivir aquí."
+    },
+    {
+      "palabra": "travailler",
+      "traduccion": "trabajar",
+      "ipa": "/tʁa.va.je/",
+      "aprox": "travayé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois travailler demain.",
+      "ejemplo_es": "Debo trabajar mañana."
+    },
+    {
+      "palabra": "aimer",
+      "traduccion": "gustar / amar",
+      "ipa": "/ɛ.me/",
+      "aprox": "emé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est facile d'aimer cette ville.",
+      "ejemplo_es": "Es fácil amar esta ciudad."
+    },
+    {
+      "palabra": "étudier",
+      "traduccion": "estudiar",
+      "ipa": "/e.ty.dje/",
+      "aprox": "etüdié",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux étudier le français.",
+      "ejemplo_es": "Quiero estudiar francés."
+    },
+    {
+      "palabra": "écouter",
+      "traduccion": "escuchar",
+      "ipa": "/e.ku.te/",
+      "aprox": "ekuté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'aime écouter de la musique.",
+      "ejemplo_es": "Me gusta escuchar música."
+    },
+    {
+      "palabra": "regarder",
+      "traduccion": "mirar / ver",
+      "ipa": "/ʁə.ɡaʁ.de/",
+      "aprox": "regardé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous aimons regarder des films.",
+      "ejemplo_es": "Nos gusta ver películas."
+    },
+    {
+      "palabra": "chercher",
+      "traduccion": "buscar",
+      "ipa": "/ʃɛʁ.ʃe/",
+      "aprox": "shershé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais chercher un appartement.",
+      "ejemplo_es": "Voy a buscar un apartamento."
+    },
+    {
+      "palabra": "trouver",
+      "traduccion": "encontrar",
+      "ipa": "/tʁu.ve/",
+      "aprox": "truvé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est facile à trouver.",
+      "ejemplo_es": "Es fácil de encontrar."
+    },
+    {
+      "palabra": "voyager",
+      "traduccion": "viajar",
+      "ipa": "/vwa.ja.ʒe/",
+      "aprox": "vuayazhé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'adore voyager en train.",
+      "ejemplo_es": "Me encanta viajar en tren."
+    },
+    {
+      "palabra": "ville",
+      "traduccion": "ciudad",
+      "ipa": "/vil/",
+      "aprox": "vil",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "villes",
+      "ejemplo": "Paris est une belle ville.",
+      "ejemplo_es": "París es una ciudad bonita."
+    },
+    {
+      "palabra": "travail",
+      "traduccion": "trabajo",
+      "ipa": "/tʁa.vaj/",
+      "aprox": "travái",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "travaux",
+      "ejemplo": "J'aime mon travail.",
+      "ejemplo_es": "Me gusta mi trabajo."
+    },
+    {
+      "palabra": "musique",
+      "traduccion": "música",
+      "ipa": "/my.zik/",
+      "aprox": "müzík",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "musiques",
+      "ejemplo": "Elle écoute de la musique.",
+      "ejemplo_es": "Ella escucha música."
+    },
+    {
+      "palabra": "film",
+      "traduccion": "película",
+      "ipa": "/film/",
+      "aprox": "film",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "films",
+      "ejemplo": "C'est un bon film français.",
+      "ejemplo_es": "Es una buena película francesa."
+    },
+    {
+      "palabra": "jour",
+      "traduccion": "día",
+      "ipa": "/ʒuʁ/",
+      "aprox": "zhur",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "jours",
+      "ejemplo": "Je travaille chaque jour.",
+      "ejemplo_es": "Trabajo cada día."
+    },
+    {
+      "palabra": "matin",
+      "traduccion": "mañana",
+      "ipa": "/ma.tɛ̃/",
+      "aprox": "matán",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "matins",
+      "ejemplo": "Le matin, je bois du café.",
+      "ejemplo_es": "Por la mañana bebo café."
+    },
+    {
+      "palabra": "soir",
+      "traduccion": "tarde-noche",
+      "ipa": "/swaʁ/",
+      "aprox": "suar",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "soirs",
+      "ejemplo": "Le soir, je regarde un film.",
+      "ejemplo_es": "Por la noche veo una película."
+    },
+    {
+      "palabra": "souvent",
+      "traduccion": "a menudo",
+      "ipa": "/su.vɑ̃/",
+      "aprox": "suván",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous parlons souvent français.",
+      "ejemplo_es": "Hablamos francés a menudo."
+    },
+    {
+      "palabra": "toujours",
+      "traduccion": "siempre",
+      "ipa": "/tu.ʒuʁ/",
+      "aprox": "tuzhúr",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il travaille toujours ici.",
+      "ejemplo_es": "Él siempre trabaja aquí."
+    },
+    {
+      "palabra": "parce que",
+      "traduccion": "porque",
+      "ipa": "/paʁs.kə/",
+      "aprox": "parske",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'étudie parce que j'aime la langue.",
+      "ejemplo_es": "Estudio porque me gusta el idioma."
+    }
+  ],
+  "glosario_extra": {
+    "j'aime": {
+      "traduccion": "me gusta / amo",
+      "ipa": "/ʒɛm/",
+      "aprox": "zhem"
+    },
+    "j'habite": {
+      "traduccion": "vivo",
+      "ipa": "/ʒa.bit/",
+      "aprox": "zhabít"
+    },
+    "j'adore": {
+      "traduccion": "me encanta",
+      "ipa": "/ʒa.dɔʁ/",
+      "aprox": "zhadór"
+    },
+    "vite": {
+      "traduccion": "rápido",
+      "ipa": "/vit/",
+      "aprox": "vit"
+    },
+    "ensemble": {
+      "traduccion": "juntos",
+      "ipa": "/ɑ̃.sɑ̃bl/",
+      "aprox": "ansámbl"
+    },
+    "chaque": {
+      "traduccion": "cada",
+      "ipa": "/ʃak/",
+      "aprox": "shak"
+    },
+    "langue": {
+      "traduccion": "idioma / lengua",
+      "ipa": "/lɑ̃ɡ/",
+      "aprox": "lang"
+    },
+    "demain": {
+      "traduccion": "mañana (día sig.)",
+      "ipa": "/də.mɛ̃/",
+      "aprox": "demán"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Je parle un peu français.",
+      "es": "Hablo un poco de francés.",
+      "es_alt": [
+        "Yo hablo algo de francés."
+      ],
+      "ipa": "/ʒə paʁl œ̃ pø fʁɑ̃.sɛ/",
+      "aprox": "zhe parl an pe fransé"
+    },
+    {
+      "objetivo": "Tu parles espagnol et anglais ?",
+      "es": "¿Hablas español e inglés?",
+      "es_alt": [
+        "¿Tú hablas español e inglés?"
+      ],
+      "ipa": "/ty paʁl ɛs.pa.ɲɔl e ɑ̃.ɡlɛ/",
+      "aprox": "tü parl españól e anglé"
+    },
+    {
+      "objetivo": "J'habite dans une grande ville.",
+      "es": "Vivo en una ciudad grande.",
+      "es_alt": [
+        "Yo vivo en una gran ciudad."
+      ],
+      "ipa": "/ʒa.bit dɑ̃ zyn ɡʁɑ̃d vil/",
+      "aprox": "zhabít dan zün grand vil"
+    },
+    {
+      "objetivo": "Il habite à Paris.",
+      "es": "Él vive en París.",
+      "es_alt": [
+        "Vive en París."
+      ],
+      "ipa": "/il a.bit a pa.ʁi/",
+      "aprox": "il abít a parí"
+    },
+    {
+      "objetivo": "Nous travaillons ensemble.",
+      "es": "Trabajamos juntos.",
+      "es_alt": [
+        "Nosotros trabajamos juntos."
+      ],
+      "ipa": "/nu tʁa.va.jɔ̃ ɑ̃.sɑ̃bl/",
+      "aprox": "nu travayón ansámbl"
+    },
+    {
+      "objetivo": "Vous aimez la musique française ?",
+      "es": "¿Le gusta la música francesa?",
+      "es_alt": [
+        "¿Os gusta la música francesa?"
+      ],
+      "ipa": "/vu zɛ.me la my.zik fʁɑ̃.sɛz/",
+      "aprox": "vu zemé la müzík franséz"
+    },
+    {
+      "objetivo": "J'aime beaucoup voyager.",
+      "es": "Me gusta mucho viajar.",
+      "es_alt": [
+        "Me encanta viajar."
+      ],
+      "ipa": "/ʒɛm bo.ku vwa.ja.ʒe/",
+      "aprox": "zhem bokú vuayazhé"
+    },
+    {
+      "objetivo": "Le matin, je bois toujours du café.",
+      "es": "Por la mañana siempre bebo café.",
+      "es_alt": [
+        "En la mañana siempre tomo café."
+      ],
+      "ipa": "/lə ma.tɛ̃ ʒə bwa tu.ʒuʁ dy ka.fe/",
+      "aprox": "le matán zhe bua tuzhúr dü kafé"
+    },
+    {
+      "objetivo": "Le soir, elle regarde un film.",
+      "es": "Por la noche ella ve una película.",
+      "es_alt": [
+        "En la tarde-noche ve una peli."
+      ],
+      "ipa": "/lə swaʁ ɛl ʁə.ɡaʁd œ̃ film/",
+      "aprox": "le suar el regárd an film"
+    },
+    {
+      "objetivo": "Ils étudient le français chaque jour.",
+      "es": "Ellos estudian francés cada día.",
+      "es_alt": [
+        "Estudian francés todos los días."
+      ],
+      "ipa": "/il ze.ty.di lə fʁɑ̃.sɛ ʃak ʒuʁ/",
+      "aprox": "il zetüdí le fransé shak zhur"
+    },
+    {
+      "objetivo": "Je cherche un bon livre.",
+      "es": "Busco un buen libro.",
+      "es_alt": [
+        "Estoy buscando un buen libro."
+      ],
+      "ipa": "/ʒə ʃɛʁʃ œ̃ bɔ̃ livʁ/",
+      "aprox": "zhe shersh an bon livr"
+    },
+    {
+      "objetivo": "Elle écoute souvent de la musique.",
+      "es": "Ella escucha música a menudo.",
+      "es_alt": [
+        "A menudo escucha música."
+      ],
+      "ipa": "/ɛl e.kut su.vɑ̃ də la my.zik/",
+      "aprox": "el ekút suván de la müzík"
+    },
+    {
+      "objetivo": "Je n'aime pas travailler le soir.",
+      "es": "No me gusta trabajar por la noche.",
+      "es_alt": [
+        "No me agrada trabajar de noche."
+      ],
+      "ipa": "/ʒə nɛm pa tʁa.va.je lə swaʁ/",
+      "aprox": "zhe nem pa travayé le suar"
+    },
+    {
+      "objetivo": "J'étudie le français parce que j'aime la culture.",
+      "es": "Estudio francés porque me gusta la cultura.",
+      "es_alt": [
+        "Estudio francés ya que me gusta la cultura."
+      ],
+      "ipa": "/ʒe.ty.di lə fʁɑ̃.sɛ paʁs.kə ʒɛm la kyl.tyʁ/",
+      "aprox": "zhetüdí le fransé parske zhem la kültürr"
+    },
+    {
+      "objetivo": "Nous parlons souvent au téléphone.",
+      "es": "Hablamos a menudo por teléfono.",
+      "es_alt": [
+        "Solemos hablar por teléfono."
+      ],
+      "ipa": "/nu paʁ.lɔ̃ su.vɑ̃ o te.le.fɔn/",
+      "aprox": "nu parlón suván o telefón"
+    },
+    {
+      "objetivo": "Tu trouves la ville belle ?",
+      "es": "¿Encuentras bonita la ciudad?",
+      "es_alt": [
+        "¿Te parece bonita la ciudad?"
+      ],
+      "ipa": "/ty tʁuv la vil bɛl/",
+      "aprox": "tü truv la vil bel"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "parler",
+      "frase_con_hueco": "Je ___ français.",
+      "respuesta": "parle",
+      "solucion_es": "Hablo francés."
+    },
+    {
+      "infinitivo": "parler",
+      "frase_con_hueco": "Nous ___ ensemble.",
+      "respuesta": "parlons",
+      "solucion_es": "Hablamos juntos."
+    },
+    {
+      "infinitivo": "parler",
+      "frase_con_hueco": "Vous ___ espagnol ?",
+      "respuesta": "parlez",
+      "solucion_es": "¿Habla usted español?"
+    },
+    {
+      "infinitivo": "habiter",
+      "frase_con_hueco": "J'___ à Madrid.",
+      "respuesta": "habite",
+      "solucion_es": "Vivo en Madrid."
+    },
+    {
+      "infinitivo": "habiter",
+      "frase_con_hueco": "Nous ___ ici.",
+      "respuesta": "habitons",
+      "solucion_es": "Vivimos aquí."
+    },
+    {
+      "infinitivo": "habiter",
+      "frase_con_hueco": "Tu ___ loin ?",
+      "respuesta": "habites",
+      "solucion_es": "¿Vives lejos?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Cambia a 'nous'",
+      "orden": "Cambia el sujeto a nous",
+      "base": "Je parle français.",
+      "solucion": "Nous parlons français.",
+      "solucion_es": "Nosotros hablamos francés."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo con n'...pas",
+      "base": "J'aime le café.",
+      "solucion": "Je n'aime pas le café.",
+      "solucion_es": "No me gusta el café."
+    },
+    {
+      "etiqueta": "Cambia a 'vous'",
+      "orden": "Cambia a trato formal (vous)",
+      "base": "Tu habites ici ?",
+      "solucion": "Vous habitez ici ?",
+      "solucion_es": "¿Vive usted aquí?"
+    },
+    {
+      "etiqueta": "Cambia a 'ils'",
+      "orden": "Cambia el sujeto a ils",
+      "base": "Il parle vite.",
+      "solucion": "Ils parlent vite.",
+      "solucion_es": "Ellos hablan rápido."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbos -er en acción",
+      "pasos": [
+        {
+          "prompt_es": "Hablo francés.",
+          "solucion": "Je parle français.",
+          "pista_es": "je parle"
+        },
+        {
+          "prompt_es": "Vivo en Madrid.",
+          "solucion": "J'habite à Madrid.",
+          "pista_es": "j'habite"
+        },
+        {
+          "prompt_es": "Me gusta la música.",
+          "solucion": "J'aime la musique.",
+          "pista_es": "j'aime"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Rutina diaria",
+      "pasos": [
+        {
+          "prompt_es": "Trabajo aquí.",
+          "solucion": "Je travaille ici.",
+          "pista_es": "je travaille"
+        },
+        {
+          "prompt_es": "Por la noche veo una película.",
+          "solucion": "Le soir, je regarde un film.",
+          "pista_es": "le soir + regarde"
+        },
+        {
+          "prompt_es": "Hablamos juntos.",
+          "solucion": "Nous parlons ensemble.",
+          "pista_es": "nous parlons"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con una nueva colega francesa sobre dónde vives, qué idiomas hablas y qué te gusta hacer.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di dónde vives con 'J'habite...'",
+        "keywords": [
+          "habite",
+          "ville",
+          "madrid",
+          "paris"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Cuenta qué idiomas hablas o qué te gusta ('Je parle' / 'J'aime')",
+        "keywords": [
+          "parle",
+          "aime",
+          "musique",
+          "film",
+          "voyager",
+          "français"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Tu habites où maintenant ?",
+    "turnos_locales": [
+      "Super ! Et tu aimes écouter de la musique ou regarder des films le soir ?",
+      "Moi aussi ! On parle français ensemble souvent ?"
+    ],
+    "ejemplo_nativo": "J'habite à Madrid. Je parle espagnol et un peu français, et j'aime beaucoup la musique !",
+    "ejemplo_nativo_es": "Vivo en Madrid. Hablo español y un poco de francés, ¡y me gusta mucho la música!"
+  },
+  "nodos": [
+    {
+      "id": "fr-u5-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u5-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u5-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u5-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u5-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Hablas con una nueva colega francesa sobre dónde vives, qué idiomas hablas y qué te gusta hacer.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di dónde vives con 'J'habite...'",
+            "keywords": [
+              "habite",
+              "ville",
+              "madrid",
+              "paris"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Cuenta qué idiomas hablas o qué te gusta ('Je parle' / 'J'aime')",
+            "keywords": [
+              "parle",
+              "aime",
+              "musique",
+              "film",
+              "voyager",
+              "français"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Tu habites où maintenant ?",
+        "turnos_locales": [
+          "Super ! Et tu aimes écouter de la musique ou regarder des films le soir ?",
+          "Moi aussi ! On parle français ensemble souvent ?"
+        ],
+        "ejemplo_nativo": "J'habite à Madrid. Je parle espagnol et un peu français, et j'aime beaucoup la musique !",
+        "ejemplo_nativo_es": "Vivo en Madrid. Hablo español y un poco de francés, ¡y me gusta mucho la música!"
+      }
+    }
+  ]
+}

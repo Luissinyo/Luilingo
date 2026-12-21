@@ -1,0 +1,703 @@
+{
+  "id": "fr-u2",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 2: Presentaciones, elisiones y negación (ne...pas)",
+  "descripcion": "Elisión obligatoria (c'est, je m'appelle), negación en dos partes (ne...pas) y preguntas con est-ce que.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "La negación francesa rodea al verbo: ne + verbo + pas (o n' ante vocal: je ne suis pas / ce n'est pas).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Elisión ante vocal o h muda",
+        "formula": "ce + est → c'est · je me + appelle → je m'appelle",
+        "ejemplos": [
+          "Je m'appelle Luis. (Me llamo Luis.)",
+          "C'est mon ami. (Es mi amigo.)"
+        ],
+        "excepcion": "Nunca escribas 'ce est' ni 'je me appelle': la elisión con apóstrofe es obligatoria."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Negación en sándwich (ne ... pas)",
+        "formula": "sujeto + ne/n' + verbo + pas",
+        "ejemplos": [
+          "Je ne suis pas fatigué. (No estoy cansado.)",
+          "Ce n'est pas loin. (No está lejos.)"
+        ],
+        "excepcion": "Ante vocal (es, est, êtes), ne se convierte en n' (tu n'es pas, il n'est pas)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntar con est-ce que",
+        "formula": "Est-ce que + sujeto + verbo...?",
+        "ejemplos": [
+          "Est-ce que tu es espagnol ? (¿Eres español?)",
+          "Comment tu t'appelles ? (¿Cómo te llamas?)"
+        ],
+        "excepcion": "Est-ce que se pronuncia como una sola palabra: /ɛs.kə/ (éske)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "mais",
+        "funcion": "contrastar",
+        "uso": "Je suis fatigué, mais je suis content."
+      },
+      {
+        "palabra": "ou",
+        "funcion": "opción",
+        "uso": "Tu es français ou espagnol ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "s'appeler",
+      "traduccion": "llamarse",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "m'appelle",
+          "ejemplo": "Je m'appelle Ana."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "t'appelles",
+          "ejemplo": "Comment tu t'appelles ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "s'appelle",
+          "ejemplo": "Il s'appelle Paul."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "nous appelons",
+          "ejemplo": "Nous nous appelons Marc et Luc."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "vous appelez",
+          "ejemplo": "Comment vous vous appelez ?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "c'est",
+      "traduccion": "es / esto es",
+      "ipa": "/sɛ/",
+      "aprox": "se",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est très bien ici.",
+      "ejemplo_es": "Esto está muy bien aquí."
+    },
+    {
+      "palabra": "ce n'est pas",
+      "traduccion": "no es",
+      "ipa": "/sə nɛ pa/",
+      "aprox": "se ne pa",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ce n'est pas vrai.",
+      "ejemplo_es": "No es verdad."
+    },
+    {
+      "palabra": "ne",
+      "traduccion": "no (parte 1)",
+      "ipa": "/nə/",
+      "aprox": "ne",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je ne suis pas fatigué.",
+      "ejemplo_es": "No estoy cansado."
+    },
+    {
+      "palabra": "pas",
+      "traduccion": "no (parte 2)",
+      "ipa": "/pa/",
+      "aprox": "pa",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu n'es pas seul.",
+      "ejemplo_es": "No estás solo."
+    },
+    {
+      "palabra": "est-ce que",
+      "traduccion": "¿acaso...? (pregunta)",
+      "ipa": "/ɛs.kə/",
+      "aprox": "eske",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Est-ce que tu es prêt ?",
+      "ejemplo_es": "¿Estás listo?"
+    },
+    {
+      "palabra": "comment",
+      "traduccion": "cómo",
+      "ipa": "/kɔ.mɑ̃/",
+      "aprox": "komán",
+      "categoria": "Interrogativo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Comment tu t'appelles ?",
+      "ejemplo_es": "¿Cómo te llamas?"
+    },
+    {
+      "palabra": "qui",
+      "traduccion": "quién",
+      "ipa": "/ki/",
+      "aprox": "ki",
+      "categoria": "Interrogativo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Qui est là ?",
+      "ejemplo_es": "¿Quién está ahí?"
+    },
+    {
+      "palabra": "ami",
+      "traduccion": "amigo",
+      "ipa": "/a.mi/",
+      "aprox": "amí",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "amis",
+      "ejemplo": "C'est un bon ami.",
+      "ejemplo_es": "Es un buen amigo."
+    },
+    {
+      "palabra": "amie",
+      "traduccion": "amiga",
+      "ipa": "/a.mi/",
+      "aprox": "amí",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "amies",
+      "ejemplo": "Elle est une bonne amie.",
+      "ejemplo_es": "Ella es una buena amiga."
+    },
+    {
+      "palabra": "espagnol",
+      "traduccion": "español",
+      "ipa": "/ɛs.pa.ɲɔl/",
+      "aprox": "españól",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "espagnols",
+      "ejemplo": "Je suis espagnol.",
+      "ejemplo_es": "Soy español."
+    },
+    {
+      "palabra": "français",
+      "traduccion": "francés",
+      "ipa": "/fʁɑ̃.sɛ/",
+      "aprox": "fransé",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "français",
+      "ejemplo": "Il est français.",
+      "ejemplo_es": "Él es francés."
+    },
+    {
+      "palabra": "étudiant",
+      "traduccion": "estudiante",
+      "ipa": "/e.ty.djɑ̃/",
+      "aprox": "etüdián",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "étudiants",
+      "ejemplo": "Je suis étudiant à Lyon.",
+      "ejemplo_es": "Soy estudiante en Lyon."
+    },
+    {
+      "palabra": "enchanté",
+      "traduccion": "encantado",
+      "ipa": "/ɑ̃.ʃɑ̃.te/",
+      "aprox": "anshanté",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "enchantés",
+      "ejemplo": "Enchanté, je m'appelle Marc.",
+      "ejemplo_es": "Encantado, me llamo Marc."
+    },
+    {
+      "palabra": "vrai",
+      "traduccion": "verdadero / cierto",
+      "ipa": "/vʁɛ/",
+      "aprox": "vre",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "vrais",
+      "ejemplo": "C'est vrai !",
+      "ejemplo_es": "¡Es verdad!"
+    },
+    {
+      "palabra": "faux",
+      "traduccion": "falso",
+      "ipa": "/fo/",
+      "aprox": "fo",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "faux",
+      "ejemplo": "Non, c'est faux.",
+      "ejemplo_es": "No, es falso."
+    },
+    {
+      "palabra": "loin",
+      "traduccion": "lejos",
+      "ipa": "/lwɛ̃/",
+      "aprox": "luán",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ce n'est pas loin.",
+      "ejemplo_es": "No está lejos."
+    },
+    {
+      "palabra": "près",
+      "traduccion": "cerca",
+      "ipa": "/pʁɛ/",
+      "aprox": "pre",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est très près d'ici.",
+      "ejemplo_es": "Está muy cerca de aquí."
+    },
+    {
+      "palabra": "seul",
+      "traduccion": "solo",
+      "ipa": "/sœl/",
+      "aprox": "sel",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "seuls",
+      "ejemplo": "Je ne suis pas seul.",
+      "ejemplo_es": "No estoy solo."
+    },
+    {
+      "palabra": "mais",
+      "traduccion": "pero",
+      "ipa": "/mɛ/",
+      "aprox": "me",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis fatigué, mais content.",
+      "ejemplo_es": "Estoy cansado, pero contento."
+    },
+    {
+      "palabra": "ou",
+      "traduccion": "o",
+      "ipa": "/u/",
+      "aprox": "u",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu es français ou espagnol ?",
+      "ejemplo_es": "¿Eres francés o español?"
+    }
+  ],
+  "glosario_extra": {
+    "bon": {
+      "traduccion": "bueno",
+      "ipa": "/bɔ̃/",
+      "aprox": "bon"
+    },
+    "bonne": {
+      "traduccion": "buena",
+      "ipa": "/bɔn/",
+      "aprox": "bon"
+    },
+    "à": {
+      "traduccion": "en / a",
+      "ipa": "/a/",
+      "aprox": "a"
+    },
+    "un": {
+      "traduccion": "un",
+      "ipa": "/œ̃/",
+      "aprox": "an"
+    },
+    "une": {
+      "traduccion": "una",
+      "ipa": "/yn/",
+      "aprox": "ün"
+    },
+    "d'ici": {
+      "traduccion": "de aquí",
+      "ipa": "/di.si/",
+      "aprox": "disí"
+    },
+    "nom": {
+      "traduccion": "nombre / apellido",
+      "ipa": "/nɔ̃/",
+      "aprox": "non"
+    },
+    "excusez-moi": {
+      "traduccion": "disculpe",
+      "ipa": "/ɛk.sky.ze mwa/",
+      "aprox": "eksküzé mua"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Je m'appelle Luis.",
+      "es": "Me llamo Luis.",
+      "es_alt": [
+        "Mi nombre es Luis."
+      ],
+      "ipa": "/ʒə ma.pɛl lwis/",
+      "aprox": "zhe mapél luis"
+    },
+    {
+      "objetivo": "Comment tu t'appelles ?",
+      "es": "¿Cómo te llamas?",
+      "es_alt": [
+        "¿Cuál es tu nombre?"
+      ],
+      "ipa": "/kɔ.mɑ̃ ty ta.pɛl/",
+      "aprox": "komán tü tapél"
+    },
+    {
+      "objetivo": "Enchanté, je suis espagnol.",
+      "es": "Encantado, soy español.",
+      "es_alt": [
+        "Mucho gusto, soy español."
+      ],
+      "ipa": "/ɑ̃.ʃɑ̃.te ʒə sɥi ɛs.pa.ɲɔl/",
+      "aprox": "anshanté zhe süí españól"
+    },
+    {
+      "objetivo": "Je ne suis pas français.",
+      "es": "No soy francés.",
+      "es_alt": [
+        "Yo no soy francés."
+      ],
+      "ipa": "/ʒə nə sɥi pa fʁɑ̃.sɛ/",
+      "aprox": "zhe ne süí pa fransé"
+    },
+    {
+      "objetivo": "Tu n'es pas fatigué ?",
+      "es": "¿No estás cansado?",
+      "es_alt": [
+        "¿Tú no estás cansado?"
+      ],
+      "ipa": "/ty nɛ pa fa.ti.ɡe/",
+      "aprox": "tü ne pa fatigué"
+    },
+    {
+      "objetivo": "Il s'appelle Paul.",
+      "es": "Él se llama Paul.",
+      "es_alt": [
+        "Se llama Paul."
+      ],
+      "ipa": "/il sa.pɛl pɔl/",
+      "aprox": "il sapél pol"
+    },
+    {
+      "objetivo": "C'est un bon ami.",
+      "es": "Es un buen amigo.",
+      "es_alt": [
+        "Este es un buen amigo."
+      ],
+      "ipa": "/sɛ tœ̃ bɔ̃ a.mi/",
+      "aprox": "se tan bon amí"
+    },
+    {
+      "objetivo": "Ce n'est pas loin d'ici.",
+      "es": "No está lejos de aquí.",
+      "es_alt": [
+        "No queda lejos de aquí."
+      ],
+      "ipa": "/sə nɛ pa lwɛ̃ di.si/",
+      "aprox": "se ne pa luán disí"
+    },
+    {
+      "objetivo": "Est-ce que tu es étudiant ?",
+      "es": "¿Eres estudiante?",
+      "es_alt": [
+        "¿Tú eres estudiante?"
+      ],
+      "ipa": "/ɛs.kə ty ɛ e.ty.djɑ̃/",
+      "aprox": "eske tü e etüdián"
+    },
+    {
+      "objetivo": "Oui, je suis étudiant ici.",
+      "es": "Sí, soy estudiante aquí.",
+      "es_alt": [
+        "Sí, estudio aquí."
+      ],
+      "ipa": "/wi ʒə sɥi e.ty.djɑ̃ i.si/",
+      "aprox": "uí zhe süí etüdián isí"
+    },
+    {
+      "objetivo": "Qui est là ?",
+      "es": "¿Quién está ahí?",
+      "es_alt": [
+        "¿Quién hay ahí?"
+      ],
+      "ipa": "/ki ɛ la/",
+      "aprox": "ki e la"
+    },
+    {
+      "objetivo": "C'est mon amie Clara.",
+      "es": "Es mi amiga Clara.",
+      "es_alt": [
+        "Ella es mi amiga Clara."
+      ],
+      "ipa": "/sɛ mɔ̃ a.mi kla.ʁa/",
+      "aprox": "se mon amí klara"
+    },
+    {
+      "objetivo": "Ce n'est pas faux, c'est vrai.",
+      "es": "No es falso, es verdad.",
+      "es_alt": [
+        "No es mentira, es cierto."
+      ],
+      "ipa": "/sə nɛ pa fo sɛ vʁɛ/",
+      "aprox": "se ne pa fo se vre"
+    },
+    {
+      "objetivo": "Je ne suis pas seul, nous sommes deux.",
+      "es": "No estoy solo, somos dos.",
+      "es_alt": [
+        "No estoy solo, estamos dos."
+      ],
+      "ipa": "/ʒə nə sɥi pa sœl nu sɔm dø/",
+      "aprox": "zhe ne süí pa sel nu som de"
+    },
+    {
+      "objetivo": "Il est fatigué, mais il est content.",
+      "es": "Él está cansado, pero está contento.",
+      "es_alt": [
+        "Está cansado, pero contento."
+      ],
+      "ipa": "/il ɛ fa.ti.ɡe mɛ il ɛ kɔ̃.tɑ̃/",
+      "aprox": "il e fatigué me il e kontán"
+    },
+    {
+      "objetivo": "Tu es français ou espagnol ?",
+      "es": "¿Eres francés o español?",
+      "es_alt": [
+        "¿Eres español o francés?"
+      ],
+      "ipa": "/ty ɛ fʁɑ̃.sɛ u ɛs.pa.ɲɔl/",
+      "aprox": "tü e fransé u españól"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "s'appeler",
+      "frase_con_hueco": "Je ___ Luis.",
+      "respuesta": "m'appelle",
+      "solucion_es": "Me llamo Luis."
+    },
+    {
+      "infinitivo": "s'appeler",
+      "frase_con_hueco": "Comment tu ___ ?",
+      "respuesta": "t'appelles",
+      "solucion_es": "¿Cómo te llamas?"
+    },
+    {
+      "infinitivo": "s'appeler",
+      "frase_con_hueco": "Il ___ Paul.",
+      "respuesta": "s'appelle",
+      "solucion_es": "Él se llama Paul."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Je ne ___ pas seul.",
+      "respuesta": "suis",
+      "solucion_es": "No estoy solo."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Ce n'___ pas loin.",
+      "respuesta": "est",
+      "solucion_es": "No está lejos."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa la frase a negativo con ne...pas",
+      "base": "Je suis français.",
+      "solucion": "Je ne suis pas français.",
+      "solucion_es": "No soy francés."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa la frase a negativo",
+      "base": "C'est loin.",
+      "solucion": "Ce n'est pas loin.",
+      "solucion_es": "No está lejos."
+    },
+    {
+      "etiqueta": "Pregunta",
+      "orden": "Convierte en pregunta con Est-ce que",
+      "base": "Tu es étudiant.",
+      "solucion": "Est-ce que tu es étudiant ?",
+      "solucion_es": "¿Eres estudiante?"
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo con n'...pas",
+      "base": "Il est seul.",
+      "solucion": "Il n'est pas seul.",
+      "solucion_es": "Él no está solo."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Negando con ne...pas",
+      "pasos": [
+        {
+          "prompt_es": "No estoy cansado.",
+          "solucion": "Je ne suis pas fatigué.",
+          "pista_es": "je ne suis pas"
+        },
+        {
+          "prompt_es": "No es verdad.",
+          "solucion": "Ce n'est pas vrai.",
+          "pista_es": "ce n'est pas"
+        },
+        {
+          "prompt_es": "No está lejos.",
+          "solucion": "Ce n'est pas loin.",
+          "pista_es": "ce n'est pas loin"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Presentarse",
+      "pasos": [
+        {
+          "prompt_es": "Me llamo Ana.",
+          "solucion": "Je m'appelle Ana.",
+          "pista_es": "je m'appelle"
+        },
+        {
+          "prompt_es": "¿Cómo te llamas?",
+          "solucion": "Comment tu t'appelles ?",
+          "pista_es": "comment tu t'appelles"
+        },
+        {
+          "prompt_es": "Encantado, soy español.",
+          "solucion": "Enchanté, je suis espagnol.",
+          "pista_es": "enchanté + je suis"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Conoces a un estudiante francés en un intercambio de idiomas en Lyon.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di tu nombre con 'Je m'appelle...'",
+        "keywords": [
+          "m'appelle",
+          "appelle"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Di de dónde eres o si eres estudiante/español",
+        "keywords": [
+          "espagnol",
+          "étudiant",
+          "suis"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Je m'appelle Lucas. Comment tu t'appelles ?",
+    "turnos_locales": [
+      "Enchanté ! Est-ce que tu es français ou espagnol ?",
+      "Super ! Ce n'est pas loin d'ici. À bientôt !"
+    ],
+    "ejemplo_nativo": "Salut Lucas ! Je m'appelle Luis, enchanté. Je ne suis pas français, je suis espagnol.",
+    "ejemplo_nativo_es": "¡Hola Lucas! Me llamo Luis, encantado. No soy francés, soy español."
+  },
+  "nodos": [
+    {
+      "id": "fr-u2-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u2-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u2-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u2-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u2-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Conoces a un estudiante francés en un intercambio de idiomas en Lyon.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di tu nombre con 'Je m'appelle...'",
+            "keywords": [
+              "m'appelle",
+              "appelle"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Di de dónde eres o si eres estudiante/español",
+            "keywords": [
+              "espagnol",
+              "étudiant",
+              "suis"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Je m'appelle Lucas. Comment tu t'appelles ?",
+        "turnos_locales": [
+          "Enchanté ! Est-ce que tu es français ou espagnol ?",
+          "Super ! Ce n'est pas loin d'ici. À bientôt !"
+        ],
+        "ejemplo_nativo": "Salut Lucas ! Je m'appelle Luis, enchanté. Je ne suis pas français, je suis espagnol.",
+        "ejemplo_nativo_es": "¡Hola Lucas! Me llamo Luis, encantado. No soy francés, soy español."
+      }
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE_NAME = "Luilingo-offline-v2";
+const CACHE_NAME = "Luilingo-offline-v3";
 const FONT_CACHE_NAME = "Luilingo-fonts-v1";
 const NETWORK_TIMEOUT_MS = 3500;
 

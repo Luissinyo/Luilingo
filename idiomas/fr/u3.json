@@ -1,0 +1,727 @@
+{
+  "id": "fr-u3",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 3: Tener (avoir), artículos y género",
+  "descripcion": "Verbo avoir (tener), artículos definidos/indefinidos (le/la/l'/les, un/une/des) y posesiones básicas.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "En francés cada sustantivo lleva artículo según género y número: un/une/des (indefinidos) y le/la/l'/les (definidos).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El verbo avoir y elisión j'ai",
+        "formula": "j'ai / tu as / il a / nous avons / vous avez / ils ont",
+        "ejemplos": [
+          "J'ai un livre. (Tengo un libro.)",
+          "Tu as le temps ? (¿Tienes tiempo?)"
+        ],
+        "excepcion": "En nous avons, vous avez e ils ont hay liaison con sonido /z/: nuzavón, vuzavé, ilzón."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Artículos y género (le / la / l' / les)",
+        "formula": "m: le / un · f: la / une · vocal: l' · plural: les / des",
+        "ejemplos": [
+          "La maison est grande. (La casa es grande.)",
+          "L'hôtel est près. (El hotel está cerca.)"
+        ],
+        "excepcion": "Antes de vocal o h muda, le y la se convierten siempre en l' (l'eau, l'hôtel, l'ami)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expresiones con avoir (edad y necesidades)",
+        "formula": "avoir + ans (edad) · avoir besoin de (necesitar)",
+        "ejemplos": [
+          "J'ai vingt ans. (Tengo veinte años.)",
+          "J'ai besoin d'un café. (Necesito un café.)"
+        ],
+        "excepcion": "Tras una negación con pas, un/une/des se transforma en de/d': Je n'ai pas de temps."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "avec",
+        "funcion": "compañía",
+        "uso": "J'ai un appartement avec un balcon."
+      },
+      {
+        "palabra": "pour",
+        "funcion": "finalidad",
+        "uso": "C'est un livre pour toi."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "avoir",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "ai",
+          "ejemplo": "J'ai un chat."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "as",
+          "ejemplo": "Tu as le numéro ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "a",
+          "ejemplo": "Elle a une voiture."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "avons",
+          "ejemplo": "Nous avons le temps."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "avez",
+          "ejemplo": "Vous avez une question ?"
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "forma": "ont",
+          "ejemplo": "Ils ont des amis."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "le",
+      "traduccion": "el (masc.)",
+      "ipa": "/lə/",
+      "aprox": "le",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le livre est sur la table.",
+      "ejemplo_es": "El libro está sobre la mesa."
+    },
+    {
+      "palabra": "la",
+      "traduccion": "la (fem.)",
+      "ipa": "/la/",
+      "aprox": "la",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La maison est très belle.",
+      "ejemplo_es": "La casa es muy bonita."
+    },
+    {
+      "palabra": "les",
+      "traduccion": "los / las",
+      "ipa": "/le/",
+      "aprox": "le",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Les amis sont ici.",
+      "ejemplo_es": "Los amigos están aquí."
+    },
+    {
+      "palabra": "des",
+      "traduccion": "unos / unas",
+      "ipa": "/de/",
+      "aprox": "de",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'ai des amis à Paris.",
+      "ejemplo_es": "Tengo unos amigos en París."
+    },
+    {
+      "palabra": "livre",
+      "traduccion": "libro",
+      "ipa": "/livʁ/",
+      "aprox": "livr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "livres",
+      "ejemplo": "J'ai un bon livre.",
+      "ejemplo_es": "Tengo un buen libro."
+    },
+    {
+      "palabra": "maison",
+      "traduccion": "casa",
+      "ipa": "/mɛ.zɔ̃/",
+      "aprox": "mezón",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "maisons",
+      "ejemplo": "La maison est grande.",
+      "ejemplo_es": "La casa es grande."
+    },
+    {
+      "palabra": "voiture",
+      "traduccion": "coche",
+      "ipa": "/vwa.tyʁ/",
+      "aprox": "vuatür",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "voitures",
+      "ejemplo": "Elle a une voiture rouge.",
+      "ejemplo_es": "Ella tiene un coche rojo."
+    },
+    {
+      "palabra": "téléphone",
+      "traduccion": "teléfono",
+      "ipa": "/te.le.fɔn/",
+      "aprox": "telefón",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "téléphones",
+      "ejemplo": "Tu as ton téléphone ?",
+      "ejemplo_es": "¿Tienes tu teléfono?"
+    },
+    {
+      "palabra": "clé",
+      "traduccion": "llave",
+      "ipa": "/kle/",
+      "aprox": "kle",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "clés",
+      "ejemplo": "J'ai la clé de la maison.",
+      "ejemplo_es": "Tengo la llave de la casa."
+    },
+    {
+      "palabra": "temps",
+      "traduccion": "tiempo",
+      "ipa": "/tɑ̃/",
+      "aprox": "tan",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "temps",
+      "ejemplo": "Nous avons le temps.",
+      "ejemplo_es": "Tenemos tiempo."
+    },
+    {
+      "palabra": "argent",
+      "traduccion": "dinero",
+      "ipa": "/aʁ.ʒɑ̃/",
+      "aprox": "arzhán",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "argent",
+      "ejemplo": "Je n'ai pas d'argent.",
+      "ejemplo_es": "No tengo dinero."
+    },
+    {
+      "palabra": "question",
+      "traduccion": "pregunta",
+      "ipa": "/kɛs.tjɔ̃/",
+      "aprox": "kestión",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "questions",
+      "ejemplo": "Vous avez une question ?",
+      "ejemplo_es": "¿Tiene usted una pregunta?"
+    },
+    {
+      "palabra": "idée",
+      "traduccion": "idea",
+      "ipa": "/i.de/",
+      "aprox": "idé",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "idées",
+      "ejemplo": "C'est une bonne idée !",
+      "ejemplo_es": "¡Es una buena idea!"
+    },
+    {
+      "palabra": "chat",
+      "traduccion": "gato",
+      "ipa": "/ʃa/",
+      "aprox": "sha",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "chats",
+      "ejemplo": "J'ai un petit chat.",
+      "ejemplo_es": "Tengo un gato pequeño."
+    },
+    {
+      "palabra": "chien",
+      "traduccion": "perro",
+      "ipa": "/ʃjɛ̃/",
+      "aprox": "shián",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "chiens",
+      "ejemplo": "Ils ont un grand chien.",
+      "ejemplo_es": "Ellos tienen un perro grande."
+    },
+    {
+      "palabra": "grand",
+      "traduccion": "grande",
+      "ipa": "/ɡʁɑ̃/",
+      "aprox": "gran",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "grands",
+      "ejemplo": "Le chien est grand.",
+      "ejemplo_es": "El perro es grande."
+    },
+    {
+      "palabra": "petit",
+      "traduccion": "pequeño",
+      "ipa": "/pə.ti/",
+      "aprox": "petí",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "petits",
+      "ejemplo": "C'est un petit livre.",
+      "ejemplo_es": "Es un libro pequeño."
+    },
+    {
+      "palabra": "nouveau",
+      "traduccion": "nuevo",
+      "ipa": "/nu.vo/",
+      "aprox": "nuvó",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "nouveaux",
+      "ejemplo": "J'ai un nouveau téléphone.",
+      "ejemplo_es": "Tengo un teléfono nuevo."
+    },
+    {
+      "palabra": "avec",
+      "traduccion": "con",
+      "ipa": "/a.vɛk/",
+      "aprox": "avék",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis avec un ami.",
+      "ejemplo_es": "Estoy con un amigo."
+    },
+    {
+      "palabra": "pour",
+      "traduccion": "para",
+      "ipa": "/puʁ/",
+      "aprox": "pur",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est pour toi.",
+      "ejemplo_es": "Es para ti."
+    }
+  ],
+  "glosario_extra": {
+    "j'ai": {
+      "traduccion": "yo tengo",
+      "ipa": "/ʒe/",
+      "aprox": "zhe"
+    },
+    "n'ai": {
+      "traduccion": "no tengo",
+      "ipa": "/ne/",
+      "aprox": "ne"
+    },
+    "sur": {
+      "traduccion": "sobre / en",
+      "ipa": "/syʁ/",
+      "aprox": "sür"
+    },
+    "table": {
+      "traduccion": "mesa",
+      "ipa": "/tabl/",
+      "aprox": "tabl"
+    },
+    "belle": {
+      "traduccion": "bonita",
+      "ipa": "/bɛl/",
+      "aprox": "bel"
+    },
+    "rouge": {
+      "traduccion": "rojo/a",
+      "ipa": "/ʁuʒ/",
+      "aprox": "ruzh"
+    },
+    "toi": {
+      "traduccion": "ti",
+      "ipa": "/twa/",
+      "aprox": "tua"
+    },
+    "besoin": {
+      "traduccion": "necesidad",
+      "ipa": "/bə.zwɛ̃/",
+      "aprox": "bezuán"
+    },
+    "ans": {
+      "traduccion": "años",
+      "ipa": "/ɑ̃/",
+      "aprox": "an"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "J'ai un nouveau téléphone.",
+      "es": "Tengo un teléfono nuevo.",
+      "es_alt": [
+        "Yo tengo un teléfono nuevo."
+      ],
+      "ipa": "/ʒe œ̃ nu.vo te.le.fɔn/",
+      "aprox": "zhe an nuvó telefón"
+    },
+    {
+      "objetivo": "Tu as la clé ?",
+      "es": "¿Tienes la llave?",
+      "es_alt": [
+        "¿Tú tienes la llave?"
+      ],
+      "ipa": "/ty a la kle/",
+      "aprox": "tü a la kle"
+    },
+    {
+      "objetivo": "Elle a une grande maison.",
+      "es": "Ella tiene una casa grande.",
+      "es_alt": [
+        "Tiene una casa grande."
+      ],
+      "ipa": "/ɛl a yn ɡʁɑ̃d mɛ.zɔ̃/",
+      "aprox": "el a ün grand mezón"
+    },
+    {
+      "objetivo": "Il a un petit chat.",
+      "es": "Él tiene un gato pequeño.",
+      "es_alt": [
+        "Tiene un gato pequeño."
+      ],
+      "ipa": "/il a œ̃ pə.ti ʃa/",
+      "aprox": "il a an petí sha"
+    },
+    {
+      "objetivo": "Nous avons le temps.",
+      "es": "Tenemos tiempo.",
+      "es_alt": [
+        "Nosotros tenemos el tiempo."
+      ],
+      "ipa": "/nu za.vɔ̃ lə tɑ̃/",
+      "aprox": "nu zavón le tan"
+    },
+    {
+      "objetivo": "Vous avez une question ?",
+      "es": "¿Tiene usted una pregunta?",
+      "es_alt": [
+        "¿Tenéis una pregunta?"
+      ],
+      "ipa": "/vu za.ve yn kɛs.tjɔ̃/",
+      "aprox": "vu zavé ün kestión"
+    },
+    {
+      "objetivo": "Ils ont un grand chien.",
+      "es": "Ellos tienen un perro grande.",
+      "es_alt": [
+        "Tienen un perro grande."
+      ],
+      "ipa": "/il zɔ̃ œ̃ ɡʁɑ̃ ʃjɛ̃/",
+      "aprox": "il zon an gran shián"
+    },
+    {
+      "objetivo": "C'est une bonne idée.",
+      "es": "Es una buena idea.",
+      "es_alt": [
+        "Eso es una buena idea."
+      ],
+      "ipa": "/sɛ tyn bɔn i.de/",
+      "aprox": "se tün bon idé"
+    },
+    {
+      "objetivo": "Je n'ai pas de temps.",
+      "es": "No tengo tiempo.",
+      "es_alt": [
+        "Yo no tengo tiempo."
+      ],
+      "ipa": "/ʒə ne pa də tɑ̃/",
+      "aprox": "zhe ne pa de tan"
+    },
+    {
+      "objetivo": "Je n'ai pas d'argent.",
+      "es": "No tengo dinero.",
+      "es_alt": [
+        "Yo no tengo dinero."
+      ],
+      "ipa": "/ʒə ne pa daʁ.ʒɑ̃/",
+      "aprox": "zhe ne pa darzhán"
+    },
+    {
+      "objetivo": "J'ai des amis en France.",
+      "es": "Tengo amigos en Francia.",
+      "es_alt": [
+        "Tengo unos amigos en Francia."
+      ],
+      "ipa": "/ʒe de za.mi ɑ̃ fʁɑ̃s/",
+      "aprox": "zhe de zamí an frans"
+    },
+    {
+      "objetivo": "Le livre est pour toi.",
+      "es": "El libro es para ti.",
+      "es_alt": [
+        "Este libro es para ti."
+      ],
+      "ipa": "/lə livʁ ɛ puʁ twa/",
+      "aprox": "le livr e pur tua"
+    },
+    {
+      "objetivo": "La voiture est près de la maison.",
+      "es": "El coche está cerca de la casa.",
+      "es_alt": [
+        "El auto está cerca de la casa."
+      ],
+      "ipa": "/la vwa.tyʁ ɛ pʁɛ də la mɛ.zɔ̃/",
+      "aprox": "la vuatür e pre de la mezón"
+    },
+    {
+      "objetivo": "Les clés sont ici.",
+      "es": "Las llaves están aquí.",
+      "es_alt": [
+        "Aquí están las llaves."
+      ],
+      "ipa": "/le kle sɔ̃ i.si/",
+      "aprox": "le kle son isí"
+    },
+    {
+      "objetivo": "Est-ce que tu as une voiture ?",
+      "es": "¿Tienes coche?",
+      "es_alt": [
+        "¿Tienes un coche?"
+      ],
+      "ipa": "/ɛs.kə ty a yn vwa.tyʁ/",
+      "aprox": "eske tü a ün vuatür"
+    },
+    {
+      "objetivo": "Je suis avec un ami.",
+      "es": "Estoy con un amigo.",
+      "es_alt": [
+        "Estoy acompañado de un amigo."
+      ],
+      "ipa": "/ʒə sɥi a.vɛk œ̃ a.mi/",
+      "aprox": "zhe süí avék an amí"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "J'___ un livre.",
+      "respuesta": "ai",
+      "solucion_es": "Tengo un libro."
+    },
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "Tu ___ la clé ?",
+      "respuesta": "as",
+      "solucion_es": "¿Tienes la llave?"
+    },
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "Elle ___ une voiture.",
+      "respuesta": "a",
+      "solucion_es": "Ella tiene un coche."
+    },
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "Nous ___ le temps.",
+      "respuesta": "avons",
+      "solucion_es": "Nosotros tenemos tiempo."
+    },
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "Vous ___ une question ?",
+      "respuesta": "avez",
+      "solucion_es": "¿Tiene una pregunta?"
+    },
+    {
+      "infinitivo": "avoir",
+      "frase_con_hueco": "Ils ___ un chien.",
+      "respuesta": "ont",
+      "solucion_es": "Ellos tienen un perro."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo (recuerda pas de)",
+      "base": "J'ai du temps.",
+      "solucion": "Je n'ai pas de temps.",
+      "solucion_es": "No tengo tiempo."
+    },
+    {
+      "etiqueta": "Cambia a 'nous'",
+      "orden": "Cambia el sujeto a nous",
+      "base": "J'ai le temps.",
+      "solucion": "Nous avons le temps.",
+      "solucion_es": "Nosotros tenemos tiempo."
+    },
+    {
+      "etiqueta": "Cambia a 'ils'",
+      "orden": "Cambia el sujeto a ils",
+      "base": "Il a un chien.",
+      "solucion": "Ils ont un chien.",
+      "solucion_es": "Ellos tienen un perro."
+    },
+    {
+      "etiqueta": "Pregunta",
+      "orden": "Convierte en pregunta con Est-ce que",
+      "base": "Vous avez une question.",
+      "solucion": "Est-ce que vous avez une question ?",
+      "solucion_es": "¿Tiene usted una pregunta?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Conjugando avoir",
+      "pasos": [
+        {
+          "prompt_es": "Tengo un gato.",
+          "solucion": "J'ai un chat.",
+          "pista_es": "j'ai"
+        },
+        {
+          "prompt_es": "Ella tiene una casa.",
+          "solucion": "Elle a une maison.",
+          "pista_es": "elle a"
+        },
+        {
+          "prompt_es": "Tenemos tiempo.",
+          "solucion": "Nous avons le temps.",
+          "pista_es": "nous avons"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Posesiones y negación",
+      "pasos": [
+        {
+          "prompt_es": "¿Tienes la llave?",
+          "solucion": "Tu as la clé ?",
+          "pista_es": "tu as"
+        },
+        {
+          "prompt_es": "No tengo dinero.",
+          "solucion": "Je n'ai pas d'argent.",
+          "pista_es": "je n'ai pas d'"
+        },
+        {
+          "prompt_es": "Es una buena idea.",
+          "solucion": "C'est une bonne idée.",
+          "pista_es": "c'est une"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con una amiga francesa sobre tus cosas, mascotas y planes.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di algo que tienes usando 'J'ai...'",
+        "keywords": [
+          "j'ai",
+          "ai"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona un objeto, mascota o si tienes tiempo",
+        "keywords": [
+          "chat",
+          "chien",
+          "livre",
+          "voiture",
+          "téléphone",
+          "temps",
+          "maison"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Est-ce que tu as un chat ou un chien ?",
+    "turnos_locales": [
+      "Super ! Et tu as le temps pour un café aujourd'hui ?",
+      "C'est une bonne idée ! À tout à l'heure !"
+    ],
+    "ejemplo_nativo": "Salut ! J'ai un petit chat. Oui, j'ai le temps aujourd'hui, c'est une bonne idée !",
+    "ejemplo_nativo_es": "¡Hola! Tengo un gato pequeño. Sí, tengo tiempo hoy, ¡es una buena idea!"
+  },
+  "nodos": [
+    {
+      "id": "fr-u3-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u3-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u3-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u3-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u3-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Hablas con una amiga francesa sobre tus cosas, mascotas y planes.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di algo que tienes usando 'J'ai...'",
+            "keywords": [
+              "j'ai",
+              "ai"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona un objeto, mascota o si tienes tiempo",
+            "keywords": [
+              "chat",
+              "chien",
+              "livre",
+              "voiture",
+              "téléphone",
+              "temps",
+              "maison"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Est-ce que tu as un chat ou un chien ?",
+        "turnos_locales": [
+          "Super ! Et tu as le temps pour un café aujourd'hui ?",
+          "C'est une bonne idée ! À tout à l'heure !"
+        ],
+        "ejemplo_nativo": "Salut ! J'ai un petit chat. Oui, j'ai le temps aujourd'hui, c'est une bonne idée !",
+        "ejemplo_nativo_es": "¡Hola! Tengo un gato pequeño. Sí, tengo tiempo hoy, ¡es una buena idea!"
+      }
+    }
+  ]
+}

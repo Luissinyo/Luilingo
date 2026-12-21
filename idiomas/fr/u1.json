@@ -1,0 +1,733 @@
+{
+  "id": "fr-u1",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 1: Saludos, cortesía y ser/estar (être)",
+  "descripcion": "Saludos esenciales, pronombres sujeto, el verbo être y fonética de letras finales mudas.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "En francés el sujeto es obligatorio (je, tu, il, elle, nous, vous) y muchas consonantes finales como -s o -t no se pronuncian.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Sujeto obligatorio y verbo être",
+        "formula": "je suis / tu es / il est / elle est",
+        "ejemplos": [
+          "Je suis espagnol. (Soy español.)",
+          "Tu es prêt. (Estás listo.)"
+        ],
+        "excepcion": "La -s final de suis y es, y la -t de est, son mudas: se pronuncia /sɥi/, /ɛ/, /ɛ/."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Plural y cortesía con vous",
+        "formula": "nous sommes / vous êtes / ils sont",
+        "ejemplos": [
+          "Vous êtes ici. (Usted está / Vosotros estáis aquí.)",
+          "Nous sommes contents. (Estamos contentos.)"
+        ],
+        "excepcion": "En vous êtes hay liaison sonora: se pronuncia /vu.zɛt/ (vuzét)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Saludos y cortesía natural",
+        "formula": "Bonjour / Salut / Merci / S'il vous plaît",
+        "ejemplos": [
+          "Bonjour, merci beaucoup. (Buenos días, muchas gracias.)",
+          "Au revoir, à bientôt ! (¡Adiós, hasta pronto!)"
+        ],
+        "excepcion": "Usa bonjour de día, bonsoir por la tarde-noche y salut solo con amigos."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "et",
+        "funcion": "sumar ideas",
+        "uso": "Je suis fatigué et content."
+      },
+      {
+        "palabra": "aussi",
+        "funcion": "añadir",
+        "uso": "Tu es ici aussi."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "être",
+      "traduccion": "ser / estar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "suis",
+          "ejemplo": "Je suis ici."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "es",
+          "ejemplo": "Tu es content."
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "est",
+          "ejemplo": "Elle est prête."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "sommes",
+          "ejemplo": "Nous sommes là."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "êtes",
+          "ejemplo": "Vous êtes très gentil."
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "forma": "sont",
+          "ejemplo": "Ils sont ici."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bonjour",
+      "traduccion": "hola / buenos días",
+      "ipa": "/bɔ̃.ʒuʁ/",
+      "aprox": "bonzhúr",
+      "categoria": "Saludo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Bonjour, comment ça va ?",
+      "ejemplo_es": "Buenos días, ¿qué tal?"
+    },
+    {
+      "palabra": "bonsoir",
+      "traduccion": "buenas tardes / noches",
+      "ipa": "/bɔ̃.swaʁ/",
+      "aprox": "bonsuár",
+      "categoria": "Saludo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Bonsoir, vous êtes prêt ?",
+      "ejemplo_es": "Buenas noches, ¿está usted listo?"
+    },
+    {
+      "palabra": "salut",
+      "traduccion": "hola / chao (informal)",
+      "ipa": "/sa.ly/",
+      "aprox": "salü",
+      "categoria": "Saludo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Salut, tu es ici !",
+      "ejemplo_es": "¡Hola, estás aquí!"
+    },
+    {
+      "palabra": "merci",
+      "traduccion": "gracias",
+      "ipa": "/mɛʁ.si/",
+      "aprox": "mersí",
+      "categoria": "Cortesía",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Merci beaucoup, c'est gentil.",
+      "ejemplo_es": "Muchas gracias, es muy amable."
+    },
+    {
+      "palabra": "pardon",
+      "traduccion": "perdón / disculpa",
+      "ipa": "/paʁ.dɔ̃/",
+      "aprox": "pardón",
+      "categoria": "Cortesía",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pardon, tu es prêt ?",
+      "ejemplo_es": "Perdón, ¿estás listo?"
+    },
+    {
+      "palabra": "oui",
+      "traduccion": "sí",
+      "ipa": "/wi/",
+      "aprox": "uí",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Oui, je suis ici.",
+      "ejemplo_es": "Sí, estoy aquí."
+    },
+    {
+      "palabra": "non",
+      "traduccion": "no",
+      "ipa": "/nɔ̃/",
+      "aprox": "non",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Non, merci.",
+      "ejemplo_es": "No, gracias."
+    },
+    {
+      "palabra": "au revoir",
+      "traduccion": "adiós",
+      "ipa": "/o ʁə.vwaʁ/",
+      "aprox": "o revuár",
+      "categoria": "Saludo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Au revoir, à bientôt !",
+      "ejemplo_es": "¡Adiós, hasta pronto!"
+    },
+    {
+      "palabra": "je",
+      "traduccion": "yo",
+      "ipa": "/ʒə/",
+      "aprox": "zhe",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis content aujourd'hui.",
+      "ejemplo_es": "Estoy contento hoy."
+    },
+    {
+      "palabra": "tu",
+      "traduccion": "tú",
+      "ipa": "/ty/",
+      "aprox": "tü",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu es très gentil.",
+      "ejemplo_es": "Eres muy amable."
+    },
+    {
+      "palabra": "il",
+      "traduccion": "él",
+      "ipa": "/il/",
+      "aprox": "il",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est ici maintenant.",
+      "ejemplo_es": "Él está aquí ahora."
+    },
+    {
+      "palabra": "elle",
+      "traduccion": "ella",
+      "ipa": "/ɛl/",
+      "aprox": "el",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle est très contente.",
+      "ejemplo_es": "Ella está muy contenta."
+    },
+    {
+      "palabra": "nous",
+      "traduccion": "nosotros",
+      "ipa": "/nu/",
+      "aprox": "nu",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous sommes prêts.",
+      "ejemplo_es": "Estamos listos."
+    },
+    {
+      "palabra": "vous",
+      "traduccion": "usted / vosotros",
+      "ipa": "/vu/",
+      "aprox": "vu",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous êtes de Madrid ?",
+      "ejemplo_es": "¿Es usted de Madrid?"
+    },
+    {
+      "palabra": "ici",
+      "traduccion": "aquí",
+      "ipa": "/i.si/",
+      "aprox": "isí",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis ici avec toi.",
+      "ejemplo_es": "Estoy aquí contigo."
+    },
+    {
+      "palabra": "très",
+      "traduccion": "muy",
+      "ipa": "/tʁɛ/",
+      "aprox": "tre",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu es très gentil.",
+      "ejemplo_es": "Eres muy amable."
+    },
+    {
+      "palabra": "bien",
+      "traduccion": "bien",
+      "ipa": "/bjɛ̃/",
+      "aprox": "bián",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis bien ici.",
+      "ejemplo_es": "Estoy bien aquí."
+    },
+    {
+      "palabra": "content",
+      "traduccion": "contento",
+      "ipa": "/kɔ̃.tɑ̃/",
+      "aprox": "kontán",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "contents",
+      "ejemplo": "Je suis content.",
+      "ejemplo_es": "Estoy contento."
+    },
+    {
+      "palabra": "fatigué",
+      "traduccion": "cansado",
+      "ipa": "/fa.ti.ɡe/",
+      "aprox": "fatigué",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "fatigués",
+      "ejemplo": "Il est fatigué aujourd'hui.",
+      "ejemplo_es": "Él está cansado hoy."
+    },
+    {
+      "palabra": "prêt",
+      "traduccion": "listo",
+      "ipa": "/pʁɛ/",
+      "aprox": "pre",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "prêts",
+      "ejemplo": "Tu es prêt ?",
+      "ejemplo_es": "¿Estás listo?"
+    }
+  ],
+  "glosario_extra": {
+    "beaucoup": {
+      "traduccion": "mucho",
+      "ipa": "/bo.ku/",
+      "aprox": "bokú"
+    },
+    "gentil": {
+      "traduccion": "amable",
+      "ipa": "/ʒɑ̃.ti/",
+      "aprox": "zhantí"
+    },
+    "aujourd'hui": {
+      "traduccion": "hoy",
+      "ipa": "/o.ʒuʁ.dɥi/",
+      "aprox": "ozhurduí"
+    },
+    "bientôt": {
+      "traduccion": "pronto",
+      "ipa": "/bjɛ̃.to/",
+      "aprox": "biantó"
+    },
+    "et": {
+      "traduccion": "y",
+      "ipa": "/e/",
+      "aprox": "e"
+    },
+    "aussi": {
+      "traduccion": "también",
+      "ipa": "/o.si/",
+      "aprox": "osí"
+    },
+    "là": {
+      "traduccion": "ahí / allí",
+      "ipa": "/la/",
+      "aprox": "la"
+    },
+    "maintenant": {
+      "traduccion": "ahora",
+      "ipa": "/mɛ̃t.nɑ̃/",
+      "aprox": "mantnán"
+    },
+    "de": {
+      "traduccion": "de",
+      "ipa": "/də/",
+      "aprox": "de"
+    },
+    "ça": {
+      "traduccion": "eso / tal",
+      "ipa": "/sa/",
+      "aprox": "sa"
+    },
+    "va": {
+      "traduccion": "va",
+      "ipa": "/va/",
+      "aprox": "va"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Bonjour, je suis ici.",
+      "es": "Buenos días, estoy aquí.",
+      "es_alt": [
+        "Hola, estoy aquí."
+      ],
+      "ipa": "/bɔ̃.ʒuʁ ʒə sɥi i.si/",
+      "aprox": "bonzhúr zhe süí isí"
+    },
+    {
+      "objetivo": "Salut, tu es prêt ?",
+      "es": "Hola, ¿estás listo?",
+      "es_alt": [
+        "Hola, ¿estás preparado?"
+      ],
+      "ipa": "/sa.ly ty ɛ pʁɛ/",
+      "aprox": "salü tü e pre"
+    },
+    {
+      "objetivo": "Oui, je suis très bien.",
+      "es": "Sí, estoy muy bien.",
+      "es_alt": [
+        "Sí, me encuentro muy bien."
+      ],
+      "ipa": "/wi ʒə sɥi tʁɛ bjɛ̃/",
+      "aprox": "uí zhe süí tre bián"
+    },
+    {
+      "objetivo": "Non, merci beaucoup.",
+      "es": "No, muchas gracias.",
+      "es_alt": [
+        "No, gracias."
+      ],
+      "ipa": "/nɔ̃ mɛʁ.si bo.ku/",
+      "aprox": "non mersí bokú"
+    },
+    {
+      "objetivo": "Il est fatigué.",
+      "es": "Él está cansado.",
+      "es_alt": [
+        "Está cansado."
+      ],
+      "ipa": "/il ɛ fa.ti.ɡe/",
+      "aprox": "il e fatigué"
+    },
+    {
+      "objetivo": "Elle est contente.",
+      "es": "Ella está contenta.",
+      "es_alt": [
+        "Está contenta."
+      ],
+      "ipa": "/ɛl ɛ kɔ̃.tɑ̃t/",
+      "aprox": "el e kontánt"
+    },
+    {
+      "objetivo": "Nous sommes ici.",
+      "es": "Nosotros estamos aquí.",
+      "es_alt": [
+        "Estamos aquí."
+      ],
+      "ipa": "/nu sɔm i.si/",
+      "aprox": "nu som isí"
+    },
+    {
+      "objetivo": "Vous êtes très gentil.",
+      "es": "Usted es muy amable.",
+      "es_alt": [
+        "Eres muy amable."
+      ],
+      "ipa": "/vu zɛt tʁɛ ʒɑ̃.ti/",
+      "aprox": "vu zet tre zhantí"
+    },
+    {
+      "objetivo": "Ils sont prêts.",
+      "es": "Ellos están listos.",
+      "es_alt": [
+        "Están listos."
+      ],
+      "ipa": "/il sɔ̃ pʁɛ/",
+      "aprox": "il son pre"
+    },
+    {
+      "objetivo": "Pardon, vous êtes de Paris ?",
+      "es": "Perdón, ¿es usted de París?",
+      "es_alt": [
+        "Disculpa, ¿sois de París?"
+      ],
+      "ipa": "/paʁ.dɔ̃ vu zɛt də pa.ʁi/",
+      "aprox": "pardón vu zet de parí"
+    },
+    {
+      "objetivo": "Je suis content et prêt.",
+      "es": "Estoy contento y listo.",
+      "es_alt": [
+        "Soy feliz y estoy listo."
+      ],
+      "ipa": "/ʒə sɥi kɔ̃.tɑ̃ e pʁɛ/",
+      "aprox": "zhe süí kontán e pre"
+    },
+    {
+      "objetivo": "Bonsoir, nous sommes là.",
+      "es": "Buenas noches, estamos ahí.",
+      "es_alt": [
+        "Buenas tardes, estamos aquí."
+      ],
+      "ipa": "/bɔ̃.swaʁ nu sɔm la/",
+      "aprox": "bonsuár nu som la"
+    },
+    {
+      "objetivo": "Tu es fatigué aussi ?",
+      "es": "¿Estás cansado también?",
+      "es_alt": [
+        "¿Tú también estás cansado?"
+      ],
+      "ipa": "/ty ɛ fa.ti.ɡe o.si/",
+      "aprox": "tü e fatigué osí"
+    },
+    {
+      "objetivo": "Oui, je suis un peu fatigué.",
+      "es": "Sí, estoy un poco cansado.",
+      "es_alt": [
+        "Sí, me siento un poco cansado."
+      ],
+      "ipa": "/wi ʒə sɥi œ̃ pø fa.ti.ɡe/",
+      "aprox": "uí zhe süí an pe fatigué"
+    },
+    {
+      "objetivo": "Merci, au revoir !",
+      "es": "¡Gracias, adiós!",
+      "es_alt": [
+        "Gracias, hasta luego."
+      ],
+      "ipa": "/mɛʁ.si o ʁə.vwaʁ/",
+      "aprox": "mersí o revuár"
+    },
+    {
+      "objetivo": "Au revoir, à bientôt !",
+      "es": "¡Adiós, hasta pronto!",
+      "es_alt": [
+        "Hasta pronto."
+      ],
+      "ipa": "/o ʁə.vwaʁ a bjɛ̃.to/",
+      "aprox": "o revuár a biantó"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Je ___ ici.",
+      "respuesta": "suis",
+      "solucion_es": "Yo estoy aquí."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Tu ___ prêt ?",
+      "respuesta": "es",
+      "solucion_es": "¿Estás listo?"
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Il ___ fatigué.",
+      "respuesta": "est",
+      "solucion_es": "Él está cansado."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Nous ___ contents.",
+      "respuesta": "sommes",
+      "solucion_es": "Nosotros estamos contentos."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Vous ___ très gentil.",
+      "respuesta": "êtes",
+      "solucion_es": "Usted es muy amable."
+    },
+    {
+      "infinitivo": "être",
+      "frase_con_hueco": "Ils ___ prêts.",
+      "respuesta": "sont",
+      "solucion_es": "Ellos están listos."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Cambia a 'tu'",
+      "orden": "Cambia el sujeto a tú (tu)",
+      "base": "Je suis prêt.",
+      "solucion": "Tu es prêt.",
+      "solucion_es": "Tú estás listo."
+    },
+    {
+      "etiqueta": "Cambia a 'nous'",
+      "orden": "Cambia el sujeto a nosotros (nous)",
+      "base": "Je suis ici.",
+      "solucion": "Nous sommes ici.",
+      "solucion_es": "Nosotros estamos aquí."
+    },
+    {
+      "etiqueta": "Cambia a 'elle'",
+      "orden": "Cambia el sujeto a ella (elle)",
+      "base": "Il est ici.",
+      "solucion": "Elle est ici.",
+      "solucion_es": "Ella está aquí."
+    },
+    {
+      "etiqueta": "Cambia a 'vous'",
+      "orden": "Cambia a trato formal (vous)",
+      "base": "Tu es très gentil.",
+      "solucion": "Vous êtes très gentil.",
+      "solucion_es": "Usted es muy amable."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Conjugando être",
+      "pasos": [
+        {
+          "prompt_es": "Yo estoy aquí.",
+          "solucion": "Je suis ici.",
+          "pista_es": "je + suis"
+        },
+        {
+          "prompt_es": "Tú estás listo.",
+          "solucion": "Tu es prêt.",
+          "pista_es": "tu + es"
+        },
+        {
+          "prompt_es": "Nosotros estamos aquí.",
+          "solucion": "Nous sommes ici.",
+          "pista_es": "nous + sommes"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Saludos rápidos",
+      "pasos": [
+        {
+          "prompt_es": "Buenos días.",
+          "solucion": "Bonjour.",
+          "pista_es": "saludo de día"
+        },
+        {
+          "prompt_es": "Sí, estoy muy bien.",
+          "solucion": "Oui, je suis très bien.",
+          "pista_es": "oui + je suis"
+        },
+        {
+          "prompt_es": "Gracias, adiós.",
+          "solucion": "Merci, au revoir.",
+          "pista_es": "merci + au revoir"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Llegas a una cafetería en París y saludas al anfitrión por primera vez.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda en francés (bonjour / salut)",
+        "keywords": [
+          "bonjour",
+          "salut",
+          "bonsoir"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Di cómo estás usando 'je suis' (bien / content / fatigué)",
+        "keywords": [
+          "je suis",
+          "bien",
+          "content",
+          "fatigué"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Vous êtes prêt ?",
+    "turnos_locales": [
+      "Très bien ! Merci beaucoup. Vous êtes content ici ?",
+      "Parfait ! Au revoir et à bientôt !"
+    ],
+    "ejemplo_nativo": "Bonjour ! Oui, je suis prêt et très content d'être ici. Merci !",
+    "ejemplo_nativo_es": "¡Buenos días! Sí, estoy listo y muy contento de estar aquí. ¡Gracias!"
+  },
+  "nodos": [
+    {
+      "id": "fr-u1-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u1-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u1-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u1-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u1-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Llegas a una cafetería en París y saludas al anfitrión por primera vez.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda en francés (bonjour / salut)",
+            "keywords": [
+              "bonjour",
+              "salut",
+              "bonsoir"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Di cómo estás usando 'je suis' (bien / content / fatigué)",
+            "keywords": [
+              "je suis",
+              "bien",
+              "content",
+              "fatigué"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Vous êtes prêt ?",
+        "turnos_locales": [
+          "Très bien ! Merci beaucoup. Vous êtes content ici ?",
+          "Parfait ! Au revoir et à bientôt !"
+        ],
+        "ejemplo_nativo": "Bonjour ! Oui, je suis prêt et très content d'être ici. Merci !",
+        "ejemplo_nativo_es": "¡Buenos días! Sí, estoy listo y muy contento de estar aquí. ¡Gracias!"
+      }
+    }
+  ]
+}

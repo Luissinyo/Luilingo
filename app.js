@@ -1,4 +1,4 @@
-const OFFLINE_CACHE_NAME = "Luilingo-offline-v2";
+const OFFLINE_CACHE_NAME = "Luilingo-offline-v3";
 
 const GEMINI_PROXY_URL = "https://luilingo-proxy.lmartineztorralba183.workers.dev";
 
@@ -542,6 +542,38 @@ const COMMON_GLOSSARIES_BY_LANG = {
     "a": { traduccion: "y", ipa: "/a/", aprox: "a", categoria: "Conector" },
     "jak": { traduccion: "cómo", ipa: "/jak/", aprox: "yak", categoria: "Adverbio" },
     "máš": { traduccion: "tienes / estás (en 'jak se máš')", ipa: "/maːʃ/", aprox: "maash", categoria: "Verbo" }
+  },
+  fr: {
+    "je": { traduccion: "yo", ipa: "/ʒə/", aprox: "zhe", categoria: "Pronombre" },
+    "tu": { traduccion: "tú", ipa: "/ty/", aprox: "tü", categoria: "Pronombre" },
+    "il": { traduccion: "él", ipa: "/il/", aprox: "il", categoria: "Pronombre" },
+    "elle": { traduccion: "ella", ipa: "/ɛl/", aprox: "el", categoria: "Pronombre" },
+    "on": { traduccion: "se / nosotros (coloquial)", ipa: "/ɔ̃/", aprox: "on", categoria: "Pronombre" },
+    "nous": { traduccion: "nosotros", ipa: "/nu/", aprox: "nu", categoria: "Pronombre" },
+    "vous": { traduccion: "usted / vosotros", ipa: "/vu/", aprox: "vu", categoria: "Pronombre" },
+    "ils": { traduccion: "ellos", ipa: "/il/", aprox: "il", categoria: "Pronombre" },
+    "elles": { traduccion: "ellas", ipa: "/ɛl/", aprox: "el", categoria: "Pronombre" },
+    "le": { traduccion: "el", ipa: "/lə/", aprox: "le", categoria: "Artículo" },
+    "la": { traduccion: "la", ipa: "/la/", aprox: "la", categoria: "Artículo" },
+    "les": { traduccion: "los / las", ipa: "/le/", aprox: "le", categoria: "Artículo" },
+    "un": { traduccion: "un", ipa: "/œ̃/", aprox: "an", categoria: "Artículo" },
+    "une": { traduccion: "una", ipa: "/yn/", aprox: "ün", categoria: "Artículo" },
+    "des": { traduccion: "unos / unas", ipa: "/de/", aprox: "de", categoria: "Artículo" },
+    "du": { traduccion: "del / algo de", ipa: "/dy/", aprox: "dü", categoria: "Artículo" },
+    "au": { traduccion: "al (à + le)", ipa: "/o/", aprox: "o", categoria: "Artículo" },
+    "aux": { traduccion: "a los / a las", ipa: "/o/", aprox: "o", categoria: "Artículo" },
+    "de": { traduccion: "de", ipa: "/də/", aprox: "de", categoria: "Preposición" },
+    "à": { traduccion: "a / en", ipa: "/a/", aprox: "a", categoria: "Preposición" },
+    "en": { traduccion: "en", ipa: "/ɑ̃/", aprox: "an", categoria: "Preposición" },
+    "dans": { traduccion: "dentro de / en", ipa: "/dɑ̃/", aprox: "dan", categoria: "Preposición" },
+    "avec": { traduccion: "con", ipa: "/a.vɛk/", aprox: "avék", categoria: "Preposición" },
+    "pour": { traduccion: "para", ipa: "/puʁ/", aprox: "pur", categoria: "Preposición" },
+    "sans": { traduccion: "sin", ipa: "/sɑ̃/", aprox: "san", categoria: "Preposición" },
+    "et": { traduccion: "y", ipa: "/e/", aprox: "e", categoria: "Conector" },
+    "mais": { traduccion: "pero", ipa: "/mɛ/", aprox: "me", categoria: "Conector" },
+    "ou": { traduccion: "o", ipa: "/u/", aprox: "u", categoria: "Conector" },
+    "c'est": { traduccion: "es / esto es", ipa: "/sɛ/", aprox: "se", categoria: "Expresión" },
+    "j'ai": { traduccion: "yo tengo", ipa: "/ʒe/", aprox: "zhe", categoria: "Verbo" }
   }
 };
 
@@ -2579,12 +2611,15 @@ function extractVerbFormCandidates(forma = "") {
     .sort((a, b) => b.length - a.length);
 }
 
+const FR_EXCLUSIVE_RE = /[àâçèêëîïôùûœ]/i;
+
 function scoreSpanishRuntime(text = "") {
   if (!text) return 0;
-  if (CS_EXCLUSIVE_RE.test(text)) return 0;
-  const isCzechCourse = (state.course?.idioma_codigo || "").toLowerCase().startsWith("cs");
+  if (CS_EXCLUSIVE_RE.test(text) || FR_EXCLUSIVE_RE.test(text)) return 0;
+  const courseCode = (state.course?.idioma_codigo || "").toLowerCase();
+  const hasSharedAccents = courseCode.startsWith("cs") || courseCode.startsWith("fr");
   let score = ES_EXCLUSIVE_RE.test(text) ? 4 : 0;
-  if (!isCzechCourse && /[áéíóú]/i.test(text)) score += 3;
+  if (!hasSharedAccents && /[áéíóú]/i.test(text)) score += 3;
   if (buildUnicodeWordRegex("sé")?.test(text)) score += 2;
   normalize(text).split(/\s+/).forEach(w => { if (RUNTIME_ES_HINTS.has(w)) score += 2; });
   return score;
@@ -2592,8 +2627,10 @@ function scoreSpanishRuntime(text = "") {
 
 function scoreTargetRuntime(text = "", targetSet) {
   if (!text) return 0;
-  const isCzechCourse = (state.course?.idioma_codigo || "").toLowerCase().startsWith("cs");
-  let score = (isCzechCourse && CS_EXCLUSIVE_RE.test(text)) ? 4 : 0;
+  const courseCode = (state.course?.idioma_codigo || "").toLowerCase();
+  const isCzechCourse = courseCode.startsWith("cs");
+  const isFrenchCourse = courseCode.startsWith("fr");
+  let score = ((isCzechCourse && CS_EXCLUSIVE_RE.test(text)) || (isFrenchCourse && FR_EXCLUSIVE_RE.test(text))) ? 4 : 0;
   normalizeKeepDiacritics(text).split(/\s+/).forEach(w => {
     if (w && targetSet.has(w) && !RUNTIME_ES_HINTS.has(normalize(w))) score += 2;
   });
@@ -3743,7 +3780,10 @@ function triggerStepAnimation() {
   el.phaseExercise.classList.add("step-enter");
 }
 
-const CZECH_DIACRITICS = ["á", "č", "ď", "é", "ě", "í", "ň", "ó", "ř", "š", "ť", "ú", "ů", "ý", "ž"];
+const DIACRITICS_BY_LANG = {
+  cs: ["á", "č", "ď", "é", "ě", "í", "ň", "ó", "ř", "š", "ť", "ú", "ů", "ý", "ž"],
+  fr: ["é", "è", "ê", "ë", "à", "â", "ç", "î", "ï", "ô", "ù", "û", "ü", "ÿ", "œ"]
+};
 
 function isTouchViewport() {
   return Boolean(
@@ -3770,18 +3810,23 @@ function insertCharAtCursor(inputEl, char) {
   inputEl.dispatchEvent(new Event("input", { bubbles: true }));
 }
 
-function syncCzechDiacriticsBar(barEl, inputEl, shouldShow) {
+function syncDiacriticsBar(barEl, inputEl, langCodeOrBool) {
   if (!barEl || !inputEl) return;
   barEl._targetInput = inputEl;
-  if (!shouldShow) {
+  const baseLang = langCodeOrBool === true
+    ? "cs"
+    : (typeof langCodeOrBool === "string" ? langCodeOrBool.slice(0, 2).toLowerCase() : "");
+  const chars = DIACRITICS_BY_LANG[baseLang];
+  if (!chars || !chars.length) {
     barEl.classList.add("hidden");
     return;
   }
   barEl.classList.remove("hidden");
 
-  if (!barEl.dataset.built) {
-    barEl.dataset.built = "1";
+  if (barEl.dataset.builtLang !== baseLang) {
+    barEl.dataset.builtLang = baseLang;
     barEl._shift = false;
+    barEl.innerHTML = "";
 
     const shiftBtn = document.createElement("button");
     shiftBtn.type = "button";
@@ -3792,7 +3837,7 @@ function syncCzechDiacriticsBar(barEl, inputEl, shouldShow) {
     shiftBtn.dataset.shift = "1";
     barEl.appendChild(shiftBtn);
 
-    CZECH_DIACRITICS.forEach((ch) => {
+    chars.forEach((ch) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "diacritic-key";
@@ -3813,38 +3858,46 @@ function syncCzechDiacriticsBar(barEl, inputEl, shouldShow) {
       barEl._shift = false;
       updateKeyCase();
     };
+    barEl._updateKeyCase = updateKeyCase;
 
-    const preventFocusSteal = (e) => {
-      if (e.target.closest(".diacritic-key")) e.preventDefault();
-    };
-    barEl.addEventListener("pointerdown", preventFocusSteal);
-    barEl.addEventListener("mousedown", preventFocusSteal);
+    if (!barEl.dataset.listenersBound) {
+      barEl.dataset.listenersBound = "1";
+      const preventFocusSteal = (e) => {
+        if (e.target.closest(".diacritic-key")) e.preventDefault();
+      };
+      barEl.addEventListener("pointerdown", preventFocusSteal);
+      barEl.addEventListener("mousedown", preventFocusSteal);
 
-    barEl.addEventListener("click", (e) => {
-      const keyBtn = e.target.closest(".diacritic-key");
-      if (!keyBtn) return;
-      e.preventDefault();
-      if (keyBtn.dataset.shift === "1") {
-        barEl._shift = !barEl._shift;
-        updateKeyCase();
-        const target = barEl._targetInput;
-        if (target) {
-          try { target.focus({ preventScroll: true }); } catch { target.focus(); }
+      barEl.addEventListener("click", (e) => {
+        const keyBtn = e.target.closest(".diacritic-key");
+        if (!keyBtn) return;
+        e.preventDefault();
+        if (keyBtn.dataset.shift === "1") {
+          barEl._shift = !barEl._shift;
+          if (typeof barEl._updateKeyCase === "function") barEl._updateKeyCase();
+          const target = barEl._targetInput;
+          if (target) {
+            try { target.focus({ preventScroll: true }); } catch { target.focus(); }
+          }
+          return;
         }
-        return;
-      }
-      const baseChar = keyBtn.dataset.char;
-      if (!baseChar) return;
-      const outChar = barEl._shift ? baseChar.toUpperCase() : baseChar;
-      insertCharAtCursor(barEl._targetInput, outChar);
-      if (barEl._shift) {
-        barEl._shift = false;
-        updateKeyCase();
-      }
-    });
+        const baseChar = keyBtn.dataset.char;
+        if (!baseChar) return;
+        const outChar = barEl._shift ? baseChar.toUpperCase() : baseChar;
+        insertCharAtCursor(barEl._targetInput, outChar);
+        if (barEl._shift) {
+          barEl._shift = false;
+          if (typeof barEl._updateKeyCase === "function") barEl._updateKeyCase();
+        }
+      });
+    }
   } else if (typeof barEl._resetShift === "function") {
     barEl._resetShift();
   }
+}
+
+function syncCzechDiacriticsBar(barEl, inputEl, shouldShow) {
+  return syncDiacriticsBar(barEl, inputEl, shouldShow);
 }
 
 let mobileKeyboardScrollTimer = null;
@@ -3923,10 +3976,10 @@ function renderCurrentExercise() {
   el.userAnswer.setAttribute("autocapitalize", "sentences");
   const expectsTargetLangInput = rawEx.tipo !== "traduccion_lectura";
   el.userAnswer.setAttribute("lang", expectsTargetLangInput ? state.course.idioma_codigo : state.uiLang);
-  syncCzechDiacriticsBar(
+  syncDiacriticsBar(
     el.lessonDiacriticsBar,
     el.userAnswer,
-    expectsTargetLangInput && state.course.idioma_codigo === "cs"
+    expectsTargetLangInput ? state.course.idioma_codigo : ""
   );
   state.spokenText = "";
   el.speechTranscript.textContent = t("mic_ready");
@@ -4265,7 +4318,9 @@ function expandContractions(str) {
 }
 
 function normalize(str) {
-  const expanded = expandContractions(str);
+  const expanded = expandContractions(str)
+    .replace(/œ/g, "oe")
+    .replace(/æ/g, "ae");
   return expanded
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
@@ -4868,7 +4923,7 @@ function startConversationPhase() {
   el.btnFinishNode.classList.add("hidden");
   el.chatControlsRow.classList.remove("hidden");
   el.chatUserInput.setAttribute("lang", state.course.idioma_codigo);
-  syncCzechDiacriticsBar(el.chatDiacriticsBar, el.chatUserInput, state.course.idioma_codigo === "cs");
+  syncDiacriticsBar(el.chatDiacriticsBar, el.chatUserInput, state.course.idioma_codigo);
 
   const conv = state.activeNode.conversacion || state.activeUnit.conversacion;
   state.chatLog = [{ role: "assistant", text: conv.pregunta_inicial }];
@@ -4914,6 +4969,7 @@ function appendChatBubble(sender, text, glosario = {}) {
 const DEFAULT_LOCAL_CHAT_REPLIES = {
   cs: ["Skvělé! Řekni mi víc.", "Děkuji! Měj se hezky."],
   en: ["Great! Tell me more.", "Thanks! See you soon."],
+  fr: ["Très bien ! Dis-moi plus.", "Merci beaucoup ! À bientôt !"],
   es: ["¡Genial! Cuéntame más.", "¡Gracias! Hasta pronto."]
 };
 
@@ -5288,7 +5344,7 @@ function renderSRSView(resetSession = false) {
     const srsBar = document.getElementById("srs-diacritics-bar");
     const checkBtn = document.getElementById("btn-srs-check");
     inputEl.setAttribute("lang", srsLang);
-    syncCzechDiacriticsBar(srsBar, inputEl, srsLang === "cs");
+    syncDiacriticsBar(srsBar, inputEl, srsLang);
     inputEl.addEventListener("focus", () => ensureActiveInputVisible(inputEl));
     focusInputSmart(inputEl);
     const submitCloze = () => {
@@ -5317,7 +5373,7 @@ function renderSRSView(resetSession = false) {
     const srsBar = document.getElementById("srs-diacritics-bar");
     const checkBtn = document.getElementById("btn-srs-check");
     inputEl.setAttribute("lang", srsLang);
-    syncCzechDiacriticsBar(srsBar, inputEl, srsLang === "cs");
+    syncDiacriticsBar(srsBar, inputEl, srsLang);
     inputEl.addEventListener("focus", () => ensureActiveInputVisible(inputEl));
     focusInputSmart(inputEl);
     const submitWritten = () => {

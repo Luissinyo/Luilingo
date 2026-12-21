@@ -87,6 +87,43 @@ IDIOMAS_CONFIG = {
             ],
             "stop_words": ["já", "ty", "on", "ona", "to", "je", "jsem", "jsi", "v", "na", "do", "a"]
         }
+    },
+    "fr": {
+        "id": "fr",
+        "nombre": "Francés",
+        "bandera": "🇫🇷",
+        "codigo": "fr-FR",
+        "objetivo_palabras": 1500,
+        "notas_idioma": "Sujeto obligatorio siempre (je, tu, il, elle, on, nous, vous, ils, elles). Dos géneros gramaticales (masculino/femenino). Elisiones obligatorias ante vocal o h muda (j'ai, l'eau, c'est, d'un). Diacríticos clave (é, è, ê, ë, à, â, ç, î, ï, ô, ù, û, ü, ÿ, œ). Negación en dos partes (ne ... pas) y artículos partitivos/contractos (du, de la, des, au, aux).",
+        "pistas_idioma": [
+            "bonjour", "bonsoir", "salut", "merci", "pardon", "excusez", "oui", "non",
+            "je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles",
+            "suis", "es", "est", "sommes", "êtes", "sont", "ai", "as", "a", "avons", "avez", "ont",
+            "le", "la", "les", "un", "une", "des", "du", "au", "aux", "dans", "avec", "pour",
+            "mais", "très", "bien", "ici", "là", "pas", "ne", "c'est", "j'ai", "aujourd'hui"
+        ],
+        "reglas_motor": {
+            "sujeto_obligatorio": True,
+            "tiene_genero": True,
+            "diacriticos_estrictos": True,
+            "detectar_tiempos_en": False,
+            "contracciones": {
+                "j'ai": "je ai", "j'aime": "je aime", "j'habite": "je habite",
+                "c'est": "ce est", "n'est": "ne est", "n'ai": "ne ai",
+                "qu'est": "que est", "l'eau": "la eau", "l'ami": "le ami"
+            },
+            "pronombres": ["je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles"],
+            "articulos": ["le", "la", "les", "un", "une", "des", "du", "au", "aux"],
+            "preposiciones": ["à", "de", "en", "dans", "pour", "avec", "sur", "chez", "sans", "par"],
+            "sufijos_flexion": ["s", "e", "es", "x", "ent", "ons", "ez"],
+            "pares_morfologicos": [
+                ["suis", "es"], ["es", "est"], ["suis", "est"], ["sommes", "êtes"], ["est", "sont"],
+                ["ai", "as"], ["as", "a"], ["ai", "a"], ["avons", "avez"], ["a", "ont"],
+                ["vais", "vas"], ["vas", "va"], ["allons", "allez"], ["va", "vont"],
+                ["le", "la"], ["un", "une"], ["mon", "ma"], ["ton", "ta"], ["du", "de la"]
+            ],
+            "stop_words": ["je", "tu", "il", "elle", "on", "le", "la", "les", "un", "une", "de", "à", "et", "est", "en"]
+        }
     }
 }
 
@@ -233,6 +270,100 @@ TEMARIO_CS = [
     (46, 3, "Vocativo: dirigirse a personas", "ahoj Petře, pane Nováku, paní Nováková, kamaráde", "Cómo cambia el nombre o título al llamar a alguien directamente en checo."),
     (47, 3, "Narrar historias y conectores de tiempo", "nejdřív, pak, mezitím, zatímco, nakonec", "Construir relatos completos conectando pasado, contexto y desenlace."),
     (48, 3, "Gimnasio total de tiempos y aspectos", "presente / pasado / futuro / condicional", "Saltar con soltura entre los 4 tiempos y elegir el aspecto adecuado en escenas reales."),
+
+    # FASE 4: COHESIÓN, REGISTRO Y DOMINIO REAL EN CHECO (U49-U65)
+    (49, 4, "Conectores de causa, contraste y condición", "protože, i když, přestože, kdyby, aby", "Unir cláusulas largas con matices de causa, concesión y finalidad usando aby correctamente."),
+    (50, 4, "Checo coloquial vs. formal (obecná čeština)", "dobrej/dobrý, velký/velké, můžu/mohu, jo/ano", "Reconocer y usar el registro natural de la calle frente al checo estándar escrito."),
+    (51, 4, "Verbos reflexivos (se / si) y reciprocidad", "těšit se, bát se, pamatovat si, domluvit se", "Dominar la diferencia práctica entre se y si y su posición obligatoria en la frase."),
+    (52, 4, "Verbos de movimiento con prefijos", "přijít, odejít, vejít, vyjít, projít, dojít", "Cómo los prefijos transforman el sentido espacial de jít y jet en situaciones reales."),
+    (53, 4, "Pasiva y expresiones impersonales", "říká se, dělá se, je otevřeno, bylo napsáno", "Describir normas, procesos, carteles y noticias sin mencionar un sujeto concreto."),
+    (54, 4, "Trabajo, reuniones y correo profesional", "domluvit, navrhnout, poslat, vyřešit, schválit", "Redactar correos claros, pactar plazos y negociar soluciones en un entorno laboral checo."),
+    (55, 4, "Burocracia, vivienda y alquiler", "podepsat, pronajmout, nahlásit, vyřídit", "Contratos de piso, empadronamiento, fianza, facturas y trámites habituales en Chequia."),
+    (56, 4, "Salud avanzada y emergencias", "vyšetřit, předepsat, zotavit se, poradit", "Explicar síntomas con precisión al médico, seguros, recetas y urgencias."),
+    (57, 4, "Debate, argumentos y matizar opiniones", "tvrdit, pochybovat, souhlasit, namítnout", "Defender un punto de vista con educación, ceder parcialmente y contraargumentar."),
+    (58, 4, "Noticias, sociedad y actualidad", "oznámit, rozhodnout, ovlivnit, změnit se", "Comprender titulares, economía básica, medioambiente y temas sociales."),
+    (59, 4, "Cultura, cine, libros y reseñas", "doporučit, zapůsobit, odehrávat se, líbit se", "Recomendar películas, series, música o libros detallando qué te gustó o falló."),
+    (60, 4, "Viajes complejos e imprevistos", "zrušit, přeložit, stihnout, ztratit, reklamovat", "Gestionar vuelos cancelados, equipaje perdido y reclamaciones con calma."),
+    (61, 4, "Expresiones idiomáticas y humor checo", "mít štěstí, stát za to, přijít vhod, nevadí", "Frases hechas de uso diario que hacen sonar tu checo verdaderamente natural."),
+    (62, 4, "Oraciones de relativo y descripciones precisas", "který, která, které, jenž, co", "Enlazar descripciones ricas declinando který según el caso de la subordinada."),
+    (63, 4, "Estilo indirecto y contar lo que dijeron", "říkal, že..., ptal se, jestli..., slíbil, že...", "Transmitir conversaciones, preguntas y promesas ajenas sin errores de concordancia."),
+    (64, 4, "Negociación, diplomacia y cortesía avanzada", "mohl bych poprosit, nevadilo by vám, domnívám se", "Suavizar peticiones, rechazar propuestas con tacto y llegar a acuerdos."),
+    (65, 4, "Maestría práctica: entrevista y relato libre", "síntesis integral de casos, aspecto y registros", "Sostener una conversación completa sobre tu trayectoria, proyectos y planes de futuro."),
+]
+
+TEMARIO_FR = [
+    # FASE 1: KIT DE CONVERSACIÓN BASE EN FRANCÉS (U1-U12)
+    (1, 1, "Saludos, cortesía y ser/estar (être)", "être (suis, es, est, sommes, êtes, sont)", "Saludos (bonjour, salut, merci), pronombres sujeto (je/tu/il/elle/on/nous/vous), verbo être y fonética de letras mudas finales."),
+    (2, 1, "Presentaciones, elisiones y negación (ne...pas)", "être negativo, s'appeler", "Elisión obligatoria (j'ai, c'est, l'ami), negar con ne...pas, preguntas con est-ce que y presentarse."),
+    (3, 1, "Tener (avoir), artículos y género", "avoir (ai, as, a, avons, avez, ont)", "Artículos definidos e indefinidos (le/la/l'/les, un/une/des), expresar edad y posesiones cotidianas."),
+    (4, 1, "Pedir comida y artículos partitivos", "vouloir, prendre, boire", "Artículos partitivos (du, de la, de l', des) en el café y restaurante, cortesía con je voudrais."),
+    (5, 1, "Verbos regulares en -er y rutina", "parler, habiter, travailler, aimer", "Conjugación del 1er grupo (-er) y sus terminaciones silenciosas (-e, -es, -e, -ent), hablar de tu día."),
+    (6, 1, "Ir a sitios (aller) y artículos contractos", "aller (vais, vas, va, allons, allez, vont)", "Contracciones obligatorias (au, à la, à l', aux) y lugares de la ciudad."),
+    (7, 1, "Hacer (faire), actividades y el tiempo", "faire (fais, fais, fait, faisons, faites, font)", "Expresiones con faire (faire du sport, il fait beau) y planes habituales."),
+    (8, 1, "Poder, deber y saber (modales)", "pouvoir, devoir, savoir", "Pedir permiso, obligaciones y habilidades con verbo modal + infinitivo."),
+    (9, 1, "Preguntas reales (où, quand, comment, pourquoi)", "venir, comprendre, connaître", "Formular preguntas naturales (entonación, est-ce que) y usar liaison básica."),
+    (10, 1, "Posesivos y familia", "avoir, vivre, présenter", "Adjetivos posesivos (mon/ma/mes, ton/ta/tes, son/sa/ses, notre/votre/leur) y relaciones."),
+    (11, 1, "Números, la hora y horarios", "commencer, finir, ouvrir, fermer", "Decir la hora (il est...), días de la semana, citas y horarios de tiendas."),
+    (12, 1, "Síntesis práctica de Fase 1", "être, avoir, aller, faire, vouloir, poder", "Supervivencia real en francés combinando cortesía, pedidos, horarios y presentaciones."),
+
+    # FASE 2: EXPANSIÓN DE VOCABULARIO Y MUNDO REAL (U13-U30)
+    (13, 2, "La casa, habitaciones y preposiciones", "habiter, chercher, trouver, mettre", "Describir tu piso y situar objetos (dans, sur, sous, devant, derrière, à côté de)."),
+    (14, 2, "Transporte, direcciones y la ciudad", "prendre, tourner, traverser, descendre", "Moverse en metro/tren/bus, pedir indicaciones y usar imperativo básico (tournez, prenez)."),
+    (15, 2, "Compras, ropa y precios", "acheter, payer, essayer, coûter", "Tallas, colores con concordancia de género, pagar con tarjeta y preguntar precios."),
+    (16, 2, "Comida, mercado y cantidades", "manger, cuisiner, préparer, choisir", "Cantidades con de (un kilo de, beaucoup de, un peu de) y hacer la compra."),
+    (17, 2, "Verbos reflexivos y rutina diaria", "se lever, se laver, s'habiller, se coucher", "Rutinas de mañana y noche con pronombres reflexivos (me, te, se, nous, vous)."),
+    (18, 2, "El cuerpo, la salud y la farmacia", "avoir mal, se sentir, dormir, respirer", "Expresar dolor (j'ai mal à la tête / au dos) y pedir consejo médico."),
+    (19, 2, "Tiempo libre, cine, música y deporte", "jouer, regarder, écouter, lire", "Diferencia entre jouer à (deporte) y jouer de (instrumento), invitar a planes."),
+    (20, 2, "El clima, estaciones y vacaciones", "pleuvoir, neiger, partir, voyager", "Hablar del tiempo, meses, maletas y destinos de vacaciones."),
+    (21, 2, "Trabajo, estudios y oficina", "étudier, écrire, envoyer, organiser", "Profesiones sin artículo (je suis ingénieur), reuniones, correos y tecnología."),
+    (22, 2, "Futuro próximo (aller + infinitif)", "aller + infinitivo", "Hablar de planes inmediatos y próximos con estructura natural (je vais partir)."),
+    (23, 2, "Pasado reciente (venir de + infinitif)", "venir de + infinitivo", "Expresar acciones que acaban de ocurrir (je viens d'arriver)."),
+    (24, 2, "Pronombres COD (me, te, le, la, les)", "voir, appeler, inviter, écouter", "Evitar repeticiones colocando el pronombre objeto directo delante del verbo."),
+    (25, 2, "Pronombres COI (me, te, lui, leur)", "parler à, téléphoner à, donner à, écrire à", "Distinguir lui/leur y combinar respuestas rápidas en conversación."),
+    (26, 2, "Los pronombres mágicos Y y EN", "y aller, en vouloir, en avoir, en parler", "Sustituir lugares con y y cantidades/partitivos con en (j'y vais, j'en veux)."),
+    (27, 2, "Comparativos y superlativos", "préférer, comparer, choisir, valoir", "Comparar con plus/moins/aussi... que, meilleur/mieux y formar superlativos."),
+    (28, 2, "Adjetivos irregulares y posición", "être, devenir, paraître, rester", "Adjetivos antes del sustantivo (beau/nouveau/vieux, petit/grand) y concordancia."),
+    (29, 2, "Negaciones avanzadas (jamais, plus, rien, personne)", "ne...jamais, ne...plus, ne...rien, ne...personne", "Matizar negaciones en el día a día y en respuestas cortas."),
+    (30, 2, "Síntesis práctica de Fase 2", "repaso activo de pronombres, rutina y planes", "Resolver escenas completas de ciudad, compras, salud y ocio en francés."),
+
+    # FASE 3: TIEMPOS VERBALES Y RELATOS (U31-U48)
+    (31, 3, "Passé composé I: verbos con avoir", "parler, finir, manger, acheter (passé composé)", "Formar el pasado más usado en francés con avoir + participio pasado regular."),
+    (32, 3, "Passé composé II: participios irregulares", "faire (fait), voir (vu), prendre (pris), boire (bu), dire (dit)", "Dominar los participios irregulares imprescindibles para contar tu día."),
+    (33, 3, "Passé composé III: verbos con être", "aller, venir, arriver, partir, entrer, sortir, rester", "Verbos de movimiento y reflexivos con être y concordancia de género/número."),
+    (34, 3, "Imparfait: hábitos y descripciones del pasado", "être (étais), avoir (avais), faire (faisais), aller (allais)", "Describir recuerdos, infancia, paisajes y rutinas pasadas con el imparfait."),
+    (35, 3, "Passé composé vs. Imparfait en relatos", "contraste acción puntual vs. contexto", "Combinar ambos pasados para contar anécdotas fluidas como un nativo."),
+    (36, 3, "Futur simple I: planes y predicciones", "parlerai, finirai, serai, aurai, irai, ferai", "Formar el futuro simple regular e irregular para proyectos a medio y largo plazo."),
+    (37, 3, "Futur simple II: hipótesis reales (si + présent)", "si + presente → futuro simple", "Expresar condiciones reales y planes sujetos a una condición."),
+    (38, 3, "Conditionnel présent: cortesía y deseos", "voudrais, pourrais, devrais, aimerais", "Pedir cosas con elegancia, dar consejos (tu devrais) y expresar deseos."),
+    (39, 3, "Hipótesis imaginarias (si + imparfait → conditionnel)", "si j'avais..., je ferais...", "Imaginar escenarios alternativos y responder a qué harías si..."),
+    (40, 3, "Plus-que-parfait: el pasado anterior", "avais fait, étais parti", "Ordenar acontecimientos en una historia indicando qué ocurrió antes."),
+    (41, 3, "Subjonctif présent I: necesidad y deseo", "il faut que, je veux que, j'aimerais que", "Introducir el subjuntivo francés en expresiones cotidianas de obligación y deseo."),
+    (42, 3, "Subjonctif présent II: emociones y duda", "je suis content que, j'ai peur que, je ne pense pas que", "Expresar sentimientos, sorpresa o incertidumbre con subjuntivo."),
+    (43, 3, "Pronombres relativos (qui, que, où, dont)", "relativos en descripciones largas", "Unir frases elegantes y precisas evitando cortes artificiales."),
+    (44, 3, "Voz pasiva y construcciones con ON", "on dit que, c'est fait, être + participio", "Usar on de forma natural y comprender titulares y procesos en pasiva."),
+    (45, 3, "El gerundio (en + participe présent)", "en marchant, en travaillant, en faisant", "Expresar simultaneidad, manera o condición con en + -ant."),
+    (46, 3, "Estilo indirecto en presente y pasado", "il a dit que, elle a demandé si", "Contar lo que otra persona dijo, preguntó o recomendó."),
+    (47, 3, "Conectores de relato y tiempo", "d'abord, ensuite, puis, pendant que, enfin, depuis", "Estructurar historias claras con marcadores temporales precisos."),
+    (48, 3, "Gimnasio total de tiempos en francés", "présent / passé composé / imparfait / futur / conditionnel", "Alternar tiempos verbales con precisión en conversaciones y relatos reales."),
+
+    # FASE 4: COHESIÓN, REGISTRO Y DOMINIO NATIVO (U49-U65)
+    (49, 4, "Conectores lógicos de causa y consecuencia", "parce que, puisque, grâce à, à cause de, donc, alors", "Construir explicaciones matizadas distinguiendo causas positivas y negativas."),
+    (50, 4, "Conectores de contraste y concesión", "mais, pourtant, cependant, bien que (+ subj.), malgré", "Matizar ideas, contrastar argumentos y usar bien que correctamente."),
+    (51, 4, "Francés coloquial vs. estándar (familier / soutenu)", "ça va / comment allez-vous, bosser / travailler, bouffer / manger", "Comprender el francés hablado real (omisión de ne, ça, on) sin perder registro formal."),
+    (52, 4, "Doble pronombre (je te le donne, il m'en parle)", "orden de pronombres combinados", "Combinar dos pronombres delante del verbo con fluidez en respuestas rápidas."),
+    (53, 4, "Conditionnel passé y reproches / arrepentimientos", "j'aurais dû, tu aurais pu, si j'avais su", "Hablar de cosas que debiste hacer o hipótesis en el pasado."),
+    (54, 4, "Trabajo, entrevistas y correo profesional", "postuler, gérer, proposer, convenir, rédiger", "Formulas de cortesía en correos, entrevistas y reuniones en francés."),
+    (55, 4, "Vivienda, alquiler y trámites en Francia", "louer, signer, déclarer, renouveler", "Contratos, fianza, seguro, banco y gestiones administrativas cotidianas."),
+    (56, 4, "Salud, bienestar y sistema sanitario", "consulter, prescrire, guérir, prévenir", "Explicar síntomas complejos, citas médicas y hábitos de salud."),
+    (57, 4, "Debate, argumentación y matices", "à mon avis, il me semble que, d'un côté... de l'autre", "Defender posturas, discrepar con diplomacia y estructurar un argumento."),
+    (58, 4, "Actualidad, sociedad y medioambiente", "l'environnement, l'économie, les médias, agir", "Comentar noticias, retos ecológicos y cambios sociales con vocabulario preciso."),
+    (59, 4, "Cultura, cine, gastronomía y reseñas", "recommander, critiquer, savourer, émouvoir", "Hablar de libros, cine, arte y cocina francesa con adjetivos expresivos."),
+    (60, 4, "Viajes complejos e imprevistos", "annuler, rembourser, reporter, réclamer", "Resolver retrasos, reservas, equipaje perdido y reclamaciones."),
+    (61, 4, "Expresiones idiomáticas francesas esenciales", "avoir la pêche, coûter les yeux de la tête, laisser tomber", "Modismos frecuentes que dan naturalidad y color al francés hablado."),
+    (62, 4, "Pronombres relativos compuestos (lequel, auquel, duquel)", "avec lequel, auquel, à laquelle", "Precisar referencias tras preposiciones en registro cuidado."),
+    (63, 4, "Subjonctif passé y concordancia avanzada", "bien qu'il soit parti, avant qu'il ne vienne", "Expresar anterioridad y matices temporales en subordinadas."),
+    (64, 4, "Negociación, persuasión y diplomacia", "serait-il possible de, je vous propose de, convenons de", "Negociar acuerdos, suavizar negativas y liderar conversaciones."),
+    (65, 4, "Maestría práctica: conversación abierta y síntesis", "síntesis integral de tiempos, pronombres y registros", "Sostener una charla completa sobre tu experiencia, valores y proyectos en francés."),
 ]
 
 SPANISH_HINTS = {
@@ -361,6 +492,13 @@ def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, st
         for item in TEMARIO_BASE:
             if item[0] == num:
                 return (num, item[1], item[2], "slovesa a tvary dle tématu", item[4])
+    elif idioma == "fr":
+        for item in TEMARIO_FR:
+            if item[0] == num:
+                return item
+        for item in TEMARIO_BASE:
+            if item[0] == num:
+                return (num, item[1], item[2], "verbes et formes selon le thème", item[4])
     else:
         for item in TEMARIO_BASE:
             if item[0] == num:

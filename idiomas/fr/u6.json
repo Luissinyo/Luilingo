@@ -1,0 +1,711 @@
+{
+  "id": "fr-u6",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 6: Ir a sitios (aller) y artículos contractos",
+  "descripcion": "Verbo irregular aller (ir), contracciones obligatorias (au, à la, à l', aux) y lugares clave de la ciudad.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Cuando 'à' precede a 'le' o 'les', SIEMPRE se contrae: à + le → au, à + les → aux. Con femenino y vocal queda à la / à l'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El verbo irregular aller (ir)",
+        "formula": "je vais / tu vas / il va / nous allons / vous allez / ils vont",
+        "ejemplos": [
+          "Je vais au bureau. (Voy a la oficina.)",
+          "Nous allons à la gare. (Vamos a la estación.)"
+        ],
+        "excepcion": "Aller también se usa para preguntar cómo estás: 'Comment allez-vous ?' / 'Ça va ?'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Artículos contractos con à",
+        "formula": "à + le → au · à + la → à la · à + l' → à l' · à + les → aux",
+        "ejemplos": [
+          "Je vais au parc. (Voy al parque.)",
+          "Il va à l'hôtel. (Él va al hotel.)"
+        ],
+        "excepcion": "Nunca digas 'à le parc' ni 'à les toilettes': siempre 'au parc' y 'aux toilettes'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Chez para casas y personas",
+        "formula": "chez + persona / pronombre (chez moi, chez Paul)",
+        "ejemplos": [
+          "Je vais chez moi. (Voy a mi casa.)",
+          "Nous allons chez un ami. (Vamos a casa de un amigo.)"
+        ],
+        "excepcion": "Para ir a casa de alguien usa chez, no 'à la maison de'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ensuite",
+        "funcion": "secuencia",
+        "uso": "Je vais au marché, ensuite je rentre chez moi."
+      },
+      {
+        "palabra": "où",
+        "funcion": "lugar",
+        "uso": "Où est la gare, s'il vous plaît ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "aller",
+      "traduccion": "ir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "vais",
+          "ejemplo": "Je vais au cinéma."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "vas",
+          "ejemplo": "Tu vas où ?"
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "forma": "va",
+          "ejemplo": "Elle va à la plage."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "allons",
+          "ejemplo": "Nous allons au restaurant."
+        },
+        {
+          "persona": "vous (usted/vosotros)",
+          "forma": "allez",
+          "ejemplo": "Vous allez à la gare ?"
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "forma": "vont",
+          "ejemplo": "Ils vont chez Paul."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "aller",
+      "traduccion": "ir",
+      "ipa": "/a.le/",
+      "aprox": "alé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux aller au parc.",
+      "ejemplo_es": "Quiero ir al parque."
+    },
+    {
+      "palabra": "au",
+      "traduccion": "al (à + le)",
+      "ipa": "/o/",
+      "aprox": "o",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais au restaurant.",
+      "ejemplo_es": "Voy al restaurante."
+    },
+    {
+      "palabra": "aux",
+      "traduccion": "a los / a las (à + les)",
+      "ipa": "/o/",
+      "aprox": "o",
+      "categoria": "Artículo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais aux toilettes.",
+      "ejemplo_es": "Voy al baño."
+    },
+    {
+      "palabra": "chez",
+      "traduccion": "en/a casa de",
+      "ipa": "/ʃe/",
+      "aprox": "she",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais chez moi maintenant.",
+      "ejemplo_es": "Voy a mi casa ahora."
+    },
+    {
+      "palabra": "où",
+      "traduccion": "dónde",
+      "ipa": "/u/",
+      "aprox": "u",
+      "categoria": "Interrogativo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Où est la gare ?",
+      "ejemplo_es": "¿Dónde está la estación?"
+    },
+    {
+      "palabra": "gare",
+      "traduccion": "estación de tren",
+      "ipa": "/ɡaʁ/",
+      "aprox": "gar",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "gares",
+      "ejemplo": "La gare est près d'ici.",
+      "ejemplo_es": "La estación está cerca de aquí."
+    },
+    {
+      "palabra": "parc",
+      "traduccion": "parque",
+      "ipa": "/paʁk/",
+      "aprox": "park",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "parcs",
+      "ejemplo": "Nous allons au parc.",
+      "ejemplo_es": "Vamos al parque."
+    },
+    {
+      "palabra": "bureau",
+      "traduccion": "oficina / escritorio",
+      "ipa": "/by.ʁo/",
+      "aprox": "büró",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "bureaux",
+      "ejemplo": "Il va au bureau le matin.",
+      "ejemplo_es": "Él va a la oficina por la mañana."
+    },
+    {
+      "palabra": "restaurant",
+      "traduccion": "restaurante",
+      "ipa": "/ʁɛs.tɔ.ʁɑ̃/",
+      "aprox": "restorán",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "restaurants",
+      "ejemplo": "Le restaurant est très bon.",
+      "ejemplo_es": "El restaurante es muy bueno."
+    },
+    {
+      "palabra": "hôtel",
+      "traduccion": "hotel",
+      "ipa": "/o.tɛl/",
+      "aprox": "otél",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "hôtels",
+      "ejemplo": "Nous allons à l'hôtel.",
+      "ejemplo_es": "Vamos al hotel."
+    },
+    {
+      "palabra": "marché",
+      "traduccion": "mercado",
+      "ipa": "/maʁ.ʃe/",
+      "aprox": "marshé",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "marchés",
+      "ejemplo": "Je vais au marché aujourd'hui.",
+      "ejemplo_es": "Voy al mercado hoy."
+    },
+    {
+      "palabra": "cinéma",
+      "traduccion": "cine",
+      "ipa": "/si.ne.ma/",
+      "aprox": "sinemá",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "cinémas",
+      "ejemplo": "Tu vas au cinéma ce soir ?",
+      "ejemplo_es": "¿Vas al cine esta noche?"
+    },
+    {
+      "palabra": "plage",
+      "traduccion": "playa",
+      "ipa": "/plaʒ/",
+      "aprox": "plazh",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "plages",
+      "ejemplo": "Elle va à la plage.",
+      "ejemplo_es": "Ella va a la playa."
+    },
+    {
+      "palabra": "école",
+      "traduccion": "escuela",
+      "ipa": "/e.kɔl/",
+      "aprox": "ekól",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "écoles",
+      "ejemplo": "L'école est près de la maison.",
+      "ejemplo_es": "La escuela está cerca de la casa."
+    },
+    {
+      "palabra": "rue",
+      "traduccion": "calle",
+      "ipa": "/ʁy/",
+      "aprox": "rü",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "rues",
+      "ejemplo": "C'est une rue calme.",
+      "ejemplo_es": "Es una calle tranquila."
+    },
+    {
+      "palabra": "métro",
+      "traduccion": "metro",
+      "ipa": "/me.tʁo/",
+      "aprox": "metró",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "métros",
+      "ejemplo": "Je prends le métro.",
+      "ejemplo_es": "Cojo el metro."
+    },
+    {
+      "palabra": "train",
+      "traduccion": "tren",
+      "ipa": "/tʁɛ̃/",
+      "aprox": "tran",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "trains",
+      "ejemplo": "Le train est à la gare.",
+      "ejemplo_es": "El tren está en la estación."
+    },
+    {
+      "palabra": "à pied",
+      "traduccion": "a pie",
+      "ipa": "/a pje/",
+      "aprox": "a pié",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais au bureau à pied.",
+      "ejemplo_es": "Voy a la oficina a pie."
+    },
+    {
+      "palabra": "ensuite",
+      "traduccion": "después / luego",
+      "ipa": "/ɑ̃.sɥit/",
+      "aprox": "ansüít",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais au café, ensuite chez moi.",
+      "ejemplo_es": "Voy al café, después a mi casa."
+    },
+    {
+      "palabra": "aujourd'hui",
+      "traduccion": "hoy",
+      "ipa": "/o.ʒuʁ.dɥi/",
+      "aprox": "ozhurduí",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous allons au parc aujourd'hui.",
+      "ejemplo_es": "Hoy vamos al parque."
+    }
+  ],
+  "glosario_extra": {
+    "moi": {
+      "traduccion": "mí / yo",
+      "ipa": "/mwa/",
+      "aprox": "mua"
+    },
+    "calme": {
+      "traduccion": "tranquilo/a",
+      "ipa": "/kalm/",
+      "aprox": "kalm"
+    },
+    "toilettes": {
+      "traduccion": "baño / aseos",
+      "ipa": "/twa.lɛt/",
+      "aprox": "tualét"
+    },
+    "ce soir": {
+      "traduccion": "esta noche",
+      "ipa": "/sə swaʁ/",
+      "aprox": "se suar"
+    },
+    "rentre": {
+      "traduccion": "vuelvo (a casa)",
+      "ipa": "/ʁɑ̃tʁ/",
+      "aprox": "rantr"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Je vais au bureau à pied.",
+      "es": "Voy a la oficina a pie.",
+      "es_alt": [
+        "Voy andando a la oficina."
+      ],
+      "ipa": "/ʒə vɛ o by.ʁo a pje/",
+      "aprox": "zhe ve o büró a pié"
+    },
+    {
+      "objetivo": "Où vas-tu aujourd'hui ?",
+      "es": "¿Adónde vas hoy?",
+      "es_alt": [
+        "¿Dónde vas hoy?"
+      ],
+      "ipa": "/u va ty o.ʒuʁ.dɥi/",
+      "aprox": "u va tü ozhurduí"
+    },
+    {
+      "objetivo": "Je vais au marché et ensuite chez moi.",
+      "es": "Voy al mercado y después a mi casa.",
+      "es_alt": [
+        "Voy al mercado y luego a casa."
+      ],
+      "ipa": "/ʒə vɛ o maʁ.ʃe e ɑ̃.sɥit ʃe mwa/",
+      "aprox": "zhe ve o marshé e ansüít she mua"
+    },
+    {
+      "objetivo": "Elle va à la gare en métro.",
+      "es": "Ella va a la estación en metro.",
+      "es_alt": [
+        "Va a la estación en metro."
+      ],
+      "ipa": "/ɛl va a la ɡaʁ ɑ̃ me.tʁo/",
+      "aprox": "el va a la gar an metró"
+    },
+    {
+      "objetivo": "Nous allons au restaurant ce soir.",
+      "es": "Vamos al restaurante esta noche.",
+      "es_alt": [
+        "Esta noche vamos al restaurante."
+      ],
+      "ipa": "/nu za.lɔ̃ o ʁɛs.tɔ.ʁɑ̃ sə swaʁ/",
+      "aprox": "nu zalón o restorán se suar"
+    },
+    {
+      "objetivo": "Vous allez à l'hôtel maintenant ?",
+      "es": "¿Va usted al hotel ahora?",
+      "es_alt": [
+        "¿Vais al hotel ahora?"
+      ],
+      "ipa": "/vu za.le a lo.tɛl mɛ̃t.nɑ̃/",
+      "aprox": "vu zalé a lotél mantnán"
+    },
+    {
+      "objetivo": "Ils vont au cinéma ensemble.",
+      "es": "Ellos van al cine juntos.",
+      "es_alt": [
+        "Van juntos al cine."
+      ],
+      "ipa": "/il vɔ̃ o si.ne.ma ɑ̃.sɑ̃bl/",
+      "aprox": "il von o sinemá ansámbl"
+    },
+    {
+      "objetivo": "Tu vas à la plage demain ?",
+      "es": "¿Vas a la playa mañana?",
+      "es_alt": [
+        "¿Mañana vas a la playa?"
+      ],
+      "ipa": "/ty va a la plaʒ də.mɛ̃/",
+      "aprox": "tü va a la plazh demán"
+    },
+    {
+      "objetivo": "Je prends le train à la gare.",
+      "es": "Cojo el tren en la estación.",
+      "es_alt": [
+        "Tomo el tren en la estación."
+      ],
+      "ipa": "/ʒə pʁɑ̃ lə tʁɛ̃ a la ɡaʁ/",
+      "aprox": "zhe pran le tran a la gar"
+    },
+    {
+      "objetivo": "L'école n'est pas loin d'ici.",
+      "es": "La escuela no está lejos de aquí.",
+      "es_alt": [
+        "El colegio no queda lejos de aquí."
+      ],
+      "ipa": "/le.kɔl nɛ pa lwɛ̃ di.si/",
+      "aprox": "lekól ne pa luán disí"
+    },
+    {
+      "objetivo": "Où est le métro, s'il vous plaît ?",
+      "es": "¿Dónde está el metro, por favor?",
+      "es_alt": [
+        "¿Por dónde está el metro, por favor?"
+      ],
+      "ipa": "/u ɛ lə me.tʁo sil vu plɛ/",
+      "aprox": "u e le metró sil vu ple"
+    },
+    {
+      "objetivo": "Nous allons chez un ami.",
+      "es": "Vamos a casa de un amigo.",
+      "es_alt": [
+        "Nosotros vamos a casa de un amigo."
+      ],
+      "ipa": "/nu za.lɔ̃ ʃe œ̃ a.mi/",
+      "aprox": "nu zalón she an amí"
+    },
+    {
+      "objetivo": "Je vais aux toilettes.",
+      "es": "Voy al baño.",
+      "es_alt": [
+        "Voy a los aseos."
+      ],
+      "ipa": "/ʒə vɛ o twa.lɛt/",
+      "aprox": "zhe ve o tualét"
+    },
+    {
+      "objetivo": "La rue est calme le soir.",
+      "es": "La calle está tranquila por la noche.",
+      "es_alt": [
+        "Por la noche la calle es tranquila."
+      ],
+      "ipa": "/la ʁy ɛ kalm lə swaʁ/",
+      "aprox": "la rü e kalm le suar"
+    },
+    {
+      "objetivo": "Je ne vais pas au bureau aujourd'hui.",
+      "es": "Hoy no voy a la oficina.",
+      "es_alt": [
+        "No voy a la oficina hoy."
+      ],
+      "ipa": "/ʒə nə vɛ pa o by.ʁo o.ʒuʁ.dɥi/",
+      "aprox": "zhe ne ve pa o büró ozhurduí"
+    },
+    {
+      "objetivo": "Comment allez-vous ?",
+      "es": "¿Cómo está usted?",
+      "es_alt": [
+        "¿Cómo están ustedes?"
+      ],
+      "ipa": "/kɔ.mɑ̃ ta.le vu/",
+      "aprox": "komán talé vu"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Je ___ au parc.",
+      "respuesta": "vais",
+      "solucion_es": "Voy al parque."
+    },
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Tu ___ au cinéma ?",
+      "respuesta": "vas",
+      "solucion_es": "¿Vas al cine?"
+    },
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Elle ___ à la gare.",
+      "respuesta": "va",
+      "solucion_es": "Ella va a la estación."
+    },
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Nous ___ au restaurant.",
+      "respuesta": "allons",
+      "solucion_es": "Vamos al restaurante."
+    },
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Vous ___ à l'hôtel ?",
+      "respuesta": "allez",
+      "solucion_es": "¿Va usted al hotel?"
+    },
+    {
+      "infinitivo": "aller",
+      "frase_con_hueco": "Ils ___ chez Paul.",
+      "respuesta": "vont",
+      "solucion_es": "Ellos van a casa de Paul."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Cambia a 'nous'",
+      "orden": "Cambia el sujeto a nous",
+      "base": "Je vais au parc.",
+      "solucion": "Nous allons au parc.",
+      "solucion_es": "Nosotros vamos al parque."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "Je vais au bureau.",
+      "solucion": "Je ne vais pas au bureau.",
+      "solucion_es": "No voy a la oficina."
+    },
+    {
+      "etiqueta": "Cambia a 'ils'",
+      "orden": "Cambia el sujeto a ils",
+      "base": "Il va au cinéma.",
+      "solucion": "Ils vont au cinéma.",
+      "solucion_es": "Ellos van al cine."
+    },
+    {
+      "etiqueta": "Cambia a 'vous'",
+      "orden": "Cambia a trato formal (vous)",
+      "base": "Tu vas à la gare ?",
+      "solucion": "Vous allez à la gare ?",
+      "solucion_es": "¿Va usted a la estación?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Contracciones con aller",
+      "pasos": [
+        {
+          "prompt_es": "Voy al parque.",
+          "solucion": "Je vais au parc.",
+          "pista_es": "je vais au"
+        },
+        {
+          "prompt_es": "Ella va a la estación.",
+          "solucion": "Elle va à la gare.",
+          "pista_es": "va à la"
+        },
+        {
+          "prompt_es": "Vamos al hotel.",
+          "solucion": "Nous allons à l'hôtel.",
+          "pista_es": "allons à l'"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Moverse por la ciudad",
+      "pasos": [
+        {
+          "prompt_es": "¿Dónde está el metro?",
+          "solucion": "Où est le métro ?",
+          "pista_es": "où est"
+        },
+        {
+          "prompt_es": "Voy a mi casa.",
+          "solucion": "Je vais chez moi.",
+          "pista_es": "chez moi"
+        },
+        {
+          "prompt_es": "Cojo el tren.",
+          "solucion": "Je prends le train.",
+          "pista_es": "je prends"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Quedas con un amigo en París y comentáis adónde vais hoy y cómo llegáis.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di adónde vas usando 'Je vais' + au/à la/chez",
+        "keywords": [
+          "vais",
+          "allons",
+          "parc",
+          "cinéma",
+          "restaurant",
+          "gare",
+          "marché",
+          "chez"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona cómo vas (métro, train, à pied)",
+        "keywords": [
+          "métro",
+          "train",
+          "pied"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Où est-ce que tu vas aujourd'hui ?",
+    "turnos_locales": [
+      "Super ! Tu y vas en métro ou à pied ?",
+      "Très bien ! On va au restaurant ensuite ?"
+    ],
+    "ejemplo_nativo": "Salut ! Je vais au parc en métro, et ensuite je vais au restaurant à pied.",
+    "ejemplo_nativo_es": "¡Hola! Voy al parque en metro, y después voy al restaurante a pie."
+  },
+  "nodos": [
+    {
+      "id": "fr-u6-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "fr-u6-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "fr-u6-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "fr-u6-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "fr-u6-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Quedas con un amigo en París y comentáis adónde vais hoy y cómo llegáis.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di adónde vas usando 'Je vais' + au/à la/chez",
+            "keywords": [
+              "vais",
+              "allons",
+              "parc",
+              "cinéma",
+              "restaurant",
+              "gare",
+              "marché",
+              "chez"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona cómo vas (métro, train, à pied)",
+            "keywords": [
+              "métro",
+              "train",
+              "pied"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Où est-ce que tu vas aujourd'hui ?",
+        "turnos_locales": [
+          "Super ! Tu y vas en métro ou à pied ?",
+          "Très bien ! On va au restaurant ensuite ?"
+        ],
+        "ejemplo_nativo": "Salut ! Je vais au parc en métro, et ensuite je vais au restaurant à pied.",
+        "ejemplo_nativo_es": "¡Hola! Voy al parque en metro, y después voy al restaurante a pie."
+      }
+    }
+  ]
+}
