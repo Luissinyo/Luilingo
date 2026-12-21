@@ -1,0 +1,841 @@
+{
+  "id": "cs-u17",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 17: La ciudad, transporte y direcciones",
+  "descripcion": "Muévete en tranvía y metro, da indicaciones (rovně, doleva, doprava) y usa nastoupit, vystoupit y zahnout.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para moverte por una ciudad checa basta combinar direcciones claras (rovně = recto, doleva = a la izquierda, doprava = a la derecha) con verbos de transporte: nastoupit (subir), vystoupit (bajar) y přestoupit (hacer transbordo).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Direcciones básicas",
+        "formula": "rovně (recto) | doleva (a la izquierda) | doprava (a la derecha)",
+        "ejemplos": [
+          "Jdu rovně a pak doprava.",
+          "Musíme zahnout doleva."
+        ],
+        "excepcion": "doleva/doprava indican movimiento (hacia); vlevo/vpravo indican posición fija."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Subir y bajar del transporte",
+        "formula": "nastoupit do + [transporte] | vystoupit na + [parada]",
+        "ejemplos": [
+          "Nastoupím do metra.",
+          "Vystoupíme na zastávce."
+        ],
+        "excepcion": "nastoupit y vystoupit son perfectivos: su forma presente expresa acción inmediata o futura."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Lugares clave de la ciudad",
+        "formula": "náměstí (plaza) | most (puente) | křižovatka (cruce) | zastávka (parada)",
+        "ejemplos": [
+          "Kde je zastávka tramvaje?",
+          "Jdeme na náměstí."
+        ],
+        "excepcion": "Con plazas y paradas se usa la preposición 'na' (na náměstí, na zastávku)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pak",
+        "funcion": "luego / después",
+        "uso": "Jdu rovně a pak doprava."
+      },
+      {
+        "palabra": "hned",
+        "funcion": "enseguida / justo",
+        "uso": "Zastávka je hned za rohem."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "nastoupit",
+      "traduccion": "subir (a un transporte)",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "nastoupím",
+          "ejemplo": "Nastoupím do tramvaje tady.",
+          "ejemplo_es": "Subiré al tranvía aquí."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "nastoupíš",
+          "ejemplo": "Kde nastoupíš do metra?",
+          "ejemplo_es": "¿Dónde subirás al metro?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "nastoupí",
+          "ejemplo": "Ona nastoupí na zastávce.",
+          "ejemplo_es": "Ella subirá en la parada."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "nastoupíme",
+          "ejemplo": "Nastoupíme do autobusu.",
+          "ejemplo_es": "Subiremos al autobús."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vystoupit",
+      "traduccion": "bajar (de un transporte)",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vystoupím",
+          "ejemplo": "Vystoupím na náměstí.",
+          "ejemplo_es": "Bajaré en la plaza."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "vystoupíš",
+          "ejemplo": "Kde vystoupíš z tramvaje?",
+          "ejemplo_es": "¿Dónde bajarás del tranvía?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "vystoupí",
+          "ejemplo": "On vystoupí u mostu.",
+          "ejemplo_es": "Él bajará junto al puente."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "vystoupíme",
+          "ejemplo": "Vystoupíme na další zastávce.",
+          "ejemplo_es": "Bajaremos en la siguiente parada."
+        }
+      ]
+    },
+    {
+      "infinitivo": "zahnout",
+      "traduccion": "girar / doblar",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "zahnu",
+          "ejemplo": "Zahnu doprava u banky.",
+          "ejemplo_es": "Giraré a la derecha junto al banco."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "zahneš",
+          "ejemplo": "Pak zahneš doleva.",
+          "ejemplo_es": "Luego girarás a la izquierda."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "zahneme",
+          "ejemplo": "Zahneme na křižovatce.",
+          "ejemplo_es": "Giraremos en el cruce."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tramvaj",
+      "traduccion": "tranvía",
+      "ipa": "/ˈtramvaj/",
+      "aprox": "trámvai",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tramvaje",
+      "ejemplo": "Tramvaj jede do centra.",
+      "ejemplo_es": "El tranvía va al centro."
+    },
+    {
+      "palabra": "metro",
+      "traduccion": "metro",
+      "ipa": "/ˈmɛtro/",
+      "aprox": "métro",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "metra",
+      "ejemplo": "Metro je velmi rychlé.",
+      "ejemplo_es": "El metro es muy rápido."
+    },
+    {
+      "palabra": "zastávka",
+      "traduccion": "parada",
+      "ipa": "/ˈzastaːfka/",
+      "aprox": "zástaafka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "zastávky",
+      "ejemplo": "Zastávka je tady blízko.",
+      "ejemplo_es": "La parada está aquí cerca."
+    },
+    {
+      "palabra": "stanice",
+      "traduccion": "estación (metro/tren)",
+      "ipa": "/ˈstaɲɪtsɛ/",
+      "aprox": "stánitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "stanice",
+      "ejemplo": "Stanice metra je tam.",
+      "ejemplo_es": "La estación de metro está allí."
+    },
+    {
+      "palabra": "náměstí",
+      "traduccion": "plaza",
+      "ipa": "/ˈnaːmɲɛsciː/",
+      "aprox": "náamñestii",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "náměstí",
+      "ejemplo": "Náměstí je velmi staré.",
+      "ejemplo_es": "La plaza es muy antigua."
+    },
+    {
+      "palabra": "most",
+      "traduccion": "puente",
+      "ipa": "/most/",
+      "aprox": "most",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "mosty",
+      "ejemplo": "Tenhle most je slavný.",
+      "ejemplo_es": "Este puente es famoso."
+    },
+    {
+      "palabra": "křižovatka",
+      "traduccion": "cruce",
+      "ipa": "/ˈkr̝ɪʒovatka/",
+      "aprox": "krzhízhovatka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "křižovatky",
+      "ejemplo": "Křižovatka je blízko.",
+      "ejemplo_es": "El cruce está cerca."
+    },
+    {
+      "palabra": "roh",
+      "traduccion": "esquina",
+      "ipa": "/rox/",
+      "aprox": "roj",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "rohy",
+      "ejemplo": "Tady je roh ulice.",
+      "ejemplo_es": "Aquí está la esquina de la calle."
+    },
+    {
+      "palabra": "cesta",
+      "traduccion": "camino / ruta",
+      "ipa": "/ˈtsɛsta/",
+      "aprox": "tsésta",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cesty",
+      "ejemplo": "Cesta je krátká.",
+      "ejemplo_es": "El camino es corto."
+    },
+    {
+      "palabra": "mapa",
+      "traduccion": "mapa",
+      "ipa": "/ˈmapa/",
+      "aprox": "mápa",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mapy",
+      "ejemplo": "Tady je dobrá mapa města.",
+      "ejemplo_es": "Aquí hay un buen mapa de la ciudad."
+    },
+    {
+      "palabra": "rovně",
+      "traduccion": "recto / derecho",
+      "ipa": "/ˈrovɲɛ/",
+      "aprox": "róvñe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíš jít rovně.",
+      "ejemplo_es": "Tienes que ir recto."
+    },
+    {
+      "palabra": "doleva",
+      "traduccion": "a la izquierda (dirección)",
+      "ipa": "/ˈdolɛva/",
+      "aprox": "dóleva",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pak zahneš doleva.",
+      "ejemplo_es": "Luego girarás a la izquierda."
+    },
+    {
+      "palabra": "doprava",
+      "traduccion": "a la derecha (dirección)",
+      "ipa": "/ˈdoprava/",
+      "aprox": "dóprava",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zahneme doprava.",
+      "ejemplo_es": "Giraremos a la derecha."
+    },
+    {
+      "palabra": "vpravo",
+      "traduccion": "a la derecha (posición)",
+      "ipa": "/ˈfpravo/",
+      "aprox": "fprávo",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Banka je tady vpravo.",
+      "ejemplo_es": "El banco está aquí a la derecha."
+    },
+    {
+      "palabra": "banka",
+      "traduccion": "banco (entidad)",
+      "ipa": "/ˈbaŋka/",
+      "aprox": "bánka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "banky",
+      "ejemplo": "Banka je na náměstí.",
+      "ejemplo_es": "El banco está en la plaza."
+    },
+    {
+      "palabra": "lékárna",
+      "traduccion": "farmacia",
+      "ipa": "/ˈlɛːkaːrna/",
+      "aprox": "léekarna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lékárny",
+      "ejemplo": "Kde je lékárna?",
+      "ejemplo_es": "¿Dónde está la farmacia?"
+    },
+    {
+      "palabra": "další",
+      "traduccion": "siguiente / próximo",
+      "ipa": "/ˈdalʃiː/",
+      "aprox": "dálshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Další zastávka je centrum.",
+      "ejemplo_es": "La siguiente parada es el centro."
+    },
+    {
+      "palabra": "pak",
+      "traduccion": "luego / después",
+      "ipa": "/pak/",
+      "aprox": "pak",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jdu rovně a pak doleva.",
+      "ejemplo_es": "Voy recto y luego a la izquierda."
+    },
+    {
+      "palabra": "hned",
+      "traduccion": "enseguida / justo",
+      "ipa": "/ɦnɛt/",
+      "aprox": "jnet",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Stanice je hned tady.",
+      "ejemplo_es": "La estación está justo aquí."
+    },
+    {
+      "palabra": "nastoupit",
+      "traduccion": "subir (al transporte)",
+      "ipa": "/ˈnastoupɪt/",
+      "aprox": "nástoupit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíme nastoupit teď.",
+      "ejemplo_es": "Tenemos que subir ahora."
+    }
+  ],
+  "glosario_extra": {
+    "tramvaje": {
+      "traduccion": "tranvía (genitivo)",
+      "ipa": "/ˈtramvajɛ/",
+      "aprox": "trámvaye"
+    },
+    "metra": {
+      "traduccion": "metro (genitivo)",
+      "ipa": "/ˈmɛtra/",
+      "aprox": "métra"
+    },
+    "zastávce": {
+      "traduccion": "parada (locativo)",
+      "ipa": "/ˈzastaːftsɛ/",
+      "aprox": "zástaavtse"
+    },
+    "křižovatce": {
+      "traduccion": "cruce (locativo)",
+      "ipa": "/ˈkr̝ɪʒovattsɛ/",
+      "aprox": "krzhízhovatse"
+    },
+    "rohu": {
+      "traduccion": "esquina (locativo)",
+      "ipa": "/ˈroɦu/",
+      "aprox": "róju"
+    },
+    "mostu": {
+      "traduccion": "puente (genitivo)",
+      "ipa": "/ˈmostu/",
+      "aprox": "móstu"
+    },
+    "banky": {
+      "traduccion": "banco (genitivo)",
+      "ipa": "/ˈbaŋkɪ/",
+      "aprox": "bánki"
+    },
+    "mapu": {
+      "traduccion": "mapa (acusativo)",
+      "ipa": "/ˈmapu/",
+      "aprox": "mápu"
+    },
+    "slavný": {
+      "traduccion": "famoso",
+      "ipa": "/ˈslavniː/",
+      "aprox": "slávnii"
+    },
+    "krátká": {
+      "traduccion": "corta",
+      "ipa": "/ˈkraːtkaː/",
+      "aprox": "kráatkaa"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Kde je zastávka tramvaje?",
+      "es": "¿Dónde está la parada del tranvía?",
+      "es_alt": [
+        "¿Dónde queda la parada de tranvía?"
+      ],
+      "nota": "Pregunta esencial en la ciudad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Stanice metra je hned tady.",
+      "es": "La estación de metro está justo aquí.",
+      "es_alt": [
+        "Aquí mismo está la estación de metro."
+      ],
+      "nota": "hned tady = justo aquí.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Musíš jít rovně a pak doprava.",
+      "es": "Tienes que ir recto y luego a la derecha.",
+      "es_alt": [
+        "Debes seguir recto y después a la derecha."
+      ],
+      "nota": "rovně + pak + doprava.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Banka je tady vpravo.",
+      "es": "El banco está aquí a la derecha.",
+      "es_alt": [
+        "Aquí a la derecha está el banco."
+      ],
+      "nota": "vpravo indica posición fija.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Lékárna je na rohu.",
+      "es": "La farmacia está en la esquina.",
+      "es_alt": [
+        "En la esquina está la farmacia."
+      ],
+      "nota": "roh → na rohu.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nastoupím do tramvaje tady.",
+      "es": "Subiré al tranvía aquí.",
+      "es_alt": [
+        "Me subo al tranvía aquí."
+      ],
+      "nota": "nastoupit do + genitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kde nastoupíš do metra?",
+      "es": "¿Dónde subirás al metro?",
+      "es_alt": [
+        "¿Dónde te subes al metro?"
+      ],
+      "nota": "2ª persona: nastoupíš.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vystoupím na náměstí.",
+      "es": "Bajaré en la plaza.",
+      "es_alt": [
+        "Me bajo en la plaza."
+      ],
+      "nota": "vystoupit na + locativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vystoupíme na další zastávce.",
+      "es": "Bajaremos en la siguiente parada.",
+      "es_alt": [
+        "Nos bajamos en la próxima parada."
+      ],
+      "nota": "další zastávce = siguiente parada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zahnu doleva u mostu.",
+      "es": "Giraré a la izquierda junto al puente.",
+      "es_alt": [
+        "Doblaré a la izquierda cerca del puente."
+      ],
+      "nota": "zahnout doleva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tramvaj jede rovně na náměstí.",
+      "es": "El tranvía va recto hacia la plaza.",
+      "es_alt": [
+        "El tranvía sigue recto hasta la plaza."
+      ],
+      "nota": "jet + dirección.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pak zahneš doprava na křižovatce.",
+      "es": "Luego girarás a la derecha en el cruce.",
+      "es_alt": [
+        "Después doblas a la derecha en el cruce."
+      ],
+      "nota": "křižovatka → na křižovatce.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mám mapu města v telefonu.",
+      "es": "Tengo un mapa de la ciudad en el teléfono.",
+      "es_alt": [
+        "Llevo el mapa de la ciudad en el móvil."
+      ],
+      "nota": "mapa → mapu en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cesta na nádraží je krátká.",
+      "es": "El camino a la estación es corto.",
+      "es_alt": [
+        "El trayecto a la estación es corto."
+      ],
+      "nota": "cesta = camino / trayecto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nastoupíme do autobusu na další zastávce.",
+      "es": "Subiremos al autobús en la siguiente parada.",
+      "es_alt": [
+        "Nos subimos al bus en la próxima parada."
+      ],
+      "nota": "Combina nastoupit + další zastávce.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Promiňte, kde vystoupím u hotelu?",
+      "es": "Disculpe, ¿dónde bajo cerca del hotel?",
+      "es_alt": [
+        "Perdone, ¿dónde debo bajar para el hotel?"
+      ],
+      "nota": "Pregunta cortés en transporte público.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga nastoupit para yo",
+      "frase_con_hueco": "___ do tramvaje tady.",
+      "infinitivo": "nastoupit",
+      "palabra_objetivo": "Nastoupím",
+      "solucion": "Nastoupím do tramvaje tady.",
+      "solucion_es": "Subiré al tranvía aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular: nastoupím."
+    },
+    {
+      "prompt": "Conjuga vystoupit para nosotros",
+      "frase_con_hueco": "___ na další zastávce.",
+      "infinitivo": "vystoupit",
+      "palabra_objetivo": "Vystoupíme",
+      "solucion": "Vystoupíme na další zastávce.",
+      "solucion_es": "Bajaremos en la siguiente parada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona plural: vystoupíme."
+    },
+    {
+      "prompt": "Conjuga zahnout para tú",
+      "frase_con_hueco": "Pak ___ doleva.",
+      "infinitivo": "zahnout",
+      "palabra_objetivo": "zahneš",
+      "solucion": "Pak zahneš doleva.",
+      "solucion_es": "Luego girarás a la izquierda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "2ª persona singular: zahneš."
+    },
+    {
+      "prompt": "Conjuga vystoupit para yo",
+      "frase_con_hueco": "___ na náměstí.",
+      "infinitivo": "vystoupit",
+      "palabra_objetivo": "Vystoupím",
+      "solucion": "Vystoupím na náměstí.",
+      "solucion_es": "Bajaré en la plaza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular: vystoupím."
+    },
+    {
+      "prompt": "Conjuga zahnout para nosotros",
+      "frase_con_hueco": "___ doprava na křižovatce.",
+      "infinitivo": "zahnout",
+      "palabra_objetivo": "Zahneme",
+      "solucion": "Zahneme doprava na křižovatce.",
+      "solucion_es": "Giraremos a la derecha en el cruce.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona plural: zahneme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Zahnu doprava.",
+      "orden": "Cambia la dirección a la izquierda",
+      "etiqueta": "Dirección opuesta",
+      "solucion": "Zahnu doleva.",
+      "solucion_es": "Giraré a la izquierda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "doprava ↔ doleva.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Vystoupím na náměstí.",
+      "orden": "Cambia el sujeto a 'My' (nosotros)",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Vystoupíme na náměstí.",
+      "solucion_es": "Bajaremos en la plaza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "vystoupím → vystoupíme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Nastoupím do tramvaje.",
+      "orden": "Pasa la frase a forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nenastoupím do tramvaje.",
+      "solucion_es": "No subiré al tranvía.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- delante del verbo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Banka je vpravo.",
+      "orden": "Cambia 'Banka' por 'Lékárna'",
+      "etiqueta": "Sustitución léxica",
+      "solucion": "Lékárna je vpravo.",
+      "solucion_es": "La farmacia está a la derecha.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de vocabulario urbano.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga de direcciones y transporte:",
+      "pasos": [
+        {
+          "prompt_es": "Subiré al tranvía.",
+          "pista_es": "yo + nastoupit",
+          "solucion": "Nastoupím do tramvaje.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Bajaré en la plaza.",
+          "pista_es": "yo + vystoupit",
+          "solucion": "Vystoupím na náměstí.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Giraré a la derecha.",
+          "pista_es": "yo + zahnout",
+          "solucion": "Zahnu doprava.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Bajaremos en la siguiente parada.",
+          "pista_es": "nosotros + vystoupit",
+          "solucion": "Vystoupíme na další zastávce.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Le preguntas a un local en Praga cómo llegar a la plaza y en qué parada de tranvía bajar.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta dónde está la parada de tranvía o el metro.",
+        "keywords": [
+          "kde",
+          "zastávka",
+          "tramvaj",
+          "metro"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Confirma si debes ir recto o girar a la izquierda/derecha.",
+        "keywords": [
+          "rovně",
+          "doleva",
+          "doprava",
+          "zahnout"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Hledáte něco v centru?",
+    "turnos_locales": [
+      "Zastávka tramvaje je tady blízko. Jděte rovně a pak doprava.",
+      "Nastoupíte na tramvaj a vystoupíte na náměstí.",
+      "Není zač! Šťastnou cestu po Praze!"
+    ],
+    "ejemplo_nativo": "Promiňte, kde je zastávka tramvaje? Mám jít rovně a zahnout doprava?",
+    "ejemplo_nativo_es": "Disculpe, ¿dónde está la parada del tranvía? ¿Debo ir recto y girar a la derecha?"
+  },
+  "nodos": [
+    {
+      "id": "cs-u17-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u17-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u17-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u17-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u17-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Le preguntas a un local en Praga cómo llegar a la plaza y en qué parada de tranvía bajar.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta dónde está la parada de tranvía o el metro.",
+            "keywords": [
+              "kde",
+              "zastávka",
+              "tramvaj",
+              "metro"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Confirma si debes ir recto o girar a la izquierda/derecha.",
+            "keywords": [
+              "rovně",
+              "doleva",
+              "doprava",
+              "zahnout"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Hledáte něco v centru?",
+        "turnos_locales": [
+          "Zastávka tramvaje je tady blízko. Jděte rovně a pak doprava.",
+          "Nastoupíte na tramvaj a vystoupíte na náměstí.",
+          "Není zač! Šťastnou cestu po Praze!"
+        ],
+        "ejemplo_nativo": "Promiňte, kde je zastávka tramvaje? Mám jít rovně a zahnout doprava?",
+        "ejemplo_nativo_es": "Disculpe, ¿dónde está la parada del tranvía? ¿Debo ir recto y girar a la derecha?"
+      }
+    }
+  ]
+}

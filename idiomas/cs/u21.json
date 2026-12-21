@@ -1,0 +1,843 @@
+{
+  "id": "cs-u21",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 21: Posesivos y pertenencia",
+  "descripcion": "Domina los posesivos (můj/moje, tvůj/tvoje, jeho, její, náš/naše, váš/vaše) con patřit, půjčit y hledat.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "En checo, los posesivos concuerdan con el género del objeto poseído: masculino (můj byt, tvůj batoh, náš dům), femenino (moje taška, tvoje kniha, naše práce) y neutro (moje auto, tvoje kolo, naše město). 'jeho' (de él) y 'její' (de ella) nunca cambian por género del objeto en nominativo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "můj / moje y tvůj / tvoje",
+        "formula": "můj / tvůj (masc.) | moje / tvoje (fem. y neutro)",
+        "ejemplos": [
+          "To je můj batoh. (Esa es mi mochila.)",
+          "To je moje taška. (Esa es mi bolsa.)"
+        ],
+        "excepcion": "En estilo formal existe 'má' (fem.) y 'mé' (neutro), pero 'moje' sirve para ambos en checo cotidiano."
+      },
+      {
+        "bloque": 2,
+        "titulo": "jeho, její, náš/naše, váš/vaše",
+        "formula": "jeho (su de él) | její (su de ella) | náš/naše (nuestro/a) | váš/vaše (vuestro/su)",
+        "ejemplos": [
+          "Jeho telefon je nový.",
+          "Naše kancelář je blízko."
+        ],
+        "excepcion": "jeho y její no cambian según el género del sustantivo (jeho byt, jeho kniha, jeho auto)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Pertenencia y préstamos: patřit y půjčit",
+        "formula": "Komu to patří? (¿De quién es esto?) | Můžeš mi půjčit...? (¿Me puedes prestar...?)",
+        "ejemplos": [
+          "Ten deštník patří kolegovi.",
+          "Půjčím ti svůj deštník."
+        ],
+        "excepcion": "půjčit significa 'prestar' (dar prestado); půjčit si significa 'tomar prestado'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "vlastní",
+        "funcion": "propio / propia",
+        "uso": "Mám vlastní byt."
+      },
+      {
+        "palabra": "cizí",
+        "funcion": "ajeno / de otra persona",
+        "uso": "To je cizí deštník."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "patřit",
+      "traduccion": "pertenecer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "On / Ona / Ono (él / ella / ello)",
+          "forma": "patří",
+          "ejemplo": "Tenhle batoh patří bratrovi.",
+          "ejemplo_es": "Esta mochila pertenece a mi hermano."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "patří",
+          "ejemplo": "Ty brýle patří sestře.",
+          "ejemplo_es": "Esas gafas pertenecen a mi hermana."
+        }
+      ]
+    },
+    {
+      "infinitivo": "půjčit",
+      "traduccion": "prestar",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "půjčím",
+          "ejemplo": "Půjčím ti svůj deštník.",
+          "ejemplo_es": "Te prestaré mi paraguas."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "půjčíš",
+          "ejemplo": "Půjčíš mi nabíječku?",
+          "ejemplo_es": "¿Me prestas el cargador?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "půjčí",
+          "ejemplo": "Ona nám půjčí auto.",
+          "ejemplo_es": "Ella nos prestará el coche."
+        }
+      ]
+    },
+    {
+      "infinitivo": "hledat",
+      "traduccion": "buscar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "hledám",
+          "ejemplo": "Hledám svoje brýle.",
+          "ejemplo_es": "Busco mis gafas."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "hledáš",
+          "ejemplo": "Hledáš svůj pas?",
+          "ejemplo_es": "¿Buscas tu pasaporte?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "hledá",
+          "ejemplo": "On hledá peněženku.",
+          "ejemplo_es": "Él busca la cartera."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "hledáme",
+          "ejemplo": "Hledáme naše klíče.",
+          "ejemplo_es": "Buscamos nuestras llaves."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "můj",
+      "traduccion": "mi (masculino)",
+      "ipa": "/muːj/",
+      "aprox": "muuy",
+      "categoria": "Determinante",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "To je můj nový telefon.",
+      "ejemplo_es": "Este es mi teléfono nuevo."
+    },
+    {
+      "palabra": "moje",
+      "traduccion": "mi (femenino/neutro)",
+      "ipa": "/ˈmojɛ/",
+      "aprox": "móye",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "To je moje oblíbená kniha.",
+      "ejemplo_es": "Este es mi libro favorito."
+    },
+    {
+      "palabra": "tvůj",
+      "traduccion": "tu (masculino)",
+      "ipa": "/tvuːj/",
+      "aprox": "tvuuy",
+      "categoria": "Determinante",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Kde je tvůj batoh?",
+      "ejemplo_es": "¿Dónde está tu mochila?"
+    },
+    {
+      "palabra": "tvoje",
+      "traduccion": "tu (femenino/neutro)",
+      "ipa": "/ˈtvojɛ/",
+      "aprox": "tvóye",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tvoje taška leží na židli.",
+      "ejemplo_es": "Tu bolsa está sobre la silla."
+    },
+    {
+      "palabra": "jeho",
+      "traduccion": "su (de él)",
+      "ipa": "/ˈjɛɦo/",
+      "aprox": "yéjo",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jeho byt je blízko centra.",
+      "ejemplo_es": "Su piso (de él) está cerca del centro."
+    },
+    {
+      "palabra": "její",
+      "traduccion": "su (de ella)",
+      "ipa": "/ˈjɛjiː/",
+      "aprox": "yéyii",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Její sestra bydlí v Praze.",
+      "ejemplo_es": "Su hermana (de ella) vive en Praga."
+    },
+    {
+      "palabra": "náš",
+      "traduccion": "nuestro (masculino)",
+      "ipa": "/naːʃ/",
+      "aprox": "naash",
+      "categoria": "Determinante",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Náš dům je velmi tichý.",
+      "ejemplo_es": "Nuestra casa es muy tranquila."
+    },
+    {
+      "palabra": "naše",
+      "traduccion": "nuestra / nuestro (fem./neut.)",
+      "ipa": "/ˈnaʃɛ/",
+      "aprox": "náshe",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Naše kancelář je moderní.",
+      "ejemplo_es": "Nuestra oficina es moderna."
+    },
+    {
+      "palabra": "váš",
+      "traduccion": "vuestro / su de usted (masc.)",
+      "ipa": "/vaːʃ/",
+      "aprox": "vaash",
+      "categoria": "Determinante",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Je tohle váš deštník?",
+      "ejemplo_es": "¿Es este su paraguas?"
+    },
+    {
+      "palabra": "vaše",
+      "traduccion": "vuestra / su de usted (fem./neut.)",
+      "ipa": "/ˈvaʃɛ/",
+      "aprox": "váshe",
+      "categoria": "Determinante",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vaše auto stojí před domem.",
+      "ejemplo_es": "Su coche está delante de la casa."
+    },
+    {
+      "palabra": "batoh",
+      "traduccion": "mochila",
+      "ipa": "/ˈbatox/",
+      "aprox": "bátoj",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "batohy",
+      "ejemplo": "Můj batoh je dnes těžký.",
+      "ejemplo_es": "Mi mochila está pesada hoy."
+    },
+    {
+      "palabra": "deštník",
+      "traduccion": "paraguas",
+      "ipa": "/ˈdɛʃcɲiːk/",
+      "aprox": "déshtñiik",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "deštníky",
+      "ejemplo": "Potřebuju deštník, protože prší.",
+      "ejemplo_es": "Necesito un paraguas porque llueve."
+    },
+    {
+      "palabra": "brýle",
+      "traduccion": "gafas",
+      "ipa": "/ˈbriːlɛ/",
+      "aprox": "bríile",
+      "categoria": "Sustantivo",
+      "genero": "femenino plural",
+      "plural": "brýle",
+      "ejemplo": "Kde jsou moje brýle?",
+      "ejemplo_es": "¿Dónde están mis gafas?"
+    },
+    {
+      "palabra": "peněženka",
+      "traduccion": "cartera / billetera",
+      "ipa": "/ˈpɛɲɛʒɛŋka/",
+      "aprox": "péñezhenka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "peněženky",
+      "ejemplo": "Peněženka je v tašce.",
+      "ejemplo_es": "La cartera está en la bolsa."
+    },
+    {
+      "palabra": "pas",
+      "traduccion": "pasaporte",
+      "ipa": "/pas/",
+      "aprox": "pas",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "pasy",
+      "ejemplo": "Můj pas leží na stole.",
+      "ejemplo_es": "Mi pasaporte está sobre la mesa."
+    },
+    {
+      "palabra": "nabíječka",
+      "traduccion": "cargador",
+      "ipa": "/ˈnabiːjɛtʃka/",
+      "aprox": "nábiiyechka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nabíječky",
+      "ejemplo": "Moje nabíječka je v pokoji.",
+      "ejemplo_es": "Mi cargador está en la habitación."
+    },
+    {
+      "palabra": "patřit",
+      "traduccion": "pertenecer",
+      "ipa": "/ˈpatr̝ɪt/",
+      "aprox": "pátrzit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Komu to může patřit?",
+      "ejemplo_es": "¿A quién puede pertenecer esto?"
+    },
+    {
+      "palabra": "půjčit",
+      "traduccion": "prestar",
+      "ipa": "/ˈpuːjtʃɪt/",
+      "aprox": "púuychit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeš mi půjčit pero?",
+      "ejemplo_es": "¿Me puedes prestar un bolígrafo?"
+    },
+    {
+      "palabra": "vlastní",
+      "traduccion": "propio / propia",
+      "ipa": "/ˈvlastɲiː/",
+      "aprox": "vlástñii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Máme vlastní auto.",
+      "ejemplo_es": "Tenemos coche propio."
+    },
+    {
+      "palabra": "těžký",
+      "traduccion": "pesado / difícil",
+      "ipa": "/ˈcɛʃkiː/",
+      "aprox": "tiéshkii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "těžcí",
+      "ejemplo": "Tvůj batoh je moc těžký.",
+      "ejemplo_es": "Tu mochila es muy pesada."
+    }
+  ],
+  "glosario_extra": {
+    "komu": {
+      "traduccion": "a quién (dativo)",
+      "ipa": "/ˈkomu/",
+      "aprox": "kómu"
+    },
+    "svůj": {
+      "traduccion": "su propio (masc.)",
+      "ipa": "/svuːj/",
+      "aprox": "svuuy"
+    },
+    "svoje": {
+      "traduccion": "sus propios",
+      "ipa": "/ˈsvojɛ/",
+      "aprox": "svóye"
+    },
+    "bratrovi": {
+      "traduccion": "al hermano (dativo)",
+      "ipa": "/ˈbratrovɪ/",
+      "aprox": "brátrovi"
+    },
+    "sestře": {
+      "traduccion": "a la hermana (dativo)",
+      "ipa": "/ˈsɛstr̝ɛ/",
+      "aprox": "séstrzhe"
+    },
+    "nabíječku": {
+      "traduccion": "cargador (acusativo)",
+      "ipa": "/ˈnabiːjɛtʃku/",
+      "aprox": "nábiiyechku"
+    },
+    "peněženku": {
+      "traduccion": "cartera (acusativo)",
+      "ipa": "/ˈpɛɲɛʒɛŋku/",
+      "aprox": "péñezhenku"
+    },
+    "tašce": {
+      "traduccion": "bolsa (locativo)",
+      "ipa": "/ˈtaʃtsɛ/",
+      "aprox": "táshtse"
+    },
+    "oblíbená": {
+      "traduccion": "favorita",
+      "ipa": "/ˈobliːbɛnaː/",
+      "aprox": "óbliibenaa"
+    },
+    "prší": {
+      "traduccion": "llueve",
+      "ipa": "/ˈpr̩ʃiː/",
+      "aprox": "prshii"
+    },
+    "před": {
+      "traduccion": "delante de",
+      "ipa": "/pr̝̊ɛt/",
+      "aprox": "przhet"
+    },
+    "domem": {
+      "traduccion": "casa (instrumental)",
+      "ipa": "/ˈdomɛm/",
+      "aprox": "dómem"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "To je můj batoh.",
+      "es": "Esa es mi mochila.",
+      "es_alt": [
+        "Esta es mi mochila."
+      ],
+      "nota": "batoh es masculino → můj.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To je moje nabíječka.",
+      "es": "Ese es mi cargador.",
+      "es_alt": [
+        "Este es mi cargador."
+      ],
+      "nota": "nabíječka es femenino → moje.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kde je tvůj pas?",
+      "es": "¿Dónde está tu pasaporte?",
+      "es_alt": [
+        "¿Dónde dejaste tu pasaporte?"
+      ],
+      "nota": "pas es masculino → tvůj.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tvoje taška leží na židli.",
+      "es": "Tu bolsa está sobre la silla.",
+      "es_alt": [
+        "Sobre la silla está tu bolsa."
+      ],
+      "nota": "taška es femenino → tvoje.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Moje auto stojí před domem.",
+      "es": "Mi coche está delante de la casa.",
+      "es_alt": [
+        "Mi coche está aparcado frente a la casa."
+      ],
+      "nota": "auto es neutro → moje.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jeho byt je velký a světlý.",
+      "es": "Su piso (de él) es grande y luminoso.",
+      "es_alt": [
+        "El piso de él es grande y luminoso."
+      ],
+      "nota": "jeho = su (de él).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Její sestra bydlí v Praze.",
+      "es": "Su hermana (de ella) vive en Praga.",
+      "es_alt": [
+        "La hermana de ella vive en Praga."
+      ],
+      "nota": "její = su (de ella).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Náš dům je velmi tichý.",
+      "es": "Nuestra casa es muy tranquila.",
+      "es_alt": [
+        "Vivimos en una casa muy tranquila."
+      ],
+      "nota": "dům es masculino → náš.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Naše kancelář je blízko metra.",
+      "es": "Nuestra oficina está cerca del metro.",
+      "es_alt": [
+        "La oficina está cerca del metro."
+      ],
+      "nota": "kancelář es femenino → naše.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je tohle váš deštník?",
+      "es": "¿Es este su paraguas?",
+      "es_alt": [
+        "¿Es vuestro este paraguas?"
+      ],
+      "nota": "váš para masculino formal o plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Komu patří tenhle batoh?",
+      "es": "¿A quién pertenece esta mochila?",
+      "es_alt": [
+        "¿De quién es esta mochila?"
+      ],
+      "nota": "Komu patří...? = ¿De quién es...?",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ty brýle patří sestře.",
+      "es": "Esas gafas pertenecen a mi hermana.",
+      "es_alt": [
+        "Esas gafas son de mi hermana."
+      ],
+      "nota": "patří + dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Můžeš mi půjčit nabíječku?",
+      "es": "¿Me puedes prestar el cargador?",
+      "es_alt": [
+        "¿Puedes prestarme un cargador?"
+      ],
+      "nota": "půjčit + dativo (mi) + acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Půjčím ti svůj deštník.",
+      "es": "Te prestaré mi paraguas.",
+      "es_alt": [
+        "Te dejo mi paraguas."
+      ],
+      "nota": "půjčím ti = te prestaré.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hledám svoje brýle a peněženku.",
+      "es": "Busco mis gafas y mi cartera.",
+      "es_alt": [
+        "Estoy buscando mis gafas y la cartera."
+      ],
+      "nota": "hledám + acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Máme vlastní byt v centru.",
+      "es": "Tenemos piso propio en el centro.",
+      "es_alt": [
+        "Tenemos nuestro propio apartamento en el centro."
+      ],
+      "nota": "vlastní = propio.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga patřit para batoh",
+      "frase_con_hueco": "Tenhle batoh ___ bratrovi.",
+      "infinitivo": "patřit",
+      "palabra_objetivo": "patří",
+      "solucion": "Tenhle batoh patří bratrovi.",
+      "solucion_es": "Esta mochila pertenece a mi hermano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3ª persona singular: patří."
+    },
+    {
+      "prompt": "Conjuga půjčit para yo",
+      "frase_con_hueco": "___ ti svůj deštník.",
+      "infinitivo": "půjčit",
+      "palabra_objetivo": "Půjčím",
+      "solucion": "Půjčím ti svůj deštník.",
+      "solucion_es": "Te prestaré mi paraguas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular: půjčím."
+    },
+    {
+      "prompt": "Conjuga půjčit para tú",
+      "frase_con_hueco": "___ mi prosím pero?",
+      "infinitivo": "půjčit",
+      "palabra_objetivo": "Půjčíš",
+      "solucion": "Půjčíš mi prosím pero?",
+      "solucion_es": "¿Me prestas un bolígrafo, por favor?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "2ª persona singular: půjčíš."
+    },
+    {
+      "prompt": "Conjuga hledat para yo",
+      "frase_con_hueco": "___ svoje brýle.",
+      "infinitivo": "hledat",
+      "palabra_objetivo": "Hledám",
+      "solucion": "Hledám svoje brýle.",
+      "solucion_es": "Busco mis gafas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular: hledám."
+    },
+    {
+      "prompt": "Conjuga hledat para nosotros",
+      "frase_con_hueco": "___ naše klíče.",
+      "infinitivo": "hledat",
+      "palabra_objetivo": "Hledáme",
+      "solucion": "Hledáme naše klíče.",
+      "solucion_es": "Buscamos nuestras llaves.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona plural: hledáme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "To je můj batoh.",
+      "orden": "Cambia 'můj' por 'tvůj'",
+      "etiqueta": "Cambio de posesivo",
+      "solucion": "To je tvůj batoh.",
+      "solucion_es": "Esa es tu mochila.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "můj (mi) → tvůj (tu).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "To je moje taška.",
+      "orden": "Cambia 'moje' por 'její'",
+      "etiqueta": "Cambio de posesivo",
+      "solucion": "To je její taška.",
+      "solucion_es": "Esa es su bolsa (de ella).",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "moje → její.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Půjčím ti pero.",
+      "orden": "Pasa la frase a forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nepůjčím ti pero.",
+      "solucion_es": "No te prestaré el bolígrafo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Náš dům je tichý.",
+      "orden": "Cambia 'Náš' por 'Váš'",
+      "etiqueta": "Cambio de posesivo",
+      "solucion": "Váš dům je tichý.",
+      "solucion_es": "Su casa es tranquila.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "náš → váš.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga de posesivos — concuerda el género:",
+      "pasos": [
+        {
+          "prompt_es": "Es mi mochila.",
+          "pista_es": "masculino: můj",
+          "solucion": "To je můj batoh.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Es mi bolsa.",
+          "pista_es": "femenino: moje",
+          "solucion": "To je moje taška.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Es nuestra casa.",
+          "pista_es": "masculino: náš",
+          "solucion": "To je náš dům.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Busco mis gafas.",
+          "pista_es": "yo + hledat",
+          "solucion": "Hledám svoje brýle.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "En la oficina han aparecido unos objetos olvidados (unas gafas, una mochila y un paraguas) y hablas con tu colega sobre de quién son.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di que un objeto es tuyo o de otro usando un posesivo (můj, moje, tvůj, jeho, její o náš).",
+        "keywords": [
+          "můj",
+          "moje",
+          "tvůj",
+          "jeho",
+          "její",
+          "náš"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta a quién pertenece algo o pide prestado un objeto con patří o půjčit.",
+        "keywords": [
+          "patří",
+          "půjčit",
+          "půjčím",
+          "hledám"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Na stole leží batoh a deštník. Je to tvůj batoh?",
+    "turnos_locales": [
+      "Aha, dobře! A komu patří tenhle modrý deštník?",
+      "Můžeš mi prosím půjčit pero nebo nabíječku?",
+      "Moc děkuji! Hned ti ji vrátím."
+    ],
+    "ejemplo_nativo": "Ano, to je můj batoh, ale ten deštník patří jemu. Klidně ti půjčím svoje pero.",
+    "ejemplo_nativo_es": "Sí, esa es mi mochila, pero ese paraguas es suyo. Con mucho gusto te presto mi bolígrafo."
+  },
+  "nodos": [
+    {
+      "id": "cs-u21-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u21-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u21-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u21-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u21-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "En la oficina han aparecido unos objetos olvidados (unas gafas, una mochila y un paraguas) y hablas con tu colega sobre de quién son.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di que un objeto es tuyo o de otro usando un posesivo (můj, moje, tvůj, jeho, její o náš).",
+            "keywords": [
+              "můj",
+              "moje",
+              "tvůj",
+              "jeho",
+              "její",
+              "náš"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta a quién pertenece algo o pide prestado un objeto con patří o půjčit.",
+            "keywords": [
+              "patří",
+              "půjčit",
+              "půjčím",
+              "hledám"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Na stole leží batoh a deštník. Je to tvůj batoh?",
+        "turnos_locales": [
+          "Aha, dobře! A komu patří tenhle modrý deštník?",
+          "Můžeš mi prosím půjčit pero nebo nabíječku?",
+          "Moc děkuji! Hned ti ji vrátím."
+        ],
+        "ejemplo_nativo": "Ano, to je můj batoh, ale ten deštník patří jemu. Klidně ti půjčím svoje pero.",
+        "ejemplo_nativo_es": "Sí, esa es mi mochila, pero ese paraguas es suyo. Con mucho gusto te presto mi bolígrafo."
+      }
+    }
+  ]
+}

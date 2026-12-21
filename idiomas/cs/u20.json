@@ -1,0 +1,833 @@
+{
+  "id": "cs-u20",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 20: Pronombres objeto: me, te, lo, la",
+  "descripcion": "Usa mě, tě, ho, ji, nás, vás y je en conversaciones reales con vidět, znát, slyšet y potkat.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Los pronombres objeto en acusativo (mě = me, tě = te, ho = lo, ji = la, nás = nos, vás = os/a usted, je = los/las) ocupan casi siempre la SEGUNDA POSICIÓN de la frase en checo (Vidím tě. / Já tě vidím.).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Singulares: mě, tě, ho, ji",
+        "formula": "Verbo + mě / tě / ho / ji (o Sujeto + mě/tě/ho/ji + verbo)",
+        "ejemplos": [
+          "Slyším tě dobře. (Te oigo bien.)",
+          "Znám ho z práce. (Lo conozco del trabajo.)"
+        ],
+        "excepcion": "Si empiezas con el verbo, el pronombre va inmediatamente después: 'Vidím ji.'"
+      },
+      {
+        "bloque": 2,
+        "titulo": "Plurales y formal: nás, vás, je",
+        "formula": "Verbo + nás / vás / je",
+        "ejemplos": [
+          "Rád vás vidím. (Me alegro de verle/veros.)",
+          "Znáš je dobře? (¿Los conoces bien?)"
+        ],
+        "excepcion": "vás sirve tanto para 'vosotros' como para el trato formal 'usted'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Regla de la segunda posición",
+        "formula": "[1ª palabra] + [mě/tě/ho/ji/nás/vás/je] + [resto]",
+        "ejemplos": [
+          "Dnes ho potkám. (Hoy me encontraré con él.)",
+          "Už tě vidím! (¡Ya te veo!)"
+        ],
+        "excepcion": "Estos pronombres átonos nunca abren la frase (no se dice 'Tě vidím', sino 'Vidím tě')."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "už",
+        "funcion": "ya",
+        "uso": "Už tě vidím!"
+      },
+      {
+        "palabra": "hned",
+        "funcion": "enseguida",
+        "uso": "Hned ho zavolám."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vidět",
+      "traduccion": "ver",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vidím",
+          "ejemplo": "Už tě vidím u banky.",
+          "ejemplo_es": "Ya te veo junto al banco."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "vidíš",
+          "ejemplo": "Vidíš mě tady?",
+          "ejemplo_es": "¿Me ves aquí?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "vidí",
+          "ejemplo": "Ona nás vidí z okna.",
+          "ejemplo_es": "Ella nos ve desde la ventana."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "vidíme",
+          "ejemplo": "Vidíme je v parku.",
+          "ejemplo_es": "Los vemos en el parque."
+        }
+      ]
+    },
+    {
+      "infinitivo": "slyšet",
+      "traduccion": "oír / escuchar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "slyším",
+          "ejemplo": "Slyším tě velmi dobře.",
+          "ejemplo_es": "Te oigo muy bien."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "slyšíš",
+          "ejemplo": "Slyšíš mě teď?",
+          "ejemplo_es": "¿Me oyes ahora?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "slyší",
+          "ejemplo": "On ji neslyší dobře.",
+          "ejemplo_es": "Él no la oye bien."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "slyšíme",
+          "ejemplo": "Slyšíme hudbu z pokoje.",
+          "ejemplo_es": "Oímos música desde la habitación."
+        }
+      ]
+    },
+    {
+      "infinitivo": "potkat",
+      "traduccion": "encontrar / quedar con alguien",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "potkám",
+          "ejemplo": "Potkám ho po práci.",
+          "ejemplo_es": "Me encontraré con él después del trabajo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "potkáš",
+          "ejemplo": "Kdy ji potkáš?",
+          "ejemplo_es": "¿Cuándo te encontrarás con ella?"
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "potkáme",
+          "ejemplo": "Potkáme je na náměstí.",
+          "ejemplo_es": "Nos encontraremos con ellos en la plaza."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mě",
+      "traduccion": "me / a mí (acusativo)",
+      "ipa": "/mɲɛ/",
+      "aprox": "mñe",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Slyšíš mě dobře?",
+      "ejemplo_es": "¿Me oyes bien?"
+    },
+    {
+      "palabra": "tě",
+      "traduccion": "te / a ti (acusativo)",
+      "ipa": "/cɛ/",
+      "aprox": "tie",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vidím tě tady u vchodu.",
+      "ejemplo_es": "Te veo aquí junto a la entrada."
+    },
+    {
+      "palabra": "ho",
+      "traduccion": "lo / a él (acusativo)",
+      "ipa": "/ɦo/",
+      "aprox": "jo",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Znám ho z práce.",
+      "ejemplo_es": "Lo conozco del trabajo."
+    },
+    {
+      "palabra": "ji",
+      "traduccion": "la / a ella (acusativo)",
+      "ipa": "/jɪ/",
+      "aprox": "yi",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potkám ji zítra odpoledne.",
+      "ejemplo_es": "Me encontraré con ella mañana por la tarde."
+    },
+    {
+      "palabra": "nás",
+      "traduccion": "nos / a nosotros (acusativo)",
+      "ipa": "/naːs/",
+      "aprox": "naas",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ona nás zná dobře.",
+      "ejemplo_es": "Ella nos conoce bien."
+    },
+    {
+      "palabra": "vás",
+      "traduccion": "os / a usted (acusativo)",
+      "ipa": "/vaːs/",
+      "aprox": "vaas",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rád vás zase vidím.",
+      "ejemplo_es": "Me alegro de verle de nuevo."
+    },
+    {
+      "palabra": "vidět",
+      "traduccion": "ver",
+      "ipa": "/ˈvɪɟɛt/",
+      "aprox": "vídiet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci tě dnes vidět.",
+      "ejemplo_es": "Quiero verte hoy."
+    },
+    {
+      "palabra": "slyšet",
+      "traduccion": "oír",
+      "ipa": "/ˈslɪʃɛt/",
+      "aprox": "slíshet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžu tě slyšet jasně.",
+      "ejemplo_es": "Te puedo oír con claridad."
+    },
+    {
+      "palabra": "potkat",
+      "traduccion": "encontrar (a alguien)",
+      "ipa": "/ˈpotkat/",
+      "aprox": "pótkat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci ho potkat večer.",
+      "ejemplo_es": "Quiero encontrarme con él por la tarde."
+    },
+    {
+      "palabra": "zavolat",
+      "traduccion": "llamar (por teléfono)",
+      "ipa": "/ˈzavolat/",
+      "aprox": "závolat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím ti zavolat zítra.",
+      "ejemplo_es": "Tengo que llamarte mañana."
+    },
+    {
+      "palabra": "pozvat",
+      "traduccion": "invitar",
+      "ipa": "/ˈpozvat/",
+      "aprox": "pózvat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci vás pozvat na kávu.",
+      "ejemplo_es": "Quiero invitarle a un café."
+    },
+    {
+      "palabra": "už",
+      "traduccion": "ya",
+      "ipa": "/uʃ/",
+      "aprox": "ush",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Už tě vidím na rohu.",
+      "ejemplo_es": "Ya te veo en la esquina."
+    },
+    {
+      "palabra": "skvěle",
+      "traduccion": "genial / estupendamente",
+      "ipa": "/ˈskvjɛlɛ/",
+      "aprox": "skviéle",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Slyším tě skvěle.",
+      "ejemplo_es": "Te oigo genial."
+    },
+    {
+      "palabra": "hlas",
+      "traduccion": "voz",
+      "ipa": "/ɦlas/",
+      "aprox": "jlas",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "hlasy",
+      "ejemplo": "Máš příjemný hlas.",
+      "ejemplo_es": "Tienes una voz agradable."
+    },
+    {
+      "palabra": "soused",
+      "traduccion": "vecino",
+      "ipa": "/ˈsousɛt/",
+      "aprox": "sóuset",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "sousedi",
+      "ejemplo": "Náš soused je velmi milý.",
+      "ejemplo_es": "Nuestro vecino es muy amable."
+    },
+    {
+      "palabra": "sousedka",
+      "traduccion": "vecina",
+      "ipa": "/ˈsousɛtka/",
+      "aprox": "sóusetka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sousedky",
+      "ejemplo": "Sousedka nás vždy zdraví.",
+      "ejemplo_es": "La vecina siempre nos saluda."
+    },
+    {
+      "palabra": "milý",
+      "traduccion": "amable / simpático",
+      "ipa": "/ˈmɪliː/",
+      "aprox": "mílii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "milí",
+      "ejemplo": "Ten kolega je moc milý.",
+      "ejemplo_es": "Ese colega es muy simpático."
+    },
+    {
+      "palabra": "zdravit",
+      "traduccion": "saludar",
+      "ipa": "/ˈzdravɪt/",
+      "aprox": "zdrávit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci tě zdravit každé ráno.",
+      "ejemplo_es": "Quiero saludarte cada mañana."
+    },
+    {
+      "palabra": "později",
+      "traduccion": "más tarde",
+      "ipa": "/ˈpozdɛjɪ/",
+      "aprox": "pózdeyi",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potkáme se později.",
+      "ejemplo_es": "Nos veremos más tarde."
+    },
+    {
+      "palabra": "spolu",
+      "traduccion": "juntos",
+      "ipa": "/ˈspolu/",
+      "aprox": "spólu",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Půjdeme tam spolu.",
+      "ejemplo_es": "Iremos allí juntos."
+    }
+  ],
+  "glosario_extra": {
+    "je": {
+      "traduccion": "los / las (acusativo plural)",
+      "ipa": "/jɛ/",
+      "aprox": "ye"
+    },
+    "ti": {
+      "traduccion": "te / a ti (dativo)",
+      "ipa": "/cɪ/",
+      "aprox": "ti"
+    },
+    "moc": {
+      "traduccion": "muy / mucho",
+      "ipa": "/mots/",
+      "aprox": "mots"
+    },
+    "zdraví": {
+      "traduccion": "saluda",
+      "ipa": "/ˈzdraviː/",
+      "aprox": "zdrávii"
+    },
+    "náš": {
+      "traduccion": "nuestro",
+      "ipa": "/naːʃ/",
+      "aprox": "naash"
+    },
+    "půjdeme": {
+      "traduccion": "iremos",
+      "ipa": "/ˈpuːjdɛmɛ/",
+      "aprox": "púuydeme"
+    },
+    "po": {
+      "traduccion": "después de",
+      "ipa": "/po/",
+      "aprox": "po"
+    },
+    "práci": {
+      "traduccion": "trabajo (locativo)",
+      "ipa": "/ˈpraːtsɪ/",
+      "aprox": "práatsi"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Slyšíš mě dobře?",
+      "es": "¿Me oyes bien?",
+      "es_alt": [
+        "¿Me escuchas bien?"
+      ],
+      "nota": "mě en 2ª posición tras el verbo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ano, slyším tě skvěle.",
+      "es": "Sí, te oigo genial.",
+      "es_alt": [
+        "Sí, te escucho perfectamente."
+      ],
+      "nota": "tě = te / a ti.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Už tě vidím u vchodu.",
+      "es": "Ya te veo junto a la entrada.",
+      "es_alt": [
+        "Te veo ya en la entrada."
+      ],
+      "nota": "Už (1ª) + tě (2ª) + vidím.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Znám ho z práce.",
+      "es": "Lo conozco del trabajo.",
+      "es_alt": [
+        "A él lo conozco del trabajo."
+      ],
+      "nota": "ho = lo / a él.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Potkám ji zítra odpoledne.",
+      "es": "Me encontraré con ella mañana por la tarde.",
+      "es_alt": [
+        "Quedaré con ella mañana por la tarde."
+      ],
+      "nota": "ji = la / a ella.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ona nás vidí z okna.",
+      "es": "Ella nos ve desde la ventana.",
+      "es_alt": [
+        "Nos ve desde la ventana."
+      ],
+      "nota": "nás = nos / a nosotros.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rád vás zase vidím.",
+      "es": "Me alegro de verle de nuevo.",
+      "es_alt": [
+        "Qué gusto veros otra vez."
+      ],
+      "nota": "vás = a usted / a vosotros.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potkáme je na náměstí.",
+      "es": "Nos encontraremos con ellos en la plaza.",
+      "es_alt": [
+        "Quedaremos con ellos en la plaza."
+      ],
+      "nota": "je = los / las.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chci vás pozvat na kávu.",
+      "es": "Quiero invitarle a un café.",
+      "es_alt": [
+        "Quiero invitaros a un café."
+      ],
+      "nota": "pozvat + acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sousedka nás vždy zdraví.",
+      "es": "La vecina siempre nos saluda.",
+      "es_alt": [
+        "Nuestra vecina siempre nos saluda."
+      ],
+      "nota": "Sousedka (1ª) + nás (2ª).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dnes ho potkám po práci.",
+      "es": "Hoy me encontraré con él después del trabajo.",
+      "es_alt": [
+        "Hoy quedo con él tras el trabajo."
+      ],
+      "nota": "Dnes (1ª) + ho (2ª) + potkám.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Znáš je ze školy?",
+      "es": "¿Los conoces de la escuela?",
+      "es_alt": [
+        "¿Los conoces del colegio?"
+      ],
+      "nota": "je en 2ª posición tras znáš.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Neslyším tě, je tady velký hluk.",
+      "es": "No te oigo, hay mucho ruido aquí.",
+      "es_alt": [
+        "No te escucho por el ruido."
+      ],
+      "nota": "Negación: neslyším + tě.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vidíme ji často v kavárně.",
+      "es": "La vemos a menudo en la cafetería.",
+      "es_alt": [
+        "A menudo la vemos en el café."
+      ],
+      "nota": "vidíme + ji.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci tě vidět později.",
+      "es": "Quiero verte más tarde.",
+      "es_alt": [
+        "Me gustaría verte luego."
+      ],
+      "nota": "Chci (1ª) + tě (2ª) + vidět.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ten soused je moc milý, znáš ho?",
+      "es": "Ese vecino es muy amable, ¿lo conoces?",
+      "es_alt": [
+        "Es muy simpático ese vecino, ¿lo conoces?"
+      ],
+      "nota": "Recicla adjetivo y pronombre objeto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga vidět para yo",
+      "frase_con_hueco": "Už tě ___ u banky.",
+      "infinitivo": "vidět",
+      "palabra_objetivo": "vidím",
+      "solucion": "Už tě vidím u banky.",
+      "solucion_es": "Ya te veo junto al banco.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular de vidět: vidím."
+    },
+    {
+      "prompt": "Conjuga slyšet para tú",
+      "frase_con_hueco": "___ mě teď dobře?",
+      "infinitivo": "slyšet",
+      "palabra_objetivo": "Slyšíš",
+      "solucion": "Slyšíš mě teď dobře?",
+      "solucion_es": "¿Me oyes bien ahora?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "2ª persona singular de slyšet: slyšíš."
+    },
+    {
+      "prompt": "Conjuga potkat para yo",
+      "frase_con_hueco": "___ ho po práci.",
+      "infinitivo": "potkat",
+      "palabra_objetivo": "Potkám",
+      "solucion": "Potkám ho po práci.",
+      "solucion_es": "Me encontraré con él después del trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular de potkat: potkám."
+    },
+    {
+      "prompt": "Conjuga vidět para nosotros",
+      "frase_con_hueco": "___ je v parku.",
+      "infinitivo": "vidět",
+      "palabra_objetivo": "Vidíme",
+      "solucion": "Vidíme je v parku.",
+      "solucion_es": "Los vemos en el parque.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona plural de vidět: vidíme."
+    },
+    {
+      "prompt": "Conjuga slyšet para yo",
+      "frase_con_hueco": "___ tě skvěle.",
+      "infinitivo": "slyšet",
+      "palabra_objetivo": "Slyším",
+      "solucion": "Slyším tě skvěle.",
+      "solucion_es": "Te oigo genial.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular de slyšet: slyším."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Slyším tě dobře.",
+      "orden": "Pasa la frase a forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neslyším tě dobře.",
+      "solucion_es": "No te oigo bien.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo: neslyším.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Vidím ho tady.",
+      "orden": "Cambia 'ho' (él) por 'ji' (ella)",
+      "etiqueta": "Cambio de objeto",
+      "solucion": "Vidím ji tady.",
+      "solucion_es": "La veo aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "ho (masculino) ↔ ji (femenino).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Znám tě z práce.",
+      "orden": "Cambia 'tě' por 'vás' (formal)",
+      "etiqueta": "Informal → Formal",
+      "solucion": "Znám vás z práce.",
+      "solucion_es": "Le conozco del trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "tě (tú) → vás (usted).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Potkám ho večer.",
+      "orden": "Cambia el sujeto a 'My' (nosotros)",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Potkáme ho večer.",
+      "solucion_es": "Nos encontraremos con él por la tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "potkám → potkáme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga de pronombres objeto — cambia la persona:",
+      "pasos": [
+        {
+          "prompt_es": "Te veo.",
+          "pista_es": "vidím + tě",
+          "solucion": "Vidím tě.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Lo veo.",
+          "pista_es": "vidím + ho",
+          "solucion": "Vidím ho.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La veo.",
+          "pista_es": "vidím + ji",
+          "solucion": "Vidím ji.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Le oigo bien (formal).",
+          "pista_es": "slyším + vás",
+          "solucion": "Slyším vás dobře.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas por teléfono con un amigo en una plaza concurrida intentando encontraros y preguntando por otros amigos.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di si lo ves o lo escuchas usando 'tě' (te) o 'mě' (me).",
+        "keywords": [
+          "vidím",
+          "slyším",
+          "tě",
+          "mě"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona a otra persona o grupo usando 'ho', 'ji', 'nás' o 'je'.",
+        "keywords": [
+          "ho",
+          "ji",
+          "nás",
+          "je",
+          "znám"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Jsem na náměstí u banky. Slyšíš mě dobře?",
+    "turnos_locales": [
+      "Super, slyším tě dobře! Vidíš mě tady u vchodu?",
+      "A znáš Petra a Annu? Chci je dnes potkat.",
+      "Skvělé, už tě vidím! Jdu hned za tebou."
+    ],
+    "ejemplo_nativo": "Ano, slyším tě dobře a už tě vidím! Petra znám, potkám ho večer.",
+    "ejemplo_nativo_es": "Sí, te oigo bien y ya te veo. Conozco a Petr, me encontraré con él por la tarde."
+  },
+  "nodos": [
+    {
+      "id": "cs-u20-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u20-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u20-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u20-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u20-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas por teléfono con un amigo en una plaza concurrida intentando encontraros y preguntando por otros amigos.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di si lo ves o lo escuchas usando 'tě' (te) o 'mě' (me).",
+            "keywords": [
+              "vidím",
+              "slyším",
+              "tě",
+              "mě"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona a otra persona o grupo usando 'ho', 'ji', 'nás' o 'je'.",
+            "keywords": [
+              "ho",
+              "ji",
+              "nás",
+              "je",
+              "znám"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Jsem na náměstí u banky. Slyšíš mě dobře?",
+        "turnos_locales": [
+          "Super, slyším tě dobře! Vidíš mě tady u vchodu?",
+          "A znáš Petra a Annu? Chci je dnes potkat.",
+          "Skvělé, už tě vidím! Jdu hned za tebou."
+        ],
+        "ejemplo_nativo": "Ano, slyším tě dobře a už tě vidím! Petra znám, potkám ho večer.",
+        "ejemplo_nativo_es": "Sí, te oigo bien y ya te veo. Conozco a Petr, me encontraré con él por la tarde."
+      }
+    }
+  ]
+}

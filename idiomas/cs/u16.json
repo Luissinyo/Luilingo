@@ -1,0 +1,872 @@
+{
+  "id": "cs-u16",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 16: La casa y dónde están las cosas (Locativo)",
+  "descripcion": "Describe tu casa, muebles y la ubicación estática de objetos con v/na + locativo.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para decir DÓNDE está algo quieto usamos las preposiciones 'v / ve' (en/dentro) y 'na' (en/sobre) seguidas del caso Locativo (byt → v bytě, stůl → na stole, kuchyně → v kuchyni).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Habitaciones en Locativo (v / ve)",
+        "formula": "v + sustantivo en locativo (-ě / -e / -i / -u)",
+        "ejemplos": [
+          "v bytě (en el piso)",
+          "v pokoji (en la habitación)",
+          "v kuchyni (en la cocina)"
+        ],
+        "excepcion": "Se usa 've' antes de palabras que empiezan por v/f (ej. ve městě)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Objetos sobre muebles (na + locativo)",
+        "formula": "na + stole / židli / posteli / okně",
+        "ejemplos": [
+          "Kniha leží na stole. (El libro está tumbado sobre la mesa.)",
+          "Taška je na židli. (La bolsa está en la silla.)"
+        ],
+        "excepcion": "El checo distingue si un objeto está 'tumbado' (leží) o 'de pie' (stojí)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Posición: bydlet, ležet y stát",
+        "formula": "bydlím v... | leží na... | stojí v...",
+        "ejemplos": [
+          "Bydlím v Praze.",
+          "Lampa stojí na stole."
+        ],
+        "excepcion": "stát significa tanto 'costar' (U15) como 'estar de pie / situado' según el contexto."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "vedle",
+        "funcion": "al lado de",
+        "uso": "Židle je vedle stolu."
+      },
+      {
+        "palabra": "nahoře",
+        "funcion": "arriba",
+        "uso": "Ložnice je nahoře."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "bydlet",
+      "traduccion": "vivir (residir)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "bydlím",
+          "ejemplo": "Bydlím v novém bytě.",
+          "ejemplo_es": "Vivo en un piso nuevo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "bydlíš",
+          "ejemplo": "Bydlíš v Praze?",
+          "ejemplo_es": "¿Vives en Praga?"
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "bydlí",
+          "ejemplo": "Ona bydlí blízko centra.",
+          "ejemplo_es": "Ella vive cerca del centro."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "bydlíme",
+          "ejemplo": "Bydlíme v malém domě.",
+          "ejemplo_es": "Vivimos en una casa pequeña."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "bydlí",
+          "ejemplo": "Oni bydlí na koleji.",
+          "ejemplo_es": "Ellos viven en la residencia."
+        }
+      ]
+    },
+    {
+      "infinitivo": "ležet",
+      "traduccion": "estar tumbado / yacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "ležím",
+          "ejemplo": "Ležím na posteli.",
+          "ejemplo_es": "Estoy tumbado en la cama."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "ležíš",
+          "ejemplo": "Ležíš na gauči?",
+          "ejemplo_es": "¿Estás tumbado en el sofá?"
+        },
+        {
+          "persona": "On / Ona / Ono (él / ella / ello)",
+          "forma": "leží",
+          "ejemplo": "Kniha leží na stole.",
+          "ejemplo_es": "El libro está sobre la mesa."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "leží",
+          "ejemplo": "Klíče leží na židli.",
+          "ejemplo_es": "Las llaves están sobre la silla."
+        }
+      ]
+    },
+    {
+      "infinitivo": "stát",
+      "traduccion": "estar de pie / situado",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "stojím",
+          "ejemplo": "Stojím v kuchyni.",
+          "ejemplo_es": "Estoy de pie en la cocina."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "stojíš",
+          "ejemplo": "Stojíš v pokoji?",
+          "ejemplo_es": "¿Estás de pie en la habitación?"
+        },
+        {
+          "persona": "On / Ona / Ono (él / ella / ello)",
+          "forma": "stojí",
+          "ejemplo": "Lampa stojí v pokoji.",
+          "ejemplo_es": "La lámpara está en la habitación."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "stojí",
+          "ejemplo": "Židle stojí u stolu.",
+          "ejemplo_es": "Las sillas están junto a la mesa."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "byt",
+      "traduccion": "piso / apartamento",
+      "ipa": "/bɪt/",
+      "aprox": "bit",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "byty",
+      "ejemplo": "Mám malý byt v Praze.",
+      "ejemplo_es": "Tengo un piso pequeño en Praga."
+    },
+    {
+      "palabra": "pokoj",
+      "traduccion": "habitación / cuarto",
+      "ipa": "/ˈpokoj/",
+      "aprox": "pókoi",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "pokoje",
+      "ejemplo": "Tenhle pokoj je velký.",
+      "ejemplo_es": "Esta habitación es grande."
+    },
+    {
+      "palabra": "kuchyně",
+      "traduccion": "cocina",
+      "ipa": "/ˈkuxɪɲɛ/",
+      "aprox": "kújiñe",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kuchyně",
+      "ejemplo": "Kuchyně je čistá.",
+      "ejemplo_es": "La cocina está limpia."
+    },
+    {
+      "palabra": "koupelna",
+      "traduccion": "baño",
+      "ipa": "/ˈkoupɛlna/",
+      "aprox": "kóupelna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "koupelny",
+      "ejemplo": "Koupelna je malá.",
+      "ejemplo_es": "El baño es pequeño."
+    },
+    {
+      "palabra": "ložnice",
+      "traduccion": "dormitorio",
+      "ipa": "/ˈloʒɲɪtsɛ/",
+      "aprox": "lózhnitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ložnice",
+      "ejemplo": "Ložnice je tichá.",
+      "ejemplo_es": "El dormitorio es tranquilo."
+    },
+    {
+      "palabra": "postel",
+      "traduccion": "cama",
+      "ipa": "/ˈpostɛl/",
+      "aprox": "póstel",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "postele",
+      "ejemplo": "Postel je velmi pohodlná.",
+      "ejemplo_es": "La cama es muy cómoda."
+    },
+    {
+      "palabra": "židle",
+      "traduccion": "silla",
+      "ipa": "/ˈʒɪdlɛ/",
+      "aprox": "zhídle",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "židle",
+      "ejemplo": "Tady je nová židle.",
+      "ejemplo_es": "Aquí hay una silla nueva."
+    },
+    {
+      "palabra": "gauč",
+      "traduccion": "sofá",
+      "ipa": "/ɡautʃ/",
+      "aprox": "gauch",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "gauče",
+      "ejemplo": "V pokoji je velký gauč.",
+      "ejemplo_es": "En la habitación hay un sofá grande."
+    },
+    {
+      "palabra": "skříň",
+      "traduccion": "armario",
+      "ipa": "/skr̝iːɲ/",
+      "aprox": "skrzhíñ",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "skříně",
+      "ejemplo": "Skříň stojí v ložnici.",
+      "ejemplo_es": "El armario está en el dormitorio."
+    },
+    {
+      "palabra": "lampa",
+      "traduccion": "lámpara",
+      "ipa": "/ˈlampa/",
+      "aprox": "lámpa",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lampy",
+      "ejemplo": "Lampa stojí na stole.",
+      "ejemplo_es": "La lámpara está sobre la mesa."
+    },
+    {
+      "palabra": "okno",
+      "traduccion": "ventana",
+      "ipa": "/ˈokno/",
+      "aprox": "ókno",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "okna",
+      "ejemplo": "Okno je velké a čisté.",
+      "ejemplo_es": "La ventana es grande y limpia."
+    },
+    {
+      "palabra": "dveře",
+      "traduccion": "puerta",
+      "ipa": "/ˈdvɛr̝ɛ/",
+      "aprox": "dvérzhe",
+      "categoria": "Sustantivo",
+      "genero": "femenino plural",
+      "plural": "dveře",
+      "ejemplo": "Dveře jsou tady vlevo.",
+      "ejemplo_es": "La puerta está aquí a la izquierda."
+    },
+    {
+      "palabra": "klíč",
+      "traduccion": "llave",
+      "ipa": "/kliːtʃ/",
+      "aprox": "kliich",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "klíče",
+      "ejemplo": "Kde je můj klíč?",
+      "ejemplo_es": "¿Dónde está mi llave?"
+    },
+    {
+      "palabra": "taška",
+      "traduccion": "bolsa / bolso",
+      "ipa": "/ˈtaʃka/",
+      "aprox": "táshka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tašky",
+      "ejemplo": "Taška leží na židli.",
+      "ejemplo_es": "La bolsa está sobre la silla."
+    },
+    {
+      "palabra": "ležet",
+      "traduccion": "estar tumbado",
+      "ipa": "/ˈlɛʒɛt/",
+      "aprox": "lézhet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci chvíli ležet.",
+      "ejemplo_es": "Quiero estar tumbado un momento."
+    },
+    {
+      "palabra": "čistý",
+      "traduccion": "limpio",
+      "ipa": "/ˈtʃɪstiː/",
+      "aprox": "chístii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "čistí",
+      "ejemplo": "Byt je dnes čistý.",
+      "ejemplo_es": "El piso está limpio hoy."
+    },
+    {
+      "palabra": "tichý",
+      "traduccion": "tranquilo / silencioso",
+      "ipa": "/ˈcɪxiː/",
+      "aprox": "tíjii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "tiší",
+      "ejemplo": "Pokoj je velmi tichý.",
+      "ejemplo_es": "La habitación es muy tranquila."
+    },
+    {
+      "palabra": "světlý",
+      "traduccion": "luminoso / claro",
+      "ipa": "/ˈsvjɛtliː/",
+      "aprox": "sviétlii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "světlí",
+      "ejemplo": "Byt je velký a světlý.",
+      "ejemplo_es": "El piso es grande y luminoso."
+    },
+    {
+      "palabra": "nahoře",
+      "traduccion": "arriba",
+      "ipa": "/ˈnaɦor̝ɛ/",
+      "aprox": "nájorzhe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ložnice je nahoře.",
+      "ejemplo_es": "El dormitorio está arriba."
+    },
+    {
+      "palabra": "dole",
+      "traduccion": "abajo",
+      "ipa": "/ˈdolɛ/",
+      "aprox": "dóle",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kuchyně je dole.",
+      "ejemplo_es": "La cocina está abajo."
+    }
+  ],
+  "glosario_extra": {
+    "bytě": {
+      "traduccion": "piso (locativo)",
+      "ipa": "/ˈbɪcɛ/",
+      "aprox": "bítie"
+    },
+    "pokoji": {
+      "traduccion": "habitación (locativo)",
+      "ipa": "/ˈpokojɪ/",
+      "aprox": "pókoyi"
+    },
+    "kuchyni": {
+      "traduccion": "cocina (locativo)",
+      "ipa": "/ˈkuxɪɲɪ/",
+      "aprox": "kújiñi"
+    },
+    "koupelně": {
+      "traduccion": "baño (locativo)",
+      "ipa": "/ˈkoupɛlɲɛ/",
+      "aprox": "kóupelñe"
+    },
+    "ložnici": {
+      "traduccion": "dormitorio (locativo)",
+      "ipa": "/ˈloʒɲɪtsɪ/",
+      "aprox": "lózhnitsi"
+    },
+    "stole": {
+      "traduccion": "mesa (locativo)",
+      "ipa": "/ˈstolɛ/",
+      "aprox": "stóle"
+    },
+    "židli": {
+      "traduccion": "silla (locativo)",
+      "ipa": "/ˈʒɪdlɪ/",
+      "aprox": "zhídli"
+    },
+    "posteli": {
+      "traduccion": "cama (locativo)",
+      "ipa": "/ˈpostɛlɪ/",
+      "aprox": "pósteli"
+    },
+    "gauči": {
+      "traduccion": "sofá (locativo)",
+      "ipa": "/ˈɡautʃɪ/",
+      "aprox": "gáuchi"
+    },
+    "domě": {
+      "traduccion": "casa (locativo)",
+      "ipa": "/ˈdomɲɛ/",
+      "aprox": "dómñe"
+    },
+    "praze": {
+      "traduccion": "Praga (locativo)",
+      "ipa": "/ˈprazɛ/",
+      "aprox": "práze"
+    },
+    "klíče": {
+      "traduccion": "llaves",
+      "ipa": "/ˈkliːtʃɛ/",
+      "aprox": "klíiche"
+    },
+    "pohodlná": {
+      "traduccion": "cómoda",
+      "ipa": "/ˈpoɦodlnaː/",
+      "aprox": "pójodlnaa"
+    },
+    "vlevo": {
+      "traduccion": "a la izquierda",
+      "ipa": "/ˈvlɛvo/",
+      "aprox": "vlévo"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Bydlím v malém bytě.",
+      "es": "Vivo en un piso pequeño.",
+      "es_alt": [
+        "Vivo en un apartamento pequeño."
+      ],
+      "nota": "byt → v bytě en locativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kuchyně je dole a ložnice je nahoře.",
+      "es": "La cocina está abajo y el dormitorio está arriba.",
+      "es_alt": [
+        "Abajo está la cocina y arriba el dormitorio."
+      ],
+      "nota": "Adverbios de posición: dole / nahoře.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Koupelna je čistá.",
+      "es": "El baño está limpio.",
+      "es_alt": [
+        "El cuarto de baño está limpio."
+      ],
+      "nota": "koupelna es femenino → čistá.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tenhle pokoj je velký a světlý.",
+      "es": "Esta habitación es grande y luminosa.",
+      "es_alt": [
+        "Este cuarto es grande y luminoso."
+      ],
+      "nota": "pokoj es masculino → velký, světlý.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Bydlíme v tichém domě.",
+      "es": "Vivimos en una casa tranquila.",
+      "es_alt": [
+        "Vivimos en una casa silenciosa."
+      ],
+      "nota": "dům → v domě en locativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kniha leží na stole.",
+      "es": "El libro está sobre la mesa.",
+      "es_alt": [
+        "El libro descansa sobre la mesa."
+      ],
+      "nota": "stůl → na stole + leží.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Telefon leží na posteli.",
+      "es": "El teléfono está sobre la cama.",
+      "es_alt": [
+        "El móvil está en la cama."
+      ],
+      "nota": "postel → na posteli.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Taška leží na židli.",
+      "es": "La bolsa está sobre la silla.",
+      "es_alt": [
+        "El bolso está en la silla."
+      ],
+      "nota": "židle → na židli.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Lampa stojí na stole.",
+      "es": "La lámpara está sobre la mesa.",
+      "es_alt": [
+        "Hay una lámpara en la mesa."
+      ],
+      "nota": "Una lámpara está 'de pie' → stojí.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Skříň stojí v ložnici.",
+      "es": "El armario está en el dormitorio.",
+      "es_alt": [
+        "En el dormitorio hay un armario."
+      ],
+      "nota": "ložnice → v ložnici.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Stojím v kuchyni a piju kávu.",
+      "es": "Estoy de pie en la cocina y bebo café.",
+      "es_alt": [
+        "Estoy en la cocina tomando café."
+      ],
+      "nota": "kuchyně → v kuchyni.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Večer ležím na gauči a čtu knihu.",
+      "es": "Por la tarde estoy tumbado en el sofá y leo un libro.",
+      "es_alt": [
+        "Por la noche me tumbo en el sofá a leer."
+      ],
+      "nota": "gauč → na gauči.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Klíče leží na stole v pokoji.",
+      "es": "Las llaves están sobre la mesa en la habitación.",
+      "es_alt": [
+        "En la habitación, las llaves están sobre la mesa."
+      ],
+      "nota": "Doble locativo: na stole + v pokoji.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "V koupelně je velké okno.",
+      "es": "En el baño hay una ventana grande.",
+      "es_alt": [
+        "Hay una ventana grande en el baño."
+      ],
+      "nota": "koupelna → v koupelně.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kde leží můj klíč?",
+      "es": "¿Dónde está mi llave?",
+      "es_alt": [
+        "¿Dónde dejé mi llave?"
+      ],
+      "nota": "Pregunta directa con kde + leží.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Bydlíš v bytě, nebo v domě?",
+      "es": "¿Vives en un piso o en una casa?",
+      "es_alt": [
+        "¿Vives en apartamento o en casa?"
+      ],
+      "nota": "Contraste en locativo: v bytě vs. v domě.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga bydlet para yo",
+      "frase_con_hueco": "___ v novém bytě.",
+      "infinitivo": "bydlet",
+      "palabra_objetivo": "Bydlím",
+      "solucion": "Bydlím v novém bytě.",
+      "solucion_es": "Vivo en un piso nuevo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular de bydlet: bydlím."
+    },
+    {
+      "prompt": "Conjuga ležet para la tercera persona",
+      "frase_con_hueco": "Kniha ___ na stole.",
+      "infinitivo": "ležet",
+      "palabra_objetivo": "leží",
+      "solucion": "Kniha leží na stole.",
+      "solucion_es": "El libro está sobre la mesa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3ª persona singular de ležet: leží."
+    },
+    {
+      "prompt": "Conjuga stát para la lámpara",
+      "frase_con_hueco": "Lampa ___ v pokoji.",
+      "infinitivo": "stát",
+      "palabra_objetivo": "stojí",
+      "solucion": "Lampa stojí v pokoji.",
+      "solucion_es": "La lámpara está en la habitación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3ª persona singular de stát: stojí."
+    },
+    {
+      "prompt": "Conjuga ležet para yo",
+      "frase_con_hueco": "Večer ___ na posteli.",
+      "infinitivo": "ležet",
+      "palabra_objetivo": "ležím",
+      "solucion": "Večer ležím na posteli.",
+      "solucion_es": "Por la noche estoy tumbado en la cama.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona singular de ležet: ležím."
+    },
+    {
+      "prompt": "Conjuga bydlet para nosotros",
+      "frase_con_hueco": "___ v tichém domě.",
+      "infinitivo": "bydlet",
+      "palabra_objetivo": "Bydlíme",
+      "solucion": "Bydlíme v tichém domě.",
+      "solucion_es": "Vivimos en una casa tranquila.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1ª persona plural de bydlet: bydlíme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Bydlím v bytě.",
+      "orden": "Pasa la frase a forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nebydlím v bytě.",
+      "solucion_es": "No vivo en un piso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo: nebydlím.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Kniha leží na stole.",
+      "orden": "Convierte la afirmación en pregunta",
+      "etiqueta": "Afirmación → Pregunta",
+      "solucion": "Leží kniha na stole?",
+      "solucion_es": "¿Está el libro sobre la mesa?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En pregunta se puede anteponer el verbo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Stojím v kuchyni.",
+      "orden": "Cambia el lugar a 'v pokoji'",
+      "etiqueta": "Cambio de locativo",
+      "solucion": "Stojím v pokoji.",
+      "solucion_es": "Estoy de pie en la habitación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "v kuchyni → v pokoji.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Ležíš na gauči.",
+      "orden": "Cambia el sujeto a 'Já' (yo)",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Ležím na gauči.",
+      "solucion_es": "Estoy tumbado en el sofá.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "ležíš (tú) → ležím (yo).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga de ubicación en casa:",
+      "pasos": [
+        {
+          "prompt_es": "Vivo en un piso.",
+          "pista_es": "yo + bydlet",
+          "solucion": "Bydlím v bytě.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Estoy tumbado en la cama.",
+          "pista_es": "yo + ležet",
+          "solucion": "Ležím na posteli.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El libro está sobre la mesa.",
+          "pista_es": "kniha + leží",
+          "solucion": "Kniha leží na stole.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La lámpara está en la habitación.",
+          "pista_es": "lampa + stojí",
+          "solucion": "Lampa stojí v pokoji.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Le enseñas tu piso en Praga a un amigo checo y le explicas dónde está cada habitación y dónde dejas tus cosas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di en qué tipo de vivienda vives (byt o pokoj) usando bydlím.",
+        "keywords": [
+          "bydlím",
+          "bytě",
+          "pokoji"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica dónde está un objeto en locativo (na stole, v kuchyni o na židli).",
+        "keywords": [
+          "stole",
+          "kuchyni",
+          "židli",
+          "leží"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Tvůj nový byt je super! Kde bydlíš a kde je kuchyně?",
+    "turnos_locales": [
+      "Kuchyně je moc hezká! A kde leží tvoje kniha a telefon?",
+      "Všechno máš v pořádku! Stojí lampa u postele?",
+      "Děkuji za návštěvu, bydlíš na skvělém místě!"
+    ],
+    "ejemplo_nativo": "Bydlím v malém bytě. Kniha leží na stole a lampa stojí v pokoji.",
+    "ejemplo_nativo_es": "Vivo en un piso pequeño. El libro está sobre la mesa y la lámpara está en la habitación."
+  },
+  "nodos": [
+    {
+      "id": "cs-u16-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u16-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u16-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u16-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u16-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Le enseñas tu piso en Praga a un amigo checo y le explicas dónde está cada habitación y dónde dejas tus cosas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di en qué tipo de vivienda vives (byt o pokoj) usando bydlím.",
+            "keywords": [
+              "bydlím",
+              "bytě",
+              "pokoji"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica dónde está un objeto en locativo (na stole, v kuchyni o na židli).",
+            "keywords": [
+              "stole",
+              "kuchyni",
+              "židli",
+              "leží"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Tvůj nový byt je super! Kde bydlíš a kde je kuchyně?",
+        "turnos_locales": [
+          "Kuchyně je moc hezká! A kde leží tvoje kniha a telefon?",
+          "Všechno máš v pořádku! Stojí lampa u postele?",
+          "Děkuji za návštěvu, bydlíš na skvělém místě!"
+        ],
+        "ejemplo_nativo": "Bydlím v malém bytě. Kniha leží na stole a lampa stojí v pokoji.",
+        "ejemplo_nativo_es": "Vivo en un piso pequeño. El libro está sobre la mesa y la lámpara está en la habitación."
+      }
+    }
+  ]
+}
