@@ -1,4 +1,4 @@
-const OFFLINE_CACHE_NAME = "Luilingo-offline-v1";
+const OFFLINE_CACHE_NAME = "Luilingo-offline-v2";
 
 const GEMINI_PROXY_URL = "https://luilingo-proxy.lmartineztorralba183.workers.dev";
 
@@ -902,22 +902,123 @@ function applyTranslations() {
   refreshCourseSelectorLabels();
 }
 
+let swRefreshing = false;
+let forceUpdateInProgress = false;
+
+function normalizeAppCacheKey(rawUrl) {
+  const url = new URL(rawUrl, window.location.href);
+  let pathname = url.pathname;
+  if (pathname.endsWith("/")) pathname += "index.html";
+  return `${url.origin}${pathname}`;
+}
+
+function triggerReloadOnce() {
+  if (swRefreshing) return;
+  swRefreshing = true;
+  window.location.reload();
+}
+
+function waitForWorkerActivation(worker, timeoutMs = 4500) {
+  return new Promise((resolve) => {
+    if (!worker || worker.state === "activated" || worker.state === "redundant") {
+      resolve(worker?.state === "activated");
+      return;
+    }
+    let settled = false;
+    const done = (val) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      worker.removeEventListener("statechange", onState);
+      resolve(val);
+    };
+    const onState = () => {
+      if (worker.state === "installed") {
+        try { worker.postMessage({ type: "SKIP_WAITING" }); } catch (e) {}
+      } else if (worker.state === "activated") {
+        done(true);
+      } else if (worker.state === "redundant") {
+        done(false);
+      }
+    };
+    const timer = setTimeout(() => done(false), timeoutMs);
+    worker.addEventListener("statechange", onState);
+    if (worker.state === "installed") {
+      try { worker.postMessage({ type: "SKIP_WAITING" }); } catch (e) {}
+    }
+  });
+}
+
+async function forceAppUpdate() {
+  if (forceUpdateInProgress) return;
+  if (!navigator.onLine) return showToast("Offline", "warn");
+
+  forceUpdateInProgress = true;
+  const btn = document.getElementById("btn-force-update");
+  if (btn) btn.disabled = true;
+
+  try {
+    // 1. Revalida activamente el app shell y los índices del curso en caché normalizada
+    if ("caches" in window) {
+      const cache = await caches.open(OFFLINE_CACHE_NAME);
+      const shellUrls = ["./index.html", "./styles.css", "./app.js", "./manifest.json", "./idiomas/cursos.json"];
+      if (state.activeCourseBase) shellUrls.push(`./${state.activeCourseBase}/index.json`);
+      await Promise.all(shellUrls.map(async (u) => {
+        try {
+          const res = await fetch(u, { cache: "no-cache" });
+          if (res && res.ok) await cache.put(normalizeAppCacheKey(u), res.clone());
+        } catch (e) {}
+      }));
+    }
+
+    // 2. Busca nuevo Service Worker y espera a que se active antes de recargar
+    if ("serviceWorker" in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(async (reg) => {
+        try {
+          await reg.update();
+          const pending = reg.waiting || reg.installing;
+          if (pending) await waitForWorkerActivation(pending, 4500);
+        } catch (e) {}
+      }));
+    }
+
+    triggerReloadOnce();
+  } finally {
+    forceUpdateInProgress = false;
+    if (btn) btn.disabled = false;
+  }
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
   state.contentDict = loadContentDict(state.uiLang);
   applyTheme(state.uiTheme);
   applyTranslations();
 
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
-      .then((reg) => reg.update())
-      .catch(() => {});
-
-    let refreshing = false;
+    const hadController = Boolean(navigator.serviceWorker.controller);
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (refreshing) return;
-      refreshing = true;
-      window.location.reload();
+      if (!hadController && !forceUpdateInProgress) return;
+      triggerReloadOnce();
     });
+
+    navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" })
+      .then((reg) => {
+        if (reg.waiting) {
+          try { reg.waiting.postMessage({ type: "SKIP_WAITING" }); } catch (e) {}
+        }
+        reg.addEventListener("updatefound", () => {
+          const installing = reg.installing;
+          if (!installing) return;
+          installing.addEventListener("statechange", () => {
+            if (installing.state === "installed" && navigator.serviceWorker.controller) {
+              try { installing.postMessage({ type: "SKIP_WAITING" }); } catch (e) {}
+            }
+          });
+        });
+        return reg.update();
+      })
+      .catch(() => {});
   }
 
   if ("speechSynthesis" in window) {
@@ -1056,7 +1157,7 @@ async function downloadCourseOffline() {
       const batch = urls.slice(i, i + 5);
       await Promise.all(batch.map(async (url) => {
         const res = await fetch(url, { cache: "no-cache" });
-        if (res.ok) await cache.put(url, res.clone());
+        if (res.ok) await cache.put(normalizeAppCacheKey(url), res.clone());
         done++;
         if (btn) btn.textContent = `⏳ ${done}/${urls.length}...`;
       }));
@@ -1499,7 +1600,7 @@ function activateMainTab(tabId) {
   el.tabs.forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
   el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
   if (tabId === "path-view") {
-    requestAnimationFrame(drawCurvedPathLines);
+    scheduleCurvedPathRedraw();
   } else if (tabId === "review-view") {
     state.srsPracticeAll = false;
     renderSRSView(true);
@@ -1991,25 +2092,50 @@ function hideWordTooltip() {
 // RUTA VISUAL CON CURVAS SVG Y GUÍA
 // =========================================================================
 
+let curvedPathRafId = 0;
+let lastViewportWidth = typeof window !== "undefined" ? window.innerWidth : 0;
+
+function scheduleCurvedPathRedraw() {
+  if (curvedPathRafId) return;
+  curvedPathRafId = requestAnimationFrame(() => {
+    curvedPathRafId = 0;
+    lastViewportWidth = window.innerWidth;
+    drawCurvedPathLines();
+  });
+}
+
 function drawCurvedPathLines() {
-  document.querySelectorAll(".nodes-path").forEach(pathDiv => {
+  const pathDivs = Array.from(document.querySelectorAll(".nodes-path"));
+  if (!pathDivs.length) return;
+
+  // Fase 1 (solo lecturas geométricas): evita layout thrashing entre unidades y nodos
+  const measurements = [];
+  for (let pIdx = 0; pIdx < pathDivs.length; pIdx++) {
+    const pathDiv = pathDivs[pIdx];
     const svg = pathDiv.querySelector(".path-svg");
     const wrappers = Array.from(pathDiv.querySelectorAll(".node-wrapper"));
-    if (!svg || wrappers.length < 2) return;
+    if (!svg || wrappers.length < 2) continue;
 
     const pRect = pathDiv.getBoundingClientRect();
-    if (pRect.width === 0 || pRect.height === 0) return;
+    if (pRect.width === 0 || pRect.height === 0) continue;
 
-    svg.setAttribute("viewBox", `0 0 ${pRect.width} ${pRect.height}`);
     const points = wrappers.map(w => {
       const btn = w.querySelector(".node-btn");
       const r = (btn || w).getBoundingClientRect();
       return {
         x: (r.left - pRect.left) + r.width / 2,
         y: (r.top - pRect.top) + r.height / 2,
-        completed: btn?.classList.contains("completed")
+        completed: Boolean(btn?.classList.contains("completed"))
       };
     });
+
+    measurements.push({ svg, width: pRect.width, height: pRect.height, points });
+  }
+
+  // Fase 2 (solo escrituras DOM): actualiza cada SVG sin forzar reflujos intermedios
+  for (let mIdx = 0; mIdx < measurements.length; mIdx++) {
+    const { svg, width, height, points } = measurements[mIdx];
+    const viewBox = `0 0 ${width.toFixed(1)} ${height.toFixed(1)}`;
 
     let pathsHtml = "";
     for (let i = 0; i < points.length - 1; i++) {
@@ -2023,8 +2149,15 @@ function drawCurvedPathLines() {
         pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round" />`;
       }
     }
-    svg.innerHTML = pathsHtml;
-  });
+
+    if (svg.getAttribute("viewBox") !== viewBox) {
+      svg.setAttribute("viewBox", viewBox);
+    }
+    if (svg.dataset.lastPaths !== pathsHtml) {
+      svg.innerHTML = pathsHtml;
+      svg.dataset.lastPaths = pathsHtml;
+    }
+  }
 }
 
 function renderRoadmap() {
@@ -2157,7 +2290,7 @@ function renderRoadmap() {
     el.roadmapContainer.appendChild(secDiv);
   });
 
-  requestAnimationFrame(drawCurvedPathLines);
+  scheduleCurvedPathRedraw();
 }
 
 async function openUnitGuide(unitMeta) {
@@ -5260,8 +5393,11 @@ function updateBadges() {
 // === EVENTOS ===
 function setupEventListeners() {
   window.addEventListener("resize", () => {
+    const currentWidth = window.innerWidth;
+    if (currentWidth === lastViewportWidth) return;
+    lastViewportWidth = currentWidth;
     if (document.getElementById("path-view")?.classList.contains("active")) {
-      requestAnimationFrame(drawCurvedPathLines);
+      scheduleCurvedPathRedraw();
     }
   });
 
@@ -5352,14 +5488,7 @@ function setupEventListeners() {
     renderWordBankUI();
   });
 
-  document.getElementById("btn-force-update")?.addEventListener("click", async () => {
-    if (!navigator.onLine) return showToast("Offline", "warn");
-    if ("serviceWorker" in navigator) {
-      const regs = await navigator.serviceWorker.getRegistrations();
-      await Promise.all(regs.map(r => r.update()));
-    }
-    window.location.reload();
-  });
+  document.getElementById("btn-force-update")?.addEventListener("click", forceAppUpdate);
 
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
