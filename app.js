@@ -1660,25 +1660,47 @@ function getKnownAndLoadedVocab() {
 }
 
 // =========================================================================
-// DETECCIÓN DE PALABRAS DESCONOCIDAS + ENRIQUECIMIENTO DE GLOSARIO
+// TOKENIZACIÓN UNICODE UNIFICADA + DETECCIÓN DE PALABRAS DESCONOCIDAS
 // =========================================================================
+
+const UNICODE_EDGE_PUNCT_RE = /^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu;
+const UNICODE_WORD_PART_RE = /^([^\p{L}\p{N}]*)([\p{L}\p{N}](?:[\p{L}\p{N}'’\-]*[\p{L}\p{N}])?)([^\p{L}\p{N}]*)$/u;
+
+function normalizeApostrophes(str) {
+  return String(str || "").replace(/[’‘`´]/g, "'");
+}
+
+function cleanToken(w) {
+  return normalizeApostrophes(w).replace(UNICODE_EDGE_PUNCT_RE, "");
+}
+
+function splitTokenPunctuation(rawPart) {
+  const str = String(rawPart || "");
+  const m = str.match(UNICODE_WORD_PART_RE);
+  if (!m) return { leadPunct: "", coreWord: "", trailPunct: str };
+  return { leadPunct: m[1] || "", coreWord: m[2] || "", trailPunct: m[3] || "" };
+}
+
+function tokenizeWords(str) {
+  if (!str) return [];
+  const out = [];
+  normalizeApostrophes(str).split(/[\s/().,;!?¿¡—–]+/).forEach(tok => {
+    const clean = cleanToken(tok).toLowerCase();
+    if (clean) out.push(clean);
+  });
+  return out;
+}
 
 function getKnownWordsSet() {
   const known = new Set();
-  const addTokens = (str) => {
-    if (!str) return;
-    String(str).replace(/[’']/g, "'").toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(tok => {
-      const clean = cleanToken(tok);
-      if (clean) known.add(clean);
-    });
-  };
+  const addTokens = (str) => tokenizeWords(str).forEach(tok => known.add(tok));
 
   const suffixes = getLangRules().sufijos_flexion || ["s", "es"];
 
   state.vocabList.forEach(v => {
     addTokens(v.palabra);
     if (v.plural) addTokens(v.plural);
-    const base = (v.palabra || "").replace(/[’']/g, "'").trim().toLowerCase();
+    const base = cleanToken(v.palabra).toLowerCase();
     if (base && !base.includes(" ") && base.length > 2) {
       suffixes.forEach(suf => known.add(`${base}${suf}`));
     }
@@ -1695,8 +1717,8 @@ function getKnownWordsSet() {
 
   const contractions = getLangRules().contracciones || {};
   Object.entries(contractions).forEach(([shortForm, fullForm]) => {
-    const parts = fullForm.split(/\s+/);
-    if (parts.every(p => known.has(p))) known.add(shortForm.replace(/[’']/g, "'"));
+    const parts = tokenizeWords(fullForm);
+    if (parts.length && parts.every(p => known.has(p))) known.add(normalizeApostrophes(shortForm).toLowerCase());
   });
 
   return known;
@@ -1791,15 +1813,14 @@ function buildGlossaryForSentence(sentence) {
   });
 
   // Indexa palabras clave de expresiones de varias palabras presentes en la frase (ej. "v pořádku")
-  const sentenceLow = sentence.replace(/[’']/g, "'").toLowerCase();
+  const sentenceLow = normalizeApostrophes(sentence).toLowerCase();
   const phraseWordMap = {};
   loadedVocab.forEach(v => {
-    const phrase = (v.palabra || "").replace(/[’']/g, "'").trim();
+    const phrase = normalizeApostrophes(v.palabra).trim();
     const phraseLow = phrase.toLowerCase();
     if (!phraseLow.includes(" ") || !v.traduccion || v.traduccion.startsWith("(")) return;
     if (!sentenceLow.includes(phraseLow)) return;
-    phraseLow.split(/\s+/).forEach(w => {
-      const cw = cleanToken(w);
+    tokenizeWords(phraseLow).forEach(cw => {
       if (cw.length >= 3 && !phraseWordMap[cw]) {
         phraseWordMap[cw] = {
           traduccion: `${phrase} → ${v.traduccion}`,
@@ -1817,11 +1838,9 @@ function buildGlossaryForSentence(sentence) {
 
   const activeUnitVocab = state.activeUnit?.vocabulario || [];
   const glosario = {};
-  sentence.split(/\s+/).forEach(tok => {
-    const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
-    if (!clean) return;
-    const unitHit = activeUnitVocab.find(v => (v.palabra || "").replace(/[’']/g, "'").toLowerCase() === clean);
-    const hit = unitHit || loadedVocab.find(v => v.palabra.replace(/[’']/g, "'").toLowerCase() === clean);
+  tokenizeWords(sentence).forEach(clean => {
+    const unitHit = activeUnitVocab.find(v => normalizeApostrophes(v.palabra).toLowerCase() === clean);
+    const hit = unitHit || loadedVocab.find(v => normalizeApostrophes(v.palabra).toLowerCase() === clean);
     if (hit && hit.traduccion && !hit.traduccion.startsWith("(") && (hit.ipa || hit.categoria !== "Descubierta")) {
       glosario[clean] = {
         traduccion: hit.traduccion,
@@ -1853,7 +1872,7 @@ function registerPendingDiscoveredWord(rawWord, entry) {
   // Si la palabra pertenece a una expresión multipalabra del vocabulario (ej. "v pořádku"), guarda la expresión canónica
   if (entry && typeof entry === "object" && entry._sourceVocab && entry._sourceVocab.palabra) {
     const src = entry._sourceVocab;
-    const phraseKey = src.palabra.replace(/[’']/g, "'").trim().toLowerCase();
+    const phraseKey = normalizeApostrophes(src.palabra).trim().toLowerCase();
     if (phraseKey && !state.pendingDiscoveredWords.has(phraseKey) && src.traduccion && !src.traduccion.startsWith("(")) {
       state.pendingDiscoveredWords.set(phraseKey, {
         palabra: src.palabra.trim(),
@@ -1870,12 +1889,12 @@ function registerPendingDiscoveredWord(rawWord, entry) {
     return;
   }
 
-  const clean = cleanToken(rawWord).replace(/[’']/g, "'");
+  const clean = cleanToken(rawWord);
   const low = clean.toLowerCase();
   if (!low || state.pendingDiscoveredWords.has(low)) return;
 
   const unitMatch = (state.activeUnit?.vocabulario || []).find(
-    v => (v.palabra || "").replace(/[’']/g, "'").toLowerCase() === low
+    v => normalizeApostrophes(v.palabra).toLowerCase() === low
   );
   const rich = unitMatch
     || ((entry && typeof entry === "object" && (entry.ipa || entry.ejemplo || entry.categoria))
@@ -1904,7 +1923,7 @@ function registerPendingDiscoveredWord(rawWord, entry) {
 function enrichSavedVocabFromGlossary() {
   let changed = false;
   state.vocabList = state.vocabList.map(v => {
-    const low = (v.palabra || "").replace(/[’']/g, "'").toLowerCase();
+    const low = normalizeApostrophes(v.palabra).toLowerCase();
     const rich = getGlossaryEntry(low);
     if (!rich) return v;
 
@@ -1959,25 +1978,17 @@ function commitPendingDiscoveredWords() {
   }
 }
 
-function renderInteractiveSentence(container, sentence, glosario = {}, trackNew = true) {
-  container.innerHTML = "";
-  const mergedGlossary = { ...buildGlossaryForSentence(sentence), ...(glosario || {}) };
-  const knownSet = getKnownWordsSet();
-  let wordIdx = 0;
-
-  sentence.split(/(\s+)/).forEach(part => {
+function appendInteractiveSegment(container, text, mergedGlossary, knownSet, trackNew, wordCounter) {
+  String(text || "").split(/(\s+)/).forEach(part => {
+    if (!part) return;
     if (/^\s+$/.test(part)) { container.appendChild(document.createTextNode(part)); return; }
-    const match = part.match(/^([¿?¡!"'«»().,;:]*)(.*?)([¿?¡!"'«»().,;:]*)$/);
-    const leadPunct = match ? match[1] : "";
-    const coreWord = match ? match[2] : part;
-    const trailPunct = match ? match[3] : "";
+    const { leadPunct, coreWord, trailPunct } = splitTokenPunctuation(part);
     if (leadPunct) container.appendChild(document.createTextNode(leadPunct));
-
     if (coreWord) {
-      const lookupKey = coreWord.replace(/[’']/g, "'").toLowerCase();
+      const lookupKey = normalizeApostrophes(coreWord).toLowerCase();
       const entry = mergedGlossary[lookupKey] || null;
-      const isNew = !isWordKnownByUser(coreWord, knownSet, wordIdx === 0);
-      wordIdx++;
+      const isNew = !isWordKnownByUser(coreWord, knownSet, wordCounter.index === 0);
+      wordCounter.index++;
       if (isNew && trackNew) registerPendingDiscoveredWord(coreWord, entry);
 
       const span = document.createElement("span");
@@ -1993,41 +2004,23 @@ function renderInteractiveSentence(container, sentence, glosario = {}, trackNew 
   });
 }
 
+function renderInteractiveSentence(container, sentence, glosario = {}, trackNew = true) {
+  container.innerHTML = "";
+  const mergedGlossary = { ...buildGlossaryForSentence(sentence), ...(glosario || {}) };
+  const knownSet = getKnownWordsSet();
+  appendInteractiveSegment(container, sentence, mergedGlossary, knownSet, trackNew, { index: 0 });
+}
+
 function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "") {
   container.innerHTML = "";
   const cleanText = sentenceWithBlank.replace(/\s+([.,!?;:])/g, "$1");
   const segments = cleanText.split("___");
   const mergedGlossary = buildGlossaryForSentence(cleanText.replace(/___/g, " "));
   const knownSet = getKnownWordsSet();
-  let wordIdx = 0;
+  const wordCounter = { index: 0 };
 
   segments.forEach((seg, sIdx) => {
-    seg.split(/(\s+)/).forEach(part => {
-      if (!part) return;
-      if (/^\s+$/.test(part)) { container.appendChild(document.createTextNode(part)); return; }
-      const match = part.match(/^([¿?¡!"'«»().,;:]*)(.*?)([¿?¡!"'«»().,;:]*)$/);
-      const leadPunct = match ? match[1] : "";
-      const coreWord = match ? match[2] : part;
-      const trailPunct = match ? match[3] : "";
-      if (leadPunct) container.appendChild(document.createTextNode(leadPunct));
-      if (coreWord) {
-        const lookupKey = coreWord.replace(/[’']/g, "'").toLowerCase();
-        const entry = mergedGlossary[lookupKey] || null;
-        const isNew = !isWordKnownByUser(coreWord, knownSet, wordIdx === 0);
-        wordIdx++;
-        if (isNew) registerPendingDiscoveredWord(coreWord, entry);
-
-        const span = document.createElement("span");
-        span.className = isNew ? "word-token word-new" : "word-token";
-        span.textContent = coreWord;
-        span.addEventListener("click", (e) => {
-          e.stopPropagation();
-          showWordTooltip(span, entry, coreWord, isNew);
-        });
-        container.appendChild(span);
-      }
-      if (trailPunct) container.appendChild(document.createTextNode(trailPunct));
-    });
+    appendInteractiveSegment(container, seg, mergedGlossary, knownSet, true, wordCounter);
 
     if (sIdx < segments.length - 1) {
       if (infinitivo) {
@@ -2311,10 +2304,10 @@ async function openUnitGuide(unitMeta) {
       ${rulesHtml}
       ${verbsHtml}
       ${unit.teoria?.conectores?.length ? `
-        <h4 style="font-size:0.85rem; color:var(--accent); margin:1rem 0 0.4rem;">${t("nb_connectors")}</h4>
+        <h4 class="guide-section-title">${t("nb_connectors")}</h4>
         ${unit.teoria.conectores.map(con => `
-          <div style="padding:0.5rem 0; border-bottom:1px solid var(--border); font-size:0.88rem;">
-            <strong>${escapeHtml(con.palabra)}</strong> <span style="color:var(--text-muted);">(${escapeHtml(trContent(con.funcion))})</span> — "${escapeHtml(con.uso)}"
+          <div class="guide-connector-row">
+            <strong>${escapeHtml(con.palabra)}</strong> <span class="muted-text">(${escapeHtml(trContent(con.funcion))})</span> — "${escapeHtml(con.uso)}"
           </div>
         `).join("")}
       ` : ""}
@@ -2328,14 +2321,14 @@ async function openUnitGuide(unitMeta) {
 function renderVerbsTablesHtml(unit) {
   if (Array.isArray(unit.verbos) && unit.verbos.length) {
     return unit.verbos.map(vb => `
-      <h4 style="font-size:0.85rem; color:var(--accent); margin:0.9rem 0 0.35rem;">
+      <h4 class="guide-section-title">
         ${escapeHtml(vb.infinitivo)} ${vb.traduccion ? `(${escapeHtml(trContent(vb.traduccion))})` : ""} ${vb.tiempo ? `· ${escapeHtml(translateMetaTerm(vb.tiempo))}` : ""}
       </h4>
       <table class="conj-table">
         <tbody>
           ${(vb.formas || []).map(f => `
             <tr>
-              <td style="color:var(--text-muted);">${escapeHtml(translatePersonLabel(f.persona))}</td>
+              <td class="muted-text">${escapeHtml(translatePersonLabel(f.persona))}</td>
               <td><span class="ending-part">${escapeHtml(f.forma)}</span></td>
               <td>${escapeHtml(f.ejemplo || "")}</td>
             </tr>
@@ -2347,12 +2340,12 @@ function renderVerbsTablesHtml(unit) {
 
   if (unit.teoria?.tabla_verbo?.conjugaciones?.length) {
     return `
-      <h4 style="font-size:0.85rem; color:var(--accent); margin-bottom:0.4rem;">${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
+      <h4 class="guide-section-title">${escapeHtml(unit.teoria.tabla_verbo.infinitivo)}</h4>
       <table class="conj-table">
         <tbody>
           ${unit.teoria.tabla_verbo.conjugaciones.map(c => `
             <tr>
-              <td style="color:var(--text-muted);">${escapeHtml(translatePersonLabel(c.persona))}</td>
+              <td class="muted-text">${escapeHtml(translatePersonLabel(c.persona))}</td>
               <td>${formatConjugationCell(unit.teoria.tabla_verbo.raiz, c.terminacion)}</td>
               <td>${escapeHtml(c.ejemplo)}</td>
             </tr>
@@ -3162,17 +3155,17 @@ function renderBlockRulesHtml(unit, node) {
 
   if (rules.length) {
     return `
-      <div class="briefing-rules" style="margin:0.85rem 0; display:flex; flex-direction:column; gap:0.6rem;">
+      <div class="briefing-rules rule-cards-stack">
         ${rules.map(r => `
-          <div style="background:rgba(139,92,246,0.12); border:1px solid rgba(139,92,246,0.35); border-radius:12px; padding:0.8rem 0.95rem;">
-            <div style="font-weight:700; margin-bottom:0.3rem;">💡 ${escapeHtml(trContent(r.titulo || ""))}</div>
-            ${r.formula ? `<div style="font-size:0.9rem; margin-bottom:0.35rem;"><strong>${escapeHtml(lblFormula)}:</strong> <code>${escapeHtml(trContent(r.formula))}</code></div>` : ""}
+          <div class="rule-card">
+            <div class="rule-card-title">💡 ${escapeHtml(trContent(r.titulo || ""))}</div>
+            ${r.formula ? `<div class="rule-card-formula"><strong>${escapeHtml(lblFormula)}:</strong> <code>${escapeHtml(trContent(r.formula))}</code></div>` : ""}
             ${(r.ejemplos || []).length ? `
-              <ul style="margin:0.25rem 0 0 1.1rem; padding:0; font-size:0.88rem; opacity:0.92;">
+              <ul class="rule-card-examples">
                 ${r.ejemplos.map(ej => `<li>${escapeHtml(trContent(ej))}</li>`).join("")}
               </ul>
             ` : ""}
-            ${r.excepcion ? `<div style="font-size:0.84rem; margin-top:0.4rem; color:#fbbf24;">⚠️ <strong>${escapeHtml(lblExcep)}:</strong> ${escapeHtml(trContent(r.excepcion))}</div>` : ""}
+            ${r.excepcion ? `<div class="rule-card-exception">⚠️ <strong>${escapeHtml(lblExcep)}:</strong> ${escapeHtml(trContent(r.excepcion))}</div>` : ""}
           </div>
         `).join("")}
       </div>
@@ -3181,7 +3174,7 @@ function renderBlockRulesHtml(unit, node) {
 
   if (unit?.teoria?.regla_clave) {
     return `
-      <div style="background:rgba(59,130,246,0.1); border:1px solid rgba(59,130,246,0.3); border-radius:12px; padding:0.75rem 0.9rem; margin:0.85rem 0; font-size:0.9rem;">
+      <div class="rule-card-key">
         💡 ${escapeHtml(trContent(unit.teoria.regla_clave))}
       </div>
     `;
@@ -3222,7 +3215,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
       `).join("")}
     </div>
     ${verbsToShow.length ? renderVerbsTablesHtml({ verbos: verbsToShow }) : ""}
-    <button id="btn-start-from-briefing" class="btn-primary full-btn" style="margin-top:1.15rem;">${t("btn_continue")} (${state.activeExercises.length})</button>
+    <button id="btn-start-from-briefing" class="btn-primary full-btn briefing-start-btn">${t("btn_continue")} (${state.activeExercises.length})</button>
   `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
@@ -3354,16 +3347,16 @@ async function finishPlacementTest() {
 
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🚀</div>
-      <h3 style="margin-bottom:0.35rem;">${escapeHtml(t("placement_passed_title"))} (${state.sessionHits}/${total})</h3>
+      <h3 class="summary-title">${escapeHtml(t("placement_passed_title"))} (${state.sessionHits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("placement_passed_desc", { u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
-      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:0.8rem;">${t("back_to_path")}</button>
+      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🎯</div>
-      <h3 style="margin-bottom:0.35rem;">${escapeHtml(t("placement_failed_title"))} (${state.sessionHits}/${total})</h3>
+      <h3 class="summary-title">${escapeHtml(t("placement_failed_title"))} (${state.sessionHits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("placement_failed_desc", { min: minPass, total }))}</p>
-      <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:0.8rem;">
+      <div class="summary-actions summary-actions-mt">
         <button id="btn-placement-retry" class="btn-primary full-btn">${t("placement_retry")}</button>
         <button id="btn-summary-done" class="btn-secondary full-btn">${t("back_to_path")}</button>
       </div>
@@ -3553,7 +3546,7 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 
   el.phaseSummary.innerHTML = `
     <div class="celebrate-trophy">${trophy}</div>
-    <h3 style="font-size:1.3rem; margin-bottom:0.25rem;">${escapeHtml(title)}</h3>
+    <h3 class="summary-title-lg">${escapeHtml(title)}</h3>
     <p class="modal-desc">${escapeHtml(getLocalizedNodeTitle(state.activeNode))}${state.isRetryPass ? " · ✓" : ""}</p>
     <div class="summary-stats-grid">
       <div class="stat-card stat-green">
@@ -3569,7 +3562,7 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
         <div class="stat-label">${t("stat_new")}</div>
       </div>
     </div>
-    <div style="display:flex; flex-direction:column; gap:0.65rem;">
+    <div class="summary-actions">
       ${hasMoreRounds ? `<button id="btn-next-round-now" class="btn-primary full-btn">${t("next_round_btn", { a: doneR + 1, b: totalR })}</button>` : ""}
       <button id="btn-summary-done" class="${hasMoreRounds ? "btn-secondary" : "btn-primary"} full-btn">${t("back_to_path")}</button>
     </div>
@@ -4307,10 +4300,6 @@ function countDiacriticMismatches(userStr, solStr) {
   return hasDiacriticMismatch(userStr, solStr) ? 1 : 0;
 }
 
-function cleanToken(w) {
-  return String(w || "").replace(/^[¿?¡!"'«»().,;:]+|[¿?¡!"'«»().,;:]+$/g, "");
-}
-
 function levenshtein(a, b) {
   const m = a.length, n = b.length;
   const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
@@ -4674,7 +4663,7 @@ async function checkAnswer() {
       if (!state.isRetryPass) state.sessionHits++;
       el.feedbackPanel.classList.add("correct");
       el.feedbackTitle.textContent = t("exact_ok");
-      el.diffOutput.innerHTML = `<div style="font-size:0.84rem; color:var(--text-muted);">"${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
+      el.diffOutput.innerHTML = `<div class="feedback-user-echo">"${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
       el.feedbackExplanation.innerHTML = ruleHtml;
       renderNativeBox("", "");
       return;
@@ -5018,8 +5007,8 @@ function finishChatSession(summaryEs, nativeExample, nativeExampleEs = "") {
   el.chatControlsRow.classList.add("hidden");
   el.chatFeedback.classList.remove("hidden");
   el.chatFeedback.innerHTML = `
-    <div style="font-weight:700; margin-bottom:0.35rem;">✅ ${t("btn_finish_lesson")}</div>
-    <div style="font-size:0.9rem; margin-bottom:0.5rem;">${escapeHtml(trContent(summaryEs || ""))}</div>
+    <div class="feedback-chat-title">✅ ${t("btn_finish_lesson")}</div>
+    <div class="feedback-chat-body">${escapeHtml(trContent(summaryEs || ""))}</div>
     ${nativeExample ? renderSolAudioRow(nativeExample, state.course.idioma_codigo, false, nativeExampleEs) : ""}
   `;
   el.btnFinishNode.classList.remove("hidden");
@@ -5384,21 +5373,21 @@ function handleSRSResult(card, evalResult, userText = "") {
       : (evalResult.isDiacriticOnly ? `${t("almost_accents_retry")} (${t("box_label", { n: 1 })})` : `❌ ${t("box_label", { n: 1 })}`);
 
   const usedSynonym = status === "correcto" && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
-  const diffSection = evalResult.diffHtml ? `<div style="margin-bottom:0.35rem;">${evalResult.diffHtml}</div>` : "";
+  const diffSection = evalResult.diffHtml ? `<div class="srs-diff-wrap">${evalResult.diffHtml}</div>` : "";
   const diagSection = (evalResult.items && evalResult.items.length)
-    ? `<ul class="diag-list" style="margin-top:0.5rem;">${evalResult.items.map(it => `<li>${it}</li>`).join("")}</ul>`
+    ? `<ul class="diag-list srs-diag-list">${evalResult.items.map(it => `<li>${it}</li>`).join("")}</ul>`
     : "";
 
   fb.innerHTML = `
     <div class="feedback-header"><h4>${headerTitle}</h4></div>
     ${diffSection}
     ${renderSolAudioRow(card.target, card.langCode)}
-    <div style="font-size:0.88rem; color:var(--text-muted); margin-top:0.35rem;">
-      ${usedSynonym ? `<span style="color:var(--success);">✓ "${escapeHtml(userText)}" · </span>` : ""}
+    <div class="srs-meta-row">
+      ${usedSynonym ? `<span class="srs-synonym-ok">✓ "${escapeHtml(userText)}" · </span>` : ""}
       ${escapeHtml(trContent(card.spanish))} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
     ${diagSection}
-    <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">${t("btn_next")}</button>
+    <button id="btn-srs-next" class="btn-primary full-btn srs-next-btn">${t("btn_next")}</button>
   `;
   document.getElementById("btn-srs-next").addEventListener("click", () => {
     state.srsIndex++;
