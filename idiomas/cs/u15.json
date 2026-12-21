@@ -1,0 +1,761 @@
+{
+  "id": "cs-u15",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 15: Compras, precios y números hasta 1000",
+  "descripcion": "Aprende a preguntar precios, usar números altos y comprar ropa y comida.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para preguntar precios utilizamos la estructura 'Kolik to stojí?' (¿Cuánto cuesta?). Los precios grandes se combinan sumando las centenas, decenas y unidades exactamente igual que en español.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Preguntar precios y cantidades",
+        "formula": "Kolik + stojí + [sustantivo]?",
+        "ejemplos": [
+          "Kolik to stojí? (¿Cuánto cuesta esto?)",
+          "Kolik stojí chléb? (¿Cuánto cuesta el pan?)"
+        ],
+        "excepcion": "El verbo stát cambia según si el objeto es singular o plural (stojí / stojí)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Buscar y elegir artículos",
+        "formula": "hledat / vybrat + [acusativo]",
+        "ejemplos": [
+          "Hledám novou košili. (Busco una camisa nueva.)",
+          "Chci vybrat tričko. (Quiero elegir una camiseta.)"
+        ],
+        "excepcion": "Algunos nombres de ropa cambian ligeramente su terminación en acusativo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Métodos de pago",
+        "formula": "Platit + hotově / kartou",
+        "ejemplos": [
+          "Platím hotově. (Pago en efectivo.)",
+          "Platím kartou. (Pago con tarjeta.)"
+        ],
+        "excepcion": "hotově y kartou ya contienen la declinación adecuada para indicar el medio de pago."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Tohle stojí sto korun také."
+      },
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Tričko je pěkné, ale drahé."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "stát",
+      "traduccion": "costar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "ono (ello - singular)",
+          "forma": "stojí",
+          "ejemplo": "Kolik to stojí?",
+          "ejemplo_es": "¿Cuánto cuesta esto?"
+        },
+        {
+          "persona": "ony (ellos/ellas - plural)",
+          "forma": "stojí",
+          "ejemplo": "Kolik ty boty stojí?",
+          "ejemplo_es": "¿Cuánto cuestan esos zapatos?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "hledat",
+      "traduccion": "buscar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "hledám",
+          "ejemplo": "Hledám novou bundu.",
+          "ejemplo_es": "Busco una chaqueta nueva."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "hledáš",
+          "ejemplo": "Co hledáš v obchodě?",
+          "ejemplo_es": "¿Qué buscas en la tienda?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "vybrat",
+      "traduccion": "elegir",
+      "tiempo": "Presente / Futuro perfecto",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vyberu",
+          "ejemplo": "Vyberu si tuto košili.",
+          "ejemplo_es": "Elegiré esta camisa."
+        },
+        {
+          "persona": "Vy (usted / vosotros)",
+          "forma": "vyberete",
+          "ejemplo": "Co si vyberete?",
+          "ejemplo_es": "¿Qué van a elegir?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "stát",
+      "traduccion": "costar",
+      "ipa": "/staːt/",
+      "aprox": "stat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kolik to stojí?",
+      "ejemplo_es": "¿Cuánto cuesta esto?"
+    },
+    {
+      "palabra": "koruna",
+      "traduccion": "corona (moneda)",
+      "ipa": "/ˈkoruna/",
+      "aprox": "koruna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "koruny",
+      "ejemplo": "Stojí to sto korun.",
+      "ejemplo_es": "Cuesta cien coronas."
+    },
+    {
+      "palabra": "sto",
+      "traduccion": "cien",
+      "ipa": "/sto/",
+      "aprox": "sto",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "sta",
+      "ejemplo": "Mám sto korun.",
+      "ejemplo_es": "Tengo cien coronas."
+    },
+    {
+      "palabra": "tisíc",
+      "traduccion": "mil",
+      "ipa": "/ˈtisiːk/",
+      "aprox": "tisík",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "tisíce",
+      "ejemplo": "To stojí tisíc korun.",
+      "ejemplo_es": "Esto cuesta mil coronas."
+    },
+    {
+      "palabra": "drahý",
+      "traduccion": "caro",
+      "ipa": "/ˈdrahiː/",
+      "aprox": "drahí",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "drazí",
+      "ejemplo": "Ten svetr je drahý.",
+      "ejemplo_es": "Ese jersey es caro."
+    },
+    {
+      "palabra": "levný",
+      "traduccion": "barato",
+      "ipa": "/ˈlɛvniː/",
+      "aprox": "levní",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "levní",
+      "ejemplo": "Toto jídlo je levné.",
+      "ejemplo_es": "Esta comida es barata."
+    },
+    {
+      "palabra": "kolik",
+      "traduccion": "cuánto",
+      "ipa": "/ˈkolɪk/",
+      "aprox": "kolik",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kolik to stojí?",
+      "ejemplo_es": "¿Cuánto cuesta esto?"
+    },
+    {
+      "palabra": "hledat",
+      "traduccion": "buscar",
+      "ipa": "/ˈɦlɛdat/",
+      "aprox": "hledat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Hledám nové boty.",
+      "ejemplo_es": "Busco zapatos nuevos."
+    },
+    {
+      "palabra": "vybrat",
+      "traduccion": "elegir",
+      "ipa": "/ˈvɪbrat/",
+      "aprox": "vibrat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci vybrat dárek.",
+      "ejemplo_es": "Quiero elegir un regalo."
+    },
+    {
+      "palabra": "tričko",
+      "traduccion": "camiseta",
+      "ipa": "/ˈtrɪtʃko/",
+      "aprox": "tríchko",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "trička",
+      "ejemplo": "Koupím si toto tričko.",
+      "ejemplo_es": "Me compraré esta camiseta."
+    },
+    {
+      "palabra": "košile",
+      "traduccion": "camisa",
+      "ipa": "/ˈkoʃɪlɛ/",
+      "aprox": "koshile",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "košile",
+      "ejemplo": "Bílá košile je elegantní.",
+      "ejemplo_es": "La camisa blanca es elegante."
+    },
+    {
+      "palabra": "kalhoty",
+      "traduccion": "pantalones",
+      "ipa": "/ˈkalɦotɪ/",
+      "aprox": "kalhoti",
+      "categoria": "Sustantivo",
+      "genero": "femenino plural",
+      "plural": "kalhoty",
+      "ejemplo": "Tyto kalhoty jsou pohodlné.",
+      "ejemplo_es": "Estos pantalones son cómodos."
+    },
+    {
+      "palabra": "boty",
+      "traduccion": "zapatos",
+      "ipa": "/ˈbotɪ/",
+      "aprox": "boti",
+      "categoria": "Sustantivo",
+      "genero": "femenino plural",
+      "plural": "boty",
+      "ejemplo": "Hledám zimní boty.",
+      "ejemplo_es": "Busco zapatos de invierno."
+    },
+    {
+      "palabra": "velikost",
+      "traduccion": "talla / tamaño",
+      "ipa": "/ˈvɛlɪkost/",
+      "aprox": "velikost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "velikosti",
+      "ejemplo": "Jakou máte velikost?",
+      "ejemplo_es": "¿Qué talla tiene?"
+    },
+    {
+      "palabra": "platit",
+      "traduccion": "pagar",
+      "ipa": "/ˈplatɪt/",
+      "aprox": "platit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci platit.",
+      "ejemplo_es": "Quiero pagar."
+    },
+    {
+      "palabra": "pokladna",
+      "traduccion": "caja (de pago)",
+      "ipa": "/ˈpokladna/",
+      "aprox": "pokladna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pokladny",
+      "ejemplo": "Platím u pokladny.",
+      "ejemplo_es": "Pago en la caja."
+    },
+    {
+      "palabra": "účtenka",
+      "traduccion": "ticket / recibo",
+      "ipa": "/ˈuːtʃtɛnka/",
+      "aprox": "úchtenka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "účtenky",
+      "ejemplo": "Tady je vaše účtenka.",
+      "ejemplo_es": "Aquí tiene su ticket."
+    },
+    {
+      "palabra": "sleva",
+      "traduccion": "descuento / rebaja",
+      "ipa": "/ˈslɛva/",
+      "aprox": "sleva",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "slevy",
+      "ejemplo": "Je tady velká sleva.",
+      "ejemplo_es": "Hay un gran descuento aquí."
+    }
+  ],
+  "glosario_extra": {
+    "svetr": {
+      "traduccion": "jersey",
+      "ipa": "/ˈsvɛtr/",
+      "aprox": "svetr"
+    },
+    "bunda": {
+      "traduccion": "chaqueta",
+      "ipa": "/ˈbunda/",
+      "aprox": "bunda"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Kolik to stojí?",
+      "es": "¿Cuánto cuesta esto?",
+      "es_alt": [
+        "¿Cuánto vale?"
+      ],
+      "nota": "Pregunta esencial para cualquier compra.",
+      "nativa": "Kolik pak to stojí?",
+      "nativa_es": "¿Cuánto es al final?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To stojí sto korun.",
+      "es": "Esto cuesta cien coronas.",
+      "es_alt": [
+        "Vale cien coronas."
+      ],
+      "nota": "Uso del número sto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je to drahé nebo levné?",
+      "es": "¿Es caro o barato?",
+      "es_alt": [
+        "¿Sale caro o barato?"
+      ],
+      "nota": "Uso de adjetivos opuestos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento svetr je moc drahý.",
+      "es": "Este jersey es muy caro.",
+      "es_alt": [
+        "Este suéter cuesta mucho."
+      ],
+      "nota": "Combinación con vocabulario extra.",
+      "nativa": "Ten svetr je docela drahý.",
+      "nativa_es": "Ese jersey es bastante caro."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tisíc korun je hodně peněz.",
+      "es": "Mil coronas es mucho dinero.",
+      "es_alt": [
+        "Mil coronas es un dineral."
+      ],
+      "nota": "Uso combinado de tisíc y peníze.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hledám nové tričko.",
+      "es": "Busco una camiseta nueva.",
+      "es_alt": [
+        "Estoy buscando una camiseta nueva."
+      ],
+      "nota": "Uso del verbo hledat.",
+      "nativa": "Hledám nějaké tričko.",
+      "nativa_es": "Busco alguna camiseta."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chci vybrat hezkou košili.",
+      "es": "Quiero elegir una camisa bonita.",
+      "es_alt": [
+        "Quiero escoger una bonita camisa."
+      ],
+      "nota": "Uso del verbo vybrat.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jakou máte velikost?",
+      "es": "¿Qué talla tiene?",
+      "es_alt": [
+        "¿Qué talla usa usted?"
+      ],
+      "nota": "Pregunta estándar en tiendas de ropa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tyto kalhoty jsou velmi levné.",
+      "es": "Estos pantalones son muy baratos.",
+      "es_alt": [
+        "Estos pantalones cuestan muy poco."
+      ],
+      "nota": "Uso de kalhoty con adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hledám zimní boty a bundu.",
+      "es": "Busco zapatos de invierno y una chaqueta.",
+      "es_alt": [
+        "Estoy buscando calzado de invierno y abrigo."
+      ],
+      "nota": "Uso de boty y bunda.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci platit hotově.",
+      "es": "Quiero pagar en efectivo.",
+      "es_alt": [
+        "Prefiero pagar en mano."
+      ],
+      "nota": "Indicando pago en efectivo.",
+      "nativa": "Zaplatím hotově.",
+      "nativa_es": "Pagaré en efectivo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Můžu platit kartou?",
+      "es": "¿Puedo pagar con tarjeta?",
+      "es_alt": [
+        "¿Se puede con tarjeta?"
+      ],
+      "nota": "Pregunta muy común al pagar.",
+      "nativa": "Berete karty?",
+      "nativa_es": "¿Aceptan tarjetas?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tady je vaše účtenka.",
+      "es": "Aquí tiene su ticket.",
+      "es_alt": [
+        "Aquí está el recibo."
+      ],
+      "nota": "Frase típica del dependiente.",
+      "nativa": "Tady máte účtenku.",
+      "nativa_es": "Aquí tiene el ticket."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je na to nějaká sleva?",
+      "es": "¿Hay algún descuento en esto?",
+      "es_alt": [
+        "¿Tiene esto rebaja?"
+      ],
+      "nota": "Preguntar por ofertas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Platím u pokladny.",
+      "es": "Pago en la caja.",
+      "es_alt": [
+        "Lo abono en caja."
+      ],
+      "nota": "Indicando el lugar de pago.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Všechno dohromady stojí tisíc korun.",
+      "es": "Todo junto cuesta mil coronas.",
+      "es_alt": [
+        "El total son mil coronas."
+      ],
+      "nota": "Cálculo total de la compra.",
+      "nativa": "Dohromady je to tisíc korun.",
+      "nativa_es": "En total son mil coronas."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para costar ('stát')",
+      "frase_con_hueco": "Kolik to ___?",
+      "infinitivo": "stát",
+      "palabra_objetivo": "stojí",
+      "solucion": "Kolik to stojí?",
+      "solucion_es": "¿Cuánto cuesta esto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo stát usa 'stojí' para la tercera persona singular."
+    },
+    {
+      "prompt": "Conjuga para buscar ('hledat')",
+      "frase_con_hueco": "Já ___ nové tričko.",
+      "infinitivo": "hledat",
+      "palabra_objetivo": "hledám",
+      "solucion": "Já hledám nové tričko.",
+      "solucion_es": "Busco una camiseta nueva.",
+      "soluciones_alternativas": [
+        "Hledám nové tričko."
+      ],
+      "nota_gramatical": "Primera persona del singular de hledat."
+    },
+    {
+      "prompt": "Conjuga para buscar ('hledat')",
+      "frase_con_hueco": "Co ___ v obchodě?",
+      "infinitivo": "hledat",
+      "palabra_objetivo": "hledáš",
+      "solucion": "Co hledáš v obchodě?",
+      "solucion_es": "¿Qué buscas en la tienda?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular (tú)."
+    },
+    {
+      "prompt": "Conjuga para elegir ('vybrat')",
+      "frase_con_hueco": "Já si ___ tuto košili.",
+      "infinitivo": "vybrat",
+      "palabra_objetivo": "vyberu",
+      "solucion": "Já si vyberu tuto košili.",
+      "solucion_es": "Elegiré esta camisa.",
+      "soluciones_alternativas": [
+        "Vyberu si tuto košili."
+      ],
+      "nota_gramatical": "Forma de futuro perfecto para la primera persona."
+    },
+    {
+      "prompt": "Conjuga para pagar ('platit')",
+      "frase_con_hueco": "Já ___ hotově.",
+      "infinitivo": "platit",
+      "palabra_objetivo": "platím",
+      "solucion": "Já platím hotově.",
+      "solucion_es": "Pago en efectivo.",
+      "soluciones_alternativas": [
+        "Platím hotově."
+      ],
+      "nota_gramatical": "Primera persona del presente de platit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "To stojí sto korun.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "To nestojí sto korun.",
+      "solucion_es": "Esto no cuesta cien coronas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo 'ne-' al verbo stát.",
+      "version_nativa": "To nestojí sto korun.",
+      "version_nativa_es": "Esto no cuesta cien coronas."
+    },
+    {
+      "base": "Hledám nové tričko.",
+      "orden": "Cambia el sujeto a la segunda persona (tú).",
+      "etiqueta": "1ª Persona → 2ª Persona",
+      "solucion": "Hledáš nové tričko.",
+      "solucion_es": "Buscas una camiseta nueva.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pasa de hledám a hledáš.",
+      "version_nativa": "Hledáš nové tričko?",
+      "version_nativa_es": "¿Buscas una camiseta nueva?"
+    },
+    {
+      "base": "Chci platit hotově.",
+      "orden": "Cambia la forma de pago a tarjeta.",
+      "etiqueta": "Efectivo → Tarjeta",
+      "solucion": "Chci platit kartou.",
+      "solucion_es": "Quiero pagar con tarjeta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se sustituye hotově por kartou.",
+      "version_nativa": "Zaplatím kartou.",
+      "version_nativa_es": "Pagaré con tarjeta."
+    },
+    {
+      "base": "Tento svetr je drahý.",
+      "orden": "Cambia el adjetivo a su opuesto (barato).",
+      "etiqueta": "Caro → Barato",
+      "solucion": "Tento svetr je levný.",
+      "solucion_es": "Este jersey es barato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de drahý por levný.",
+      "version_nativa": "Ten svetr je levný.",
+      "version_nativa_es": "Ese jersey es barato."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — conjugación de buscar (hledat):",
+      "pasos": [
+        {
+          "prompt_es": "Yo busco",
+          "pista_es": "já",
+          "solucion": "hledám",
+          "soluciones_alternativas": [],
+          "version_nativa": "Hledám",
+          "version_nativa_es": "Busco"
+        },
+        {
+          "prompt_es": "Tú buscas",
+          "pista_es": "ty",
+          "solucion": "hledáš",
+          "soluciones_alternativas": [],
+          "version_nativa": "Hledáš",
+          "version_nativa_es": "Buscas"
+        },
+        {
+          "prompt_es": "Nosotros buscamos",
+          "pista_es": "my",
+          "solucion": "hledáme",
+          "soluciones_alternativas": [],
+          "version_nativa": "Hledáme",
+          "version_nativa_es": "Buscamos"
+        },
+        {
+          "prompt_es": "Ustedes buscan",
+          "pista_es": "vy",
+          "solucion": "hledáte",
+          "soluciones_alternativas": [],
+          "version_nativa": "Hledáte",
+          "version_nativa_es": "Buscán"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una tienda de ropa en Praga buscando una camiseta y preguntando el precio.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta cuánto cuesta la camiseta.",
+        "keywords": [
+          "Kolik",
+          "stojí"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que quieres pagar con tarjeta.",
+        "keywords": [
+          "platit",
+          "kartou"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Despídete amablemente.",
+        "keywords": [
+          "na shledanou"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den! Co hledáte?",
+    "turnos_locales": [
+      "Tohle tričko stojí sto korun.",
+      "Chcete platit hotově, nebo kartou?",
+      "Tady je vaše účtenka. Na shledanou!"
+    ],
+    "ejemplo_nativo": "Dobrý den. Hledám tričko. Kolik stojí? Chci platit kartou.",
+    "ejemplo_es": "Buenos días. Busco una camiseta. ¿Cuánto cuesta? Quiero pagar con tarjeta."
+  },
+  "nodos": [
+    {
+      "id": "cs-u15-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u15-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u15-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u15-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u15-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una tienda de ropa en Praga buscando una camiseta y preguntando el precio.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta cuánto cuesta la camiseta.",
+            "keywords": [
+              "Kolik",
+              "stojí"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que quieres pagar con tarjeta.",
+            "keywords": [
+              "platit",
+              "kartou"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Despídete amablemente.",
+            "keywords": [
+              "na shledanou"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den! Co hledáte?",
+        "turnos_locales": [
+          "Tohle tričko stojí sto korun.",
+          "Chcete platit hotově, nebo kartou?",
+          "Tady je vaše účtenka. Na shledanou!"
+        ],
+        "ejemplo_nativo": "Dobrý den. Hledám tričko. Kolik stojí? Chci platit kartou.",
+        "ejemplo_es": "Buenos días. Busco una camiseta. ¿Cuánto cuesta? Quiero pagar con tarjeta."
+      }
+    }
+  ]
+}

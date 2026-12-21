@@ -1,0 +1,815 @@
+{
+  "id": "cs-u13",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 13: Acusativo en acción: pedir y elegir",
+  "descripcion": "Domina el acusativo singular pidiendo comida, bebida y eligiendo en restaurantes.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "El acusativo singular en checo cambia el género femenino (-a pasa a -u), mientras que el masculino inanimado y el neutro no cambian. Se usa principalmente para el objeto directo de la oración, como al pedir algo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Pedir algo con dát si",
+        "formula": "dát si + acusativo",
+        "ejemplos": [
+          "Dám si kávu (Quiero un café)",
+          "Dáš si pivo? (¿Tomas una cerveza?)"
+        ],
+        "excepcion": "Los nombres masculinos inanimados no cambian su forma en acusativo."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Comprar y pagar",
+        "formula": "koupit / platit + acusativo",
+        "ejemplos": [
+          "Koupím pizzę (Compraré una pizza)",
+          "Platím účet (Pago la cuenta)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Elegir y decidir en el restaurante",
+        "formula": "vybrat si + objeto",
+        "ejemplos": [
+          "Vyberu si jídlo (Elegiré la comida)",
+          "Co si dáte? (¿Qué van a tomar?)"
+        ],
+        "excepcion": "El verbo dát si con pronombre reflexivo se ajusta a la persona."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Dám si také kávu."
+      },
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Chci pizzę, ale nemám peníze."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dát si",
+      "traduccion": "pedir / tomar (algo de comer o beber)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "dám si",
+          "ejemplo": "Dám si dobrou kávu.",
+          "ejemplo_es": "Tomaré un buen café."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "dáš si",
+          "ejemplo": "Dáš si pivo?",
+          "ejemplo_es": "¿Tomas una cerveza?"
+        },
+        {
+          "persona": "Ono/On/Ona (él/ella)",
+          "forma": "dá si",
+          "ejemplo": "Dá si čaj.",
+          "ejemplo_es": "Ella tomará un té."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "dáme si",
+          "ejemplo": "Dáme si pizzę.",
+          "ejemplo_es": "Pediremos una pizza."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "dáte si",
+          "ejemplo": "Co si dáte?",
+          "ejemplo_es": "¿Qué van a tomar?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "dají si",
+          "ejemplo": "Dají si víno.",
+          "ejemplo_es": "Ellos pedirán vino."
+        }
+      ]
+    },
+    {
+      "infinitivo": "platit",
+      "traduccion": "pagar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "platím",
+          "ejemplo": "Platím účet.",
+          "ejemplo_es": "Pago la cuenta."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "platíš",
+          "ejemplo": "Platíš hotově?",
+          "ejemplo_es": "¿Pagas en efectivo?"
+        },
+        {
+          "persona": "Ono/On/Ona (él/ella)",
+          "forma": "platí",
+          "ejemplo": "Ona platí.",
+          "ejemplo_es": "Ella paga."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "platíme",
+          "ejemplo": "Platíme dohromady.",
+          "ejemplo_es": "Pagamos juntos."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "platíte",
+          "ejemplo": "Platíte kartu?",
+          "ejemplo_es": "¿Pagan con tarjeta?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "platí",
+          "ejemplo": "Oni platí zvlášť.",
+          "ejemplo_es": "Ellos pagan por separado."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "polévka",
+      "traduccion": "sopa",
+      "ipa": "/ˈpoleːfka/",
+      "aprox": "polefka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "polévky",
+      "ejemplo": "Dám si horkou polévku.",
+      "ejemplo_es": "Pediré una sopa caliente."
+    },
+    {
+      "palabra": "salát",
+      "traduccion": "ensalada",
+      "ipa": "/ˈsalaːt/",
+      "aprox": "salat",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "saláty",
+      "ejemplo": "Chci čerstvý salát.",
+      "ejemplo_es": "Quiero una ensalada fresca."
+    },
+    {
+      "palabra": "kuře",
+      "traduccion": "pollo",
+      "ipa": "/ˈkurʒɛ/",
+      "aprox": "kurzhe",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "kuřata",
+      "ejemplo": "Dáme si kuře.",
+      "ejemplo_es": "Pediremos pollo."
+    },
+    {
+      "palabra": "menu",
+      "traduccion": "menú",
+      "ipa": "/ˈmenu/",
+      "aprox": "menu",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "menu",
+      "ejemplo": "Prosím si menu.",
+      "ejemplo_es": "El menú por favor."
+    },
+    {
+      "palabra": "číšník",
+      "traduccion": "camarero",
+      "ipa": "/ˈtʃiːʃniːk/",
+      "aprox": "chishnik",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "číšníci",
+      "ejemplo": "Číšník přinese účet.",
+      "ejemplo_es": "El camarero traerá la cuenta."
+    },
+    {
+      "palabra": "stůl",
+      "traduccion": "mesa",
+      "ipa": "/stuːl/",
+      "aprox": "stul",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "stoly",
+      "ejemplo": "Tady je volný stůl.",
+      "ejemplo_es": "Aquí hay una mesa libre."
+    },
+    {
+      "palabra": "koupit",
+      "traduccion": "comprar",
+      "ipa": "/ˈkoupit/",
+      "aprox": "kaupit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci koupit kávu.",
+      "ejemplo_es": "Quiero comprar un café."
+    },
+    {
+      "palabra": "pivo",
+      "traduccion": "cerveza",
+      "ipa": "/ˈpɪvo/",
+      "aprox": "pivo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "piva",
+      "ejemplo": "Dám si velké pivo.",
+      "ejemplo_es": "Pediré una cerveza grande."
+    },
+    {
+      "palabra": "voda",
+      "traduccion": "agua",
+      "ipa": "/ˈvoda/",
+      "aprox": "voda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vody",
+      "ejemplo": "Prosím čistou vodu.",
+      "ejemplo_es": "Agua pura por favor."
+    },
+    {
+      "palabra": "káva",
+      "traduccion": "café",
+      "ipa": "/ˈkaːva/",
+      "aprox": "kava",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kávy",
+      "ejemplo": "Piji dobrou kávu.",
+      "ejemplo_es": "Bebo un buen café."
+    },
+    {
+      "palabra": "lístek",
+      "traduccion": "carta / billete",
+      "ipa": "/ˈliːstɛk/",
+      "aprox": "listek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "lístky",
+      "ejemplo": "Prosím jídelní lístek.",
+      "ejemplo_es": "La carta del menú por favor."
+    },
+    {
+      "palabra": "pohár",
+      "traduccion": "copa / vaso",
+      "ipa": "/ˈpohaːr/",
+      "aprox": "pohar",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "poháry",
+      "ejemplo": "Dám si pohár vína.",
+      "ejemplo_es": "Pediré una copa de vino."
+    },
+    {
+      "palabra": "předkrm",
+      "traduccion": "entrante / aperitivo",
+      "ipa": "/ˈpr̝ɛdkr̩m/",
+      "aprox": "przedkrm",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "předkrmy",
+      "ejemplo": "Chci dobrý předkrm.",
+      "ejemplo_es": "Quiero un buen entrante."
+    },
+    {
+      "palabra": "sladký",
+      "traduccion": "dulce",
+      "ipa": "/ˈslatkiː/",
+      "aprox": "slatki",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "sladcí",
+      "ejemplo": "Mám rád sladký koláč.",
+      "ejemplo_es": "Me gusta el pastel dulce."
+    },
+    {
+      "palabra": "vybrat si",
+      "traduccion": "elegir",
+      "ipa": "/ˈvɪbrat sɪ/",
+      "aprox": "vibrat si",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím si vybrat jídlo.",
+      "ejemplo_es": "Tengo que elegir la comida."
+    },
+    {
+      "palabra": "ochutnat",
+      "traduccion": "probar (comida)",
+      "ipa": "/ˈoxutnat/",
+      "aprox": "oxutnat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci ochutnat víno.",
+      "ejemplo_es": "Quiero probar el vino."
+    },
+    {
+      "palabra": "spropitné",
+      "traduccion": "propina",
+      "ipa": "/ˈsproprtneː/",
+      "aprox": "spropritne",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "spropitná",
+      "ejemplo": "Tady je spropitné.",
+      "ejemplo_es": "Aquí está la propina."
+    },
+    {
+      "palabra": "plný",
+      "traduccion": "lleno",
+      "ipa": "/ˈplniː/",
+      "aprox": "plni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "plní",
+      "ejemplo": "Stůl je plný.",
+      "ejemplo_es": "La mesa está llena."
+    },
+    {
+      "palabra": "rezervace",
+      "traduccion": "reserva",
+      "ipa": "/ˈrɛzɛrvatsɛ/",
+      "aprox": "rezervatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "rezervace",
+      "ejemplo": "Tenemos una reserva.",
+      "ejemplo_es": "Máme rezervaci."
+    },
+    {
+      "palabra": "hotovost",
+      "traduccion": "efectivo",
+      "ipa": "/ˈhotovosg/",
+      "aprox": "hotovost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hotovosti",
+      "ejemplo": "Pago en efectivo.",
+      "ejemplo_es": "Platím hotově."
+    }
+  ],
+  "glosario_extra": {
+    "horký": {
+      "traduccion": "caliente",
+      "ipa": "/ˈhorkiː/",
+      "aprox": "horki"
+    },
+    "čerstvý": {
+      "traduccion": "fresco",
+      "ipa": "/ˈtʃɛrstviː/",
+      "aprox": "cherstvi"
+    },
+    "volný": {
+      "traduccion": "libre",
+      "ipa": "/ˈvolniː/",
+      "aprox": "volni"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Dám si polévku.",
+      "es": "Pediré una sopa.",
+      "es_alt": [
+        "Tomaré una sopa."
+      ],
+      "nota": "Uso del verbo dát si con acusativo femenino (-a pasa a -u).",
+      "nativa": "Dám si polívku.",
+      "nativa_es": "Me pido una sopita."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Chci salát.",
+      "es": "Quiero una ensalada.",
+      "es_alt": [
+        "Quiero ensalada."
+      ],
+      "nota": "Salát es masculino inanimado, no cambia en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dáš si kuře?",
+      "es": "¿Tomas pollo?",
+      "es_alt": [
+        "¿Vas a pedir pollo?"
+      ],
+      "nota": "Kuře es neutro, sin cambio en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Prosím menu.",
+      "es": "El menú por favor.",
+      "es_alt": [
+        "Tráigame el menú por favor."
+      ],
+      "nota": "Frase esencial para pedir la carta.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Číšník nese stůl.",
+      "es": "El camarero lleva la mesa.",
+      "es_alt": [
+        "El camarero trae una mesa."
+      ],
+      "nota": "Combinación básica de sujeto, verbo y objeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Chci koupit kávu.",
+      "es": "Quiero comprar un café.",
+      "es_alt": [
+        "Quiero comprar café."
+      ],
+      "nota": "Káva cambia a kávu en acusativo.",
+      "nativa": "Koupím si kávu.",
+      "nativa_es": "Me compro un café."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dám si velké pivo.",
+      "es": "Pediré una cerveza grande.",
+      "es_alt": [
+        "Me tomaré una cerveza grande."
+      ],
+      "nota": "Adjetivo y sustantivo en acusativo.",
+      "nativa": "Dám si jedno pivo.",
+      "nativa_es": "Me pido una cerveza."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Prosím čistou vodu.",
+      "es": "Agua pura por favor.",
+      "es_alt": [
+        "Quiero agua limpia por favor."
+      ],
+      "nota": "Voda cambia a vodu.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kde je jídelní lístek?",
+      "es": "¿Dónde está la carta del menú?",
+      "es_alt": [
+        "¿Dónde está el menú?"
+      ],
+      "nota": "Pregunta muy común al sentarse.",
+      "nativa": "Lístek, prosím.",
+      "nativa_es": "La carta, por favor."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dám si pohár vína.",
+      "es": "Pediré una copa de vino.",
+      "es_alt": [
+        "Tomaré una copa de vino."
+      ],
+      "nota": "Uso de pohár en acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Musím si vybrat jídlo.",
+      "es": "Tengo que elegir la comida.",
+      "es_alt": [
+        "Debo elegir la comida."
+      ],
+      "nota": "Verbo modal musím con vybrat si.",
+      "nativa": "Už vím, co si dám.",
+      "nativa_es": "Ya sé qué voy a pedir."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci ochutnat sladký koláč.",
+      "es": "Quiero probar el pastel dulce.",
+      "es_alt": [
+        "Quiero probar un pastel dulce."
+      ],
+      "nota": "Adjetivo sladký calificando a koláč.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tady je spropitné pro vás.",
+      "es": "Aquí está la propina para usted.",
+      "es_alt": [
+        "Aquí tiene la propina."
+      ],
+      "nota": "Uso de spropitné con la preposición pro.",
+      "nativa": "Tady máte spropitné.",
+      "nativa_es": "Aquí tiene la propina."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Stůl je plný.",
+      "es": "La mesa está llena.",
+      "es_alt": [
+        "El lugar está lleno."
+      ],
+      "nota": "Descripción del estado del restaurante.",
+      "nativa": "Máme plno.",
+      "nativa_es": "Estamos llenos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Máme rezervaci na večer.",
+      "es": "Tenemos una reserva para la tarde.",
+      "es_alt": [
+        "Tenemos una reserva para la noche."
+      ],
+      "nota": "Uso de rezervace con la preposición na.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Platím hotově v korunách.",
+      "es": "Pago en efectivo en coronas.",
+      "es_alt": [
+        "Pago en efectivo."
+      ],
+      "nota": "Forma de pago habitual en la República Checa.",
+      "nativa": "Platím v hotovosti.",
+      "nativa_es": "Pago en efectivo."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo) con dát si",
+      "frase_con_hueco": "___ polévku.",
+      "infinitivo": "dát si",
+      "palabra_objetivo": "Dám si",
+      "solucion": "Dám si polévku.",
+      "solucion_es": "Pediré una sopa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de dát si."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú) con dát si",
+      "frase_con_hueco": "___ pivo?",
+      "infinitivo": "dát si",
+      "palabra_objetivo": "Dáš si",
+      "solucion": "Dáš si pivo?",
+      "solucion_es": "¿Tomas una cerveza?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'ja' (yo) con platit",
+      "frase_con_hueco": "___ účet.",
+      "infinitivo": "platit",
+      "palabra_objetivo": "Platím",
+      "solucion": "Platím účet.",
+      "solucion_es": "Pago la cuenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de platit."
+    },
+    {
+      "prompt": "Conjuga para 'vy' (vosotros) con platit",
+      "frase_con_hueco": "___ hotově?",
+      "infinitivo": "platit",
+      "palabra_objetivo": "Platíte",
+      "solucion": "Platíte hotově?",
+      "solucion_es": "¿Pagan en efectivo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural o formal."
+    },
+    {
+      "prompt": "Conjuga para 'my' (nosotros) con dát si",
+      "frase_con_hueco": "___ pizzę.",
+      "infinitivo": "dát si",
+      "palabra_objetivo": "Dáme si",
+      "solucion": "Dáme si pizzę.",
+      "solucion_es": "Pediremos una pizza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Dám si kávu.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nedám si kávu.",
+      "solucion_es": "No pediré café.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al verbo.",
+      "version_nativa": "Nechci kávu.",
+      "version_nativa_es": "No quiero café."
+    },
+    {
+      "base": "Chci salát.",
+      "orden": "Cambia a la segunda persona (tú)",
+      "etiqueta": "1ª persona → 2ª persona",
+      "solucion": "Chceš salát?",
+      "solucion_es": "¿Quieres una ensalada?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio del verbo chci a chceš.",
+      "version_nativa": "Dáš si salát?",
+      "version_nativa_es": "¿Te pides una ensalada?"
+    },
+    {
+      "base": "Platím účet.",
+      "orden": "Cambia al plural (nosotros)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Platíme účet.",
+      "solucion_es": "Pagamos la cuenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de platím a platíme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dám si pivo.",
+      "orden": "Haz la pregunta correspondiente",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Dáš si pivo?",
+      "solucion_es": "¿Tomas una cerveza?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de sujeto y entonación.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo pido un café",
+          "pista_es": "dát si (ja)",
+          "solucion": "Dám si kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú pides un café",
+          "pista_es": "dát si (ty)",
+          "solucion": "Dáš si kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros pedimos un café",
+          "pista_es": "dát si (my)",
+          "solucion": "Dáme si kávu",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Qué piden ustedes?",
+          "pista_es": "dát si (vy)",
+          "solucion": "Co si dáte?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en un restaurante checo pidiendo comida y bebida al camarero.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide el menú y una sopa",
+        "keywords": [
+          "menu",
+          "polévku",
+          "dám si"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Elige una cerveza o agua",
+        "keywords": [
+          "pivo",
+          "vodu"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pide la cuenta para pagar",
+        "keywords": [
+          "účet",
+          "platím"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, tady je jídelní lístek. Co si dáte?",
+    "turnos_locales": [
+      "Tady je vaše polévka a pivo.",
+      "Chcete ještě něco?",
+      "Celkem je to sto koruny. Děkuji!"
+    ],
+    "ejemplo_nativo": "Dobrý den! Dám si polévku a velké pivo, prosím. A potom platím účet.",
+    "ejemplo_es": "¡Buenos días! Pediré una sopa y una cerveza grande, por favor. Y luego pago la cuenta."
+  },
+  "nodos": [
+    {
+      "id": "cs-u13-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u13-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u13-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u13-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u13-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en un restaurante checo pidiendo comida y bebida al camarero.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide el menú y una sopa",
+            "keywords": [
+              "menu",
+              "polévku",
+              "dám si"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Elige una cerveza o agua",
+            "keywords": [
+              "pivo",
+              "vodu"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pide la cuenta para pagar",
+            "keywords": [
+              "účet",
+              "platím"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, tady je jídelní lístek. Co si dáte?",
+        "turnos_locales": [
+          "Tady je vaše polévka a pivo.",
+          "Chcete ještě něco?",
+          "Celkem je to sto koruny. Děkuji!"
+        ],
+        "ejemplo_nativo": "Dobrý den! Dám si polévku a velké pivo, prosím. A potom platím účet.",
+        "ejemplo_es": "¡Buenos días! Pediré una sopa y una cerveza grande, por favor. Y luego pago la cuenta."
+      }
+    }
+  ]
+}

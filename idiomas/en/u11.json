@@ -1,0 +1,768 @@
+{
+  "id": "en-u11",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 11: Tercera persona (él/ella) y familia",
+  "descripcion": "Domina la tercera persona en afirmativo y negativo hablando de tu familia.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "En presente simple, los verbos con 'he', 'she' o 'it' añaden una '-s' al final. Para negar con estas personas, usamos 'doesn't' antes del verbo principal en su forma base.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Afirmativo con He y She",
+        "formula": "Sujeto + Verbo con -s",
+        "ejemplos": [
+          "He works here. (Él trabaja aquí.)",
+          "She lives near. (Ella vive cerca.)"
+        ],
+        "excepcion": "Añadimos -es si el verbo termina en -o, -sh, -ch, -ss o -x."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Negativo con He y She",
+        "formula": "Sujeto + doesn't + Verbo base",
+        "ejemplos": [
+          "He doesn't work today. (Él no trabaja hoy.)",
+          "She doesn't speak English. (Ella no habla inglés.)"
+        ],
+        "excepcion": "El verbo principal pierde la '-s' porque el auxiliar 'doesn't' ya marca la tercera persona."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Familia y verbos avanzados",
+        "formula": "Sujeto + has / doesn't have + sustantivo",
+        "ejemplos": [
+          "He has a big family. (Él tiene una familia grande.)",
+          "She doesn't have a car. (Ella no tiene coche.)"
+        ],
+        "excepcion": "El verbo 'have' cambia completamente a 'has' en tercera persona singular afirmativa."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "because",
+        "funcion": "explicar una razón",
+        "uso": "He works because he has a family."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to work",
+      "traduccion": "trabajar",
+      "tiempo": "Presente Simple",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "work",
+          "ejemplo": "I work here.",
+          "ejemplo_es": "Yo trabajo aquí."
+        },
+        {
+          "persona": "Él / Ella",
+          "forma": "works",
+          "ejemplo": "She works today.",
+          "ejemplo_es": "Ella trabaja hoy."
+        },
+        {
+          "persona": "Negativo (Él / Ella)",
+          "forma": "doesn't work",
+          "ejemplo": "He doesn't work.",
+          "ejemplo_es": "Él no trabaja."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to live",
+      "traduccion": "vivir",
+      "tiempo": "Presente Simple",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "live",
+          "ejemplo": "I live near.",
+          "ejemplo_es": "Yo vivo cerca."
+        },
+        {
+          "persona": "Él / Ella",
+          "forma": "lives",
+          "ejemplo": "He lives here.",
+          "ejemplo_es": "Él vive aquí."
+        },
+        {
+          "persona": "Negativo (Él / Ella)",
+          "forma": "doesn't live",
+          "ejemplo": "She doesn't live far.",
+          "ejemplo_es": "Ella no vive lejos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "brother",
+      "traduccion": "hermano",
+      "ipa": "/ˈbrʌðə/",
+      "aprox": "brá-ther",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "brothers",
+      "ejemplo": "He is my brother.",
+      "ejemplo_es": "Él es mi hermano."
+    },
+    {
+      "palabra": "sister",
+      "traduccion": "hermana",
+      "ipa": "/ˈsɪstə/",
+      "aprox": "sís-ter",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "sisters",
+      "ejemplo": "She is my sister.",
+      "ejemplo_es": "Ella es mi hermana."
+    },
+    {
+      "palabra": "father",
+      "traduccion": "padre",
+      "ipa": "/ˈfɑːðə/",
+      "aprox": "fá-ther",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "fathers",
+      "ejemplo": "He works here.",
+      "ejemplo_es": "Él trabaja aquí."
+    },
+    {
+      "palabra": "mother",
+      "traduccion": "madre",
+      "ipa": "/ˈmʌðə/",
+      "aprox": "má-ther",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "mothers",
+      "ejemplo": "She lives near.",
+      "ejemplo_es": "Ella vive cerca."
+    },
+    {
+      "palabra": "son",
+      "traduccion": "hijo",
+      "ipa": "/sʌn/",
+      "aprox": "sán",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "sons",
+      "ejemplo": "He is a good son.",
+      "ejemplo_es": "Él es un buen hijo."
+    },
+    {
+      "palabra": "daughter",
+      "traduccion": "hija",
+      "ipa": "/ˈdɔːtə/",
+      "aprox": "dó-ter",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "daughters",
+      "ejemplo": "She is happy.",
+      "ejemplo_es": "Ella está feliz."
+    },
+    {
+      "palabra": "husband",
+      "traduccion": "esposo",
+      "ipa": "/ˈhʌzbənd/",
+      "aprox": "jás-band",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "husbands",
+      "ejemplo": "He is my husband.",
+      "ejemplo_es": "Él es mi esposo."
+    },
+    {
+      "palabra": "wife",
+      "traduccion": "esposa",
+      "ipa": "/waɪf/",
+      "aprox": "waif",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "wives",
+      "ejemplo": "She is my wife.",
+      "ejemplo_es": "Ella es mi esposa."
+    },
+    {
+      "palabra": "parents",
+      "traduccion": "padres",
+      "ipa": "/ˈpeərənts/",
+      "aprox": "pér-ents",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "parents",
+      "ejemplo": "My parents live here.",
+      "ejemplo_es": "Mis padres viven aquí."
+    },
+    {
+      "palabra": "children",
+      "traduccion": "niños / hijos",
+      "ipa": "/ˈtʃɪldrən/",
+      "aprox": "chíl-dren",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "children",
+      "ejemplo": "The children are happy.",
+      "ejemplo_es": "Los niños están felices."
+    },
+    {
+      "palabra": "man",
+      "traduccion": "hombre",
+      "ipa": "/mæn/",
+      "aprox": "man",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "men",
+      "ejemplo": "He is a tall man.",
+      "ejemplo_es": "Él es un hombre alto."
+    },
+    {
+      "palabra": "woman",
+      "traduccion": "mujer",
+      "ipa": "/ˈwʊmən/",
+      "aprox": "wú-man",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "women",
+      "ejemplo": "She is a smart woman.",
+      "ejemplo_es": "Ella es una mujer inteligente."
+    },
+    {
+      "palabra": "boy",
+      "traduccion": "niño",
+      "ipa": "/bɔɪ/",
+      "aprox": "boi",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "boys",
+      "ejemplo": "He is a nice boy.",
+      "ejemplo_es": "Él es un chico simpático."
+    },
+    {
+      "palabra": "girl",
+      "traduccion": "niña",
+      "ipa": "/ɡɜːl/",
+      "aprox": "gerl",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "girls",
+      "ejemplo": "She is a student.",
+      "ejemplo_es": "Ella es una estudiante."
+    },
+    {
+      "palabra": "to live",
+      "traduccion": "vivir",
+      "ipa": "/lɪv/",
+      "aprox": "liv",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "He lives in the city.",
+      "ejemplo_es": "Él vive en la ciudad."
+    },
+    {
+      "palabra": "to love",
+      "traduccion": "amar / querer",
+      "ipa": "/lʌv/",
+      "aprox": "láv",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She loves her family.",
+      "ejemplo_es": "Ella ama a su familia."
+    },
+    {
+      "palabra": "to help",
+      "traduccion": "ayudar",
+      "ipa": "/help/",
+      "aprox": "help",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "He helps his father.",
+      "ejemplo_es": "Él ayuda a su padre."
+    },
+    {
+      "palabra": "to need",
+      "traduccion": "necesitar",
+      "ipa": "/niːd/",
+      "aprox": "nid",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She needs a car.",
+      "ejemplo_es": "Ella necesita un coche."
+    },
+    {
+      "palabra": "tall",
+      "traduccion": "alto",
+      "ipa": "/tɔːl/",
+      "aprox": "tol",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "My brother is tall.",
+      "ejemplo_es": "Mi hermano es alto."
+    },
+    {
+      "palabra": "smart",
+      "traduccion": "inteligente / listo",
+      "ipa": "/smɑːt/",
+      "aprox": "smart",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She is a smart girl.",
+      "ejemplo_es": "Ella es una chica inteligente."
+    }
+  ],
+  "glosario_extra": {
+    "tall": {
+      "traduccion": "alto",
+      "ipa": "/tɔːl/",
+      "aprox": "tol"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "He is my brother.",
+      "es": "Él es mi hermano.",
+      "es_alt": [
+        "Este es mi hermano."
+      ],
+      "nota": "Uso básico de he con sustantivo familiar.",
+      "nativa": "He's my brother.",
+      "nativa_es": "Es mi hermano."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She is my sister.",
+      "es": "Ella es mi hermana.",
+      "es_alt": [
+        "Esta es mi hermana."
+      ],
+      "nota": "Uso básico de she con sustantivo familiar.",
+      "nativa": "She's my sister.",
+      "nativa_es": "Es mi hermana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He works here.",
+      "es": "Él trabaja aquí.",
+      "es_alt": [
+        "Él labora aquí."
+      ],
+      "nota": "Verbo en tercera persona con -s.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She lives near.",
+      "es": "Ella vive cerca.",
+      "es_alt": [
+        "Ella reside cerca."
+      ],
+      "nota": "Verbo en tercera persona con -s.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "My father is tall.",
+      "es": "Mi padre es alto.",
+      "es_alt": [
+        "Mi papá es alto."
+      ],
+      "nota": "Combinando sujeto familiar y adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He doesn't work today.",
+      "es": "Él no trabaja hoy.",
+      "es_alt": [
+        "Él no labora hoy."
+      ],
+      "nota": "Negación en tercera persona con doesn't.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She doesn't live far.",
+      "es": "Ella no vive lejos.",
+      "es_alt": [
+        "Ella no reside lejos."
+      ],
+      "nota": "Negación manteniendo el verbo base sin -s.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "My mother is smart.",
+      "es": "Mi madre es inteligente.",
+      "es_alt": [
+        "Mi mamá es lista."
+      ],
+      "nota": "Uso de adjetivo nuevo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He doesn't speak English.",
+      "es": "Él no habla inglés.",
+      "es_alt": [
+        "Él no habla el idioma inglés."
+      ],
+      "nota": "Combinando negación y vocabulario conocido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She helps her family.",
+      "es": "Ella ayuda a su familia.",
+      "es_alt": [
+        "Ella colabora con su familia."
+      ],
+      "nota": "Verbo afirmativo con -s.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He has a big family.",
+      "es": "Él tiene una familia grande.",
+      "es_alt": [
+        "Él posee una gran familia."
+      ],
+      "nota": "El verbo have cambia a has en tercera persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She doesn't have a car.",
+      "es": "Ella no tiene coche.",
+      "es_alt": [
+        "Ella no posee un carro."
+      ],
+      "nota": "En negativo se usa have, no has.",
+      "nativa": "She doesn't have a car.",
+      "nativa_es": "Ella no tiene auto."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "My husband works in the city.",
+      "es": "Mi esposo trabaja en la ciudad.",
+      "es_alt": [
+        "Mi marido labora en la ciudad."
+      ],
+      "nota": "Sujeto masculino con lugar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She loves her children.",
+      "es": "Ella ama a sus hijos.",
+      "es_alt": [
+        "Ella quiere mucho a sus niños."
+      ],
+      "nota": "Verbo con -s y plural irregular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He needs a new phone.",
+      "es": "Él necesita un teléfono nuevo.",
+      "es_alt": [
+        "Él precisa un móvil nuevo."
+      ],
+      "nota": "Verbo necesitar con tercera persona.",
+      "nativa": "He needs a new phone.",
+      "nativa_es": "Le hace falta un teléfono nuevo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "My parents live near my house.",
+      "es": "Mis padres viven cerca de mi casa.",
+      "es_alt": [
+        "Mis papás residen cerca de mi hogar."
+      ],
+      "nota": "Sujeto plural con ubicación.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para he ('trabajar')",
+      "frase_con_hueco": "He ___ here.",
+      "infinitivo": "to work",
+      "palabra_objetivo": "works",
+      "solucion": "He works here.",
+      "solucion_es": "Él trabaja aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añadimos -s al verbo en afirmativo para he/she/it."
+    },
+    {
+      "prompt": "Conjuga para she ('vivir')",
+      "frase_con_hueco": "She ___ near.",
+      "infinitivo": "to live",
+      "palabra_objetivo": "lives",
+      "solucion": "She lives near.",
+      "solucion_es": "Ella vive cerca.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añadimos -s al verbo en afirmativo para she."
+    },
+    {
+      "prompt": "Conjuga en negativo para he ('trabajar')",
+      "frase_con_hueco": "He ___ work today.",
+      "infinitivo": "to work",
+      "palabra_objetivo": "doesn't",
+      "solucion": "He doesn't work today.",
+      "solucion_es": "Él no trabaja hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Usamos doesn't y el verbo base sin -s."
+    },
+    {
+      "prompt": "Conjuga para he ('tener')",
+      "frase_con_hueco": "He ___ a big family.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "has",
+      "solucion": "He has a big family.",
+      "solucion_es": "Él tiene una familia grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Have cambia irregularmente a has en tercera persona."
+    },
+    {
+      "prompt": "Conjuga en negativo para she ('tener')",
+      "frase_con_hueco": "She ___ have a car.",
+      "infinitivo": "to have",
+      "palabra_objetivo": "doesn't",
+      "solucion": "She doesn't have a car.",
+      "solucion_es": "Ella no tiene coche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En negativo siempre usamos have, nunca has."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "He works here.",
+      "orden": "Cambia la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "He doesn't work here.",
+      "solucion_es": "Él no trabaja aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pierde la -s al aparecer doesn't.",
+      "version_nativa": "He doesn't work here.",
+      "version_nativa_es": "Él no trabaja aquí."
+    },
+    {
+      "base": "She lives near.",
+      "orden": "Cambia la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "She doesn't live near.",
+      "solucion_es": "Ella no vive cerca.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa doesn't y el verbo regresa a su forma base.",
+      "version_nativa": "She doesn't live near.",
+      "version_nativa_es": "Ella no vive cerca."
+    },
+    {
+      "base": "He doesn't speak English.",
+      "orden": "Cambia la frase a afirmativa",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "He speaks English.",
+      "solucion_es": "Él habla inglés.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se retira doesn't y se añade -s al verbo principal.",
+      "version_nativa": "He speaks English.",
+      "version_nativa_es": "Él habla inglés."
+    },
+    {
+      "base": "She has a sister.",
+      "orden": "Cambia la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "She doesn't have a sister.",
+      "solucion_es": "Ella no tiene hermana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Has cambia a have tras el auxiliar doesn't.",
+      "version_nativa": "She doesn't have a sister.",
+      "version_nativa_es": "Ella no tiene hermana."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Él trabaja aquí.",
+          "pista_es": "afirmativo he",
+          "solucion": "He works here.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él no trabaja aquí.",
+          "pista_es": "negativo he",
+          "solucion": "He doesn't work here.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella vive aquí.",
+          "pista_es": "afirmativo she",
+          "solucion": "She lives here.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella no vive aquí.",
+          "pista_es": "negativo she",
+          "solucion": "She doesn't live here.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un amigo sobre los miembros de tu familia y dónde viven.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que tu hermano trabaja aquí.",
+        "keywords": [
+          "brother",
+          "works",
+          "here"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Di que tu hermana no vive lejos.",
+        "keywords": [
+          "sister",
+          "doesn't",
+          "live"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Comenta que tus padres tienen una familia grande.",
+        "keywords": [
+          "parents",
+          "have",
+          "family"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Tell me about your family. Where does your brother work?",
+    "turnos_locales": [
+      "He works here in the city.",
+      "And your sister? Does she live near?",
+      "Yes, she lives near my house. See you tomorrow!"
+    ],
+    "ejemplo_nativo": "My brother works here and my sister lives near my house.",
+    "ejemplo_nativo_es": "Mi hermano trabaja aquí y mi hermana vive cerca de mi casa."
+  },
+  "nodos": [
+    {
+      "id": "en-u11-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u11-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u11-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u11-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u11-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un amigo sobre los miembros de tu familia y dónde viven.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que tu hermano trabaja aquí.",
+            "keywords": [
+              "brother",
+              "works",
+              "here"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Di que tu hermana no vive lejos.",
+            "keywords": [
+              "sister",
+              "doesn't",
+              "live"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Comenta que tus padres tienen una familia grande.",
+            "keywords": [
+              "parents",
+              "have",
+              "family"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Tell me about your family. Where does your brother work?",
+        "turnos_locales": [
+          "He works here in the city.",
+          "And your sister? Does she live near?",
+          "Yes, she lives near my house. See you tomorrow!"
+        ],
+        "ejemplo_nativo": "My brother works here and my sister lives near my house.",
+        "ejemplo_nativo_es": "Mi hermano trabaja aquí y mi hermana vive cerca de mi casa."
+      }
+    }
+  ]
+}
