@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=38" />
+  <link rel="stylesheet" href="styles.css?v=39" />
 </head>
 <body>
   <header class="topbar">
@@ -144,7 +144,8 @@
 
         <!-- INPUT DE TEXTO -->
         <div id="text-input-area">
-          <textarea id="user-answer" rows="2" placeholder="Escribe aquí..." data-i18n-placeholder="ph_write_here"></textarea>
+          <div id="lesson-diacritics-bar" class="diacritics-bar hidden" role="toolbar" aria-label="Caracteres checos"></div>
+          <textarea id="user-answer" rows="2" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Escribe aquí..." data-i18n-placeholder="ph_write_here"></textarea>
         </div>
 
         <!-- INPUT DE VOZ -->
@@ -185,9 +186,10 @@
         <p id="chat-context-es" class="prompt-text" style="margin-bottom:0.75rem;"></p>
         <div id="chat-missions-bar" class="missions-bar"></div>
         <div id="chat-history" class="chat-box"></div>
+        <div id="chat-diacritics-bar" class="diacritics-bar hidden" role="toolbar" aria-label="Caracteres checos"></div>
         <div id="chat-controls-row" class="chat-input-row">
           <button id="btn-chat-mic" class="icon-btn" style="padding:0 0.75rem; font-size:1.1rem;" title="Micrófono">🎤</button>
-          <input type="text" id="chat-user-input" placeholder="Escribe o habla..." data-i18n-placeholder="ph_chat" />
+          <input type="text" id="chat-user-input" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send" placeholder="Escribe o habla..." data-i18n-placeholder="ph_chat" />
           <button id="btn-send-chat" class="btn-primary" data-i18n="btn_send">Enviar</button>
         </div>
         <div id="chat-feedback" class="feedback-panel correct hidden" style="margin-top:1rem;"></div>
@@ -322,6 +324,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=38"></script>
+  <script src="app.js?v=39"></script>
 </body>
 </html>

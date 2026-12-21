@@ -658,6 +658,7 @@ const el = {
   wordBankAnswer: document.getElementById("word-bank-answer"),
   wordBankPool: document.getElementById("word-bank-pool"),
   textInputArea: document.getElementById("text-input-area"),
+  lessonDiacriticsBar: document.getElementById("lesson-diacritics-bar"),
   userAnswer: document.getElementById("user-answer"),
   speechInputArea: document.getElementById("speech-input-area"),
   btnRecord: document.getElementById("btn-record"),
@@ -677,6 +678,7 @@ const el = {
   chatContextEs: document.getElementById("chat-context-es"),
   chatMissionsBar: document.getElementById("chat-missions-bar"),
   chatHistory: document.getElementById("chat-history"),
+  chatDiacriticsBar: document.getElementById("chat-diacritics-bar"),
   chatControlsRow: document.getElementById("chat-controls-row"),
   btnChatMic: document.getElementById("btn-chat-mic"),
   chatUserInput: document.getElementById("chat-user-input"),
@@ -3748,6 +3750,159 @@ function triggerStepAnimation() {
   el.phaseExercise.classList.add("step-enter");
 }
 
+const CZECH_DIACRITICS = ["á", "č", "ď", "é", "ě", "í", "ň", "ó", "ř", "š", "ť", "ú", "ů", "ý", "ž"];
+
+function isTouchViewport() {
+  return Boolean(
+    (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) ||
+    ("ontouchstart" in window && window.innerWidth <= 1024)
+  );
+}
+
+function insertCharAtCursor(inputEl, char) {
+  if (!inputEl) return;
+  const val = inputEl.value || "";
+  const start = typeof inputEl.selectionStart === "number" ? inputEl.selectionStart : val.length;
+  const end = typeof inputEl.selectionEnd === "number" ? inputEl.selectionEnd : start;
+  inputEl.value = val.slice(0, start) + char + val.slice(end);
+  const nextPos = start + char.length;
+  try {
+    inputEl.focus({ preventScroll: true });
+  } catch {
+    inputEl.focus();
+  }
+  try {
+    inputEl.setSelectionRange(nextPos, nextPos);
+  } catch {}
+  inputEl.dispatchEvent(new Event("input", { bubbles: true }));
+}
+
+function syncCzechDiacriticsBar(barEl, inputEl, shouldShow) {
+  if (!barEl || !inputEl) return;
+  barEl._targetInput = inputEl;
+  if (!shouldShow) {
+    barEl.classList.add("hidden");
+    return;
+  }
+  barEl.classList.remove("hidden");
+
+  if (!barEl.dataset.built) {
+    barEl.dataset.built = "1";
+    barEl._shift = false;
+
+    const shiftBtn = document.createElement("button");
+    shiftBtn.type = "button";
+    shiftBtn.className = "diacritic-key shift-key";
+    shiftBtn.textContent = "⇧";
+    shiftBtn.setAttribute("aria-label", "Mayúsculas");
+    shiftBtn.setAttribute("aria-pressed", "false");
+    shiftBtn.dataset.shift = "1";
+    barEl.appendChild(shiftBtn);
+
+    CZECH_DIACRITICS.forEach((ch) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "diacritic-key";
+      btn.textContent = ch;
+      btn.dataset.char = ch;
+      barEl.appendChild(btn);
+    });
+
+    const updateKeyCase = () => {
+      const upper = Boolean(barEl._shift);
+      shiftBtn.classList.toggle("active", upper);
+      shiftBtn.setAttribute("aria-pressed", upper ? "true" : "false");
+      barEl.querySelectorAll(".diacritic-key[data-char]").forEach((btn) => {
+        btn.textContent = upper ? btn.dataset.char.toUpperCase() : btn.dataset.char;
+      });
+    };
+    barEl._resetShift = () => {
+      barEl._shift = false;
+      updateKeyCase();
+    };
+
+    const preventFocusSteal = (e) => {
+      if (e.target.closest(".diacritic-key")) e.preventDefault();
+    };
+    barEl.addEventListener("pointerdown", preventFocusSteal);
+    barEl.addEventListener("mousedown", preventFocusSteal);
+
+    barEl.addEventListener("click", (e) => {
+      const keyBtn = e.target.closest(".diacritic-key");
+      if (!keyBtn) return;
+      e.preventDefault();
+      if (keyBtn.dataset.shift === "1") {
+        barEl._shift = !barEl._shift;
+        updateKeyCase();
+        const target = barEl._targetInput;
+        if (target) {
+          try { target.focus({ preventScroll: true }); } catch { target.focus(); }
+        }
+        return;
+      }
+      const baseChar = keyBtn.dataset.char;
+      if (!baseChar) return;
+      const outChar = barEl._shift ? baseChar.toUpperCase() : baseChar;
+      insertCharAtCursor(barEl._targetInput, outChar);
+      if (barEl._shift) {
+        barEl._shift = false;
+        updateKeyCase();
+      }
+    });
+  } else if (typeof barEl._resetShift === "function") {
+    barEl._resetShift();
+  }
+}
+
+let mobileKeyboardScrollTimer = null;
+function ensureActiveInputVisible(inputEl) {
+  if (!inputEl || !isTouchViewport()) return;
+  if (mobileKeyboardScrollTimer) clearTimeout(mobileKeyboardScrollTimer);
+  mobileKeyboardScrollTimer = setTimeout(() => {
+    const vv = window.visualViewport;
+    const viewportHeight = vv ? vv.height : window.innerHeight;
+    const topbarHeight = document.querySelector(".topbar")?.getBoundingClientRect().height || 64;
+
+    // Elegimos el bloque inferior relevante (botón de comprobar o fila de chat) para que no quede bajo el teclado
+    let bottomAnchor = inputEl;
+    if (inputEl.id === "user-answer" && el.exerciseActionsBar && !el.exerciseActionsBar.classList.contains("hidden")) {
+      bottomAnchor = el.exerciseActionsBar;
+    } else if (inputEl.id === "chat-user-input" && el.chatControlsRow) {
+      bottomAnchor = el.chatControlsRow;
+    } else if (inputEl.id === "srs-text-input") {
+      const srsBtn = document.getElementById("btn-srs-check");
+      if (srsBtn && !srsBtn.classList.contains("hidden")) bottomAnchor = srsBtn;
+    }
+
+    const inputRect = inputEl.getBoundingClientRect();
+    const bottomRect = bottomAnchor.getBoundingClientRect();
+    const margin = 16;
+
+    if (bottomRect.bottom > viewportHeight - margin) {
+      const delta = bottomRect.bottom - (viewportHeight - margin);
+      const promptEl = inputEl.id === "user-answer" ? el.exercisePrompt : null;
+      const topAnchor = (promptEl && promptEl.textContent) ? promptEl.getBoundingClientRect() : inputRect;
+      const maxUpToKeepPrompt = Math.max(0, topAnchor.top - topbarHeight - 12);
+      const maxUpToKeepInput = Math.max(0, inputRect.top - topbarHeight - 16);
+      const scrollDelta = maxUpToKeepPrompt > 0 ? Math.min(delta, maxUpToKeepPrompt) : Math.min(delta, maxUpToKeepInput);
+      if (scrollDelta > 4) window.scrollBy({ top: scrollDelta, behavior: "smooth" });
+    } else if (inputRect.top < topbarHeight + 12) {
+      window.scrollBy({ top: inputRect.top - topbarHeight - 24, behavior: "smooth" });
+    }
+  }, 180);
+}
+
+function focusInputSmart(inputEl) {
+  if (!inputEl) return;
+  if (!isTouchViewport()) {
+    try {
+      inputEl.focus({ preventScroll: true });
+    } catch {
+      inputEl.focus();
+    }
+  }
+}
+
 function renderCurrentExercise() {
   hideWordTooltip();
   stopSpeechRecognition();
@@ -3773,7 +3928,13 @@ function renderCurrentExercise() {
   el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || !state.activeUnit);
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
-  el.userAnswer.setAttribute("lang", rawEx.tipo === "traduccion_lectura" ? state.uiLang : state.course.idioma_codigo);
+  const expectsTargetLangInput = rawEx.tipo !== "traduccion_lectura";
+  el.userAnswer.setAttribute("lang", expectsTargetLangInput ? state.course.idioma_codigo : state.uiLang);
+  syncCzechDiacriticsBar(
+    el.lessonDiacriticsBar,
+    el.userAnswer,
+    expectsTargetLangInput && state.course.idioma_codigo === "cs"
+  );
   state.spokenText = "";
   el.speechTranscript.textContent = t("mic_ready");
 
@@ -3868,7 +4029,7 @@ function renderCurrentExercise() {
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.setAttribute("autocapitalize", rawEx.frase_con_hueco.trim().startsWith("___") ? "sentences" : "off");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
   } else if (rawEx.tipo === "transformacion") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_transform"), state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = trContent(rawEx.orden);
@@ -3879,7 +4040,7 @@ function renderCurrentExercise() {
     el.btnCantListen.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
     speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_burst"), state.isRetryPass ? "tag-retry" : "tag-verb");
@@ -3894,7 +4055,7 @@ function renderCurrentExercise() {
     el.rafagaHint.textContent = trContent(ex.pista_es || "");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
   } else if (rawEx.tipo === "produccion_intencion") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_produce"), state.isRetryPass ? "tag-retry" : "tag-prod");
     el.exercisePrompt.textContent = rawEx.solucion_es
@@ -3902,7 +4063,7 @@ function renderCurrentExercise() {
       : trContent(rawEx.situacion);
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
   } else if (rawEx.tipo === "traduccion_lectura") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_translate"), state.isRetryPass ? "tag-retry" : "tag-audio");
     el.exercisePrompt.textContent = t("prompt_translate_base");
@@ -3912,7 +4073,7 @@ function renderCurrentExercise() {
     el.btnCantListen.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
     speakText(rawEx.frase_objetivo, 1.0);
   } else if (rawEx.tipo === "dictado") {
     if (state.cantListenMode) {
@@ -3930,7 +4091,7 @@ function renderCurrentExercise() {
       el.userAnswer.placeholder = t("ph_write_here");
       speakText(rawEx.audio_texto, 1.0);
     }
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
   } else if (rawEx.tipo === "pronunciacion") {
     if (state.cantSpeakMode) {
       el.targetSentenceBox.classList.add("hidden");
@@ -3951,7 +4112,7 @@ function renderCurrentExercise() {
       }
       el.textInputArea.classList.remove("hidden");
       el.userAnswer.placeholder = t("ph_write_here");
-      el.userAnswer.focus();
+      focusInputSmart(el.userAnswer);
     } else {
       el.targetSentenceBox.classList.remove("hidden");
       renderInteractiveSentence(el.targetSentenceBox, rawEx.audio_texto, rawEx.glosario, true);
@@ -3971,7 +4132,7 @@ function renderCurrentExercise() {
     el.moldBox.classList.remove("hidden");
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
-    el.userAnswer.focus();
+    focusInputSmart(el.userAnswer);
   }
 }
 
@@ -4717,6 +4878,8 @@ function startConversationPhase() {
   el.chatFeedback.classList.add("hidden");
   el.btnFinishNode.classList.add("hidden");
   el.chatControlsRow.classList.remove("hidden");
+  el.chatUserInput.setAttribute("lang", state.course.idioma_codigo);
+  syncCzechDiacriticsBar(el.chatDiacriticsBar, el.chatUserInput, state.course.idioma_codigo === "cs");
 
   const conv = state.activeNode.conversacion || state.activeUnit.conversacion;
   state.chatLog = [{ role: "assistant", text: conv.pregunta_inicial }];
@@ -4851,6 +5014,7 @@ Return ONLY JSON (write resumen_es and version_nativa_es in ${uiLangName}):
 }
 
 function finishChatSession(summaryEs, nativeExample, nativeExampleEs = "") {
+  el.chatDiacriticsBar?.classList.add("hidden");
   el.chatControlsRow.classList.add("hidden");
   el.chatFeedback.classList.remove("hidden");
   el.chatFeedback.innerHTML = `
@@ -5121,22 +5285,28 @@ function renderSRSView(resetSession = false) {
       });
     });
   } else if (box === 2 && clozeData) {
+    const srsLang = card.langCode || state.course.idioma_codigo;
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
       <p class="prompt-text">${escapeHtml(trContent(clozeData.hintEs))}</p>
       <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
-      <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
+      <div id="srs-diacritics-bar" class="diacritics-bar hidden" role="toolbar" aria-label="Caracteres checos"></div>
+      <textarea id="srs-text-input" rows="2" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${t("ph_write_here")}"></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    const srsBar = document.getElementById("srs-diacritics-bar");
     const checkBtn = document.getElementById("btn-srs-check");
-    inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
-    inputEl.focus();
+    inputEl.setAttribute("lang", srsLang);
+    syncCzechDiacriticsBar(srsBar, inputEl, srsLang === "cs");
+    inputEl.addEventListener("focus", () => ensureActiveInputVisible(inputEl));
+    focusInputSmart(inputEl);
     const submitCloze = () => {
       const val = inputEl.value.trim();
       if (!val || checkBtn.classList.contains("hidden")) return;
       checkBtn.classList.add("hidden");
+      srsBar?.classList.add("hidden");
       handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, clozeData), val);
     };
     checkBtn.addEventListener("click", submitCloze);
@@ -5144,22 +5314,28 @@ function renderSRSView(resetSession = false) {
       if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submitCloze(); }
     });
   } else {
+    const srsLang = card.langCode || state.course.idioma_codigo;
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
       <p class="prompt-text">${t("prompt_produce_in", { lang: getLocalizedCourseName(state.course) })}</p>
       <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(trContent(card.spanish))}</div></div>
-      <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
+      <div id="srs-diacritics-bar" class="diacritics-bar hidden" role="toolbar" aria-label="Caracteres checos"></div>
+      <textarea id="srs-text-input" rows="2" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${t("ph_write_here")}"></textarea>
       <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    const srsBar = document.getElementById("srs-diacritics-bar");
     const checkBtn = document.getElementById("btn-srs-check");
-    inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
-    inputEl.focus();
+    inputEl.setAttribute("lang", srsLang);
+    syncCzechDiacriticsBar(srsBar, inputEl, srsLang === "cs");
+    inputEl.addEventListener("focus", () => ensureActiveInputVisible(inputEl));
+    focusInputSmart(inputEl);
     const submitWritten = () => {
       const val = inputEl.value.trim();
       if (!val || checkBtn.classList.contains("hidden")) return;
       checkBtn.classList.add("hidden");
+      srsBar?.classList.add("hidden");
       handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, null), val);
     };
     checkBtn.addEventListener("click", submitWritten);
@@ -5450,7 +5626,15 @@ function setupEventListeners() {
   el.userAnswer?.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); if (!el.btnCheckAnswer.classList.contains("hidden")) checkAnswer(); }
   });
+  el.userAnswer?.addEventListener("focus", () => ensureActiveInputVisible(el.userAnswer));
   el.chatUserInput?.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); handleChatSubmit(); } });
+  el.chatUserInput?.addEventListener("focus", () => ensureActiveInputVisible(el.chatUserInput));
+  window.visualViewport?.addEventListener("resize", () => {
+    const active = document.activeElement;
+    if (active && (active.id === "user-answer" || active.id === "chat-user-input" || active.id === "srs-text-input")) {
+      ensureActiveInputVisible(active);
+    }
+  });
   document.addEventListener("keydown", (e) => {
     const confirmOpen = !document.getElementById("confirm-modal")?.classList.contains("hidden");
     const guideOpen = !el.guideModal.classList.contains("hidden");
