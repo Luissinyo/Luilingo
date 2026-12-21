@@ -82,6 +82,7 @@ const UI_STRINGS = {
     btn_accept: "Aceptar",
     btn_guide: "📖 Guía",
     skip_stage: "⚡ Saltar hasta aquí",
+    skip_unit: "⚡ Saltar",
     start_node: "EMPEZAR",
     round_badge: "RONDA {a}/{b}",
     goal_today: "Meta hoy: {a}/{b}",
@@ -96,6 +97,10 @@ const UI_STRINGS = {
     srs_up_to_date: "Estás al día",
     srs_practice_all: "⚡ Repasar adelantado ({n})",
     srs_empty: "Aún no tienes palabras en tu cola de repaso. Completa el primer nodo para empezar.",
+    srs_session_done: "¡Repaso completado!",
+    srs_remaining_due: "Quedan {n} tarjetas por reforzar.",
+    srs_review_remaining: "🔄 Repasar pendientes ({n})",
+    srs_reviewed_count: "Revisadas",
     nb_empty_vocab: "Las palabras nuevas de este idioma aparecerán aquí.",
     nb_empty_filter: "Sin palabras en este filtro.",
     nb_empty_grammar: "Los verbos y reglas de este idioma aparecerán aquí.",
@@ -106,8 +111,17 @@ const UI_STRINGS = {
     exact_ok: "✅ ¡Exacto!",
     almost_ok: "⚠️ ¡Casi! Pequeña errata",
     almost_accents: "⚠️ ¡Casi! Revisa las tildes o signos",
+    almost_accents_retry: "❌ Revisa los diacríticos (se repetirá)",
     review_points: "❌ Revisa estos puntos",
     rule_summary: "📌 Ver regla gramatical",
+    rule_formula: "Fórmula",
+    rule_exception: "Ojo",
+    placement_passed_title: "¡Prueba superada!",
+    placement_passed_desc: "Has desbloqueado {u} unidad(es) y guardado {w} palabras en tu Cuaderno (Caja 2).",
+    placement_failed_title: "Casi lo tienes",
+    placement_failed_desc: "Necesitas al menos {min}/{total} aciertos para saltar. ¡Inténtalo de nuevo o repasa las unidades previas!",
+    placement_retry: "🔄 Reintentar prueba",
+    placement_unavailable: "No hay suficientes ejercicios para la prueba.",
     back_to_path: "Volver a la Ruta",
     next_round_btn: "Siguiente ronda ({a}/{b}) →",
     stat_accuracy: "Precisión",
@@ -193,6 +207,7 @@ const UI_STRINGS = {
     btn_accept: "Confirm",
     btn_guide: "📖 Guide",
     skip_stage: "⚡ Jump here",
+    skip_unit: "⚡ Skip",
     start_node: "START",
     round_badge: "ROUND {a}/{b}",
     goal_today: "Today's goal: {a}/{b}",
@@ -207,6 +222,10 @@ const UI_STRINGS = {
     srs_up_to_date: "You're all caught up",
     srs_practice_all: "⚡ Practice ahead ({n})",
     srs_empty: "No cards in your review queue yet. Complete the first node to start.",
+    srs_session_done: "Review session complete!",
+    srs_remaining_due: "{n} card(s) left to reinforce.",
+    srs_review_remaining: "🔄 Review remaining ({n})",
+    srs_reviewed_count: "Reviewed",
     nb_empty_vocab: "New words from this language will appear here.",
     nb_empty_filter: "No words match this filter.",
     nb_empty_grammar: "Verbs and grammar rules will appear here.",
@@ -217,8 +236,17 @@ const UI_STRINGS = {
     exact_ok: "✅ Spot on!",
     almost_ok: "⚠️ Almost! Minor typo",
     almost_accents: "⚠️ Almost! Watch accents/diacritics",
+    almost_accents_retry: "❌ Check diacritics (will retry)",
     review_points: "❌ Check these points",
     rule_summary: "📌 View grammar rule",
+    rule_formula: "Formula",
+    rule_exception: "Note",
+    placement_passed_title: "Test passed!",
+    placement_passed_desc: "Unlocked {u} unit(s) and saved {w} words to your Notebook (Box 2).",
+    placement_failed_title: "Almost there",
+    placement_failed_desc: "You need at least {min}/{total} correct answers to jump ahead. Try again or practice earlier units!",
+    placement_retry: "🔄 Retry test",
+    placement_unavailable: "Not enough exercises for the placement test.",
     back_to_path: "Back to Path",
     next_round_btn: "Next round ({a}/{b}) →",
     stat_accuracy: "Accuracy",
@@ -304,6 +332,7 @@ const UI_STRINGS = {
     btn_accept: "Potvrdit",
     btn_guide: "📖 Průvodce",
     skip_stage: "⚡ Přeskočit sem",
+    skip_unit: "⚡ Přeskočit",
     start_node: "ZAČÍT",
     round_badge: "KOLO {a}/{b}",
     goal_today: "Dnešní cíl: {a}/{b}",
@@ -318,6 +347,10 @@ const UI_STRINGS = {
     srs_up_to_date: "Máš hotovo",
     srs_practice_all: "⚡ Procvičit dopředu ({n})",
     srs_empty: "Zatím nemáš žádná slovíčka k opakování. Dokonči první uzel.",
+    srs_session_done: "Opakování dokončeno!",
+    srs_remaining_due: "Zbývá procvičit {n} karet.",
+    srs_review_remaining: "🔄 Procvičit zbývající ({n})",
+    srs_reviewed_count: "Procvičeno",
     nb_empty_vocab: "Nová slovíčka z tohoto jazyka se zobrazí zde.",
     nb_empty_filter: "Žádná slovíčka v tomto filtru.",
     nb_empty_grammar: "Slovesa a pravidla se zobrazí zde.",
@@ -328,8 +361,17 @@ const UI_STRINGS = {
     exact_ok: "✅ Přesně tak!",
     almost_ok: "⚠️ Skoro! Drobný překlep",
     almost_accents: "⚠️ Skoro! Zkontroluj diakritiku",
+    almost_accents_retry: "❌ Zkontroluj diakritiku (zopakuje se)",
     review_points: "❌ Zkontroluj tyto body",
     rule_summary: "📌 Zobrazit gramatické pravidlo",
+    rule_formula: "Vzorec",
+    rule_exception: "Pozor",
+    placement_passed_title: "Test splněn!",
+    placement_passed_desc: "Odemčeno {u} lekcí a uloženo {w} slovíček do Zápisníku (Box 2).",
+    placement_failed_title: "Skoro tam",
+    placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí lekce!",
+    placement_retry: "🔄 Zkusit znovu",
+    placement_unavailable: "Pro rozřazovací test není dostatek cvičení.",
     back_to_path: "Zpět na trasu",
     next_round_btn: "Další kolo ({a}/{b}) →",
     stat_accuracy: "Přesnost",
@@ -522,7 +564,7 @@ const state = {
   activeRoundNum: 1,
   activeExercises: [],
   sessionMode: "node",
-  placementTargetSection: -1,
+  hasLessonHistoryEntry: false,
   placementTargetSection: -1,
   placementTargetUnitId: "",
   sessionHits: 0,
@@ -551,6 +593,10 @@ const state = {
   localChatTurn: 0,
   srsIndex: 0,
   srsPracticeAll: false,
+  srsSessionQueue: [],
+  srsSessionHits: 0,
+  srsSessionErrors: 0,
+  srsSessionActive: false,
   matchSelectedLeft: null,
   matchSelectedRight: null,
   matchSolvedIds: new Set(),
@@ -927,6 +973,10 @@ async function loadCourseIndex(basePath) {
     if (el.nbSearch) el.nbSearch.value = "";
     state.srsPracticeAll = false;
     state.srsIndex = 0;
+    state.srsSessionQueue = [];
+    state.srsSessionHits = 0;
+    state.srsSessionErrors = 0;
+    state.srsSessionActive = false;
 
     if (!el.activeLessonView.classList.contains("hidden")) {
       exitLesson();
@@ -935,7 +985,7 @@ async function loadCourseIndex(basePath) {
     populateVoiceSelector();
     updateBadges();
     renderNotebook();
-    renderSRSView();
+    renderSRSView(true);
     await checkOfflineStatus();
     renderRoadmap();
   } catch (e) {
@@ -1107,7 +1157,8 @@ function getTodayKey() {
 }
 
 function getYesterdayKey() {
-  const d = new Date(Date.now() - 24 * 3600 * 1000);
+  const d = new Date();
+  d.setDate(d.getDate() - 1);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
@@ -1314,17 +1365,28 @@ function showConfirmModal(message, title = "Confirmar") {
     msgEl.textContent = message;
     modal.classList.remove("hidden");
 
+    const onKeyDown = (e) => {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        cleanup(false);
+      }
+    };
+
     const cleanup = (val) => {
       modal.classList.add("hidden");
       btnOk.onclick = null;
       btnCancel.onclick = null;
       btnX.onclick = null;
+      modal.onclick = null;
+      document.removeEventListener("keydown", onKeyDown);
       resolve(val);
     };
 
     btnOk.onclick = () => cleanup(true);
     btnCancel.onclick = () => cleanup(false);
     btnX.onclick = () => cleanup(false);
+    modal.onclick = (e) => { if (e.target === modal) cleanup(false); };
+    document.addEventListener("keydown", onKeyDown);
   });
 }
 
@@ -1440,7 +1502,7 @@ function activateMainTab(tabId) {
     requestAnimationFrame(drawCurvedPathLines);
   } else if (tabId === "review-view") {
     state.srsPracticeAll = false;
-    renderSRSView();
+    renderSRSView(true);
   }
 }
 
@@ -1643,17 +1705,20 @@ function buildGlossaryForSentence(sentence) {
           categoria: v.categoria || "Expresión",
           plural: v.plural || "",
           ejemplo: v.ejemplo || "",
-          ejemplo_es: v.ejemplo_es || ""
+          ejemplo_es: v.ejemplo_es || "",
+          _sourceVocab: v
         };
       }
     });
   });
 
+  const activeUnitVocab = state.activeUnit?.vocabulario || [];
   const glosario = {};
   sentence.split(/\s+/).forEach(tok => {
     const clean = cleanToken(tok).replace(/[’']/g, "'").toLowerCase();
     if (!clean) return;
-    const hit = loadedVocab.find(v => v.palabra.replace(/[’']/g, "'").toLowerCase() === clean);
+    const unitHit = activeUnitVocab.find(v => (v.palabra || "").replace(/[’']/g, "'").toLowerCase() === clean);
+    const hit = unitHit || loadedVocab.find(v => v.palabra.replace(/[’']/g, "'").toLowerCase() === clean);
     if (hit && hit.traduccion && !hit.traduccion.startsWith("(") && (hit.ipa || hit.categoria !== "Descubierta")) {
       glosario[clean] = {
         traduccion: hit.traduccion,
@@ -1661,6 +1726,7 @@ function buildGlossaryForSentence(sentence) {
         aprox: hit.aprox || "",
         categoria: hit.categoria || "Vocabulario",
         plural: hit.plural || "",
+        genero: hit.genero || "",
         ejemplo: hit.ejemplo || "",
         ejemplo_es: hit.ejemplo_es || ""
       };
@@ -1681,13 +1747,37 @@ function buildGlossaryForSentence(sentence) {
 }
 
 function registerPendingDiscoveredWord(rawWord, entry) {
+  // Si la palabra pertenece a una expresión multipalabra del vocabulario (ej. "v pořádku"), guarda la expresión canónica
+  if (entry && typeof entry === "object" && entry._sourceVocab && entry._sourceVocab.palabra) {
+    const src = entry._sourceVocab;
+    const phraseKey = src.palabra.replace(/[’']/g, "'").trim().toLowerCase();
+    if (phraseKey && !state.pendingDiscoveredWords.has(phraseKey) && src.traduccion && !src.traduccion.startsWith("(")) {
+      state.pendingDiscoveredWords.set(phraseKey, {
+        palabra: src.palabra.trim(),
+        traduccion: src.traduccion,
+        ipa: src.ipa || "",
+        aprox: src.aprox || "",
+        categoria: src.categoria || "Expresión",
+        genero: src.genero || "",
+        plural: src.plural || "",
+        ejemplo: src.ejemplo || "",
+        ejemplo_es: src.ejemplo_es || ""
+      });
+    }
+    return;
+  }
+
   const clean = cleanToken(rawWord).replace(/[’']/g, "'");
   const low = clean.toLowerCase();
   if (!low || state.pendingDiscoveredWords.has(low)) return;
 
-  const rich = (entry && typeof entry === "object" && (entry.ipa || entry.ejemplo || entry.categoria))
-    ? entry
-    : (getGlossaryEntry(low) || entry);
+  const unitMatch = (state.activeUnit?.vocabulario || []).find(
+    v => (v.palabra || "").replace(/[’']/g, "'").toLowerCase() === low
+  );
+  const rich = unitMatch
+    || ((entry && typeof entry === "object" && (entry.ipa || entry.ejemplo || entry.categoria))
+      ? entry
+      : (getGlossaryEntry(low) || entry));
 
   const traduccion = typeof rich === "string"
     ? rich
@@ -1696,11 +1786,12 @@ function registerPendingDiscoveredWord(rawWord, entry) {
   if (!traduccion || traduccion.startsWith("(")) return;
 
   state.pendingDiscoveredWords.set(low, {
-    palabra: clean.length > 1 && clean === clean.toUpperCase() ? clean : (clean === "I" ? "I" : low),
+    palabra: unitMatch?.palabra || (clean.length > 1 && clean === clean.toUpperCase() ? clean : (clean === "I" ? "I" : low)),
     traduccion,
     ipa: typeof rich === "object" ? (rich?.ipa || "") : "",
     aprox: typeof rich === "object" ? (rich?.aprox || "") : "",
     categoria: (typeof rich === "object" && rich?.categoria) ? rich.categoria : "Vocabulario",
+    genero: typeof rich === "object" ? (rich?.genero || "") : "",
     plural: typeof rich === "object" ? (rich?.plural || "") : "",
     ejemplo: typeof rich === "object" ? (rich?.ejemplo || "") : "",
     ejemplo_es: typeof rich === "object" ? (rich?.ejemplo_es || "") : ""
@@ -2013,7 +2104,7 @@ function renderRoadmap() {
           <p>${escapeHtml(trContent(unitMeta.descripcion))}</p>
         </div>
         <div style="display:flex; gap:0.4rem; align-items:center; flex-wrap:wrap;">
-          ${isUnitLocked ? `<button class="btn-guide btn-skip-unit">⚡ Saltar</button>` : ""}
+          ${isUnitLocked ? `<button class="btn-guide btn-skip-unit">${t("skip_unit")}</button>` : ""}
           <button class="btn-guide btn-open-guide">${t("btn_guide")}</button>
         </div>
         <div class="unit-banner-progress"><div class="unit-banner-progress-fill" style="width:${unitPct}%;"></div></div>
@@ -2160,18 +2251,49 @@ function saveUnitToNotebook(unit, initialSrsBox = 1) {
   renderNotebook();
 }
 
+function getBlockRelevantVerbs(unit, node) {
+  const allVerbs = Array.isArray(unit?.verbos) ? unit.verbos : [];
+  if (!allVerbs.length) return [];
+  const rol = node?.rol || "";
+  const maxBlock = rol === "bloque_1" ? 1 : rol === "bloque_2" ? 2 : 0;
+  if (!maxBlock) return allVerbs;
+
+  const blockTokens = new Set();
+  const addBlockStr = (str) => {
+    String(str || "").replace(/[’']/g, "'").toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(tok => {
+      const c = cleanToken(tok);
+      if (c) blockTokens.add(c);
+    });
+  };
+
+  getNodeCumulativeUnitVocab(unit, node).forEach(v => addBlockStr(v.palabra));
+  (unit.frases || []).filter(f => Number(f.bloque) >= 1 && Number(f.bloque) <= maxBlock)
+    .forEach(f => addBlockStr(f.objetivo));
+
+  const relevant = allVerbs.filter(vb =>
+    (vb.formas || []).some(f => {
+      const words = String(f.forma || "").toLowerCase().split(/[\s/]+/).map(cleanToken).filter(w => w && !/^(se|si|to|not)$/i.test(w));
+      return words.some(w => blockTokens.has(w));
+    })
+  );
+  return relevant.length ? relevant : allVerbs;
+}
+
 function saveProgressiveNodeContent(unit, node) {
+  if (!unit || !node) return 0;
+  const beforeCount = state.vocabList.length;
   const slice = getNodeVocabSlice(unit, node);
   slice.forEach(v => saveVocabItem(v, false, 1));
+  const newlyAdded = Math.max(0, state.vocabList.length - beforeCount);
 
   const existingIdx = state.notebook.findIndex(item => item.id === unit.id);
-  const allVerbs = Array.isArray(unit.verbos) ? unit.verbos : [];
-  const unlockedVerbs = allVerbs;
+  const unlockedVerbs = getBlockRelevantVerbs(unit, node);
 
   const prevEntry = existingIdx >= 0 ? state.notebook[existingIdx] : null;
-  const mergedVerbs = prevEntry && (prevEntry.verbos?.length || 0) > unlockedVerbs.length
-    ? prevEntry.verbos
-    : unlockedVerbs;
+  const mergedMap = new Map();
+  (prevEntry?.verbos || []).forEach(vb => mergedMap.set((vb.infinitivo || "").toLowerCase(), vb));
+  unlockedVerbs.forEach(vb => mergedMap.set((vb.infinitivo || "").toLowerCase(), vb));
+  const mergedVerbs = Array.from(mergedMap.values());
 
   const entry = {
     id: unit.id,
@@ -2188,6 +2310,7 @@ function saveProgressiveNodeContent(unit, node) {
   saveLanguageState();
   updateBadges();
   renderNotebook();
+  return newlyAdded;
 }
 
 function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
@@ -2267,29 +2390,100 @@ function upsertSRSCard(cardData, resetToBox1 = false, shouldPersist = true) {
 // SANITIZACIÓN DE FRASES + CONSTRUCTORES DE EJERCICIOS
 // =========================================================================
 
+const CS_EXCLUSIVE_RE = /[čďěňřšťůýž]/i;
+const ES_EXCLUSIVE_RE = /[ñ¿¡]/i;
+
+function escapeRegex(str = "") {
+  return String(str).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function buildUnicodeWordRegex(term, global = false) {
+  const escaped = escapeRegex(String(term || "").trim());
+  if (!escaped) return null;
+  return new RegExp(`(^|[^\\p{L}\\p{N}_])(${escaped})(?=$|[^\\p{L}\\p{N}_])`, global ? "giu" : "iu");
+}
+
+function replaceUnicodeWord(sentence, term, replacement = "___") {
+  const rx = buildUnicodeWordRegex(term, false);
+  if (!rx || !sentence) return { matched: false, text: sentence || "" };
+  let matched = false;
+  const text = String(sentence).replace(rx, (_, lead) => {
+    matched = true;
+    return `${lead}${replacement}`;
+  });
+  return { matched, text };
+}
+
+function extractVerbFormCandidates(forma = "") {
+  const raw = String(forma || "").trim();
+  if (!raw) return [];
+  const slashParts = raw.split("/").map(p => p.trim()).filter(Boolean);
+  const candidates = [];
+  const baseTokens = (slashParts[0] || "").split(/\s+/).filter(Boolean);
+
+  slashParts.forEach((part, idx) => {
+    if (idx === 0) {
+      candidates.push(part);
+    } else {
+      const partTokens = part.split(/\s+/).filter(Boolean);
+      if (baseTokens.length > 1 && partTokens.length < baseTokens.length) {
+        candidates.push([...baseTokens.slice(0, baseTokens.length - partTokens.length), ...partTokens].join(" "));
+      }
+      candidates.push(part);
+    }
+  });
+
+  slashParts.forEach(part => {
+    const nonRefl = part.split(/\s+/).filter(w => !/^(se|si)$/i.test(w));
+    if (nonRefl.length && nonRefl.join(" ") !== part) {
+      candidates.push(nonRefl.join(" "));
+    }
+  });
+
+  const seen = new Set();
+  return candidates
+    .filter(c => {
+      const k = c.toLowerCase();
+      if (!k || seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    })
+    .sort((a, b) => b.length - a.length);
+}
+
 function scoreSpanishRuntime(text = "") {
   if (!text) return 0;
-  let score = /[áéíóúñ¿¡]/i.test(text) ? 3 : 0;
+  if (CS_EXCLUSIVE_RE.test(text)) return 0;
+  const isCzechCourse = (state.course?.idioma_codigo || "").toLowerCase().startsWith("cs");
+  let score = ES_EXCLUSIVE_RE.test(text) ? 4 : 0;
+  if (!isCzechCourse && /[áéíóú]/i.test(text)) score += 3;
+  if (buildUnicodeWordRegex("sé")?.test(text)) score += 2;
   normalize(text).split(/\s+/).forEach(w => { if (RUNTIME_ES_HINTS.has(w)) score += 2; });
   return score;
 }
 
 function scoreTargetRuntime(text = "", targetSet) {
   if (!text) return 0;
-  let score = 0;
-  normalize(text).split(/\s+/).forEach(w => { if (w && targetSet.has(w) && !RUNTIME_ES_HINTS.has(w)) score += 2; });
+  const isCzechCourse = (state.course?.idioma_codigo || "").toLowerCase().startsWith("cs");
+  let score = (isCzechCourse && CS_EXCLUSIVE_RE.test(text)) ? 4 : 0;
+  normalizeKeepDiacritics(text).split(/\s+/).forEach(w => {
+    if (w && targetSet.has(w) && !RUNTIME_ES_HINTS.has(normalize(w))) score += 2;
+  });
   return score;
 }
 
 function buildUnitTargetWordSet(unit) {
   const set = new Set();
   const rules = getLangRules();
-  [...(rules.pronombres || []), ...(rules.articulos || []), ...(rules.preposiciones || [])].forEach(w => set.add(w.toLowerCase()));
-  Object.values(rules.contracciones || {}).forEach(v => v.split(/\s+/).forEach(w => set.add(w.toLowerCase())));
-  (unit.vocabulario || []).forEach(v => normalize(v.palabra || "").split(/\s+/).forEach(w => { if (w) set.add(w); }));
+  const addWords = (str) => {
+    normalizeKeepDiacritics(str || "").split(/\s+/).forEach(w => { if (w) set.add(w); });
+  };
+  [...(rules.pronombres || []), ...(rules.articulos || []), ...(rules.preposiciones || [])].forEach(addWords);
+  Object.values(rules.contracciones || {}).forEach(addWords);
+  (unit.vocabulario || []).forEach(v => addWords(v.palabra));
   (unit.verbos || []).forEach(vb => {
-    normalize(vb.infinitivo || "").split(/\s+/).forEach(w => { if (w) set.add(w); });
-    (vb.formas || []).forEach(f => normalize(f.forma || "").split(/\s+/).forEach(w => { if (w) set.add(w); }));
+    addWords(vb.infinitivo);
+    (vb.formas || []).forEach(f => addWords(f.forma));
   });
   return set;
 }
@@ -2394,10 +2588,9 @@ function makeOidoFromVocab(v, allVocab) {
 }
 
 function makeClozeFromVocab(v) {
-  if (!v.ejemplo || !v.ejemplo.toLowerCase().includes(v.palabra.toLowerCase())) return null;
-  const regex = new RegExp(`\\b${v.palabra.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-  const masked = v.ejemplo.replace(regex, "___");
-  if (masked === v.ejemplo || !masked.includes("___")) return null;
+  if (!v.ejemplo || !v.palabra) return null;
+  const { matched, text: masked } = replaceUnicodeWord(v.ejemplo, v.palabra, "___");
+  if (!matched || masked === v.ejemplo || !masked.includes("___")) return null;
   return {
     tipo: "hueco_activo",
     prompt: `"${trContent(v.ejemplo_es || v.traduccion)}"`,
@@ -2504,17 +2697,24 @@ function makeVerbClozesFromUnit(unit) {
     const inf = (vb.infinitivo || "").replace(/^to\s+/i, "").trim();
     (vb.formas || []).forEach(f => {
       if (!f.ejemplo || !f.forma) return;
-      const formParts = f.forma.trim().split(/\s+/).filter(w => !/^(se|si)$/i.test(w));
-      const formWord = formParts[formParts.length - 1] || f.forma.trim().split(/\s+/)[0];
-      const regex = new RegExp(`\\b${formWord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "i");
-      const masked = f.ejemplo.replace(regex, "___");
-      if (masked !== f.ejemplo && masked.includes("___")) {
+      const candidates = extractVerbFormCandidates(f.forma);
+      let masked = f.ejemplo;
+      let matchedTarget = "";
+      for (const cand of candidates) {
+        const res = replaceUnicodeWord(f.ejemplo, cand, "___");
+        if (res.matched && res.text !== f.ejemplo && res.text.includes("___")) {
+          masked = res.text;
+          matchedTarget = cand;
+          break;
+        }
+      }
+      if (matchedTarget) {
         list.push({
           tipo: "hueco_verbo",
           prompt: f.ejemplo_es ? `"${trContent(f.ejemplo_es)}"` : `${translatePersonLabel(f.persona)}`,
           frase_con_hueco: masked,
           infinitivo: inf || vb.infinitivo,
-          palabra_objetivo: formWord,
+          palabra_objetivo: matchedTarget,
           solucion: f.ejemplo,
           solucion_es: f.ejemplo_es || "",
           nota_gramatical: `${vb.infinitivo} (${translatePersonLabel(f.persona)}) → ${f.forma}.`
@@ -2579,6 +2779,18 @@ function getNodeVocabSlice(unit, node) {
   return vocab;
 }
 
+function getNodeCumulativeUnitVocab(unit, node) {
+  const vocab = unit.vocabulario || [];
+  const total = vocab.length;
+  const third = Math.ceil(total / 3);
+  const half = Math.ceil(total / 2);
+
+  if (node?.rol === "bloque_1") return vocab.slice(0, third);
+  if (node?.rol === "bloque_2") return vocab.slice(0, third * 2);
+  if (node?.rol === "vocab_a") return vocab.slice(0, half);
+  return vocab;
+}
+
 function getBlockSentences(unit, node) {
   const all = getUnitSentences(unit);
   const rol = node.rol || "";
@@ -2607,30 +2819,60 @@ function getBlockSentences(unit, node) {
 }
 
 function composeNodeRoundExercises(unit, node, roundNum) {
-  const allKnown = getKnownAndLoadedVocab();
   const unitVocab = unit.vocabulario || [];
   const sliceVocab = getNodeVocabSlice(unit, node);
+  const cumulativeUnitVocab = getNodeCumulativeUnitVocab(unit, node);
   const priorVocab = state.vocabList.filter(v => !sliceVocab.some(uv => uv.palabra.toLowerCase() === v.palabra.toLowerCase()));
   const mixPool = [...sliceVocab, ...shuffle(priorVocab).slice(0, 4)];
+  const distractorVocab = [...sliceVocab, ...priorVocab, ...unitVocab];
+  const wbDistractorPool = mixPool.length >= 4 ? mixPool : cumulativeUnitVocab;
 
   const sentences = getBlockSentences(unit, node);
-  const knownSet = new Set([
-    ...allKnown.map(v => cleanToken(v.palabra).toLowerCase()),
-    ...sliceVocab.map(v => cleanToken(v.palabra).toLowerCase())
-  ]);
-  (unit.verbos || []).forEach(vb => {
-    (vb.formas || []).forEach(f => {
-      String(f.forma || "").split(/\s+/).forEach(w => {
-        const cw = cleanToken(w).toLowerCase();
-        if (cw) knownSet.add(cw);
-      });
+
+  // Aislamiento i+1 estricto: solo palabras realmente aprendidas + bloque actual (nunca unitCache futuro)
+  const knownSet = getKnownWordsSet();
+  const suffixes = getLangRules().sufijos_flexion || ["s", "es"];
+  const addKnownStr = (str) => {
+    if (!str) return;
+    String(str).replace(/[’']/g, "'").toLowerCase().split(/[\s/().,;!?¿¡]+/).forEach(tok => {
+      const clean = cleanToken(tok);
+      if (clean) knownSet.add(clean);
     });
+  };
+
+  cumulativeUnitVocab.forEach(v => {
+    addKnownStr(v.palabra);
+    if (v.plural) addKnownStr(v.plural);
+    const base = (v.palabra || "").replace(/[’']/g, "'").trim().toLowerCase();
+    if (base && !base.includes(" ") && base.length > 2) {
+      suffixes.forEach(suf => knownSet.add(`${base}${suf}`));
+    }
   });
 
-  const countUnseen = (text) => String(text || "")
-    .split(/\s+/)
-    .map(t => cleanToken(t).toLowerCase())
-    .filter(w => w.length > 1 && !knownSet.has(w)).length;
+  getBlockRelevantVerbs(unit, node).forEach(vb => {
+    addKnownStr(String(vb.infinitivo || "").replace(/^to\s+/i, ""));
+    (vb.formas || []).forEach(f => addKnownStr(f.forma));
+  });
+
+  if (!["bloque_1", "bloque_2"].includes(node.rol || "")) {
+    (unit.teoria?.conectores || []).forEach(c => addKnownStr(c.palabra));
+  }
+
+  const contractions = getLangRules().contracciones || {};
+  Object.entries(contractions).forEach(([shortForm, fullForm]) => {
+    const parts = fullForm.split(/\s+/);
+    if (parts.every(p => knownSet.has(p))) knownSet.add(shortForm.replace(/[’']/g, "'"));
+  });
+
+  const countUnseen = (text) => {
+    if (!text) return 0;
+    let unseen = 0;
+    String(text).trim().split(/\s+/).forEach((tok, idx) => {
+      const clean = cleanToken(tok);
+      if (clean && !isWordKnownByUser(clean, knownSet, idx === 0)) unseen++;
+    });
+    return unseen;
+  };
 
   // Producción libre (escribir sin fichas): CERO palabras sin enseñar
   const strictProdPool = sentences.filter(f => countUnseen(f.objetivo) === 0);
@@ -2638,12 +2880,13 @@ function composeNodeRoundExercises(unit, node, roundNum) {
   const guidedPool = sentences.filter(f => countUnseen(f.objetivo) <= 1);
   const prodPool = guidedPool.length ? guidedPool : sentences;
 
-const isSafeText = (txt) => countUnseen(txt) === 0;
+  const isSafeText = (txt) => countUnseen(txt) === 0;
 
   // Solo verbos, transformaciones y ráfagas cuyas palabras ya conozca el alumno
   const allVerbClozes = makeVerbClozesFromUnit(unit);
   const safeVerbClozes = allVerbClozes.filter(ex => isSafeText(ex.solucion || ex.frase_con_hueco));
-  const verbClozes = shuffle(safeVerbClozes.length ? safeVerbClozes : allVerbClozes);
+  const softVerbClozes = allVerbClozes.filter(ex => countUnseen(ex.solucion || ex.frase_con_hueco) <= 1);
+  const verbClozes = shuffle(safeVerbClozes.length ? safeVerbClozes : softVerbClozes);
 
   const allTransforms = (unit.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr }));
   const safeTransforms = allTransforms.filter(tr => isSafeText(tr.base) && isSafeText(tr.solucion));
@@ -2683,15 +2926,15 @@ const isSafeText = (txt) => countUnseen(txt) === 0;
     if (rol === "contexto") {
       add(makeMatchExercise(mixPool, "audio_texto"));
       for (let i = 0; i < 4; i++) add(makeSentenceRead(nextSentence()));
-      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, wbDistractorPool)); });
     } else {
       add(makeMatchExercise(sliceVocab.slice(0, 5), "texto_traduccion"));
       if (sliceVocab.length > 5) add(makeMatchExercise([...sliceVocab.slice(3, 7), ...shuffle(priorVocab).slice(0, 2)], "texto_traduccion"));
-      shuffle(sliceVocab).slice(0, 3).forEach(v => add(makeOidoFromVocab(v, allKnown)));
+      shuffle(sliceVocab).slice(0, 3).forEach(v => add(makeOidoFromVocab(v, distractorVocab)));
       for (let i = 0; i < 4; i++) add(makeSentenceRead(nextSentence()));
       // Relleno seguro de reconocimiento si faltan ejercicios hasta 10
-      shuffle(sliceVocab).forEach(v => { if (session.length < 10) add(makeOidoFromVocab(v, allKnown)); });
-      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+      shuffle(sliceVocab).forEach(v => { if (session.length < 10) add(makeOidoFromVocab(v, distractorVocab)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, wbDistractorPool)); });
     }
   } else if (roundNum === 2) {
     // ESCALÓN 2 · CONSTRUCCIÓN GUIADA (Ordenar fichas, huecos con pista y conjugación)
@@ -2700,14 +2943,14 @@ const isSafeText = (txt) => countUnseen(txt) === 0;
       verbClozes.slice(0, 2).forEach(ex => add(ex));
       transforms.slice(0, 2).forEach(ex => add(ex));
       for (let i = 0; i < 2; i++) add(makeSentenceDictation(nextSafeDictation()));
-      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, wbDistractorPool)); });
     } else {
       add(makeMatchExercise(mixPool, "audio_texto"));
-      prodPool.slice(0, 3).forEach(f => add(makeWordBankExercise(f, unitVocab)));
+      prodPool.slice(0, 3).forEach(f => add(makeWordBankExercise(f, wbDistractorPool)));
       verbClozes.slice(0, 2).forEach(ex => add(ex));
       shuffle(sliceVocab).slice(0, 2).forEach(v => add(makeClozeFromVocab(v)));
       transforms.slice(0, 2).forEach(ex => add(ex));
-      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+      prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, wbDistractorPool)); });
     }
   } else {
     // ESCALÓN 3 · PRODUCCIÓN ACTIVA (Escribir frases, dictado, ráfagas y pronunciación)
@@ -2718,18 +2961,40 @@ const isSafeText = (txt) => countUnseen(txt) === 0;
     for (let i = 0; i < 2; i++) add(makeSentencePronunciation(nextSentence()));
     strictProdPool.forEach(f => { if (session.length < 10) add(makeSentenceProduction(f)); });
     // Si no hay suficientes frases 100% conocidas para escribir desde cero, rellena con fichas (nunca a ciegas)
-    prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, unitVocab)); });
+    prodPool.forEach(f => { if (session.length < 10) add(makeWordBankExercise(f, wbDistractorPool)); });
   }
 
-  const fallbackPool = [
-    ...verbClozes,
-    ...transforms,
-    ...sentences.map(makeSentenceRead),
-    ...prodPool.map(makeSentenceProduction),
-    ...sentences.map(makeSentencePronunciation),
-    ...shuffle(unitVocab).map(makeClozeFromVocab),
-    ...shuffle(unitVocab).map(v => makeOidoFromVocab(v, allKnown))
-  ];
+  let fallbackPool;
+  if (roundNum === 1) {
+    // Ronda 1 nunca introduce producción escrita desde cero ni transformaciones
+    fallbackPool = [
+      ...sentences.map(makeSentenceRead),
+      ...prodPool.map(f => makeWordBankExercise(f, wbDistractorPool)),
+      ...shuffle(sliceVocab).map(v => makeOidoFromVocab(v, distractorVocab)),
+      makeMatchExercise(mixPool, "texto_traduccion")
+    ];
+  } else if (roundNum === 2) {
+    fallbackPool = [
+      ...prodPool.map(f => makeWordBankExercise(f, wbDistractorPool)),
+      ...verbClozes,
+      ...transforms,
+      ...shuffle(sliceVocab).map(makeClozeFromVocab),
+      ...sentences.map(makeSentenceRead),
+      ...shuffle(sliceVocab).map(v => makeOidoFromVocab(v, distractorVocab))
+    ];
+  } else {
+    fallbackPool = [
+      ...verbClozes,
+      ...transforms,
+      ...strictProdPool.map(makeSentenceProduction),
+      ...prodPool.map(f => makeWordBankExercise(f, wbDistractorPool)),
+      ...sentences.map(makeSentencePronunciation),
+      ...sentences.map(makeSentenceRead),
+      ...shuffle(sliceVocab).map(makeClozeFromVocab),
+      ...shuffle(cumulativeUnitVocab).map(v => makeOidoFromVocab(v, distractorVocab))
+    ];
+  }
+
   for (const cand of fallbackPool) {
     if (session.length >= 10) break;
     add(cand, false);
@@ -2796,7 +3061,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
 
   const slice = getNodeVocabSlice(unit, node);
   const langCode = state.course.idioma_codigo;
-  const verbsToShow = unit.verbos || [];
+  const verbsToShow = getBlockRelevantVerbs(unit, node);
   const rulesHtml = renderBlockRulesHtml(unit, node);
 
   el.phaseBriefing.innerHTML = `
@@ -2826,7 +3091,6 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
   `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
-    slice.forEach(v => saveVocabItem(v));
     el.phaseBriefing.classList.add("hidden");
     el.phaseExercise.classList.remove("hidden");
     onStart();
@@ -2862,16 +3126,39 @@ async function runPlacementTest(priorUnitMetas, targetSectionIndex, targetUnitId
 
     const testExercises = [];
     const used = new Set();
-    const addUnique = (ex) => {
+    const usedSentKeys = new Set();
+    const addUnique = (ex, allowSentReuse = false) => {
       if (!isValidExercise(ex)) return;
       const sig = exerciseSignature(ex);
-      if (!used.has(sig)) { used.add(sig); testExercises.push(ex); }
+      if (used.has(sig)) return;
+      const sentKey = getExerciseSentenceKey(ex);
+      if (sentKey && !allowSentReuse && usedSentKeys.has(sentKey)) return;
+      used.add(sig);
+      if (sentKey) usedSentKeys.add(sentKey);
+      testExercises.push(ex);
     };
 
-    priorVerbs.slice(0, 2).forEach(addUnique);
-    priorTransforms.slice(0, 1).forEach(addUnique);
+    priorVerbs.slice(0, 2).forEach(ex => addUnique(ex));
+    priorTransforms.slice(0, 1).forEach(ex => addUnique(ex));
     priorSentences.slice(0, 1).forEach(f => addUnique(makeSentenceRead(f)));
     priorSentences.slice(1, 3).forEach(f => addUnique(makeSentenceProduction(f)));
+
+    // Relleno seguro hasta 5 preguntas si algún pool previo tenía pocos elementos
+    for (const f of priorSentences.slice(3)) {
+      if (testExercises.length >= 5) break;
+      addUnique(testExercises.length % 2 === 0 ? makeSentenceProduction(f) : makeSentenceRead(f));
+    }
+    for (const ex of [...priorVerbs, ...priorTransforms, ...priorSentences.map(makeSentenceProduction), ...priorSentences.map(makeSentenceRead)]) {
+      if (testExercises.length >= 5) break;
+      addUnique(ex, true);
+    }
+
+    if (!testExercises.length) {
+      el.lessonLoading.classList.add("hidden");
+      showToast(t("placement_unavailable"), "warn");
+      exitLesson();
+      return;
+    }
 
     state.sessionMode = "placement";
     state.placementTargetSection = targetSectionIndex;
@@ -2898,22 +3185,28 @@ async function runPlacementTest(priorUnitMetas, targetSectionIndex, targetUnitId
 }
 
 async function finishPlacementTest() {
-  const passed = state.sessionErrors <= 1;
+  const total = state.activeExercises.length;
+  const minPass = Math.max(1, Math.ceil(total * 0.8));
+  const passed = total > 0 && state.sessionHits >= minPass && state.sessionErrors <= (total - minPass);
   el.phaseExercise.classList.add("hidden");
   el.phaseSummary.classList.remove("hidden");
+  updateProgressBar(total, Math.max(1, total));
+
+  const allUnits = getFixedCourseUnitMetas();
+  const priorUnitMetas = state.placementTargetUnitId
+    ? allUnits.slice(0, Math.max(0, allUnits.findIndex(u => u.id === state.placementTargetUnitId)))
+    : allUnits.filter(u => u.sectionIndex < state.placementTargetSection);
 
   if (passed) {
     launchConfetti();
     playSfx("fanfare");
     recordDailySession();
-    const allUnits = getFixedCourseUnitMetas();
-    const priorUnitMetas = state.placementTargetUnitId
-      ? allUnits.slice(0, Math.max(0, allUnits.findIndex(u => u.id === state.placementTargetUnitId)))
-      : allUnits.filter(u => u.sectionIndex < state.placementTargetSection);
+    const vocabKeysSet = new Set();
 
     for (const um of priorUnitMetas) {
       try {
         const fullU = await loadUnitData(um);
+        (fullU.vocabulario || []).forEach(v => { if (v.palabra) vocabKeysSet.add(v.palabra.toLowerCase()); });
         saveUnitToNotebook(fullU, 2);
       } catch (e) {}
       (um.nodos || []).forEach(n => {
@@ -2926,17 +3219,25 @@ async function finishPlacementTest() {
 
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🚀</div>
-      <h3 style="margin-bottom:0.35rem;">✓ (${state.sessionHits}/${state.activeExercises.length})</h3>
-      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:1rem;">${t("back_to_path")}</button>
+      <h3 style="margin-bottom:0.35rem;">${escapeHtml(t("placement_passed_title"))} (${state.sessionHits}/${total})</h3>
+      <p class="modal-desc">${escapeHtml(t("placement_passed_desc", { u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
+      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:0.8rem;">${t("back_to_path")}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">🎯</div>
-      <h3 style="margin-bottom:0.35rem;">${state.sessionHits}/${state.activeExercises.length}</h3>
-      <button id="btn-summary-done" class="btn-primary full-btn" style="margin-top:1rem;">${t("back_to_path")}</button>
+      <h3 style="margin-bottom:0.35rem;">${escapeHtml(t("placement_failed_title"))} (${state.sessionHits}/${total})</h3>
+      <p class="modal-desc">${escapeHtml(t("placement_failed_desc", { min: minPass, total }))}</p>
+      <div style="display:flex; flex-direction:column; gap:0.65rem; margin-top:0.8rem;">
+        <button id="btn-placement-retry" class="btn-primary full-btn">${t("placement_retry")}</button>
+        <button id="btn-summary-done" class="btn-secondary full-btn">${t("back_to_path")}</button>
+      </div>
     `;
+    document.getElementById("btn-placement-retry")?.addEventListener("click", () => {
+      runPlacementTest(priorUnitMetas, state.placementTargetSection, state.placementTargetUnitId);
+    });
   }
-  document.getElementById("btn-summary-done").addEventListener("click", exitLesson);
+  document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
 }
 
 // =========================================================================
@@ -2952,7 +3253,10 @@ function openLessonContainer() {
   el.phaseExercise.classList.add("hidden");
   el.phaseConversation.classList.add("hidden");
   el.phaseSummary.classList.add("hidden");
-  history.pushState({ lcView: "lesson" }, "");
+  if (!state.hasLessonHistoryEntry) {
+    history.pushState({ lcView: "lesson" }, "");
+    state.hasLessonHistoryEntry = true;
+  }
 }
 
 function queueMissedExerciseForRetry(rawEx) {
@@ -2974,8 +3278,6 @@ async function startNode(unitMeta, nodeMeta) {
     const totalR = getNodeTotalRounds(fullNode);
     const doneR = getNodeCompletedRounds(fullNode);
     const nextRound = doneR < totalR ? doneR + 1 : 3;
-
-    saveProgressiveNodeContent(unit, fullNode);
 
     state.sessionMode = "node";
     state.activeUnit = unit;
@@ -3021,13 +3323,19 @@ async function startNode(unitMeta, nodeMeta) {
   }
 }
 
-function exitLesson() {
+function exitLesson(fromPopstate = false) {
+  const isFromPopstate = fromPopstate === true;
   commitPendingDiscoveredWords();
   hideWordTooltip();
   stopSpeechRecognition();
   window.speechSynthesis.cancel();
   el.activeLessonView.classList.add("hidden");
   el.mainTabs.classList.remove("hidden");
+  const hadHistory = state.hasLessonHistoryEntry;
+  state.hasLessonHistoryEntry = false;
+  if (!isFromPopstate && hadHistory && history.state && history.state.lcView === "lesson") {
+    history.back();
+  }
   activateMainTab("path-view");
   renderRoadmap();
 }
@@ -3071,6 +3379,10 @@ async function completeCurrentSession() {
   let justCompletedNode = false;
 
   if (state.activeNode && state.sessionMode === "node") {
+    if (state.activeUnit) {
+      const newlySaved = saveProgressiveNodeContent(state.activeUnit, state.activeNode);
+      state.sessionDiscoveredCount += newlySaved;
+    }
     totalR = getNodeTotalRounds(state.activeNode);
     const prev = getNodeCompletedRounds(state.activeNode);
     updatedR = Math.min(totalR, prev + 1);
@@ -3656,11 +3968,11 @@ function stopSpeechRecognition() {
 // =========================================================================
 
 function expandContractions(str) {
-  let s = str.toLowerCase().replace(/[’']/g, "'");
+  let s = String(str || "").toLowerCase().replace(/[’']/g, "'");
   const contractions = getLangRules().contracciones || {};
   Object.entries(contractions).forEach(([shortForm, fullForm]) => {
-    const escaped = shortForm.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    s = s.replace(new RegExp(`(?:^|\\b)${escaped}(?:\\b|$)`, "g"), fullForm);
+    const rx = buildUnicodeWordRegex(shortForm, true);
+    if (rx) s = s.replace(rx, `$1${fullForm}`);
   });
   return s;
 }
@@ -3670,15 +3982,15 @@ function normalize(str) {
   return expanded
     .normalize("NFD")
     .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[¿?¡!.,;:']/g, "")
+    .replace(/[¿?¡!.,;:'"«»()]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
 
 function normalizeKeepDiacritics(str) {
-  const expanded = expandContractions(str);
+  const expanded = expandContractions(str).normalize("NFC");
   return expanded
-    .replace(/[¿?¡!.,;:']/g, "")
+    .replace(/[¿?¡!.,;:'"«»()]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -3688,8 +4000,21 @@ function hasDiacriticMismatch(userStr, solStr) {
     normalizeKeepDiacritics(userStr) !== normalizeKeepDiacritics(solStr);
 }
 
+function countDiacriticMismatches(userStr, solStr) {
+  const uTokens = normalizeKeepDiacritics(userStr).split(/\s+/).filter(Boolean);
+  const sTokens = normalizeKeepDiacritics(solStr).split(/\s+/).filter(Boolean);
+  if (uTokens.length === sTokens.length) {
+    let count = 0;
+    for (let i = 0; i < uTokens.length; i++) {
+      if (hasDiacriticMismatch(uTokens[i], sTokens[i])) count++;
+    }
+    return count;
+  }
+  return hasDiacriticMismatch(userStr, solStr) ? 1 : 0;
+}
+
 function cleanToken(w) {
-  return w.replace(/^[¿?¡!"'«»().,;:]+|[¿?¡!"'«»().,;:]+$/g, "");
+  return String(w || "").replace(/^[¿?¡!"'«»().,;:]+|[¿?¡!"'«»().,;:]+$/g, "");
 }
 
 function levenshtein(a, b) {
@@ -3798,6 +4123,8 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
   const diffHtmlParts = [];
   let onlyMinorTypos = true;
   let hasAnyDiff = false;
+  let diacriticCount = 0;
+  let typoCount = 0;
 
   const allExtra = hunks.filter(h => h.type !== "equal").flatMap(h => h.user).map(normalize).filter(Boolean);
   const allMissing = hunks.filter(h => h.type !== "equal").flatMap(h => h.sol).map(normalize).filter(Boolean);
@@ -3815,6 +4142,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         const sW = h.sol[idx] || w;
         if (isTargetAnswer && strictDiacritics && hasDiacriticMismatch(w, sW)) {
           hasAnyDiff = true;
+          diacriticCount++;
           items.push(`<strong>Diacríticos:</strong> <code>${escapeHtml(cleanToken(sW))}</code>`);
           return `<span class="word-typo">${escapeHtml(w)}</span>`;
         }
@@ -3829,6 +4157,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
         const uRaw = h.user[0], sRaw = h.sol[0];
         const uNorm = normalize(uRaw), sNorm = normalize(sRaw);
         if (isTypo(uRaw, sRaw)) {
+          typoCount++;
           diffHtmlParts.push(`<span class="word-typo">${escapeHtml(uRaw)}</span>`);
           items.push(`<code>${escapeHtml(cleanToken(uRaw))}</code> → <code>${escapeHtml(cleanToken(sRaw))}</code>`);
           return;
@@ -3877,8 +4206,13 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
     }
   });
 
+  if (diacriticCount >= 2 || (diacriticCount >= 1 && state.sessionMode === "placement")) {
+    onlyMinorTypos = false;
+  }
+
   const verdict = !hasAnyDiff ? "correcto" : (onlyMinorTypos ? "casi" : "incorrecto");
-  return { verdict, userDiffHtml: diffHtmlParts.join(" "), items };
+  const isDiacriticOnly = diacriticCount > 0 && typoCount === 0 && hunks.every(h => h.type === "equal");
+  return { verdict, userDiffHtml: diffHtmlParts.join(" "), items, diacriticCount, isDiacriticOnly };
 }
 
 async function evaluateWithGeminiAI(rawInput, ex) {
@@ -3886,6 +4220,7 @@ async function evaluateWithGeminiAI(rawInput, ex) {
   const isToUiLang = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
   const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
+  const strictDiacritics = !isToUiLang && Boolean(getLangRules().diacriticos_estrictos);
 
   let extraRules = "";
   if (isCloze) {
@@ -3899,6 +4234,10 @@ Reference word: "${ex.palabra_objetivo || ex.solucion}"
 If the student's answer completes the blank naturally, grammatically AND matches the exact meaning/person of the prompt, set "veredicto": "correcto". Otherwise set "incorrecto".`;
   } else if (isToUiLang) {
     extraRules = `TRANSLATION INTO ${uiLangName.toUpperCase()}: If the student's answer accurately conveys the meaning of the ${state.course.idioma_nombre} sentence, set "veredicto": "correcto". Always return empty strings for "version_nativa", "version_nativa_es", and "traduccion_es".`;
+  }
+
+  if (strictDiacritics) {
+    extraRules += `\nSTRICT DIACRITICS: ${state.course.idioma_nombre} requires accurate diacritics. Missing diacritics in 1 word -> "veredicto": "casi". Missing diacritics in 2 or more words${state.sessionMode === "placement" ? " (or any missing diacritic in this placement test)" : ""} -> "veredicto": "incorrecto".`;
   }
 
   const systemPrompt = `You are a concise language tutor. Evaluate ONLY the "Student answer" for a ${uiLangName} speaker learning ${state.course.idioma_nombre}.
@@ -4019,7 +4358,8 @@ async function checkAnswer() {
   if (isCloze && ex.palabra_objetivo) candidates.unshift(ex.palabra_objetivo);
 
   const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput);
-  const matchedCandidate = candidates.find(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
+  const matchingCandidates = candidates.filter(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
+  const matchedCandidate = matchingCandidates.sort((a, b) => countDiacriticMismatches(rawInput, a) - countDiacriticMismatches(rawInput, b))[0];
   const answerLang = isToUiLang ? (UI_LANG_META[state.uiLang]?.tts || "es-ES") : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
@@ -4048,11 +4388,37 @@ async function checkAnswer() {
   }
 
   if (matchedCandidate) {
-    const diacriticWarn = !isToUiLang && !isVoice && !isWordBank && getLangRules().diacriticos_estrictos && hasDiacriticMismatch(rawInput, matchedCandidate);
+    const checkDiacritics = !isToUiLang && !isVoice && !isWordBank && Boolean(getLangRules().diacriticos_estrictos);
+    const diacriticCount = checkDiacritics ? countDiacriticMismatches(rawInput, matchedCandidate) : 0;
+
+    if (diacriticCount > 0) {
+      const localDiag = runLocalPedagogicalEval(rawInput, matchedCandidate, ex);
+      const isStrictFail = diacriticCount >= 2 || state.sessionMode === "placement";
+      if (isStrictFail) {
+        playSfx("err");
+        if (!state.isRetryPass) state.sessionErrors++;
+        queueMissedExerciseForRetry(rawEx);
+        if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
+        el.feedbackPanel.classList.add("incorrect");
+        el.feedbackTitle.textContent = state.sessionMode === "placement" ? t("almost_accents") : t("almost_accents_retry");
+      } else {
+        playSfx("ok");
+        if (!state.isRetryPass) state.sessionHits++;
+        el.feedbackPanel.classList.add("almost");
+        el.feedbackTitle.textContent = t("almost_accents");
+      }
+      el.diffOutput.innerHTML = `<div>${localDiag.userDiffHtml}</div>${renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)}`;
+      el.feedbackExplanation.innerHTML = `<ul class="diag-list">${localDiag.items.map(it => `<li>${it}</li>`).join("")}</ul>${ruleHtml}`;
+      if (!isToUiLang) speakText(displaySol, 0.95);
+      const showNat = !isToUiLang && ex.version_nativa && normalize(ex.version_nativa) !== normalize(displaySol);
+      renderNativeBox(showNat ? ex.version_nativa : "", showNat ? (ex.version_nativa_es || solEs) : "");
+      return;
+    }
+
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
-    el.feedbackPanel.classList.add(diacriticWarn ? "almost" : "correct");
-    el.feedbackTitle.textContent = diacriticWarn ? t("almost_accents") : t("exact_ok");
+    el.feedbackPanel.classList.add("correct");
+    el.feedbackTitle.textContent = t("exact_ok");
     el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs);
     el.feedbackExplanation.innerHTML = ruleHtml;
     if (!isToUiLang) speakText(displaySol, 0.95);
@@ -4077,11 +4443,20 @@ async function checkAnswer() {
 
     try {
       const ai = await evaluateWithGeminiAI(rawInput, ex);
-      const verdictClass = ai.veredicto === "correcto" ? "correct" : ai.veredicto === "casi" ? "almost" : "incorrect";
+      const finalSol = ai.correccion || displaySol;
+      const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
+      let effectiveVerdict = ai.veredicto;
+      if (!isToUiLang && getLangRules().diacriticos_estrictos && effectiveVerdict !== "incorrecto") {
+        const dc = countDiacriticMismatches(rawInput, finalSol);
+        if (dc >= 2 || (dc >= 1 && state.sessionMode === "placement")) effectiveVerdict = "incorrecto";
+        else if (dc === 1 && effectiveVerdict === "correcto") effectiveVerdict = "casi";
+      }
+
+      const verdictClass = effectiveVerdict === "correcto" ? "correct" : effectiveVerdict === "casi" ? "almost" : "incorrect";
       el.feedbackPanel.classList.add(verdictClass);
       const finalSolEs = ai.traduccion_es || solEs;
 
-      if (ai.veredicto === "correcto") {
+      if (effectiveVerdict === "correcto") {
         playSfx("ok");
         if (!state.isRetryPass) state.sessionHits++;
         const okDisplay = (isCloze && ex.frase_con_hueco && rawInput.trim().split(/\s+/).length <= 3)
@@ -4092,7 +4467,7 @@ async function checkAnswer() {
         el.feedbackExplanation.innerHTML = ruleHtml;
         if (!isToUiLang) speakText(okDisplay, 0.95);
       } else {
-        if (ai.veredicto === "casi") {
+        if (effectiveVerdict === "casi") {
           playSfx("ok");
           if (!state.isRetryPass) state.sessionHits++;
         } else {
@@ -4100,15 +4475,15 @@ async function checkAnswer() {
           if (!state.isRetryPass) state.sessionErrors++;
           queueMissedExerciseForRetry(rawEx);
         }
-        const finalSol = ai.correccion || displaySol;
-        const aiDiff = runLocalPedagogicalEval(rawInput, finalSol, ex);
-        el.feedbackTitle.textContent = ai.veredicto === "casi" ? t("almost_ok") : t("review_points");
+        el.feedbackTitle.textContent = effectiveVerdict === "casi"
+          ? (aiDiff.isDiacriticOnly ? t("almost_accents") : t("almost_ok"))
+          : (aiDiff.isDiacriticOnly ? t("almost_accents_retry") : t("review_points"));
         el.diffOutput.innerHTML = `<div>${aiDiff.userDiffHtml}</div>${renderSolAudioRow(finalSol, answerLang, isToUiLang, finalSolEs)}`;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
           .join("");
         el.feedbackExplanation.innerHTML = `<ul class="diag-list">${listHtml}</ul>${ruleHtml}`;
-        if (ai.veredicto === "incorrecto" && state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
+        if (effectiveVerdict === "incorrecto" && state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
       }
 
       const nativeFinal = isToUiLang ? "" : (ai.version_nativa || ex.version_nativa || "");
@@ -4126,13 +4501,13 @@ async function checkAnswer() {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("almost");
-    el.feedbackTitle.textContent = t("almost_ok");
+    el.feedbackTitle.textContent = localEval.isDiacriticOnly ? t("almost_accents") : t("almost_ok");
   } else {
     playSfx("err");
     if (!state.isRetryPass) state.sessionErrors++;
     queueMissedExerciseForRetry(rawEx);
     el.feedbackPanel.classList.add("incorrect");
-    el.feedbackTitle.textContent = t("review_points");
+    el.feedbackTitle.textContent = localEval.isDiacriticOnly ? t("almost_accents_retry") : t("review_points");
     if (state.sessionMode !== "placement") registerFailedExerciseSRS(ex);
   }
 
@@ -4251,6 +4626,30 @@ function appendChatBubble(sender, text, glosario = {}) {
   el.chatHistory.scrollTop = el.chatHistory.scrollHeight;
 }
 
+const DEFAULT_LOCAL_CHAT_REPLIES = {
+  cs: ["Skvělé! Řekni mi víc.", "Děkuji! Měj se hezky."],
+  en: ["Great! Tell me more.", "Thanks! See you soon."],
+  es: ["¡Genial! Cuéntame más.", "¡Gracias! Hasta pronto."]
+};
+
+function evaluateMissionsLocally(misiones) {
+  const userNormHistory = state.chatLog
+    .filter(m => m.role === "user")
+    .map(m => normalize(m.text))
+    .join(" ");
+
+  misiones.forEach(m => {
+    if (state.completedMissions.includes(m.id)) return;
+    const matched = (m.keywords || []).some(kw => {
+      const kwNorm = normalize(kw);
+      if (!kwNorm) return false;
+      const rx = buildUnicodeWordRegex(kwNorm, false);
+      return rx ? rx.test(userNormHistory) : false;
+    });
+    if (matched) state.completedMissions.push(m.id);
+  });
+}
+
 async function handleChatSubmit() {
   stopSpeechRecognition();
   commitPendingDiscoveredWords();
@@ -4263,14 +4662,6 @@ async function handleChatSubmit() {
 
   const conv = state.activeNode.conversacion || state.activeUnit.conversacion;
   const misiones = conv.misiones || [];
-  const normMsg = normalize(msg);
-
-  misiones.forEach(m => {
-    if (!state.completedMissions.includes(m.id)) {
-      if ((m.keywords || []).some(kw => normMsg.includes(normalize(kw)))) state.completedMissions.push(m.id);
-    }
-  });
-  renderMissionsBar(misiones);
 
   if (hasAI() && navigator.onLine) {
     el.btnSendChat.disabled = true;
@@ -4282,7 +4673,7 @@ Context: ${conv.contexto_es}
 Missions: ${JSON.stringify(misiones)}
 Completed: ${JSON.stringify(state.completedMissions)}
 History: ${JSON.stringify(state.chatLog)}
-ONLY mark a mission ID in misiones_cumplidas_ids if the USER (role: "user") explicitly said it. Never credit the user for things the assistant said. Never use Spanish punctuation (¿, ¡) in ${state.course.idioma_nombre}.
+ONLY mark a mission ID in misiones_cumplidas_ids if the USER (role: "user") explicitly fulfilled ALL parts of that mission. Never credit the user for things the assistant said. Never use Spanish punctuation (¿, ¡) in ${state.course.idioma_nombre}.
 Return ONLY JSON (write resumen_es and version_nativa_es in ${uiLangName}):
 {"respuesta_bot":"...","misiones_cumplidas_ids":[],"charla_terminada":false,"resumen_es":"...","version_nativa":"...","version_nativa_es":"translation in ${uiLangName}"}`;
       const res = await fetch(url, {
@@ -4307,7 +4698,13 @@ Return ONLY JSON (write resumen_es and version_nativa_es in ${uiLangName}):
     } catch (e) { el.btnSendChat.disabled = false; }
   }
 
-  const localReplies = conv.turnos_locales || ["Great! Tell me more.", "Thanks! See you soon."];
+  evaluateMissionsLocally(misiones);
+  renderMissionsBar(misiones);
+
+  const courseBaseLang = (state.course?.idioma_codigo || "en").slice(0, 2).toLowerCase();
+  const localReplies = conv.turnos_locales?.length
+    ? conv.turnos_locales
+    : (DEFAULT_LOCAL_CHAT_REPLIES[courseBaseLang] || DEFAULT_LOCAL_CHAT_REPLIES.en);
   const botReply = localReplies[Math.min(state.localChatTurn, localReplies.length - 1)];
   state.localChatTurn++;
   setTimeout(() => {
@@ -4339,13 +4736,12 @@ function getDueSRSCards() {
 
 function buildSRSClozeData(card) {
   if (card.tipo !== "frase" && card.ejemplo) {
-    const escaped = cleanToken(card.target).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const regex = new RegExp(`\\b${escaped}\\b`, "i");
-    const masked = card.ejemplo.replace(regex, "____");
-    if (masked !== card.ejemplo && masked.includes("____")) {
+    const targetWord = cleanToken(card.target);
+    const res = replaceUnicodeWord(card.ejemplo, targetWord, "____");
+    if (res.matched && res.text !== card.ejemplo && res.text.includes("____")) {
       return {
-        masked,
-        answerWord: cleanToken(card.target),
+        masked: res.text,
+        answerWord: targetWord,
         fullSentence: card.ejemplo,
         hintEs: card.ejemplo_es || card.spanish
       };
@@ -4366,11 +4762,10 @@ function buildSRSClozeData(card) {
     });
 
     if (bestWord) {
-      const escaped = bestWord.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      const masked = rawSentence.replace(new RegExp(`\\b${escaped}\\b`, "i"), "____");
-      if (masked !== rawSentence && masked.includes("____")) {
+      const res = replaceUnicodeWord(rawSentence, bestWord, "____");
+      if (res.matched && res.text !== rawSentence && res.text.includes("____")) {
         return {
-          masked,
+          masked: res.text,
           answerWord: bestWord,
           fullSentence: rawSentence,
           hintEs: card.ejemplo_es || card.spanish
@@ -4422,7 +4817,7 @@ function getSRSDistractors(card) {
 
 function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
   const userNorm = normalize(val);
-  if (!userNorm) return { status: "incorrecto", diffHtml: "", items: [] };
+  if (!userNorm) return { status: "incorrecto", diffHtml: "", items: [], isDiacriticOnly: false };
 
   const targets = [card.target];
   if (clozeData) {
@@ -4440,10 +4835,21 @@ function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
     }
   }
 
-  const exactHit = targets.find(item => item && normalize(item) === userNorm);
+  const exactHits = targets.filter(item => item && normalize(item) === userNorm);
+  const exactHit = exactHits.sort((a, b) => countDiacriticMismatches(val, a) - countDiacriticMismatches(val, b))[0];
   if (exactHit) {
-    const diacriticWarn = getLangRules().diacriticos_estrictos && hasDiacriticMismatch(val, exactHit);
-    return { status: diacriticWarn ? "casi" : "correcto", matchedWord: exactHit, diffHtml: "", items: [] };
+    const diacriticCount = getLangRules().diacriticos_estrictos ? countDiacriticMismatches(val, exactHit) : 0;
+    if (diacriticCount > 0) {
+      const diag = runLocalPedagogicalEval(val, exactHit, { tipo: clozeData ? "hueco_activo" : "produccion_intencion" });
+      return {
+        status: diacriticCount >= 2 ? "incorrecto" : "casi",
+        matchedWord: exactHit,
+        diffHtml: diag.userDiffHtml,
+        items: diag.items,
+        isDiacriticOnly: true
+      };
+    }
+    return { status: "correcto", matchedWord: exactHit, diffHtml: "", items: [], isDiacriticOnly: false };
   }
 
   const bestTarget = clozeData
@@ -4455,53 +4861,96 @@ function evaluateSRSWrittenAnswer(val, card, clozeData = null) {
     status: evalRes.verdict,
     matchedWord: val,
     diffHtml: evalRes.userDiffHtml,
-    items: evalRes.items
+    items: evalRes.items,
+    isDiacriticOnly: Boolean(evalRes.isDiacriticOnly)
   };
 }
 
-function renderSRSView() {
-  const due = getDueSRSCards();
+function renderSRSView(resetSession = false) {
   const total = state.srsCards.length;
   if (!total) {
+    state.srsSessionQueue = [];
+    state.srsSessionActive = false;
+    state.srsIndex = 0;
     el.reviewSessionArea.innerHTML = `<p class="empty-state">${t("srs_empty")}</p>`;
     return;
   }
-  if (!due.length) {
+
+  if (resetSession || !state.srsSessionActive) {
+    const due = getDueSRSCards();
+    if (!due.length) {
+      state.srsSessionQueue = [];
+      state.srsSessionActive = false;
+      state.srsIndex = 0;
+      el.reviewSessionArea.innerHTML = `
+        <div class="intro-card" style="text-align:center;">
+          <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
+          <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
+          <p class="modal-desc">${total}</p>
+          <button id="btn-srs-practice-all" class="pill-btn">${t("srs_practice_all", { n: total })}</button>
+        </div>
+      `;
+      document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => {
+        state.srsPracticeAll = true;
+        renderSRSView(true);
+      });
+      return;
+    }
+    state.srsSessionQueue = due.map(c => c.id);
+    state.srsIndex = 0;
+    state.srsSessionHits = 0;
+    state.srsSessionErrors = 0;
+    state.srsSessionActive = true;
+  }
+
+  while (state.srsIndex < state.srsSessionQueue.length && !state.srsCards.some(c => c.id === state.srsSessionQueue[state.srsIndex])) {
+    state.srsIndex++;
+  }
+
+  if (state.srsIndex >= state.srsSessionQueue.length) {
+    const reviewed = state.srsSessionHits + state.srsSessionErrors;
+    const accuracy = reviewed > 0 ? Math.round((state.srsSessionHits / reviewed) * 100) : 100;
+    const hadHits = state.srsSessionHits > 0;
+    state.srsPracticeAll = false;
+    state.srsSessionActive = false;
+    state.srsSessionQueue = [];
+    state.srsIndex = 0;
+    state.srsSessionHits = 0;
+    state.srsSessionErrors = 0;
+
+    if (hadHits) {
+      recordDailySession();
+      launchConfetti();
+    }
+    playSfx("fanfare");
+
+    const remainingDue = state.srsCards.filter(c => c.dueAt <= Date.now()).length;
     el.reviewSessionArea.innerHTML = `
       <div class="intro-card" style="text-align:center;">
-        <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
-        <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
-        <p class="modal-desc">${total}</p>
-        <button id="btn-srs-practice-all" class="pill-btn">${t("srs_practice_all", { n: total })}</button>
+        <div class="celebrate-trophy">🎉</div>
+        <h3 style="margin-bottom:0.35rem;">${t("srs_session_done")}</h3>
+        <div class="summary-stats-grid" style="grid-template-columns:repeat(2, 1fr);">
+          <div class="stat-card stat-green">
+            <div class="stat-value">${accuracy}%</div>
+            <div class="stat-label">${t("stat_accuracy")}</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">${reviewed}</div>
+            <div class="stat-label">${t("srs_reviewed_count")}</div>
+          </div>
+        </div>
+        ${remainingDue > 0 ? `<p class="modal-desc">${t("srs_remaining_due", { n: remainingDue })}</p>` : ""}
+        <button id="btn-srs-finish-all" class="btn-primary full-btn" style="margin-top:0.6rem;">
+          ${remainingDue > 0 ? t("srs_review_remaining", { n: remainingDue }) : t("btn_continue")}
+        </button>
       </div>
     `;
-    document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => {
-      state.srsPracticeAll = true;
-      state.srsIndex = 0;
-      renderSRSView();
-    });
+    document.getElementById("btn-srs-finish-all")?.addEventListener("click", () => renderSRSView(true));
     return;
   }
 
-  if (state.srsIndex >= due.length) {
-    if (state.srsPracticeAll) {
-      state.srsPracticeAll = false;
-      state.srsIndex = 0;
-      playSfx("fanfare");
-      el.reviewSessionArea.innerHTML = `
-        <div class="intro-card" style="text-align:center;">
-          <div class="celebrate-trophy">🎉</div>
-          <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
-          <button id="btn-srs-finish-all" class="btn-primary full-btn" style="margin-top:0.8rem;">${t("btn_continue")}</button>
-        </div>
-      `;
-      document.getElementById("btn-srs-finish-all")?.addEventListener("click", renderSRSView);
-      return;
-    }
-    state.srsIndex = 0;
-  }
-
-  const card = due[state.srsIndex];
+  const sessionTotal = state.srsSessionQueue.length;
+  const card = state.srsCards.find(c => c.id === state.srsSessionQueue[state.srsIndex]);
   const box = card.box || 1;
   const clozeData = box === 2 ? buildSRSClozeData(card) : null;
   const modeLabel = `${t("box_label", { n: box })} ${renderBoxMeter(box)}`;
@@ -4514,7 +4963,7 @@ function renderSRSView() {
     ]);
 
     el.reviewSessionArea.innerHTML = `
-      <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
+      <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
       <p class="prompt-text">${t("prompt_listen_choose")}</p>
       <div class="audio-bar"><button id="btn-srs-play" class="pill-btn">${t("btn_listen")}</button><button id="btn-srs-slow" class="pill-btn">${t("btn_slow")}</button></div>
       <div class="choice-grid" id="srs-choices">
@@ -4535,12 +4984,12 @@ function renderSRSView() {
           if (b.dataset.ok === "1") b.classList.add("correct-pick");
           else if (b === btn) b.classList.add("wrong-pick");
         });
-        handleSRSResult(card, { status: isOk ? "correcto" : "incorrecto", diffHtml: "", items: [] });
+        handleSRSResult(card, { status: isOk ? "correcto" : "incorrecto", diffHtml: "", items: [], isDiacriticOnly: false });
       });
     });
   } else if (box === 2 && clozeData) {
     el.reviewSessionArea.innerHTML = `
-      <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
+      <div class="stage-meta"><span class="pill-tag tag-verb">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
       <p class="prompt-text">${escapeHtml(trContent(clozeData.hintEs))}</p>
       <div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>
       <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
@@ -4548,17 +4997,22 @@ function renderSRSView() {
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    const checkBtn = document.getElementById("btn-srs-check");
     inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
     inputEl.focus();
-    document.getElementById("btn-srs-check").addEventListener("click", () => {
+    const submitCloze = () => {
       const val = inputEl.value.trim();
-      if (!val) return;
-      document.getElementById("btn-srs-check").classList.add("hidden");
+      if (!val || checkBtn.classList.contains("hidden")) return;
+      checkBtn.classList.add("hidden");
       handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, clozeData), val);
+    };
+    checkBtn.addEventListener("click", submitCloze);
+    inputEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submitCloze(); }
     });
   } else {
     el.reviewSessionArea.innerHTML = `
-      <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${due.length}</span></div>
+      <div class="stage-meta"><span class="pill-tag tag-prod">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
       <p class="prompt-text">${t("prompt_produce_in", { lang: getLocalizedCourseName(state.course) })}</p>
       <div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(trContent(card.spanish))}</div></div>
       <textarea id="srs-text-input" rows="2" placeholder="${t("ph_write_here")}"></textarea>
@@ -4566,13 +5020,18 @@ function renderSRSView() {
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
+    const checkBtn = document.getElementById("btn-srs-check");
     inputEl.setAttribute("lang", card.langCode || state.course.idioma_codigo);
     inputEl.focus();
-    document.getElementById("btn-srs-check").addEventListener("click", () => {
+    const submitWritten = () => {
       const val = inputEl.value.trim();
-      if (!val) return;
-      document.getElementById("btn-srs-check").classList.add("hidden");
+      if (!val || checkBtn.classList.contains("hidden")) return;
+      checkBtn.classList.add("hidden");
       handleSRSResult(card, evaluateSRSWrittenAnswer(val, card, null), val);
+    };
+    checkBtn.addEventListener("click", submitWritten);
+    inputEl.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submitWritten(); }
     });
   }
 }
@@ -4581,7 +5040,8 @@ function handleSRSResult(card, evalResult, userText = "") {
   const status = typeof evalResult === "string" ? evalResult : evalResult.status;
   const isPass = status === "correcto" || status === "casi";
   playSfx(isPass ? "ok" : "err");
-  if (isPass) recordDailySession();
+  if (isPass) state.srsSessionHits++;
+  else state.srsSessionErrors++;
 
   const realIdx = state.srsCards.findIndex(c => c.id === card.id);
   let newBox = 1;
@@ -4611,8 +5071,8 @@ function handleSRSResult(card, evalResult, userText = "") {
   const headerTitle = status === "correcto"
     ? `✅ ${t("box_label", { n: newBox })} (+${nextIntervalDays}d)`
     : status === "casi"
-      ? `${t("almost_ok")} (${t("box_label", { n: newBox })})`
-      : `❌ ${t("box_label", { n: 1 })}`;
+      ? `${evalResult.isDiacriticOnly ? t("almost_accents") : t("almost_ok")} (${t("box_label", { n: newBox })})`
+      : (evalResult.isDiacriticOnly ? `${t("almost_accents_retry")} (${t("box_label", { n: 1 })})` : `❌ ${t("box_label", { n: 1 })}`);
 
   const usedSynonym = status === "correcto" && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
   const diffSection = evalResult.diffHtml ? `<div style="margin-bottom:0.35rem;">${evalResult.diffHtml}</div>` : "";
@@ -4632,8 +5092,8 @@ function handleSRSResult(card, evalResult, userText = "") {
     <button id="btn-srs-next" class="btn-primary full-btn" style="margin-top:0.9rem;">${t("btn_next")}</button>
   `;
   document.getElementById("btn-srs-next").addEventListener("click", () => {
-    if (state.srsPracticeAll || !isPass) state.srsIndex++;
-    renderSRSView();
+    state.srsIndex++;
+    renderSRSView(false);
   });
 }
 
@@ -4816,9 +5276,39 @@ function setupEventListeners() {
   });
 
   window.addEventListener("popstate", () => {
-    if (!el.guideModal.classList.contains("hidden")) { el.guideModal.classList.add("hidden"); return; }
-    if (!el.aiModal.classList.contains("hidden")) { el.aiModal.classList.add("hidden"); return; }
-    if (!el.activeLessonView.classList.contains("hidden")) exitLesson();
+    const confirmModal = document.getElementById("confirm-modal");
+    if (confirmModal && !confirmModal.classList.contains("hidden")) {
+      document.getElementById("btn-confirm-cancel")?.click();
+      if (!el.activeLessonView.classList.contains("hidden")) {
+        history.pushState({ lcView: "lesson" }, "");
+        state.hasLessonHistoryEntry = true;
+      }
+      return;
+    }
+    if (!el.guideModal.classList.contains("hidden")) {
+      el.guideModal.classList.add("hidden");
+      if (!el.activeLessonView.classList.contains("hidden")) {
+        history.pushState({ lcView: "lesson" }, "");
+        state.hasLessonHistoryEntry = true;
+      }
+      return;
+    }
+    if (!el.aiModal.classList.contains("hidden")) {
+      el.aiModal.classList.add("hidden");
+      if (!el.activeLessonView.classList.contains("hidden")) {
+        history.pushState({ lcView: "lesson" }, "");
+        state.hasLessonHistoryEntry = true;
+      }
+      return;
+    }
+    if (!el.activeLessonView.classList.contains("hidden")) exitLesson(true);
+  });
+
+  el.guideModal?.addEventListener("click", (e) => {
+    if (e.target === el.guideModal) el.guideModal.classList.add("hidden");
+  });
+  el.aiModal?.addEventListener("click", (e) => {
+    if (e.target === el.aiModal) el.aiModal.classList.add("hidden");
   });
 
   el.userAnswer?.addEventListener("keydown", (e) => {
@@ -4826,8 +5316,32 @@ function setupEventListeners() {
   });
   el.chatUserInput?.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); handleChatSubmit(); } });
   document.addEventListener("keydown", (e) => {
+    const confirmOpen = !document.getElementById("confirm-modal")?.classList.contains("hidden");
+    const guideOpen = !el.guideModal.classList.contains("hidden");
+    const aiOpen = !el.aiModal.classList.contains("hidden");
+
+    if (e.key === "Escape") {
+      if (confirmOpen) return;
+      if (guideOpen) { el.guideModal.classList.add("hidden"); return; }
+      if (aiOpen) { el.aiModal.classList.add("hidden"); return; }
+      hideWordTooltip();
+      return;
+    }
+
+    if (confirmOpen || guideOpen || aiOpen) return;
+
     if (e.key === "Enter" && !el.activeLessonView.classList.contains("hidden")) {
-      if (!el.feedbackPanel.classList.contains("hidden") && document.activeElement !== el.userAnswer) { e.preventDefault(); nextExercise(); }
+      if (!el.feedbackPanel.classList.contains("hidden") && document.activeElement !== el.userAnswer) {
+        e.preventDefault();
+        nextExercise();
+      }
+    } else if (e.key === "Enter" && document.getElementById("review-view")?.classList.contains("active")) {
+      const srsNext = document.getElementById("btn-srs-next");
+      const srsFb = document.getElementById("srs-feedback");
+      if (srsNext && srsFb && !srsFb.classList.contains("hidden") && document.activeElement?.id !== "srs-text-input") {
+        e.preventDefault();
+        srsNext.click();
+      }
     }
   });
 
@@ -4868,7 +5382,7 @@ function setupEventListeners() {
     await syncAllVisibleTranslations(true);
     renderRoadmap();
     renderNotebook();
-    renderSRSView();
+    renderSRSView(false);
   });
 
   el.uiThemeSelect?.addEventListener("change", (e) => {
@@ -4893,7 +5407,12 @@ function setupEventListeners() {
     const langCode = state.course ? state.course.idioma_codigo : "en-GB";
     const base = langCode.slice(0, 2).toLowerCase();
     state.selectedVoicesByLang[base] = el.ttsVoiceSelect.value;
-    speakText(base === "es" ? "Hola, así suena esta voz." : "Hello, this is how this voice sounds.", 0.95);
+    const sampleText = base === "es"
+      ? "Hola, así suena esta voz."
+      : base === "cs"
+        ? "Ahoj, takhle zní tento hlas."
+        : "Hello, this is how this voice sounds.";
+    speakText(sampleText, 0.95);
   });
 
   document.getElementById("btn-close-ai")?.addEventListener("click", () => el.aiModal.classList.add("hidden"));
@@ -4917,7 +5436,7 @@ function setupEventListeners() {
       await syncAllVisibleTranslations(false);
       renderRoadmap();
       renderNotebook();
-      renderSRSView();
+      renderSRSView(false);
     }
     showToast("✓", "ok", 1400);
   });
@@ -4933,7 +5452,7 @@ function setupEventListeners() {
   el.langSelector.addEventListener("change", () => loadCourseIndex(el.langSelector.value));
   el.nbSearch.addEventListener("input", (e) => { state.notebookSearch = e.target.value; renderNotebook(); });
 
-  document.getElementById("btn-exit-lesson").addEventListener("click", exitLesson);
+  document.getElementById("btn-exit-lesson").addEventListener("click", () => exitLesson(false));
   el.btnPlayNormal.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 1.0));
   el.btnPlaySlow.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 0.7));
 
@@ -4972,10 +5491,14 @@ function setupEventListeners() {
     state.srsCards = [];
     state.srsPracticeAll = false;
     state.srsIndex = 0;
+    state.srsSessionQueue = [];
+    state.srsSessionHits = 0;
+    state.srsSessionErrors = 0;
+    state.srsSessionActive = false;
     saveLanguageState();
     updateBadges();
     renderNotebook();
-    renderSRSView();
+    renderSRSView(true);
     renderRoadmap();
     showToast("✓", "ok", 1500);
   });
