@@ -78,6 +78,7 @@ const UI_STRINGS = {
     desc_ai_tutor: "Actívalo para evaluar frases creativas, sostener charlas abiertas y traducir el contenido del curso.",
     btn_disable_ai: "Desactivar IA",
     btn_save: "Guardar",
+    saved_ok: "Guardado",
     btn_cancel: "Cancelar",
     btn_accept: "Aceptar",
     btn_guide: "Guía",
@@ -230,6 +231,7 @@ const UI_STRINGS = {
     desc_ai_tutor: "Enable it for creative feedback, open chats, and translating course content.",
     btn_disable_ai: "Disable AI",
     btn_save: "Save",
+    saved_ok: "Saved",
     btn_cancel: "Cancel",
     btn_accept: "Confirm",
     btn_guide: "Guide",
@@ -382,6 +384,7 @@ const UI_STRINGS = {
     desc_ai_tutor: "Aktivuj pro hodnocení volných vět, konverzaci a překlad obsahu kurzu.",
     btn_disable_ai: "Vypnout AI",
     btn_save: "Uložit",
+    saved_ok: "Uloženo",
     btn_cancel: "Zrušit",
     btn_accept: "Potvrdit",
     btn_guide: "Průvodce",
@@ -1856,7 +1859,7 @@ function exportProgressBackup() {
   a.download = `Luilingo-backup-${new Date().toISOString().slice(0, 10)}.json`;
   a.click();
   URL.revokeObjectURL(url);
-  showToast("✓", "ok");
+  showToast(t("saved_ok"), "ok");
 }
 
 function importProgressBackup(file) {
@@ -1871,7 +1874,7 @@ function importProgressBackup(file) {
           localStorage.setItem(k, v);
         }
       });
-      showToast("✓", "ok");
+      showToast(t("saved_ok"), "ok");
       setTimeout(() => window.location.reload(), 800);
     } catch (e) {
       showToast("Error", "err");
@@ -3669,14 +3672,14 @@ function renderBlockRulesHtml(unit, node) {
       <div class="briefing-rules rule-cards-stack">
         ${rules.map(r => `
           <div class="rule-card">
-            <div class="rule-card-title">💡 ${escapeHtml(trContent(r.titulo || ""))}</div>
+            <div class="rule-card-title">${icon("note", "ui-icon-sm")}<span>${escapeHtml(trContent(r.titulo || ""))}</span></div>
             ${r.formula ? `<div class="rule-card-formula"><strong>${escapeHtml(lblFormula)}:</strong> <code>${escapeHtml(trContent(r.formula))}</code></div>` : ""}
             ${(r.ejemplos || []).length ? `
               <ul class="rule-card-examples">
                 ${r.ejemplos.map(ej => `<li>${escapeHtml(trContent(ej))}</li>`).join("")}
               </ul>
             ` : ""}
-            ${r.excepcion ? `<div class="rule-card-exception">⚠️ <strong>${escapeHtml(lblExcep)}:</strong> ${escapeHtml(trContent(r.excepcion))}</div>` : ""}
+            ${r.excepcion ? `<div class="rule-card-exception">${icon("alert", "ui-icon-xs")}<span><strong>${escapeHtml(lblExcep)}:</strong> ${escapeHtml(trContent(r.excepcion))}</span></div>` : ""}
           </div>
         `).join("")}
       </div>
@@ -3686,7 +3689,8 @@ function renderBlockRulesHtml(unit, node) {
   if (unit?.teoria?.regla_clave) {
     return `
       <div class="rule-card-key">
-        💡 ${escapeHtml(trContent(unit.teoria.regla_clave))}
+        ${icon("note", "ui-icon-sm")}
+        <span>${escapeHtml(trContent(unit.teoria.regla_clave))}</span>
       </div>
     `;
   }
@@ -3704,7 +3708,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
   const rulesHtml = renderBlockRulesHtml(unit, node);
 
   el.phaseBriefing.innerHTML = `
-    <span class="pill-tag tag-match">${node.icono || "🧩"} ${escapeHtml(getLocalizedNodeTitle(node))} · ${t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) })}</span>
+    <span class="pill-tag">${nodeRoleIcon(node)}<span>${escapeHtml(getLocalizedNodeTitle(node))} · ${escapeHtml(t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) }))}</span></span>
     <h3 class="briefing-title">${escapeHtml(trContent(unit.titulo))}</h3>
     ${rulesHtml}
     <div class="briefing-list">
@@ -3721,12 +3725,12 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
               ${v.plural ? ` · Pl: ${escapeHtml(v.plural)}` : ""}
             </div>
           </div>
-          <button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(langCode)}">🔊</button>
+          <button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button>
         </div>
       `).join("")}
     </div>
     ${verbsToShow.length ? renderVerbsTablesHtml({ verbos: verbsToShow }) : ""}
-    <button id="btn-start-from-briefing" class="btn-primary full-btn briefing-start-btn">${t("btn_continue")} (${state.activeExercises.length})</button>
+    <button id="btn-start-from-briefing" type="button" class="btn-primary full-btn briefing-start-btn">${escapeHtml(t("btn_continue"))} (${state.activeExercises.length})</button>
   `;
 
   document.getElementById("btn-start-from-briefing").addEventListener("click", () => {
@@ -3857,19 +3861,19 @@ async function finishPlacementTest() {
     updateBadges();
 
     el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy">🚀</div>
+      <div class="celebrate-trophy is-success">${icon("award")}</div>
       <h3 class="summary-title">${escapeHtml(t("placement_passed_title"))} (${state.sessionHits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("placement_passed_desc", { u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
-      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
+      <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy">🎯</div>
+      <div class="celebrate-trophy">${icon("target")}</div>
       <h3 class="summary-title">${escapeHtml(t("placement_failed_title"))} (${state.sessionHits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("placement_failed_desc", { min: minPass, total }))}</p>
       <div class="summary-actions summary-actions-mt">
-        <button id="btn-placement-retry" class="btn-primary full-btn">${t("placement_retry")}</button>
-        <button id="btn-summary-done" class="btn-secondary full-btn">${t("back_to_path")}</button>
+        <button id="btn-placement-retry" type="button" class="btn-primary full-btn">${escapeHtml(t("placement_retry"))}</button>
+        <button id="btn-summary-done" type="button" class="btn-secondary full-btn">${escapeHtml(t("back_to_path"))}</button>
       </div>
     `;
     document.getElementById("btn-placement-retry")?.addEventListener("click", () => {
@@ -3998,17 +4002,17 @@ async function finishInitialPlacementTest() {
     updateBadges();
 
     el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy">🚀</div>
+      <div class="celebrate-trophy is-success">${icon("compass")}</div>
       <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("initial_placement_unlocked", { unit: trContent(startUnitMeta?.titulo || ""), u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
-      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
+      <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
     `;
   } else {
     el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy">🌱</div>
+      <div class="celebrate-trophy">${icon("book")}</div>
       <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("initial_placement_from_u1"))}</p>
-      <button id="btn-summary-done" class="btn-primary full-btn summary-cta-top">${t("back_to_path")}</button>
+      <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
     `;
   }
   document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
@@ -4194,8 +4198,8 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 
   const totalAnswered = state.sessionHits + state.sessionErrors;
   const accuracy = totalAnswered > 0 ? Math.round((state.sessionHits / totalAnswered) * 100) : 100;
-  const title = nodeFinished ? "🏆" : `✨ ${t("round_badge", { a: doneR, b: totalR })}`;
-  const trophy = nodeFinished ? "🏆" : accuracy >= 90 ? "🔥" : "✨";
+  const title = nodeFinished ? t("node_completed_title") : t("round_badge", { a: doneR, b: totalR });
+  const trophySvg = nodeFinished ? icon("award") : accuracy >= 90 ? icon("flame") : icon("check");
   const hasMoreRounds = state.sessionMode === "node" && !nodeFinished && doneR < totalR && state.activeUnitMeta && state.activeNodeMeta;
 
   let nextNodeMeta = null;
@@ -4209,27 +4213,27 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
   const hasPrimaryContinuation = Boolean(hasMoreRounds || nextNodeMeta);
 
   el.phaseSummary.innerHTML = `
-    <div class="celebrate-trophy">${trophy}</div>
+    <div class="celebrate-trophy ${nodeFinished ? "is-success" : ""}">${trophySvg}</div>
     <h3 class="summary-title-lg">${escapeHtml(title)}</h3>
-    <p class="modal-desc">${escapeHtml(getLocalizedNodeTitle(state.activeNode))}${state.isRetryPass ? " · ✓" : ""}</p>
+    <p class="modal-desc">${escapeHtml(getLocalizedNodeTitle(state.activeNode))}${state.isRetryPass ? ` · ${escapeHtml(t("badge_retry"))}` : ""}</p>
     <div class="summary-stats-grid">
       <div class="stat-card stat-green">
         <div class="stat-value">${accuracy}%</div>
-        <div class="stat-label">${t("stat_accuracy")}</div>
+        <div class="stat-label">${escapeHtml(t("stat_accuracy"))}</div>
       </div>
       <div class="stat-card">
         <div class="stat-value">${doneR}/${totalR}</div>
-        <div class="stat-label">${t("stat_rounds")}</div>
+        <div class="stat-label">${escapeHtml(t("stat_rounds"))}</div>
       </div>
       <div class="stat-card stat-amber">
         <div class="stat-value">+${state.sessionDiscoveredCount}</div>
-        <div class="stat-label">${t("stat_new")}</div>
+        <div class="stat-label">${escapeHtml(t("stat_new"))}</div>
       </div>
     </div>
     <div class="summary-actions">
-      ${hasMoreRounds ? `<button id="btn-next-round-now" class="btn-primary full-btn">${t("next_round_btn", { a: doneR + 1, b: totalR })}</button>` : ""}
-      ${nextNodeMeta ? `<button id="btn-next-node-now" class="btn-primary full-btn">${escapeHtml(t("next_node_btn", { title: getLocalizedNodeTitle(nextNodeMeta) }))}</button>` : ""}
-      <button id="btn-summary-done" class="${hasPrimaryContinuation ? "btn-secondary" : "btn-primary"} full-btn">${t("back_to_path")}</button>
+      ${hasMoreRounds ? `<button id="btn-next-round-now" type="button" class="btn-primary full-btn">${icon("play", "ui-icon-sm")}<span>${escapeHtml(t("next_round_btn", { a: doneR + 1, b: totalR }))}</span></button>` : ""}
+      ${nextNodeMeta ? `<button id="btn-next-node-now" type="button" class="btn-primary full-btn">${icon("arrow_right", "ui-icon-sm")}<span>${escapeHtml(t("next_node_btn", { title: getLocalizedNodeTitle(nextNodeMeta) }))}</span></button>` : ""}
+      <button id="btn-summary-done" type="button" class="${hasPrimaryContinuation ? "btn-secondary" : "btn-primary"} full-btn">${escapeHtml(t("back_to_path"))}</button>
     </div>
   `;
 
@@ -4249,6 +4253,17 @@ function showLessonCompleteSummary(doneR, totalR, nodeFinished) {
 function setBadgeStyle(text, cls = "") {
   el.exerciseTypeBadge.textContent = text;
   el.exerciseTypeBadge.className = cls ? `pill-tag ${cls}` : "pill-tag";
+}
+
+function setFeedbackHeader(verdict, text) {
+  const iconName = verdict === "correct"
+    ? "check_circle"
+    : verdict === "almost"
+      ? "alert"
+      : verdict === "loading"
+        ? "spark"
+        : "x_circle";
+  el.feedbackTitle.innerHTML = `${icon(iconName, "ui-icon-sm")}<span>${escapeHtml(text)}</span>`;
 }
 
 function renderMatchExercise(ex) {
@@ -4272,14 +4287,14 @@ function renderMatchExercise(ex) {
   el.matchBox.innerHTML = `
     <div class="match-col" id="match-col-left">
       ${leftItems.map((p, i) => `
-        <button class="match-tile" data-side="left" data-id="${escapeHtml(p.id)}" data-audio="${escapeHtml(p.audio)}">
-          ${isAudioMode ? `🔊 Audio ${i + 1}` : escapeHtml(p.izquierda)}
+        <button type="button" class="match-tile" data-side="left" data-id="${escapeHtml(p.id)}" data-audio="${escapeHtml(p.audio)}">
+          ${isAudioMode ? `${icon("speaker", "ui-icon-sm")}<span>Audio ${i + 1}</span>` : escapeHtml(p.izquierda)}
         </button>
       `).join("")}
     </div>
     <div class="match-col" id="match-col-right">
       ${rightItems.map(p => `
-        <button class="match-tile" data-side="right" data-id="${escapeHtml(p.id)}">
+        <button type="button" class="match-tile" data-side="right" data-id="${escapeHtml(p.id)}">
           ${escapeHtml(p.derecha)}
         </button>
       `).join("")}
@@ -4330,9 +4345,9 @@ function handleMatchTileClick(ex, btn) {
         else state.sessionErrors++;
         el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
         el.feedbackPanel.classList.add("correct");
-        el.feedbackTitle.textContent = t("exact_ok");
+        setFeedbackHeader("correct", t("exact_ok"));
         el.diffOutput.innerHTML = ex.pares
-          .map(p => `<div style="font-size:0.88rem;"><strong>${escapeHtml(p.audio)}</strong> — ${escapeHtml(trContent(p.traduccion))} ${p.aprox ? `<span class="aprox-sound">("${escapeHtml(p.aprox)}")</span>` : ""}</div>`)
+          .map(p => `<div class="match-summary-line"><strong>${escapeHtml(p.audio)}</strong> — ${escapeHtml(trContent(p.traduccion))} ${p.aprox ? `<span class="aprox-sound">("${escapeHtml(p.aprox)}")</span>` : ""}</div>`)
           .join("");
         el.feedbackExplanation.innerHTML = "";
         el.nativeBox.classList.add("hidden");
@@ -4652,7 +4667,7 @@ function renderCurrentExercise() {
     el.exerciseActionsBar.classList.add("hidden");
     el.introCardArea.classList.remove("hidden");
     el.introCardArea.innerHTML = `
-      <div class="intro-emoji">${rawEx.icono || "✨"}</div>
+      <div class="intro-icon-badge">${icon("book")}</div>
       <div class="intro-word">${escapeHtml(rawEx.palabra)}</div>
       <div class="intro-translation">${escapeHtml(trContent(rawEx.traduccion))}</div>
       <div class="phonetic-pill">
@@ -4660,11 +4675,11 @@ function renderCurrentExercise() {
         <span>·</span>
         <span class="aprox-sound">"${escapeHtml(rawEx.aprox || rawEx.palabra)}"</span>
       </div>
-      <div class="audio-bar" style="justify-content:center;">
-        <button id="btn-intro-normal" class="pill-btn">${t("btn_listen")}</button>
-        <button id="btn-intro-slow" class="pill-btn">${t("btn_slow")}</button>
+      <div class="audio-bar audio-bar-center">
+        <button id="btn-intro-normal" type="button" class="pill-btn">${icon("speaker", "ui-icon-sm")}<span>${escapeHtml(t("btn_listen"))}</span></button>
+        <button id="btn-intro-slow" type="button" class="pill-btn">${icon("slow", "ui-icon-sm")}<span>${escapeHtml(t("btn_slow"))}</span></button>
       </div>
-      <button id="btn-intro-continue" class="btn-primary full-btn">${t("btn_continue")}</button>
+      <button id="btn-intro-continue" type="button" class="btn-primary full-btn">${escapeHtml(t("btn_continue"))}</button>
     `;
     document.getElementById("btn-intro-normal").addEventListener("click", () => speakText(rawEx.palabra, 0.95));
     document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(rawEx.palabra, 0.65));
@@ -4677,7 +4692,7 @@ function renderCurrentExercise() {
     el.btnCheckAnswer.classList.add("hidden");
 
     if (state.cantListenMode) {
-      el.moldBox.innerHTML = `🔇 <strong>${escapeHtml(rawEx.audio_texto)}</strong> (${escapeHtml(rawEx.ipa || "")})`;
+      el.moldBox.innerHTML = `${icon("mute", "ui-icon-sm")}<strong>${escapeHtml(rawEx.audio_texto)}</strong><span>(${escapeHtml(rawEx.ipa || "")})</span>`;
       el.moldBox.classList.remove("hidden");
     } else {
       el.audioControls.classList.remove("hidden");
@@ -4686,10 +4701,9 @@ function renderCurrentExercise() {
     }
 
     el.audioChoiceArea.classList.remove("hidden");
-    const hasSpoilerIcons = rawEx.opciones.some(op => op.icono === "🎯" || op.icono === "🔹");
     el.audioChoiceArea.innerHTML = rawEx.opciones.map((op, idx) => `
-      <button class="choice-card" data-idx="${idx}">
-        ${(!hasSpoilerIcons && op.icono) ? `<span class="choice-emoji">${op.icono}</span>` : ""}
+      <button type="button" class="choice-card" data-idx="${idx}">
+        <span class="choice-key" aria-hidden="true">${String.fromCharCode(65 + idx)}</span>
         <span class="choice-label">${escapeHtml(trContent(op.etiqueta))}</span>
       </button>
     `).join("");
@@ -4833,14 +4847,14 @@ function handleAudioChoice(ex, pickedIndex) {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
-    el.feedbackTitle.textContent = t("exact_ok");
+    setFeedbackHeader("correct", t("exact_ok"));
   } else {
     playSfx("err");
     if (!state.isRetryPass) state.sessionErrors++;
     queueMissedExerciseForRetry(ex);
     el.feedbackPanel.classList.add("incorrect");
-    el.feedbackTitle.textContent = t("review_points");
-    if (state.sessionMode !== "placement") {
+    setFeedbackHeader("incorrect", t("review_points"));
+    if (!isPlacementSessionMode()) {
       upsertSRSCard({
         id: `phrase::${ex.audio_texto.toLowerCase()}`,
         tipo: "frase",
@@ -4857,7 +4871,7 @@ function handleAudioChoice(ex, pickedIndex) {
   el.diffOutput.innerHTML = `
     <div class="sol-audio-row">
       <div><strong>${escapeHtml(ex.audio_texto)}</strong>${ex.ipa ? ` · <span class="ipa-code">${escapeHtml(ex.ipa)}</span>` : ""}${ex.aprox ? ` · <span class="aprox-sound">"${escapeHtml(ex.aprox)}"</span>` : ""}</div>
-      <button class="btn-audio-mini" data-speak="${escapeHtml(ex.audio_texto)}" data-lang="${escapeHtml(state.course.idioma_codigo)}">🔊</button>
+      <button type="button" class="btn-audio-mini" data-speak="${escapeHtml(ex.audio_texto)}" data-lang="${escapeHtml(state.course.idioma_codigo)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button>
     </div>
   `;
   el.feedbackExplanation.textContent = trContent(ex.explicacion_error || "");
@@ -4877,6 +4891,14 @@ function getCurrentAudioText(ex) {
 }
 
 // === MICRÓFONO ===
+function setRecordButtonState(recording) {
+  if (!el.btnRecord) return;
+  el.btnRecord.classList.toggle("recording", Boolean(recording));
+  el.btnRecord.innerHTML = recording
+    ? `${icon("stop", "ui-icon-sm")}<span id="btn-record-label">...</span>`
+    : `${icon("mic", "ui-icon-sm")}<span id="btn-record-label" data-i18n="btn_mic">${escapeHtml(t("btn_mic"))}</span>`;
+}
+
 function toggleSpeechRecognition() {
   if (state.isRecording) { stopSpeechRecognition(); return; }
   startRecognitionInstance((text) => {
@@ -4884,13 +4906,11 @@ function toggleSpeechRecognition() {
     el.speechTranscript.textContent = `"${text}"`;
   }, () => {
     state.isRecording = true;
-    el.btnRecord.classList.add("recording");
-    el.btnRecord.textContent = "🛑 ...";
+    setRecordButtonState(true);
     el.speechTranscript.textContent = "...";
   }, (errMsg) => {
     state.isRecording = false;
-    el.btnRecord.classList.remove("recording");
-    el.btnRecord.textContent = t("btn_mic");
+    setRecordButtonState(false);
     if (errMsg) el.speechTranscript.textContent = errMsg;
   });
 }
@@ -4931,8 +4951,7 @@ function stopSpeechRecognition() {
   if (state.activeRecognition) { try { state.activeRecognition.abort(); } catch (e) {} state.activeRecognition = null; }
   state.isRecording = false;
   state.isChatRecording = false;
-  el.btnRecord?.classList.remove("recording");
-  if (el.btnRecord) el.btnRecord.textContent = t("btn_mic");
+  setRecordButtonState(false);
   el.btnChatMic?.classList.remove("recording");
 }
 
@@ -5260,9 +5279,9 @@ function getExerciseSpanishTranslation(ex) {
 }
 
 function renderSolAudioRow(text, langCode, hideAudio = false, translationText = "") {
-  const flag = UI_LANG_META[state.uiLang]?.flag || "🇪🇸";
+  const langTag = UI_LANG_META[state.uiLang]?.code || "ES";
   const transHtml = (!hideAudio && translationText)
-    ? `<div class="sol-translation-es">${flag} ${escapeHtml(trContent(translationText))}</div>`
+    ? `<div class="sol-translation-es"><span class="sol-lang-tag">${escapeHtml(langTag)}</span><span>${escapeHtml(trContent(translationText))}</span></div>`
     : "";
 
   if (hideAudio) {
@@ -5271,9 +5290,9 @@ function renderSolAudioRow(text, langCode, hideAudio = false, translationText = 
   return `
     <div class="sol-audio-row">
       <span class="word-ok">${escapeHtml(text)}</span>
-      <div style="display:flex; gap:0.3rem;">
-        <button class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}">🔊</button>
-        <button class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}">🐢</button>
+      <div class="sol-audio-actions">
+        <button type="button" class="btn-audio-mini" data-speak="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button>
+        <button type="button" class="btn-audio-mini" data-speak-slow="${escapeHtml(text)}" data-lang="${escapeHtml(langCode)}" aria-label="${escapeHtml(t("btn_slow"))}">${icon("slow", "ui-icon-sm")}</button>
       </div>
     </div>
     ${transHtml}
@@ -5339,7 +5358,7 @@ async function checkAnswer() {
 
   const generalRule = trContent(ex.nota_gramatical || ex.explicacion_error || "");
   const ruleHtml = generalRule
-    ? `<details class="rule-collapse"><summary>${t("rule_summary")}</summary><p>${escapeHtml(generalRule)}</p></details>`
+    ? `<details class="rule-collapse"><summary>${escapeHtml(t("rule_summary"))}</summary><p>${escapeHtml(generalRule)}</p></details>`
     : "";
 
   if (isVoice && !matchedCandidate) {
@@ -5350,7 +5369,7 @@ async function checkAnswer() {
       playSfx("ok");
       if (!state.isRetryPass) state.sessionHits++;
       el.feedbackPanel.classList.add("correct");
-      el.feedbackTitle.textContent = t("exact_ok");
+      setFeedbackHeader("correct", t("exact_ok"));
       el.diffOutput.innerHTML = `<div class="feedback-user-echo">"${escapeHtml(rawInput)}"</div>${renderSolAudioRow(displaySol, answerLang, false, solEs)}`;
       el.feedbackExplanation.innerHTML = ruleHtml;
       renderNativeBox("", "");
@@ -5371,12 +5390,12 @@ async function checkAnswer() {
         queueMissedExerciseForRetry(rawEx);
         if (!isPlacementSessionMode()) registerFailedExerciseSRS(ex);
         el.feedbackPanel.classList.add("incorrect");
-        el.feedbackTitle.textContent = isPlacementSessionMode() ? t("almost_accents") : t("almost_accents_retry");
+        setFeedbackHeader("incorrect", isPlacementSessionMode() ? t("almost_accents") : t("almost_accents_retry"));
       } else {
         playSfx("ok");
         if (!state.isRetryPass) state.sessionHits++;
         el.feedbackPanel.classList.add("almost");
-        el.feedbackTitle.textContent = t("almost_accents");
+        setFeedbackHeader("almost", t("almost_accents"));
       }
       el.diffOutput.innerHTML = `<div>${localDiag.userDiffHtml}</div>${renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)}`;
       el.feedbackExplanation.innerHTML = `<ul class="diag-list">${localDiag.items.map(it => `<li>${it}</li>`).join("")}</ul>${ruleHtml}`;
@@ -5389,7 +5408,7 @@ async function checkAnswer() {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("correct");
-    el.feedbackTitle.textContent = t("exact_ok");
+    setFeedbackHeader("correct", t("exact_ok"));
     el.diffOutput.innerHTML = renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs);
     el.feedbackExplanation.innerHTML = ruleHtml;
     if (!isToUiLang) speakText(displaySol, 0.95);
@@ -5407,7 +5426,7 @@ async function checkAnswer() {
   const localEval = runLocalPedagogicalEval(rawInput, compareTarget, ex);
 
   if (hasAI() && navigator.onLine && !isWordBank) {
-    el.feedbackTitle.textContent = "🤖 ...";
+    setFeedbackHeader("loading", "...");
     el.diffOutput.innerHTML = escapeHtml(rawInput);
     el.feedbackExplanation.innerHTML = "";
     el.nativeBox.classList.add("hidden");
@@ -5433,7 +5452,7 @@ async function checkAnswer() {
         const okDisplay = (isCloze && ex.frase_con_hueco && rawInput.trim().split(/\s+/).length <= 3)
           ? buildClozeFilledSentence(ex, rawInput)
           : rawInput;
-        el.feedbackTitle.textContent = t("exact_ok");
+        setFeedbackHeader("correct", t("exact_ok"));
         el.diffOutput.innerHTML = renderSolAudioRow(okDisplay, answerLang, isToUiLang, finalSolEs);
         el.feedbackExplanation.innerHTML = ruleHtml;
         if (!isToUiLang) speakText(okDisplay, 0.95);
@@ -5446,9 +5465,12 @@ async function checkAnswer() {
           if (!state.isRetryPass) state.sessionErrors++;
           queueMissedExerciseForRetry(rawEx);
         }
-        el.feedbackTitle.textContent = effectiveVerdict === "casi"
-          ? (aiDiff.isDiacriticOnly ? t("almost_accents") : t("almost_ok"))
-          : (aiDiff.isDiacriticOnly ? t("almost_accents_retry") : t("review_points"));
+        setFeedbackHeader(
+          effectiveVerdict === "casi" ? "almost" : "incorrect",
+          effectiveVerdict === "casi"
+            ? (aiDiff.isDiacriticOnly ? t("almost_accents") : t("almost_ok"))
+            : (aiDiff.isDiacriticOnly ? t("almost_accents_retry") : t("review_points"))
+        );
         el.diffOutput.innerHTML = `<div>${aiDiff.userDiffHtml}</div>${renderSolAudioRow(finalSol, answerLang, isToUiLang, finalSolEs)}`;
         const listHtml = (ai.errores || [])
           .map(err => `<li><strong>${escapeHtml(err.categoria)}:</strong> ${escapeHtml(err.explicacion)}</li>`)
@@ -5472,13 +5494,13 @@ async function checkAnswer() {
     playSfx("ok");
     if (!state.isRetryPass) state.sessionHits++;
     el.feedbackPanel.classList.add("almost");
-    el.feedbackTitle.textContent = localEval.isDiacriticOnly ? t("almost_accents") : t("almost_ok");
+    setFeedbackHeader("almost", localEval.isDiacriticOnly ? t("almost_accents") : t("almost_ok"));
   } else {
     playSfx("err");
     if (!state.isRetryPass) state.sessionErrors++;
     queueMissedExerciseForRetry(rawEx);
     el.feedbackPanel.classList.add("incorrect");
-    el.feedbackTitle.textContent = localEval.isDiacriticOnly ? t("almost_accents_retry") : t("review_points");
+    setFeedbackHeader("incorrect", localEval.isDiacriticOnly ? t("almost_accents_retry") : t("review_points"));
     if (!isPlacementSessionMode()) registerFailedExerciseSRS(ex);
   }
 
@@ -5575,7 +5597,7 @@ function renderMissionsBar(misiones) {
   el.chatMissionsBar.classList.remove("hidden");
   el.chatMissionsBar.innerHTML = misiones.map(m => {
     const done = state.completedMissions.includes(m.id);
-    return `<div class="mission-item ${done ? "done" : ""}">${done ? "✓" : "○"} ${escapeHtml(trContent(m.texto))}</div>`;
+    return `<div class="mission-item ${done ? "done" : ""}">${done ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}<span>${escapeHtml(trContent(m.texto))}</span></div>`;
   }).join("");
 }
 
@@ -5586,8 +5608,10 @@ function appendChatBubble(sender, text, glosario = {}) {
     const textWrap = document.createElement("div");
     renderInteractiveSentence(textWrap, text, glosario, false);
     const audioBtn = document.createElement("button");
+    audioBtn.type = "button";
     audioBtn.className = "btn-audio-mini";
-    audioBtn.textContent = "🔊";
+    audioBtn.setAttribute("aria-label", t("btn_listen"));
+    audioBtn.innerHTML = icon("speaker", "ui-icon-sm");
     audioBtn.dataset.speak = text;
     audioBtn.dataset.lang = state.course.idioma_codigo;
     bubble.appendChild(textWrap);
@@ -5696,7 +5720,7 @@ function finishChatSession(summaryEs, nativeExample, nativeExampleEs = "") {
   el.chatControlsRow.classList.add("hidden");
   el.chatFeedback.classList.remove("hidden");
   el.chatFeedback.innerHTML = `
-    <div class="feedback-chat-title">✅ ${t("btn_finish_lesson")}</div>
+    <div class="feedback-chat-title">${icon("check_circle", "ui-icon-sm")}<span>${escapeHtml(t("btn_finish_lesson"))}</span></div>
     <div class="feedback-chat-body">${escapeHtml(trContent(summaryEs || ""))}</div>
     ${nativeExample ? renderSolAudioRow(nativeExample, state.course.idioma_codigo, false, nativeExampleEs) : ""}
   `;
@@ -5858,11 +5882,11 @@ function renderSRSView(resetSession = false) {
       state.srsSessionActive = false;
       state.srsIndex = 0;
       el.reviewSessionArea.innerHTML = `
-        <div class="intro-card" style="text-align:center;">
-          <div style="font-size:2.2rem; margin-bottom:0.4rem;">✅</div>
-          <h3 style="margin-bottom:0.35rem;">${t("srs_up_to_date")}</h3>
+        <div class="intro-card">
+          <div class="celebrate-trophy is-success">${icon("check")}</div>
+          <h3 class="summary-title">${escapeHtml(t("srs_up_to_date"))}</h3>
           <p class="modal-desc">${total}</p>
-          <button id="btn-srs-practice-all" class="pill-btn">${t("srs_practice_all", { n: total })}</button>
+          <button id="btn-srs-practice-all" type="button" class="pill-btn">${icon("bolt", "ui-icon-xs")}<span>${escapeHtml(t("srs_practice_all", { n: total }))}</span></button>
         </div>
       `;
       document.getElementById("btn-srs-practice-all")?.addEventListener("click", () => {
@@ -5901,22 +5925,22 @@ function renderSRSView(resetSession = false) {
 
     const remainingDue = state.srsCards.filter(c => c.dueAt <= Date.now()).length;
     el.reviewSessionArea.innerHTML = `
-      <div class="intro-card" style="text-align:center;">
-        <div class="celebrate-trophy">🎉</div>
-        <h3 style="margin-bottom:0.35rem;">${t("srs_session_done")}</h3>
-        <div class="summary-stats-grid" style="grid-template-columns:repeat(2, 1fr);">
+      <div class="intro-card">
+        <div class="celebrate-trophy is-success">${icon("award")}</div>
+        <h3 class="summary-title">${escapeHtml(t("srs_session_done"))}</h3>
+        <div class="summary-stats-grid summary-stats-two">
           <div class="stat-card stat-green">
             <div class="stat-value">${accuracy}%</div>
-            <div class="stat-label">${t("stat_accuracy")}</div>
+            <div class="stat-label">${escapeHtml(t("stat_accuracy"))}</div>
           </div>
           <div class="stat-card">
             <div class="stat-value">${reviewed}</div>
-            <div class="stat-label">${t("srs_reviewed_count")}</div>
+            <div class="stat-label">${escapeHtml(t("srs_reviewed_count"))}</div>
           </div>
         </div>
-        ${remainingDue > 0 ? `<p class="modal-desc">${t("srs_remaining_due", { n: remainingDue })}</p>` : ""}
-        <button id="btn-srs-finish-all" class="btn-primary full-btn" style="margin-top:0.6rem;">
-          ${remainingDue > 0 ? t("srs_review_remaining", { n: remainingDue }) : t("btn_continue")}
+        ${remainingDue > 0 ? `<p class="modal-desc">${escapeHtml(t("srs_remaining_due", { n: remainingDue }))}</p>` : ""}
+        <button id="btn-srs-finish-all" type="button" class="btn-primary full-btn srs-finish-btn">
+          ${escapeHtml(remainingDue > 0 ? t("srs_review_remaining", { n: remainingDue }) : t("btn_continue"))}
         </button>
       </div>
     `;
@@ -5928,7 +5952,7 @@ function renderSRSView(resetSession = false) {
   const card = state.srsCards.find(c => c.id === state.srsSessionQueue[state.srsIndex]);
   const box = card.box || 1;
   const clozeData = box === 2 ? buildSRSClozeData(card) : null;
-  const modeLabel = `${t("box_label", { n: box })} ${renderBoxMeter(box)}`;
+  const modeLabel = `${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}`;
 
   if (box === 1) {
     const distractors = getSRSDistractors(card);
@@ -5939,10 +5963,13 @@ function renderSRSView(resetSession = false) {
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag tag-audio">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
-      <p class="prompt-text">${t("prompt_listen_choose")}</p>
-      <div class="audio-bar"><button id="btn-srs-play" class="pill-btn">${t("btn_listen")}</button><button id="btn-srs-slow" class="pill-btn">${t("btn_slow")}</button></div>
+      <p class="prompt-text">${escapeHtml(t("prompt_listen_choose"))}</p>
+      <div class="audio-bar">
+        <button id="btn-srs-play" type="button" class="pill-btn">${icon("speaker", "ui-icon-sm")}<span>${escapeHtml(t("btn_listen"))}</span></button>
+        <button id="btn-srs-slow" type="button" class="pill-btn">${icon("slow", "ui-icon-sm")}<span>${escapeHtml(t("btn_slow"))}</span></button>
+      </div>
       <div class="choice-grid" id="srs-choices">
-        ${options.map((op, i) => `<button class="choice-card" data-ok="${op.ok ? "1" : "0"}" data-idx="${i}"><span class="choice-label">${escapeHtml(op.label)}</span></button>`).join("")}
+        ${options.map((op, i) => `<button type="button" class="choice-card" data-ok="${op.ok ? "1" : "0"}" data-idx="${i}"><span class="choice-key" aria-hidden="true">${String.fromCharCode(65 + i)}</span><span class="choice-label">${escapeHtml(op.label)}</span></button>`).join("")}
       </div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
@@ -5978,8 +6005,8 @@ function renderSRSView(resetSession = false) {
       <p class="prompt-text">${promptTxt}</p>
       ${stimulusBoxHtml}
       <div id="srs-diacritics-bar" class="diacritics-bar hidden" role="toolbar"></div>
-      <textarea id="srs-text-input" rows="2" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${t("ph_write_here")}"></textarea>
-      <div class="actions-bottom"><button id="btn-srs-check" class="btn-primary full-btn">${t("btn_check")}</button></div>
+      <textarea id="srs-text-input" rows="2" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="${escapeHtml(t("ph_write_here"))}"></textarea>
+      <div class="actions-bottom"><button id="btn-srs-check" type="button" class="btn-primary full-btn">${escapeHtml(t("btn_check"))}</button></div>
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     const inputEl = document.getElementById("srs-text-input");
@@ -6035,11 +6062,16 @@ function handleSRSResult(card, evalResult, userText = "") {
   fb.classList.add(status === "correcto" ? "correct" : status === "casi" ? "almost" : "incorrect");
 
   const nextIntervalDays = isPass ? Math.round(SRS_INTERVALS_MS[newBox] / (24 * 3600 * 1000)) : 0;
-  const headerTitle = status === "correcto"
-    ? `✅ ${t("box_label", { n: newBox })} (+${nextIntervalDays}d)`
+  const headerIcon = status === "correcto"
+    ? icon("check_circle", "ui-icon-sm")
+    : status === "casi"
+      ? icon("alert", "ui-icon-sm")
+      : icon("x_circle", "ui-icon-sm");
+  const headerText = status === "correcto"
+    ? `${t("box_label", { n: newBox })} (+${nextIntervalDays}d)`
     : status === "casi"
       ? `${evalResult.isDiacriticOnly ? t("almost_accents") : t("almost_ok")} (${t("box_label", { n: newBox })})`
-      : (evalResult.isDiacriticOnly ? `${t("almost_accents_retry")} (${t("box_label", { n: 1 })})` : `❌ ${t("box_label", { n: 1 })}`);
+      : (evalResult.isDiacriticOnly ? `${t("almost_accents_retry")} (${t("box_label", { n: 1 })})` : t("box_label", { n: 1 }));
 
   const usedSynonym = status === "correcto" && userText && normalize(userText) !== normalize(card.target) && !card.target.toLowerCase().includes(userText.toLowerCase());
   const diffSection = evalResult.diffHtml ? `<div class="srs-diff-wrap">${evalResult.diffHtml}</div>` : "";
@@ -6048,15 +6080,15 @@ function handleSRSResult(card, evalResult, userText = "") {
     : "";
 
   fb.innerHTML = `
-    <div class="feedback-header"><h4>${headerTitle}</h4></div>
+    <div class="feedback-header"><h4>${headerIcon}<span>${escapeHtml(headerText)}</span></h4></div>
     ${diffSection}
     ${renderSolAudioRow(card.target, card.langCode)}
     <div class="srs-meta-row">
-      ${usedSynonym ? `<span class="srs-synonym-ok">✓ "${escapeHtml(userText)}" · </span>` : ""}
+      ${usedSynonym ? `<span class="srs-synonym-ok">${icon("check", "ui-icon-xs")} "${escapeHtml(userText)}" · </span>` : ""}
       ${escapeHtml(trContent(card.spanish))} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
     ${diagSection}
-    <button id="btn-srs-next" class="btn-primary full-btn srs-next-btn">${t("btn_next")}</button>
+    <button id="btn-srs-next" type="button" class="btn-primary full-btn srs-next-btn">${escapeHtml(t("btn_next"))}</button>
   `;
   document.getElementById("btn-srs-next").addEventListener("click", () => {
     state.srsIndex++;
@@ -6104,7 +6136,7 @@ function renderNotebook() {
     });
 
     if (!filtered.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${query || state.notebookFilter !== "all" ? t("nb_empty_filter") : t("nb_empty_vocab")}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${escapeHtml(query || state.notebookFilter !== "all" ? t("nb_empty_filter") : t("nb_empty_vocab"))}</p>`;
       return;
     }
 
@@ -6113,7 +6145,7 @@ function renderNotebook() {
     const remainingCount = Math.max(0, filtered.length - visibleItems.length);
 
     const drillBtnHtml = (state.notebookFilter === "weak" && filtered.length >= 3)
-      ? `<button id="btn-drill-weak-vocab" class="btn-primary full-btn nb-drill-btn">${t("drill_weak_btn", { n: Math.min(8, filtered.length) })}</button>`
+      ? `<button id="btn-drill-weak-vocab" type="button" class="btn-primary full-btn nb-drill-btn">${icon("bolt", "ui-icon-sm")}<span>${escapeHtml(t("drill_weak_btn", { n: Math.min(8, filtered.length) }))}</span></button>`
       : "";
 
     const moreBtnHtml = remainingCount > 0
@@ -6130,9 +6162,9 @@ function renderNotebook() {
             <div class="acc-title-group">
               <span class="acc-main">${escapeHtml(v.palabra)}</span>
               <span class="acc-sub">— ${escapeHtml(trContent(v.traduccion))}</span>
-              <span class="box-pill ${boxCls}">${t("box_label", { n: box })} ${renderBoxMeter(box)}</span>
+              <span class="box-pill ${boxCls}">${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}</span>
             </div>
-            <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
+            <div class="acc-right"><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
           </div>
           <div class="acc-body">
             <div class="acc-meta-row">
@@ -6142,7 +6174,7 @@ function renderNotebook() {
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
             </div>
-            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(trContent(v.ejemplo_es || ""))}</small></div><button class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}">🔊</button></div>` : ""}
+            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(trContent(v.ejemplo_es || ""))}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
           </div>
         </div>
       `;
@@ -6174,7 +6206,7 @@ function renderNotebook() {
 
   if (state.notebookTab === "grammar") {
     if (!state.notebook.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${t("nb_empty_grammar")}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${escapeHtml(t("nb_empty_grammar"))}</p>`;
       return;
     }
     el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => `
@@ -6184,12 +6216,12 @@ function renderNotebook() {
             <span class="acc-main">${escapeHtml(trContent(entry.titulo))}</span>
             <span class="acc-sub">${entry.verbos?.length ? `· ${entry.verbos.map(v => escapeHtml(v.infinitivo)).join(", ")}` : (entry.teoria?.tabla_verbo?.infinitivo ? `· ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}` : "")}</span>
           </div>
-          <div class="acc-right"><span class="acc-chevron">▾</span></div>
+          <div class="acc-right"><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
         </div>
         <div class="acc-body">
           <p class="nb-rule-summary">${escapeHtml(trContent(entry.teoria?.regla_clave || ""))}</p>
           ${renderVerbsTablesHtml(entry)}
-          ${entry.verbos?.length ? `<button class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}">${t("drill_verbs_btn")}</button>` : ""}
+          ${entry.verbos?.length ? `<button type="button" class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}">${escapeHtml(t("drill_verbs_btn"))}</button>` : ""}
         </div>
       </div>
     `).join("");
@@ -6212,19 +6244,19 @@ function renderNotebook() {
       (entry.teoria?.conectores || []).forEach(c => allConnectors.push({ ...c, langCode }));
     });
     if (!allConnectors.length) {
-      el.notebookEntries.innerHTML = `<p class="empty-state">${t("nb_empty_connectors")}</p>`;
+      el.notebookEntries.innerHTML = `<p class="empty-state">${escapeHtml(t("nb_empty_connectors"))}</p>`;
       return;
     }
     el.notebookEntries.innerHTML = allConnectors.map(c => `
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group"><span class="acc-main nb-connector-word">${escapeHtml(c.palabra)}</span><span class="acc-sub">— ${escapeHtml(trContent(c.funcion))}</span></div>
-          <div class="acc-right"><button class="btn-audio-mini" data-speak="${escapeHtml(c.palabra)}" data-lang="${escapeHtml(c.langCode)}">🔊</button><span class="acc-chevron">▾</span></div>
+          <div class="acc-right"><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(c.palabra)}" data-lang="${escapeHtml(c.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
         </div>
         <div class="acc-body">
           <div class="acc-example acc-example-flat">
             <span>"${escapeHtml(c.uso)}"</span>
-            <button class="btn-audio-mini" data-speak="${escapeHtml(c.uso)}" data-lang="${escapeHtml(c.langCode)}">🔊</button>
+            <button type="button" class="btn-audio-mini" data-speak="${escapeHtml(c.uso)}" data-lang="${escapeHtml(c.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button>
           </div>
         </div>
       </div>
@@ -6365,7 +6397,7 @@ function setupEventListeners() {
     if (sfxEl) sfxEl.checked = isSfxEnabled();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
-    el.aiStatusMsg.textContent = hasAI() ? "🤖 IA" : "Offline";
+    el.aiStatusMsg.textContent = hasAI() ? "IA" : "Offline";
     el.aiModal.classList.remove("hidden");
   });
 
@@ -6436,7 +6468,7 @@ function setupEventListeners() {
       renderNotebook();
       renderSRSView(false);
     }
-    showToast("✓", "ok", 1400);
+    showToast(t("saved_ok"), "ok", 1400);
   });
 
   document.getElementById("btn-remove-ai")?.addEventListener("click", () => {
@@ -6505,6 +6537,6 @@ function setupEventListeners() {
     renderNotebook();
     renderSRSView(true);
     renderRoadmap();
-    showToast("✓", "ok", 1500);
+    showToast(t("saved_ok"), "ok", 1500);
   });
 }
