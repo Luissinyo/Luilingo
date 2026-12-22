@@ -1,6 +1,7 @@
 const CACHE_NAME = "Luilingo-offline-v3";
-const FONT_CACHE_NAME = "Luilingo-fonts-v1";
+const FONT_CACHE_NAME = "Luilingo-fonts-v2";
 const NETWORK_TIMEOUT_MS = 2600;
+const GOOGLE_FONTS_CSS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap";
 
 const CORE_ASSETS = [
   "./index.html",
@@ -75,18 +76,28 @@ async function purgeCachedUnitJsons(courseBase = "") {
 self.addEventListener("install", (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) =>
-      Promise.all(
-        CORE_ASSETS.map(async (asset) => {
-          try {
-            const res = await fetch(asset, { cache: "no-cache" });
-            if (res && res.ok) {
-              await cache.put(normalizeCacheKey(asset), res);
-            }
-          } catch (e) {}
-        })
-      )
-    )
+    Promise.all([
+      caches.open(CACHE_NAME).then((cache) =>
+        Promise.all(
+          CORE_ASSETS.map(async (asset) => {
+            try {
+              const res = await fetch(asset, { cache: "no-cache" });
+              if (res && res.ok) {
+                await cache.put(normalizeCacheKey(asset), res);
+              }
+            } catch (e) {}
+          })
+        )
+      ),
+      caches.open(FONT_CACHE_NAME).then(async (fontCache) => {
+        try {
+          const res = await fetchWithTimeout(GOOGLE_FONTS_CSS, {}, 4000);
+          if (res && (res.ok || res.type === "opaque")) {
+            await fontCache.put(GOOGLE_FONTS_CSS, res);
+          }
+        } catch (e) {}
+      })
+    ])
   );
 });
 

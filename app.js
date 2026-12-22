@@ -66,8 +66,8 @@ const UI_STRINGS = {
     settings_title: "Ajustes",
     lbl_ui_lang: "Idioma de la interfaz",
     lbl_theme: "Apariencia",
-    theme_dark: "Grafito oscuro",
-    theme_light: "Papel claro",
+    theme_dark: "Modo oscuro",
+    theme_light: "Modo claro",
     lbl_tts_voice: "Voz de lectura del dispositivo",
     auto_voice: "Automática",
     lbl_sfx: "Efectos de sonido",
@@ -218,8 +218,8 @@ const UI_STRINGS = {
     settings_title: "Settings",
     lbl_ui_lang: "Interface language",
     lbl_theme: "Appearance",
-    theme_dark: "Dark graphite",
-    theme_light: "Warm paper",
+    theme_dark: "Dark mode",
+    theme_light: "Light mode",
     lbl_tts_voice: "Device reading voice",
     auto_voice: "Automatic",
     lbl_sfx: "Sound effects",
@@ -370,8 +370,8 @@ const UI_STRINGS = {
     settings_title: "Nastavení",
     lbl_ui_lang: "Jazyk rozhraní",
     lbl_theme: "Vzhled",
-    theme_dark: "Tmavý grafit",
-    theme_light: "Světlý papír",
+    theme_dark: "Tmavý režim",
+    theme_light: "Světlý režim",
     lbl_tts_voice: "Hlas čtení zařízení",
     auto_voice: "Automatický",
     lbl_sfx: "Zvukové efekty",
@@ -1062,7 +1062,7 @@ function applyTheme(theme) {
   if (valid === "light") document.documentElement.setAttribute("data-theme", "light");
   else document.documentElement.removeAttribute("data-theme");
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", valid === "light" ? "#F6F3EC" : "#111214");
+  if (meta) meta.setAttribute("content", valid === "light" ? "#F2F5F9" : "#0C0E12");
 }
 
 function refreshCourseSelectorLabels() {
@@ -1730,7 +1730,7 @@ function launchConfetti() {
     document.body.appendChild(layer);
   }
   layer.innerHTML = "";
-  const colors = ["#38bdf8", "#10b981", "#f59e0b", "#8b5cf6", "#ec4899", "#fde047"];
+  const colors = ["#3B82F6", "#10B981", "#F59E0B", "#F97316", "#F43F6E", "#38BDF8"];
   for (let i = 0; i < 48; i++) {
     const piece = document.createElement("span");
     piece.className = "confetti-piece";
@@ -2489,9 +2489,9 @@ function drawCurvedPathLines() {
       const midY = (a.y + b.y) / 2;
       const d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${a.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
       if (a.completed) {
-        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line-done)" stroke-width="2.5" stroke-linecap="round" />`;
+        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line-done)" stroke-width="3.2" stroke-linecap="round" />`;
       } else {
-        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" />`;
+        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="2.5" stroke-dasharray="6 7" stroke-linecap="round" />`;
       }
     }
 
