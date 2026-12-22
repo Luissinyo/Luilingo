@@ -1,7 +1,7 @@
 /* =========================================================================
-   LUILINGO — DESIGN SYSTEM ("APP NATIVA MODERNA + TÁCTIL + EXPRESIVA")
-   Plus Jakarta Sans + Inter + JetBrains Mono · Superficies limpias ·
-   Relieve táctil 3D · Identidad vibrante por idioma (EN · CS · FR).
+   LUILINGO — DESIGN SYSTEM ("SPOTIFY + DUOLINGO + CHESS.COM")
+   Fondo oscuro neutro, tarjetas limpias sin bloques chillones, botón verde
+   táctil 3D como protagonista y acentos de idioma solo en detalles sutiles.
    ========================================================================= */
 
 :root {
@@ -10,63 +10,60 @@
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Superficies modo oscuro (App nativa moderna, limpia y nítida) */
-  --bg: #0C0E12;
-  --surface: #151921;
-  --surface-elevated: #1E2430;
-  --surface-subtle: #11151C;
-  --surface-hover: #252C3B;
-  --border: #262D3B;
-  --border-strong: #353F52;
-  --border-lip: #1B212D;
+  /* Superficies modo oscuro neutro (Spotify / Chess.com) */
+  --bg: #0F1116;
+  --surface: #171A21;
+  --surface-elevated: #20242E;
+  --surface-subtle: #13161C;
+  --surface-hover: #282D3A;
+  --border: #262B36;
+  --border-strong: #343B4B;
+  --border-lip: #1B1F29;
 
   /* Texto de alto contraste AA/AAA */
-  --text: #F7F9FC;
-  --text-secondary: #A7B1C2;
-  --text-muted: #8694AB;
+  --text: #F5F7FA;
+  --text-secondary: #A1AAB8;
+  --text-muted: #828D9E;
 
-  /* Estados pedagógicos con punch */
-  --success: #10B981;
-  --success-ink: #10B981;
-  --success-lip: #059669;
-  --success-soft: rgba(16, 185, 129, 0.14);
-  --success-border: rgba(16, 185, 129, 0.4);
+  /* Estados pedagógicos limpios */
+  --success: #22C55E;
+  --success-ink: #4ADE80;
+  --success-lip: #15803D;
+  --success-soft: rgba(34, 197, 94, 0.13);
+  --success-border: rgba(34, 197, 94, 0.36);
 
   --warning: #F59E0B;
-  --warning-ink: #F59E0B;
-  --warning-lip: #D97706;
-  --warning-soft: rgba(245, 158, 11, 0.14);
-  --warning-border: rgba(245, 158, 11, 0.42);
+  --warning-ink: #FBBF24;
+  --warning-lip: #B45309;
+  --warning-soft: rgba(245, 158, 11, 0.13);
+  --warning-border: rgba(245, 158, 11, 0.38);
 
   --error: #EF4444;
   --error-ink: #F87171;
-  --error-lip: #DC2626;
-  --error-soft: rgba(239, 68, 68, 0.14);
-  --error-border: rgba(239, 68, 68, 0.42);
+  --error-lip: #B91C1C;
+  --error-soft: rgba(239, 68, 68, 0.13);
+  --error-border: rgba(239, 68, 68, 0.38);
 
-  /* Acento por defecto: Inglés (Azul Royal vibrante) — Dark */
-  --accent: #3B82F6;
-  --accent-ink: #60A5FA;
-  --accent-solid: #2563EB;
-  --accent-solid-hover: #1D4ED8;
-  --accent-lip: #1E40AF;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(59, 130, 246, 0.14);
-  --accent-border: rgba(59, 130, 246, 0.42);
-  --accent-ring: rgba(59, 130, 246, 0.24);
+  /* Acento principal universal: Verde táctil 3D (Spotify / Duolingo / Chess.com) */
+  --accent: #22C55E;
+  --accent-ink: #4ADE80;
+  --accent-solid: #22C55E;
+  --accent-solid-hover: #1DB954;
+  --accent-lip: #15803D;
+  --accent-on-solid: #052010;
+  --accent-soft: rgba(34, 197, 94, 0.13);
+  --accent-border: rgba(34, 197, 94, 0.36);
+  --accent-ring: rgba(34, 197, 94, 0.22);
 
-  /* Hero de color vivo por idioma */
-  --hero-start: #2563EB;
-  --hero-end: #1D4ED8;
-  --hero-lip: #17369E;
-  --hero-cta-ink: #1D4ED8;
+  /* Acento sutil por idioma (solo para detalles pequeños, nunca tarjetas enteras) */
+  --lang-accent: #3B82F6;
 
   /* Alias y trazado de ruta */
   --primary: var(--accent-solid);
-  --path-line: #2E3748;
-  --path-line-done: #10B981;
+  --path-line: #2C3240;
+  --path-line-done: #22C55E;
 
-  /* Geometría generosa y micro-transiciones táctiles */
+  /* Geometría moderna y micro-transiciones ágiles */
   --radius-sm: 10px;
   --radius-md: 14px;
   --radius: 14px;
@@ -75,56 +72,30 @@
   --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
   --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
 
-  --shadow-subtle: 0 2px 6px rgba(0, 0, 0, 0.24);
-  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.22);
+  --shadow-subtle: 0 2px 6px rgba(0, 0, 0, 0.22);
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.2);
   --shadow-float: 0 16px 40px rgba(0, 0, 0, 0.52);
   --backdrop: rgba(6, 8, 12, 0.74);
 }
 
-/* Checo (Coral / Naranja Bermellón vivo) — Dark */
+/* Checo: rojo/carmesí limpio solo para detalles sutiles */
 :root[data-course="cs"] {
-  --accent: #F97316;
-  --accent-ink: #FB923C;
-  --accent-solid: #EA580C;
-  --accent-solid-hover: #D94E0A;
-  --accent-lip: #9A3412;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(249, 115, 22, 0.14);
-  --accent-border: rgba(249, 115, 22, 0.42);
-  --accent-ring: rgba(249, 115, 22, 0.24);
-
-  --hero-start: #EA580C;
-  --hero-end: #C93F09;
-  --hero-lip: #932D06;
-  --hero-cta-ink: #C2410C;
+  --lang-accent: #E11D48;
 }
 
-/* Francés (Carmesí / Frambuesa vibrante) — Dark */
+/* Francés: frambuesa/carmesí solo para detalles sutiles */
 :root[data-course="fr"] {
-  --accent: #F43F6E;
-  --accent-ink: #FB648B;
-  --accent-solid: #D62456;
-  --accent-solid-hover: #BE1D4A;
-  --accent-lip: #9B163C;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(244, 63, 110, 0.14);
-  --accent-border: rgba(244, 63, 110, 0.42);
-  --accent-ring: rgba(244, 63, 110, 0.24);
-
-  --hero-start: #E02459;
-  --hero-end: #BC1A47;
-  --hero-lip: #8D1235;
-  --hero-cta-ink: #BE184A;
+  --lang-accent: #D62456;
 }
 
-/* === MODO CLARO: APP NATIVA LIMPIA Y LUMINOSA === */
+/* === MODO CLARO: LIMPIO, NEUTRO Y CON EL MISMO VERDE TÁCTIL === */
 :root[data-theme="light"] {
-  --bg: #F2F5F9;
+  --bg: #F4F6F9;
   --surface: #FFFFFF;
-  --surface-elevated: #EBF0F7;
-  --surface-subtle: #F7F9FC;
-  --surface-hover: #E1E8F2;
-  --border: #E3E8F0;
+  --surface-elevated: #EBF0F6;
+  --surface-subtle: #F8FAFC;
+  --surface-hover: #E2E8F0;
+  --border: #E2E8F0;
   --border-strong: #CBD5E1;
   --border-lip: #CBD5E1;
 
@@ -132,82 +103,50 @@
   --text-secondary: #475569;
   --text-muted: #59687D;
 
-  --success: #10B981;
-  --success-ink: #047857;
-  --success-lip: #059669;
-  --success-soft: rgba(16, 185, 129, 0.12);
-  --success-border: rgba(16, 185, 129, 0.38);
+  --success: #16A34A;
+  --success-ink: #15803D;
+  --success-lip: #15803D;
+  --success-soft: rgba(22, 163, 74, 0.1);
+  --success-border: rgba(22, 163, 74, 0.34);
 
   --warning: #F59E0B;
   --warning-ink: #B45309;
   --warning-lip: #D97706;
-  --warning-soft: rgba(245, 158, 11, 0.13);
-  --warning-border: rgba(245, 158, 11, 0.4);
+  --warning-soft: rgba(245, 158, 11, 0.12);
+  --warning-border: rgba(245, 158, 11, 0.38);
 
   --error: #EF4444;
   --error-ink: #DC2626;
   --error-lip: #B91C1C;
-  --error-soft: rgba(239, 68, 68, 0.11);
-  --error-border: rgba(239, 68, 68, 0.38);
+  --error-soft: rgba(239, 68, 68, 0.1);
+  --error-border: rgba(239, 68, 68, 0.36);
 
-  /* Inglés (Azul Royal vibrante) — Light */
-  --accent: #2563EB;
-  --accent-ink: #1D4ED8;
-  --accent-solid: #2563EB;
-  --accent-solid-hover: #1D4ED8;
-  --accent-lip: #1E40AF;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(37, 99, 235, 0.1);
-  --accent-border: rgba(37, 99, 235, 0.3);
-  --accent-ring: rgba(37, 99, 235, 0.2);
+  --accent: #16A34A;
+  --accent-ink: #15803D;
+  --accent-solid: #22C55E;
+  --accent-solid-hover: #1DB954;
+  --accent-lip: #15803D;
+  --accent-on-solid: #052010;
+  --accent-soft: rgba(22, 163, 74, 0.1);
+  --accent-border: rgba(22, 163, 74, 0.3);
+  --accent-ring: rgba(22, 163, 74, 0.2);
 
-  --hero-start: #2563EB;
-  --hero-end: #1D4ED8;
-  --hero-lip: #17369E;
-  --hero-cta-ink: #1D4ED8;
+  --lang-accent: #2563EB;
 
   --path-line: #CBD5E1;
-  --path-line-done: #10B981;
+  --path-line-done: #16A34A;
   --shadow-subtle: 0 1px 3px rgba(15, 23, 42, 0.05);
   --shadow-card: 0 3px 10px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
   --shadow-float: 0 18px 42px rgba(15, 23, 42, 0.16);
   --backdrop: rgba(15, 23, 42, 0.46);
 }
 
-/* Checo (Coral / Naranja Bermellón vivo) — Light */
 :root[data-theme="light"][data-course="cs"] {
-  --accent: #EA580C;
-  --accent-ink: #C2410C;
-  --accent-solid: #EA580C;
-  --accent-solid-hover: #D6490A;
-  --accent-lip: #9A3412;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(234, 88, 12, 0.1);
-  --accent-border: rgba(234, 88, 12, 0.32);
-  --accent-ring: rgba(234, 88, 12, 0.2);
-
-  --hero-start: #EA580C;
-  --hero-end: #C93F09;
-  --hero-lip: #932D06;
-  --hero-cta-ink: #C2410C;
+  --lang-accent: #E11D48;
 }
 
-/* Francés (Carmesí / Frambuesa vibrante) — Light */
 :root[data-theme="light"][data-course="fr"] {
-  --accent: #D62456;
-  --accent-ink: #BE184A;
-  --accent-solid: #D62456;
-  --accent-solid-hover: #BE1D4A;
-  --accent-lip: #9B163C;
-  --accent-on-solid: #FFFFFF;
-  --accent-soft: rgba(214, 36, 86, 0.1);
-  --accent-border: rgba(214, 36, 86, 0.3);
-  --accent-ring: rgba(214, 36, 86, 0.2);
-
-  --hero-start: #E02459;
-  --hero-end: #BC1A47;
-  --hero-lip: #8D1235;
-  --hero-cta-ink: #BE184A;
+  --lang-accent: #D62456;
 }
 
 /* === BASE Y RESET === */
@@ -291,20 +230,13 @@ button, input, select, textarea {
   min-width: 0;
 }
 
-.brand-mark {
-  width: 34px;
-  height: 34px;
-  border-radius: 10px;
-  background: var(--accent-solid);
-  border-bottom: 2px solid var(--accent-lip);
-  color: #FFFFFF;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
+.brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
   flex-shrink: 0;
-  transition: background-color 0.18s ease, border-color 0.18s ease;
 }
-.brand-mark .ui-icon { width: 17px; height: 17px; }
 
 .brand h1 {
   font-family: var(--font-display);
@@ -321,7 +253,7 @@ button, input, select, textarea {
   gap: 0.42rem;
 }
 
-/* Insignia táctil del curso activo en cabecera */
+/* Insignia neutra y elegante del curso activo en cabecera */
 .sr-only-select {
   position: absolute;
   width: 1px;
@@ -339,11 +271,10 @@ button, input, select, textarea {
   align-items: center;
   gap: 0.46rem;
   min-height: 44px;
-  padding: 0.34rem 0.78rem 0.34rem 0.58rem;
+  padding: 0.34rem 0.78rem 0.34rem 0.6rem;
   border-radius: var(--radius-pill);
   background: var(--surface-elevated);
-  border: 1px solid var(--border-strong);
-  border-bottom: 3px solid var(--border-strong);
+  border: 1px solid var(--border);
   color: var(--text);
   font-size: 0.85rem;
   font-weight: 700;
@@ -352,11 +283,10 @@ button, input, select, textarea {
 }
 .course-pill-btn:hover {
   background: var(--surface-hover);
-  border-color: var(--accent);
-  border-bottom-color: var(--accent);
+  border-color: var(--border-strong);
 }
 .course-pill-btn:active {
-  transform: translateY(2px);
+  transform: translateY(1px);
 }
 
 .course-pill-flag {
@@ -369,11 +299,11 @@ button, input, select, textarea {
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.04em;
-  padding: 0.12rem 0.42rem;
+  padding: 0.1rem 0.38rem;
   border-radius: var(--radius-pill);
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent-ink);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
 }
 
 .course-pill-name {
@@ -390,8 +320,7 @@ button, input, select, textarea {
 
 .icon-btn {
   background: var(--surface-elevated);
-  border: 1px solid var(--border-strong);
-  border-bottom: 3px solid var(--border-strong);
+  border: 1px solid var(--border);
   color: var(--text-secondary);
   min-width: 44px;
   min-height: 44px;
@@ -407,11 +336,10 @@ button, input, select, textarea {
 .icon-btn:hover {
   background: var(--surface-hover);
   color: var(--text);
-  border-color: var(--accent);
-  border-bottom-color: var(--accent);
+  border-color: var(--border-strong);
 }
 .icon-btn:active {
-  transform: translateY(2px);
+  transform: translateY(1px);
 }
 
 .icon-btn.ai-active-btn::after {
@@ -428,7 +356,6 @@ button, input, select, textarea {
 
 .icon-btn.recording {
   border-color: var(--error);
-  border-bottom-color: var(--error-lip);
   color: var(--error-ink);
   background: var(--error-soft);
 }
@@ -437,7 +364,7 @@ select {
   appearance: none;
   -webkit-appearance: none;
   background-color: var(--surface);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%238694AB' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%23828D9E' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
   background-repeat: no-repeat;
   background-position: right 0.78rem center;
   color: var(--text);
@@ -455,7 +382,7 @@ select:focus {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
-/* === DOCK INFERIOR ESTILO APP NATIVA === */
+/* === DOCK INFERIOR ESTILO SPOTIFY (NEUTRO Y LIMPIO) === */
 .tabs {
   position: fixed;
   bottom: 0;
@@ -482,7 +409,7 @@ select:focus {
   min-height: 50px;
   background: transparent;
   color: var(--text-muted);
-  border: 1.5px solid transparent;
+  border: 1px solid transparent;
   border-radius: var(--radius-md);
   padding: 0.38rem 0.45rem;
   cursor: pointer;
@@ -495,7 +422,7 @@ select:focus {
   justify-content: center;
   gap: 0.18rem;
   position: relative;
-  transition: transform 0.15s var(--ease-spring), color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+  transition: transform 0.15s var(--ease-spring), color 0.15s ease, background-color 0.15s ease;
 }
 .tab-btn:hover { color: var(--text); }
 .tab-btn:active { transform: scale(0.96); }
@@ -508,9 +435,12 @@ select:focus {
 }
 
 .tab-btn.active {
-  background: var(--accent-soft);
-  border-color: var(--accent-border);
-  color: var(--accent-ink);
+  background: var(--surface-elevated);
+  border-color: transparent;
+  color: var(--text);
+}
+.tab-btn.active .tab-icon {
+  color: var(--accent);
 }
 
 .badge {
@@ -518,7 +448,7 @@ select:focus {
   top: 4px;
   right: 13%;
   background: var(--surface-elevated);
-  border: 1px solid var(--border-strong);
+  border: 1px solid var(--border);
   color: var(--text-secondary);
   font-size: 0.66rem;
   font-weight: 700;
@@ -527,9 +457,9 @@ select:focus {
   line-height: 1.35;
 }
 .tab-btn.active .badge {
-  background: var(--accent-solid);
-  border-color: transparent;
-  color: #FFFFFF;
+  background: var(--surface);
+  border-color: var(--border-strong);
+  color: var(--text);
 }
 .badge.warning {
   background: var(--warning);
@@ -576,177 +506,120 @@ select:focus {
 .tab-content { display: none; }
 .tab-content.active { display: block; animation: fadeInSoft 0.18s ease; }
 
-/* === 1. HERO PROTAGONISTA DE COLOR POR IDIOMA === */
+/* === 1. HERO COMPACTO Y LIMPIO (TARJETA OSCURA + CTA VERDE TÁCTIL 3D) === */
 .course-hero-card {
   position: relative;
-  background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-end) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-bottom: 4px solid var(--hero-lip);
+  background: var(--surface);
+  border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  padding: 1.3rem 1.35rem;
-  margin-bottom: 0.95rem;
-  color: #FFFFFF;
+  padding: 1.15rem 1.25rem;
+  margin-bottom: 0.9rem;
+  color: var(--text);
   box-shadow: var(--shadow-card);
 }
 
 .course-hero-eyebrow-row {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: baseline;
   gap: 0.6rem;
   flex-wrap: wrap;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.35rem;
 }
 
 .course-hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
   font-size: 0.72rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #FFFFFF;
-  background: rgba(255, 255, 255, 0.18);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  padding: 0.2rem 0.66rem;
-  border-radius: var(--radius-pill);
+  color: var(--text-muted);
 }
 
 .course-hero-global-pct {
   font-size: 0.74rem;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.95);
-  background: rgba(0, 0, 0, 0.22);
-  padding: 0.18rem 0.62rem;
-  border-radius: var(--radius-pill);
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .course-hero-title {
   font-family: var(--font-display);
-  font-size: 1.52rem;
+  font-size: 1.42rem;
   font-weight: 800;
   letter-spacing: -0.025em;
-  line-height: 1.18;
-  color: #FFFFFF;
+  line-height: 1.2;
+  color: var(--text);
 }
 
 .course-hero-desc {
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.9);
-  margin-top: 0.28rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  margin-top: 0.22rem;
   font-weight: 500;
 }
 
 .course-hero-next-step {
   display: inline-flex;
   align-items: center;
-  gap: 0.44rem;
-  margin-top: 0.78rem;
-  padding: 0.32rem 0.72rem;
-  border-radius: var(--radius-pill);
-  background: rgba(0, 0, 0, 0.22);
-  border: 1px solid rgba(255, 255, 255, 0.22);
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: #FFFFFF;
+  gap: 0.4rem;
+  margin-top: 0.62rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-secondary);
 }
 .course-hero-next-step .ui-icon {
   width: 15px;
   height: 15px;
-  color: #FFFFFF;
+  color: var(--accent);
 }
 
 .course-hero-actions {
   display: flex;
-  gap: 0.6rem;
-  margin-top: 1.05rem;
+  gap: 0.55rem;
+  margin-top: 0.9rem;
   flex-wrap: wrap;
 }
 
-/* CTA principal dentro del Hero: relieve 3D blanco de máximo contraste */
 .course-hero-card .hero-cta-btn {
   flex: 1 1 190px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  min-height: 48px;
-  background: #FFFFFF;
-  color: var(--hero-cta-ink);
-  border: 1px solid #FFFFFF;
-  border-bottom: 3px solid rgba(15, 23, 42, 0.28);
-  border-radius: var(--radius-md);
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 0.96rem;
-  letter-spacing: -0.01em;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
-  transition: transform 0.14s var(--ease-spring), background-color 0.14s ease;
-}
-.course-hero-card .hero-cta-btn:hover {
-  background: #F8FAFC;
-}
-.course-hero-card .hero-cta-btn:active {
-  transform: translateY(2px);
 }
 
-/* Botón Guía dentro del Hero: táctil translúcido oscuro sobre el bloque vivo */
 .course-hero-card .hero-guide-btn {
   flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.42rem;
   min-height: 48px;
-  padding: 0.72rem 1.08rem;
-  background: rgba(0, 0, 0, 0.24);
-  color: #FFFFFF;
-  border: 1px solid rgba(255, 255, 255, 0.34);
-  border-bottom: 3px solid rgba(0, 0, 0, 0.4);
-  border-radius: var(--radius-md);
-  font-weight: 700;
-  transition: transform 0.14s var(--ease-spring), background-color 0.14s ease;
-}
-.course-hero-card .hero-guide-btn:hover {
-  background: rgba(0, 0, 0, 0.34);
-  border-color: rgba(255, 255, 255, 0.52);
-}
-.course-hero-card .hero-guide-btn:active {
-  transform: translateY(2px);
 }
 
 .course-hero-progress {
-  margin-top: 1.05rem;
-  padding-top: 0.85rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 0.9rem;
+  padding-top: 0.72rem;
+  border-top: 1px solid var(--border);
 }
 
 .course-hero-progress-meta {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.9);
-  margin-bottom: 0.38rem;
+  color: var(--text-muted);
+  margin-bottom: 0.34rem;
 }
 
 .course-hero-pct {
-  color: #FFFFFF;
-  font-weight: 800;
+  color: var(--text);
+  font-weight: 700;
 }
 
 .course-hero-track {
-  height: 8px;
+  height: 5px;
   border-radius: var(--radius-pill);
-  background: rgba(0, 0, 0, 0.28);
+  background: var(--surface-elevated);
   overflow: hidden;
 }
 
 .course-hero-fill {
   height: 100%;
   border-radius: var(--radius-pill);
-  background: #FFFFFF;
+  background: var(--accent);
   transition: width 0.35s var(--ease-snappy);
 }
 
@@ -1331,7 +1204,7 @@ select:focus {
   background: var(--accent-solid);
   border-color: var(--accent);
   border-bottom-color: var(--accent-lip);
-  color: #FFFFFF;
+  color: var(--accent-on-solid);
   box-shadow: 0 0 0 7px var(--accent-ring), 0 8px 18px rgba(0, 0, 0, 0.22);
 }
 .node-btn.current:hover:not(:disabled) {
@@ -2935,9 +2808,9 @@ input[type="password"]:focus {
   transition: transform 0.14s var(--ease-spring), border-color 0.15s ease, background-color 0.15s ease;
 }
 .course-option-card[data-course-id="cs"] {
-  --opt-accent: #EA580C;
-  --opt-soft: rgba(249, 115, 22, 0.14);
-  --opt-border: rgba(249, 115, 22, 0.48);
+  --opt-accent: #E11D48;
+  --opt-soft: rgba(225, 29, 72, 0.13);
+  --opt-border: rgba(225, 29, 72, 0.45);
 }
 .course-option-card[data-course-id="fr"] {
   --opt-accent: #D62456;

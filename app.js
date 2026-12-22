@@ -1065,7 +1065,7 @@ function applyTheme(theme) {
   if (valid === "light") document.documentElement.setAttribute("data-theme", "light");
   else document.documentElement.removeAttribute("data-theme");
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", valid === "light" ? "#F2F5F9" : "#0C0E12");
+  if (meta) meta.setAttribute("content", valid === "light" ? "#F4F6F9" : "#0F1116");
 }
 
 function refreshCourseSelectorLabels() {

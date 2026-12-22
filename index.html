@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Luilingo</title>
-  <meta name="theme-color" content="#0C0E12" />
+  <meta name="theme-color" content="#0F1116" />
   <script>
     (function () {
       try {
@@ -13,7 +13,7 @@
         if (t === "light") {
           document.documentElement.setAttribute("data-theme", "light");
           var m = document.querySelector('meta[name="theme-color"]');
-          if (m) m.setAttribute("content", "#F2F5F9");
+          if (m) m.setAttribute("content", "#F4F6F9");
         }
         if (c) document.documentElement.setAttribute("data-course", c.slice(0, 2).toLowerCase());
       } catch (e) {}
@@ -28,18 +28,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=44" />
+  <link rel="stylesheet" href="styles.css?v=45" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true">
-        <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21V5.5Z" />
-          <path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19" />
-          <path d="M9 7.5h6M9 11h4" />
-        </svg>
-      </span>
+      <span class="brand-dot" aria-hidden="true"></span>
       <h1>Luilingo</h1>
     </div>
     <div class="controls">
@@ -483,6 +477,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=44"></script>
+  <script src="app.js?v=45"></script>
 </body>
 </html>
