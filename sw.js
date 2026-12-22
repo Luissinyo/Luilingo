@@ -1,6 +1,6 @@
 const CACHE_NAME = "Luilingo-offline-v3";
 const FONT_CACHE_NAME = "Luilingo-fonts-v1";
-const NETWORK_TIMEOUT_MS = 3500;
+const NETWORK_TIMEOUT_MS = 2600;
 
 const CORE_ASSETS = [
   "./index.html",
@@ -30,6 +30,10 @@ function isIconAsset(pathname) {
   return /\.(?:png|svg|ico|webp)$/i.test(pathname);
 }
 
+function isUnitJsonAsset(pathname) {
+  return /\/idiomas\/[a-z0-9_-]+\/u\d+\.json$/i.test(pathname);
+}
+
 async function fetchWithTimeout(request, options = {}, timeoutMs = NETWORK_TIMEOUT_MS) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -50,6 +54,22 @@ async function matchFromCache(cacheName, request, normalizedKey) {
     return cache.match(normalizeCacheKey("./index.html"));
   }
   return null;
+}
+
+async function purgeCachedUnitJsons(courseBase = "") {
+  const cache = await caches.open(CACHE_NAME);
+  const keys = await cache.keys();
+  const cleanBase = String(courseBase || "").replace(/^\/+|\/+$/g, "");
+  const needle = cleanBase ? `/${cleanBase}/u` : "/idiomas/";
+  await Promise.all(
+    keys
+      .filter((req) => {
+        const { pathname } = new URL(req.url);
+        if (!isUnitJsonAsset(pathname)) return false;
+        return cleanBase ? pathname.includes(needle) : true;
+      })
+      .map((req) => cache.delete(req))
+  );
 }
 
 self.addEventListener("install", (event) => {
@@ -80,8 +100,11 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("message", (event) => {
-  if (event.data && event.data.type === "SKIP_WAITING") {
+  if (!event.data) return;
+  if (event.data.type === "SKIP_WAITING") {
     self.skipWaiting();
+  } else if (event.data.type === "PURGE_COURSE_UNITS") {
+    event.waitUntil(purgeCachedUnitJsons(event.data.courseBase || ""));
   }
 });
 
@@ -137,7 +160,37 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Network-First con timeout rápido (~3,5 s) para HTML/JS/CSS/JSON del curso
+  // Stale-While-Revalidate para unidades individuales idiomas/*/u*.json (apertura instantánea)
+  if (isUnitJsonAsset(url.pathname)) {
+    const forceFresh = url.searchParams.has("fresh");
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(CACHE_NAME);
+        const cached = forceFresh ? null : await cache.match(cacheKey);
+        const networkPromise = fetchWithTimeout(event.request, { cache: "no-cache" }, 4000)
+          .then((res) => {
+            if (res && res.ok) {
+              cache.put(cacheKey, res.clone());
+            }
+            return res;
+          })
+          .catch(() => null);
+
+        if (cached) {
+          event.waitUntil(networkPromise);
+          return cached;
+        }
+
+        const fresh = await networkPromise;
+        if (fresh) return fresh;
+        const fallback = await matchFromCache(CACHE_NAME, event.request, cacheKey);
+        return fallback || new Response("Offline", { status: 503, statusText: "Offline" });
+      })()
+    );
+    return;
+  }
+
+  // Network-First con timeout rápido (~2,6 s) para app shell e index.json / cursos.json
   event.respondWith(
     (async () => {
       try {

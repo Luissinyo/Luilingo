@@ -8,6 +8,7 @@ import argparse
 import hashlib
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -423,6 +424,18 @@ MODELOS_RESPALDO = [
 ]
 
 
+def contiene_termino_unicode(oracion: str, termino: str) -> bool:
+    """Replica replaceUnicodeWord de app.js: comprueba que termino aparezca como palabra completa Unicode."""
+    if not oracion or not termino:
+        return False
+    norm_s = oracion.replace("’", "'")
+    norm_t = termino.strip().replace("’", "'")
+    if not norm_t:
+        return False
+    pat = rf"(?<![\w])({re.escape(norm_t)})(?![\w])"
+    return bool(re.search(pat, norm_s, flags=re.IGNORECASE | re.UNICODE))
+
+
 def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
     candidatos = [modelo] + [m for m in MODELOS_RESPALDO if m != modelo]
     ultimo_error = None
@@ -436,32 +449,53 @@ def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
         }
 
         payload = {
-            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "contents": [{"role": "user", "parts": [{ "text": prompt }]}],
             "generationConfig": gen_cfg,
         }
-        req = urllib.request.Request(
-            url,
-            data=json.dumps(payload).encode("utf-8"),
-            headers={"Content-Type": "application/json"},
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            raw_text = data["candidates"][0]["content"]["parts"][0]["text"]
-            cleaned = re.sub(r"^```json\s*|\s*```$", "", raw_text.strip())
-            if mod != modelo:
-                print(f"[usando {mod}] ", end="", flush=True)
-            return json.loads(cleaned)
-        except urllib.error.HTTPError as e:
-            detalle = e.read().decode("utf-8", errors="ignore").strip()
-            ultimo_error = RuntimeError(f"HTTP {e.code} ({mod}): {detalle[:180]}")
-            if e.code in (400, 404, 429, 500, 503):
-                continue
-            raise ultimo_error from e
-        except (TimeoutError, urllib.error.URLError) as e:
-            ultimo_error = RuntimeError(f"Timeout/Red ({mod}): {e}")
-            continue
+
+        for sub_intento in range(1, 3):
+            req = urllib.request.Request(
+                url,
+                data=json.dumps(payload).encode("utf-8"),
+                headers={"Content-Type": "application/json"},
+                method="POST",
+            )
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                cand = (data.get("candidates") or [{}])[0]
+                finish_reason = cand.get("finishReason", "")
+                if finish_reason == "MAX_TOKENS":
+                    raise RuntimeError(f"Salida truncada por MAX_TOKENS ({mod}).")
+                parts = (cand.get("content") or {}).get("parts") or []
+                if not parts or "text" not in parts[0]:
+                    raise RuntimeError(f"Respuesta vacía de {mod} (finishReason={finish_reason}).")
+                raw_text = parts[0]["text"]
+                cleaned = re.sub(r"^```json\s*|\s*```$", "", raw_text.strip())
+                if mod != modelo:
+                    print(f"[usando {mod}] ", end="", flush=True)
+                return json.loads(cleaned)
+            except urllib.error.HTTPError as e:
+                detalle = e.read().decode("utf-8", errors="ignore").strip()
+                ultimo_error = RuntimeError(f"HTTP {e.code} ({mod}): {detalle[:180]}")
+                if e.code in (429, 500, 503) and sub_intento == 1:
+                    retry_hdr = e.headers.get("Retry-After") if e.headers else None
+                    try:
+                        base_wait = float(retry_hdr) if retry_hdr else (12.0 if e.code == 429 else 5.0)
+                    except ValueError:
+                        base_wait = 10.0
+                    espera = min(45.0, base_wait + random.uniform(0.4, 1.8))
+                    time.sleep(espera)
+                    continue
+                if e.code in (400, 404, 429, 500, 503):
+                    break
+                raise ultimo_error from e
+            except (TimeoutError, urllib.error.URLError, RuntimeError, json.JSONDecodeError) as e:
+                ultimo_error = RuntimeError(f"Fallo ({mod}): {e}")
+                if sub_intento == 1:
+                    time.sleep(2.0 + random.uniform(0.2, 1.0))
+                    continue
+                break
 
     raise ultimo_error or RuntimeError("Ningún modelo respondió correctamente.")
 
@@ -482,6 +516,23 @@ def cargar_vocabulario_previo(lang_dir: Path, hasta_unidad: int) -> list[str]:
         except Exception:
             pass
     return conocidas
+
+
+def cargar_set_vocabulario_previo(lang_dir: Path, hasta_unidad: int) -> set[str]:
+    vistas: set[str] = set()
+    for n in range(1, hasta_unidad):
+        ufile = lang_dir / f"u{n}.json"
+        if not ufile.exists():
+            continue
+        try:
+            u = json.loads(ufile.read_text(encoding="utf-8"))
+            for v in u.get("vocabulario", []):
+                w = (v.get("palabra") or "").strip().lower()
+                if w:
+                    vistas.add(w)
+        except Exception:
+            pass
+    return vistas
 
 
 def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, str, str]:
@@ -655,7 +706,15 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 }}"""
 
 
-def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: str, vocab_extra: set[str] | None = None) -> tuple[dict, int]:
+def validar_y_sanear_unidad(
+    data: dict,
+    cfg: dict,
+    num: int,
+    fase: int,
+    titulo: str,
+    vocab_extra: set[str] | None = None,
+    vocab_previo: set[str] | None = None,
+) -> tuple[dict, int]:
     fase_titulo, color = FASES_META[fase]
     uid = f"{cfg['id']}-u{num}"
     data["id"] = uid
@@ -667,6 +726,35 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
     vocab = data.get("vocabulario")
     if not isinstance(vocab, list) or len(vocab) < 12:
         raise ValueError(f"Menos de 12 palabras en vocabulario ({len(vocab) if isinstance(vocab, list) else 0}).")
+
+    # Deduplicación intra-unidad y contra unidades previas (cuando vocab_previo se pasa en generación)
+    prev_set = vocab_previo or set()
+    seen_in_unit: set[str] = set()
+    dedup_vocab = []
+    repetidas_previas = []
+    reparados = 0
+    for v in vocab:
+        w_clean = (v.get("palabra") or "").strip()
+        w_low = w_clean.lower()
+        if not w_low or w_low in seen_in_unit:
+            reparados += 1
+            continue
+        if w_low in prev_set:
+            repetidas_previas.append(w_clean)
+            continue
+        seen_in_unit.add(w_low)
+        v["palabra"] = w_clean
+        dedup_vocab.append(v)
+
+    if len(dedup_vocab) < 12:
+        raise ValueError(
+            f"Tras deduplicar vocabulario quedan {len(dedup_vocab)} palabras nuevas "
+            f"(repetidas de unidades previas: {', '.join(repetidas_previas[:8])})."
+        )
+    if repetidas_previas:
+        reparados += len(repetidas_previas)
+    vocab = dedup_vocab
+    data["vocabulario"] = vocab
 
     frases = data.get("frases")
     if not isinstance(frases, list) or len(frases) < 8:
@@ -687,13 +775,20 @@ def validar_y_sanear_unidad(data: dict, cfg: dict, num: int, fase: int, titulo: 
         for tok in re.findall(r"[^\W\d_']+", (v.get("palabra") or "").lower()):
             vocab_objetivo.add(tok)
 
-    reparados = 0
+    clozes_rotos = []
     for v in vocab:
         if not cfg.get("reglas_motor", {}).get("tiene_genero", True):
             v["genero"] = ""
         if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo):
             v["ejemplo"], v["ejemplo_es"] = v["ejemplo_es"], v["ejemplo"]
             reparados += 1
+        ej = (v.get("ejemplo") or "").strip()
+        pal = (v.get("palabra") or "").strip()
+        if vocab_previo is not None and ej and pal and not contiene_termino_unicode(ej, pal):
+            clozes_rotos.append(pal)
+
+    if len(clozes_rotos) > 4:
+        raise ValueError(f"Demasiados ejemplos sin la palabra literal para cloze ({len(clozes_rotos)}): {', '.join(clozes_rotos[:6])}")
 
     for f in frases:
         if esta_invertido(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo):
@@ -828,12 +923,22 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
     }
     (lang_dir / "index.json").write_text(json.dumps(index_data, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    # Actualiza idiomas/cursos.json in-place preservando el orden canónico existente
     cursos_path = IDIOMAS_DIR / "cursos.json"
     cursos_data = json.loads(cursos_path.read_text(encoding="utf-8")) if cursos_path.exists() else {"cursos": []}
     entry = {"id": cfg["id"], "nombre": cfg["nombre"], "bandera": cfg["bandera"], "codigo": cfg["codigo"], "ruta": f"idiomas/{cfg['id']}"}
-    cursos = [c for c in cursos_data.get("cursos", []) if c.get("id") != cfg["id"]]
-    cursos.append(entry)
-    cursos_path.write_text(json.dumps({"cursos": cursos}, ensure_ascii=False, indent=2), encoding="utf-8")
+    existentes = list(cursos_data.get("cursos", []))
+    reemplazado = False
+    for idx, item in enumerate(existentes):
+        if item.get("id") == cfg["id"]:
+            existentes[idx] = entry
+            reemplazado = True
+            break
+    if not reemplazado:
+        existentes.append(entry)
+    canonical_rank = {k: i for i, k in enumerate(IDIOMAS_CONFIG.keys())}
+    existentes.sort(key=lambda c: canonical_rank.get(c.get("id", ""), 999))
+    cursos_path.write_text(json.dumps({"cursos": existentes}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
     print(f"\n✅ index.json actualizado: {len(archivos)} unidades · {total_lecciones} lecciones reales · {len(glosario_base)} palabras en glosario offline.")
 
@@ -847,7 +952,8 @@ def main():
     parser.add_argument("--forzar", action="store_true")
     parser.add_argument("--reparar", action="store_true", help="Audita y corrige inversiones en u*.json existentes")
     parser.add_argument("--pausa", type=float, default=2.5)
-    parser.add_argument("--auditar", action="store_true", help="Audita duplicados, huecos y traducciones en todo el curso")
+    parser.add_argument("--auditar", action="store_true", help="Audita duplicados, clozes, huecos y traducciones en todo el curso")
+    parser.add_argument("--strict", action="store_true", help="Con --auditar, devuelve código de salida 1 si hay huecos/clozes/traducciones rotas")
     args = parser.parse_args()
 
     cfg = IDIOMAS_CONFIG[args.idioma]
@@ -858,6 +964,7 @@ def main():
         archivos = sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1)))
         vistas_vocab = {}
         duplicados = []
+        clozes_vocab_rotos = []
         huecos_rotos = []
         sin_traducir = []
         total_frases = 0
@@ -866,7 +973,8 @@ def main():
             u = json.loads(ufile.read_text(encoding="utf-8"))
             vocab_obj = set(cfg.get("pistas_idioma") or [])
             for v in u.get("vocabulario", []):
-                w = (v.get("palabra") or "").strip().lower()
+                raw_w = (v.get("palabra") or "").strip()
+                w = raw_w.lower()
                 if not w:
                     continue
                 vocab_obj.add(w)
@@ -874,6 +982,9 @@ def main():
                     duplicados.append(f"{w} ({vistas_vocab[w]} y {ufile.name})")
                 else:
                     vistas_vocab[w] = ufile.name
+                ej = (v.get("ejemplo") or "").strip()
+                if ej and not contiene_termino_unicode(ej, raw_w):
+                    clozes_vocab_rotos.append(f"{ufile.name}: '{raw_w}' no literal en '{ej}'")
 
             for f in u.get("frases", []):
                 total_frases += 1
@@ -889,9 +1000,12 @@ def main():
 
         print(f"\n📊 Auditoría de {cfg['nombre']}: {len(archivos)} unidades · {len(vistas_vocab)} palabras únicas · {total_frases} frases.")
         print(f"   • Vocabulario duplicado entre unidades: {len(duplicados)}" + (f" -> {', '.join(duplicados[:10])}" if duplicados else ""))
+        print(f"   • Clozes de vocabulario sin coincidencia literal: {len(clozes_vocab_rotos)}" + (f" -> {clozes_vocab_rotos[:5]}" if clozes_vocab_rotos else ""))
         print(f"   • Huecos verbales inconsistentes: {len(huecos_rotos)}" + (f" -> {huecos_rotos[:5]}" if huecos_rotos else ""))
         print(f"   • Frases sin traducir al español: {len(sin_traducir)}" + (f" -> {sin_traducir[:5]}" if sin_traducir else ""))
         reconstruir_indice_y_catalogo(cfg, lang_dir)
+        if args.strict and (clozes_vocab_rotos or huecos_rotos or sin_traducir):
+            sys.exit(1)
         return
 
     if args.reparar:
@@ -902,7 +1016,7 @@ def main():
                 u_ok, rep = validar_y_sanear_unidad(u, cfg, num, int(u.get("etapa_num", 1)), u.get("titulo", "").split(": ", 1)[-1])
                 if rep:
                     ufile.write_text(json.dumps(u_ok, ensure_ascii=False, indent=2), encoding="utf-8")
-                    print(f"🔧 {ufile.name}: {rep} par(es) invertido(s) corregido(s).")
+                    print(f"🔧 {ufile.name}: {rep} ajuste(s) aplicado(s).")
                 else:
                     print(f"✓ {ufile.name}: OK")
             except ValueError as err:
@@ -925,6 +1039,7 @@ def main():
             continue
 
         prev_vocab = cargar_vocabulario_previo(lang_dir, num)
+        prev_vocab_set = cargar_set_vocabulario_previo(lang_dir, num)
         prompt = construir_prompt_unidad(cfg, num, fase, titulo, verbos_clave, foco, prev_vocab)
 
         exito = False
@@ -932,19 +1047,20 @@ def main():
             try:
                 print(f"⚙️  U{num:02d} (Fase {fase}): {titulo} [intento {intento}]...", end=" ", flush=True)
                 raw = llamar_gemini(api_key, args.modelo, prompt)
-                unidad, rep = validar_y_sanear_unidad(raw, cfg, num, fase, titulo)
+                unidad, rep = validar_y_sanear_unidad(raw, cfg, num, fase, titulo, vocab_previo=prev_vocab_set)
                 ufile.write_text(json.dumps(unidad, ensure_ascii=False, indent=2), encoding="utf-8")
                 nota = f" [auto-corregidos: {rep}]" if rep else ""
                 print(f"OK ({len(unidad['vocabulario'])} pal., {len(unidad['frases'])} frases, {len(unidad['verbos'])} verbos){nota}")
                 exito = True
                 break
             except urllib.error.HTTPError as err:
-                espera = 10 * intento if err.code == 503 else 4
-                print(f"Error: HTTP Error {err.code}: {err.reason} (esperando {espera}s)")
+                espera = min(45.0, (10.0 * (2 ** (intento - 1)) if err.code in (429, 503) else 5.0) + random.uniform(0.3, 1.5))
+                print(f"Error: HTTP Error {err.code}: {err.reason} (esperando {espera:.1f}s)")
                 time.sleep(espera)
             except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError, RuntimeError) as err:
-                espera = 25 if "429" in str(err) else 6
-                print(f"Error: {err} (esperando {espera}s)")
+                es_rate_limit = "429" in str(err) or "503" in str(err)
+                espera = min(50.0, (14.0 * (2 ** (intento - 1)) if es_rate_limit else 6.0) + random.uniform(0.3, 1.5))
+                print(f"Error: {err} (esperando {espera:.1f}s)")
                 time.sleep(espera)
 
         if not exito:
