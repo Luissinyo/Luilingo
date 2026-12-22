@@ -23,9 +23,9 @@ const SRS_INTERVALS_MS = {
 };
 
 const UI_LANG_META = {
-  es: { name: "Spanish", flag: "🇪🇸", tts: "es-ES" },
-  en: { name: "English", flag: "🇬🇧", tts: "en-GB" },
-  cs: { name: "Czech (Čeština)", flag: "🇨🇿", tts: "cs-CZ" }
+  es: { name: "Spanish", code: "ES", tts: "es-ES" },
+  en: { name: "English", code: "EN", tts: "en-GB" },
+  cs: { name: "Czech (Čeština)", code: "CS", tts: "cs-CZ" }
 };
 
 const WEEK_DAY_LABELS = {
@@ -40,16 +40,16 @@ const UI_STRINGS = {
     tab_notebook: "Cuaderno",
     tab_review: "Repaso",
     loading_lesson: "Cargando lección...",
-    btn_hint: "💡 Pista",
-    btn_listen: "🔊 Escuchar",
-    btn_slow: "🐢 Lento",
+    btn_hint: "Pista",
+    btn_listen: "Escuchar",
+    btn_slow: "Lento",
     wb_hint: "Ordena las fichas",
-    wb_clear: "↺ Limpiar",
+    wb_clear: "Limpiar",
     ph_write_here: "Escribe aquí...",
-    btn_mic: "🎤 Pulsar y hablar",
+    btn_mic: "Pulsar y hablar",
     mic_ready: "Pulsa el micrófono para pronunciar",
     btn_check: "Comprobar",
-    native_label: "💡 Nativo:",
+    native_label: "Nativo:",
     btn_continue: "Continuar",
     ph_chat: "Escribe o habla...",
     btn_send: "Enviar",
@@ -59,84 +59,92 @@ const UI_STRINGS = {
     nb_connectors: "Conectores",
     ph_search: "Buscar palabra o significado...",
     filter_all: "Todas",
-    filter_weak: "⚠️ Débiles",
-    filter_mastered: "🌟 Dominadas",
+    filter_weak: "Débiles",
+    filter_mastered: "Dominadas",
     btn_reset_progress: "Reiniciar progreso guardado",
     guide_title: "Guía de unidad",
     settings_title: "Ajustes",
-    lbl_ui_lang: "🌐 Idioma de la interfaz",
-    lbl_theme: "🎨 Apariencia",
-    theme_dark: "🌌 Noche profunda",
-    theme_light: "☀️ Claro",
-    lbl_tts_voice: "🗣️ Voz de lectura del dispositivo",
+    lbl_ui_lang: "Idioma de la interfaz",
+    lbl_theme: "Apariencia",
+    theme_dark: "Grafito oscuro",
+    theme_light: "Papel claro",
+    lbl_tts_voice: "Voz de lectura del dispositivo",
     auto_voice: "Automática",
-    lbl_sfx: "🔔 Efectos de sonido",
-    lbl_backup: "💾 Copia de seguridad",
-    btn_export: "📤 Exportar",
-    btn_import: "📥 Importar",
-    lbl_ai_tutor: "🤖 Tutor IA (Opcional · Google AI Studio)",
+    lbl_sfx: "Efectos de sonido",
+    lbl_backup: "Copia de seguridad",
+    btn_export: "Exportar",
+    btn_import: "Importar",
+    lbl_ai_tutor: "Tutor IA (Opcional · Google AI Studio)",
     desc_ai_tutor: "Actívalo para evaluar frases creativas, sostener charlas abiertas y traducir el contenido del curso.",
     btn_disable_ai: "Desactivar IA",
     btn_save: "Guardar",
     btn_cancel: "Cancelar",
     btn_accept: "Aceptar",
-    btn_guide: "📖 Guía",
-    skip_stage: "⚡ Saltar hasta aquí",
-    skip_unit: "⚡ Saltar",
+    btn_guide: "Guía",
+    skip_stage: "Saltar fase",
+    skip_unit: "Saltar",
     start_node: "EMPEZAR",
-    round_badge: "RONDA {a}/{b}",
+    round_badge: "Ronda {a}/{b}",
+    continue_lesson_btn: "Continuar lección",
+    start_lesson_btn: "Empezar lección",
+    unit_completed_badge: "Completada",
+    unit_active_badge: "En curso",
+    unit_locked_badge: "Bloqueada",
+    toggle_expand_nodes: "Ver bloques",
+    toggle_collapse_nodes: "Ocultar bloques",
     goal_today: "Meta hoy: {a}/{b}",
     day_one: "día",
     day_many: "días",
     active_words: "Activas:",
     mastered_words: "dominadas",
-    offline_ready: "✓ Listo offline",
-    offline_save: "📥 Guardar offline",
-    offline_update: "🔄 Actualizar offline",
+    offline_ready: "Listo offline",
+    offline_save: "Guardar offline",
+    offline_update: "Actualizar offline",
     btn_next: "Siguiente",
     srs_up_to_date: "Estás al día",
-    srs_practice_all: "⚡ Repasar adelantado ({n})",
-    srs_empty: "Aún no tienes palabras en tu cola de repaso. Completa el primer nodo para empezar.",
-    srs_session_done: "¡Repaso completado!",
+    srs_practice_all: "Repasar adelantado ({n})",
+    srs_empty: "Aún no tienes palabras en tu cola de repaso. Completa el primer bloque para empezar.",
+    srs_session_done: "Repaso completado",
     srs_remaining_due: "Quedan {n} tarjetas por reforzar.",
-    srs_review_remaining: "🔄 Repasar pendientes ({n})",
+    srs_review_remaining: "Repasar pendientes ({n})",
     srs_reviewed_count: "Revisadas",
     nb_empty_vocab: "Las palabras nuevas de este idioma aparecerán aquí.",
     nb_empty_filter: "Sin palabras en este filtro.",
     nb_empty_grammar: "Los verbos y reglas de este idioma aparecerán aquí.",
     nb_empty_connectors: "Aún no has desbloqueado conectores en este idioma.",
-    drill_weak_btn: "⚡ Practicar estas {n} palabras débiles",
-    drill_verbs_btn: "⚡ Practicar estos verbos",
+    drill_weak_btn: "Practicar estas {n} palabras débiles",
+    drill_verbs_btn: "Practicar estos verbos",
     box_label: "Caja {n}",
-    exact_ok: "✅ ¡Exacto!",
-    almost_ok: "⚠️ ¡Casi! Pequeña errata",
-    almost_accents: "⚠️ ¡Casi! Revisa las tildes o signos",
-    almost_accents_retry: "❌ Revisa los diacríticos (se repetirá)",
-    review_points: "❌ Revisa estos puntos",
-    rule_summary: "📌 Ver regla gramatical",
+    exact_ok: "Exacto",
+    almost_ok: "Casi · pequeña errata",
+    almost_accents: "Casi · revisa los diacríticos",
+    almost_accents_retry: "Revisa los diacríticos (se repetirá)",
+    review_points: "Revisa estos puntos",
+    rule_summary: "Ver regla gramatical",
     rule_formula: "Fórmula",
     rule_exception: "Ojo",
-    placement_passed_title: "¡Prueba superada!",
+    node_completed_title: "Bloque completado",
+    placement_passed_title: "Prueba superada",
     placement_passed_desc: "Has desbloqueado {u} unidad(es) y guardado {w} palabras en tu Cuaderno (Caja 2).",
     placement_failed_title: "Casi lo tienes",
-    placement_failed_desc: "Necesitas al menos {min}/{total} aciertos para saltar. ¡Inténtalo de nuevo o repasa las unidades previas!",
-    placement_retry: "🔄 Reintentar prueba",
+    placement_failed_desc: "Necesitas al menos {min}/{total} aciertos para saltar. Inténtalo de nuevo o repasa las unidades previas.",
+    placement_retry: "Reintentar prueba",
     placement_unavailable: "No hay suficientes ejercicios para la prueba.",
     course_switcher_title: "Cambiar curso",
     btn_change_course: "Cambiar",
     course_active_badge: "Activo",
     course_progress_label: "Progreso del curso",
-    onboarding_badge: "✨ Diagnóstico inicial",
+    onboarding_badge: "Diagnóstico inicial",
     onboarding_title: "¿Ya tienes base en {lang}?",
     onboarding_desc: "Haz una prueba opcional de {n} preguntas para ubicarte en tu unidad ideal, o empieza desde cero.",
-    onboarding_start: "🎯 Hacer prueba de nivel",
-    onboarding_skip: "Empezar desde Unidad 1",
+    onboarding_start: "Calcular mi nivel",
+    onboarding_skip: "Empezar en Unidad 1",
     initial_placement_title: "Nivel estimado listo",
     initial_placement_from_u1: "Te recomendamos empezar desde la Unidad 1 para construir una base sólida.",
     initial_placement_unlocked: "Empezarás en {unit}. Hemos completado {u} unidades previas y guardado {w} palabras en tu Cuaderno (Caja 2).",
     back_to_path: "Volver a la Ruta",
-    next_round_btn: "Siguiente ronda ({a}/{b}) →",
-    next_node_btn: "Siguiente bloque: {title} →",
+    next_round_btn: "Siguiente ronda ({a}/{b})",
+    next_node_btn: "Siguiente bloque: {title}",
     nb_show_more: "Mostrar más ({n} restantes)",
     course_stat_words: "{n} palabras",
     course_stat_nodes: "{n} bloques",
@@ -160,7 +168,7 @@ const UI_STRINGS = {
     badge_dictation: "Dictado",
     badge_speak: "Pronunciar",
     badge_build: "Construir",
-    badge_retry: "🔄 Repaso",
+    badge_retry: "Repaso",
     prompt_match_text: "Une cada palabra con su significado:",
     prompt_match_audio: "Escucha cada audio y únelo con su palabra escrita:",
     prompt_listen_choose: "Escucha y elige su significado:",
@@ -177,23 +185,23 @@ const UI_STRINGS = {
     node_contexto: "Fluidez y Voz",
     node_conversacion: "Charla práctica",
     ai_needed_i18n: "Activa tu API Key en Ajustes para traducir también el contenido del curso.",
-    translating_content: "🌐 Traduciendo contenido..."
+    translating_content: "Traduciendo contenido..."
   },
   en: {
     tab_path: "Path",
     tab_notebook: "Notebook",
     tab_review: "Review",
     loading_lesson: "Loading lesson...",
-    btn_hint: "💡 Hint",
-    btn_listen: "🔊 Listen",
-    btn_slow: "🐢 Slow",
+    btn_hint: "Hint",
+    btn_listen: "Listen",
+    btn_slow: "Slow",
     wb_hint: "Arrange the tiles",
-    wb_clear: "↺ Clear",
+    wb_clear: "Clear",
     ph_write_here: "Type here...",
-    btn_mic: "🎤 Tap to speak",
+    btn_mic: "Tap to speak",
     mic_ready: "Tap the mic to pronounce",
     btn_check: "Check",
-    native_label: "💡 Native:",
+    native_label: "Native:",
     btn_continue: "Continue",
     ph_chat: "Type or speak...",
     btn_send: "Send",
@@ -203,84 +211,92 @@ const UI_STRINGS = {
     nb_connectors: "Connectors",
     ph_search: "Search word or meaning...",
     filter_all: "All",
-    filter_weak: "⚠️ Weak",
-    filter_mastered: "🌟 Mastered",
+    filter_weak: "Weak",
+    filter_mastered: "Mastered",
     btn_reset_progress: "Reset saved progress",
     guide_title: "Unit guide",
     settings_title: "Settings",
-    lbl_ui_lang: "🌐 Interface language",
-    lbl_theme: "🎨 Appearance",
-    theme_dark: "🌌 Deep night",
-    theme_light: "☀️ Light",
-    lbl_tts_voice: "🗣️ Device reading voice",
+    lbl_ui_lang: "Interface language",
+    lbl_theme: "Appearance",
+    theme_dark: "Dark graphite",
+    theme_light: "Warm paper",
+    lbl_tts_voice: "Device reading voice",
     auto_voice: "Automatic",
-    lbl_sfx: "🔔 Sound effects",
-    lbl_backup: "💾 Progress backup",
-    btn_export: "📤 Export",
-    btn_import: "📥 Import",
-    lbl_ai_tutor: "🤖 AI Tutor (Optional · Google AI Studio)",
+    lbl_sfx: "Sound effects",
+    lbl_backup: "Progress backup",
+    btn_export: "Export",
+    btn_import: "Import",
+    lbl_ai_tutor: "AI Tutor (Optional · Google AI Studio)",
     desc_ai_tutor: "Enable it for creative feedback, open chats, and translating course content.",
     btn_disable_ai: "Disable AI",
     btn_save: "Save",
     btn_cancel: "Cancel",
     btn_accept: "Confirm",
-    btn_guide: "📖 Guide",
-    skip_stage: "⚡ Jump here",
-    skip_unit: "⚡ Skip",
+    btn_guide: "Guide",
+    skip_stage: "Skip stage",
+    skip_unit: "Skip",
     start_node: "START",
-    round_badge: "ROUND {a}/{b}",
+    round_badge: "Round {a}/{b}",
+    continue_lesson_btn: "Continue lesson",
+    start_lesson_btn: "Start lesson",
+    unit_completed_badge: "Completed",
+    unit_active_badge: "In progress",
+    unit_locked_badge: "Locked",
+    toggle_expand_nodes: "Show blocks",
+    toggle_collapse_nodes: "Hide blocks",
     goal_today: "Today's goal: {a}/{b}",
     day_one: "day",
     day_many: "days",
     active_words: "Active:",
     mastered_words: "mastered",
-    offline_ready: "✓ Offline ready",
-    offline_save: "📥 Save offline",
-    offline_update: "🔄 Update offline",
+    offline_ready: "Offline ready",
+    offline_save: "Save offline",
+    offline_update: "Update offline",
     btn_next: "Next",
     srs_up_to_date: "You're all caught up",
-    srs_practice_all: "⚡ Practice ahead ({n})",
-    srs_empty: "No cards in your review queue yet. Complete the first node to start.",
-    srs_session_done: "Review session complete!",
+    srs_practice_all: "Practice ahead ({n})",
+    srs_empty: "No cards in your review queue yet. Complete the first block to start.",
+    srs_session_done: "Review complete",
     srs_remaining_due: "{n} card(s) left to reinforce.",
-    srs_review_remaining: "🔄 Review remaining ({n})",
+    srs_review_remaining: "Review remaining ({n})",
     srs_reviewed_count: "Reviewed",
     nb_empty_vocab: "New words from this language will appear here.",
     nb_empty_filter: "No words match this filter.",
     nb_empty_grammar: "Verbs and grammar rules will appear here.",
     nb_empty_connectors: "No connectors unlocked in this language yet.",
-    drill_weak_btn: "⚡ Practice these {n} weak words",
-    drill_verbs_btn: "⚡ Practice these verbs",
+    drill_weak_btn: "Practice these {n} weak words",
+    drill_verbs_btn: "Practice these verbs",
     box_label: "Box {n}",
-    exact_ok: "✅ Spot on!",
-    almost_ok: "⚠️ Almost! Minor typo",
-    almost_accents: "⚠️ Almost! Watch accents/diacritics",
-    almost_accents_retry: "❌ Check diacritics (will retry)",
-    review_points: "❌ Check these points",
-    rule_summary: "📌 View grammar rule",
+    exact_ok: "Exact",
+    almost_ok: "Almost · minor typo",
+    almost_accents: "Almost · check diacritics",
+    almost_accents_retry: "Check diacritics (will retry)",
+    review_points: "Check these points",
+    rule_summary: "View grammar rule",
     rule_formula: "Formula",
     rule_exception: "Note",
-    placement_passed_title: "Test passed!",
+    node_completed_title: "Block complete",
+    placement_passed_title: "Test passed",
     placement_passed_desc: "Unlocked {u} unit(s) and saved {w} words to your Notebook (Box 2).",
     placement_failed_title: "Almost there",
-    placement_failed_desc: "You need at least {min}/{total} correct answers to jump ahead. Try again or practice earlier units!",
-    placement_retry: "🔄 Retry test",
+    placement_failed_desc: "You need at least {min}/{total} correct answers to jump ahead. Try again or practice earlier units.",
+    placement_retry: "Retry test",
     placement_unavailable: "Not enough exercises for the placement test.",
     course_switcher_title: "Switch course",
     btn_change_course: "Switch",
     course_active_badge: "Active",
     course_progress_label: "Course progress",
-    onboarding_badge: "✨ Level check",
+    onboarding_badge: "Level check",
     onboarding_title: "Already know some {lang}?",
     onboarding_desc: "Take an optional {n}-question placement check to jump to your level, or start from scratch.",
-    onboarding_start: "🎯 Take placement test",
-    onboarding_skip: "Start from Unit 1",
+    onboarding_start: "Check my level",
+    onboarding_skip: "Start at Unit 1",
     initial_placement_title: "Your level is ready",
     initial_placement_from_u1: "We recommend starting at Unit 1 to build a strong foundation.",
     initial_placement_unlocked: "You will start at {unit}. We unlocked {u} previous units and saved {w} words in your Notebook (Box 2).",
     back_to_path: "Back to Path",
-    next_round_btn: "Next round ({a}/{b}) →",
-    next_node_btn: "Next block: {title} →",
+    next_round_btn: "Next round ({a}/{b})",
+    next_node_btn: "Next block: {title}",
     nb_show_more: "Show more ({n} left)",
     course_stat_words: "{n} words",
     course_stat_nodes: "{n} blocks",
@@ -304,7 +320,7 @@ const UI_STRINGS = {
     badge_dictation: "Dictation",
     badge_speak: "Pronounce",
     badge_build: "Build",
-    badge_retry: "🔄 Review",
+    badge_retry: "Review",
     prompt_match_text: "Match each word with its meaning:",
     prompt_match_audio: "Listen to each audio and match it with the word:",
     prompt_listen_choose: "Listen and choose its meaning:",
@@ -321,23 +337,23 @@ const UI_STRINGS = {
     node_contexto: "Fluency & Voice",
     node_conversacion: "Practice chat",
     ai_needed_i18n: "Add your API Key in Settings to also translate course content.",
-    translating_content: "🌐 Translating content..."
+    translating_content: "Translating content..."
   },
   cs: {
     tab_path: "Trasa",
     tab_notebook: "Zápisník",
     tab_review: "Opakování",
     loading_lesson: "Načítání lekce...",
-    btn_hint: "💡 Nápověda",
-    btn_listen: "🔊 Poslechnout",
-    btn_slow: "🐢 Pomalu",
+    btn_hint: "Nápověda",
+    btn_listen: "Poslechnout",
+    btn_slow: "Pomalu",
     wb_hint: "Seřaď kartičky",
-    wb_clear: "↺ Vymazat",
+    wb_clear: "Vymazat",
     ph_write_here: "Piš zde...",
-    btn_mic: "🎤 Klepni a mluv",
+    btn_mic: "Klepni a mluv",
     mic_ready: "Klepni na mikrofon a vyslov",
     btn_check: "Zkontrolovat",
-    native_label: "💡 Rodilý mluvčí:",
+    native_label: "Rodilý mluvčí:",
     btn_continue: "Pokračovat",
     ph_chat: "Piš nebo mluv...",
     btn_send: "Odeslat",
@@ -347,84 +363,92 @@ const UI_STRINGS = {
     nb_connectors: "Spojky",
     ph_search: "Hledat slovo nebo význam...",
     filter_all: "Vše",
-    filter_weak: "⚠️ Slabá",
-    filter_mastered: "🌟 Zvládnutá",
+    filter_weak: "Slabá",
+    filter_mastered: "Zvládnutá",
     btn_reset_progress: "Resetovat uložený postup",
     guide_title: "Průvodce lekcí",
     settings_title: "Nastavení",
-    lbl_ui_lang: "🌐 Jazyk rozhraní",
-    lbl_theme: "🎨 Vzhled",
-    theme_dark: "🌌 Tmavý režim",
-    theme_light: "☀️ Světlý režim",
-    lbl_tts_voice: "🗣️ Hlas čtení zařízení",
+    lbl_ui_lang: "Jazyk rozhraní",
+    lbl_theme: "Vzhled",
+    theme_dark: "Tmavý grafit",
+    theme_light: "Světlý papír",
+    lbl_tts_voice: "Hlas čtení zařízení",
     auto_voice: "Automatický",
-    lbl_sfx: "🔔 Zvukové efekty",
-    lbl_backup: "💾 Záloha postupu",
-    btn_export: "📤 Exportovat",
-    btn_import: "📥 Importovat",
-    lbl_ai_tutor: "🤖 AI lektor (Volitelné · Google AI Studio)",
+    lbl_sfx: "Zvukové efekty",
+    lbl_backup: "Záloha postupu",
+    btn_export: "Exportovat",
+    btn_import: "Importovat",
+    lbl_ai_tutor: "AI lektor (Volitelné · Google AI Studio)",
     desc_ai_tutor: "Aktivuj pro hodnocení volných vět, konverzaci a překlad obsahu kurzu.",
     btn_disable_ai: "Vypnout AI",
     btn_save: "Uložit",
     btn_cancel: "Zrušit",
     btn_accept: "Potvrdit",
-    btn_guide: "📖 Průvodce",
-    skip_stage: "⚡ Přeskočit sem",
-    skip_unit: "⚡ Přeskočit",
+    btn_guide: "Průvodce",
+    skip_stage: "Přeskočit fázi",
+    skip_unit: "Přeskočit",
     start_node: "ZAČÍT",
-    round_badge: "KOLO {a}/{b}",
+    round_badge: "Kolo {a}/{b}",
+    continue_lesson_btn: "Pokračovat v lekci",
+    start_lesson_btn: "Začít lekci",
+    unit_completed_badge: "Dokončeno",
+    unit_active_badge: "Probíhá",
+    unit_locked_badge: "Zamčeno",
+    toggle_expand_nodes: "Zobrazit bloky",
+    toggle_collapse_nodes: "Skrýt bloky",
     goal_today: "Dnešní cíl: {a}/{b}",
     day_one: "den",
     day_many: "dní",
     active_words: "Aktivní:",
     mastered_words: "zvládnuto",
-    offline_ready: "✓ Připraveno offline",
-    offline_save: "📥 Uložit offline",
-    offline_update: "🔄 Aktualizovat offline",
+    offline_ready: "Připraveno offline",
+    offline_save: "Uložit offline",
+    offline_update: "Aktualizovat offline",
     btn_next: "Další",
     srs_up_to_date: "Máš hotovo",
-    srs_practice_all: "⚡ Procvičit dopředu ({n})",
-    srs_empty: "Zatím nemáš žádná slovíčka k opakování. Dokonči první uzel.",
-    srs_session_done: "Opakování dokončeno!",
+    srs_practice_all: "Procvičit dopředu ({n})",
+    srs_empty: "Zatím nemáš žádná slovíčka k opakování. Dokonči první blok.",
+    srs_session_done: "Opakování dokončeno",
     srs_remaining_due: "Zbývá procvičit {n} karet.",
-    srs_review_remaining: "🔄 Procvičit zbývající ({n})",
+    srs_review_remaining: "Procvičit zbývající ({n})",
     srs_reviewed_count: "Procvičeno",
     nb_empty_vocab: "Nová slovíčka z tohoto jazyka se zobrazí zde.",
     nb_empty_filter: "Žádná slovíčka v tomto filtru.",
     nb_empty_grammar: "Slovesa a pravidla se zobrazí zde.",
     nb_empty_connectors: "Zatím žádné odemčené spojky.",
-    drill_weak_btn: "⚡ Procvičit {n} slabých slovíček",
-    drill_verbs_btn: "⚡ Procvičit tato slovesa",
+    drill_weak_btn: "Procvičit {n} slabých slovíček",
+    drill_verbs_btn: "Procvičit tato slovesa",
     box_label: "Box {n}",
-    exact_ok: "✅ Přesně tak!",
-    almost_ok: "⚠️ Skoro! Drobný překlep",
-    almost_accents: "⚠️ Skoro! Zkontroluj diakritiku",
-    almost_accents_retry: "❌ Zkontroluj diakritiku (zopakuje se)",
-    review_points: "❌ Zkontroluj tyto body",
-    rule_summary: "📌 Zobrazit gramatické pravidlo",
+    exact_ok: "Přesně tak",
+    almost_ok: "Skoro · drobný překlep",
+    almost_accents: "Skoro · zkontroluj diakritiku",
+    almost_accents_retry: "Zkontroluj diakritiku (zopakuje se)",
+    review_points: "Zkontroluj tyto body",
+    rule_summary: "Zobrazit gramatické pravidlo",
     rule_formula: "Vzorec",
     rule_exception: "Pozor",
-    placement_passed_title: "Test splněn!",
+    node_completed_title: "Blok dokončen",
+    placement_passed_title: "Test splněn",
     placement_passed_desc: "Odemčeno {u} lekcí a uloženo {w} slovíček do Zápisníku (Box 2).",
     placement_failed_title: "Skoro tam",
-    placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí lekce!",
-    placement_retry: "🔄 Zkusit znovu",
+    placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí lekce.",
+    placement_retry: "Zkusit znovu",
     placement_unavailable: "Pro rozřazovací test není dostatek cvičení.",
     course_switcher_title: "Změnit kurz",
     btn_change_course: "Změnit",
     course_active_badge: "Aktivní",
     course_progress_label: "Postup kurzu",
-    onboarding_badge: "✨ Vstupní test",
+    onboarding_badge: "Vstupní test",
     onboarding_title: "Už trochu umíš {lang}?",
     onboarding_desc: "Udělej si nepovinný test o {n} otázkách pro zařazení na správnou úroveň, nebo začni od začátku.",
-    onboarding_start: "🎯 Spustit rozřazovací test",
+    onboarding_start: "Zjistit moji úroveň",
     onboarding_skip: "Začít od 1. lekce",
     initial_placement_title: "Odhad úrovně hotov",
     initial_placement_from_u1: "Doporučujeme začít od 1. lekce pro pevný základ.",
     initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích lekcí a uložili {w} slovíček do Zápisníku (Box 2).",
     back_to_path: "Zpět na trasu",
-    next_round_btn: "Další kolo ({a}/{b}) →",
-    next_node_btn: "Další blok: {title} →",
+    next_round_btn: "Další kolo ({a}/{b})",
+    next_node_btn: "Další blok: {title}",
     nb_show_more: "Zobrazit další (zbývá {n})",
     course_stat_words: "{n} slov",
     course_stat_nodes: "{n} bloků",
@@ -448,7 +472,7 @@ const UI_STRINGS = {
     badge_dictation: "Diktát",
     badge_speak: "Výslovnost",
     badge_build: "Sestavit",
-    badge_retry: "🔄 Opakování",
+    badge_retry: "Opakování",
     prompt_match_text: "Spoj každé slovo s jeho významem:",
     prompt_match_audio: "Poslechni si nahrávku a spoj ji se slovem:",
     prompt_listen_choose: "Poslechni si a vyber význam:",
@@ -465,7 +489,7 @@ const UI_STRINGS = {
     node_contexto: "Plynulost a hlas",
     node_conversacion: "Praktický rozhovor",
     ai_needed_i18n: "Přidej API klíč v Nastavení pro překlad obsahu kurzu.",
-    translating_content: "🌐 Překládání obsahu..."
+    translating_content: "Překládání obsahu..."
   }
 };
 
@@ -678,6 +702,7 @@ const state = {
   notebookFilter: "all",
   notebookSearch: "",
   notebookLimit: 60,
+  expandedUnitIds: new Set(),
   chatLog: [],
   completedMissions: [],
   localChatTurn: 0,
@@ -971,6 +996,65 @@ async function syncAllVisibleTranslations(showHintIfNoKey = false) {
   await ensureContentTranslations(texts);
 }
 
+const SVG_ICON_PATHS = {
+  check: '<path d="M20 6 9 17l-5-5" />',
+  lock: '<rect width="14" height="10" x="5" y="11" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" />',
+  play: '<polygon points="7 5 19 12 7 19 7 5" />',
+  book: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" /><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />',
+  flame: '<path d="M12 3c1.5 3.5 5 5.2 5 9.5a5 5 0 0 1-10 0c0-2.4 1.3-4.2 2.5-5.5 0 1.8.8 2.8 1.8 3.2-.3-2.5.1-5.1.7-7.2Z" />',
+  target: '<circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><circle cx="12" cy="12" r="1.2" fill="currentColor" />',
+  cloud_check: '<path d="M6.5 18H18a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7.7 8.4 4.5 4.5 0 0 0 6.5 18Z" /><path d="m9.5 13.5 1.8 1.8 3.5-3.6" />',
+  download: '<path d="M12 4v11" /><path d="m7.5 11 4.5 4.5L16.5 11" /><path d="M5 19h14" />',
+  refresh: '<path d="M21 12a9 9 0 1 1-2.64-6.36" /><path d="M21 3v6h-6" />',
+  speaker: '<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" /><path d="M15.54 8.46a5 5 0 0 1 0 7.07" />',
+  slow: '<circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" />',
+  mic: '<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" /><path d="M19 10v2a7 7 0 0 1-14 0v-2" /><line x1="12" x2="12" y1="19" y2="22" />',
+  stop: '<rect width="12" height="12" x="6" y="6" rx="2" />',
+  chevron_down: '<path d="m6 9 6 6 6-6" />',
+  arrow_right: '<path d="M5 12h14" /><path d="m13 6 6 6-6 6" />',
+  fast_forward: '<polygon points="4 6 12 12 4 18 4 6" /><polygon points="13 6 21 12 13 18 13 6" />',
+  award: '<circle cx="12" cy="9" r="5.5" /><path d="m8.8 13.5-1.3 7.5 4.5-2.4 4.5 2.4-1.3-7.5" />',
+  compass: '<circle cx="12" cy="12" r="9" /><polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2" />',
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z" /><path d="m3 12 9 5 9-5" /><path d="m3 16.5 9 5 9-5" />',
+  grid: '<rect width="7" height="7" x="3" y="3" rx="1.4" /><rect width="7" height="7" x="14" y="3" rx="1.4" /><rect width="7" height="7" x="3" y="14" rx="1.4" /><rect width="7" height="7" x="14" y="14" rx="1.4" />',
+  bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />',
+  headphones: '<path d="M4 13v-1a8 8 0 0 1 16 0v1" /><rect width="3.5" height="6.5" x="3" y="13" rx="1.4" /><rect width="3.5" height="6.5" x="17.5" y="13" rx="1.4" />',
+  chat: '<path d="M20 14.5a2.5 2.5 0 0 1-2.5 2.5H8l-4 3.5V6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8Z" />',
+  note: '<path d="M9 18h6M10 22h4" /><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14" />',
+  alert: '<path d="m12 4 8.8 15.5H3.2L12 4Z" /><path d="M12 10v4" /><circle cx="12" cy="16.8" r="0.7" fill="currentColor" />',
+  x_circle: '<circle cx="12" cy="12" r="9" /><path d="m15 9-6 6M9 9l6 6" />',
+  check_circle: '<circle cx="12" cy="12" r="9" /><path d="m8.5 12.4 2.3 2.3 4.8-5" />',
+  mute: '<path d="M11 5 6 9H2v6h4l5 4V5Z" /><path d="m22 9-6 6M16 9l6 6" />',
+  spark: '<path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3Z" />'
+};
+
+function icon(name, cls = "") {
+  const paths = SVG_ICON_PATHS[name] || SVG_ICON_PATHS.spark;
+  const extra = cls ? ` ${cls}` : "";
+  return `<svg class="ui-icon${extra}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths}</svg>`;
+}
+
+function courseFlagSvg(langCode = "en") {
+  const code = String(langCode || "en").slice(0, 2).toLowerCase();
+  if (code === "cs") {
+    return `<svg class="flag-svg" viewBox="0 0 21 15" aria-hidden="true"><rect width="21" height="7.5" fill="#F8F7F3"/><rect y="7.5" width="21" height="7.5" fill="#C9332B"/><polygon points="0,0 10.5,7.5 0,15" fill="#1B4B8A"/><rect x="0.4" y="0.4" width="20.2" height="14.2" rx="2" fill="none" stroke="rgba(128,128,128,0.28)" stroke-width="0.8"/></svg>`;
+  }
+  if (code === "fr") {
+    return `<svg class="flag-svg" viewBox="0 0 21 15" aria-hidden="true"><rect width="7" height="15" fill="#1A3F7A"/><rect x="7" width="7" height="15" fill="#F8F7F3"/><rect x="14" width="7" height="15" fill="#C22E38"/><rect x="0.4" y="0.4" width="20.2" height="14.2" rx="2" fill="none" stroke="rgba(128,128,128,0.28)" stroke-width="0.8"/></svg>`;
+  }
+  return `<svg class="flag-svg" viewBox="0 0 21 15" aria-hidden="true"><rect width="21" height="15" fill="#193C73"/><path d="M0 0 L21 15 M21 0 L0 15" stroke="#F8F7F3" stroke-width="2.8"/><path d="M0 0 L21 15 M21 0 L0 15" stroke="#C42B36" stroke-width="1.4"/><path d="M10.5 0 V15 M0 7.5 H21" stroke="#F8F7F3" stroke-width="4.4"/><path d="M10.5 0 V15 M0 7.5 H21" stroke="#C42B36" stroke-width="2.4"/><rect x="0.4" y="0.4" width="20.2" height="14.2" rx="2" fill="none" stroke="rgba(128,128,128,0.28)" stroke-width="0.8"/></svg>`;
+}
+
+function nodeRoleIcon(nodeMeta) {
+  const rol = nodeMeta?.rol || "";
+  if (rol === "bloque_1") return icon("compass");
+  if (rol === "bloque_2") return icon("grid");
+  if (rol === "bloque_3") return icon("bolt");
+  if (rol === "contexto") return icon("headphones");
+  if (rol === "conversacion" || nodeMeta?.tipo === "conversacion") return icon("chat");
+  return icon("layers");
+}
+
 function applyTheme(theme) {
   const valid = theme === "light" ? "light" : "dark";
   state.uiTheme = valid;
@@ -978,14 +1062,17 @@ function applyTheme(theme) {
   if (valid === "light") document.documentElement.setAttribute("data-theme", "light");
   else document.documentElement.removeAttribute("data-theme");
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", valid === "light" ? "#eef3fb" : "#060913");
+  if (meta) meta.setAttribute("content", valid === "light" ? "#F6F3EC" : "#111214");
 }
 
 function refreshCourseSelectorLabels() {
   if (!el.langSelector || !state.catalog.length) return;
   const currentVal = el.langSelector.value;
   el.langSelector.innerHTML = state.catalog
-    .map(c => `<option value="${escapeHtml(c.ruta)}">${c.bandera || ""} ${escapeHtml(getLocalizedCourseName(c))}</option>`)
+    .map(c => {
+      const code = (c.id || c.codigo || "").slice(0, 2).toUpperCase();
+      return `<option value="${escapeHtml(c.ruta)}">${escapeHtml(code)} · ${escapeHtml(getLocalizedCourseName(c))}</option>`;
+    })
     .join("");
   if (currentVal) el.langSelector.value = currentVal;
 }
@@ -1189,7 +1276,7 @@ function updateCourseIdentityUI() {
   const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
   const rawCode = (activeEntry?.id || state.course?.idioma_codigo || "en").slice(0, 2).toLowerCase();
   document.documentElement.dataset.course = rawCode;
-  if (el.coursePillFlag) el.coursePillFlag.textContent = activeEntry?.bandera || (rawCode === "cs" ? "🇨🇿" : rawCode === "fr" ? "🇫🇷" : "🇬🇧");
+  if (el.coursePillFlag) el.coursePillFlag.innerHTML = courseFlagSvg(rawCode);
   if (el.coursePillCode) el.coursePillCode.textContent = rawCode.toUpperCase();
   if (el.coursePillName) el.coursePillName.textContent = getLocalizedCourseName(activeEntry || state.course);
 }
@@ -1216,17 +1303,18 @@ function openCourseSwitcherModal() {
 
   el.courseSwitcherList.innerHTML = (state.catalog || []).map(c => {
     const isActive = c.ruta === state.activeCourseBase;
-    const code = (c.id || c.codigo || "").slice(0, 2).toUpperCase();
+    const rawCode = (c.id || c.codigo || "en").slice(0, 2).toLowerCase();
+    const code = rawCode.toUpperCase();
     return `
-      <button type="button" class="course-option-card ${isActive ? "active" : ""}" data-course-ruta="${escapeHtml(c.ruta)}">
+      <button type="button" class="course-option-card ${isActive ? "active" : ""}" data-course-id="${escapeHtml(rawCode)}" data-course-ruta="${escapeHtml(c.ruta)}">
         <span class="course-option-left">
-          <span class="course-option-flag">${c.bandera || "🌐"}</span>
+          <span class="course-option-flag">${courseFlagSvg(rawCode)}</span>
           <span>
             <div class="course-option-name">${escapeHtml(getLocalizedCourseName(c))}</div>
             <div class="course-option-meta">${escapeHtml(code)} · ${escapeHtml(nowSummary(c))}</div>
           </span>
         </span>
-        ${isActive ? `<span class="course-option-check">✓ ${escapeHtml(t("course_active_badge"))}</span>` : ""}
+        ${isActive ? `<span class="course-option-check">${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("course_active_badge"))}</span></span>` : `<span class="course-option-arrow">${icon("arrow_right", "ui-icon-sm")}</span>`}
       </button>
     `;
   }).join("");
@@ -1244,19 +1332,22 @@ function openCourseSwitcherModal() {
   el.courseSwitcherModal.classList.remove("hidden");
 }
 
+function renderOfflineButtonInner() {
+  if (state.isOfflineOutdated) {
+    return `${icon("refresh", "ui-icon-xs")}<span data-offline-label>${escapeHtml(t("offline_update"))}</span>`;
+  }
+  if (state.isCourseOfflineReady) {
+    return `${icon("cloud_check", "ui-icon-xs")}<span data-offline-label>${escapeHtml(t("offline_ready"))}</span>`;
+  }
+  return `${icon("download", "ui-icon-xs")}<span data-offline-label>${escapeHtml(t("offline_save"))}</span>`;
+}
+
 function updateOfflineButtonDOM() {
   const btn = document.getElementById("btn-download-offline");
   if (!btn || state.isDownloadingOffline) return;
   btn.classList.toggle("outdated", Boolean(state.isOfflineOutdated));
   btn.classList.toggle("ready", !state.isOfflineOutdated && Boolean(state.isCourseOfflineReady));
-  const labelEl = btn.querySelector("[data-offline-label]");
-  const txt = state.isOfflineOutdated
-    ? t("offline_update")
-    : state.isCourseOfflineReady
-      ? t("offline_ready")
-      : t("offline_save");
-  if (labelEl) labelEl.textContent = txt;
-  else btn.textContent = txt;
+  btn.innerHTML = renderOfflineButtonInner();
 }
 
 let prefetchIdleHandle = 0;
@@ -1406,7 +1497,7 @@ async function downloadCourseOffline() {
 
   state.isDownloadingOffline = true;
   const btn = document.getElementById("btn-download-offline");
-  if (btn) { btn.disabled = true; btn.textContent = `⏳ 0/${urls.length}...`; }
+  if (btn) { btn.disabled = true; btn.innerHTML = `${icon("download", "ui-icon-xs")}<span>0/${urls.length}</span>`; }
 
   try {
     const cache = await caches.open(OFFLINE_CACHE_NAME);
@@ -1418,7 +1509,7 @@ async function downloadCourseOffline() {
         const res = await fetch(fetchUrl, { cache: "no-cache" });
         if (res.ok) await cache.put(normalizeAppCacheKey(url), res.clone());
         done++;
-        if (btn) btn.textContent = `⏳ ${done}/${urls.length}...`;
+        if (btn) btn.innerHTML = `${icon("download", "ui-icon-xs")}<span>${done}/${urls.length}</span>`;
       }));
     }
     if (state.course.version_curso) {
@@ -1616,7 +1707,6 @@ function formatConjugationCell(raiz = "", terminacion = "") {
 function updateAiButtonUI() {
   if (!el.btnAiSettings) return;
   el.btnAiSettings.classList.toggle("ai-active-btn", Boolean(hasAI()));
-  el.btnAiSettings.textContent = "⚙️";
 }
 
 function getLangRules() {
@@ -2311,12 +2401,12 @@ function showWordTooltip(targetEl, entry, rawWord, isNew = false) {
     commitPendingDiscoveredWords();
   }
 
-  const newBadge = isNew ? `<div class="tt-new-badge">✨ ${escapeHtml(t("badge_new_word"))}</div>` : "";
+  const newBadge = isNew ? `<div class="tt-new-badge">${escapeHtml(t("badge_new_word"))}</div>` : "";
 
   if (!entry) {
     el.wordTooltip.innerHTML = fallback
       ? `${newBadge}<div class="tt-trans">${escapeHtml(trContent(fallback))}</div>`
-      : `${newBadge}<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">🔊</div>`;
+      : `${newBadge}<div class="tt-trans">${escapeHtml(rawWord)}</div><div class="tt-phon">${icon("speaker", "ui-icon-xs")}</div>`;
   } else if (typeof entry === "string") {
     el.wordTooltip.innerHTML = `${newBadge}<div class="tt-trans">${escapeHtml(trContent(entry))}</div>`;
   } else {
@@ -2363,7 +2453,7 @@ function drawCurvedPathLines() {
   const pathDivs = Array.from(document.querySelectorAll(".nodes-path"));
   if (!pathDivs.length) return;
 
-  // Fase 1 (solo lecturas geométricas): evita layout thrashing entre unidades y nodos
+  // Fase 1 (solo lecturas geométricas): solo la unidad activa y las completadas expandidas tienen .nodes-path
   const measurements = [];
   for (let pIdx = 0; pIdx < pathDivs.length; pIdx++) {
     const pathDiv = pathDivs[pIdx];
@@ -2399,9 +2489,9 @@ function drawCurvedPathLines() {
       const midY = (a.y + b.y) / 2;
       const d = `M ${a.x.toFixed(1)} ${a.y.toFixed(1)} C ${a.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${midY.toFixed(1)}, ${b.x.toFixed(1)} ${b.y.toFixed(1)}`;
       if (a.completed) {
-        pathsHtml += `<path d="${d}" fill="none" stroke="rgba(16, 185, 129, 0.55)" stroke-width="4" stroke-linecap="round" />`;
+        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line-done)" stroke-width="2.5" stroke-linecap="round" />`;
       } else {
-        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round" />`;
+        pathsHtml += `<path d="${d}" fill="none" stroke="var(--path-line)" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" />`;
       }
     }
 
@@ -2413,6 +2503,51 @@ function drawCurvedPathLines() {
       svg.dataset.lastPaths = pathsHtml;
     }
   }
+}
+
+function buildNodesPathElement(unitMeta, unitNodes, activeNodeId) {
+  const pathDiv = document.createElement("div");
+  pathDiv.className = "nodes-path";
+  pathDiv.innerHTML = `<svg class="path-svg" aria-hidden="true"></svg>`;
+
+  unitNodes.forEach(nodeMeta => {
+    const totalR = getNodeTotalRounds(nodeMeta);
+    const doneR = getNodeCompletedRounds(nodeMeta);
+    const completed = doneR >= totalR;
+
+    let status = "locked";
+    if (completed) status = "completed";
+    else if (nodeMeta.id === activeNodeId) status = "current";
+
+    const tooltipText = doneR > 0 ? t("round_badge", { a: doneR + 1, b: totalR }) : t("start_node");
+    const dotsHtml = totalR > 1 && status !== "locked"
+      ? `<div class="node-rounds">${Array.from({ length: totalR }, (_, i) => `<span class="round-dot ${i < doneR ? "filled" : ""}"></span>`).join("")}</div>`
+      : "";
+
+    const btnInner = status === "completed"
+      ? icon("check", "node-svg-icon")
+      : status === "locked"
+        ? icon("lock", "node-svg-icon")
+        : nodeRoleIcon(nodeMeta);
+
+    const wrapper = document.createElement("div");
+    wrapper.className = `node-wrapper is-${status}`;
+    wrapper.innerHTML = `
+      ${status === "current" ? `<div class="node-tooltip">${escapeHtml(tooltipText)}</div>` : ""}
+      <button type="button" class="node-btn ${status}" ${status === "locked" ? "disabled" : ""} aria-label="${escapeHtml(getLocalizedNodeTitle(nodeMeta))}">
+        ${btnInner}
+      </button>
+      ${dotsHtml}
+      <span class="node-label">${escapeHtml(getLocalizedNodeTitle(nodeMeta))}</span>
+    `;
+
+    if (status !== "locked") {
+      wrapper.querySelector(".node-btn").addEventListener("click", () => startNode(unitMeta, nodeMeta));
+    }
+    pathDiv.appendChild(wrapper);
+  });
+
+  return pathDiv;
 }
 
 function renderRoadmap() {
@@ -2432,38 +2567,62 @@ function renderRoadmap() {
   const coursePct = totalCourseRounds > 0 ? Math.round((doneCourseRounds / totalCourseRounds) * 100) : 0;
 
   const activeUnitObj = allUnits.find(u => (u.nodos || []).some(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n))) || allUnits[allUnits.length - 1];
+  const activeUnitNodes = activeUnitObj?.nodos || [];
+  const activeNodeObj = activeUnitNodes.find(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n)) || activeUnitNodes[0] || null;
+  const activeUnitTotalR = activeUnitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
+  const activeUnitDoneR = activeUnitNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
+  const activeUnitPct = activeUnitTotalR > 0 ? Math.round((activeUnitDoneR / activeUnitTotalR) * 100) : 0;
+
   const activeSec = activeUnitObj ? (state.course.secciones || [])[activeUnitObj.sectionIndex] : null;
   const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
-  const courseCode = (activeEntry?.id || state.course.idioma_codigo || "en").slice(0, 2).toUpperCase();
-  const courseFlag = activeEntry?.bandera || (courseCode === "CS" ? "🇨🇿" : courseCode === "FR" ? "🇫🇷" : "🇬🇧");
   const courseDisplayName = getLocalizedCourseName(activeEntry || state.course);
 
-  const heroCard = document.createElement("div");
-  heroCard.className = "course-hero-card";
-  heroCard.innerHTML = `
-    <div class="course-hero-top">
-      <div class="course-hero-identity">
-        <div class="course-hero-emblem" aria-hidden="true">${courseFlag}</div>
-        <div>
-          <div class="course-hero-eyebrow">${escapeHtml(courseCode)} · ${escapeHtml(trContent(activeSec?.titulo || ""))}</div>
-          <div class="course-hero-title">${escapeHtml(courseDisplayName)}</div>
-          <div class="course-hero-sub">${escapeHtml(trContent(activeUnitObj?.titulo || ""))}</div>
-        </div>
-      </div>
-      <button type="button" id="btn-hero-switch-course" class="btn-hero-switch">⇄ ${escapeHtml(t("btn_change_course"))}</button>
-    </div>
-    <div class="course-hero-progress">
-      <div class="course-hero-progress-meta">
-        <span>${escapeHtml(t("course_progress_label"))} (${doneCourseRounds}/${totalCourseRounds})</span>
-        <span class="course-hero-pct">${coursePct}%</span>
-      </div>
-      <div class="course-hero-track"><div class="course-hero-fill" style="width:${coursePct}%;"></div></div>
-    </div>
-  `;
-  el.roadmapContainer.appendChild(heroCard);
-  document.getElementById("btn-hero-switch-course")?.addEventListener("click", openCourseSwitcherModal);
+  // 1. HERO ACCIONABLE (sin botón duplicado de cambiar curso)
+  if (activeUnitObj) {
+    const activeNodeTotalR = activeNodeObj ? getNodeTotalRounds(activeNodeObj) : 1;
+    const activeNodeDoneR = activeNodeObj ? getNodeCompletedRounds(activeNodeObj) : 0;
+    const nextRoundNum = Math.min(activeNodeTotalR, activeNodeDoneR + 1);
+    const ctaLabel = doneCourseRounds > 0 ? t("continue_lesson_btn") : t("start_lesson_btn");
+    const nodeLine = activeNodeObj
+      ? `${getLocalizedNodeTitle(activeNodeObj)} · ${t("round_badge", { a: nextRoundNum, b: activeNodeTotalR })}`
+      : "";
 
-  // Prueba de nivel inicial opcional cuando el curso no tiene ninguna lección completada
+    const heroCard = document.createElement("div");
+    heroCard.className = "course-hero-card";
+    heroCard.innerHTML = `
+      <div class="course-hero-eyebrow-row">
+        <span class="course-hero-eyebrow">${escapeHtml(trContent(activeSec?.titulo || courseDisplayName))}</span>
+        <span class="course-hero-global-pct" title="${escapeHtml(t("course_progress_label"))}">${escapeHtml(t("course_progress_label"))} · ${coursePct}%</span>
+      </div>
+      <h2 class="course-hero-title">${escapeHtml(trContent(activeUnitObj.titulo))}</h2>
+      ${activeUnitObj.descripcion ? `<p class="course-hero-desc">${escapeHtml(trContent(activeUnitObj.descripcion))}</p>` : ""}
+      ${nodeLine ? `<div class="course-hero-next-step">${nodeRoleIcon(activeNodeObj)}<span>${escapeHtml(nodeLine)}</span></div>` : ""}
+      <div class="course-hero-actions">
+        <button type="button" id="btn-hero-continue" class="btn-primary hero-cta-btn">
+          ${icon("play", "ui-icon-sm")}
+          <span>${escapeHtml(ctaLabel)}</span>
+        </button>
+        <button type="button" id="btn-hero-guide" class="btn-secondary hero-guide-btn">
+          ${icon("book", "ui-icon-sm")}
+          <span>${escapeHtml(t("btn_guide"))}</span>
+        </button>
+      </div>
+      <div class="course-hero-progress">
+        <div class="course-hero-progress-meta">
+          <span>${escapeHtml(t("unit_active_badge"))} · ${activeUnitDoneR}/${activeUnitTotalR}</span>
+          <span class="course-hero-pct">${activeUnitPct}%</span>
+        </div>
+        <div class="course-hero-track"><div class="course-hero-fill" style="width:${activeUnitPct}%;"></div></div>
+      </div>
+    `;
+    el.roadmapContainer.appendChild(heroCard);
+    document.getElementById("btn-hero-continue")?.addEventListener("click", () => {
+      if (activeNodeObj) startNode(activeUnitObj, activeNodeObj);
+    });
+    document.getElementById("btn-hero-guide")?.addEventListener("click", () => openUnitGuide(activeUnitObj));
+  }
+
+  // 2. PRUEBA DE NIVEL INICIAL OPCIONAL (cuando el curso tiene 0 progreso)
   const langKey = state.course.idioma_codigo || state.activeCourseBase;
   const hasAnyCourseProgress = doneCourseRounds > 0 || state.completedNodes.length > 0;
   const onboardingDismissed = localStorage.getItem(`lc_onboarding_dismissed_${langKey}`) === "1";
@@ -2472,8 +2631,8 @@ function renderRoadmap() {
     const onboardCard = document.createElement("div");
     onboardCard.className = "onboarding-placement-card";
     onboardCard.innerHTML = `
-      <span class="onboarding-badge">${escapeHtml(t("onboarding_badge"))}</span>
-      <div class="onboarding-title">${escapeHtml(t("onboarding_title", { lang: courseDisplayName }))}</div>
+      <span class="onboarding-badge">${icon("compass", "ui-icon-xs")}<span>${escapeHtml(t("onboarding_badge"))}</span></span>
+      <h3 class="onboarding-title">${escapeHtml(t("onboarding_title", { lang: courseDisplayName }))}</h3>
       <p class="onboarding-desc">${escapeHtml(t("onboarding_desc", { n: qCount }))}</p>
       <div class="onboarding-actions">
         <button type="button" id="btn-start-initial-placement" class="btn-primary">${escapeHtml(t("onboarding_start"))}</button>
@@ -2488,51 +2647,59 @@ function renderRoadmap() {
     });
   }
 
+  // 3. MÓDULO DE CONSTANCIA COMPACTO (racha + meta diaria + semana + vocabulario + offline)
   const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
-  const offlineBtnLabel = state.isOfflineOutdated
-    ? t("offline_update")
-    : state.isCourseOfflineReady
-      ? t("offline_ready")
-      : t("offline_save");
+  const goalDone = daily.todayCount >= daily.dailyGoal;
 
   const statusBar = document.createElement("div");
   statusBar.className = "course-status-bar";
   statusBar.innerHTML = `
     <div class="daily-strip">
-      <span class="streak-badge">🔥 ${daily.streak} ${daily.streak === 1 ? t("day_one") : t("day_many")}</span>
-      <span class="goal-badge ${daily.todayCount >= daily.dailyGoal ? "done" : ""}">
-        ${daily.todayCount >= daily.dailyGoal ? "✅" : "🎯"} ${t("goal_today", { a: daily.todayCount, b: daily.dailyGoal })}
-      </span>
-    </div>
-    ${renderWeekStreakHtml(daily.days)}
-    <div class="vocab-goal-info">
-      <div class="vocab-goal-text">
-        <span>${t("active_words")} <strong>${knownCount}</strong> / ${goalWords}</span>
-        ${masteredCount > 0 ? `<span style="color:var(--success);">· 🌟 ${masteredCount} ${t("mastered_words")}</span>` : ""}
+      <div class="daily-metrics">
+        <span class="streak-badge ${daily.streak > 0 ? "is-lit" : ""}">${icon("flame", "ui-icon-sm")}<span>${daily.streak} ${daily.streak === 1 ? t("day_one") : t("day_many")}</span></span>
+        <span class="goal-badge ${goalDone ? "done" : ""}">
+          ${goalDone ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}
+          <span>${escapeHtml(t("goal_today", { a: daily.todayCount, b: daily.dailyGoal }))}</span>
+        </span>
       </div>
-      <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
+      ${renderWeekStreakHtml(daily.days)}
     </div>
-    <button id="btn-download-offline" class="btn-offline ${offlineBtnClass}">${offlineBtnLabel}</button>
+    <div class="status-bottom-row">
+      <div class="vocab-goal-info">
+        <div class="vocab-goal-text">
+          <span>${escapeHtml(t("active_words"))} <strong>${knownCount}</strong> / ${goalWords}</span>
+          ${masteredCount > 0 ? `<span class="mastered-inline">· ${masteredCount} ${escapeHtml(t("mastered_words"))}</span>` : ""}
+        </div>
+        <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
+      </div>
+      <button id="btn-download-offline" type="button" class="btn-offline ${offlineBtnClass}">${renderOfflineButtonInner()}</button>
+    </div>
   `;
   el.roadmapContainer.appendChild(statusBar);
   document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
 
-  let foundFirstIncomplete = false;
+  // 4. SECCIONES Y UNIDADES (completadas plegables · activa ligera con ruta SVG · bloqueadas compactas)
+  const activeUnitId = activeUnitObj?.id || "";
+  const activeNodeId = activeNodeObj?.id || "";
+  let passedActiveUnit = false;
+
   (state.course.secciones || []).forEach((sec, secIdx) => {
     const secDiv = document.createElement("div");
+    secDiv.className = "roadmap-section";
 
     const sectionNodes = sec.unidades.flatMap(u => u.nodos || []);
     const hasAnyProgressInSec = sectionNodes.some(n => getNodeCompletedRounds(n) > 0);
-    const isStageLocked = secIdx > 0 && foundFirstIncomplete && !hasAnyProgressInSec;
+    const isStageLocked = secIdx > 0 && passedActiveUnit && !hasAnyProgressInSec;
 
     const headerBar = document.createElement("div");
     headerBar.className = "section-header-bar";
-    headerBar.innerHTML = `<div class="section-divider">${escapeHtml(trContent(sec.titulo))}</div>`;
+    headerBar.innerHTML = `<h3 class="section-divider">${escapeHtml(trContent(sec.titulo))}</h3>`;
 
     if (isStageLocked) {
       const skipBtn = document.createElement("button");
+      skipBtn.type = "button";
       skipBtn.className = "btn-skip-stage";
-      skipBtn.textContent = t("skip_stage");
+      skipBtn.innerHTML = `${icon("fast_forward", "ui-icon-xs")}<span>${escapeHtml(t("skip_stage"))}</span>`;
       skipBtn.addEventListener("click", () => startStagePlacement(secIdx));
       headerBar.appendChild(skipBtn);
     }
@@ -2542,67 +2709,83 @@ function renderRoadmap() {
       const unitNodes = unitMeta.nodos || [];
       const unitTotalRounds = unitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
       const unitDoneRounds = unitNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
-      const unitPct = unitTotalRounds > 0 ? Math.round((unitDoneRounds / unitTotalRounds) * 100) : 0;
-      const isUnitLocked = foundFirstIncomplete && unitDoneRounds === 0;
+      const isActiveUnit = unitMeta.id === activeUnitId && unitDoneRounds < unitTotalRounds;
+      const isCompletedUnit = unitTotalRounds > 0 && unitDoneRounds >= unitTotalRounds;
 
-      const banner = document.createElement("div");
-      banner.className = "unit-banner";
-      banner.style.background = unitMeta.color || "#3b82f6";
-      banner.innerHTML = `
-        <div>
-          <span class="unit-progress-pill">${unitDoneRounds}/${unitTotalRounds} · ${unitPct}%</span>
-          <h2>${escapeHtml(trContent(unitMeta.titulo))}</h2>
-          <p>${escapeHtml(trContent(unitMeta.descripcion))}</p>
-        </div>
-        <div style="display:flex; gap:0.4rem; align-items:center; flex-wrap:wrap;">
-          ${isUnitLocked ? `<button class="btn-guide btn-skip-unit">${t("skip_unit")}</button>` : ""}
-          <button class="btn-guide btn-open-guide">${t("btn_guide")}</button>
-        </div>
-        <div class="unit-banner-progress"><div class="unit-banner-progress-fill" style="width:${unitPct}%;"></div></div>
-      `;
-      banner.querySelector(".btn-open-guide").addEventListener("click", () => openUnitGuide(unitMeta));
-      banner.querySelector(".btn-skip-unit")?.addEventListener("click", () => startUnitPlacement(unitMeta.id));
-      secDiv.appendChild(banner);
-
-      const pathDiv = document.createElement("div");
-      pathDiv.className = "nodes-path";
-      pathDiv.innerHTML = `<svg class="path-svg" aria-hidden="true"></svg>`;
-
-      unitNodes.forEach(nodeMeta => {
-        const totalR = getNodeTotalRounds(nodeMeta);
-        const doneR = getNodeCompletedRounds(nodeMeta);
-        const completed = doneR >= totalR;
-
-        let status = "locked";
-        if (completed) status = "completed";
-        else if (!foundFirstIncomplete) {
-          status = "current";
-          foundFirstIncomplete = true;
-        }
-
-        const tooltipText = doneR > 0 ? t("round_badge", { a: doneR + 1, b: totalR }) : t("start_node");
-        const dotsHtml = totalR > 1 && status !== "locked"
-          ? `<div class="node-rounds">${Array.from({ length: totalR }, (_, i) => `<span class="round-dot ${i < doneR ? "filled" : ""}"></span>`).join("")}</div>`
-          : "";
-
-        const wrapper = document.createElement("div");
-        wrapper.className = "node-wrapper";
-        wrapper.innerHTML = `
-          ${status === "current" ? `<div class="node-tooltip">${tooltipText}</div>` : ""}
-          <button class="node-btn ${status}" ${status === "locked" ? "disabled" : ""}>
-            ${status === "completed" ? "✓" : status === "locked" ? "🔒" : nodeMeta.icono}
-          </button>
-          ${dotsHtml}
-          <span class="node-label">${escapeHtml(getLocalizedNodeTitle(nodeMeta))}</span>
+      if (isActiveUnit) {
+        passedActiveUnit = true;
+        // Encabezado ligero (sin repetir barra de progreso ni botón de Guía que ya están en el Hero)
+        const activeBlock = document.createElement("div");
+        activeBlock.className = "unit-active-block";
+        activeBlock.innerHTML = `
+          <div class="unit-active-marker">
+            <span class="unit-active-dot" aria-hidden="true"></span>
+            <span class="unit-active-kicker">${escapeHtml(t("unit_active_badge"))}</span>
+            <span class="unit-active-sep">·</span>
+            <span class="unit-active-title">${escapeHtml(trContent(unitMeta.titulo))}</span>
+          </div>
         `;
+        activeBlock.appendChild(buildNodesPathElement(unitMeta, unitNodes, activeNodeId));
+        secDiv.appendChild(activeBlock);
+        return;
+      }
 
-        if (status !== "locked") {
-          wrapper.querySelector(".node-btn").addEventListener("click", () => startNode(unitMeta, nodeMeta));
+      if (isCompletedUnit) {
+        const isExpanded = state.expandedUnitIds.has(unitMeta.id);
+        const compWrap = document.createElement("div");
+        compWrap.className = `unit-completed-card ${isExpanded ? "is-expanded" : ""}`;
+        compWrap.innerHTML = `
+          <div class="unit-completed-row">
+            <button type="button" class="unit-completed-toggle" aria-expanded="${isExpanded ? "true" : "false"}" title="${escapeHtml(isExpanded ? t("toggle_collapse_nodes") : t("toggle_expand_nodes"))}">
+              <span class="unit-seal-done" aria-hidden="true">${icon("check", "ui-icon-xs")}</span>
+              <span class="unit-completed-info">
+                <span class="unit-completed-title">${escapeHtml(trContent(unitMeta.titulo))}</span>
+                <span class="unit-completed-meta">${escapeHtml(t("unit_completed_badge"))} · ${unitDoneRounds}/${unitTotalRounds}</span>
+              </span>
+              <span class="unit-completed-chevron">${icon("chevron_down", "ui-icon-sm")}</span>
+            </button>
+            <button type="button" class="btn-unit-inline btn-open-guide" title="${escapeHtml(t("btn_guide"))}">
+              ${icon("book", "ui-icon-xs")}<span>${escapeHtml(t("btn_guide"))}</span>
+            </button>
+          </div>
+        `;
+        if (isExpanded) {
+          compWrap.appendChild(buildNodesPathElement(unitMeta, unitNodes, ""));
         }
-        pathDiv.appendChild(wrapper);
-      });
+        compWrap.querySelector(".unit-completed-toggle").addEventListener("click", () => {
+          if (state.expandedUnitIds.has(unitMeta.id)) state.expandedUnitIds.delete(unitMeta.id);
+          else state.expandedUnitIds.add(unitMeta.id);
+          renderRoadmap();
+        });
+        compWrap.querySelector(".btn-open-guide").addEventListener("click", () => openUnitGuide(unitMeta));
+        secDiv.appendChild(compWrap);
+        return;
+      }
 
-      secDiv.appendChild(pathDiv);
+      // Unidad bloqueada / pendiente: tarjeta compacta sin los 5 círculos grises deshabilitados
+      passedActiveUnit = true;
+      const lockedCard = document.createElement("div");
+      lockedCard.className = "unit-locked-card";
+      lockedCard.innerHTML = `
+        <div class="unit-locked-left">
+          <span class="unit-seal-locked" aria-hidden="true">${icon("lock", "ui-icon-xs")}</span>
+          <div class="unit-locked-text">
+            <h4 class="unit-locked-title">${escapeHtml(trContent(unitMeta.titulo))}</h4>
+            ${unitMeta.descripcion ? `<p class="unit-locked-desc">${escapeHtml(trContent(unitMeta.descripcion))}</p>` : ""}
+          </div>
+        </div>
+        <div class="unit-locked-actions">
+          <button type="button" class="btn-unit-inline btn-skip-unit">
+            ${icon("fast_forward", "ui-icon-xs")}<span>${escapeHtml(t("skip_unit"))}</span>
+          </button>
+          <button type="button" class="btn-unit-inline btn-open-guide" aria-label="${escapeHtml(t("btn_guide"))}">
+            ${icon("book", "ui-icon-xs")}<span>${escapeHtml(t("btn_guide"))}</span>
+          </button>
+        </div>
+      `;
+      lockedCard.querySelector(".btn-skip-unit").addEventListener("click", () => startUnitPlacement(unitMeta.id));
+      lockedCard.querySelector(".btn-open-guide").addEventListener("click", () => openUnitGuide(unitMeta));
+      secDiv.appendChild(lockedCard);
     });
 
     el.roadmapContainer.appendChild(secDiv);
