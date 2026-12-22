@@ -1,0 +1,672 @@
+{
+  "id": "en-u19",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 19: La ciudad y direcciones",
+  "descripcion": "Dar y entender indicaciones, calles, transporte urbano, paradas y distancias.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para dar indicaciones en inglés usa el imperativo directo sin sujeto: Turn left, Go straight, Take the bus.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Imperativo para direcciones",
+        "formula": "Turn left / Turn right / Go straight",
+        "ejemplos": [
+          "Turn left at the corner. (Gira a la izquierda en la esquina.)",
+          "Go straight for two blocks. (Sigue recto dos manzanas.)"
+        ],
+        "excepcion": "No uses 'you' delante: 'Turn right', no 'You turn right'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Transporte con take",
+        "formula": "take + the + bus / underground / taxi",
+        "ejemplos": [
+          "Take the bus to the square. (Coge el autobús hasta la plaza.)",
+          "The bus stop is across the bridge. (La parada está cruzando el puente.)"
+        ],
+        "excepcion": "Con 'on foot' (a pie) no se usa artículo: 'I go on foot'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Distancias y referencias",
+        "formula": "next to / opposite / between / far from",
+        "ejemplos": [
+          "The museum is opposite the library. (El museo está enfrente de la biblioteca.)",
+          "It is five minutes away. (Está a cinco minutos.)"
+        ],
+        "excepcion": "'Opposite' significa enfrente (al otro lado de la calle), sin 'of'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "until",
+        "funcion": "límite espacial",
+        "uso": "Walk straight until you see the bridge."
+      },
+      {
+        "palabra": "past",
+        "funcion": "pasar de largo",
+        "uso": "Go past the library and turn right."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to turn",
+      "traduccion": "girar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "turn",
+          "ejemplo": "I turn left here."
+        },
+        {
+          "persona": "you (tú/usted)",
+          "forma": "turn",
+          "ejemplo": "Turn right at the traffic light."
+        },
+        {
+          "persona": "he/she (él/ella)",
+          "forma": "turns",
+          "ejemplo": "She turns at the corner."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "turn",
+          "ejemplo": "We turn into the avenue."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to take",
+      "traduccion": "tomar / coger (transporte)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "take",
+          "ejemplo": "I take the underground daily."
+        },
+        {
+          "persona": "you (tú/usted)",
+          "forma": "take",
+          "ejemplo": "Take bus number four."
+        },
+        {
+          "persona": "he/she (él/ella)",
+          "forma": "takes",
+          "ejemplo": "He takes the tram to work."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "take",
+          "ejemplo": "We take a shortcut."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "corner",
+      "traduccion": "esquina",
+      "ipa": "/ˈkɔːnə/",
+      "aprox": "kórna",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "corners",
+      "ejemplo": "Turn left at the corner.",
+      "ejemplo_es": "Gira a la izquierda en la esquina."
+    },
+    {
+      "palabra": "bridge",
+      "traduccion": "puente",
+      "ipa": "/brɪdʒ/",
+      "aprox": "bridzh",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "bridges",
+      "ejemplo": "Walk across the bridge.",
+      "ejemplo_es": "Camina cruzando el puente."
+    },
+    {
+      "palabra": "square",
+      "traduccion": "plaza",
+      "ipa": "/skweə/",
+      "aprox": "skuea",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "squares",
+      "ejemplo": "The cafe is on the main square.",
+      "ejemplo_es": "El café está en la plaza principal."
+    },
+    {
+      "palabra": "avenue",
+      "traduccion": "avenida",
+      "ipa": "/ˈævənjuː/",
+      "aprox": "áveniu",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "avenues",
+      "ejemplo": "This avenue is very wide.",
+      "ejemplo_es": "Esta avenida es muy ancha."
+    },
+    {
+      "palabra": "crosswalk",
+      "traduccion": "paso de peatones",
+      "ipa": "/ˈkrɒswɔːk/",
+      "aprox": "krósuok",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "crosswalks",
+      "ejemplo": "Use the crosswalk safely.",
+      "ejemplo_es": "Usa el paso de peatones con seguridad."
+    },
+    {
+      "palabra": "traffic light",
+      "traduccion": "semáforo",
+      "ipa": "/ˈtræfɪk laɪt/",
+      "aprox": "tráfik lait",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "traffic lights",
+      "ejemplo": "Stop at the traffic light.",
+      "ejemplo_es": "Para en el semáforo."
+    },
+    {
+      "palabra": "underground",
+      "traduccion": "metro (UK)",
+      "ipa": "/ˌʌndəˈɡraʊnd/",
+      "aprox": "andergraund",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I take the underground every day.",
+      "ejemplo_es": "Cojo el metro todos los días."
+    },
+    {
+      "palabra": "tram",
+      "traduccion": "tranvía",
+      "ipa": "/træm/",
+      "aprox": "tram",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "trams",
+      "ejemplo": "The tram stops near the museum.",
+      "ejemplo_es": "El tranvía para cerca del museo."
+    },
+    {
+      "palabra": "bus stop",
+      "traduccion": "parada de autobús",
+      "ipa": "/ˈbʌs stɒp/",
+      "aprox": "bas stop",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "bus stops",
+      "ejemplo": "The bus stop is opposite the bank.",
+      "ejemplo_es": "La parada de autobús está enfrente del banco."
+    },
+    {
+      "palabra": "museum",
+      "traduccion": "museo",
+      "ipa": "/mjuːˈziːəm/",
+      "aprox": "miuzíam",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "museums",
+      "ejemplo": "The museum opens at ten.",
+      "ejemplo_es": "El museo abre a las diez."
+    },
+    {
+      "palabra": "library",
+      "traduccion": "biblioteca",
+      "ipa": "/ˈlaɪbrəri/",
+      "aprox": "láibreri",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "libraries",
+      "ejemplo": "She studies at the library.",
+      "ejemplo_es": "Ella estudia en la biblioteca."
+    },
+    {
+      "palabra": "pharmacy",
+      "traduccion": "farmacia",
+      "ipa": "/ˈfɑːməsi/",
+      "aprox": "fármasi",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "pharmacies",
+      "ejemplo": "Is there a pharmacy nearby?",
+      "ejemplo_es": "¿Hay una farmacia cerca?"
+    },
+    {
+      "palabra": "straight",
+      "traduccion": "recto / derecho",
+      "ipa": "/streɪt/",
+      "aprox": "streit",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Go straight for two blocks.",
+      "ejemplo_es": "Sigue recto dos manzanas."
+    },
+    {
+      "palabra": "opposite",
+      "traduccion": "enfrente de",
+      "ipa": "/ˈɒpəzɪt/",
+      "aprox": "ópozit",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The hotel is opposite the park.",
+      "ejemplo_es": "El hotel está enfrente del parque."
+    },
+    {
+      "palabra": "between",
+      "traduccion": "entre",
+      "ipa": "/bɪˈtwiːn/",
+      "aprox": "bituín",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The shop is between two banks.",
+      "ejemplo_es": "La tienda está entre dos bancos."
+    },
+    {
+      "palabra": "across",
+      "traduccion": "al otro lado / cruzando",
+      "ipa": "/əˈkrɒs/",
+      "aprox": "akrós",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Walk across the square.",
+      "ejemplo_es": "Cruza la plaza caminando."
+    },
+    {
+      "palabra": "past",
+      "traduccion": "pasando de largo",
+      "ipa": "/pɑːst/",
+      "aprox": "past",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Go past the museum.",
+      "ejemplo_es": "Pasa de largo el museo."
+    },
+    {
+      "palabra": "crossroads",
+      "traduccion": "cruce",
+      "ipa": "/ˈkrɒsrəʊdz/",
+      "aprox": "krósrouds",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "crossroads",
+      "ejemplo": "Turn left at the crossroads.",
+      "ejemplo_es": "Gira a la izquierda en el cruce."
+    },
+    {
+      "palabra": "nearby",
+      "traduccion": "cerca / cercano",
+      "ipa": "/ˌnɪəˈbaɪ/",
+      "aprox": "niabái",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "There is a nice cafe nearby.",
+      "ejemplo_es": "Hay un café bonito cerca."
+    },
+    {
+      "palabra": "distance",
+      "traduccion": "distancia",
+      "ipa": "/ˈdɪstəns/",
+      "aprox": "dístans",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "distances",
+      "ejemplo": "It is a short distance on foot.",
+      "ejemplo_es": "Es una distancia corta a pie."
+    }
+  ],
+  "glosario_extra": {
+    "blocks": {
+      "traduccion": "manzanas / cuadras",
+      "ipa": "/blɒks/",
+      "aprox": "bloks"
+    },
+    "on foot": {
+      "traduccion": "a pie",
+      "ipa": "/ɒn fʊt/",
+      "aprox": "on fut"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Excuse me, how do I get to the museum?",
+      "es": "Disculpe, ¿cómo llego al museo?",
+      "es_alt": [
+        "Perdone, ¿cómo se va al museo?"
+      ],
+      "ipa": "/ɪkˈskjuːz miː haʊ duː aɪ ɡet tuː ðə mjuːˈziːəm/",
+      "aprox": "ikskiúz mi jau du ai get tu de miuzíam"
+    },
+    {
+      "objetivo": "Go straight until the traffic light.",
+      "es": "Sigue recto hasta el semáforo.",
+      "es_alt": [
+        "Ve derecho hasta el semáforo."
+      ],
+      "ipa": "/ɡəʊ streɪt ʌnˈtɪl ðə ˈtræfɪk laɪt/",
+      "aprox": "gou streit antíl de tráfik lait"
+    },
+    {
+      "objetivo": "Turn left at the corner.",
+      "es": "Gira a la izquierda en la esquina.",
+      "es_alt": [
+        "Dobla a la izquierda en la esquina."
+      ],
+      "ipa": "/tɜːn left æt ðə ˈkɔːnə/",
+      "aprox": "tern left at de kórna"
+    },
+    {
+      "objetivo": "Turn right after the bridge.",
+      "es": "Gira a la derecha después del puente.",
+      "es_alt": [
+        "Dobla a la derecha tras el puente."
+      ],
+      "ipa": "/tɜːn raɪt ˈɑːftə ðə brɪdʒ/",
+      "aprox": "tern rait áfta de bridzh"
+    },
+    {
+      "objetivo": "The library is opposite the square.",
+      "es": "La biblioteca está enfrente de la plaza.",
+      "es_alt": [
+        "La biblioteca queda frente a la plaza."
+      ],
+      "ipa": "/ðə ˈlaɪbrəri ɪz ˈɒpəzɪt ðə skweə/",
+      "aprox": "de láibreri iz ópozit de skuea"
+    },
+    {
+      "objetivo": "The pharmacy is between the bank and the cafe.",
+      "es": "La farmacia está entre el banco y la cafetería.",
+      "es_alt": [
+        "La farmacia queda entre el banco y el café."
+      ],
+      "ipa": "/ðə ˈfɑːməsi ɪz bɪˈtwiːn ðə bæŋk ænd ðə ˈkæfeɪ/",
+      "aprox": "de fármasi iz bituín de bank and de kaféi"
+    },
+    {
+      "objetivo": "Take the underground to the city centre.",
+      "es": "Coge el metro hasta el centro.",
+      "es_alt": [
+        "Toma el metro al centro de la ciudad."
+      ],
+      "ipa": "/teɪk ði ˌʌndəˈɡraʊnd tuː ðə ˈsɪti ˈsentə/",
+      "aprox": "teik di andergraund tu de síti sénta"
+    },
+    {
+      "objetivo": "Where is the nearest bus stop?",
+      "es": "¿Dónde está la parada de autobús más cercana?",
+      "es_alt": [
+        "¿Dónde queda la parada de bus más próxima?"
+      ],
+      "ipa": "/weə ɪz ðə ˈnɪərɪst ˈbʌs stɒp/",
+      "aprox": "uea iz de níarist bas stop"
+    },
+    {
+      "objetivo": "Walk across the crosswalk carefully.",
+      "es": "Cruza por el paso de peatones con cuidado.",
+      "es_alt": [
+        "Camina por el paso de cebra con cuidado."
+      ],
+      "ipa": "/wɔːk əˈkrɒs ðə ˈkrɒswɔːk ˈkeəfəli/",
+      "aprox": "uok akrós de krósuok kéafali"
+    },
+    {
+      "objetivo": "Go past the square and keep walking.",
+      "es": "Pasa la plaza y sigue caminando.",
+      "es_alt": [
+        "Pasa de largo la plaza y continúa andando."
+      ],
+      "ipa": "/ɡəʊ pɑːst ðə skweə ænd kiːp ˈwɔːkɪŋ/",
+      "aprox": "gou past de skuea and kip uóking"
+    },
+    {
+      "objetivo": "Is the museum far from here?",
+      "es": "¿Está el museo lejos de aquí?",
+      "es_alt": [
+        "¿Queda lejos el museo?"
+      ],
+      "ipa": "/ɪz ðə mjuːˈziːəm fɑː frɒm hɪə/",
+      "aprox": "iz de miuzíam far from jia"
+    },
+    {
+      "objetivo": "No, it is a short distance on foot.",
+      "es": "No, es una distancia corta a pie.",
+      "es_alt": [
+        "No, está muy cerca caminando."
+      ],
+      "ipa": "/nəʊ ɪt ɪz ə ʃɔːt ˈdɪstəns ɒn fʊt/",
+      "aprox": "nou it iz a short dístans on fut"
+    },
+    {
+      "objetivo": "The tram stops right on this avenue.",
+      "es": "El tranvía para justo en esta avenida.",
+      "es_alt": [
+        "El tranvía se detiene en esta avenida."
+      ],
+      "ipa": "/ðə træm stɒps raɪt ɒn ðɪs ˈævənjuː/",
+      "aprox": "de tram stops rait on dis áveniu"
+    },
+    {
+      "objetivo": "Is there a pharmacy nearby?",
+      "es": "¿Hay una farmacia cerca?",
+      "es_alt": [
+        "¿Hay alguna farmacia por aquí?"
+      ],
+      "ipa": "/ɪz ðeə ə ˈfɑːməsi ˌnɪəˈbaɪ/",
+      "aprox": "iz dea a fármasi niabái"
+    },
+    {
+      "objetivo": "She turns right at the library.",
+      "es": "Ella gira a la derecha en la biblioteca.",
+      "es_alt": [
+        "Dobla a la derecha junto a la biblioteca."
+      ],
+      "ipa": "/ʃiː tɜːnz raɪt æt ðə ˈlaɪbrəri/",
+      "aprox": "shi ternz rait at de láibreri"
+    },
+    {
+      "objetivo": "We take the tram when it rains.",
+      "es": "Cogemos el tranvía cuando llueve.",
+      "es_alt": [
+        "Tomamos el tranvía si llueve."
+      ],
+      "ipa": "/wiː teɪk ðə træm wen ɪt reɪnz/",
+      "aprox": "ui teik de tram uen it reinz"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "to turn",
+      "frase_con_hueco": "She ___ left at the corner.",
+      "respuesta": "turns",
+      "solucion_es": "Ella gira a la izquierda en la esquina."
+    },
+    {
+      "infinitivo": "to turn",
+      "frase_con_hueco": "___ right at the traffic light.",
+      "respuesta": "Turn",
+      "solucion_es": "Gira a la derecha en el semáforo."
+    },
+    {
+      "infinitivo": "to take",
+      "frase_con_hueco": "He ___ the underground to work.",
+      "respuesta": "takes",
+      "solucion_es": "Él coge el metro al trabajo."
+    },
+    {
+      "infinitivo": "to take",
+      "frase_con_hueco": "We ___ the tram near the square.",
+      "respuesta": "take",
+      "solucion_es": "Nosotros cogemos el tranvía cerca de la plaza."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "A 3ª persona",
+      "orden": "Cambia el sujeto a she",
+      "base": "I take the underground.",
+      "solucion": "She takes the underground.",
+      "solucion_es": "Ella coge el metro."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "The museum is far from here.",
+      "solucion": "The museum is not far from here.",
+      "solucion_es": "El museo no está lejos de aquí."
+    },
+    {
+      "etiqueta": "Imperativo",
+      "orden": "Convierte en indicación directa",
+      "base": "You turn left at the corner.",
+      "solucion": "Turn left at the corner.",
+      "solucion_es": "Gira a la izquierda en la esquina."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Dando indicaciones",
+      "pasos": [
+        {
+          "prompt_es": "Sigue recto.",
+          "solucion": "Go straight.",
+          "pista_es": "go + straight"
+        },
+        {
+          "prompt_es": "Gira a la izquierda en la esquina.",
+          "solucion": "Turn left at the corner.",
+          "pista_es": "turn left at the"
+        },
+        {
+          "prompt_es": "La biblioteca está enfrente de la plaza.",
+          "solucion": "The library is opposite the square.",
+          "pista_es": "opposite"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Un visitante te pregunta en Londres cómo llegar al museo o a la biblioteca.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Da una indicación con 'go straight' o 'turn left/right'",
+        "keywords": [
+          "straight",
+          "turn",
+          "left",
+          "right"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona una referencia urbana (corner, bridge, square, bus stop, underground)",
+        "keywords": [
+          "corner",
+          "bridge",
+          "square",
+          "bus stop",
+          "underground",
+          "opposite"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Excuse me! How do I get to the museum from here?",
+    "turnos_locales": [
+      "Got it! And is it a long distance on foot, or should I take the tram?",
+      "Thank you so much for your help!"
+    ],
+    "ejemplo_nativo": "Go straight until the traffic light, then turn left at the corner. The museum is opposite the square.",
+    "ejemplo_nativo_es": "Sigue recto hasta el semáforo y luego gira a la izquierda en la esquina. El museo está enfrente de la plaza."
+  },
+  "nodos": [
+    {
+      "id": "en-u19-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "en-u19-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "en-u19-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "en-u19-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "en-u19-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Un visitante te pregunta en Londres cómo llegar al museo o a la biblioteca.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Da una indicación con 'go straight' o 'turn left/right'",
+            "keywords": [
+              "straight",
+              "turn",
+              "left",
+              "right"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona una referencia urbana (corner, bridge, square, bus stop, underground)",
+            "keywords": [
+              "corner",
+              "bridge",
+              "square",
+              "bus stop",
+              "underground",
+              "opposite"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Excuse me! How do I get to the museum from here?",
+        "turnos_locales": [
+          "Got it! And is it a long distance on foot, or should I take the tram?",
+          "Thank you so much for your help!"
+        ],
+        "ejemplo_nativo": "Go straight until the traffic light, then turn left at the corner. The museum is opposite the square.",
+        "ejemplo_nativo_es": "Sigue recto hasta el semáforo y luego gira a la izquierda en la esquina. El museo está enfrente de la plaza."
+      }
+    }
+  ]
+}

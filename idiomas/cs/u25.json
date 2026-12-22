@@ -1,0 +1,684 @@
+{
+  "id": "cs-u25",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 25: Trabajo, estudios y tecnología",
+  "descripcion": "Universidad, exámenes, correo, ordenador, archivos, plazos y oficina con používat/posílat/psát/učit se.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para estudiar/aprender algo en checo usa 'učit se + acusativo': Učím se česky / Učím se na zkoušku (Estudio para el examen).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Verbo psát (escribir) y posílat (enviar)",
+        "formula": "píšu, píšeš, píše, píšeme · posílám, posíláš, posílá",
+        "ejemplos": [
+          "Píšu krátký e-mail. (Escribo un correo corto.)",
+          "Posílám ti soubor. (Te envío el archivo.)"
+        ],
+        "excepcion": "Psát cambia la raíz en presente: píšu (yo escribo), píšeme (escribimos)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Usar tecnología: používat",
+        "formula": "používám + acusativo (počítač, aplikaci, internet)",
+        "ejemplos": [
+          "Každý den používám počítač. (Uso el ordenador cada día.)",
+          "Používám tuhle aplikaci na češtinu. (Uso esta app para el checo.)"
+        ],
+        "excepcion": "El ordenador se dice 'počítač' (de počítat = calcular)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Estudiar y reuniones",
+        "formula": "učit se (aprender) · mít schůzku (tener reunión)",
+        "ejemplos": [
+          "Učím se na těžkou zkoušku. (Estudio para un examen difícil.)",
+          "Ve tři mám důležitou schůzku. (A las tres tengo una reunión importante.)"
+        ],
+        "excepcion": "'Učit' sin 'se' significa enseñar; 'učit se' significa aprender/estudiar."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "zatím",
+        "funcion": "mientras tanto / por ahora",
+        "uso": "Zatím pracuju z domova."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "psát",
+      "traduccion": "escribir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "píšu",
+          "ejemplo": "Píšu e-mail šéfovi."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "píšeš",
+          "ejemplo": "Komu píšeš?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "píše",
+          "ejemplo": "Ona píše zprávu."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "píšeme",
+          "ejemplo": "Píšeme projekt."
+        }
+      ]
+    },
+    {
+      "infinitivo": "posílat",
+      "traduccion": "enviar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "posílám",
+          "ejemplo": "Posílám soubor."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "posíláš",
+          "ejemplo": "Posíláš ten odkaz?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "posílá",
+          "ejemplo": "On posílá odpověď."
+        }
+      ]
+    },
+    {
+      "infinitivo": "používat",
+      "traduccion": "usar / utilizar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "používám",
+          "ejemplo": "Používám notebook."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "používáš",
+          "ejemplo": "Jaký program používáš?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "používá",
+          "ejemplo": "Ona používá tablet."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "počítač",
+      "traduccion": "ordenador",
+      "ipa": "/ˈpotʃiːtatʃ/",
+      "aprox": "póchiitach",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "počítače",
+      "ejemplo": "Můj počítač je velmi rychlý.",
+      "ejemplo_es": "Mi ordenador es muy rápido."
+    },
+    {
+      "palabra": "notebook",
+      "traduccion": "portátil",
+      "ipa": "/ˈnoutbuk/",
+      "aprox": "nóutbuk",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "notebooky",
+      "ejemplo": "Nosím notebook do kanceláře.",
+      "ejemplo_es": "Llevo el portátil a la oficina."
+    },
+    {
+      "palabra": "internet",
+      "traduccion": "internet",
+      "ipa": "/ˈɪntɛrnɛt/",
+      "aprox": "ínternet",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "Internet dnes funguje dobře.",
+      "ejemplo_es": "Internet funciona bien hoy."
+    },
+    {
+      "palabra": "heslo",
+      "traduccion": "contraseña",
+      "ipa": "/ˈɦɛslo/",
+      "aprox": "jéslo",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "hesla",
+      "ejemplo": "Jaké je heslo na wifi?",
+      "ejemplo_es": "¿Cuál es la contraseña del wifi?"
+    },
+    {
+      "palabra": "soubor",
+      "traduccion": "archivo / fichero",
+      "ipa": "/ˈsoubor/",
+      "aprox": "sóubor",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "soubory",
+      "ejemplo": "Posílám ti důležitý soubor.",
+      "ejemplo_es": "Te envío un archivo importante."
+    },
+    {
+      "palabra": "porada",
+      "traduccion": "reunión (de trabajo)",
+      "ipa": "/ˈporada/",
+      "aprox": "pórada",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "porady",
+      "ejemplo": "Porada začíná v deset.",
+      "ejemplo_es": "La reunión empieza a las diez."
+    },
+    {
+      "palabra": "schůzka",
+      "traduccion": "reunión / cita",
+      "ipa": "/ˈsxuːska/",
+      "aprox": "sjúuska",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "schůzky",
+      "ejemplo": "V deset začíná krátká schůzka.",
+      "ejemplo_es": "A las diez empieza una reunión corta."
+    },
+    {
+      "palabra": "projekt",
+      "traduccion": "proyecto",
+      "ipa": "/ˈprojɛkt/",
+      "aprox": "próyekt",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "projekty",
+      "ejemplo": "Pracujeme na novém projektu — ten projekt je velký.",
+      "ejemplo_es": "Trabajamos en un proyecto nuevo — el proyecto es grande."
+    },
+    {
+      "palabra": "smlouva",
+      "traduccion": "contrato",
+      "ipa": "/ˈsmlouva/",
+      "aprox": "smlóuva",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "smlouvy",
+      "ejemplo": "Nová smlouva je na stole.",
+      "ejemplo_es": "El contrato nuevo está en la mesa."
+    },
+    {
+      "palabra": "šéf",
+      "traduccion": "jefe",
+      "ipa": "/ʃɛːf/",
+      "aprox": "sheef",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "šéfové",
+      "ejemplo": "Náš šéf je dnes v Brně.",
+      "ejemplo_es": "Nuestro jefe está hoy en Brno."
+    },
+    {
+      "palabra": "univerzita",
+      "traduccion": "universidad",
+      "ipa": "/ˈunɪvɛrzɪta/",
+      "aprox": "úniverzita",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "univerzity",
+      "ejemplo": "Univerzita je v centru města.",
+      "ejemplo_es": "La universidad está en el centro."
+    },
+    {
+      "palabra": "zkouška",
+      "traduccion": "examen",
+      "ipa": "/ˈskouʃka/",
+      "aprox": "skóushka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "zkoušky",
+      "ejemplo": "Zítra mě čeká těžká zkouška.",
+      "ejemplo_es": "Mañana me espera un examen difícil."
+    },
+    {
+      "palabra": "tiskárna",
+      "traduccion": "impresora",
+      "ipa": "/ˈcɪskaːrna/",
+      "aprox": "tískaarna",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "tiskárny",
+      "ejemplo": "Tiskárna zase nefunguje.",
+      "ejemplo_es": "La impresora vuelve a no funcionar."
+    },
+    {
+      "palabra": "termín",
+      "traduccion": "plazo / fecha límite",
+      "ipa": "/ˈtɛrmiːn/",
+      "aprox": "térmiin",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "termíny",
+      "ejemplo": "Kdy je termín pro projekt?",
+      "ejemplo_es": "¿Cuándo es el plazo para el proyecto?"
+    },
+    {
+      "palabra": "klávesnice",
+      "traduccion": "teclado",
+      "ipa": "/ˈklaːvɛsɲɪtsɛ/",
+      "aprox": "kláavesñitse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "klávesnice",
+      "ejemplo": "Moje klávesnice je úplně nová.",
+      "ejemplo_es": "Mi teclado es totalmente nuevo."
+    },
+    {
+      "palabra": "aplikace",
+      "traduccion": "aplicación / app",
+      "ipa": "/ˈaplɪkatsɛ/",
+      "aprox": "áplikatse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "aplikace",
+      "ejemplo": "Tahle aplikace je skvělá.",
+      "ejemplo_es": "Esta aplicación es genial."
+    },
+    {
+      "palabra": "telefonovat",
+      "traduccion": "llamar por teléfono",
+      "ipa": "/ˈtɛlɛfonovat/",
+      "aprox": "téléfonovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím ještě telefonovat šéfovi.",
+      "ejemplo_es": "Todavía tengo que llamar al jefe."
+    },
+    {
+      "palabra": "posílat",
+      "traduccion": "enviar",
+      "ipa": "/ˈposiːlat/",
+      "aprox": "pósiilat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžu posílat soubory online.",
+      "ejemplo_es": "Puedo enviar archivos online."
+    },
+    {
+      "palabra": "používat",
+      "traduccion": "usar",
+      "ipa": "/ˈpouʒiːvat/",
+      "aprox": "póuzhiivat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci používat nový program.",
+      "ejemplo_es": "Quiero usar un programa nuevo."
+    },
+    {
+      "palabra": "zatím",
+      "traduccion": "por ahora / de momento",
+      "ipa": "/ˈzaciːm/",
+      "aprox": "zátiim",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zatím pracuju z domova.",
+      "ejemplo_es": "Por ahora trabajo desde casa."
+    }
+  ],
+  "glosario_extra": {
+    "funguje": {
+      "traduccion": "funciona",
+      "ipa": "/ˈfuŋɡujɛ/",
+      "aprox": "fúnguye"
+    },
+    "těžký": {
+      "traduccion": "difícil / pesado",
+      "ipa": "/ˈcɛʃkiː/",
+      "aprox": "tiéshkii"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Každý den používám počítač.",
+      "es": "Uso el ordenador cada día.",
+      "es_alt": [
+        "Todos los días utilizo el ordenador."
+      ],
+      "ipa": "/ˈkaʒdiː dɛn ˈpouʒiːvaːm ˈpotʃiːtatʃ/",
+      "aprox": "kázhdii den póuzhiivaam póchiitach"
+    },
+    {
+      "objetivo": "Píšu krátkou zprávu kolegovi.",
+      "es": "Escribo un mensaje corto a mi compañero.",
+      "es_alt": [
+        "Le escribo un mensaje breve al colega."
+      ],
+      "ipa": "/ˈpiːʃu ˈkraːtkou ˈspraːvu ˈkolɛɡovɪ/",
+      "aprox": "píishu kráatkou spraavu kólegovi"
+    },
+    {
+      "objetivo": "Posílám ti ten důležitý soubor.",
+      "es": "Te envío ese archivo importante.",
+      "es_alt": [
+        "Ahí te mando el fichero importante."
+      ],
+      "ipa": "/ˈposiːlaːm cɪ tɛn ˈduːlɛʒɪtiː ˈsoubor/",
+      "aprox": "pósiilaam ti ten dúulezhitii sóubor"
+    },
+    {
+      "objetivo": "Jaké je heslo na wifi?",
+      "es": "¿Cuál es la contraseña del wifi?",
+      "es_alt": [
+        "¿Qué clave tiene el wifi?"
+      ],
+      "ipa": "/ˈjakɛː jɛ ˈɦɛslo na ˈvɪfɪ/",
+      "aprox": "yáke ye jéslo na vífi"
+    },
+    {
+      "objetivo": "Ve dvě hodiny mám schůzku.",
+      "es": "A las dos tengo una reunión.",
+      "es_alt": [
+        "Tengo reunión a las dos."
+      ],
+      "ipa": "/vɛ dvjɛ ˈɦoɟɪnɪ maːm ˈsxuːsku/",
+      "aprox": "ve dvie jódini maam sjúusku"
+    },
+    {
+      "objetivo": "Zatím pracuju z domova.",
+      "es": "Por ahora trabajo desde casa.",
+      "es_alt": [
+        "De momento teletrabajo."
+      ],
+      "ipa": "/ˈzaciːm ˈpratsuju z ˈdomova/",
+      "aprox": "zátiim prátsuju z dómova"
+    },
+    {
+      "objetivo": "Učím se na těžkou zkoušku.",
+      "es": "Estudio para un examen difícil.",
+      "es_alt": [
+        "Me preparo para un examen duro."
+      ],
+      "ipa": "/ˈutʃiːm sɛ na ˈcɛʃkou ˈskouʃku/",
+      "aprox": "úchiim se na tiéshkou skóushku"
+    },
+    {
+      "objetivo": "Kdy je termín pro náš projekt?",
+      "es": "¿Cuándo es el plazo para nuestro proyecto?",
+      "es_alt": [
+        "¿Cuál es la fecha límite del proyecto?"
+      ],
+      "ipa": "/ɡdɛ jɛ ˈtɛrmiːn pro naːʃ ˈprojɛkt/",
+      "aprox": "gdi ye térmiin pro naash próyekt"
+    },
+    {
+      "objetivo": "Internet v kanceláři nefunguje.",
+      "es": "Internet en la oficina no funciona.",
+      "es_alt": [
+        "No va internet en la oficina."
+      ],
+      "ipa": "/ˈɪntɛrnɛt f ˈkantsɛlaːr̝ɪ ˈnɛfuŋɡujɛ/",
+      "aprox": "ínternet f kántselaarzhii néfunguye"
+    },
+    {
+      "objetivo": "Můj kolega studuje na univerzitě.",
+      "es": "Mi compañero estudia en la universidad.",
+      "es_alt": [
+        "Mi colega va a la universidad."
+      ],
+      "ipa": "/muːj ˈkolɛɡa ˈstudujɛ na ˈunɪvɛrzɪcɛ/",
+      "aprox": "muuy kólega stúduye na úniverzitie"
+    },
+    {
+      "objetivo": "Čekám ještě na odpověď šéfa.",
+      "es": "Todavía espero la respuesta del jefe.",
+      "es_alt": [
+        "Aún aguardo respuesta de mi jefe."
+      ],
+      "ipa": "/ˈtʃɛkaːm ˈjɛʃcɛ na ˈotpoʋjɛc ˈʃɛːfa/",
+      "aprox": "chékaam yéshtie na ótpoviet shéefa"
+    },
+    {
+      "objetivo": "Tahle aplikace je velmi užitečná.",
+      "es": "Esta aplicación es muy útil.",
+      "es_alt": [
+        "Qué práctica es esta app."
+      ],
+      "ipa": "/ˈtaɦlɛ ˈaplɪkatsɛ jɛ ˈvɛlmɪ ˈuʒɪtɛtʃnaː/",
+      "aprox": "tájle áplikatse ye vélmi úzhitechnaa"
+    },
+    {
+      "objetivo": "Mám dnes ještě dva úkoly.",
+      "es": "Todavía tengo dos tareas hoy.",
+      "es_alt": [
+        "Me quedan dos tareas hoy."
+      ],
+      "ipa": "/maːm dnɛs ˈjɛʃcɛ dva ˈuːkolɪ/",
+      "aprox": "maam dnes yéshtie dva úukoli"
+    },
+    {
+      "objetivo": "Nosím notebook každý den do školy.",
+      "es": "Llevo el portátil cada día a clase.",
+      "es_alt": [
+        "Todos los días traigo el portátil."
+      ],
+      "ipa": "/ˈnosiːm ˈnoutbuk ˈkaʒdiː dɛn do ˈʃkolɪ/",
+      "aprox": "nósiim nóutbuk kázhdii den do shkóli"
+    },
+    {
+      "objetivo": "Píšeme spolu nový projekt.",
+      "es": "Escribimos juntos un proyecto nuevo.",
+      "es_alt": [
+        "Redactamos un proyecto juntos."
+      ],
+      "ipa": "/ˈpiːʃɛmɛ ˈspolu ˈnoviː ˈprojɛkt/",
+      "aprox": "píisheme spólu nóvii próyekt"
+    },
+    {
+      "objetivo": "Používáš tuhle aplikaci každý den?",
+      "es": "¿Usas esta aplicación todos los días?",
+      "es_alt": [
+        "¿Utilizas esta app a diario?"
+      ],
+      "ipa": "/ˈpouʒiːvaːʃ ˈtuɦlɛ ˈaplɪkatsɪ ˈkaʒdiː dɛn/",
+      "aprox": "póuzhiivaash tújle áplikatsi kázhdii den"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "psát",
+      "frase_con_hueco": "Právě ___ zprávu.",
+      "respuesta": "píšu",
+      "solucion_es": "Ahora mismo escribo un mensaje."
+    },
+    {
+      "infinitivo": "psát",
+      "frase_con_hueco": "Ona ___ nový projekt.",
+      "respuesta": "píše",
+      "solucion_es": "Ella escribe un proyecto nuevo."
+    },
+    {
+      "infinitivo": "posílat",
+      "frase_con_hueco": "___ ti ten soubor.",
+      "respuesta": "Posílám",
+      "solucion_es": "Te envío ese archivo."
+    },
+    {
+      "infinitivo": "používat",
+      "frase_con_hueco": "Každý den ___ počítač.",
+      "respuesta": "používám",
+      "solucion_es": "Uso el ordenador cada día."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "Píšu projekt.",
+      "solucion": "Píšeme projekt.",
+      "solucion_es": "Escribimos el proyecto."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "Používám ten program.",
+      "solucion": "Nepoužívám ten program.",
+      "solucion_es": "No uso ese programa."
+    },
+    {
+      "etiqueta": "A 3ª persona",
+      "orden": "Cambia el sujeto a on",
+      "base": "Posílám odpověď.",
+      "solucion": "Posílá odpověď.",
+      "solucion_es": "Él envía la respuesta."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "En la oficina",
+      "pasos": [
+        {
+          "prompt_es": "Escribo un mensaje.",
+          "solucion": "Píšu zprávu.",
+          "pista_es": "píšu"
+        },
+        {
+          "prompt_es": "Te envío el archivo.",
+          "solucion": "Posílám ti soubor.",
+          "pista_es": "posílám ti"
+        },
+        {
+          "prompt_es": "Tengo una reunión.",
+          "solucion": "Mám schůzku.",
+          "pista_es": "mám schůzku"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero de trabajo en checo sobre un proyecto y una reunión.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona qué estás haciendo ('píšu', 'posílám', 'používám', 'pracuju')",
+        "keywords": [
+          "píšu",
+          "posílám",
+          "používám",
+          "pracuju",
+          "soubor",
+          "zprávu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta o confirma la reunión o plazo ('schůzka', 'termín', 'projekt')",
+        "keywords": [
+          "schůzka",
+          "schůzku",
+          "termín",
+          "projekt"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Jak jde náš nový projekt? Už máš hotový ten soubor?",
+    "turnos_locales": [
+      "Výborně! Pošli mi ho prosím ještě před schůzkou.",
+      "Díky moc, tak se vidíme na schůzce!"
+    ],
+    "ejemplo_nativo": "Ahoj! Zatím píšu poslední úkol a hned ti posílám soubor. Kdy přesně začíná schůzka?",
+    "ejemplo_nativo_es": "¡Hola! Por ahora estoy escribiendo la última tarea y enseguida te envío el archivo. ¿Cuándo empieza exactamente la reunión?"
+  },
+  "nodos": [
+    {
+      "id": "cs-u25-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u25-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u25-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u25-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u25-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero de trabajo en checo sobre un proyecto y una reunión.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona qué estás haciendo ('píšu', 'posílám', 'používám', 'pracuju')",
+            "keywords": [
+              "píšu",
+              "posílám",
+              "používám",
+              "pracuju",
+              "soubor",
+              "zprávu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta o confirma la reunión o plazo ('schůzka', 'termín', 'projekt')",
+            "keywords": [
+              "schůzka",
+              "schůzku",
+              "termín",
+              "projekt"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Jak jde náš nový projekt? Už máš hotový ten soubor?",
+        "turnos_locales": [
+          "Výborně! Pošli mi ho prosím ještě před schůzkou.",
+          "Díky moc, tak se vidíme na schůzce!"
+        ],
+        "ejemplo_nativo": "Ahoj! Zatím píšu poslední úkol a hned ti posílám soubor. Kdy přesně začíná schůzka?",
+        "ejemplo_nativo_es": "¡Hola! Por ahora estoy escribiendo la última tarea y enseguida te envío el archivo. ¿Cuándo empieza exactamente la reunión?"
+      }
+    }
+  ]
+}

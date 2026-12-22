@@ -1,0 +1,658 @@
+{
+  "id": "cs-u26",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 26: Viajes, trenes y alojamiento",
+  "descripcion": "Billetes, maletas, retrasos, andenes (nástupiště), reservas de hotel y horarios con cestovat/rezervovat.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "En estaciones checas verás dos palabras clave: odjezd (salida) y příjezd (llegada), y nástupiště (andén).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Verbo cestovat (viajar)",
+        "formula": "cestuju, cestuješ, cestuje, cestujeme + instrumental (vlakem / letadlem)",
+        "ejemplos": [
+          "Rád cestuju vlakem. (Me gusta viajar en tren.)",
+          "Cestujeme po Česku. (Viajamos por Chequia.)"
+        ],
+        "excepcion": "Verbos en -ovat cambian -ovat por -uju/-uješ/-uje en presente (cestovat → cestuju, rezervovat → rezervuju)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Reservar alojamiento: rezervovat",
+        "formula": "rezervuju pokoj / jízdenku na + 2 noci",
+        "ejemplos": [
+          "Chci rezervovat pokoj na dvě noci. (Quiero reservar una habitación para dos noches.)",
+          "Mám rezervaci na jméno Novák. (Tengo reserva a nombre de Novák.)"
+        ],
+        "excepcion": "En recepción dirás 'Mám rezervaci' (acusativo de rezervace)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Andenes, retrasos y horarios",
+        "formula": "Vlak má zpoždění (El tren lleva retraso) · Z jakého nástupiště...?",
+        "ejemplos": [
+          "Vlak má deset minut zpoždění. (El tren tiene diez minutos de retraso.)",
+          "Odjezd je z třetího nástupiště. (La salida es desde el tercer andén.)"
+        ],
+        "excepcion": "Fíjate en 'zpoždění' (retraso): suena muy frecuente en megafonía."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "bohužel",
+        "funcion": "lamentar",
+        "uso": "Bohužel má náš vlak zpoždění."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "cestovat",
+      "traduccion": "viajar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "cestuju",
+          "ejemplo": "Často cestuju vlakem."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "cestuješ",
+          "ejemplo": "Kam cestuješ v létě?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "cestuje",
+          "ejemplo": "Ona cestuje ráda."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "cestujeme",
+          "ejemplo": "Cestujeme do Brna."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rezervovat",
+      "traduccion": "reservar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "rezervuju",
+          "ejemplo": "Rezervuju pokoj v hotelu."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "rezervuješ",
+          "ejemplo": "Rezervuješ jízdenku online?"
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "rezervujeme",
+          "ejemplo": "Rezervujeme stůl na večer."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "zavazadlo",
+      "traduccion": "equipaje / maleta",
+      "ipa": "/ˈzavazadlo/",
+      "aprox": "zavazadlo",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "zavazadla",
+      "ejemplo": "Moje zavazadlo je moc těžké.",
+      "ejemplo_es": "Mi equipaje pesa mucho."
+    },
+    {
+      "palabra": "kufr",
+      "traduccion": "maleta",
+      "ipa": "/ˈkufr̩/",
+      "aprox": "kúfr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "kufry",
+      "ejemplo": "Můj kufr je hodně těžký.",
+      "ejemplo_es": "Mi maleta es muy pesada."
+    },
+    {
+      "palabra": "přestup",
+      "traduccion": "transbordo",
+      "ipa": "/ˈpr̝ɛstup/",
+      "aprox": "pržéstup",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "přestupy",
+      "ejemplo": "V Brně máme jeden přestup.",
+      "ejemplo_es": "En Brno tenemos un transbordo."
+    },
+    {
+      "palabra": "hranice",
+      "traduccion": "frontera",
+      "ipa": "/ˈɦranɪtsɛ/",
+      "aprox": "jránitse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "hranice",
+      "ejemplo": "Hranice je blízko.",
+      "ejemplo_es": "La frontera está cerca."
+    },
+    {
+      "palabra": "jízdenka",
+      "traduccion": "billete (tren/bus)",
+      "ipa": "/ˈjiːzdɛŋka/",
+      "aprox": "yíizdenka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "jízdenky",
+      "ejemplo": "Jedna zpáteční jízdenka do Brna, prosím.",
+      "ejemplo_es": "Un billete de ida y vuelta a Brno, por favor."
+    },
+    {
+      "palabra": "letenka",
+      "traduccion": "billete de avión",
+      "ipa": "/ˈlɛtɛŋka/",
+      "aprox": "létenka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "letenky",
+      "ejemplo": "Letenka do Madridu je levná.",
+      "ejemplo_es": "El billete de avión a Madrid es barato."
+    },
+    {
+      "palabra": "odlet",
+      "traduccion": "salida (de vuelo)",
+      "ipa": "/ˈodlɛt/",
+      "aprox": "ódlet",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "odlety",
+      "ejemplo": "Odlet je v sedm ráno.",
+      "ejemplo_es": "La salida del vuelo es a las siete de la mañana."
+    },
+    {
+      "palabra": "nástupiště",
+      "traduccion": "andén",
+      "ipa": "/ˈnaːstupɪʃcɛ/",
+      "aprox": "náastupishtie",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "nástupiště",
+      "ejemplo": "Třetí nástupiště je vlevo.",
+      "ejemplo_es": "El tercer andén está a la izquierda."
+    },
+    {
+      "palabra": "odjezd",
+      "traduccion": "salida (transporte)",
+      "ipa": "/ˈodjɛst/",
+      "aprox": "ódyest",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "odjezdy",
+      "ejemplo": "Kdy je odjezd vlaku?",
+      "ejemplo_es": "¿Cuándo es la salida del tren?"
+    },
+    {
+      "palabra": "příjezd",
+      "traduccion": "llegada (transporte)",
+      "ipa": "/ˈpr̝iːjɛst/",
+      "aprox": "przhíiyest",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "příjezdy",
+      "ejemplo": "Příjezd do Vídně je v pět.",
+      "ejemplo_es": "La llegada a Viena es a las cinco."
+    },
+    {
+      "palabra": "zpoždění",
+      "traduccion": "retraso",
+      "ipa": "/ˈspoʒɟɛɲiː/",
+      "aprox": "spózhdiñii",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Náš vlak má bohužel zpoždění.",
+      "ejemplo_es": "Nuestro tren lleva retraso por desgracia."
+    },
+    {
+      "palabra": "průvodce",
+      "traduccion": "guía (persona o libro)",
+      "ipa": "/ˈpruːvottsɛ/",
+      "aprox": "prúuvottse",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "průvodci",
+      "ejemplo": "Náš průvodce mluví španělsky.",
+      "ejemplo_es": "Nuestro guía habla español."
+    },
+    {
+      "palabra": "recepce",
+      "traduccion": "recepción",
+      "ipa": "/ˈrɛtsɛptsɛ/",
+      "aprox": "rétseptse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "",
+      "ejemplo": "Recepce je otevřená nonstop.",
+      "ejemplo_es": "La recepción está abierta 24 horas."
+    },
+    {
+      "palabra": "ubytování",
+      "traduccion": "alojamiento",
+      "ipa": "/ˈubɪtovaːɲiː/",
+      "aprox": "úbitovañii",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Hledáme levné ubytování v centru.",
+      "ejemplo_es": "Buscamos alojamiento barato en el centro."
+    },
+    {
+      "palabra": "snídaně",
+      "traduccion": "desayuno",
+      "ipa": "/ˈsɲiːdaɲɛ/",
+      "aprox": "sñíidañe",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "",
+      "ejemplo": "Snídaně je v ceně pokoje.",
+      "ejemplo_es": "El desayuno está incluido en el precio."
+    },
+    {
+      "palabra": "dovolená",
+      "traduccion": "vacaciones",
+      "ipa": "/ˈdovolɛnaː/",
+      "aprox": "dóvolenaa",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "",
+      "ejemplo": "V srpnu začíná moje dovolená.",
+      "ejemplo_es": "En agosto empiezan mis vacaciones."
+    },
+    {
+      "palabra": "cestovat",
+      "traduccion": "viajar",
+      "ipa": "/ˈtsɛstovat/",
+      "aprox": "tséstovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rád chci cestovat po Evropě.",
+      "ejemplo_es": "Me gusta viajar por Europa."
+    },
+    {
+      "palabra": "rezervovat",
+      "traduccion": "reservar",
+      "ipa": "/ˈrɛzɛrvovat/",
+      "aprox": "rézervovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím rezervovat pokoj online.",
+      "ejemplo_es": "Tengo que reservar habitación online."
+    },
+    {
+      "palabra": "zpáteční",
+      "traduccion": "de ida y vuelta",
+      "ipa": "/ˈspaːtɛtʃɲiː/",
+      "aprox": "spáatechñii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prosím zpáteční jízdenku.",
+      "ejemplo_es": "Por favor un billete de ida y vuelta."
+    },
+    {
+      "palabra": "bohužel",
+      "traduccion": "por desgracia / lamentablemente",
+      "ipa": "/ˈboɦuʒɛl/",
+      "aprox": "bójuzhel",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Bohužel je hotel plný.",
+      "ejemplo_es": "Por desgracia el hotel está lleno."
+    }
+  ],
+  "glosario_extra": {
+    "plný": {
+      "traduccion": "lleno",
+      "ipa": "/ˈpl̩niː/",
+      "aprox": "plnii"
+    },
+    "cena": {
+      "traduccion": "precio",
+      "ipa": "/ˈtsɛna/",
+      "aprox": "tséna"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Rád cestuju vlakem po Česku.",
+      "es": "Me gusta viajar en tren por Chequia.",
+      "es_alt": [
+        "Disfruto viajando en tren por Chequia."
+      ],
+      "ipa": "/raːt ˈtsɛstuju ˈvlakɛm po ˈtʃɛsku/",
+      "aprox": "raat tséstuju vlákem po chésku"
+    },
+    {
+      "objetivo": "Prosím jednu zpáteční jízdenku do Brna.",
+      "es": "Un billete de ida y vuelta a Brno, por favor.",
+      "es_alt": [
+        "Quisiera ida y vuelta a Brno."
+      ],
+      "ipa": "/ˈprosiːm ˈjɛdnu ˈspaːtɛtʃɲiː ˈjiːzdɛŋku do ˈbr̩na/",
+      "aprox": "prósiim yédnu spáatechñii yíizdenku do brna"
+    },
+    {
+      "objetivo": "Z jakého nástupiště jede ten vlak?",
+      "es": "¿Desde qué andén sale ese tren?",
+      "es_alt": [
+        "¿De qué andén parte el tren?"
+      ],
+      "ipa": "/z ˈjakɛːɦo ˈnaːstupɪʃcɛ ˈjɛdɛ tɛn vlak/",
+      "aprox": "z yákejo náastupishtie yéde ten vlak"
+    },
+    {
+      "objetivo": "Bohužel má náš vlak zpoždění.",
+      "es": "Por desgracia nuestro tren lleva retraso.",
+      "es_alt": [
+        "Lamentablemente el tren viene retrasado."
+      ],
+      "ipa": "/ˈboɦuʒɛl maː naːʃ vlak ˈspoʒɟɛɲiː/",
+      "aprox": "bójuzhel maa naash vlak spózhdiñii"
+    },
+    {
+      "objetivo": "Mám rezervaci na dvě noci.",
+      "es": "Tengo una reserva para dos noches.",
+      "es_alt": [
+        "Reservé para dos noches."
+      ],
+      "ipa": "/maːm ˈrɛzɛrvatsɪ na dvjɛ ˈnotsɪ/",
+      "aprox": "maam rézervatsi na dvie nótsi"
+    },
+    {
+      "objetivo": "Je snídaně v ceně ubytování?",
+      "es": "¿Está el desayuno incluido en el alojamiento?",
+      "es_alt": [
+        "¿Incluye desayuno el precio?"
+      ],
+      "ipa": "/jɛ ˈsɲiːdaɲɛ f ˈtsɛɲɛ ˈubɪtovaːɲiː/",
+      "aprox": "ye sñíidañe f tséñe úbitovañii"
+    },
+    {
+      "objetivo": "Tady je můj pas.",
+      "es": "Aquí está mi pasaporte.",
+      "es_alt": [
+        "Le entrego mi pasaporte."
+      ],
+      "ipa": "/ˈtadɪ jɛ muːj pas/",
+      "aprox": "tádi ye muuy pas"
+    },
+    {
+      "objetivo": "Kdy je odjezd na letiště?",
+      "es": "¿Cuándo es la salida al aeropuerto?",
+      "es_alt": [
+        "¿A qué hora salimos al aeropuerto?"
+      ],
+      "ipa": "/ɡdɪ jɛ ˈodjɛst na ˈlɛcɪʃcɛ/",
+      "aprox": "gdi ye ódyest na létishtie"
+    },
+    {
+      "objetivo": "Příjezd je přesně v osm večer.",
+      "es": "La llegada es exactamente a las ocho de la tarde.",
+      "es_alt": [
+        "Llegamos a las ocho en punto."
+      ],
+      "ipa": "/ˈpr̝iːjɛst jɛ ˈpr̝ɛsɲɛ v ˈosm̩ ˈvɛtʃɛr/",
+      "aprox": "przhíiyest ye przhésñe v osm vécher"
+    },
+    {
+      "objetivo": "Můj kufr je moc těžký.",
+      "es": "Mi maleta es demasiado pesada.",
+      "es_alt": [
+        "Pesa mucho mi maleta."
+      ],
+      "ipa": "/muːj ˈkufr̩ jɛ mots ˈcɛʃkiː/",
+      "aprox": "muuy kúfr ye mots tiéshkii"
+    },
+    {
+      "objetivo": "Cestuju raději jen s batohem.",
+      "es": "Prefiero viajar solo con mochila.",
+      "es_alt": [
+        "Viajo más cómodo con mochila."
+      ],
+      "ipa": "/ˈtsɛstuju ˈraɟɛjɪ jɛn z ˈbatoɦɛm/",
+      "aprox": "tséstuju rádieyi yen z bátojem"
+    },
+    {
+      "objetivo": "Rezervuju pokoj na recepci.",
+      "es": "Reservo la habitación en recepción.",
+      "es_alt": [
+        "Hago la reserva en la recepción."
+      ],
+      "ipa": "/ˈrɛzɛrvuju ˈpokoj na ˈrɛtsɛptsɪ/",
+      "aprox": "rézervuju pókoi na rétseptsi"
+    },
+    {
+      "objetivo": "Bohužel jsou všechny pokoje plné.",
+      "es": "Por desgracia todas las habitaciones están llenas.",
+      "es_alt": [
+        "Lamentablemente no quedan habitaciones."
+      ],
+      "ipa": "/ˈboɦuʒɛl jsou ˈfʃɛxnɪ ˈpokojɛ ˈpl̩nɛː/",
+      "aprox": "bójuzhel sou fshéjni pókoye plne"
+    },
+    {
+      "objetivo": "Moje letenka je na zítra ráno.",
+      "es": "Mi billete de avión es para mañana por la mañana.",
+      "es_alt": [
+        "Vuelo mañana temprano."
+      ],
+      "ipa": "/ˈmojɛ ˈlɛtɛŋka jɛ na ˈziːtra ˈraːno/",
+      "aprox": "móye létenka ye na zíitra ráano"
+    },
+    {
+      "objetivo": "Těším se na letní dovolenou.",
+      "es": "Tengo muchas ganas de las vacaciones de verano.",
+      "es_alt": [
+        "Espero con ilusión las vacaciones."
+      ],
+      "ipa": "/ˈcɛʃiːm sɛ na ˈlɛtɲiː ˈdovolɛnou/",
+      "aprox": "tiéshiim se na létñii dóvolenou"
+    },
+    {
+      "objetivo": "Cestujeme spolu do Vídně.",
+      "es": "Viajamos juntos a Viena.",
+      "es_alt": [
+        "Vamos juntos de viaje a Viena."
+      ],
+      "ipa": "/ˈtsɛstujɛmɛ ˈspolu do ˈviːdɲɛ/",
+      "aprox": "tséstuyeme spólu do víidñe"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "cestovat",
+      "frase_con_hueco": "Rád ___ vlakem.",
+      "respuesta": "cestuju",
+      "solucion_es": "Me gusta viajar en tren."
+    },
+    {
+      "infinitivo": "cestovat",
+      "frase_con_hueco": "My ___ do Brna.",
+      "respuesta": "cestujeme",
+      "solucion_es": "Nosotros viajamos a Brno."
+    },
+    {
+      "infinitivo": "rezervovat",
+      "frase_con_hueco": "___ pokoj na dvě noci.",
+      "respuesta": "Rezervuju",
+      "solucion_es": "Reservo una habitación para dos noches."
+    },
+    {
+      "infinitivo": "rezervovat",
+      "frase_con_hueco": "Ty ___ jízdenku online?",
+      "respuesta": "rezervuješ",
+      "solucion_es": "¿Reservas el billete online?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "Cestuju vlakem.",
+      "solucion": "Cestujeme vlakem.",
+      "solucion_es": "Viajamos en tren."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "Vlak má zpoždění.",
+      "solucion": "Vlak nemá zpoždění.",
+      "solucion_es": "El tren no lleva retraso."
+    },
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "Rezervuju hotel.",
+      "solucion": "Rezervujeme hotel.",
+      "solucion_es": "Reservamos un hotel."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "En la estación",
+      "pasos": [
+        {
+          "prompt_es": "Un billete a Brno.",
+          "solucion": "Jízdenku do Brna.",
+          "pista_es": "jízdenku"
+        },
+        {
+          "prompt_es": "El tren lleva retraso.",
+          "solucion": "Vlak má zpoždění.",
+          "pista_es": "má zpoždění"
+        },
+        {
+          "prompt_es": "Tengo una reserva.",
+          "solucion": "Mám rezervaci.",
+          "pista_es": "mám rezervaci"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Llegas a la recepción de un hotel en Praga para hacer el check-in.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di que tienes una reserva o quieres reservar ('Mám rezervaci' / 'Rezervuju')",
+        "keywords": [
+          "rezervaci",
+          "rezervuju",
+          "pokoj",
+          "pas"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta por el desayuno, precio o llaves ('snídaně', 'klíč', 'cena')",
+        "keywords": [
+          "snídaně",
+          "klíč",
+          "ceně",
+          "cena"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, vítejte v hotelu! Máte rezervaci?",
+    "turnos_locales": [
+      "Výborně, poprosím váš pas. Snídaně je v ceně od sedmi hodin.",
+      "Tady je váš klíč od pokoje. Přeji příjemný pobyt!"
+    ],
+    "ejemplo_nativo": "Dobrý den! Ano, mám rezervaci na dvě noci. Tady je můj pas. Je snídaně v ceně?",
+    "ejemplo_nativo_es": "¡Buenos días! Sí, tengo una reserva para dos noches. Aquí está mi pasaporte. ¿Está incluido el desayuno?"
+  },
+  "nodos": [
+    {
+      "id": "cs-u26-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u26-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u26-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u26-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u26-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Llegas a la recepción de un hotel en Praga para hacer el check-in.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di que tienes una reserva o quieres reservar ('Mám rezervaci' / 'Rezervuju')",
+            "keywords": [
+              "rezervaci",
+              "rezervuju",
+              "pokoj",
+              "pas"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta por el desayuno, precio o llaves ('snídaně', 'klíč', 'cena')",
+            "keywords": [
+              "snídaně",
+              "klíč",
+              "ceně",
+              "cena"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, vítejte v hotelu! Máte rezervaci?",
+        "turnos_locales": [
+          "Výborně, poprosím váš pas. Snídaně je v ceně od sedmi hodin.",
+          "Tady je váš klíč od pokoje. Přeji příjemný pobyt!"
+        ],
+        "ejemplo_nativo": "Dobrý den! Ano, mám rezervaci na dvě noci. Tady je můj pas. Je snídaně v ceně?",
+        "ejemplo_nativo_es": "¡Buenos días! Sí, tengo una reserva para dos noches. Aquí está mi pasaporte. ¿Está incluido el desayuno?"
+      }
+    }
+  ]
+}

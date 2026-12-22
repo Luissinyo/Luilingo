@@ -1,0 +1,681 @@
+{
+  "id": "cs-u22",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 22: Salud, cuerpo y farmacia",
+  "descripcion": "Partes del cuerpo, expresar dolor (bolí mě hlava), síntomas frecuentes y pedir ayuda en la farmacia.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para decir que te duele algo en checo usa: Bolí + pronombre acusativo (mě/tě/ho/ji) + parte del cuerpo (Bolí mě hlava).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expresar dolor con bolet",
+        "formula": "Bolí mě + parte del cuerpo (sing. o pl.)",
+        "ejemplos": [
+          "Bolí mě hlava. (Me duele la cabeza.)",
+          "Bolí mě záda. (Me duele la espalda.)"
+        ],
+        "excepcion": "Bolet usa 'bolí' tanto para singular como para plural (hlava / záda / zuby)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Cómo te sientes: cítit se",
+        "formula": "cítím se + adverbio (dobře / špatně / slabě)",
+        "ejemplos": [
+          "Cítím se špatně. (Me siento mal.)",
+          "Už se cítím lépe. (Ya me siento mejor.)"
+        ],
+        "excepcion": "Recuerda que 'se' va siempre en 2ª posición: 'Dnes se cítím lépe'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "En la farmacia (lékárna)",
+        "formula": "Potřebuju lék na + acusativo (kašel / teplotu)",
+        "ejemplos": [
+          "Máte něco na bolest hlavy? (¿Tiene algo para el dolor de cabeza?)",
+          "Musím odpočívat. (Tengo que descansar.)"
+        ],
+        "excepcion": "'Lék' (medicamento) y 'lékař' (médico) comparten la misma raíz."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "proto",
+        "funcion": "consecuencia",
+        "uso": "Mám horečku, proto zůstávám doma."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "bolet",
+      "traduccion": "doler",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "on/ona/ono (3ª sg.)",
+          "forma": "bolí",
+          "ejemplo": "Bolí mě hlava."
+        },
+        {
+          "persona": "oni (3ª pl.)",
+          "forma": "bolí",
+          "ejemplo": "Bolí mě nohy."
+        }
+      ]
+    },
+    {
+      "infinitivo": "cítit se",
+      "traduccion": "sentirse",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "cítím se",
+          "ejemplo": "Cítím se dobře."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "cítíš se",
+          "ejemplo": "Jak se cítíš?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "cítí se",
+          "ejemplo": "Ona se cítí lépe."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "cítíme se",
+          "ejemplo": "Cítíme se zdravě."
+        }
+      ]
+    },
+    {
+      "infinitivo": "odpočívat",
+      "traduccion": "descansar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "odpočívám",
+          "ejemplo": "Dnes doma odpočívám."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "odpočíváš",
+          "ejemplo": "Odpočíváš dost?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "odpočívá",
+          "ejemplo": "On teď odpočívá."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hlava",
+      "traduccion": "cabeza",
+      "ipa": "/ˈɦlava/",
+      "aprox": "jláva",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "hlavy",
+      "ejemplo": "Dnes mě bolí hlava.",
+      "ejemplo_es": "Hoy me duele la cabeza."
+    },
+    {
+      "palabra": "krk",
+      "traduccion": "garganta / cuello",
+      "ipa": "/kr̩k/",
+      "aprox": "krk",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "krky",
+      "ejemplo": "Bolí mě krk.",
+      "ejemplo_es": "Me duele la garganta."
+    },
+    {
+      "palabra": "záda",
+      "traduccion": "espalda",
+      "ipa": "/ˈzaːda/",
+      "aprox": "záada",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "záda",
+      "ejemplo": "Bolí mě záda po práci.",
+      "ejemplo_es": "Me duele la espalda tras el trabajo."
+    },
+    {
+      "palabra": "břicho",
+      "traduccion": "estómago / barriga",
+      "ipa": "/ˈbr̝ɪxo/",
+      "aprox": "brzhíjo",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "břicha",
+      "ejemplo": "Malé dítě bolí břicho.",
+      "ejemplo_es": "Al niño pequeño le duele la barriga."
+    },
+    {
+      "palabra": "ruka",
+      "traduccion": "mano / brazo",
+      "ipa": "/ˈruka/",
+      "aprox": "rúka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "ruce",
+      "ejemplo": "Moje ruka je studená.",
+      "ejemplo_es": "Mi mano está fría."
+    },
+    {
+      "palabra": "noha",
+      "traduccion": "pierna / pie",
+      "ipa": "/ˈnoɦa/",
+      "aprox": "nója",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "nohy",
+      "ejemplo": "Bolí mě pravá noha.",
+      "ejemplo_es": "Me duele la pierna derecha."
+    },
+    {
+      "palabra": "zub",
+      "traduccion": "diente / muela",
+      "ipa": "/zup/",
+      "aprox": "zup",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "zuby",
+      "ejemplo": "Bolí mě jeden zub.",
+      "ejemplo_es": "Me duele una muela."
+    },
+    {
+      "palabra": "horečka",
+      "traduccion": "fiebre",
+      "ipa": "/ˈɦorɛtʃka/",
+      "aprox": "jórechka",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "horečky",
+      "ejemplo": "Mám vysokou horečku — horečka je silná.",
+      "ejemplo_es": "Tengo fiebre alta — la fiebre es fuerte."
+    },
+    {
+      "palabra": "rýma",
+      "traduccion": "resfriado / mocos",
+      "ipa": "/ˈriːma/",
+      "aprox": "ríima",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "rýmy",
+      "ejemplo": "To je jen lehká rýma.",
+      "ejemplo_es": "Es solo un resfriado leve."
+    },
+    {
+      "palabra": "kašel",
+      "traduccion": "tos",
+      "ipa": "/ˈkaʃɛl/",
+      "aprox": "káshel",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "kašle",
+      "ejemplo": "Mám silný kašel.",
+      "ejemplo_es": "Tengo mucha tos."
+    },
+    {
+      "palabra": "lék",
+      "traduccion": "medicamento / medicina",
+      "ipa": "/lɛːk/",
+      "aprox": "leek",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "léky",
+      "ejemplo": "Potřebuju dobrý lék.",
+      "ejemplo_es": "Necesito un buen medicamento."
+    },
+    {
+      "palabra": "teploměr",
+      "traduccion": "termómetro",
+      "ipa": "/ˈtɛplomɲɛr/",
+      "aprox": "téplomñer",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "teploměry",
+      "ejemplo": "Máte doma teploměr?",
+      "ejemplo_es": "¿Tienes un termómetro en casa?"
+    },
+    {
+      "palabra": "lékař",
+      "traduccion": "médico",
+      "ipa": "/ˈlɛːkar̝/",
+      "aprox": "léekazh",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "lékaři",
+      "ejemplo": "Lékař říká, že musím ležet.",
+      "ejemplo_es": "El médico dice que tengo que guardar cama."
+    },
+    {
+      "palabra": "ordinace",
+      "traduccion": "consulta (médica)",
+      "ipa": "/ˈordɪnatsɛ/",
+      "aprox": "órdinatse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "ordinace",
+      "ejemplo": "Ordinace je otevřená od osmi.",
+      "ejemplo_es": "La consulta abre desde las ocho."
+    },
+    {
+      "palabra": "zdraví",
+      "traduccion": "salud",
+      "ipa": "/ˈzdraviː/",
+      "aprox": "zdrávii",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Zdraví je nejdůležitější.",
+      "ejemplo_es": "La salud es lo más importante."
+    },
+    {
+      "palabra": "nemocný",
+      "traduccion": "enfermo",
+      "ipa": "/ˈnɛmotsniː/",
+      "aprox": "némotsnii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "nemocní",
+      "ejemplo": "Dnes jsem trochu nemocný.",
+      "ejemplo_es": "Hoy estoy un poco enfermo."
+    },
+    {
+      "palabra": "zdravý",
+      "traduccion": "sano",
+      "ipa": "/ˈzdraviː/",
+      "aprox": "zdrávii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "zdraví",
+      "ejemplo": "Jsem už úplně zdravý.",
+      "ejemplo_es": "Ya estoy completamente sano."
+    },
+    {
+      "palabra": "kašlat",
+      "traduccion": "toser",
+      "ipa": "/ˈkaʃlat/",
+      "aprox": "káshlat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "V noci musím pořád kašlat.",
+      "ejemplo_es": "Por la noche tengo que toser todo el rato."
+    },
+    {
+      "palabra": "bolest",
+      "traduccion": "dolor",
+      "ipa": "/ˈbolɛst/",
+      "aprox": "bólest",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "bolesti",
+      "ejemplo": "Mám silnou bolest zad.",
+      "ejemplo_es": "Tengo un fuerte dolor de espalda."
+    },
+    {
+      "palabra": "proto",
+      "traduccion": "por eso",
+      "ipa": "/ˈproto/",
+      "aprox": "próto",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jsem nemocný, proto ležím doma.",
+      "ejemplo_es": "Estoy enfermo, por eso descanso en casa."
+    }
+  ],
+  "glosario_extra": {
+    "lépe": {
+      "traduccion": "mejor (adv.)",
+      "ipa": "/ˈlɛːpɛ/",
+      "aprox": "léepe"
+    },
+    "silný": {
+      "traduccion": "fuerte",
+      "ipa": "/ˈsɪlniː/",
+      "aprox": "sílnii"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Bolí mě hlava.",
+      "es": "Me duele la cabeza.",
+      "es_alt": [
+        "Tengo dolor de cabeza."
+      ],
+      "ipa": "/ˈboliː mɲɛ ˈɦlava/",
+      "aprox": "bólii mñe jláva"
+    },
+    {
+      "objetivo": "Bolí mě krk a mám kašel.",
+      "es": "Me duele la garganta y tengo tos.",
+      "es_alt": [
+        "Tengo dolor de garganta y tos."
+      ],
+      "ipa": "/ˈboliː mɲɛ kr̩k a maːm ˈkaʃɛl/",
+      "aprox": "bólii mñe krk a maam káshel"
+    },
+    {
+      "objetivo": "Jak se dnes cítíš?",
+      "es": "¿Cómo te sientes hoy?",
+      "es_alt": [
+        "¿Qué tal te encuentras hoy?"
+      ],
+      "ipa": "/jak sɛ dnɛs ˈtsiːciːʃ/",
+      "aprox": "yak se dnes tsíitiish"
+    },
+    {
+      "objetivo": "Cítím se trochu nemocný.",
+      "es": "Me siento un poco enfermo.",
+      "es_alt": [
+        "Me encuentro algo mal."
+      ],
+      "ipa": "/ˈtsiːciːm sɛ ˈtroxu ˈnɛmotsniː/",
+      "aprox": "tsíitiim se tróju némotsnii"
+    },
+    {
+      "objetivo": "Už se cítím lépe.",
+      "es": "Ya me siento mejor.",
+      "es_alt": [
+        "Ya me encuentro mejor."
+      ],
+      "ipa": "/uʃ sɛ ˈtsiːciːm ˈlɛːpɛ/",
+      "aprox": "ush se tsíitiim léepe"
+    },
+    {
+      "objetivo": "Kde je tady lékárna?",
+      "es": "¿Dónde hay una farmacia por aquí?",
+      "es_alt": [
+        "¿Dónde está la farmacia?"
+      ],
+      "ipa": "/ɡdɛ jɛ ˈtadɪ ˈlɛːkaːrna/",
+      "aprox": "gde ye tádi léekarna"
+    },
+    {
+      "objetivo": "Potřebuju lék na kašel.",
+      "es": "Necesito un medicamento para la tos.",
+      "es_alt": [
+        "Necesito medicina para la tos."
+      ],
+      "ipa": "/ˈpotr̝ɛbuju lɛːk na ˈkaʃɛl/",
+      "aprox": "pótrzhebuju leek na káshel"
+    },
+    {
+      "objetivo": "Mám rýmu, proto zůstávám doma.",
+      "es": "Tengo resfriado, por eso me quedo en casa.",
+      "es_alt": [
+        "Estoy resfriado y por eso me quedo en casa."
+      ],
+      "ipa": "/maːm ˈriːmu ˈproto ˈzuːstaːvaːm ˈdoma/",
+      "aprox": "maam ríimu próto zúustavam dóma"
+    },
+    {
+      "objetivo": "Bolí mě záda po dlouhé práci.",
+      "es": "Me duele la espalda tras un largo trabajo.",
+      "es_alt": [
+        "Tengo dolor de espalda después de trabajar."
+      ],
+      "ipa": "/ˈboliː mɲɛ ˈzaːda po ˈdlouɦɛː ˈpraːtsɪ/",
+      "aprox": "bólii mñe záada po dlóuje práatsi"
+    },
+    {
+      "objetivo": "Musím dnes hodně odpočívat.",
+      "es": "Hoy tengo que descansar mucho.",
+      "es_alt": [
+        "Debo descansar bastante hoy."
+      ],
+      "ipa": "/ˈmusiːm dnɛs ˈɦodɲɛ ˈotpotʃiːvat/",
+      "aprox": "músiim dnes jódñe ótpochivat"
+    },
+    {
+      "objetivo": "Lékař je v nemocnici.",
+      "es": "El médico está en el hospital.",
+      "es_alt": [
+        "El doctor está en el hospital."
+      ],
+      "ipa": "/ˈlɛːkar̝ jɛ v ˈnɛmotsɲɪtsɪ/",
+      "aprox": "léekazh ye v némotsnitsi"
+    },
+    {
+      "objetivo": "Bolí mě zub, musím k lékaři.",
+      "es": "Me duele una muela, tengo que ir al médico.",
+      "es_alt": [
+        "Tengo dolor de muelas, debo ir al doctor."
+      ],
+      "ipa": "/ˈboliː mɲɛ zup ˈmusiːm k ˈlɛːkar̝ɪ/",
+      "aprox": "bólii mñe zup músiim k léekazhi"
+    },
+    {
+      "objetivo": "Zdraví je opravdu důležité.",
+      "es": "La salud es realmente importante.",
+      "es_alt": [
+        "La salud importa mucho."
+      ],
+      "ipa": "/ˈzdraviː jɛ ˈopravdu ˈduːlɛʒɪtɛː/",
+      "aprox": "zdrávii ye ópravdu dúulezhite"
+    },
+    {
+      "objetivo": "Ona už je úplně zdravá.",
+      "es": "Ella ya está completamente sana.",
+      "es_alt": [
+        "Ya está totalmente recuperada."
+      ],
+      "ipa": "/ˈona uʃ jɛ ˈuːplɲɛ ˈzdravaː/",
+      "aprox": "óna ush ye úuplñe zdrávaa"
+    },
+    {
+      "objetivo": "Piju teplý čaj na bolest v krku.",
+      "es": "Bebo té caliente para el dolor de garganta.",
+      "es_alt": [
+        "Tomo té caliente para la garganta."
+      ],
+      "ipa": "/ˈpɪju ˈtɛpliː tʃaj na ˈbolɛst f kr̩ku/",
+      "aprox": "píyu téplii chai na bólest f krku"
+    },
+    {
+      "objetivo": "Bolí tě břicho?",
+      "es": "¿Te duele la barriga?",
+      "es_alt": [
+        "¿Te duele el estómago?"
+      ],
+      "ipa": "/ˈboliː cɛ ˈbr̝ɪxo/",
+      "aprox": "bólii tie brzhíjo"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "bolet",
+      "frase_con_hueco": "___ mě hlava.",
+      "respuesta": "Bolí",
+      "solucion_es": "Me duele la cabeza."
+    },
+    {
+      "infinitivo": "cítit se",
+      "frase_con_hueco": "Dnes se ___ dobře.",
+      "respuesta": "cítím",
+      "solucion_es": "Hoy me siento bien."
+    },
+    {
+      "infinitivo": "cítit se",
+      "frase_con_hueco": "Jak se ___?",
+      "respuesta": "cítíš",
+      "solucion_es": "¿Cómo te sientes?"
+    },
+    {
+      "infinitivo": "odpočívat",
+      "frase_con_hueco": "Dnes doma ___.",
+      "respuesta": "odpočívám",
+      "solucion_es": "Hoy descanso en casa."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo (nebolí)",
+      "base": "Bolí mě hlava.",
+      "solucion": "Nebolí mě hlava.",
+      "solucion_es": "No me duele la cabeza."
+    },
+    {
+      "etiqueta": "A 3ª persona",
+      "orden": "Cambia el sujeto a on",
+      "base": "Dnes doma odpočívám.",
+      "solucion": "Dnes doma odpočívá.",
+      "solucion_es": "Hoy él descansa en casa."
+    },
+    {
+      "etiqueta": "Pregunta",
+      "orden": "Pregunta con Jak se cítíš?",
+      "base": "Cítím se dobře.",
+      "solucion": "Jak se cítíš?",
+      "solucion_es": "¿Cómo te sientes?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "En la farmacia",
+      "pasos": [
+        {
+          "prompt_es": "Me duele la cabeza.",
+          "solucion": "Bolí mě hlava.",
+          "pista_es": "bolí mě"
+        },
+        {
+          "prompt_es": "Me siento mal.",
+          "solucion": "Cítím se špatně.",
+          "pista_es": "cítím se"
+        },
+        {
+          "prompt_es": "Necesito un medicamento.",
+          "solucion": "Potřebuju lék.",
+          "pista_es": "potřebuju lék"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Entras en una farmacia en Praga porque tienes dolor de cabeza o resfriado.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica qué te duele o qué síntoma tienes ('Bolí mě...', 'Mám kašel/rýmu')",
+        "keywords": [
+          "bolí",
+          "hlava",
+          "krk",
+          "kašel",
+          "rýmu",
+          "horečku",
+          "nemocný"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide un medicamento o di que necesitas descansar",
+        "keywords": [
+          "lék",
+          "odpočívat",
+          "prosím",
+          "potřebuju"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, v lékárně. Jak vám můžu pomoct?",
+    "turnos_locales": [
+      "Rozumím. Tady máte dobrý lék a pijte hodně teplého čaje.",
+      "Přeji brzké uzdravení! Na shledanou."
+    ],
+    "ejemplo_nativo": "Dobrý den, bolí mě hlava a mám kašel. Potřebuju nějaký dobrý lék, prosím.",
+    "ejemplo_nativo_es": "Buenos días, me duele la cabeza y tengo tos. Necesito algún buen medicamento, por favor."
+  },
+  "nodos": [
+    {
+      "id": "cs-u22-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u22-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u22-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u22-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u22-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Entras en una farmacia en Praga porque tienes dolor de cabeza o resfriado.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica qué te duele o qué síntoma tienes ('Bolí mě...', 'Mám kašel/rýmu')",
+            "keywords": [
+              "bolí",
+              "hlava",
+              "krk",
+              "kašel",
+              "rýmu",
+              "horečku",
+              "nemocný"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide un medicamento o di que necesitas descansar",
+            "keywords": [
+              "lék",
+              "odpočívat",
+              "prosím",
+              "potřebuju"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, v lékárně. Jak vám můžu pomoct?",
+        "turnos_locales": [
+          "Rozumím. Tady máte dobrý lék a pijte hodně teplého čaje.",
+          "Přeji brzké uzdravení! Na shledanou."
+        ],
+        "ejemplo_nativo": "Dobrý den, bolí mě hlava a mám kašel. Potřebuju nějaký dobrý lék, prosím.",
+        "ejemplo_nativo_es": "Buenos días, me duele la cabeza y tengo tos. Necesito algún buen medicamento, por favor."
+      }
+    }
+  ]
+}

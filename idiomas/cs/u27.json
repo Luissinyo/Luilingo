@@ -1,0 +1,666 @@
+{
+  "id": "cs-u27",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 27: Comparativos: más grande y mejor",
+  "descripcion": "Comparar opciones, ciudades y precios (lepší, horší, větší, menší, levnější, dražší + než).",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para comparar en checo usa el adjetivo comparativo (terminado en -ší / -ější) + než (que): Vlak je rychlejší než autobus.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Los 4 comparativos irregulares clave",
+        "formula": "dobrý → lepší · špatný → horší · velký → větší · malý → menší",
+        "ejemplos": [
+          "Káva je tady lepší než tam. (El café aquí es mejor que allí.)",
+          "Praha je větší než Brno. (Praga es más grande que Brno.)"
+        ],
+        "excepcion": "Los comparativos terminan en -í y sirven igual para masculino, femenino y neutro."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Comparativos regulares (-ější / -ší)",
+        "formula": "levný → levnější · drahý → dražší · rychlý → rychlejší",
+        "ejemplos": [
+          "Autobus je levnější než vlak. (El bus es más barato que el tren.)",
+          "Centrum je dražší. (El centro es más caro.)"
+        ],
+        "excepcion": "Fíjate en la alternancia h → ž: drahý → dražší."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Opinar y elegir: myslet si / vybrat si",
+        "formula": "Myslím si, že... (Creo que...) · Vyberu si... (Elegiré...)",
+        "ejemplos": [
+          "Myslím si, že vlak je pohodlnější. (Creo que el tren es más cómodo.)",
+          "To je mnohem jednodušší. (Eso es mucho más sencillo.)"
+        ],
+        "excepcion": "'Mnohem' antes del comparativo significa 'mucho más' (mnohem lepší)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "než",
+        "funcion": "comparar",
+        "uso": "Tenhle pokoj je tišší než tamten."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "myslet si",
+      "traduccion": "pensar / opinar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "myslím si",
+          "ejemplo": "Myslím si, že je to lepší."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "myslíš si",
+          "ejemplo": "Co si myslíš?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "myslí si",
+          "ejemplo": "Ona si myslí to samé."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "myslíme si",
+          "ejemplo": "Myslíme si, že Brno je klidnější."
+        }
+      ]
+    },
+    {
+      "infinitivo": "porovnávat",
+      "traduccion": "comparar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "porovnávám",
+          "ejemplo": "Vždycky porovnávám ceny."
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "porovnává",
+          "ejemplo": "On porovnává dva hotely."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "porovnáváme",
+          "ejemplo": "Porovnáváme různé možnosti."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "než",
+      "traduccion": "que (comparativo)",
+      "ipa": "/nɛʃ/",
+      "aprox": "nesh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vlak je rychlejší než autobus.",
+      "ejemplo_es": "El tren es más rápido que el autobús."
+    },
+    {
+      "palabra": "lepší",
+      "traduccion": "mejor",
+      "ipa": "/ˈlɛpʃiː/",
+      "aprox": "lépshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tahle káva je mnohem lepší.",
+      "ejemplo_es": "Este café es mucho mejor."
+    },
+    {
+      "palabra": "horší",
+      "traduccion": "peor",
+      "ipa": "/ˈɦorʃiː/",
+      "aprox": "jórshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Počasí je dnes horší.",
+      "ejemplo_es": "El tiempo es peor hoy."
+    },
+    {
+      "palabra": "větší",
+      "traduccion": "más grande",
+      "ipa": "/ˈvjɛtʃiː/",
+      "aprox": "viétshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Praha je větší než Brno.",
+      "ejemplo_es": "Praga es más grande que Brno."
+    },
+    {
+      "palabra": "menší",
+      "traduccion": "más pequeño",
+      "ipa": "/ˈmɛnʃiː/",
+      "aprox": "ménshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Náš byt je menší, ale světlý.",
+      "ejemplo_es": "Nuestro piso es más pequeño, pero luminoso."
+    },
+    {
+      "palabra": "levnější",
+      "traduccion": "más barato",
+      "ipa": "/ˈlɛvɲɛjʃiː/",
+      "aprox": "lévñeyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tahle jízdenka je levnější.",
+      "ejemplo_es": "Este billete es más barato."
+    },
+    {
+      "palabra": "dražší",
+      "traduccion": "más caro",
+      "ipa": "/ˈdraʃʃiː/",
+      "aprox": "dráshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Hotel v centru je dražší.",
+      "ejemplo_es": "El hotel en el centro es más caro."
+    },
+    {
+      "palabra": "rychlejší",
+      "traduccion": "más rápido",
+      "ipa": "/ˈrɪxlɛjʃiː/",
+      "aprox": "ríjleyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Metro je rychlejší než tramvaj.",
+      "ejemplo_es": "El metro es más rápido que el tranvía."
+    },
+    {
+      "palabra": "pomalejší",
+      "traduccion": "más lento",
+      "ipa": "/ˈpomalɛjʃiː/",
+      "aprox": "pómaleyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Autobus je v centru pomalejší.",
+      "ejemplo_es": "El autobús es más lento en el centro."
+    },
+    {
+      "palabra": "starší",
+      "traduccion": "más viejo / mayor",
+      "ipa": "/ˈstarʃiː/",
+      "aprox": "stárshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můj bratr je starší než já.",
+      "ejemplo_es": "Mi hermano es mayor que yo."
+    },
+    {
+      "palabra": "mladší",
+      "traduccion": "más joven / menor",
+      "ipa": "/ˈmlatʃiː/",
+      "aprox": "mlátshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Moje sestra je mladší.",
+      "ejemplo_es": "Mi hermana es más joven."
+    },
+    {
+      "palabra": "novější",
+      "traduccion": "más nuevo",
+      "ipa": "/ˈnovjɛjʃiː/",
+      "aprox": "nóvieyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tenhle telefon je novější.",
+      "ejemplo_es": "Este teléfono es más nuevo."
+    },
+    {
+      "palabra": "klidnější",
+      "traduccion": "más tranquilo",
+      "ipa": "/ˈklɪdɲɛjʃiː/",
+      "aprox": "klídñeyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Park je ráno klidnější.",
+      "ejemplo_es": "El parque es más tranquilo por la mañana."
+    },
+    {
+      "palabra": "pohodlnější",
+      "traduccion": "más cómodo",
+      "ipa": "/ˈpoɦodl̩ɲɛjʃiː/",
+      "aprox": "pójodlñeyshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vlak je pohodlnější než auto.",
+      "ejemplo_es": "El tren es más cómodo que el coche."
+    },
+    {
+      "palabra": "jednodušší",
+      "traduccion": "más sencillo / fácil",
+      "ipa": "/ˈjɛdnoduʃʃiː/",
+      "aprox": "yédnodushii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Druhý úkol je jednodušší.",
+      "ejemplo_es": "La segunda tarea es más sencilla."
+    },
+    {
+      "palabra": "těžší",
+      "traduccion": "más difícil / pesado",
+      "ipa": "/ˈcɛʃʃiː/",
+      "aprox": "tiéshii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Čeština je těžší než angličtina.",
+      "ejemplo_es": "El checo es más difícil que el inglés."
+    },
+    {
+      "palabra": "mnohem",
+      "traduccion": "mucho más (con comp.)",
+      "ipa": "/ˈmnoɦɛm/",
+      "aprox": "mnójem",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dnes je to mnohem lepší.",
+      "ejemplo_es": "Hoy es mucho mejor."
+    },
+    {
+      "palabra": "rozdíl",
+      "traduccion": "diferencia",
+      "ipa": "/ˈrozɟiːl/",
+      "aprox": "rózdiil",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "rozdíly",
+      "ejemplo": "Tady je velký rozdíl v ceně.",
+      "ejemplo_es": "Aquí hay una gran diferencia de precio."
+    },
+    {
+      "palabra": "možnost",
+      "traduccion": "opción / posibilidad",
+      "ipa": "/ˈmoʒnost/",
+      "aprox": "mózhnost",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "možnosti",
+      "ejemplo": "To je druhá dobrá možnost.",
+      "ejemplo_es": "Esa es otra buena opción."
+    },
+    {
+      "palabra": "porovnávat",
+      "traduccion": "comparar",
+      "ipa": "/ˈporovnaːvat/",
+      "aprox": "pórovnaavat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je chytré porovnávat ceny.",
+      "ejemplo_es": "Es inteligente comparar precios."
+    }
+  ],
+  "glosario_extra": {
+    "druhý": {
+      "traduccion": "segundo / otro",
+      "ipa": "/ˈdruɦiː/",
+      "aprox": "drújii"
+    },
+    "chytrý": {
+      "traduccion": "inteligente / listo",
+      "ipa": "/ˈxɪtriː/",
+      "aprox": "jítrii"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Vlak je rychlejší než autobus.",
+      "es": "El tren es más rápido que el autobús.",
+      "es_alt": [
+        "El tren va más rápido que el bus."
+      ],
+      "ipa": "/vlak jɛ ˈrɪxlɛjʃiː nɛʃ ˈautobus/",
+      "aprox": "vlak ye ríjleyshii nesh áutobus"
+    },
+    {
+      "objetivo": "Praha je větší než Brno.",
+      "es": "Praga es más grande que Brno.",
+      "es_alt": [
+        "Praga tiene más tamaño que Brno."
+      ],
+      "ipa": "/ˈpraɦa jɛ ˈvjɛtʃiː nɛʃ ˈbr̩no/",
+      "aprox": "prája ye viétshii nesh brno"
+    },
+    {
+      "objetivo": "Tahle restaurace je levnější a lepší.",
+      "es": "Este restaurante es más barato y mejor.",
+      "es_alt": [
+        "Es más económico y mejor este restaurante."
+      ],
+      "ipa": "/ˈtaɦlɛ ˈrɛstauratsɛ jɛ ˈlɛvɲɛjʃiː a ˈlɛpʃiː/",
+      "aprox": "tájle réstauratse ye lévñeyshii a lépshii"
+    },
+    {
+      "objetivo": "Myslím si, že vlak je pohodlnější.",
+      "es": "Creo que el tren es más cómodo.",
+      "es_alt": [
+        "Opino que el tren resulta más cómodo."
+      ],
+      "ipa": "/ˈmɪsliːm sɪ ʒɛ vlak jɛ ˈpoɦodl̩ɲɛjʃiː/",
+      "aprox": "mísliim si zhe vlak ye pójodlñeyshii"
+    },
+    {
+      "objetivo": "Můj bratr je starší než já.",
+      "es": "Mi hermano es mayor que yo.",
+      "es_alt": [
+        "Tengo un hermano mayor."
+      ],
+      "ipa": "/muːj ˈbratr̩ jɛ ˈstarʃiː nɛʃ jaː/",
+      "aprox": "muuy brátr ye stárshii nesh yaa"
+    },
+    {
+      "objetivo": "Moje sestra je o tři roky mladší.",
+      "es": "Mi hermana es tres años menor.",
+      "es_alt": [
+        "Mi hermana tiene tres años menos."
+      ],
+      "ipa": "/ˈmojɛ ˈsɛstra jɛ o tr̝ɪ ˈrokɪ ˈmlatʃiː/",
+      "aprox": "móye séstra ye o trzhi róki mlátshii"
+    },
+    {
+      "objetivo": "Počasí je dnes mnohem horší.",
+      "es": "El tiempo es mucho peor hoy.",
+      "es_alt": [
+        "Hoy hace mucho peor tiempo."
+      ],
+      "ipa": "/ˈpotʃasiː jɛ dnɛs ˈmnoɦɛm ˈɦorʃiː/",
+      "aprox": "póchasii ye dnes mnójem jórshii"
+    },
+    {
+      "objetivo": "Hotel u nádraží je dražší.",
+      "es": "El hotel junto a la estación es más caro.",
+      "es_alt": [
+        "Cuesta más el hotel cerca de la estación."
+      ],
+      "ipa": "/ˈɦotɛl u ˈnaːdraʒiː jɛ ˈdraʃʃiː/",
+      "aprox": "jótel u náadrazhii ye dráshii"
+    },
+    {
+      "objetivo": "Tenhle byt je menší, ale klidnější.",
+      "es": "Este piso es más pequeño, pero más tranquilo.",
+      "es_alt": [
+        "Es un apartamento menor, aunque más silencioso."
+      ],
+      "ipa": "/ˈtɛnɦlɛ bɪt jɛ ˈmɛnʃiː ˈalɛ ˈklɪdɲɛjʃiː/",
+      "aprox": "ténjle bit ye ménshii ále klídñeyshii"
+    },
+    {
+      "objetivo": "Čeština je těžší než angličtina, ale krásná.",
+      "es": "El checo es más difícil que el inglés, pero precioso.",
+      "es_alt": [
+        "El checo cuesta más que el inglés, pero es bonito."
+      ],
+      "ipa": "/ˈtʃɛʃcɪna jɛ ˈcɛʃʃiː nɛʃ ˈaŋɡlɪtʃcɪna ˈalɛ ˈkraːsnaː/",
+      "aprox": "chéshtina ye tiéshii nesh ánglichtina ále kráasnaa"
+    },
+    {
+      "objetivo": "Tenhle úkol je mnohem jednodušší.",
+      "es": "Esta tarea es mucho más sencilla.",
+      "es_alt": [
+        "Este ejercicio es bastante más fácil."
+      ],
+      "ipa": "/ˈtɛnɦlɛ ˈuːkol jɛ ˈmnoɦɛm ˈjɛdnoduʃʃiː/",
+      "aprox": "ténjle úukol ye mnójem yédnodushii"
+    },
+    {
+      "objetivo": "Vždycky porovnávám kvalitu a cenu.",
+      "es": "Siempre comparo la calidad y el precio.",
+      "es_alt": [
+        "Suelo comparar precio y calidad."
+      ],
+      "ipa": "/ˈvʒdɪtskɪ ˈporovnaːvaːm ˈkvalɪtu a ˈtsɛnu/",
+      "aprox": "vzhdítski pórovnaavaam kválitu a tsénu"
+    },
+    {
+      "objetivo": "Jaký je rozdíl mezi těmi hotely?",
+      "es": "¿Cuál es la diferencia entre esos hoteles?",
+      "es_alt": [
+        "¿En qué se diferencian esos hoteles?"
+      ],
+      "ipa": "/ˈjakiː jɛ ˈrozɟiːl ˈmɛzɪ ˈcɛmɪ ˈɦotɛlɪ/",
+      "aprox": "yákii ye rózdiil mézi tiémi jóteli"
+    },
+    {
+      "objetivo": "Autobus je pomalejší než metro.",
+      "es": "El autobús es más lento que el metro.",
+      "es_alt": [
+        "El metro va más rápido que el bus."
+      ],
+      "ipa": "/ˈautobus jɛ ˈpomalɛjʃiː nɛʃ ˈmɛtro/",
+      "aprox": "áutobus ye pómaleyshii nesh métro"
+    },
+    {
+      "objetivo": "To je mnohem lepší možnost.",
+      "es": "Esa es una opción mucho mejor.",
+      "es_alt": [
+        "Es bastante mejor alternativa."
+      ],
+      "ipa": "/to jɛ ˈmnoɦɛm ˈlɛpʃiː ˈmoʒnost/",
+      "aprox": "to ye mnójem lépshii mózhnost"
+    },
+    {
+      "objetivo": "Mám novější počítač než dřív.",
+      "es": "Tengo un ordenador más nuevo que antes.",
+      "es_alt": [
+        "Ahora uso un ordenador más moderno."
+      ],
+      "ipa": "/maːm ˈnovjɛjʃiː ˈpotʃiːtatʃ nɛʃ dr̝iːf/",
+      "aprox": "maam nóvieyshii póchiitach nesh drzhiif"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "myslet si",
+      "frase_con_hueco": "___ si, že vlak je lepší.",
+      "respuesta": "Myslím",
+      "solucion_es": "Creo que el tren es mejor."
+    },
+    {
+      "infinitivo": "myslet si",
+      "frase_con_hueco": "Co si ___?",
+      "respuesta": "myslíš",
+      "solucion_es": "¿Qué opinas?"
+    },
+    {
+      "infinitivo": "porovnávat",
+      "frase_con_hueco": "Vždycky ___ ceny.",
+      "respuesta": "porovnávám",
+      "solucion_es": "Siempre comparo los precios."
+    },
+    {
+      "infinitivo": "porovnávat",
+      "frase_con_hueco": "My ___ dvě možnosti.",
+      "respuesta": "porovnáváme",
+      "solucion_es": "Nosotros comparamos dos opciones."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Comparativo",
+      "orden": "Usa el comparativo de velký (větší)",
+      "base": "Praha je velká.",
+      "solucion": "Praha je větší.",
+      "solucion_es": "Praga es más grande."
+    },
+    {
+      "etiqueta": "Comparativo",
+      "orden": "Usa el comparativo de levný (levnější)",
+      "base": "Autobus je levný.",
+      "solucion": "Autobus je levnější.",
+      "solucion_es": "El autobús es más barato."
+    },
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "Porovnávám ceny.",
+      "solucion": "Porovnáváme ceny.",
+      "solucion_es": "Comparamos los precios."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Comparando en checo",
+      "pasos": [
+        {
+          "prompt_es": "El tren es más rápido.",
+          "solucion": "Vlak je rychlejší.",
+          "pista_es": "rychlejší"
+        },
+        {
+          "prompt_es": "Praga es más grande que Brno.",
+          "solucion": "Praha je větší než Brno.",
+          "pista_es": "větší než"
+        },
+        {
+          "prompt_es": "Esto es mucho mejor.",
+          "solucion": "To je mnohem lepší.",
+          "pista_es": "mnohem lepší"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Comparas dos hoteles o dos medios de transporte con un amigo en Praga.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Haz una comparación usando 'než' y un comparativo (lepší, levnější, rychlejší, větší...)",
+        "keywords": [
+          "než",
+          "lepší",
+          "levnější",
+          "rychlejší",
+          "větší",
+          "pohodlnější",
+          "dražší"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Expresa tu opinión con 'Myslím si' o elige una 'možnost'",
+        "keywords": [
+          "myslím",
+          "možnost",
+          "vlak",
+          "autobus",
+          "hotel"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Jedeme do Brna vlakem, nebo autobusem? Co si myslíš?",
+    "turnos_locales": [
+      "Souhlasím! Vlak je opravdu mnohem pohodlnější a rychlejší.",
+      "Super, tak koupíme jízdenky na vlak!"
+    ],
+    "ejemplo_nativo": "Myslím si, že vlak je lepší a pohodlnější než autobus. Autobus je levnější, ale pomalejší.",
+    "ejemplo_nativo_es": "Creo que el tren es mejor y más cómodo que el autobús. El bus es más barato, pero más lento."
+  },
+  "nodos": [
+    {
+      "id": "cs-u27-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u27-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u27-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u27-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u27-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Comparas dos hoteles o dos medios de transporte con un amigo en Praga.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Haz una comparación usando 'než' y un comparativo (lepší, levnější, rychlejší, větší...)",
+            "keywords": [
+              "než",
+              "lepší",
+              "levnější",
+              "rychlejší",
+              "větší",
+              "pohodlnější",
+              "dražší"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Expresa tu opinión con 'Myslím si' o elige una 'možnost'",
+            "keywords": [
+              "myslím",
+              "možnost",
+              "vlak",
+              "autobus",
+              "hotel"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Jedeme do Brna vlakem, nebo autobusem? Co si myslíš?",
+        "turnos_locales": [
+          "Souhlasím! Vlak je opravdu mnohem pohodlnější a rychlejší.",
+          "Super, tak koupíme jízdenky na vlak!"
+        ],
+        "ejemplo_nativo": "Myslím si, že vlak je lepší a pohodlnější než autobus. Autobus je levnější, ale pomalejší.",
+        "ejemplo_nativo_es": "Creo que el tren es mejor y más cómodo que el autobús. El bus es más barato, pero más lento."
+      }
+    }
+  ]
+}

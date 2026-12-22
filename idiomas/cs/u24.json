@@ -1,0 +1,670 @@
+{
+  "id": "cs-u24",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 24: El clima, las estaciones y la ropa",
+  "descripcion": "Hablar del tiempo (je zima, je teplo, prší), estaciones del año y qué ropa llevar con pršet/sněžit/nosit.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "En checo el clima usa estructuras impersonales: Je zima (Hace frío), Je teplo (Hace calor), Prší (Llueve), Sněží (Nieva).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expresiones de tiempo atmosférico",
+        "formula": "Je + zima / teplo / hezky / ošklivo · Prší · Sněží",
+        "ejemplos": [
+          "Dnes prší a je zima. (Hoy llueve y hace frío.)",
+          "Venku je hezky a teplo. (Fuera hace bueno y calor.)"
+        ],
+        "excepcion": "'Zima' significa tanto 'invierno' como 'frío' (V zimě je zima)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Las 4 estaciones con preposición",
+        "formula": "na jaře (en primavera) · v létě · na podzim · v zimě",
+        "ejemplos": [
+          "V létě nosím tričko. (En verano llevo camiseta.)",
+          "V zimě nosím teplý kabát. (En invierno llevo abrigo caliente.)"
+        ],
+        "excepcion": "Fíjate en la preposición: na jaře / na podzim, pero v létě / v zimě."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Llevar ropa: nosit",
+        "formula": "nosím, nosíš, nosí, nosíme + acusativo",
+        "ejemplos": [
+          "Nosím teplou bundu. (Llevo chaqueta abrigada.)",
+          "Potřebuju deštník. (Necesito paraguas.)"
+        ],
+        "excepcion": "Las palabras femeninas en -a cambian a -u en acusativo: bunda → bundu, košile queda košili."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "venku",
+        "funcion": "lugar exterior",
+        "uso": "Venku prší, vezmi si deštník."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pršet",
+      "traduccion": "llover",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "ono (impersonal)",
+          "forma": "prší",
+          "ejemplo": "Venku zase prší."
+        }
+      ]
+    },
+    {
+      "infinitivo": "sněžit",
+      "traduccion": "nevar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "ono (impersonal)",
+          "forma": "sněží",
+          "ejemplo": "V zimě často sněží."
+        }
+      ]
+    },
+    {
+      "infinitivo": "nosit",
+      "traduccion": "llevar puesto (habitual)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "nosím",
+          "ejemplo": "Nosím teplý svetr."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "nosíš",
+          "ejemplo": "Nosíš v zimě čepici?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "nosí",
+          "ejemplo": "Ona nosí modrou bundu."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "nosíme",
+          "ejemplo": "V létě nosíme trička."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "počasí",
+      "traduccion": "tiempo (clima)",
+      "ipa": "/ˈpotʃasiː/",
+      "aprox": "póchasii",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Jaké je dnes počasí?",
+      "ejemplo_es": "¿Qué tiempo hace hoy?"
+    },
+    {
+      "palabra": "slunce",
+      "traduccion": "sol",
+      "ipa": "/ˈsluntsɛ/",
+      "aprox": "slúntse",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Dnes svítí jasné slunce.",
+      "ejemplo_es": "Hoy brilla un sol radiante."
+    },
+    {
+      "palabra": "déšť",
+      "traduccion": "lluvia",
+      "ipa": "/dɛːʃc/",
+      "aprox": "deesht",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "deště",
+      "ejemplo": "Nemám rád studený déšť.",
+      "ejemplo_es": "No me gusta la lluvia fría."
+    },
+    {
+      "palabra": "sníh",
+      "traduccion": "nieve",
+      "ipa": "/sɲiːx/",
+      "aprox": "sñiij",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "V horách je bílý sníh.",
+      "ejemplo_es": "En las montañas hay nieve blanca."
+    },
+    {
+      "palabra": "vítr",
+      "traduccion": "viento",
+      "ipa": "/ˈviːtr̩/",
+      "aprox": "víitr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "větry",
+      "ejemplo": "Venku fouká silný vítr.",
+      "ejemplo_es": "Fuera sopla un viento fuerte."
+    },
+    {
+      "palabra": "jaro",
+      "traduccion": "primavera",
+      "ipa": "/ˈjaro/",
+      "aprox": "yáro",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Jaro je moje oblíbené období.",
+      "ejemplo_es": "La primavera es mi época favorita."
+    },
+    {
+      "palabra": "léto",
+      "traduccion": "verano",
+      "ipa": "/ˈlɛːto/",
+      "aprox": "léeto",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Léto je tady velmi teplé.",
+      "ejemplo_es": "El verano aquí es muy caluroso."
+    },
+    {
+      "palabra": "podzim",
+      "traduccion": "otoño",
+      "ipa": "/ˈpodzɪm/",
+      "aprox": "pódzim",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "Na podzim často prší.",
+      "ejemplo_es": "En otoño llueve a menudo."
+    },
+    {
+      "palabra": "zima",
+      "traduccion": "invierno / frío",
+      "ipa": "/ˈzɪma/",
+      "aprox": "zíma",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "",
+      "ejemplo": "Dnes je venku velká zima.",
+      "ejemplo_es": "Hoy hace mucho frío fuera."
+    },
+    {
+      "palabra": "teplo",
+      "traduccion": "calor",
+      "ipa": "/ˈtɛplo/",
+      "aprox": "téplo",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "V létě je tu velké teplo.",
+      "ejemplo_es": "En verano hace mucho calor aquí."
+    },
+    {
+      "palabra": "bunda",
+      "traduccion": "chaqueta / cazadora",
+      "ipa": "/ˈbunda/",
+      "aprox": "búnda",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "bundy",
+      "ejemplo": "Moje bunda je černá.",
+      "ejemplo_es": "Mi chaqueta es negra."
+    },
+    {
+      "palabra": "kabát",
+      "traduccion": "abrigo",
+      "ipa": "/ˈkabaːt/",
+      "aprox": "kábaat",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "kabáty",
+      "ejemplo": "V zimě nosím teplý kabát.",
+      "ejemplo_es": "En invierno llevo un abrigo caliente."
+    },
+    {
+      "palabra": "svetr",
+      "traduccion": "jersey / suéter",
+      "ipa": "/ˈsvɛtr̩/",
+      "aprox": "svétr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "svetry",
+      "ejemplo": "Tenhle svetr je velmi pohodlný.",
+      "ejemplo_es": "Este jersey es muy cómodo."
+    },
+    {
+      "palabra": "čepice",
+      "traduccion": "gorro",
+      "ipa": "/ˈtʃɛpɪtsɛ/",
+      "aprox": "chépitse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "čepice",
+      "ejemplo": "Tahle čepice je teplá a vlněná.",
+      "ejemplo_es": "Este gorro es cálido y de lana."
+    },
+    {
+      "palabra": "rukavice",
+      "traduccion": "guantes",
+      "ipa": "/ˈrukavɪtsɛ/",
+      "aprox": "rúkavitse",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "rukavice",
+      "ejemplo": "Bez rukavic je zima, rukavice jsou nutné.",
+      "ejemplo_es": "Sin guantes hace frío, los guantes son necesarios."
+    },
+    {
+      "palabra": "šála",
+      "traduccion": "bufanda",
+      "ipa": "/ˈʃaːla/",
+      "aprox": "shaala",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "šály",
+      "ejemplo": "Tahle šála je velmi teplá.",
+      "ejemplo_es": "Esta bufanda abriga mucho."
+    },
+    {
+      "palabra": "venku",
+      "traduccion": "fuera / afuera",
+      "ipa": "/ˈvɛŋku/",
+      "aprox": "vénku",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Venku svítí slunce.",
+      "ejemplo_es": "Fuera hace sol."
+    },
+    {
+      "palabra": "pršet",
+      "traduccion": "llover",
+      "ipa": "/ˈpr̩ʃɛt/",
+      "aprox": "prshet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zítra bude možná pršet.",
+      "ejemplo_es": "Mañana quizá llueva."
+    },
+    {
+      "palabra": "sněžit",
+      "traduccion": "nevar",
+      "ipa": "/ˈsɲɛʒɪt/",
+      "aprox": "sñézhit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "V prosinci může sněžit.",
+      "ejemplo_es": "En diciembre puede nevar."
+    },
+    {
+      "palabra": "nosit",
+      "traduccion": "llevar puesto",
+      "ipa": "/ˈnosɪt/",
+      "aprox": "nósit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "V zimě musím nosit kabát.",
+      "ejemplo_es": "En invierno tengo que llevar abrigo."
+    }
+  ],
+  "glosario_extra": {
+    "svítí": {
+      "traduccion": "brilla",
+      "ipa": "/ˈsviːciː/",
+      "aprox": "svíitii"
+    },
+    "fouká": {
+      "traduccion": "sopla",
+      "ipa": "/ˈfoukaː/",
+      "aprox": "fóukaa"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "Jaké je dnes počasí?",
+      "es": "¿Qué tiempo hace hoy?",
+      "es_alt": [
+        "¿Cómo está el clima hoy?"
+      ],
+      "ipa": "/ˈjakɛː jɛ dnɛs ˈpotʃasiː/",
+      "aprox": "yáke ye dnes póchasii"
+    },
+    {
+      "objetivo": "Venku prší a fouká vítr.",
+      "es": "Fuera llueve y sopla viento.",
+      "es_alt": [
+        "Afuera está lloviendo y hace viento."
+      ],
+      "ipa": "/ˈvɛŋku ˈpr̩ʃiː a ˈfoukaː ˈviːtr̩/",
+      "aprox": "vénku prshii a fóukaa víitr"
+    },
+    {
+      "objetivo": "Dnes je opravdu velká zima.",
+      "es": "Hoy hace muchísimo frío.",
+      "es_alt": [
+        "Hoy hace un frío tremendo."
+      ],
+      "ipa": "/dnɛs jɛ ˈopravdu ˈvɛlkaː ˈzɪma/",
+      "aprox": "dnes ye ópravdu vélkaa zíma"
+    },
+    {
+      "objetivo": "V létě je tu hezké teplo.",
+      "es": "En verano hace buen calor aquí.",
+      "es_alt": [
+        "Aquí el verano es caluroso y agradable."
+      ],
+      "ipa": "/v ˈlɛːcɛ jɛ tu ˈɦɛskɛː ˈtɛplo/",
+      "aprox": "v léetie ye tu jéske téplo"
+    },
+    {
+      "objetivo": "Na podzim často prší.",
+      "es": "En otoño llueve a menudo.",
+      "es_alt": [
+        "Suele llover en otoño."
+      ],
+      "ipa": "/na ˈpodzɪm ˈtʃasto ˈpr̩ʃiː/",
+      "aprox": "na pódzim chásto prshii"
+    },
+    {
+      "objetivo": "V zimě v Praze někdy sněží.",
+      "es": "En invierno en Praga a veces nieva.",
+      "es_alt": [
+        "A veces cae nieve en Praga en invierno."
+      ],
+      "ipa": "/v ˈzɪmɲɛ f ˈprazɛ ˈɲɛɡdɪ ˈsɲɛʒiː/",
+      "aprox": "v zímñe f práze ñégdi sñézhii"
+    },
+    {
+      "objetivo": "Dnes svítí slunce, je krásně.",
+      "es": "Hoy brilla el sol, hace un día precioso.",
+      "es_alt": [
+        "Hace sol y un tiempo estupendo."
+      ],
+      "ipa": "/dnɛs ˈsviːciː ˈsluntsɛ jɛ ˈkraːsɲɛ/",
+      "aprox": "dnes svíitii slúntse ye kráasñe"
+    },
+    {
+      "objetivo": "V zimě nosím teplý kabát.",
+      "es": "En invierno llevo un abrigo caliente.",
+      "es_alt": [
+        "Suelo llevar abrigo en invierno."
+      ],
+      "ipa": "/v ˈzɪmɲɛ ˈnosiːm ˈtɛpliː ˈkabaːt/",
+      "aprox": "v zímñe nósiim téplii kábaat"
+    },
+    {
+      "objetivo": "Dnes nosím jen lehké tričko.",
+      "es": "Hoy llevo solo una camiseta ligera.",
+      "es_alt": [
+        "Solo llevo camiseta hoy."
+      ],
+      "ipa": "/dnɛs ˈnosiːm jɛn ˈlɛxkɛː ˈtrɪtʃko/",
+      "aprox": "dnes nósiim yen léjke tríchko"
+    },
+    {
+      "objetivo": "Kde je můj deštník? Venku prší.",
+      "es": "¿Dónde está mi paraguas? Fuera llueve.",
+      "es_alt": [
+        "Está lloviendo, ¿dónde está mi paraguas?"
+      ],
+      "ipa": "/ɡdɛ jɛ muːj ˈdɛʃcɲiːk ˈvɛŋku ˈpr̩ʃiː/",
+      "aprox": "gde ye muuy déshtñiik vénku prshii"
+    },
+    {
+      "objetivo": "Ona nosí modrou bundu a bílé boty.",
+      "es": "Ella lleva chaqueta azul y zapatos blancos.",
+      "es_alt": [
+        "Va con cazadora azul y deportivas blancas."
+      ],
+      "ipa": "/ˈona ˈnosiː ˈmodrou ˈbundu a ˈbiːlɛː ˈbotɪ/",
+      "aprox": "óna nósii módrou búndu a bíile bóti"
+    },
+    {
+      "objetivo": "Na jaře je počasí velmi příjemné.",
+      "es": "En primavera el tiempo es muy agradable.",
+      "es_alt": [
+        "La primavera tiene un clima estupendo."
+      ],
+      "ipa": "/na ˈjar̝ɛ jɛ ˈpotʃasiː ˈvɛlmɪ ˈpr̝iːjɛmnɛː/",
+      "aprox": "na yárzhe ye póchasii vélmi przhíiyemne"
+    },
+    {
+      "objetivo": "Mám rád sníh v horách.",
+      "es": "Me gusta la nieve en las montañas.",
+      "es_alt": [
+        "Disfruto la nieve en la montaña."
+      ],
+      "ipa": "/maːm raːt sɲiːx v ˈɦoraːx/",
+      "aprox": "maam raat sñiij v jóraaj"
+    },
+    {
+      "objetivo": "Tenhle svetr je moc teplý.",
+      "es": "Este jersey es demasiado caliente.",
+      "es_alt": [
+        "Abriga mucho este suéter."
+      ],
+      "ipa": "/ˈtɛnɦlɛ ˈsvɛtr̩ jɛ mots ˈtɛpliː/",
+      "aprox": "ténjle svétr ye mots téplii"
+    },
+    {
+      "objetivo": "Nemám rád studený déšť.",
+      "es": "No me gusta la lluvia fría.",
+      "es_alt": [
+        "Odio la lluvia helada."
+      ],
+      "ipa": "/ˈnɛmaːm raːt ˈstudɛniː dɛːʃc/",
+      "aprox": "némaam raat stúdenii deesht"
+    },
+    {
+      "objetivo": "Jaké je tvoje oblíbené roční období?",
+      "es": "¿Cuál es tu estación del año favorita?",
+      "es_alt": [
+        "¿Qué estación te gusta más?"
+      ],
+      "ipa": "/ˈjakɛː jɛ ˈtvojɛ ˈobliːbɛnɛː ˈrotʃɲiː ˈobdobiː/",
+      "aprox": "yáke ye tvóye óbliibene róchñii óbdobii"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "pršet",
+      "frase_con_hueco": "Venku zase ___.",
+      "respuesta": "prší",
+      "solucion_es": "Fuera vuelve a llover."
+    },
+    {
+      "infinitivo": "sněžit",
+      "frase_con_hueco": "V zimě často ___.",
+      "respuesta": "sněží",
+      "solucion_es": "En invierno nieva a menudo."
+    },
+    {
+      "infinitivo": "nosit",
+      "frase_con_hueco": "V zimě ___ teplý kabát.",
+      "respuesta": "nosím",
+      "solucion_es": "En invierno llevo un abrigo caliente."
+    },
+    {
+      "infinitivo": "nosit",
+      "frase_con_hueco": "Ona ___ modrou bundu.",
+      "respuesta": "nosí",
+      "solucion_es": "Ella lleva una chaqueta azul."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo (neprší)",
+      "base": "Venku prší.",
+      "solucion": "Venku neprší.",
+      "solucion_es": "Fuera no llueve."
+    },
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "V létě nosím tričko.",
+      "solucion": "V létě nosíme tričko.",
+      "solucion_es": "En verano llevamos camiseta."
+    },
+    {
+      "etiqueta": "A 3ª persona",
+      "orden": "Cambia el sujeto a on",
+      "base": "Nosím teplý svetr.",
+      "solucion": "Nosí teplý svetr.",
+      "solucion_es": "Él lleva un jersey caliente."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "El tiempo hoy",
+      "pasos": [
+        {
+          "prompt_es": "Hace frío fuera.",
+          "solucion": "Venku je zima.",
+          "pista_es": "venku je zima"
+        },
+        {
+          "prompt_es": "Fuera llueve.",
+          "solucion": "Venku prší.",
+          "pista_es": "prší"
+        },
+        {
+          "prompt_es": "Llevo abrigo.",
+          "solucion": "Nosím kabát.",
+          "pista_es": "nosím"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Comentas el tiempo que hace hoy en Praga y qué ropa te pones.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Describe el clima ('je zima/teplo', 'prší', 'sněží', 'svítí slunce')",
+        "keywords": [
+          "zima",
+          "teplo",
+          "prší",
+          "sněží",
+          "slunce",
+          "počasí"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona qué ropa llevas ('nosím' + bunda, kabát, svetr, tričko, deštník)",
+        "keywords": [
+          "nosím",
+          "bunda",
+          "bundu",
+          "kabát",
+          "svetr",
+          "tričko",
+          "deštník"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Jaké je dnes venku počasí?",
+    "turnos_locales": [
+      "Aha! A co dnes nosíš? Bunda nebo jen tričko?",
+      "Chytré! Tak si užij hezký den."
+    ],
+    "ejemplo_nativo": "Dnes je docela zima a venku prší. Proto nosím teplý kabát a mám deštník.",
+    "ejemplo_nativo_es": "Hoy hace bastante frío y fuera llueve. Por eso llevo abrigo caliente y tengo paraguas."
+  },
+  "nodos": [
+    {
+      "id": "cs-u24-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u24-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u24-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u24-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u24-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Comentas el tiempo que hace hoy en Praga y qué ropa te pones.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Describe el clima ('je zima/teplo', 'prší', 'sněží', 'svítí slunce')",
+            "keywords": [
+              "zima",
+              "teplo",
+              "prší",
+              "sněží",
+              "slunce",
+              "počasí"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona qué ropa llevas ('nosím' + bunda, kabát, svetr, tričko, deštník)",
+            "keywords": [
+              "nosím",
+              "bunda",
+              "bundu",
+              "kabát",
+              "svetr",
+              "tričko",
+              "deštník"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Jaké je dnes venku počasí?",
+        "turnos_locales": [
+          "Aha! A co dnes nosíš? Bunda nebo jen tričko?",
+          "Chytré! Tak si užij hezký den."
+        ],
+        "ejemplo_nativo": "Dnes je docela zima a venku prší. Proto nosím teplý kabát a mám deštník.",
+        "ejemplo_nativo_es": "Hoy hace bastante frío y fuera llueve. Por eso llevo abrigo caliente y tengo paraguas."
+      }
+    }
+  ]
+}

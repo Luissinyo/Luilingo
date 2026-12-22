@@ -1,0 +1,693 @@
+{
+  "id": "cs-u23",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "titulo": "Unidad 23: Tiempo libre, deporte y aficiones",
+  "descripcion": "Gimnasio, música, cine, paseos, leer y proponer planes de fin de semana con hrát/sledovat/poslouchat/číst.",
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para decir que te gusta hacer una actividad usa rád/ráda + verbo conjugado: Rád poslouchám hudbu (Me gusta escuchar música).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Verbo hrát (jugar / tocar música)",
+        "formula": "hrát + deporte (fotbal, tenis) · hrát na + instrumento (na kytaru)",
+        "ejemplos": [
+          "Hraju fotbal o víkendu. (Juego al fútbol el fin de semana.)",
+          "Hraje na kytaru. (Toca la guitarra.)"
+        ],
+        "excepcion": "Deporte va sin preposición (hrát tenis), instrumento lleva 'na' (hrát na klavír)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Leer (číst) y escuchar (poslouchat)",
+        "formula": "čtu, čteš, čte, čteme · poslouchám, posloucháš, poslouchá",
+        "ejemplos": [
+          "Večer rád čtu knihu. (Por la noche me gusta leer un libro.)",
+          "Poslouchám českou hudbu. (Escucho música checa.)"
+        ],
+        "excepcion": "Číst es irregular en presente: čtu (yo leo), čteš (tú lees)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Proponer planes de fin de semana",
+        "formula": "Nechceš jít do kina? / Můžeme jít na procházku.",
+        "ejemplos": [
+          "O víkendu jdeme na koncert. (El fin de semana vamos a un concierto.)",
+          "Rád sleduju filmy. (Me gusta ver películas.)"
+        ],
+        "excepcion": "Con 'víkend' se dice 'o víkendu' (el fin de semana)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "o víkendu",
+        "funcion": "tiempo",
+        "uso": "O víkendu rád sportuju a odpočívám."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "hrát",
+      "traduccion": "jugar / tocar (instrumento)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "hraju",
+          "ejemplo": "Hraju tenis."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "hraješ",
+          "ejemplo": "Hraješ fotbal?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "hraje",
+          "ejemplo": "Ona hraje na kytaru."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "hrajeme",
+          "ejemplo": "Hrajeme spolu."
+        }
+      ]
+    },
+    {
+      "infinitivo": "číst",
+      "traduccion": "leer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "čtu",
+          "ejemplo": "Rád čtu knihy."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "čteš",
+          "ejemplo": "Co teď čteš?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "čte",
+          "ejemplo": "On čte noviny."
+        },
+        {
+          "persona": "my (nosotros)",
+          "forma": "čteme",
+          "ejemplo": "Čteme česky."
+        }
+      ]
+    },
+    {
+      "infinitivo": "poslouchat",
+      "traduccion": "escuchar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "forma": "poslouchám",
+          "ejemplo": "Poslouchám hudbu."
+        },
+        {
+          "persona": "ty (tú)",
+          "forma": "posloucháš",
+          "ejemplo": "Posloucháš podcasty?"
+        },
+        {
+          "persona": "on/ona (él/ella)",
+          "forma": "poslouchá",
+          "ejemplo": "Ona poslouchá rádio."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "koníček",
+      "traduccion": "afición / hobby",
+      "ipa": "/ˈkoɲiːtʃɛk/",
+      "aprox": "kóñiichek",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "koníčky",
+      "ejemplo": "Můj koníček je fotografie.",
+      "ejemplo_es": "Mi afición es la fotografía."
+    },
+    {
+      "palabra": "fotbal",
+      "traduccion": "fútbol",
+      "ipa": "/ˈfodbal/",
+      "aprox": "fódbal",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "O víkendu hraju fotbal.",
+      "ejemplo_es": "El fin de semana juego al fútbol."
+    },
+    {
+      "palabra": "tenis",
+      "traduccion": "tenis",
+      "ipa": "/ˈtɛnɪs/",
+      "aprox": "ténis",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "Chceš hrát tenis?",
+      "ejemplo_es": "¿Quieres jugar al tenis?"
+    },
+    {
+      "palabra": "divadlo",
+      "traduccion": "teatro",
+      "ipa": "/ˈdɪvadlo/",
+      "aprox": "dívadlo",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "divadla",
+      "ejemplo": "V sobotu jdeme do divadla, divadlo je nové.",
+      "ejemplo_es": "El sábado vamos al teatro, el teatro es nuevo."
+    },
+    {
+      "palabra": "výlet",
+      "traduccion": "excursión",
+      "ipa": "/ˈviːlɛt/",
+      "aprox": "víilet",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "výlety",
+      "ejemplo": "V neděli máme výlet do hor.",
+      "ejemplo_es": "El domingo tenemos una excursión a la montaña."
+    },
+    {
+      "palabra": "kino",
+      "traduccion": "cine",
+      "ipa": "/ˈkɪno/",
+      "aprox": "kíno",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "kina",
+      "ejemplo": "Kino je hned u náměstí.",
+      "ejemplo_es": "El cine está justo junto a la plaza."
+    },
+    {
+      "palabra": "koncert",
+      "traduccion": "concierto",
+      "ipa": "/ˈkontsɛrt/",
+      "aprox": "kóntsert",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "koncerty",
+      "ejemplo": "V sobotu je velký koncert.",
+      "ejemplo_es": "El sábado hay un gran concierto."
+    },
+    {
+      "palabra": "procházka",
+      "traduccion": "paseo",
+      "ipa": "/ˈproxaːska/",
+      "aprox": "prójaaska",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "procházky",
+      "ejemplo": "Dlouhá procházka je fajn.",
+      "ejemplo_es": "Un paseo largo sienta genial."
+    },
+    {
+      "palabra": "tancovat",
+      "traduccion": "bailar",
+      "ipa": "/ˈtantsovat/",
+      "aprox": "tántsovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rád chodím tancovat.",
+      "ejemplo_es": "Me gusta ir a bailar."
+    },
+    {
+      "palabra": "volno",
+      "traduccion": "tiempo libre / día libre",
+      "ipa": "/ˈvolno/",
+      "aprox": "vólno",
+      "categoria": "Sustantivo",
+      "genero": "n",
+      "plural": "",
+      "ejemplo": "Zítra mám konečně volno.",
+      "ejemplo_es": "Mañana por fin tengo libre."
+    },
+    {
+      "palabra": "kytara",
+      "traduccion": "guitarra",
+      "ipa": "/ˈkɪtara/",
+      "aprox": "kítara",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "kytary",
+      "ejemplo": "To je moje nová kytara.",
+      "ejemplo_es": "Esta es mi guitarra nueva."
+    },
+    {
+      "palabra": "posilovna",
+      "traduccion": "gimnasio",
+      "ipa": "/ˈposɪlovna/",
+      "aprox": "pósilovna",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "posilovny",
+      "ejemplo": "Posilovna je otevřená do deseti.",
+      "ejemplo_es": "El gimnasio está abierto hasta las diez."
+    },
+    {
+      "palabra": "plavat",
+      "traduccion": "nadar",
+      "ipa": "/ˈplavat/",
+      "aprox": "plávat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rád chodím plavat v létě.",
+      "ejemplo_es": "Me gusta ir a nadar en verano."
+    },
+    {
+      "palabra": "běhat",
+      "traduccion": "correr (deporte)",
+      "ipa": "/ˈbjɛɦat/",
+      "aprox": "biéjat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ráno rád chodím běhat.",
+      "ejemplo_es": "Por la mañana me gusta salir a correr."
+    },
+    {
+      "palabra": "hrát",
+      "traduccion": "jugar / tocar",
+      "ipa": "/ɦraːt/",
+      "aprox": "jraat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeme hrát spolu tenis.",
+      "ejemplo_es": "Podemos jugar juntos al tenis."
+    },
+    {
+      "palabra": "malovat",
+      "traduccion": "pintar",
+      "ipa": "/ˈmalovat/",
+      "aprox": "málovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Moje sestra ráda maluje, chce malovat každý den.",
+      "ejemplo_es": "A mi hermana le gusta pintar, quiere pintar cada día."
+    },
+    {
+      "palabra": "zpívat",
+      "traduccion": "cantar",
+      "ipa": "/ˈspiːvat/",
+      "aprox": "spíivat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Večer chci zpívat.",
+      "ejemplo_es": "Por la noche quiero cantar."
+    },
+    {
+      "palabra": "sledovat",
+      "traduccion": "ver / seguir (pantalla)",
+      "ipa": "/ˈslɛdovat/",
+      "aprox": "slédovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžeme sledovat dobrý film.",
+      "ejemplo_es": "Podemos ver una buena película."
+    },
+    {
+      "palabra": "zajímavý",
+      "traduccion": "interesante",
+      "ipa": "/ˈzajiːmaviː/",
+      "aprox": "záyiimavii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "zajímaví",
+      "ejemplo": "Tenhle film je velmi zajímavý.",
+      "ejemplo_es": "Esta película es muy interesante."
+    },
+    {
+      "palabra": "zábavný",
+      "traduccion": "divertido / entretenido",
+      "ipa": "/ˈzaːbavniː/",
+      "aprox": "záabavnii",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "zábavní",
+      "ejemplo": "Ten koncert je opravdu zábavný.",
+      "ejemplo_es": "Ese concierto es realmente divertido."
+    }
+  ],
+  "glosario_extra": {
+    "spolu": {
+      "traduccion": "juntos",
+      "ipa": "/ˈspolu/",
+      "aprox": "spólu"
+    },
+    "kniha": {
+      "traduccion": "libro",
+      "ipa": "/ˈkɲɪɦa/",
+      "aprox": "kñíja"
+    }
+  },
+  "frases": [
+    {
+      "objetivo": "O víkendu rád hraju fotbal.",
+      "es": "El fin de semana me gusta jugar al fútbol.",
+      "es_alt": [
+        "Los fines de semana juego al fútbol."
+      ],
+      "ipa": "/o ˈviːkɛndu raːt ˈɦraju ˈfodbal/",
+      "aprox": "o víikendu raat jráyu fódbal"
+    },
+    {
+      "objetivo": "Večer rád čtu zajímavou knihu.",
+      "es": "Por la noche me gusta leer un libro interesante.",
+      "es_alt": [
+        "De noche leo un libro interesante."
+      ],
+      "ipa": "/ˈvɛtʃɛr raːt tʃtu ˈzajiːmavou ˈkɲɪɦu/",
+      "aprox": "vécher raat chtu záyiimavou kñíju"
+    },
+    {
+      "objetivo": "Často poslouchám českou hudbu.",
+      "es": "A menudo escucho música checa.",
+      "es_alt": [
+        "Suelo escuchar música checa."
+      ],
+      "ipa": "/ˈtʃasto ˈposlouxam ˈtʃɛskou ˈɦudbu/",
+      "aprox": "chásto pósloujam chéskou júdbu"
+    },
+    {
+      "objetivo": "Nechceš jít večer do kina?",
+      "es": "¿No quieres ir al cine por la noche?",
+      "es_alt": [
+        "¿Vamos al cine esta noche?"
+      ],
+      "ipa": "/ˈnɛxtsɛʃ jiːt ˈvɛtʃɛr do ˈkɪna/",
+      "aprox": "néjtsesh yiit vécher do kína"
+    },
+    {
+      "objetivo": "Ráda sleduju filmy v češtině.",
+      "es": "Me gusta ver películas en checo.",
+      "es_alt": [
+        "Veo películas en checo."
+      ],
+      "ipa": "/ˈraːda ˈslɛduju ˈfɪlmɪ f ˈtʃɛʃcɪɲɛ/",
+      "aprox": "ráada sléduju fílmi f chéshtiñe"
+    },
+    {
+      "objetivo": "Ráno chodím běhat do parku.",
+      "es": "Por la mañana salgo a correr al parque.",
+      "es_alt": [
+        "Corro en el parque por la mañana."
+      ],
+      "ipa": "/ˈraːno ˈxoɟiːm ˈbjɛɦat do ˈparku/",
+      "aprox": "ráano jódiim biéjat do párku"
+    },
+    {
+      "objetivo": "Můžeme jít na procházku?",
+      "es": "¿Podemos dar un paseo?",
+      "es_alt": [
+        "¿Vamos a pasear?"
+      ],
+      "ipa": "/ˈmuːʒɛmɛ jiːt na ˈproxaːsku/",
+      "aprox": "múuzheme yiit na prójaasku"
+    },
+    {
+      "objetivo": "Ona hraje dobře na kytaru.",
+      "es": "Ella toca bien la guitarra.",
+      "es_alt": [
+        "Toca muy bien la guitarra."
+      ],
+      "ipa": "/ˈona ˈɦrajɛ ˈdobr̝ɛ na ˈkɪtaru/",
+      "aprox": "óna jráye dóbrzhe na kítaru"
+    },
+    {
+      "objetivo": "Zítra mám konečně volno.",
+      "es": "Mañana por fin tengo libre.",
+      "es_alt": [
+        "Por fin tengo el día libre mañana."
+      ],
+      "ipa": "/ˈziːtra maːm ˈkonɛtʃɲɛ ˈvolno/",
+      "aprox": "zíitra maam kónechñe vólno"
+    },
+    {
+      "objetivo": "Chodíš do posilovny?",
+      "es": "¿Vas al gimnasio?",
+      "es_alt": [
+        "¿Sueles ir al gimnasio?"
+      ],
+      "ipa": "/ˈxoɟiːʃ do ˈposɪlovnɪ/",
+      "aprox": "jódiish do pósilovni"
+    },
+    {
+      "objetivo": "V sobotu jdeme na koncert.",
+      "es": "El sábado vamos a un concierto.",
+      "es_alt": [
+        "Vamos a un concierto el sábado."
+      ],
+      "ipa": "/f ˈsobotu ˈjdɛmɛ na ˈkontsɛrt/",
+      "aprox": "f sóbotu ydéme na kóntsert"
+    },
+    {
+      "objetivo": "Tenhle sport je opravdu zábavný.",
+      "es": "Este deporte es realmente divertido.",
+      "es_alt": [
+        "Qué divertido es este deporte."
+      ],
+      "ipa": "/ˈtɛnɦlɛ sport jɛ ˈopravdu ˈzaːbavniː/",
+      "aprox": "ténjle sport ye ópravdu záabavnii"
+    },
+    {
+      "objetivo": "Rád chodím plavat dvakrát týdně.",
+      "es": "Me gusta ir a nadar dos veces por semana.",
+      "es_alt": [
+        "Nado dos veces a la semana."
+      ],
+      "ipa": "/raːt ˈxoɟiːm ˈplavat ˈdvakraːt ˈtiːdɲɛ/",
+      "aprox": "raat jódiim plávat dvákraat tíidñe"
+    },
+    {
+      "objetivo": "Co rád děláš o víkendu?",
+      "es": "¿Qué te gusta hacer el fin de semana?",
+      "es_alt": [
+        "¿Qué haces los fines de semana?"
+      ],
+      "ipa": "/tso raːt ˈɟɛlaːʃ o ˈviːkɛndu/",
+      "aprox": "tso raat diélaash o víikendu"
+    },
+    {
+      "objetivo": "Hrajeme tenis každé úterý.",
+      "es": "Jugamos al tenis cada martes.",
+      "es_alt": [
+        "Todos los martes jugamos tenis."
+      ],
+      "ipa": "/ˈɦrajɛmɛ ˈtɛnɪs ˈkaʒdɛː ˈuːtɛriː/",
+      "aprox": "jráyeme ténis kázhde úuterii"
+    },
+    {
+      "objetivo": "Ten film je moc dlouhý, ale zajímavý.",
+      "es": "Esa película es muy larga, pero interesante.",
+      "es_alt": [
+        "Es una peli larga aunque interesante."
+      ],
+      "ipa": "/tɛn fɪlm jɛ mots ˈdlouɦiː ˈalɛ ˈzajiːmaviː/",
+      "aprox": "ten film ye mots dlóujii ále záyiimavii"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "hrát",
+      "frase_con_hueco": "O víkendu ___ fotbal.",
+      "respuesta": "hraju",
+      "solucion_es": "El fin de semana juego al fútbol."
+    },
+    {
+      "infinitivo": "číst",
+      "frase_con_hueco": "Večer rád ___ knihu.",
+      "respuesta": "čtu",
+      "solucion_es": "Por la noche me gusta leer un libro."
+    },
+    {
+      "infinitivo": "číst",
+      "frase_con_hueco": "Co teď ___?",
+      "respuesta": "čteš",
+      "solucion_es": "¿Qué estás leyendo ahora?"
+    },
+    {
+      "infinitivo": "poslouchat",
+      "frase_con_hueco": "Často ___ hudbu.",
+      "respuesta": "poslouchám",
+      "solucion_es": "A menudo escucho música."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "A nosotros",
+      "orden": "Cambia a nosotros (my)",
+      "base": "Hraju tenis.",
+      "solucion": "Hrajeme tenis.",
+      "solucion_es": "Jugamos al tenis."
+    },
+    {
+      "etiqueta": "Negación",
+      "orden": "Pasa a negativo",
+      "base": "Často poslouchám rádio.",
+      "solucion": "Často neposlouchám rádio.",
+      "solucion_es": "No escucho la radio a menudo."
+    },
+    {
+      "etiqueta": "A 3ª persona",
+      "orden": "Cambia el sujeto a ona",
+      "base": "Večer čtu knihu.",
+      "solucion": "Večer čte knihu.",
+      "solucion_es": "Por la noche ella lee un libro."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Aficiones rápidas",
+      "pasos": [
+        {
+          "prompt_es": "Juego al fútbol.",
+          "solucion": "Hraju fotbal.",
+          "pista_es": "hraju"
+        },
+        {
+          "prompt_es": "Escucho música.",
+          "solucion": "Poslouchám hudbu.",
+          "pista_es": "poslouchám"
+        },
+        {
+          "prompt_es": "Leo un libro.",
+          "solucion": "Čtu knihu.",
+          "pista_es": "čtu"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un amigo checo sobre qué hacéis en vuestro tiempo libre y proponéis un plan.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Cuenta una afición usando 'hraju', 'čtu', 'poslouchám' o 'sleduju'",
+        "keywords": [
+          "hraju",
+          "čtu",
+          "poslouchám",
+          "sleduju",
+          "běhat",
+          "plavat"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Propón un plan (kino, koncert, procházka, tenis, víkend)",
+        "keywords": [
+          "kino",
+          "kina",
+          "koncert",
+          "procházku",
+          "tenis",
+          "víkendu"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Co rád děláš o víkendu, když máš volno?",
+    "turnos_locales": [
+      "To zní super! Nechceš jít v sobotu do kina nebo na procházku?",
+      "Skvělé, tak v sobotu! Těším se."
+    ],
+    "ejemplo_nativo": "Ahoj! O víkendu rád poslouchám hudbu a chodím běhat. V sobotu můžeme jít do kina!",
+    "ejemplo_nativo_es": "¡Hola! El fin de semana me gusta escuchar música y salir a correr. ¡El sábado podemos ir al cine!"
+  },
+  "nodos": [
+    {
+      "id": "cs-u23-n1",
+      "rol": "bloque_1",
+      "titulo": "Bloque 1 · Base",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "cs-u23-n2",
+      "rol": "bloque_2",
+      "titulo": "Bloque 2 · Expansión",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "cs-u23-n3",
+      "rol": "bloque_3",
+      "titulo": "Bloque 3 · Dominio",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "cs-u23-n4",
+      "rol": "contexto",
+      "titulo": "Fluidez en contexto",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "cs-u23-n5",
+      "rol": "conversacion",
+      "titulo": "Charla real",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "Hablas con un amigo checo sobre qué hacéis en vuestro tiempo libre y proponéis un plan.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Cuenta una afición usando 'hraju', 'čtu', 'poslouchám' o 'sleduju'",
+            "keywords": [
+              "hraju",
+              "čtu",
+              "poslouchám",
+              "sleduju",
+              "běhat",
+              "plavat"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Propón un plan (kino, koncert, procházka, tenis, víkend)",
+            "keywords": [
+              "kino",
+              "kina",
+              "koncert",
+              "procházku",
+              "tenis",
+              "víkendu"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Co rád děláš o víkendu, když máš volno?",
+        "turnos_locales": [
+          "To zní super! Nechceš jít v sobotu do kina nebo na procházku?",
+          "Skvělé, tak v sobotu! Těším se."
+        ],
+        "ejemplo_nativo": "Ahoj! O víkendu rád poslouchám hudbu a chodím běhat. V sobotu můžeme jít do kina!",
+        "ejemplo_nativo_es": "¡Hola! El fin de semana me gusta escuchar música y salir a correr. ¡El sábado podemos ir al cine!"
+      }
+    }
+  ]
+}
