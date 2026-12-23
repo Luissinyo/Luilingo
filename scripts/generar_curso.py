@@ -585,6 +585,15 @@ def construir_prompt_unidad(cfg: dict, num: int, fase: int, titulo: str, verbos_
     vocab_ctx = prev_vocab if len(prev_vocab) <= 220 else (prev_vocab[:50] + ["..."] + prev_vocab[-170:])
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
 
+    guia_cs = ""
+    if cfg["id"] == "cs":
+        guia_cs = (
+            "\n    GUÍA OBLIGATORIA PARA CHECO (evita declinaciones y saltos de clítico):"
+            "\n    - Sustantivos: úsalos SIEMPRE como sujeto en NOMINATIVO (ej. \"Ta polévka je horká.\", \"Studená voda je dobrá.\", \"Pokladna je tam.\"), NUNCA como objeto directo ni tras preposición (donde cambia a acusativo/genitivo)."
+            "\n    - Verbos reflexivos (\"... se\" / \"... si\"): para evitar que el clítico salte a la 2.ª posición (\"Chci se zeptat\"), coloca el infinitivo al INICIO de la oración (ej. \"Zeptat se je snadné.\", \"Vybrat si není lehké.\")."
+            "\n    - Verbos modales (\"chtít\", \"muset\", \"moci\"): usa el futuro con \"budu/budeš\" + infinitivo (ej. \"Budeš chtít kávu?\")."
+        )
+
     return f"""Eres un diseñador curricular experto en adquisición de idiomas para hispanohablantes.
 Diseña la Unidad {num} del curso de {cfg['nombre']} ({cfg['codigo']}) optimizada para conectar vocabulario, verbos/conjugaciones y FRASES COMPLETAS naturales en 3 bloques progresivos.
 
@@ -611,7 +620,7 @@ REGLAS CRÍTICAS DE CALIDAD:
 11. AISLAMIENTO ESTRICTO POR BLOQUE (i+1): Las 5 frases con "bloque": 1 SOLO pueden usar las palabras 1-7 de "vocabulario" (más palabras ya conocidas de unidades anteriores). Las de "bloque": 2 solo usan 1-14, y las de "bloque": 3 usan 1-20. En Unidades 1 a 3, mantén las frases entre 2 y 5 palabras como máximo.
 12. MICRO-FÓRMULAS JUST-IN-TIME ("reglas_bloque"): En "teoria.reglas_bloque", incluye 1 tarjeta breve por cada bloque que introduzca una mecánica nueva (cómo negar, cómo preguntar, orden de palabras, cambio de terminación, etc.). Cada tarjeta debe leerse en 10 segundos: "titulo", "formula" (esquema visual corto), "ejemplos" (2 ejemplos claros con traducción) y "excepcion" (o "" si no hay).
 13. METADATOS MULTILINGÜES (i18n): Rellena "titulo_i18n" y "descripcion_i18n" con claves exactas "es", "en" y "cs" (en "en" usa el prefijo "Unit {num}: ..." y en "cs" usa "Jednotka {num}: ...").
-14. CLOZE LITERAL OBLIGATORIO EN "vocabulario[].ejemplo": La cadena exacta de "palabra" DEBE aparecer de forma LITERAL dentro de "ejemplo", sin conjugarla ni cambiarla de plural, género o caso (el motor crea un hueco literal buscando exactamente "palabra"). Para verbos en infinitivo, usa estructuras naturales con auxiliar/modal que conserven el infinitivo exacto (ej. en FR "Je veux partir demain.", "Il faut devoir...", "Je peux aider."; en CS "Chci jít domů.", "Musím mluvit česky."; en EN "I want to leave."). Además, "ejemplo" debe corresponder exactamente al significado de "traduccion" (nunca usar un homónimo de otra categoría).
+14. CLOZE LITERAL OBLIGATORIO EN "vocabulario[].ejemplo": La cadena exacta de "palabra" DEBE aparecer de forma LITERAL dentro de "ejemplo", sin conjugarla ni cambiarla de plural, género o caso (el motor crea un hueco literal buscando exactamente "palabra"). Para verbos en infinitivo, usa estructuras naturales con auxiliar/modal que conserven el infinitivo exacto (ej. en FR "Je veux partir demain.", "Il faut devoir...", "Je peux aider."; en CS "Chci jít domů.", "Musím mluvit česky."; en EN "I want to leave."). Además, "ejemplo" debe corresponder exactamente al significado de "traduccion" (nunca usar un homónimo de otra categoría).{guia_cs}
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
@@ -1267,45 +1276,72 @@ def main():
                         lista = ", ".join(f"'{v.get('palabra')}'" for _, v in rotos)
                         print(f"⚠️  {ufile.name}: {len(rotos)} cloze(s) sin coincidencia literal ({lista}). Exporta GEMINI_API_KEY para repararlos automáticamente.")
                     else:
-                        lote_in = {
-                            str(idx_v): {
-                                "palabra": (v.get("palabra") or "").strip(),
-                                "traduccion": (v.get("traduccion") or "").strip(),
-                                "categoria": (v.get("categoria") or "").strip(),
-                                "ejemplo_actual": (v.get("ejemplo") or "").strip()
-                            }
-                            for idx_v, v in rotos
-                        }
-                        prompt_cloze = f"""Reescribe únicamente "ejemplo" y "ejemplo_es" para estas entradas de vocabulario del curso de {cfg['nombre']} ({cfg['codigo']}).
+                        reglas_cs_rep = ""
+                        if cfg["id"] == "cs":
+                            reglas_cs_rep = (
+                                "\nREGLAS ESPECÍFICAS PARA CHECO (OBLIGATORIAS):"
+                                "\n- Sustantivos: usa SIEMPRE el sustantivo como SUJETO EN NOMINATIVO (ej. \"Ta polévka je horká.\", \"Studená voda je dobrá.\", \"Pokladna je tam.\"), NUNCA como objeto directo ni tras preposición (donde se declina a acusativo/genitivo)."
+                                "\n- Verbos reflexivos (\"... se\" / \"... si\"): para evitar que el clítico salte a la 2.ª posición (\"Chci se zeptat\"), coloca el infinitivo al INICIO de la oración (ej. \"Zeptat se je snadné.\", \"Vybrat si není lehké.\")."
+                                "\n- Verbos modales (\"chtít\", \"muset\", \"moci\"): usa el futuro con \"budu/budeš\" + infinitivo (ej. \"Budeš chtít kávu?\")."
+                            )
+
+                        pendientes_lote = [
+                            (idx_v, v, "") for idx_v, v in rotos
+                        ]
+                        for pasada in (1, 2):
+                            if not pendientes_lote:
+                                break
+                            lote_in = {}
+                            for idx_v, v, motivo in pendientes_lote:
+                                item = {
+                                    "palabra": (v.get("palabra") or "").strip(),
+                                    "traduccion": (v.get("traduccion") or "").strip(),
+                                    "categoria": (v.get("categoria") or "").strip(),
+                                    "ejemplo_actual": (v.get("ejemplo") or "").strip()
+                                }
+                                if motivo:
+                                    item["motivo_fallo_anterior"] = motivo
+                                lote_in[str(idx_v)] = item
+
+                            prompt_cloze = f"""Reescribe únicamente "ejemplo" y "ejemplo_es" para estas entradas de vocabulario del curso de {cfg['nombre']} ({cfg['codigo']}).
 REGLAS ESTRICTAS:
 1. La cadena EXACTA de "palabra" DEBE aparecer de forma LITERAL como palabra completa dentro de "ejemplo" (sin conjugarla, sin pasarla a plural y sin cambiar de caso).
 2. Si "palabra" es un verbo en infinitivo, usa una estructura natural con verbo modal/auxiliar que mantenga el infinitivo exacto (ej. en FR "Je veux ...", "Il faut ...", "Je peux ..."; en CS "Chci ...", "Musím ...", "Můžu ..."; en EN "I want to ...").
 3. "ejemplo" debe sonar 100 % natural en {cfg['nombre']} y reflejar exactamente el significado de "traduccion" (nunca otro homónimo).
-4. "ejemplo_es" debe ser la traducción natural al español de "ejemplo".
+4. "ejemplo_es" debe ser la traducción natural al español de "ejemplo".{reglas_cs_rep}
 5. Devuelve ÚNICAMENTE un JSON válido con las mismas claves ({', '.join(lote_in.keys())}), donde cada valor tenga exactamente:
    {{"ejemplo": "...", "ejemplo_es": "..."}}
 
 Entradas a corregir:
 {json.dumps(lote_in, ensure_ascii=False, indent=2)}"""
 
-                        print(f"🩹 {ufile.name}: reparando {len(rotos)} cloze(s) de vocabulario en 1 llamada...", end=" ", flush=True)
-                        resp = llamar_gemini(api_key, args.modelo, prompt_cloze)
-                        if isinstance(resp, dict):
-                            for idx_v, v in rotos:
-                                fix = resp.get(str(idx_v))
-                                if not isinstance(fix, dict):
-                                    continue
-                                raw_w = (v.get("palabra") or "").strip()
-                                new_ej = (fix.get("ejemplo") or "").strip()
-                                new_es = (fix.get("ejemplo_es") or "").strip()
-                                if new_ej and new_es and contiene_termino_unicode(new_ej, raw_w):
-                                    u_ok["vocabulario"][idx_v]["ejemplo"] = new_ej
-                                    u_ok["vocabulario"][idx_v]["ejemplo_es"] = new_es
-                                    clozes_corregidos += 1
-                                    modificado = True
-                                else:
-                                    print(f"\n   ⚠️  Rechazado para '{raw_w}': '{new_ej}' no contiene '{raw_w}' literalmente.")
-                        print(f"corregidos {clozes_corregidos}/{len(rotos)}.")
+                            etiqueta = "reparando" if pasada == 1 else "reintentando"
+                            print(f"🩹 {ufile.name}: {etiqueta} {len(pendientes_lote)} cloze(s) de vocabulario [pasada {pasada}]...", end=" ", flush=True)
+                            resp = llamar_gemini(api_key, args.modelo, prompt_cloze)
+                            rechazados = []
+                            corregidos_pasada = 0
+                            if isinstance(resp, dict):
+                                for idx_v, v, _ in pendientes_lote:
+                                    raw_w = (v.get("palabra") or "").strip()
+                                    fix = resp.get(str(idx_v))
+                                    if not isinstance(fix, dict):
+                                        rechazados.append((idx_v, v, f"El modelo no devolvió entrada para '{raw_w}'."))
+                                        continue
+                                    new_ej = (fix.get("ejemplo") or "").strip()
+                                    new_es = (fix.get("ejemplo_es") or "").strip()
+                                    if new_ej and new_es and contiene_termino_unicode(new_ej, raw_w):
+                                        u_ok["vocabulario"][idx_v]["ejemplo"] = new_ej
+                                        u_ok["vocabulario"][idx_v]["ejemplo_es"] = new_es
+                                        clozes_corregidos += 1
+                                        corregidos_pasada += 1
+                                        modificado = True
+                                    else:
+                                        motivo = f"Falló: en '{new_ej}' no aparece literalmente '{raw_w}' (se declinó, conjugó o se separó el clítico)."
+                                        rechazados.append((idx_v, v, motivo))
+                                        if pasada == 2:
+                                            print(f"\n   ⚠️  Rechazado definitivamente para '{raw_w}': {motivo}")
+                            print(f"corregidos {corregidos_pasada}/{len(pendientes_lote)}.")
+                            pendientes_lote = rechazados
 
                 if modificado:
                     ufile.write_text(json.dumps(u_ok, ensure_ascii=False, indent=2), encoding="utf-8")
