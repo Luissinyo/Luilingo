@@ -995,6 +995,27 @@ function trContent(text = "") {
   return normalizeLocalizedText(translated, state.uiLang);
 }
 
+function getLocalizedField(obj, field, i18nField) {
+  if (!obj) return "";
+  const map = obj[i18nField];
+  const direct = map && typeof map === "object" ? map[state.uiLang] : "";
+  if (typeof direct === "string" && direct.trim()) return direct.trim();
+  return trContent(obj[field] || "");
+}
+
+function getLocalizedSectionTitle(sec, fallback = "") {
+  if (!sec) return trContent(fallback);
+  return getLocalizedField(sec, "titulo", "etapa_titulo_i18n") || trContent(fallback);
+}
+
+function getLocalizedUnitTitle(unit) {
+  return getLocalizedField(unit, "titulo", "titulo_i18n");
+}
+
+function getLocalizedUnitDesc(unit) {
+  return getLocalizedField(unit, "descripcion", "descripcion_i18n");
+}
+
 async function ensureContentTranslations(texts = []) {
   const targetLang = state.uiLang;
   if (targetLang === "es") return false;
@@ -1084,8 +1105,11 @@ async function syncAllVisibleTranslations(showHintIfNoKey = false) {
 
   const texts = [];
   (state.course?.secciones || []).forEach(sec => {
-    texts.push(sec.titulo);
-    (sec.unidades || []).forEach(u => texts.push(u.titulo, u.descripcion));
+    if (!sec.etapa_titulo_i18n?.[state.uiLang]) texts.push(sec.titulo);
+    (sec.unidades || []).forEach(u => {
+      if (!u.titulo_i18n?.[state.uiLang]) texts.push(u.titulo);
+      if (u.descripcion && !u.descripcion_i18n?.[state.uiLang]) texts.push(u.descripcion);
+    });
   });
   state.vocabList.forEach(v => texts.push(v.traduccion, v.ejemplo_es));
   state.srsCards.forEach(c => texts.push(c.spanish, c.ejemplo_es));
@@ -2835,10 +2859,10 @@ function renderRoadmap() {
     applyUnitAccentVars(heroCard, activeUnitAccent);
     heroCard.innerHTML = `
       <div class="course-hero-eyebrow-row">
-        <span class="course-hero-eyebrow">${escapeHtml(trContent(activeSec?.titulo || courseDisplayName))}</span>
+        <span class="course-hero-eyebrow">${escapeHtml(getLocalizedSectionTitle(activeSec, courseDisplayName))}</span>
         <span class="course-hero-global-pct" title="${escapeHtml(t("course_progress_label"))}">${coursePct}%</span>
       </div>
-      <h2 class="course-hero-title">${escapeHtml(trContent(activeUnitObj.titulo))}</h2>
+      <h2 class="course-hero-title">${escapeHtml(getLocalizedUnitTitle(activeUnitObj))}</h2>
       <div class="course-hero-next-step">${nodeRoleIcon(activeNodeObj)}<span>${escapeHtml(nodeLine)}</span></div>
       <div class="course-hero-actions">
         <button type="button" id="btn-hero-continue" class="btn-primary hero-cta-btn">
@@ -2906,7 +2930,7 @@ function renderRoadmap() {
 
     const headerBar = document.createElement("div");
     headerBar.className = "section-header-bar";
-    headerBar.innerHTML = `<h3 class="section-divider">${escapeHtml(trContent(sec.titulo))}</h3>`;
+    headerBar.innerHTML = `<h3 class="section-divider">${escapeHtml(getLocalizedSectionTitle(sec))}</h3>`;
 
     if (isStageLocked) {
       const skipBtn = document.createElement("button");
@@ -2937,7 +2961,7 @@ function renderRoadmap() {
               <span class="unit-active-dot" aria-hidden="true"></span>
               <span class="unit-active-kicker">${escapeHtml(t("unit_active_badge"))}</span>
             </div>
-            <span class="unit-active-title">${escapeHtml(trContent(unitMeta.titulo))}</span>
+            <span class="unit-active-title">${escapeHtml(getLocalizedUnitTitle(unitMeta))}</span>
           </div>
         `;
         activeBlock.appendChild(buildNodesPathElement(unitMeta, unitNodes, activeNodeId));
@@ -2954,7 +2978,7 @@ function renderRoadmap() {
             <button type="button" class="unit-completed-toggle" aria-expanded="${isExpanded ? "true" : "false"}" title="${escapeHtml(isExpanded ? t("toggle_collapse_nodes") : t("toggle_expand_nodes"))}">
               <span class="unit-seal-done" aria-hidden="true">${icon("check", "ui-icon-xs")}</span>
               <span class="unit-completed-info">
-                <span class="unit-completed-title">${escapeHtml(trContent(unitMeta.titulo))}</span>
+                <span class="unit-completed-title">${escapeHtml(getLocalizedUnitTitle(unitMeta))}</span>
                 <span class="unit-completed-meta">${escapeHtml(t("unit_completed_badge"))} · ${unitDoneRounds}/${unitTotalRounds}</span>
               </span>
               <span class="unit-completed-chevron">${icon("chevron_down", "ui-icon-sm")}</span>
@@ -2985,8 +3009,8 @@ function renderRoadmap() {
         <div class="unit-locked-left">
           <span class="unit-seal-locked" aria-hidden="true">${icon("lock", "ui-icon-xs")}</span>
           <div class="unit-locked-text">
-            <h4 class="unit-locked-title">${escapeHtml(trContent(unitMeta.titulo))}</h4>
-            ${unitMeta.descripcion ? `<p class="unit-locked-desc">${escapeHtml(trContent(unitMeta.descripcion))}</p>` : ""}
+            <h4 class="unit-locked-title">${escapeHtml(getLocalizedUnitTitle(unitMeta))}</h4>
+            ${unitMeta.descripcion ? `<p class="unit-locked-desc">${escapeHtml(getLocalizedUnitDesc(unitMeta))}</p>` : ""}
           </div>
         </div>
         <div class="unit-locked-actions">
@@ -3013,7 +3037,7 @@ async function openUnitGuide(unitMeta) {
   if (!unitMeta) return;
   try {
     const unit = await loadUnitData(unitMeta);
-    el.guideModalTitle.textContent = trContent(unit.titulo);
+    el.guideModalTitle.textContent = getLocalizedUnitTitle(unit);
 
     const activeNodeForGuide = (el.activeLessonView && !el.activeLessonView.classList.contains("hidden"))
       ? state.activeNode
@@ -3921,7 +3945,7 @@ function showNodeBriefing(unit, node, roundNum, onStart) {
 
   el.phaseBriefing.innerHTML = `
     <span class="pill-tag">${nodeRoleIcon(node)}<span>${escapeHtml(getLocalizedNodeTitle(node))} · ${escapeHtml(t("round_badge", { a: roundNum, b: getNodeTotalRounds(node) }))}</span></span>
-    <h3 class="briefing-title">${escapeHtml(trContent(unit.titulo))}</h3>
+    <h3 class="briefing-title">${escapeHtml(getLocalizedUnitTitle(unit))}</h3>
     ${rulesHtml}
     <div class="briefing-list">
       ${slice.map(v => `
@@ -4216,7 +4240,7 @@ async function finishInitialPlacementTest() {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy is-success">${icon("compass")}</div>
       <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
-      <p class="modal-desc">${escapeHtml(t("initial_placement_unlocked", { unit: trContent(startUnitMeta?.titulo || ""), u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
+      <p class="modal-desc">${escapeHtml(t("initial_placement_unlocked", { unit: getLocalizedUnitTitle(startUnitMeta), u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
       <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
     `;
   } else {
@@ -4264,7 +4288,7 @@ function queueMissedExerciseForRetry(rawEx) {
 async function startNode(unitMeta, nodeMeta) {
   openLessonContainer();
   el.lessonLoading.classList.remove("hidden");
-  el.lessonLoadingText.textContent = `${t("loading_lesson")} ${trContent(unitMeta.titulo)}`;
+  el.lessonLoadingText.textContent = `${t("loading_lesson")} ${getLocalizedUnitTitle(unitMeta)}`;
 
   try {
     const unit = await loadUnitData(unitMeta);

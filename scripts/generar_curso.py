@@ -136,6 +136,19 @@ FASES_META = {
     5: ("Fase 5: Profundización Continua", "#ec4899"),
 }
 
+FASES_META_I18N = {
+    1: {"es": "Fase 1: Kit de Conversación Base", "en": "Phase 1: Core Conversation Kit", "cs": "Fáze 1: Základní konverzační sada"},
+    2: {"es": "Fase 2: Expansión de Vocabulario y Mundo Real", "en": "Phase 2: Vocabulary Expansion & Real World", "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"},
+    3: {"es": "Fase 3: Tiempos Verbales y Relatos", "en": "Phase 3: Verb Tenses & Storytelling", "cs": "Fáze 3: Slovesné časy a vyprávění"},
+    4: {"es": "Fase 4: Cohesión y Registro Nativo", "en": "Phase 4: Cohesion & Native Register", "cs": "Fáze 4: Soudržnost a přirozený styl"},
+    5: {"es": "Fase 5: Profundización Continua", "en": "Phase 5: Continuous Mastery", "cs": "Fáze 5: Pokračující prohlubování"},
+}
+
+DIACRITICS_BY_LANG = {
+    "cs": set("áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ"),
+    "fr": set("àâæçéèêëîïôœùûüÿÀÂÆÇÉÈÊËÎÏÔŒÙÛÜŸ"),
+}
+
 TEMARIO_BASE = [
     # FASE 1 (U1-U12)
     (1, 1, "Presentarse, saludos y ser/estar", "to be (am, is, are)", "Saludos, cortesía, pronombres yo/tú/él/ella, verbo ser/estar afirmativo, origen y estados básicos."),
@@ -568,6 +581,7 @@ def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, st
 
 def construir_prompt_unidad(cfg: dict, num: int, fase: int, titulo: str, verbos_clave: str, foco: str, prev_vocab: list[str]) -> str:
     fase_titulo, color = FASES_META[fase]
+    fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"})
     vocab_ctx = prev_vocab if len(prev_vocab) <= 220 else (prev_vocab[:50] + ["..."] + prev_vocab[-170:])
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
 
@@ -596,14 +610,19 @@ REGLAS CRÍTICAS DE CALIDAD:
 10. En "conversacion", incluye una charla de {misiones_cnt} misiones adaptada a la Unidad {num} con 3 "turnos_locales", "ejemplo_nativo" y "ejemplo_nativo_es".
 11. AISLAMIENTO ESTRICTO POR BLOQUE (i+1): Las 5 frases con "bloque": 1 SOLO pueden usar las palabras 1-7 de "vocabulario" (más palabras ya conocidas de unidades anteriores). Las de "bloque": 2 solo usan 1-14, y las de "bloque": 3 usan 1-20. En Unidades 1 a 3, mantén las frases entre 2 y 5 palabras como máximo.
 12. MICRO-FÓRMULAS JUST-IN-TIME ("reglas_bloque"): En "teoria.reglas_bloque", incluye 1 tarjeta breve por cada bloque que introduzca una mecánica nueva (cómo negar, cómo preguntar, orden de palabras, cambio de terminación, etc.). Cada tarjeta debe leerse en 10 segundos: "titulo", "formula" (esquema visual corto), "ejemplos" (2 ejemplos claros con traducción) y "excepcion" (o "" si no hay).
+13. METADATOS MULTILINGÜES (i18n): Rellena "titulo_i18n" y "descripcion_i18n" con claves exactas "es", "en" y "cs" (en "en" usa el prefijo "Unit {num}: ..." y en "cs" usa "Jednotka {num}: ...").
+14. CLOZE LITERAL OBLIGATORIO EN "vocabulario[].ejemplo": La cadena exacta de "palabra" DEBE aparecer de forma LITERAL dentro de "ejemplo", sin conjugarla ni cambiarla de plural, género o caso (el motor crea un hueco literal buscando exactamente "palabra"). Para verbos en infinitivo, usa estructuras naturales con auxiliar/modal que conserven el infinitivo exacto (ej. en FR "Je veux partir demain.", "Il faut devoir...", "Je peux aider."; en CS "Chci jít domů.", "Musím mluvit česky."; en EN "I want to leave."). Además, "ejemplo" debe corresponder exactamente al significado de "traduccion" (nunca usar un homónimo de otra categoría).
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
   "id": "{cfg['id']}-u{num}",
   "etapa_num": {fase},
   "etapa_titulo": "{fase_titulo}",
+  "etapa_titulo_i18n": {json.dumps(fase_i18n, ensure_ascii=False)},
   "titulo": "Unidad {num}: {titulo}",
+  "titulo_i18n": {{ "es": "Unidad {num}: {titulo}", "en": "Unit {num}: ...", "cs": "Jednotka {num}: ..." }},
   "descripcion": "1 frase concisa en español (máx 95 caracteres)",
+  "descripcion_i18n": {{ "es": "misma descripción en español", "en": "concise English description", "cs": "stručný popis v češtině" }},
   "color": "{color}",
   "teoria": {{
     "regla_clave": "Explicación práctica y clara en español (2-3 frases).",
@@ -716,12 +735,32 @@ def validar_y_sanear_unidad(
     vocab_previo: set[str] | None = None,
 ) -> tuple[dict, int]:
     fase_titulo, color = FASES_META[fase]
+    fase_i18n = dict(FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"}))
     uid = f"{cfg['id']}-u{num}"
     data["id"] = uid
     data["etapa_num"] = fase
     data["etapa_titulo"] = fase_titulo
+    data["etapa_titulo_i18n"] = fase_i18n
     data["color"] = color
     data["titulo"] = f"Unidad {num}: {titulo}"
+
+    raw_tit_i18n = data.get("titulo_i18n") if isinstance(data.get("titulo_i18n"), dict) else {}
+    tit_i18n = {"es": data["titulo"]}
+    for lc in ("en", "cs"):
+        val = (raw_tit_i18n.get(lc) or "").strip()
+        if val:
+            tit_i18n[lc] = val
+    data["titulo_i18n"] = tit_i18n
+
+    desc_es = (data.get("descripcion") or "").strip()
+    raw_desc_i18n = data.get("descripcion_i18n") if isinstance(data.get("descripcion_i18n"), dict) else {}
+    desc_i18n = {"es": desc_es} if desc_es else {}
+    for lc in ("en", "cs"):
+        val = (raw_desc_i18n.get(lc) or "").strip()
+        if val:
+            desc_i18n[lc] = val
+    if desc_i18n:
+        data["descripcion_i18n"] = desc_i18n
 
     vocab = data.get("vocabulario")
     if not isinstance(vocab, list) or len(vocab) < 12:
@@ -837,11 +876,17 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
         u = json.loads(ufile.read_text(encoding="utf-8"))
         etapa_num = int(u.get("etapa_num", 1))
         etapa_titulo, default_color = FASES_META.get(etapa_num, (f"Fase {etapa_num}", "#3b82f6"))
+        etapa_titulo_i18n = (
+            u.get("etapa_titulo_i18n")
+            if isinstance(u.get("etapa_titulo_i18n"), dict) and u["etapa_titulo_i18n"].get("en")
+            else dict(FASES_META_I18N.get(etapa_num, {"es": u.get("etapa_titulo") or etapa_titulo}))
+        )
 
         if etapa_num not in secciones_map:
             secciones_map[etapa_num] = {
                 "id": f"{cfg['id']}-fase-{etapa_num}",
                 "titulo": u.get("etapa_titulo") or etapa_titulo,
+                "etapa_titulo_i18n": etapa_titulo_i18n,
                 "unidades": []
             }
 
@@ -897,14 +942,19 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
                 "rondas": rondas
             })
 
-        secciones_map[etapa_num]["unidades"].append({
+        unit_entry = {
             "id": u["id"],
             "titulo": u["titulo"],
             "descripcion": u.get("descripcion", ""),
             "color": u.get("color", default_color),
             "archivo": ufile.name,
             "nodos": nodos_ligeros
-        })
+        }
+        if isinstance(u.get("titulo_i18n"), dict) and u["titulo_i18n"]:
+            unit_entry["titulo_i18n"] = u["titulo_i18n"]
+        if isinstance(u.get("descripcion_i18n"), dict) and u["descripcion_i18n"]:
+            unit_entry["descripcion_i18n"] = u["descripcion_i18n"]
+        secciones_map[etapa_num]["unidades"].append(unit_entry)
 
     hasher = hashlib.sha1()
     for ufile in archivos:
@@ -943,6 +993,116 @@ def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
     print(f"\n✅ index.json actualizado: {len(archivos)} unidades · {total_lecciones} lecciones reales · {len(glosario_base)} palabras en glosario offline.")
 
 
+def _extract_tokens_unicode(text: str, lang_id: str) -> list[str]:
+    clean = str(text or "").replace("’", "'")
+    # En francés, separa elisiones (l', d', j', n', s', c', qu', m', t')
+    if lang_id == "fr":
+        clean = re.sub(r"\b(?:qu|[cdjlmnst])'", " ", clean, flags=re.IGNORECASE)
+    return re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿĀ-ž]+", clean)
+
+
+def _stem_match_known(token: str, known_set: set[str], lang_id: str) -> bool:
+    low = token.lower()
+    if len(low) <= 2 or low in known_set:
+        return True
+    candidates = [low]
+    if lang_id == "cs" and low.startswith("ne") and len(low) >= 5:
+        candidates.append(low[2:])
+    for cand in candidates:
+        if cand in known_set:
+            return True
+        prefix_len = 4 if len(cand) >= 5 else 3
+        pref = cand[:prefix_len]
+        for kw in known_set:
+            if len(kw) >= prefix_len and (kw.startswith(pref) or cand.startswith(kw[:max(3, min(len(kw), prefix_len))])):
+                return True
+    return False
+
+
+def backfill_i18n_curso(cfg: dict, lang_dir: Path, api_key: str, modelo: str):
+    archivos = sorted(
+        lang_dir.glob("u*.json"),
+        key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1))
+    )
+    pendientes = []
+    for ufile in archivos:
+        u = json.loads(ufile.read_text(encoding="utf-8"))
+        tit_i18n = u.get("titulo_i18n") if isinstance(u.get("titulo_i18n"), dict) else {}
+        desc_i18n = u.get("descripcion_i18n") if isinstance(u.get("descripcion_i18n"), dict) else {}
+        etapa_i18n = u.get("etapa_titulo_i18n") if isinstance(u.get("etapa_titulo_i18n"), dict) else {}
+        needs_tit = not (tit_i18n.get("en") and tit_i18n.get("cs"))
+        needs_desc = bool((u.get("descripcion") or "").strip()) and not (desc_i18n.get("en") and desc_i18n.get("cs"))
+        needs_etapa = not (etapa_i18n.get("en") and etapa_i18n.get("cs"))
+        if needs_tit or needs_desc or needs_etapa:
+            pendientes.append((ufile, u, needs_tit or needs_desc))
+
+    if not pendientes:
+        print(f"✓ {cfg['nombre']}: todas las unidades ya tienen titulo_i18n, descripcion_i18n y etapa_titulo_i18n.")
+        reconstruir_indice_y_catalogo(cfg, lang_dir)
+        return
+
+    a_traducir = [(uf, u) for (uf, u, need_llm) in pendientes if need_llm]
+    traducidos_map: dict[str, dict] = {}
+    batch_size = 40
+
+    for i in range(0, len(a_traducir), batch_size):
+        lote = a_traducir[i:i + batch_size]
+        payload_in = {}
+        for uf, u in lote:
+            payload_in[uf.stem] = {
+                "titulo_es": u.get("titulo", ""),
+                "descripcion_es": u.get("descripcion", "")
+            }
+        prompt = f"""Traduce los títulos y descripciones de estas unidades de un curso de idiomas al inglés (en) y al checo (cs).
+Reglas:
+- En inglés usa el prefijo "Unit N: ..." (respetando el número N de "Unidad N: ...").
+- En checo usa el prefijo "Jednotka N: ..." (nunca "Lekce N: ...").
+- Mantén las descripciones concisas y naturales.
+- Devuelve ÚNICAMENTE un JSON válido con las mismas claves ({', '.join(payload_in.keys())}), donde cada valor tenga exactamente:
+  {{"titulo_en": "...", "titulo_cs": "...", "descripcion_en": "...", "descripcion_cs": "..."}}
+
+Entrada:
+{json.dumps(payload_in, ensure_ascii=False, indent=2)}"""
+
+        print(f"🌐 Backfill i18n ({cfg['nombre']}): traduciendo lote {i + 1}-{i + len(lote)} de {len(a_traducir)} en 1 llamada...", end=" ", flush=True)
+        resp = llamar_gemini(api_key, modelo, prompt)
+        if not isinstance(resp, dict):
+            raise RuntimeError("Respuesta inesperada del LLM en --backfill-i18n.")
+        traducidos_map.update(resp)
+        print("OK")
+
+    actualizadas = 0
+    for ufile, u, _ in pendientes:
+        etapa_num = int(u.get("etapa_num", 1))
+        fase_titulo, _ = FASES_META.get(etapa_num, (f"Fase {etapa_num}", "#3b82f6"))
+        u["etapa_titulo_i18n"] = dict(FASES_META_I18N.get(etapa_num, {"es": u.get("etapa_titulo") or fase_titulo}))
+
+        tr = traducidos_map.get(ufile.stem) if isinstance(traducidos_map.get(ufile.stem), dict) else {}
+        tit_i18n = dict(u.get("titulo_i18n")) if isinstance(u.get("titulo_i18n"), dict) else {}
+        tit_i18n["es"] = u.get("titulo", "")
+        if tr.get("titulo_en"):
+            tit_i18n["en"] = str(tr["titulo_en"]).strip()
+        if tr.get("titulo_cs"):
+            tit_i18n["cs"] = str(tr["titulo_cs"]).strip()
+        u["titulo_i18n"] = tit_i18n
+
+        desc_es = (u.get("descripcion") or "").strip()
+        if desc_es:
+            desc_i18n = dict(u.get("descripcion_i18n")) if isinstance(u.get("descripcion_i18n"), dict) else {}
+            desc_i18n["es"] = desc_es
+            if tr.get("descripcion_en"):
+                desc_i18n["en"] = str(tr["descripcion_en"]).strip()
+            if tr.get("descripcion_cs"):
+                desc_i18n["cs"] = str(tr["descripcion_cs"]).strip()
+            u["descripcion_i18n"] = desc_i18n
+
+        ufile.write_text(json.dumps(u, ensure_ascii=False, indent=2), encoding="utf-8")
+        actualizadas += 1
+
+    print(f"✅ Backfill i18n completado en {cfg['nombre']}: {actualizadas} unidades actualizadas.")
+    reconstruir_indice_y_catalogo(cfg, lang_dir)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generador modular v2 para Luilingo")
     parser.add_argument("--idioma", default="en", choices=list(IDIOMAS_CONFIG.keys()))
@@ -952,13 +1112,22 @@ def main():
     parser.add_argument("--forzar", action="store_true")
     parser.add_argument("--reparar", action="store_true", help="Audita y corrige inversiones en u*.json existentes")
     parser.add_argument("--pausa", type=float, default=2.5)
-    parser.add_argument("--auditar", action="store_true", help="Audita duplicados, clozes, huecos y traducciones en todo el curso")
+    parser.add_argument("--auditar", action="store_true", help="Audita duplicados, clozes, huecos, diacríticos, cobertura i+1 y traducciones")
     parser.add_argument("--strict", action="store_true", help="Con --auditar, devuelve código de salida 1 si hay huecos/clozes/traducciones rotas")
+    parser.add_argument("--backfill-i18n", action="store_true", help="Rellena titulo_i18n y descripcion_i18n en unidades existentes por lote sin regenerarlas")
     args = parser.parse_args()
 
     cfg = IDIOMAS_CONFIG[args.idioma]
     lang_dir = IDIOMAS_DIR / cfg["id"]
     lang_dir.mkdir(parents=True, exist_ok=True)
+
+    if args.backfill_i18n:
+        api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+        if not api_key:
+            print('❌ Falta GEMINI_API_KEY. En PowerShell: $env:GEMINI_API_KEY="TU_CLAVE"')
+            sys.exit(1)
+        backfill_i18n_curso(cfg, lang_dir, api_key, args.modelo)
+        return
 
     if args.auditar:
         archivos = sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1)))
@@ -967,17 +1136,40 @@ def main():
         clozes_vocab_rotos = []
         huecos_rotos = []
         sin_traducir = []
+        avisos_diacriticos = []
+        avisos_cobertura_i1 = []
         total_frases = 0
+
+        # Léxico base conocido del motor (pronombres, artículos, preposiciones, stop_words, pistas)
+        reglas = cfg.get("reglas_motor") or {}
+        known_cumulative: set[str] = set()
+        for bucket in ("pronombres", "articulos", "preposiciones", "stop_words"):
+            for w in (reglas.get(bucket) or []):
+                for tok in _extract_tokens_unicode(w, cfg["id"]):
+                    known_cumulative.add(tok.lower())
+        for w in (cfg.get("pistas_idioma") or []):
+            for tok in _extract_tokens_unicode(w, cfg["id"]):
+                known_cumulative.add(tok.lower())
+
+        diac_chars = DIACRITICS_BY_LANG.get(cfg["id"])
+        min_diac_ratio = 0.025 if cfg["id"] == "cs" else (0.015 if cfg["id"] == "fr" else 0.0)
 
         for ufile in archivos:
             u = json.loads(ufile.read_text(encoding="utf-8"))
             vocab_obj = set(cfg.get("pistas_idioma") or [])
+            unit_known = set(known_cumulative)
+
             for v in u.get("vocabulario", []):
                 raw_w = (v.get("palabra") or "").strip()
                 w = raw_w.lower()
                 if not w:
                     continue
                 vocab_obj.add(w)
+                for tok in _extract_tokens_unicode(raw_w, cfg["id"]):
+                    unit_known.add(tok.lower())
+                if v.get("plural"):
+                    for tok in _extract_tokens_unicode(v["plural"], cfg["id"]):
+                        unit_known.add(tok.lower())
                 if w in vistas_vocab:
                     duplicados.append(f"{w} ({vistas_vocab[w]} y {ufile.name})")
                 else:
@@ -986,10 +1178,53 @@ def main():
                 if ej and not contiene_termino_unicode(ej, raw_w):
                     clozes_vocab_rotos.append(f"{ufile.name}: '{raw_w}' no literal en '{ej}'")
 
+            for vb in u.get("verbos", []):
+                for tok in _extract_tokens_unicode(vb.get("infinitivo", ""), cfg["id"]):
+                    unit_known.add(tok.lower())
+                for frm in vb.get("formas", []):
+                    for tok in _extract_tokens_unicode(frm.get("forma", ""), cfg["id"]):
+                        unit_known.add(tok.lower())
+
+            for k_extra in (u.get("glosario_extra") or {}).keys():
+                for tok in _extract_tokens_unicode(k_extra, cfg["id"]):
+                    unit_known.add(tok.lower())
+
+            for con in (u.get("teoria") or {}).get("conectores", []):
+                for tok in _extract_tokens_unicode(con.get("palabra", ""), cfg["id"]):
+                    unit_known.add(tok.lower())
+
+            frases_objetivo = []
+            uncovered_tokens = []
             for f in u.get("frases", []):
                 total_frases += 1
-                if es_sin_traducir(f.get("objetivo", ""), f.get("es", ""), vocab_obj):
-                    sin_traducir.append(f"{ufile.name}: {f.get('objetivo')} -> {f.get('es')}")
+                obj_txt = f.get("objetivo", "")
+                frases_objetivo.append(obj_txt)
+                if es_sin_traducir(obj_txt, f.get("es", ""), vocab_obj):
+                    sin_traducir.append(f"{ufile.name}: {obj_txt} -> {f.get('es')}")
+                for tok in _extract_tokens_unicode(obj_txt, cfg["id"]):
+                    if not _stem_match_known(tok, unit_known, cfg["id"]):
+                        uncovered_tokens.append(tok.lower())
+
+            for tr in u.get("transformaciones", []):
+                sol_txt = tr.get("solucion", "")
+                for tok in _extract_tokens_unicode(sol_txt, cfg["id"]):
+                    if not _stem_match_known(tok, unit_known, cfg["id"]):
+                        uncovered_tokens.append(tok.lower())
+
+            if diac_chars and frases_objetivo:
+                joined = " ".join(frases_objetivo)
+                letters = [ch for ch in joined if ch.isalpha()]
+                diac_count = sum(1 for ch in letters if ch in diac_chars)
+                ratio = (diac_count / len(letters)) if letters else 0.0
+                if len(letters) >= 40 and (diac_count == 0 or ratio < min_diac_ratio):
+                    avisos_diacriticos.append(f"{ufile.name}: {diac_count}/{len(letters)} letras acentuadas ({ratio*100:.1f}%)")
+
+            if uncovered_tokens:
+                uniq_unc = sorted(set(uncovered_tokens))
+                if len(uniq_unc) >= 4:
+                    avisos_cobertura_i1.append(f"{ufile.name}: {len(uniq_unc)} posibles términos fuera de i+1 ({', '.join(uniq_unc[:6])})")
+
+            known_cumulative.update(unit_known)
 
             for ev in u.get("ejercicios_verbo", []):
                 hueco = ev.get("frase_con_hueco", "")
@@ -1003,21 +1238,80 @@ def main():
         print(f"   • Clozes de vocabulario sin coincidencia literal: {len(clozes_vocab_rotos)}" + (f" -> {clozes_vocab_rotos[:5]}" if clozes_vocab_rotos else ""))
         print(f"   • Huecos verbales inconsistentes: {len(huecos_rotos)}" + (f" -> {huecos_rotos[:5]}" if huecos_rotos else ""))
         print(f"   • Frases sin traducir al español: {len(sin_traducir)}" + (f" -> {sin_traducir[:5]}" if sin_traducir else ""))
+        if diac_chars:
+            print(f"   • [Warning] Diacríticos sospechosamente bajos ({cfg['id']}): {len(avisos_diacriticos)}" + (f" -> {avisos_diacriticos[:5]}" if avisos_diacriticos else ""))
+        print(f"   • [Warning] Cobertura léxica i+1 (raíces no vistas): {len(avisos_cobertura_i1)}" + (f" -> {avisos_cobertura_i1[:5]}" if avisos_cobertura_i1 else ""))
         reconstruir_indice_y_catalogo(cfg, lang_dir)
         if args.strict and (clozes_vocab_rotos or huecos_rotos or sin_traducir):
             sys.exit(1)
         return
 
     if args.reparar:
+        api_key = os.environ.get("GEMINI_API_KEY", "").strip()
         for ufile in sorted(lang_dir.glob("u*.json"), key=lambda p: int(re.search(r"u(\d+)\.json$", p.name).group(1))):
             num = int(re.search(r"u(\d+)\.json$", ufile.name).group(1))
             u = json.loads(ufile.read_text(encoding="utf-8"))
             try:
                 u_ok, rep = validar_y_sanear_unidad(u, cfg, num, int(u.get("etapa_num", 1)), u.get("titulo", "").split(": ", 1)[-1])
-                if rep:
+                modificado = bool(rep)
+                rotos = []
+                for idx_v, v in enumerate(u_ok.get("vocabulario", [])):
+                    raw_w = (v.get("palabra") or "").strip()
+                    ej = (v.get("ejemplo") or "").strip()
+                    if raw_w and ej and not contiene_termino_unicode(ej, raw_w):
+                        rotos.append((idx_v, v))
+
+                clozes_corregidos = 0
+                if rotos:
+                    if not api_key:
+                        lista = ", ".join(f"'{v.get('palabra')}'" for _, v in rotos)
+                        print(f"⚠️  {ufile.name}: {len(rotos)} cloze(s) sin coincidencia literal ({lista}). Exporta GEMINI_API_KEY para repararlos automáticamente.")
+                    else:
+                        lote_in = {
+                            str(idx_v): {
+                                "palabra": (v.get("palabra") or "").strip(),
+                                "traduccion": (v.get("traduccion") or "").strip(),
+                                "categoria": (v.get("categoria") or "").strip(),
+                                "ejemplo_actual": (v.get("ejemplo") or "").strip()
+                            }
+                            for idx_v, v in rotos
+                        }
+                        prompt_cloze = f"""Reescribe únicamente "ejemplo" y "ejemplo_es" para estas entradas de vocabulario del curso de {cfg['nombre']} ({cfg['codigo']}).
+REGLAS ESTRICTAS:
+1. La cadena EXACTA de "palabra" DEBE aparecer de forma LITERAL como palabra completa dentro de "ejemplo" (sin conjugarla, sin pasarla a plural y sin cambiar de caso).
+2. Si "palabra" es un verbo en infinitivo, usa una estructura natural con verbo modal/auxiliar que mantenga el infinitivo exacto (ej. en FR "Je veux ...", "Il faut ...", "Je peux ..."; en CS "Chci ...", "Musím ...", "Můžu ..."; en EN "I want to ...").
+3. "ejemplo" debe sonar 100 % natural en {cfg['nombre']} y reflejar exactamente el significado de "traduccion" (nunca otro homónimo).
+4. "ejemplo_es" debe ser la traducción natural al español de "ejemplo".
+5. Devuelve ÚNICAMENTE un JSON válido con las mismas claves ({', '.join(lote_in.keys())}), donde cada valor tenga exactamente:
+   {{"ejemplo": "...", "ejemplo_es": "..."}}
+
+Entradas a corregir:
+{json.dumps(lote_in, ensure_ascii=False, indent=2)}"""
+
+                        print(f"🩹 {ufile.name}: reparando {len(rotos)} cloze(s) de vocabulario en 1 llamada...", end=" ", flush=True)
+                        resp = llamar_gemini(api_key, args.modelo, prompt_cloze)
+                        if isinstance(resp, dict):
+                            for idx_v, v in rotos:
+                                fix = resp.get(str(idx_v))
+                                if not isinstance(fix, dict):
+                                    continue
+                                raw_w = (v.get("palabra") or "").strip()
+                                new_ej = (fix.get("ejemplo") or "").strip()
+                                new_es = (fix.get("ejemplo_es") or "").strip()
+                                if new_ej and new_es and contiene_termino_unicode(new_ej, raw_w):
+                                    u_ok["vocabulario"][idx_v]["ejemplo"] = new_ej
+                                    u_ok["vocabulario"][idx_v]["ejemplo_es"] = new_es
+                                    clozes_corregidos += 1
+                                    modificado = True
+                                else:
+                                    print(f"\n   ⚠️  Rechazado para '{raw_w}': '{new_ej}' no contiene '{raw_w}' literalmente.")
+                        print(f"corregidos {clozes_corregidos}/{len(rotos)}.")
+
+                if modificado:
                     ufile.write_text(json.dumps(u_ok, ensure_ascii=False, indent=2), encoding="utf-8")
-                    print(f"🔧 {ufile.name}: {rep} ajuste(s) aplicado(s).")
-                else:
+                    total_adj = rep + clozes_corregidos
+                    print(f"🔧 {ufile.name}: {total_adj} ajuste(s) aplicado(s) (saneado: {rep}, clozes: {clozes_corregidos}).")
+                elif not rotos:
                     print(f"✓ {ufile.name}: OK")
             except ValueError as err:
                 print(f"⚠️  {ufile.name} necesita regenerarse (--desde {num} --hasta {num} --forzar): {err}")
