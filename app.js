@@ -96,6 +96,9 @@ const UI_STRINGS = {
     goal_today: "Meta hoy: {a}/{b}",
     day_one: "día",
     day_many: "días",
+    streak_title: "Racha · {days}",
+    streak_best: "Mejor racha: {days}",
+    btn_force_update: "Actualizar app",
     active_words: "Activas:",
     mastered_words: "dominadas",
     offline_ready: "Listo offline",
@@ -249,6 +252,9 @@ const UI_STRINGS = {
     goal_today: "Today's goal: {a}/{b}",
     day_one: "day",
     day_many: "days",
+    streak_title: "Streak · {days}",
+    streak_best: "Best streak: {days}",
+    btn_force_update: "Update app",
     active_words: "Active:",
     mastered_words: "mastered",
     offline_ready: "Offline ready",
@@ -392,7 +398,7 @@ const UI_STRINGS = {
     skip_unit: "Přeskočit",
     start_node: "ZAČÍT",
     round_badge: "Kolo {a}/{b}",
-    continue_lesson_btn: "Pokračovat v lekci",
+    continue_lesson_btn: "Pokračovat",
     start_lesson_btn: "Začít lekci",
     unit_completed_badge: "Dokončeno",
     unit_active_badge: "Probíhá",
@@ -401,7 +407,11 @@ const UI_STRINGS = {
     toggle_collapse_nodes: "Skrýt bloky",
     goal_today: "Dnešní cíl: {a}/{b}",
     day_one: "den",
+    day_few: "dny",
     day_many: "dní",
+    streak_title: "Řada · {days}",
+    streak_best: "Nejlepší řada: {days}",
+    btn_force_update: "Aktualizovat aplikaci",
     active_words: "Aktivní:",
     mastered_words: "zvládnuto",
     offline_ready: "Připraveno offline",
@@ -421,7 +431,7 @@ const UI_STRINGS = {
     nb_empty_connectors: "Zatím žádné odemčené spojky.",
     drill_weak_btn: "Procvičit {n} slabých slovíček",
     drill_verbs_btn: "Procvičit tato slovesa",
-    box_label: "Box {n}",
+    box_label: "Krabice {n}",
     exact_ok: "Přesně tak",
     almost_ok: "Skoro · drobný překlep",
     almost_accents: "Skoro · zkontroluj diakritiku",
@@ -432,9 +442,9 @@ const UI_STRINGS = {
     rule_exception: "Pozor",
     node_completed_title: "Blok dokončen",
     placement_passed_title: "Test splněn",
-    placement_passed_desc: "Odemčeno {u} lekcí a uloženo {w} slovíček do Zápisníku (Box 2).",
+    placement_passed_desc: "Odemčeno {u} jednotek a uloženo {w} slovíček do Zápisníku (Krabice 2).",
     placement_failed_title: "Skoro tam",
-    placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí lekce.",
+    placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí jednotky.",
     placement_retry: "Zkusit znovu",
     placement_unavailable: "Pro rozřazovací test není dostatek cvičení.",
     course_switcher_title: "Změnit kurz",
@@ -445,10 +455,10 @@ const UI_STRINGS = {
     onboarding_title: "Už trochu umíš {lang}?",
     onboarding_desc: "Udělej si nepovinný test o {n} otázkách pro zařazení na správnou úroveň, nebo začni od začátku.",
     onboarding_start: "Zjistit moji úroveň",
-    onboarding_skip: "Začít od 1. lekce",
+    onboarding_skip: "Začít od 1. jednotky",
     initial_placement_title: "Odhad úrovně hotov",
-    initial_placement_from_u1: "Doporučujeme začít od 1. lekce pro pevný základ.",
-    initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích lekcí a uložili {w} slovíček do Zápisníku (Box 2).",
+    initial_placement_from_u1: "Doporučujeme začít od 1. jednotky pro pevný základ.",
+    initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích jednotek a uložili {w} slovíček do Zápisníku (Krabice 2).",
     back_to_path: "Zpět na trasu",
     next_round_btn: "Další kolo ({a}/{b})",
     next_node_btn: "Další blok: {title}",
@@ -890,10 +900,39 @@ function saveContentDict(dict, lang = state.uiLang) {
   } catch (e) {}
 }
 
+function formatDays(n) {
+  const num = Math.max(0, Number(n) || 0);
+  if (state.uiLang === "cs") {
+    if (num === 1) return `${num} ${t("day_one")}`;
+    if (num >= 2 && num <= 4) return `${num} ${t("day_few")}`;
+    return `${num} ${t("day_many")}`;
+  }
+  return `${num} ${num === 1 ? t("day_one") : t("day_many")}`;
+}
+
+function normalizeLocalizedText(text = "", lang = state.uiLang) {
+  let out = String(text || "");
+  if (lang === "cs") {
+    out = out
+      .replace(/\bLekce\s+(\d+\s*:)/gi, "Jednotka $1")
+      .replace(/konverzační\s+kit/gi, "konverzační sada")
+      .replace(/^Unidad\s+(\d+)\s*:/i, "Jednotka $1:")
+      .replace(/^Fase\s+(\d+)\s*:/i, "Fáze $1:")
+      .replace(/Kit de Conversaci[oó]n Base/gi, "Základní konverzační sada");
+  } else if (lang === "en") {
+    out = out
+      .replace(/^Unidad\s+(\d+)\s*:/i, "Unit $1:")
+      .replace(/^Fase\s+(\d+)\s*:/i, "Stage $1:")
+      .replace(/Kit de Conversaci[oó]n Base/gi, "Core Conversation Kit");
+  }
+  return out;
+}
+
 function trContent(text = "") {
   if (!text || state.uiLang === "es") return text;
   const key = String(text).trim();
-  return state.contentDict[key] || text;
+  const translated = state.contentDict[key] || text;
+  return normalizeLocalizedText(translated, state.uiLang);
 }
 
 async function ensureContentTranslations(texts = []) {
@@ -1617,6 +1656,27 @@ function getYesterdayKey() {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
 
+function computeBestStreakFromDays(daysMap = {}) {
+  const activeDates = Object.keys(daysMap)
+    .filter(k => Number(daysMap[k] || 0) > 0 && /^\d{4}-\d{2}-\d{2}$/.test(k))
+    .sort();
+  if (!activeDates.length) return 0;
+  let best = 1;
+  let run = 1;
+  for (let i = 1; i < activeDates.length; i++) {
+    const prev = new Date(activeDates[i - 1] + "T12:00:00");
+    const curr = new Date(activeDates[i] + "T12:00:00");
+    const diffDays = Math.round((curr - prev) / 86400000);
+    if (diffDays === 1) {
+      run += 1;
+      if (run > best) best = run;
+    } else if (diffDays > 1) {
+      run = 1;
+    }
+  }
+  return best;
+}
+
 function readDailyStats() {
   try {
     const raw = JSON.parse(localStorage.getItem("lc_daily_activity") || "{}");
@@ -1626,10 +1686,97 @@ function readDailyStats() {
     const todayCount = Number(days[today] || 0);
     let streak = Number(raw.streak || 0);
     if (raw.lastActiveDay !== today && raw.lastActiveDay !== yesterday) streak = 0;
-    return { streak, todayCount, dailyGoal: 2, days };
+    const bestStreak = Math.max(streak, Number(raw.bestStreak || 0), computeBestStreakFromDays(days));
+    return { streak, bestStreak, todayCount, dailyGoal: 2, days };
   } catch (e) {
-    return { streak: 0, todayCount: 0, dailyGoal: 2, days: {} };
+    return { streak: 0, bestStreak: 0, todayCount: 0, dailyGoal: 2, days: {} };
   }
+}
+
+function updateTopbarStreak() {
+  const daily = readDailyStats();
+  const countEl = document.getElementById("topbar-streak-count");
+  const btnEl = document.getElementById("btn-streak-calendar");
+  if (countEl) countEl.textContent = String(daily.streak);
+  if (btnEl) {
+    btnEl.classList.toggle("is-lit", daily.streak > 0);
+    btnEl.setAttribute("aria-label", t("streak_title", { days: formatDays(daily.streak) }));
+    btnEl.title = t("streak_title", { days: formatDays(daily.streak) });
+  }
+}
+
+let streakCalViewDate = new Date();
+
+function renderStreakCalendar() {
+  const daily = readDailyStats();
+  const titleEl = document.getElementById("streak-modal-title");
+  const bestEl = document.getElementById("streak-best-label");
+  const monthLabelEl = document.getElementById("streak-cal-month-label");
+  const weekdaysEl = document.getElementById("streak-cal-weekdays");
+  const gridEl = document.getElementById("streak-cal-grid");
+  if (!gridEl) return;
+
+  if (titleEl) titleEl.textContent = t("streak_title", { days: formatDays(daily.streak) });
+  if (bestEl) bestEl.textContent = t("streak_best", { days: formatDays(daily.bestStreak) });
+
+  const localeMap = { es: "es-ES", en: "en-US", cs: "cs-CZ" };
+  const locale = localeMap[state.uiLang] || "es-ES";
+  const year = streakCalViewDate.getFullYear();
+  const month = streakCalViewDate.getMonth();
+
+  if (monthLabelEl) {
+    const rawMonth = new Intl.DateTimeFormat(locale, { month: "long", year: "numeric" }).format(new Date(year, month, 1));
+    monthLabelEl.textContent = rawMonth.charAt(0).toUpperCase() + rawMonth.slice(1);
+  }
+
+  const labels = WEEK_DAY_LABELS[state.uiLang] || WEEK_DAY_LABELS.es;
+  if (weekdaysEl) {
+    weekdaysEl.innerHTML = labels.map(l => `<span>${escapeHtml(l)}</span>`).join("");
+  }
+
+  const firstDay = new Date(year, month, 1);
+  const startOffset = (firstDay.getDay() + 6) % 7; // Monday = 0
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const todayKey = getTodayKey();
+
+  const cells = [];
+  for (let i = 0; i < startOffset; i++) {
+    cells.push(`<div class="streak-cal-cell is-empty" aria-hidden="true"></div>`);
+  }
+
+  for (let day = 1; day <= daysInMonth; day++) {
+    const col = (startOffset + day - 1) % 7;
+    const key = `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    const prevKey = day > 1 ? `${year}-${String(month + 1).padStart(2, "0")}-${String(day - 1).padStart(2, "0")}` : "";
+    const nextKey = day < daysInMonth ? `${year}-${String(month + 1).padStart(2, "0")}-${String(day + 1).padStart(2, "0")}` : "";
+
+    const isDone = Number(daily.days[key] || 0) > 0;
+    const isToday = key === todayKey;
+    const prevDone = col > 0 && prevKey && Number(daily.days[prevKey] || 0) > 0;
+    const nextDone = col < 6 && nextKey && Number(daily.days[nextKey] || 0) > 0;
+
+    let runCls = "";
+    if (isDone) {
+      if (prevDone && nextDone) runCls = "is-done is-run-mid";
+      else if (prevDone) runCls = "is-done is-run-end";
+      else if (nextDone) runCls = "is-done is-run-start";
+      else runCls = "is-done is-run-single";
+    }
+
+    cells.push(`<div class="streak-cal-cell ${runCls} ${isToday ? "is-today" : ""}" role="gridcell"><span>${day}</span></div>`);
+  }
+
+  gridEl.innerHTML = cells.join("");
+}
+
+function openStreakModal() {
+  streakCalViewDate = new Date();
+  renderStreakCalendar();
+  document.getElementById("streak-modal")?.classList.remove("hidden");
+}
+
+function closeStreakModal() {
+  document.getElementById("streak-modal")?.classList.add("hidden");
 }
 
 function renderWeekStreakHtml(daysMap = {}) {
@@ -1667,7 +1814,9 @@ function recordDailySession() {
     else if (raw.lastActiveDay === yesterday) streak += 1;
     else streak = 1;
 
-    localStorage.setItem("lc_daily_activity", JSON.stringify({ streak, lastActiveDay: today, days }));
+    const bestStreak = Math.max(streak, Number(raw.bestStreak || 0), computeBestStreakFromDays(days));
+    localStorage.setItem("lc_daily_activity", JSON.stringify({ streak, bestStreak, lastActiveDay: today, days }));
+    updateTopbarStreak();
   } catch (e) {}
 }
 
@@ -1950,6 +2099,7 @@ function speakText(text, rate = 1.0) {
 
 // === NAVEGACIÓN ===
 function activateMainTab(tabId) {
+  document.body.dataset.activeTab = tabId;
   el.tabs.forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
   el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
   if (tabId === "path-view") {
@@ -2508,12 +2658,31 @@ function drawCurvedPathLines() {
   }
 }
 
+const UNIT_ACCENT_PALETTE = [
+  { accent: "#10B981", lip: "#047857", glow: "rgba(16, 185, 129, 0.28)" },
+  { accent: "#3B82F6", lip: "#1D4ED8", glow: "rgba(59, 130, 246, 0.30)" },
+  { accent: "#8B5CF6", lip: "#6D28D9", glow: "rgba(139, 92, 246, 0.28)" },
+  { accent: "#F43F5E", lip: "#BE123C", glow: "rgba(244, 63, 94, 0.28)" },
+  { accent: "#06B6D4", lip: "#0E7490", glow: "rgba(6, 182, 212, 0.28)" }
+];
+
+function getUnitAccent(unitIdx = 0) {
+  return UNIT_ACCENT_PALETTE[Math.abs(Number(unitIdx) || 0) % UNIT_ACCENT_PALETTE.length];
+}
+
+function applyUnitAccentVars(elNode, accentObj) {
+  if (!elNode || !accentObj) return;
+  elNode.style.setProperty("--unit-accent", accentObj.accent);
+  elNode.style.setProperty("--unit-lip", accentObj.lip);
+  elNode.style.setProperty("--unit-glow", accentObj.glow);
+}
+
 function buildNodesPathElement(unitMeta, unitNodes, activeNodeId) {
   const pathDiv = document.createElement("div");
   pathDiv.className = "nodes-path";
   pathDiv.innerHTML = `<svg class="path-svg" aria-hidden="true"></svg>`;
 
-  unitNodes.forEach(nodeMeta => {
+  unitNodes.forEach((nodeMeta, nodeIdx) => {
     const totalR = getNodeTotalRounds(nodeMeta);
     const doneR = getNodeCompletedRounds(nodeMeta);
     const completed = doneR >= totalR;
@@ -2521,6 +2690,9 @@ function buildNodesPathElement(unitMeta, unitNodes, activeNodeId) {
     let status = "locked";
     if (completed) status = "completed";
     else if (nodeMeta.id === activeNodeId) status = "current";
+
+    const isFinalFluency = nodeMeta.tipo === "conversacion" || nodeIdx === unitNodes.length - 1;
+    const isGoldUnlocked = isFinalFluency && status === "current";
 
     const tooltipText = doneR > 0 ? t("round_badge", { a: doneR + 1, b: totalR }) : t("start_node");
     const dotsHtml = totalR > 1 && status !== "locked"
@@ -2534,10 +2706,10 @@ function buildNodesPathElement(unitMeta, unitNodes, activeNodeId) {
         : nodeRoleIcon(nodeMeta);
 
     const wrapper = document.createElement("div");
-    wrapper.className = `node-wrapper is-${status}`;
+    wrapper.className = `node-wrapper is-${status}${isGoldUnlocked ? " is-gold" : ""}`;
     wrapper.innerHTML = `
       ${status === "current" ? `<div class="node-tooltip">${escapeHtml(tooltipText)}</div>` : ""}
-      <button type="button" class="node-btn ${status}" ${status === "locked" ? "disabled" : ""} aria-label="${escapeHtml(getLocalizedNodeTitle(nodeMeta))}">
+      <button type="button" class="node-btn ${status}${isGoldUnlocked ? " is-gold" : ""}" ${status === "locked" ? "disabled" : ""} aria-label="${escapeHtml(getLocalizedNodeTitle(nodeMeta))}">
         ${btnInner}
       </button>
       ${dotsHtml}
@@ -2557,11 +2729,8 @@ function renderRoadmap() {
   el.roadmapContainer.innerHTML = "";
   if (!state.course) return;
 
-  const goalWords = state.course.objetivo_palabras || 1500;
-  const knownCount = state.vocabList.length;
-  const masteredCount = state.srsCards.filter(c => c.tipo === "vocab" && (c.box || 1) >= 4).length;
-  const pctGoal = Math.min(100, Math.round((knownCount / goalWords) * 100));
   const daily = readDailyStats();
+  updateTopbarStreak();
 
   const allUnits = getFixedCourseUnitMetas();
   const allNodes = allUnits.flatMap(u => u.nodos || []);
@@ -2569,7 +2738,10 @@ function renderRoadmap() {
   const doneCourseRounds = allNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
   const coursePct = totalCourseRounds > 0 ? Math.round((doneCourseRounds / totalCourseRounds) * 100) : 0;
 
-  const activeUnitObj = allUnits.find(u => (u.nodos || []).some(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n))) || allUnits[allUnits.length - 1];
+  const activeUnitIdx = allUnits.findIndex(u => (u.nodos || []).some(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n)));
+  const resolvedActiveIdx = activeUnitIdx >= 0 ? activeUnitIdx : Math.max(0, allUnits.length - 1);
+  const activeUnitObj = allUnits[resolvedActiveIdx] || null;
+  const activeUnitAccent = getUnitAccent(resolvedActiveIdx);
   const activeUnitNodes = activeUnitObj?.nodos || [];
   const activeNodeObj = activeUnitNodes.find(n => getNodeCompletedRounds(n) < getNodeTotalRounds(n)) || activeUnitNodes[0] || null;
   const activeUnitTotalR = activeUnitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
@@ -2580,26 +2752,26 @@ function renderRoadmap() {
   const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
   const courseDisplayName = getLocalizedCourseName(activeEntry || state.course);
 
-  // 1. HERO ACCIONABLE (sin botón duplicado de cambiar curso)
+  // 1. HERO ACCIONABLE COMPACTO CON ACENTO DINÁMICO DE UNIDAD
   if (activeUnitObj) {
     const activeNodeTotalR = activeNodeObj ? getNodeTotalRounds(activeNodeObj) : 1;
     const activeNodeDoneR = activeNodeObj ? getNodeCompletedRounds(activeNodeObj) : 0;
     const nextRoundNum = Math.min(activeNodeTotalR, activeNodeDoneR + 1);
     const ctaLabel = doneCourseRounds > 0 ? t("continue_lesson_btn") : t("start_lesson_btn");
     const nodeLine = activeNodeObj
-      ? `${getLocalizedNodeTitle(activeNodeObj)} · ${t("round_badge", { a: nextRoundNum, b: activeNodeTotalR })}`
-      : "";
+      ? `${t("unit_active_badge")} · ${getLocalizedNodeTitle(activeNodeObj)} (${nextRoundNum}/${activeNodeTotalR})`
+      : t("unit_active_badge");
 
     const heroCard = document.createElement("div");
     heroCard.className = "course-hero-card";
+    applyUnitAccentVars(heroCard, activeUnitAccent);
     heroCard.innerHTML = `
       <div class="course-hero-eyebrow-row">
         <span class="course-hero-eyebrow">${escapeHtml(trContent(activeSec?.titulo || courseDisplayName))}</span>
-        <span class="course-hero-global-pct" title="${escapeHtml(t("course_progress_label"))}">${escapeHtml(t("course_progress_label"))} · ${coursePct}%</span>
+        <span class="course-hero-global-pct" title="${escapeHtml(t("course_progress_label"))}">${coursePct}%</span>
       </div>
       <h2 class="course-hero-title">${escapeHtml(trContent(activeUnitObj.titulo))}</h2>
-      ${activeUnitObj.descripcion ? `<p class="course-hero-desc">${escapeHtml(trContent(activeUnitObj.descripcion))}</p>` : ""}
-      ${nodeLine ? `<div class="course-hero-next-step">${nodeRoleIcon(activeNodeObj)}<span>${escapeHtml(nodeLine)}</span></div>` : ""}
+      <div class="course-hero-next-step">${nodeRoleIcon(activeNodeObj)}<span>${escapeHtml(nodeLine)}</span></div>
       <div class="course-hero-actions">
         <button type="button" id="btn-hero-continue" class="btn-primary hero-cta-btn">
           ${icon("play", "ui-icon-sm")}
@@ -2611,11 +2783,8 @@ function renderRoadmap() {
         </button>
       </div>
       <div class="course-hero-progress">
-        <div class="course-hero-progress-meta">
-          <span>${escapeHtml(t("unit_active_badge"))} · ${activeUnitDoneR}/${activeUnitTotalR}</span>
-          <span class="course-hero-pct">${activeUnitPct}%</span>
-        </div>
         <div class="course-hero-track"><div class="course-hero-fill" style="width:${activeUnitPct}%;"></div></div>
+        <span class="course-hero-pct">${activeUnitPct}%</span>
       </div>
     `;
     el.roadmapContainer.appendChild(heroCard);
@@ -2650,7 +2819,7 @@ function renderRoadmap() {
     });
   }
 
-  // 3. MÓDULO DE CONSTANCIA COMPACTO (racha + meta diaria + semana + vocabulario + offline)
+  // 3. MÓDULO DE CONSTANCIA COMPACTO (sin duplicar Palabras Activas, que vive en Cuaderno)
   const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
   const goalDone = daily.todayCount >= daily.dailyGoal;
 
@@ -2659,7 +2828,7 @@ function renderRoadmap() {
   statusBar.innerHTML = `
     <div class="daily-strip">
       <div class="daily-metrics">
-        <span class="streak-badge ${daily.streak > 0 ? "is-lit" : ""}">${icon("flame", "ui-icon-sm")}<span>${daily.streak} ${daily.streak === 1 ? t("day_one") : t("day_many")}</span></span>
+        <button type="button" class="streak-badge ${daily.streak > 0 ? "is-lit" : ""}" id="btn-inline-streak">${icon("flame", "ui-icon-sm")}<span>${escapeHtml(formatDays(daily.streak))}</span></button>
         <span class="goal-badge ${goalDone ? "done" : ""}">
           ${goalDone ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}
           <span>${escapeHtml(t("goal_today", { a: daily.todayCount, b: daily.dailyGoal }))}</span>
@@ -2668,23 +2837,18 @@ function renderRoadmap() {
       ${renderWeekStreakHtml(daily.days)}
     </div>
     <div class="status-bottom-row">
-      <div class="vocab-goal-info">
-        <div class="vocab-goal-text">
-          <span>${escapeHtml(t("active_words"))} <strong>${knownCount}</strong> / ${goalWords}</span>
-          ${masteredCount > 0 ? `<span class="mastered-inline">· ${masteredCount} ${escapeHtml(t("mastered_words"))}</span>` : ""}
-        </div>
-        <div class="vocab-goal-track"><div class="vocab-goal-fill" style="width:${pctGoal}%;"></div></div>
-      </div>
       <button id="btn-download-offline" type="button" class="btn-offline ${offlineBtnClass}">${renderOfflineButtonInner()}</button>
     </div>
   `;
   el.roadmapContainer.appendChild(statusBar);
   document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
+  document.getElementById("btn-inline-streak")?.addEventListener("click", openStreakModal);
 
   // 4. SECCIONES Y UNIDADES (completadas plegables · activa ligera con ruta SVG · bloqueadas compactas)
   const activeUnitId = activeUnitObj?.id || "";
   const activeNodeId = activeNodeObj?.id || "";
   let passedActiveUnit = false;
+  let globalUnitCursor = 0;
 
   (state.course.secciones || []).forEach((sec, secIdx) => {
     const secDiv = document.createElement("div");
@@ -2709,6 +2873,7 @@ function renderRoadmap() {
     secDiv.appendChild(headerBar);
 
     sec.unidades.forEach(unitMeta => {
+      const thisUnitAccent = getUnitAccent(globalUnitCursor++);
       const unitNodes = unitMeta.nodos || [];
       const unitTotalRounds = unitNodes.reduce((acc, n) => acc + getNodeTotalRounds(n), 0);
       const unitDoneRounds = unitNodes.reduce((acc, n) => acc + getNodeCompletedRounds(n), 0);
@@ -2717,9 +2882,9 @@ function renderRoadmap() {
 
       if (isActiveUnit) {
         passedActiveUnit = true;
-        // Encabezado ligero (sin repetir barra de progreso ni botón de Guía que ya están en el Hero)
         const activeBlock = document.createElement("div");
         activeBlock.className = "unit-active-block";
+        applyUnitAccentVars(activeBlock, thisUnitAccent);
         activeBlock.innerHTML = `
           <div class="unit-active-marker">
             <span class="unit-active-dot" aria-hidden="true"></span>
@@ -6160,9 +6325,11 @@ function renderNotebook() {
         <div class="acc-item">
           <div class="acc-header">
             <div class="acc-title-group">
-              <span class="acc-main">${escapeHtml(v.palabra)}</span>
-              <span class="acc-sub">— ${escapeHtml(trContent(v.traduccion))}</span>
-              <span class="box-pill ${boxCls}">${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}</span>
+              <div class="acc-row-top">
+                <span class="acc-main">${escapeHtml(v.palabra)}</span>
+                <span class="box-pill ${boxCls}">${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}</span>
+              </div>
+              <span class="acc-sub">${escapeHtml(trContent(v.traduccion))}</span>
             </div>
             <div class="acc-right"><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
           </div>
@@ -6388,6 +6555,21 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-force-update")?.addEventListener("click", forceAppUpdate);
+
+  updateTopbarStreak();
+  document.getElementById("btn-streak-calendar")?.addEventListener("click", openStreakModal);
+  document.getElementById("btn-close-streak")?.addEventListener("click", closeStreakModal);
+  document.getElementById("btn-streak-prev-month")?.addEventListener("click", () => {
+    streakCalViewDate = new Date(streakCalViewDate.getFullYear(), streakCalViewDate.getMonth() - 1, 1);
+    renderStreakCalendar();
+  });
+  document.getElementById("btn-streak-next-month")?.addEventListener("click", () => {
+    streakCalViewDate = new Date(streakCalViewDate.getFullYear(), streakCalViewDate.getMonth() + 1, 1);
+    renderStreakCalendar();
+  });
+  document.getElementById("streak-modal")?.addEventListener("click", (e) => {
+    if (e.target.id === "streak-modal") closeStreakModal();
+  });
 
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
