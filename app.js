@@ -2933,9 +2933,10 @@ function renderRoadmap() {
         applyUnitAccentVars(activeBlock, thisUnitAccent);
         activeBlock.innerHTML = `
           <div class="unit-active-marker">
-            <span class="unit-active-dot" aria-hidden="true"></span>
-            <span class="unit-active-kicker">${escapeHtml(t("unit_active_badge"))}</span>
-            <span class="unit-active-sep">·</span>
+            <div class="unit-active-status-row">
+              <span class="unit-active-dot" aria-hidden="true"></span>
+              <span class="unit-active-kicker">${escapeHtml(t("unit_active_badge"))}</span>
+            </div>
             <span class="unit-active-title">${escapeHtml(trContent(unitMeta.titulo))}</span>
           </div>
         `;

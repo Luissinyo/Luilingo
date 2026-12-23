@@ -1,4 +1,4 @@
-const CACHE_NAME = "Luilingo-offline-v5";
+const CACHE_NAME = "Luilingo-offline-v6";
 const FONT_CACHE_NAME = "Luilingo-fonts-v2";
 const NETWORK_TIMEOUT_MS = 2600;
 const GOOGLE_FONTS_CSS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap";
