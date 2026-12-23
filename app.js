@@ -431,7 +431,7 @@ const UI_STRINGS = {
     nb_empty_connectors: "Zatím žádné odemčené spojky.",
     drill_weak_btn: "Procvičit {n} slabých slovíček",
     drill_verbs_btn: "Procvičit tato slovesa",
-    box_label: "Krabice {n}",
+    box_label: "Úroveň {n}",
     exact_ok: "Přesně tak",
     almost_ok: "Skoro · drobný překlep",
     almost_accents: "Skoro · zkontroluj diakritiku",
@@ -442,7 +442,7 @@ const UI_STRINGS = {
     rule_exception: "Pozor",
     node_completed_title: "Blok dokončen",
     placement_passed_title: "Test splněn",
-    placement_passed_desc: "Odemčeno {u} jednotek a uloženo {w} slovíček do Zápisníku (Krabice 2).",
+    placement_passed_desc: "Odemčeno {u} jednotek a uloženo {w} slovíček do Zápisníku (Úroveň 2).",
     placement_failed_title: "Skoro tam",
     placement_failed_desc: "Pro přeskočení potřebuješ alespoň {min}/{total} správných odpovědí. Zkus to znovu nebo procvič předchozí jednotky.",
     placement_retry: "Zkusit znovu",
@@ -458,7 +458,7 @@ const UI_STRINGS = {
     onboarding_skip: "Začít od 1. jednotky",
     initial_placement_title: "Odhad úrovně hotov",
     initial_placement_from_u1: "Doporučujeme začít od 1. jednotky pro pevný základ.",
-    initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích jednotek a uložili {w} slovíček do Zápisníku (Krabice 2).",
+    initial_placement_unlocked: "Začneš na {unit}. Odemkli jsme {u} předchozích jednotek a uložili {w} slovíček do Zápisníku (Úroveň 2).",
     back_to_path: "Zpět na trasu",
     next_round_btn: "Další kolo ({a}/{b})",
     next_node_btn: "Další blok: {title}",
@@ -928,10 +928,70 @@ function normalizeLocalizedText(text = "", lang = state.uiLang) {
   return out;
 }
 
+const STATIC_COURSE_I18N = {
+  "Fase 1: Kit de Conversación Base": { en: "Phase 1: Core Conversation Kit", cs: "Fáze 1: Základní konverzační sada" },
+  "Fase 2: Expansión de Vocabulario y Mundo Real": { en: "Phase 2: Vocabulary Expansion & Real World", cs: "Fáze 2: Rozšíření slovní zásoby a reálný svět" },
+  "Unidad 1: Primeros saludos y ser/estar (singular)": { en: "Unit 1: First greetings & to be (singular)", cs: "Jednotka 1: První pozdravy a sloveso být (jednotné číslo)" },
+  "Aprende los saludos esenciales y a usar el verbo ser/estar en singular.": { en: "Learn essential greetings and how to use the verb 'to be' in the singular.", cs: "Nauč se základní pozdravy a používání slovesa být v jednotném čísle." },
+  "Unidad 2: Presentarse, negar y preguntar": { en: "Unit 2: Introducing yourself, negating & asking", cs: "Jednotka 2: Představení, zápor a otázky" },
+  "Aprende a presentarte, negar acciones y hacer preguntas básicas en checo.": { en: "Learn to introduce yourself, negate actions, and ask basic questions in Czech.", cs: "Nauč se představit, tvořit zápor a pokládat základní otázky v češtině." },
+  "Unidad 3: Plurales, trato formal y tener": { en: "Unit 3: Plurals, formal address & to have", cs: "Jednotka 3: Množné číslo, vykání a sloveso mít" },
+  "Domina el plural, el trato formal con 'vy' y expresa posesión básica con 'mít'.": { en: "Master plurals, formal address with 'vy', and basic possession with 'mít'.", cs: "Zvládni množné číslo, vykání se zájmenem 'vy' a základní vlastnictví se slovesem 'mít'." },
+  "Unidad 4: Querer, necesitar y pedir cosas": { en: "Unit 4: Wanting, needing & ordering things", cs: "Jednotka 4: Chtít, potřebovat a objednávat" },
+  "Aprende a expresar deseos, necesidades y pedir consumiciones o ayuda.": { en: "Learn to express wishes, needs, and order drinks or ask for help.", cs: "Nauč se vyjádřit přání, potřeby a objednat si pití nebo požádat o pomoc." },
+  "Unidad 5: Gustos, preferencias y conectores": { en: "Unit 5: Likes, preferences & connectors", cs: "Jednotka 5: Záliby, preference a spojky" },
+  "Expresa tus gustos y une frases con conectores esenciales en checo.": { en: "Express your preferences and link sentences with essential Czech connectors.", cs: "Vyjádři své záliby a spojuj věty základními českými spojkami." },
+  "Unidad 6: Hablar, entender y sobrevivir": { en: "Unit 6: Speaking, understanding & getting by", cs: "Jednotka 6: Mluvit, rozumět a domluvit se" },
+  "Domina frases clave para hablar, preguntar y sobrevivir en situaciones reales.": { en: "Master key phrases to speak, ask, and get by in real-life situations.", cs: "Zvládni klíčové fráze pro mluvení, otázky a běžné situace." },
+  "Unidad 7: Ir a pie, ir en transporte y lugares": { en: "Unit 7: Walking, taking transport & places", cs: "Jednotka 7: Jít pěšky, jet dopravou a místa" },
+  "Aprende a diferenciar el movimiento a pie (jít) o en transporte (jet) y destinos.": { en: "Learn to distinguish going on foot (jít) vs. by transport (jet) and destinations.", cs: "Rozlišuj pohyb pěšky (jít) a dopravou (jet) a určuj cíle cesty." },
+  "Unidad 8: Trabajo, estudios y rutina diaria": { en: "Unit 8: Work, studies & daily routine", cs: "Jednotka 8: Práce, studium a denní rutina" },
+  "Aprende a hablar de tu rutina, tu trabajo y tus estudios en checo cotidiano.": { en: "Talk about your daily routine, work, and studies in everyday Czech.", cs: "Mluv o svém denním režimu, práci a studiu v běžné češtině." },
+  "Unidad 9: Poder, deber y peticiones educadas": { en: "Unit 9: Can, must & polite requests", cs: "Jednotka 9: Moci, muset a zdvořilé prosby" },
+  "Aprende a pedir favores, expresar posibilidad con moci y obligación con muset.": { en: "Make polite requests, express possibility with 'moci' and obligation with 'muset'.", cs: "Žádej zdvořile o laskavost, vyjadřuj možnost (moci) a povinnost (muset)." },
+  "Unidad 10: La hora, números y quedar con alguien": { en: "Unit 10: Telling time, numbers & making plans", cs: "Jednotka 10: Čas, čísla a domlouvání schůzky" },
+  "Aprende a decir la hora, usa los números del 1 al 20 y queda con alguien.": { en: "Tell the time, use numbers 1–20, and arrange to meet up.", cs: "Říkej kolik je hodin, používej čísla 1–20 a domluv si setkání." },
+  "Unidad 11: Familia, amigos y describir personas": { en: "Unit 11: Family, friends & describing people", cs: "Jednotka 11: Rodina, přátelé a popis osob" },
+  "Habla de tu familia, amigos y describe cómo son utilizando adjetivos básicos.": { en: "Talk about family and friends and describe them using basic adjectives.", cs: "Mluv o rodině a přátelích a popisuj je pomocí základních přídavných jmen." },
+  "Unidad 12: Conversación completa de Fase 1": { en: "Unit 12: Complete Phase 1 conversation", cs: "Jednotka 12: Kompletní konverzace Fáze 1" },
+  "Integra saludos, rutinas, gustos y planes en una charla natural utilizando todos los verbos motor.": { en: "Combine greetings, routines, likes, and plans in a natural conversation.", cs: "Propoj pozdravy, rutinu, záliby a plány v přirozeném rozhovoru." },
+  "Unidad 13: Acusativo en acción: pedir y elegir": { en: "Unit 13: Accusative in action: ordering & choosing", cs: "Jednotka 13: Akuzativ v praxi: objednávání a výběr" },
+  "Domina el acusativo singular pidiendo comida, bebida y eligiendo en restaurantes.": { en: "Master the singular accusative while ordering food and drinks.", cs: "Zvládni 4. pád jednotného čísla při objednávání jídla a pití." },
+  "Unidad 14: Restaurante, sabores y la cuenta": { en: "Unit 14: Restaurant, flavors & the bill", cs: "Jednotka 14: Restaurace, chutě a účet" },
+  "Aprende a pedir platos, expresar sabores y pagar la cuenta en un restaurante checo.": { en: "Order dishes, describe flavors, and pay the bill in a Czech restaurant.", cs: "Objednávej jídla, popisuj chutě a plať účet v české restauraci." },
+  "Unidad 15: Compras, precios y números hasta 1000": { en: "Unit 15: Shopping, prices & numbers up to 1000", cs: "Jednotka 15: Nákupy, ceny a čísla do 1000" },
+  "Aprende a preguntar precios, usar números altos y comprar ropa y comida.": { en: "Ask prices, use larger numbers, and shop for clothes and groceries.", cs: "Ptej se na ceny, používej velká čísla a nakupuj oblečení i potraviny." },
+  "Unidad 16: La casa y dónde están las cosas (Locativo)": { en: "Unit 16: Home & where things are (Locative)", cs: "Jednotka 16: Domov a kde co je (Lokál)" },
+  "Describe tu casa, muebles y la ubicación estática de objetos con v/na + locativo.": { en: "Describe your home, furniture, and static locations using v/na + locative.", cs: "Popisuj byt, nábytek a polohu věcí pomocí v/na + 6. pádu." },
+  "Unidad 17: La ciudad, transporte y direcciones": { en: "Unit 17: The city, transport & directions", cs: "Jednotka 17: Město, doprava a směry" },
+  "Muévete en tranvía y metro, da indicaciones (rovně, doleva, doprava) y usa nastoupit, vystoupit y zahnout.": { en: "Get around by tram and metro, give directions, and use boarding/turning verbs.", cs: "Orientuj se v MHD, udávej směr a používej slovesa nastoupit, vystoupit a zahnout." },
+  "Unidad 18: Con quién y en qué transporte (Instrumental)": { en: "Unit 18: With whom & by what transport (Instrumental)", cs: "Jednotka 18: S kým a čím (Instrumentál)" },
+  "Usa el instrumental para medios de transporte (vlakem, autem, tramvají) y compañía (s kamarádem, s mlékem).": { en: "Use the instrumental for transport (vlakem, autem) and company (s kamarádem).", cs: "Používej 7. pád pro dopravní prostředky a doprovod." },
+  "Unidad 19: Origen, ausencia y cercanía (Genitivo)": { en: "Unit 19: Origin, absence & proximity (Genitive)", cs: "Jednotka 19: Původ, absence a blízkost (Genitiv)" },
+  "Domina las preposiciones de genitivo: z/ze (de), do (hacia), bez (sin), od (desde) y u (junto a / en casa de).": { en: "Master genitive prepositions: z/ze, do, bez, od, and u.", cs: "Zvládni předložky s 2. pádem: z/ze, do, bez, od a u." },
+  "Unidad 20: Pronombres objeto: me, te, lo, la": { en: "Unit 20: Object pronouns: me, you, him, her", cs: "Jednotka 20: Předmětová zájmena" },
+  "Usa mě, tě, ho, ji, nás, vás y je en conversaciones reales con vidět, znát, slyšet y potkat.": { en: "Use mě, tě, ho, ji, nás, vás, and je in real conversations.", cs: "Používej mě, tě, ho, ji, nás, vás a je v běžných rozhovorech." },
+  "Unidad 21: Posesivos y pertenencia": { en: "Unit 21: Possessives & belonging", cs: "Jednotka 21: Přivlastňovací zájmena" },
+  "Domina los posesivos (můj/moje, tvůj/tvoje, jeho, její, náš/naše, váš/vaše) con patřit, půjčit y hledat.": { en: "Master Czech possessives (můj, tvůj, náš...) with patřit, půjčit, and hledat.", cs: "Zvládni přivlastňovací zájmena se slovesy patřit, půjčit a hledat." },
+  "Unidad 22: Salud, cuerpo y farmacia": { en: "Unit 22: Health, body & pharmacy", cs: "Jednotka 22: Zdraví, tělo a lékárna" },
+  "Partes del cuerpo, expresar dolor (bolí mě hlava), síntomas frecuentes y pedir ayuda en la farmacia.": { en: "Body parts, expressing pain, common symptoms, and asking for help at a pharmacy.", cs: "Části těla, vyjádření bolesti, příznaky a pomoc v lékárně." },
+  "Unidad 23: Tiempo libre, deporte y aficiones": { en: "Unit 23: Free time, sports & hobbies", cs: "Jednotka 23: Volný čas, sport a koníčky" },
+  "Gimnasio, música, cine, paseos, leer y proponer planes de fin de semana con hrát/sledovat/poslouchat/číst.": { en: "Gym, music, movies, reading, and making weekend plans.", cs: "Posilovna, hudba, kino, čtení a plánování víkendu." },
+  "Unidad 24: El clima, las estaciones y la ropa": { en: "Unit 24: Weather, seasons & clothes", cs: "Jednotka 24: Počasí, roční období a oblečení" },
+  "Hablar del tiempo (je zima, je teplo, prší), estaciones del año y qué ropa llevar con pršet/sněžit/nosit.": { en: "Talk about weather, seasons, and what clothes to wear.", cs: "Mluv o počasí, ročních obdobích a vhodném oblečení." },
+  "Unidad 25: Trabajo, estudios y tecnología": { en: "Unit 25: Work, studies & technology", cs: "Jednotka 25: Práce, studium a technologie" },
+  "Universidad, exámenes, correo, ordenador, archivos, plazos y oficina con používat/posílat/psát/učit se.": { en: "University, exams, email, computers, files, deadlines, and office life.", cs: "Univerzita, zkoušky, e-mail, počítač, soubory, termíny a kancelář." },
+  "Unidad 26: Viajes, trenes y alojamiento": { en: "Unit 26: Travel, trains & accommodation", cs: "Jednotka 26: Cestování, vlaky a ubytování" },
+  "Billetes, maletas, retrasos, andenes (nástupiště), reservas de hotel y horarios con cestovat/rezervovat.": { en: "Tickets, luggage, delays, platforms, hotel bookings, and schedules.", cs: "Jízdenky, kufry, zpoždění, nástupiště, rezervace hotelu a jízdní řády." },
+  "Unidad 27: Comparativos: más grande y mejor": { en: "Unit 27: Comparatives: bigger & better", cs: "Jednotka 27: Stupňování: větší a lepší" },
+  "Comparar opciones, ciudades y precios (lepší, horší, větší, menší, levnější, dražší + než).": { en: "Compare options, cities, and prices (lepší, horší, větší, levnější + než).", cs: "Porovnávej možnosti, města a ceny pomocí druhého stupně." }
+};
+
 function trContent(text = "") {
   if (!text || state.uiLang === "es") return text;
   const key = String(text).trim();
-  const translated = state.contentDict[key] || text;
+  const staticHit = STATIC_COURSE_I18N[key]?.[state.uiLang];
+  const translated = staticHit || state.contentDict[key] || text;
   return normalizeLocalizedText(translated, state.uiLang);
 }
 
@@ -1705,11 +1765,20 @@ function updateTopbarStreak() {
   }
 }
 
+function syncOfflineButtonInSettings() {
+  const btn = document.getElementById("btn-download-offline");
+  if (!btn) return;
+  const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
+  btn.className = `btn-offline settings-offline-btn ${offlineBtnClass}`.trim();
+  btn.innerHTML = renderOfflineButtonInner();
+}
+
 let streakCalViewDate = new Date();
 
 function renderStreakCalendar() {
   const daily = readDailyStats();
   const titleEl = document.getElementById("streak-modal-title");
+  const goalEl = document.getElementById("streak-today-goal");
   const bestEl = document.getElementById("streak-best-label");
   const monthLabelEl = document.getElementById("streak-cal-month-label");
   const weekdaysEl = document.getElementById("streak-cal-weekdays");
@@ -1717,6 +1786,11 @@ function renderStreakCalendar() {
   if (!gridEl) return;
 
   if (titleEl) titleEl.textContent = t("streak_title", { days: formatDays(daily.streak) });
+  if (goalEl) {
+    const goalDone = daily.todayCount >= daily.dailyGoal;
+    goalEl.classList.toggle("done", goalDone);
+    goalEl.innerHTML = `${goalDone ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}<span>${escapeHtml(t("goal_today", { a: daily.todayCount, b: daily.dailyGoal }))}</span>`;
+  }
   if (bestEl) bestEl.textContent = t("streak_best", { days: formatDays(daily.bestStreak) });
 
   const localeMap = { es: "es-ES", en: "en-US", cs: "cs-CZ" };
@@ -2819,30 +2893,8 @@ function renderRoadmap() {
     });
   }
 
-  // 3. MÓDULO DE CONSTANCIA COMPACTO (sin duplicar Palabras Activas, que vive en Cuaderno)
-  const offlineBtnClass = state.isOfflineOutdated ? "outdated" : state.isCourseOfflineReady ? "ready" : "";
-  const goalDone = daily.todayCount >= daily.dailyGoal;
-
-  const statusBar = document.createElement("div");
-  statusBar.className = "course-status-bar";
-  statusBar.innerHTML = `
-    <div class="daily-strip">
-      <div class="daily-metrics">
-        <button type="button" class="streak-badge ${daily.streak > 0 ? "is-lit" : ""}" id="btn-inline-streak">${icon("flame", "ui-icon-sm")}<span>${escapeHtml(formatDays(daily.streak))}</span></button>
-        <span class="goal-badge ${goalDone ? "done" : ""}">
-          ${goalDone ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}
-          <span>${escapeHtml(t("goal_today", { a: daily.todayCount, b: daily.dailyGoal }))}</span>
-        </span>
-      </div>
-      ${renderWeekStreakHtml(daily.days)}
-    </div>
-    <div class="status-bottom-row">
-      <button id="btn-download-offline" type="button" class="btn-offline ${offlineBtnClass}">${renderOfflineButtonInner()}</button>
-    </div>
-  `;
-  el.roadmapContainer.appendChild(statusBar);
-  document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
-  document.getElementById("btn-inline-streak")?.addEventListener("click", openStreakModal);
+  // 3. Sincronizar botón offline en Ajustes (sin tarjeta intermedia en Ruta)
+  syncOfflineButtonInSettings();
 
   // 4. SECCIONES Y UNIDADES (completadas plegables · activa ligera con ruta SVG · bloqueadas compactas)
   const activeUnitId = activeUnitObj?.id || "";
@@ -6555,6 +6607,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-force-update")?.addEventListener("click", forceAppUpdate);
+  document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
 
   updateTopbarStreak();
   document.getElementById("btn-streak-calendar")?.addEventListener("click", openStreakModal);
@@ -6573,6 +6626,7 @@ function setupEventListeners() {
 
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
+    syncOfflineButtonInSettings();
     if (el.uiLangSelect) el.uiLangSelect.value = state.uiLang;
     if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
