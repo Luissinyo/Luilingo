@@ -385,32 +385,60 @@ SPANISH_HINTS = {
     "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "tu", "él",
     "ella", "nosotros", "ellos", "soy", "eres", "es", "estoy", "estás", "está", "somos",
     "estamos", "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "ahí", "ahi",
-    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "en", "con",
+    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "en", "con",
     "para", "que", "qué", "cómo", "como", "dónde", "donde", "quién", "quien", "muy",
-    "bien", "mal", "agua", "café", "tiempo", "tengo", "quiero", "necesito", "mi", "mis",
-    "su", "sus", "pero", "porque", "aunque", "hoy", "mañana", "ayer", "frío", "calor",
-    "cansado", "cansada", "feliz", "llamo", "nombre", "encantado", "encantada", "hasta",
-    "luego", "mucho", "gusto", "españa", "usted", "ustedes"
+    "bien", "mal", "agua", "café", "tiempo", "tengo", "tienes", "tiene", "quiero", "quiere",
+    "necesito", "necesita", "mi", "mis", "su", "sus", "pero", "porque", "aunque", "hoy",
+    "mañana", "ayer", "frío", "calor", "cansado", "cansada", "feliz", "llamo", "nombre",
+    "encantado", "encantada", "hasta", "luego", "mucho", "gusto", "españa", "usted", "ustedes",
+    "no", "voy", "vas", "va", "vamos", "van", "trabajo", "entiendo", "entiendes", "sabe",
+    "saber", "hago", "haces", "hace", "hacer", "puedo", "puede", "gusta", "hay", "todo",
+    "nada", "siempre", "nunca", "también", "cuando", "cuándo", "cuánto", "más", "menos",
+    "sin", "sobre", "entre", "desde", "hacia", "lo", "les", "nos"
 }
+
+SPANISH_EXCLUSIVE_RE = re.compile(r"[ñ¿¡]")
+TARGET_EXCLUSIVE_RE = re.compile(r"[čďěňřšťůýžàâæçèêëîïôœùûÿ]")
 
 
 def puntaje_espanol(texto: str) -> int:
     if not texto:
         return 0
-    score = 3 if re.search(r"[áéíóúñ¿¡]", texto.lower()) else 0
-    for p in re.findall(r"[a-záéíóúñü]+", texto.lower()):
+    low = texto.lower()
+    if TARGET_EXCLUSIVE_RE.search(low):
+        return 0
+    score = 5 if SPANISH_EXCLUSIVE_RE.search(low) else 0
+    word_hits = 0
+    for p in re.findall(r"[a-záéíóúñü]+", low):
         if p in SPANISH_HINTS:
+            word_hits += 1
             score += 2
+    # Solo suma por tildes compartidas (áéíóú) si ya hay evidencia léxica española;
+    # evita clasificar palabras checas o francesas (ej. "Nerozumím.", "Jdu do práce.") como español.
+    if word_hits > 0 and re.search(r"[áéíóú]", low):
+        score += 1
     return score
 
 
 def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
     if not texto:
         return 0
-    return sum(
-        2 for p in re.findall(r"[^\W\d_']+", texto.lower())
-        if p in vocab_objetivo and p not in SPANISH_HINTS
-    )
+    low = texto.lower()
+    score = 5 if TARGET_EXCLUSIVE_RE.search(low) else 0
+    tokens = re.findall(r"[^\W\d_']+", low)
+    for p in tokens:
+        if p in SPANISH_HINTS:
+            continue
+        if p in vocab_objetivo:
+            score += 2
+            continue
+        # Tolerancia ligera para formas conjugadas/negadas (ej. nerozumím -> rozumět, chutná -> chutnat)
+        cand = p[2:] if p.startswith("ne") and len(p) >= 5 else p
+        if len(cand) >= 4:
+            pref = cand[:4]
+            if any(len(w) >= 4 and w.startswith(pref) for w in vocab_objetivo):
+                score += 2
+    return score
 
 
 def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
@@ -418,7 +446,11 @@ def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> b
         return False
     es_en_obj, es_en_es = puntaje_espanol(texto_obj), puntaje_espanol(texto_es)
     obj_en_obj, obj_en_es = puntaje_objetivo(texto_obj, vocab_objetivo), puntaje_objetivo(texto_es, vocab_objetivo)
-    return (es_en_obj > es_en_es and obj_en_es >= obj_en_obj) or (obj_en_es > obj_en_obj and es_en_obj >= es_en_es)
+    if obj_en_obj > obj_en_es or es_en_es > es_en_obj:
+        return False
+    return (es_en_obj >= 2 and es_en_obj > es_en_es and obj_en_es >= obj_en_obj) or (
+        obj_en_es >= 2 and obj_en_es > obj_en_obj and es_en_obj >= es_en_es
+    )
 
 
 def es_sin_traducir(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
