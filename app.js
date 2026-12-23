@@ -1778,7 +1778,6 @@ let streakCalViewDate = new Date();
 function renderStreakCalendar() {
   const daily = readDailyStats();
   const titleEl = document.getElementById("streak-modal-title");
-  const goalEl = document.getElementById("streak-today-goal");
   const bestEl = document.getElementById("streak-best-label");
   const monthLabelEl = document.getElementById("streak-cal-month-label");
   const weekdaysEl = document.getElementById("streak-cal-weekdays");
@@ -1786,11 +1785,6 @@ function renderStreakCalendar() {
   if (!gridEl) return;
 
   if (titleEl) titleEl.textContent = t("streak_title", { days: formatDays(daily.streak) });
-  if (goalEl) {
-    const goalDone = daily.todayCount >= daily.dailyGoal;
-    goalEl.classList.toggle("done", goalDone);
-    goalEl.innerHTML = `${goalDone ? icon("check_circle", "ui-icon-sm") : icon("target", "ui-icon-sm")}<span>${escapeHtml(t("goal_today", { a: daily.todayCount, b: daily.dailyGoal }))}</span>`;
-  }
   if (bestEl) bestEl.textContent = t("streak_best", { days: formatDays(daily.bestStreak) });
 
   const localeMap = { es: "es-ES", en: "en-US", cs: "cs-CZ" };
