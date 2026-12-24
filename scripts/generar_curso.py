@@ -623,28 +623,44 @@ def construir_prompt_unidad(
 ) -> str:
     fase_titulo, color = FASES_META[fase]
     fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"})
-    vocab_ctx = prev_vocab if len(prev_vocab) <= 220 else (prev_vocab[:50] + ["..."] + prev_vocab[-170:])
+    # Glosario previo deduplicado completo (sin truncar) en formato compacto para evitar repeticiones de Fase 1
+    vistos_ctx: set[str] = set()
+    vocab_ctx: list[str] = []
+    for w in prev_vocab:
+        w_clean = (w or "").strip()
+        w_low = w_clean.lower()
+        if w_low and w_low not in vistos_ctx:
+            vistos_ctx.add(w_low)
+            vocab_ctx.append(w_clean)
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
 
-    es_sintesis = any(
-        kw in f"{titulo} {foco}".lower()
-        for kw in ("síntesis", "sintesis", "repaso", "conversación completa", "conversacion completa")
+    texto_meta = f"{titulo} {verbos_clave} {foco}".lower()
+    es_sintesis_o_gramatica = any(
+        kw in texto_meta
+        for kw in (
+            "síntesis", "sintesis", "repaso", "conversación completa", "conversacion completa",
+            "futuro", "pasado", "imparfait", "passé", "pronombre", "condicional",
+            "subjuntivo", "subjonctif", "imperativo", "comparativo", "superlativo",
+            "acusativo", "genitivo", "dativo", "locativo", "instrumental",
+            "aspecto", "sintaxis", "voz pasiva", "relativo", "venir de", "aller +",
+            "en train de", "y / en", "y/en", "clítico", "clitico", "modo"
+        )
     )
     bloque_sintesis = ""
-    if es_sintesis:
+    if es_sintesis_o_gramatica:
         bloque_sintesis = (
-            "\n⚠️ REGLA ESPECIAL DE UNIDAD DE SÍNTESIS / REPASO (OBLIGATORIA):\n"
-            "- La síntesis y el repaso de la fase se hacen en \"frases\", \"ejercicios_verbo\" (huecos), \"transformaciones\", \"rafagas\" y \"conversacion\" combinando activamente el vocabulario previo.\n"
-            "- Sin embargo, el array \"vocabulario\" DEBE contener EXCLUSIVAMENTE 18-20 palabras o expresiones 100 % NUEVAS que NO aparezcan en la lista de palabras ya conocidas.\n"
-            "- Prioriza para \"vocabulario\" conectores de discurso, adverbios frecuentes, reacciones cotidianas y expresiones puente útiles para enlazar lo aprendido en la fase.\n"
+            "\n⚠️ REGLA ESPECIAL DE UNIDAD GRAMATICAL / SÍNTESIS (OBLIGATORIA):\n"
+            "- Las \"frases\", \"ejercicios_verbo\" (huecos), \"transformaciones\", \"rafagas\" y \"conversacion\" SÍ pueden reciclar verbos y palabras conocidas para practicar la estructura gramatical protagonista.\n"
+            "- Sin embargo, el array \"vocabulario\" DEBE introducir entre 20 y 22 palabras o expresiones 100 % NUEVAS que NO aparezcan en la lista de palabras ya conocidas.\n"
+            "- Elige vocabulario nuevo de un campo léxico útil para esta estructura (marcadores temporales precisos, verbos menos básicos, sustantivos concretos, adverbios, reacciones cotidianas y expresiones puente).\n"
         )
 
     bloque_reintento = ""
     if feedback_reintento:
         bloque_reintento = (
-            "\n🚨 CORRECCIÓN OBLIGATORIA RESPECTO AL INTENTO ANTERIOR (NO REPETIR ESTE ERROR):\n"
-            f"- Motivo del rechazo anterior: {feedback_reintento}\n"
-            "- Asegúrate de NO incluir en \"vocabulario\" ninguna de las palabras repetidas mencionadas arriba ni ninguna palabra de la lista de palabras ya conocidas.\n"
+            "\n🚨 CORRECCIÓN OBLIGATORIA RESPECTO A INTENTOS ANTERIORES (NO REPETIR ESTOS ERRORES):\n"
+            f"{feedback_reintento}\n"
+            "- Verifica cada palabra de \"vocabulario\" contra la lista de palabras ya conocidas y las palabras rechazadas arriba antes de emitir el JSON.\n"
         )
 
     guia_cs = ""
@@ -665,13 +681,13 @@ CONTEXTO:
 - Verbos / tiempo protagonista: {verbos_clave}
 - Foco pedagógico: {foco}
 - Notas del idioma: {cfg['notas_idioma']}
-- Palabras YA conocidas (NO las repitas en "vocabulario" como nuevas, pero SÍ úsalas activamente dentro de "frases" y ejercicios):
+- Palabras YA conocidas ({len(vocab_ctx)} — PROHIBIDO repetir cualquiera de estas en "vocabulario" como nueva, pero SÍ úsalas activamente dentro de "frases" y ejercicios):
   {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}{bloque_sintesis}{bloque_reintento}
 
 REGLAS CRÍTICAS DE CALIDAD:
 1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
 2. IDIOMA ESTRICTO POR CAMPO: NUNCA escribas {cfg['nombre']} dentro de los campos "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" o "ejemplo_nativo_es": esos campos van SIEMPRE en español natural sin notas entre paréntesis como "(primitivo)" o "(literal)".
-3. PROTOCOLO COHESIVO EN 3 BLOQUES: Ordena las 18-20 palabras NUEVAS de "vocabulario" en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio.
+3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera entre 20 y 22 palabras/expresiones 100 % NUEVAS en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-22 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio.
 4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
 5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español).
 6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN ESPAÑOL), "es_alt" (1-2 variantes EN ESPAÑOL), "nota" (EN ESPAÑOL), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL ESPAÑOL de "nativa", o "" si "nativa" está vacía).
@@ -859,7 +875,7 @@ def validar_y_sanear_unidad(
     if len(dedup_vocab) < 12:
         raise ValueError(
             f"Tras deduplicar vocabulario quedan {len(dedup_vocab)} palabras nuevas "
-            f"(repetidas de unidades previas: {', '.join(repetidas_previas[:8])})."
+            f"(repetidas de unidades previas: {', '.join(repetidas_previas)})."
         )
     if repetidas_previas:
         reparados += len(repetidas_previas)
@@ -898,7 +914,7 @@ def validar_y_sanear_unidad(
             clozes_rotos.append(pal)
 
     if len(clozes_rotos) > 4:
-        raise ValueError(f"Demasiados ejemplos sin la palabra literal para cloze ({len(clozes_rotos)}): {', '.join(clozes_rotos[:6])}")
+        raise ValueError(f"Demasiados ejemplos sin la palabra literal para cloze ({len(clozes_rotos)}): {', '.join(clozes_rotos)}")
 
     for f in frases:
         if esta_invertido(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo):
@@ -1434,9 +1450,10 @@ Entradas a corregir:
         prev_vocab_set = cargar_set_vocabulario_previo(lang_dir, num)
 
         exito = False
-        feedback_reintento = ""
+        feedback_historial: list[str] = []
         for intento in range(1, 4):
             try:
+                feedback_reintento = "\n".join(feedback_historial)
                 prompt = construir_prompt_unidad(
                     cfg, num, fase, titulo, verbos_clave, foco, prev_vocab,
                     feedback_reintento=feedback_reintento,
@@ -1455,7 +1472,15 @@ Entradas a corregir:
                 time.sleep(espera)
             except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError, RuntimeError) as err:
                 if isinstance(err, ValueError):
-                    feedback_reintento = str(err)
+                    msg_err = str(err)
+                    nota_fb = f"- Intento {intento} rechazado: {msg_err}"
+                    if "sin la palabra literal para cloze" in msg_err:
+                        nota_fb += (
+                            "\n  Recordatorio anti-conjugación: si una entrada de \"vocabulario\" es un verbo en infinitivo, "
+                            "su \"ejemplo\" DEBE contener ese INFINITIVO LITERAL sin conjugar "
+                            "(ej. tras verbo modal, 'aller + infinitif', 'venir de + infinitif' o 'il faut + infinitif')."
+                        )
+                    feedback_historial.append(nota_fb)
                 es_rate_limit = "429" in str(err) or "503" in str(err)
                 espera = min(50.0, (14.0 * (2 ** (intento - 1)) if es_rate_limit else 6.0) + random.uniform(0.3, 1.5))
                 print(f"Error: {err} (esperando {espera:.1f}s)")
