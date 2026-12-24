@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=50" />
+  <link rel="stylesheet" href="styles.css?v=51" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -321,6 +321,9 @@
 
     <!-- PESTAÑA 2: CUADERNO VIVO -->
     <section id="notebook-view" class="tab-content">
+      <div id="nb-immersion-bar" class="immersion-bar hidden">
+        <button id="btn-immersion-lang-nb" class="pill-btn immersion-badge-btn" type="button"></button>
+      </div>
       <div class="nb-subtabs">
         <button class="nb-tab-btn active" type="button" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
         <button class="nb-tab-btn" type="button" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
@@ -382,14 +385,6 @@
       <div class="settings-group">
         <label class="modal-label" for="ui-lang-select" data-i18n="lbl_ui_lang">Idioma de la interfaz</label>
         <select id="ui-lang-select" class="full-select settings-select-gap">
-          <option value="es">ES · Español</option>
-          <option value="en">EN · English</option>
-          <option value="fr">FR · Français</option>
-          <option value="cs">CS · Čeština</option>
-        </select>
-
-        <label class="modal-label" for="support-lang-select" data-i18n="lbl_support_lang">Idioma de apoyo (inmersión)</label>
-        <select id="support-lang-select" class="full-select settings-select-gap">
           <option value="es">ES · Español</option>
           <option value="en">EN · English</option>
           <option value="fr">FR · Français</option>
@@ -490,6 +485,23 @@
     </div>
   </div>
 
+  <!-- MINI SELECTOR CONTEXTUAL DE IDIOMA DE TRADUCCIONES (MODO INMERSIÓN) -->
+  <div id="immersion-lang-modal" class="modal modal-sheet hidden" role="dialog" aria-modal="true" aria-labelledby="immersion-lang-title">
+    <div class="modal-content course-switcher-content">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="modal-header">
+        <h3 id="immersion-lang-title" data-i18n="immersion_modal_title">Idioma de traducciones</h3>
+        <button id="btn-close-immersion-lang" class="btn-close" type="button" aria-label="Cerrar" data-i18n-aria="btn_close">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <p id="immersion-lang-desc" class="modal-desc" data-i18n="immersion_modal_desc"></p>
+      <div id="immersion-lang-list" class="course-switcher-list"></div>
+    </div>
+  </div>
+
   <!-- BOTTOM-SHEET NATIVO DE CALENDARIO DE RACHA -->
   <div id="streak-modal" class="modal modal-sheet hidden" role="dialog" aria-modal="true" aria-labelledby="streak-modal-title">
     <div class="modal-content streak-sheet-content">
@@ -532,6 +544,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=50"></script>
+  <script src="app.js?v=51"></script>
 </body>
 </html>

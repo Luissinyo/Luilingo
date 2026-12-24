@@ -68,7 +68,10 @@ const UI_STRINGS = {
     guide_title: "Guía de unidad",
     settings_title: "Ajustes",
     lbl_ui_lang: "Idioma de la interfaz",
-    lbl_support_lang: "Idioma de apoyo (inmersión)",
+    immersion_modal_title: "Idioma de traducciones",
+    immersion_modal_desc: "¿En qué idioma quieres ver las traducciones y explicaciones de este curso?",
+    immersion_badge: "Traducciones: {lang}",
+    immersion_change_aria: "Cambiar idioma de traducciones",
     lbl_theme: "Apariencia",
     theme_dark: "Modo oscuro",
     theme_light: "Modo claro",
@@ -247,7 +250,10 @@ const UI_STRINGS = {
     guide_title: "Unit guide",
     settings_title: "Settings",
     lbl_ui_lang: "Interface language",
-    lbl_support_lang: "Support language (immersion)",
+    immersion_modal_title: "Translation language",
+    immersion_modal_desc: "Which language would you like to use for translations and explanations in this course?",
+    immersion_badge: "Translations: {lang}",
+    immersion_change_aria: "Change translation language",
     lbl_theme: "Appearance",
     theme_dark: "Dark mode",
     theme_light: "Light mode",
@@ -426,7 +432,10 @@ const UI_STRINGS = {
     guide_title: "Průvodce jednotkou",
     settings_title: "Nastavení",
     lbl_ui_lang: "Jazyk rozhraní",
-    lbl_support_lang: "Pomocný jazyk (imerze)",
+    immersion_modal_title: "Jazyk překladů",
+    immersion_modal_desc: "V jakém jazyce chceš zobrazovat překlady a vysvětlení pro tento kurz?",
+    immersion_badge: "Překlady: {lang}",
+    immersion_change_aria: "Změnit jazyk překladů",
     lbl_theme: "Vzhled",
     theme_dark: "Tmavý režim",
     theme_light: "Světlý režim",
@@ -606,7 +615,10 @@ const UI_STRINGS = {
     guide_title: "Guide de l'unité",
     settings_title: "Paramètres",
     lbl_ui_lang: "Langue de l'interface",
-    lbl_support_lang: "Langue de référence (immersion)",
+    immersion_modal_title: "Langue des traductions",
+    immersion_modal_desc: "Dans quelle langue veux-tu afficher les traductions et explications de ce cours ?",
+    immersion_badge: "Traductions : {lang}",
+    immersion_change_aria: "Changer la langue des traductions",
     lbl_theme: "Apparence",
     theme_dark: "Mode sombre",
     theme_light: "Mode clair",
@@ -925,9 +937,26 @@ const COMMON_GLOSSARIES_BY_LANG = {
   }
 };
 
+const SUPPORTED_IMMERSION_LANGS = ["es", "en", "fr", "cs"];
+const IMMERSION_LANG_NATIVE_NAMES = {
+  es: "Español",
+  en: "English",
+  fr: "Français",
+  cs: "Čeština"
+};
+
+function loadImmersionLangs() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("lc_immersion_langs") || "{}");
+    return raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
+  } catch {
+    return {};
+  }
+}
+
 const state = {
   uiLang: localStorage.getItem("lc_ui_lang") || "es",
-  supportLang: localStorage.getItem("lc_support_lang") || "es",
+  immersionLangs: loadImmersionLangs(),
   uiTheme: localStorage.getItem("lc_ui_theme") || "dark",
   contentDict: {},
   catalog: [],
@@ -1090,7 +1119,12 @@ const el = {
   guideModalBody: document.getElementById("guide-modal-body"),
   aiModal: document.getElementById("ai-modal"),
   uiLangSelect: document.getElementById("ui-lang-select"),
-  supportLangSelect: document.getElementById("support-lang-select"),
+  immersionLangModal: document.getElementById("immersion-lang-modal"),
+  immersionLangList: document.getElementById("immersion-lang-list"),
+  immersionLangDesc: document.getElementById("immersion-lang-desc"),
+  btnCloseImmersionLang: document.getElementById("btn-close-immersion-lang"),
+  nbImmersionBar: document.getElementById("nb-immersion-bar"),
+  btnImmersionLangNb: document.getElementById("btn-immersion-lang-nb"),
   uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
@@ -1254,13 +1288,32 @@ function getActiveCourseLang(courseObj = null) {
   return fromBase || "en";
 }
 
+function getSavedImmersionLang(courseLang) {
+  const key = String(courseLang || "").toLowerCase();
+  const saved = String(state.immersionLangs?.[key] || "").toLowerCase();
+  if (saved && saved !== key && SUPPORTED_IMMERSION_LANGS.includes(saved)) return saved;
+  return "";
+}
+
+function saveImmersionLang(courseLang, lang) {
+  const key = String(courseLang || "").toLowerCase();
+  const val = String(lang || "").toLowerCase();
+  if (!key || !val || val === key || !SUPPORTED_IMMERSION_LANGS.includes(val)) return;
+  state.immersionLangs = { ...(state.immersionLangs || {}), [key]: val };
+  localStorage.setItem("lc_immersion_langs", JSON.stringify(state.immersionLangs));
+}
+
+function isImmersionMode(courseObj = null) {
+  return state.uiLang === getActiveCourseLang(courseObj);
+}
+
 function getEffectiveContentLang(courseObj = null) {
   const courseLang = getActiveCourseLang(courseObj);
   if (state.uiLang !== courseLang) return state.uiLang;
-  // Inmersión (uiLang === courseLang): nunca traducir un curso a sí mismo (evita stůl -> stůl).
-  const sup = (state.supportLang || "es").toLowerCase();
-  if (sup && sup !== courseLang) return sup;
-  return courseLang === "es" ? "en" : "es";
+  // Inmersión (uiLang === courseLang): usa el idioma elegido por curso; nunca traduce el curso a sí mismo.
+  const chosen = getSavedImmersionLang(courseLang);
+  if (chosen) return chosen;
+  return "es";
 }
 
 function trContent(text = "") {
@@ -1641,6 +1694,7 @@ const SVG_ICON_PATHS = {
   fast_forward: '<polygon points="4 6 12 12 4 18 4 6" /><polygon points="13 6 21 12 13 18 13 6" />',
   award: '<circle cx="12" cy="9" r="5.5" /><path d="m8.8 13.5-1.3 7.5 4.5-2.4 4.5 2.4-1.3-7.5" />',
   compass: '<circle cx="12" cy="12" r="9" /><polygon points="15.8 8.2 13.7 13.7 8.2 15.8 10.3 10.3 15.8 8.2" />',
+  globe: '<circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />',
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z" /><path d="m3 12 9 5 9-5" /><path d="m3 16.5 9 5 9-5" />',
   grid: '<rect width="7" height="7" x="3" y="3" rx="1.4" /><rect width="7" height="7" x="14" y="3" rx="1.4" /><rect width="7" height="7" x="3" y="14" rx="1.4" /><rect width="7" height="7" x="14" y="14" rx="1.4" />',
   bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" />',
@@ -1662,6 +1716,9 @@ function icon(name, cls = "") {
 
 function courseFlagSvg(langCode = "en") {
   const code = String(langCode || "en").slice(0, 2).toLowerCase();
+  if (code === "es") {
+    return `<svg class="flag-svg" viewBox="0 0 21 15" aria-hidden="true"><rect width="21" height="3.75" fill="#C60B1E"/><rect y="3.75" width="21" height="7.5" fill="#FFC400"/><rect y="11.25" width="21" height="3.75" fill="#C60B1E"/><rect x="0.4" y="0.4" width="20.2" height="14.2" rx="2" fill="none" stroke="rgba(128,128,128,0.28)" stroke-width="0.8"/></svg>`;
+  }
   if (code === "cs") {
     return `<svg class="flag-svg" viewBox="0 0 21 15" aria-hidden="true"><rect width="21" height="7.5" fill="#F8F7F3"/><rect y="7.5" width="21" height="7.5" fill="#C9332B"/><polygon points="0,0 10.5,7.5 0,15" fill="#1B4B8A"/><rect x="0.4" y="0.4" width="20.2" height="14.2" rx="2" fill="none" stroke="rgba(128,128,128,0.28)" stroke-width="0.8"/></svg>`;
   }
@@ -1720,6 +1777,7 @@ function applyTranslations() {
   refreshCourseSelectorLabels();
   updateTopbarStreak();
   syncOfflineButtonInSettings();
+  updateImmersionBadgeUI();
 }
 
 let swRefreshing = false;
@@ -1966,6 +2024,94 @@ function openCourseSwitcherModal() {
   el.courseSwitcherModal.classList.remove("hidden");
 }
 
+function updateImmersionBadgeUI() {
+  const courseLang = getActiveCourseLang();
+  const saved = getSavedImmersionLang(courseLang);
+  const show = Boolean(state.course && state.uiLang === courseLang && saved);
+  const label = show ? t("immersion_badge", { lang: saved.toUpperCase() }) : "";
+  const aria = t("immersion_change_aria");
+
+  if (el.nbImmersionBar && el.btnImmersionLangNb) {
+    el.nbImmersionBar.classList.toggle("hidden", !show);
+    if (show) {
+      el.btnImmersionLangNb.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      el.btnImmersionLangNb.setAttribute("aria-label", aria);
+      el.btnImmersionLangNb.title = aria;
+    }
+  }
+
+  const pathBtn = document.getElementById("btn-immersion-lang-path");
+  if (pathBtn) {
+    pathBtn.classList.toggle("hidden", !show);
+    if (show) {
+      pathBtn.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      pathBtn.setAttribute("aria-label", aria);
+      pathBtn.title = aria;
+    }
+  }
+}
+
+function closeImmersionLangModal() {
+  el.immersionLangModal?.classList.add("hidden");
+}
+
+function openImmersionLangModal(courseLang = getActiveCourseLang(), isChangeMode = false) {
+  if (!el.immersionLangModal || !el.immersionLangList) return;
+  const targetCourseLang = String(courseLang || getActiveCourseLang()).toLowerCase();
+  const options = SUPPORTED_IMMERSION_LANGS.filter(l => l !== targetCourseLang);
+  const currentSaved = isChangeMode ? getSavedImmersionLang(targetCourseLang) : "";
+
+  if (el.immersionLangDesc) {
+    el.immersionLangDesc.textContent = t("immersion_modal_desc");
+  }
+
+  el.immersionLangList.innerHTML = options.map(langCode => {
+    const isCurrent = Boolean(isChangeMode && currentSaved === langCode);
+    const nativeName = IMMERSION_LANG_NATIVE_NAMES[langCode] || langCode.toUpperCase();
+    return `
+      <button type="button" class="course-option-card ${isCurrent ? "active" : ""}" data-immersion-lang="${escapeHtml(langCode)}">
+        <span class="course-option-left">
+          <span class="course-option-flag">${courseFlagSvg(langCode)}</span>
+          <span>
+            <div class="course-option-name">${escapeHtml(nativeName)}</div>
+            <div class="course-option-meta">${escapeHtml(langCode.toUpperCase())}</div>
+          </span>
+        </span>
+        ${isCurrent
+          ? `<span class="course-option-check">${icon("check", "ui-icon-xs")}</span>`
+          : `<span class="course-option-arrow">${icon("arrow_right", "ui-icon-sm")}</span>`}
+      </button>
+    `;
+  }).join("");
+
+  el.immersionLangList.querySelectorAll("[data-immersion-lang]").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      const chosen = btn.dataset.immersionLang;
+      if (!chosen) return;
+      saveImmersionLang(targetCourseLang, chosen);
+      closeImmersionLangModal();
+      await refreshActiveCourseLocalization();
+      await syncAllVisibleTranslations(true);
+      updateImmersionBadgeUI();
+      renderRoadmap();
+      renderNotebook();
+      renderSRSView(false);
+    });
+  });
+
+  el.immersionLangModal.classList.remove("hidden");
+}
+
+function maybePromptImmersionLang() {
+  if (!state.course) return false;
+  const courseLang = getActiveCourseLang();
+  if (state.uiLang === courseLang && !getSavedImmersionLang(courseLang)) {
+    openImmersionLangModal(courseLang, false);
+    return true;
+  }
+  return false;
+}
+
 function renderOfflineButtonInner() {
   if (state.isOfflineOutdated) {
     return `${icon("refresh", "ui-icon-xs")}<span data-offline-label>${escapeHtml(t("offline_update"))}</span>`;
@@ -2066,9 +2212,11 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
 
     populateVoiceSelector();
     updateBadges();
+    updateImmersionBadgeUI();
     renderNotebook();
     renderSRSView(true);
     renderRoadmap();
+    maybePromptImmersionLang();
 
     const loadedBase = state.activeCourseBase;
     checkOfflineStatus().then(() => {
@@ -3365,6 +3513,19 @@ function renderRoadmap() {
   const activeSec = activeUnitObj ? (state.course.secciones || [])[activeUnitObj.sectionIndex] : null;
   const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
   const courseDisplayName = getLocalizedCourseName(activeEntry || state.course);
+  const immersionCourseLang = getActiveCourseLang();
+  const immersionSavedLang = getSavedImmersionLang(immersionCourseLang);
+  if (state.uiLang === immersionCourseLang && immersionSavedLang) {
+    const immBar = document.createElement("div");
+    immBar.className = "immersion-bar";
+    const immLabel = t("immersion_badge", { lang: immersionSavedLang.toUpperCase() });
+    const immAria = t("immersion_change_aria");
+    immBar.innerHTML = `<button id="btn-immersion-lang-path" type="button" class="pill-btn immersion-badge-btn" title="${escapeHtml(immAria)}" aria-label="${escapeHtml(immAria)}">${icon("globe", "ui-icon-xs")}<span>${escapeHtml(immLabel)}</span></button>`;
+    el.roadmapContainer.appendChild(immBar);
+    immBar.querySelector("#btn-immersion-lang-path")?.addEventListener("click", () => {
+      openImmersionLangModal(immersionCourseLang, true);
+    });
+  }
 
   // 1. HERO ACCIONABLE COMPACTO CON ACENTO DINÁMICO DE UNIDAD
   if (activeUnitObj) {
@@ -7188,7 +7349,6 @@ function setupEventListeners() {
     populateVoiceSelector();
     syncOfflineButtonInSettings();
     if (el.uiLangSelect) el.uiLangSelect.value = state.uiLang;
-    if (el.supportLangSelect) el.supportLangSelect.value = state.supportLang;
     if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
     if (sfxEl) sfxEl.checked = isSfxEnabled();
@@ -7203,14 +7363,21 @@ function setupEventListeners() {
     updateCourseIdentityUI();
     populateVoiceSelector();
     await refreshActiveCourseLocalization();
-    if (getEffectiveContentLang() !== "es" && hasAI() && !state.overlayCache[`${state.activeCourseBase}:${getEffectiveContentLang()}:index.json`]) {
+    const contentLang = getEffectiveContentLang();
+    if (contentLang !== "es" && hasAI() && !state.overlayCache[`${state.activeCourseBase}:${contentLang}:index.json`]) {
       showToast(t("translating_content"), "info", 2200);
     }
     await syncAllVisibleTranslations(true);
+    updateImmersionBadgeUI();
     renderRoadmap();
     renderNotebook();
     renderSRSView(false);
     renderStreakCalendar();
+    const courseLang = getActiveCourseLang();
+    if (state.uiLang === courseLang && !getSavedImmersionLang(courseLang)) {
+      el.aiModal?.classList.add("hidden");
+      openImmersionLangModal(courseLang, false);
+    }
   }
 
   el.uiLangSelect?.addEventListener("change", async (e) => {
@@ -7219,10 +7386,12 @@ function setupEventListeners() {
     await onLanguagePreferenceChanged();
   });
 
-  el.supportLangSelect?.addEventListener("change", async (e) => {
-    state.supportLang = e.target.value;
-    localStorage.setItem("lc_support_lang", state.supportLang);
-    await onLanguagePreferenceChanged();
+  el.btnImmersionLangNb?.addEventListener("click", () => {
+    openImmersionLangModal(getActiveCourseLang(), true);
+  });
+  el.btnCloseImmersionLang?.addEventListener("click", closeImmersionLangModal);
+  el.immersionLangModal?.addEventListener("click", (e) => {
+    if (e.target === el.immersionLangModal) closeImmersionLangModal();
   });
 
   el.uiThemeSelect?.addEventListener("change", (e) => {
