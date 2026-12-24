@@ -1,0 +1,792 @@
+{
+  "id": "fr-u22",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 22: Futuro próximo (aller + infinitif)",
+  "titulo_i18n": {
+    "es": "Unidad 22: Futuro próximo (aller + infinitif)",
+    "en": "Unit 22: Near future (aller + infinitive)",
+    "cs": "Jednotka 22: Budoucí čas blízký (aller + infinitiv)"
+  },
+  "descripcion": "Expresa planes inmediatos y acciones futuras usando el presente de aller más un infinitivo.",
+  "descripcion_i18n": {
+    "es": "Expresa planes inmediatos y acciones futuras usando el presente de aller más un infinitivo.",
+    "en": "Express immediate plans and future actions using the present tense of aller plus an infinitive.",
+    "cs": "Vyjadřujte bezprostřední plány a budoucí akce pomocí přítomného času slovesa aller a infinitivu."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "El futuro próximo se forma conjugando el verbo aller en presente (je vais, tu vas, il va...) seguido de un verbo en infinitivo. Es la forma más natural en francés para hablar de planes cercanos.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Estructura básica del futuro próximo",
+        "formula": "Sujeto + aller (conjugado) + Verbo en infinitivo",
+        "ejemplos": [
+          "Je vais partir demain. (Me voy a marchar mañana.)",
+          "Tu vas manger ici. (Vas a comer aquí.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Negación en el futuro próximo",
+        "formula": "Sujeto + ne + [aller conjugado] + pas + Infinitivo",
+        "ejemplos": [
+          "Je ne vais pas voyager. (No voy a viajar.)",
+          "Il ne va pas réussir. (Él no va a tener éxito.)"
+        ],
+        "excepcion": "La partícula ne ... pas rodea únicamente al verbo aller."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntas con inversión o entonación",
+        "formula": "Est tu vas... ? / Vas-tu... ?",
+        "ejemplos": [
+          "Tu vas acheter une voiture ? (¿Vas a comprar un coche?)",
+          "Où vas-tu passer tes vacances ? (¿Dónde vas a pasar tus vacaciones?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "bientôt",
+        "funcion": "pronto / próximamente",
+        "uso": "Je vais arriver bientôt."
+      },
+      {
+        "palabra": "demain",
+        "funcion": "mañana",
+        "uso": "Nous allons signer demain."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "aller",
+      "traduccion": "ir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "vais",
+          "ejemplo": "Je vais sortir ce soir.",
+          "ejemplo_es": "Voy a salir esta noche."
+        },
+        {
+          "persona": "tu",
+          "forma": "vas",
+          "ejemplo": "Tu vas réussir ton examen.",
+          "ejemplo_es": "Vas a aprobar tu examen."
+        },
+        {
+          "persona": "il / elle / on",
+          "forma": "va",
+          "ejemplo": "Il va commander un café.",
+          "ejemplo_es": "Él va a pedir un café."
+        },
+        {
+          "persona": "nous",
+          "forma": "allons",
+          "ejemplo": "Nous allons discuter du projet.",
+          "ejemplo_es": "Vamos a debatir sobre el proyecto."
+        },
+        {
+          "persona": "vous",
+          "forma": "allez",
+          "ejemplo": "Vous allez visiter le musée.",
+          "ejemplo_es": "Vstedes van a visitar el museo."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "vont",
+          "ejemplo": "Ils vont signer le contrat.",
+          "ejemplo_es": "Ellos van a firmar el contrato."
+        }
+      ]
+    },
+    {
+      "infinitivo": "voyager",
+      "traduccion": "viajar",
+      "tiempo": "Infinitivo / Futuro próximo",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "vais voyager",
+          "ejemplo": "Je vais voyager en Espagne.",
+          "ejemplo_es": "Voy a viajar a España."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bientôt",
+      "traduccion": "pronto",
+      "ipa": "/bjɛ̃.tu/",
+      "aprox": "bientu",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais arriver bientôt.",
+      "ejemplo_es": "Voy a llegar pronto."
+    },
+    {
+      "palabra": "réussir",
+      "traduccion": "tener éxito",
+      "ipa": "/ʁe.y.siʁ/",
+      "aprox": "reysir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu vas réussir ton projet.",
+      "ejemplo_es": "Vas a tener éxito en tu proyecto."
+    },
+    {
+      "palabra": "contrat",
+      "traduccion": "contrato",
+      "ipa": "/kɔ̃.tʁa/",
+      "aprox": "contrá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "contrats",
+      "ejemplo": "Ils vont signer le contrat.",
+      "ejemplo_es": "Ellos van a firmar el contrato."
+    },
+    {
+      "palabra": "décider",
+      "traduccion": "decidir",
+      "ipa": "/de.si.de/",
+      "aprox": "desidé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais décider ce soir.",
+      "ejemplo_es": "Voy a decidir esta noche."
+    },
+    {
+      "palabra": "terminer",
+      "traduccion": "terminar",
+      "ipa": "/tɛʁ.mi.ne/",
+      "aprox": "terminé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il va terminer son rapport.",
+      "ejemplo_es": "Él va a terminar su informe."
+    },
+    {
+      "palabra": "réserver",
+      "traduccion": "reservar",
+      "ipa": "/ʁe.zɛʁ.ve/",
+      "aprox": "rezervé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous allons réserver une table.",
+      "ejemplo_es": "Vamos a reservar una mesa."
+    },
+    {
+      "palabra": "changer",
+      "traduccion": "cambiar",
+      "ipa": "/ʃɑ̃.ʒe/",
+      "aprox": "shanshé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous allez changer de vie.",
+      "ejemplo_es": "Ustedes van a cambiar de vida."
+    },
+    {
+      "palabra": "participer",
+      "traduccion": "participar",
+      "ipa": "/paʁ.ti.si.pe/",
+      "aprox": "partisipé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu vas participer au colloque.",
+      "ejemplo_es": "Vas a participar en el simposio."
+    },
+    {
+      "palabra": "visiter",
+      "traduccion": "visitar",
+      "ipa": "/vi.zi.te/",
+      "aprox": "vizité",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il va visiter la ville.",
+      "ejemplo_es": "Él va a visitar la ciudad."
+    },
+    {
+      "palabra": "rencontrer",
+      "traduccion": "encontrar",
+      "ipa": "/ʁɑ̃.kɔ̃.tʁe/",
+      "aprox": "rancontré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous allez rencontrer le directeur.",
+      "ejemplo_es": "Ustedes van a conocer al director."
+    },
+    {
+      "palabra": "espérer",
+      "traduccion": "esperar",
+      "ipa": "/ɛs.pe.ʁe/",
+      "aprox": "espéré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ils vont espérer un miracle.",
+      "ejemplo_es": "Ellos van a esperar un milagro."
+    },
+    {
+      "palabra": "mandater",
+      "traduccion": "apoderar, encargar",
+      "ipa": "/mɑ̃.da.te/",
+      "aprox": "manda-té",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je vais mandater un expert juridique pour analyser le dossier demain.",
+      "ejemplo_es": "Voy a encargar a un experto jurídico que analice el expediente mañana."
+    },
+    {
+      "palabra": "tachygraphe",
+      "traduccion": "tacógrafo",
+      "ipa": "/ta.ʃi.ɡʁaf/",
+      "aprox": "tachi-graf",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "des tachygraphes",
+      "ejemplo": "Le transporteur va installer un nouveau tachygraphe dans le poids lourd.",
+      "ejemplo_es": "El transportista va a instalar un nuevo tacógrafo en el vehículo pesado."
+    },
+    {
+      "palabra": "colmatage",
+      "traduccion": "sellado, obturación",
+      "ipa": "/kɔl.ma.taʒ/",
+      "aprox": "colma-tach",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "des colmatages",
+      "ejemplo": "Les ouvriers vont procéder au colmatage de la fissure cet après-midi.",
+      "ejemplo_es": "Los operarios van a proceder al sellado de la grieta esta tarde."
+    },
+    {
+      "palabra": "étalonner",
+      "traduccion": "calibrar, contrastar",
+      "ipa": "/e.ta.lɔ.ne/",
+      "aprox": "etalo-né",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le technicien va étalonner la balance de précision ce vendredi.",
+      "ejemplo_es": "El técnico va a calibrar la balanza de precisión este viernes."
+    },
+    {
+      "palabra": "corrosif",
+      "traduccion": "corrosivo",
+      "ipa": "/kɔ.ʁɔ.zif/",
+      "aprox": "coro-zif",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "corrosifs",
+      "ejemplo": "Ce liquide va devenir très corrosif au contact de l'aluminium.",
+      "ejemplo_es": "Este líquido va a volverse muy corrosivo en contacto con el aluminio."
+    },
+    {
+      "palabra": "surlendemain",
+      "traduccion": "pasado mañana",
+      "ipa": "/syʁ.lɑ̃.dmɛ̃/",
+      "aprox": "surlan-demén",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La commission va examiner notre recours dès le surlendemain.",
+      "ejemplo_es": "La comisión va a examinar nuestro recurso nada más que pasado mañana."
+    },
+    {
+      "palabra": "rétractation",
+      "traduccion": "retractación",
+      "ipa": "/ʁe.tʁak.ta.sjɔ̃/",
+      "aprox": "retrak-ta-sión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "des rétractations",
+      "ejemplo": "L'acheteur va signer sa lettre de rétractation dans les prochaines heures.",
+      "ejemplo_es": "El comprador va a firmar su carta de retractación en las próximas horas."
+    },
+    {
+      "palabra": "transvaser",
+      "traduccion": "trasvasar",
+      "ipa": "/tʁɑ̃s.va.ze/",
+      "aprox": "tranz-va-sé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le laborantin va transvaser le réactif chimique dans un tube stérile.",
+      "ejemplo_es": "El laboratorista va a trasvasar el reactivo químico en un tubo estéril."
+    },
+    {
+      "palabra": "vigile",
+      "traduccion": "vigilante, guarda",
+      "ipa": "/vi.ʒil/",
+      "aprox": "vi-yil",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "des vigiles",
+      "ejemplo": "Le magasin va engager un nouveau vigile pour la surveillance nocturne.",
+      "ejemplo_es": "La tienda va a contratar a un nuevo vigilante para la vigilancia nocturna."
+    },
+    {
+      "palabra": "concomitamment",
+      "traduccion": "concomitantemente",
+      "ipa": "/kɔ̃.kɔ.mi.ta.mɑ̃/",
+      "aprox": "con-comi-ta-man",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Les deux ministères vont publier le décret concomitamment la semaine prochaine.",
+      "ejemplo_es": "Los dos ministerios van a publicar el decreto concomitantemente la próxima semana."
+    }
+  ],
+  "glosario_extra": {
+    "voiture": {
+      "traduccion": "coche",
+      "ipa": "/vwa.tyʁ/",
+      "aprox": "vuatiur"
+    },
+    "table": {
+      "traduccion": "mesa",
+      "ipa": "/tabl/",
+      "aprox": "tabl"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je vais partir demain.",
+      "es": "Me voy a marchar mañana.",
+      "es_alt": [
+        "Voy a salir mañana."
+      ],
+      "nota": "Estructura básica con je vais + infinitivo.",
+      "nativa": "Je m'en vais partir demain.",
+      "nativa_es": "Ya me voy a marchar mañana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu vas voyager bientôt.",
+      "es": "Vas a viajar pronto.",
+      "es_alt": [
+        "Pronto vas a viajar."
+      ],
+      "nota": "Uso del adverbio de tiempo con tu vas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il va réussir son projet.",
+      "es": "Él va a tener éxito en su proyecto.",
+      "es_alt": [
+        "Él va a triunfar en su proyecto."
+      ],
+      "nota": "Concordancia con il va.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous allons acheter une voiture.",
+      "es": "Vamos a comprar un coche.",
+      "es_alt": [
+        "Vamos a adquirir un auto."
+      ],
+      "nota": "Uso de nous allons.",
+      "nativa": "On va acheter une voiture.",
+      "nativa_es": "Vamos a comprar un coche."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ils vont signer le contrat.",
+      "es": "Ellos van a firmar el contrato.",
+      "es_alt": [
+        "Van a firmar el contrato."
+      ],
+      "nota": "Plural masculino ils vont.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je ne vais pas décider ce soir.",
+      "es": "No voy a decidir esta noche.",
+      "es_alt": [
+        "No voy a tomar la decisión esta noche."
+      ],
+      "nota": "Negación colocando ne ... pas alrededor de vais.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu vas commencer à travailler.",
+      "es": "Vas a empezar a trabajar.",
+      "es_alt": [
+        "Comenzarás a trabajar."
+      ],
+      "nota": "Verbo seguido de preposición y infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il va terminer son rapport.",
+      "es": "Él va a terminar su informe.",
+      "es_alt": [
+        "Concluirá su reporte."
+      ],
+      "nota": "Acción inmediata futura.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous allons réserver une table.",
+      "es": "Vamos a reservar una mesa.",
+      "es_alt": [
+        "Haremos una reserva de mesa."
+      ],
+      "nota": "Planes en grupo con nous allons.",
+      "nativa": "On va réserver une table.",
+      "nativa_es": "Vamos a reservar una mesa."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous allez changer de vie.",
+      "es": "Ustedes van a cambiar de vida.",
+      "es_alt": [
+        "Vais a cambiar de vida."
+      ],
+      "nota": "Tratamiento formal o plural con vous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je vais organiser un voyage.",
+      "es": "Voy a organizar un viaje.",
+      "es_alt": [
+        "Planearé un viaje."
+      ],
+      "nota": "Expansión del léxico de organización.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu vas participer au colloque.",
+      "es": "Vas a participar en el simposio.",
+      "es_alt": [
+        "Participarás en el coloquio."
+      ],
+      "nota": "Uso del artículo contracto au.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il va visiter la ville.",
+      "es": "Él va a visitar la ciudad.",
+      "es_alt": [
+        "Recorrerá la ciudad."
+      ],
+      "nota": "Acción turística o de exploración.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous allons préparer la réunion.",
+      "es": "Vamos a preparar la reunión.",
+      "es_alt": [
+        "Prepararemos la junta."
+      ],
+      "nota": "Contexto profesional.",
+      "nativa": "On va préparer la réunion.",
+      "nativa_es": "Vamos a preparar la reunión."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous allez rencontrer le directeur.",
+      "es": "Ustedes van a conocer al director.",
+      "es_alt": [
+        "Se encontrarán con el director."
+      ],
+      "nota": "Cita formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ils vont espérer un miracle.",
+      "es": "Ellos van a esperar un milagro.",
+      "es_alt": [
+        "Esperarán un milagro."
+      ],
+      "nota": "Expresión de deseo incierto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para je ('ir')",
+      "frase_con_hueco": "Je ___ partir demain.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "vais",
+      "solucion": "Je vais partir demain.",
+      "solucion_es": "Me voy a marchar mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de aller para je."
+    },
+    {
+      "prompt": "Conjuga para tu ('ir')",
+      "frase_con_hueco": "Tu ___ voyager bientôt.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "vas",
+      "solucion": "Tu vas voyager bientôt.",
+      "solucion_es": "Vas a viajar pronto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de aller para tu."
+    },
+    {
+      "prompt": "Conjuga para il ('ir')",
+      "frase_con_hueco": "Il ___ réussir son projet.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "va",
+      "solucion": "Il va réussir son projet.",
+      "solucion_es": "Él va a tener éxito en su proyecto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de aller para il."
+    },
+    {
+      "prompt": "Conjuga para nous ('ir')",
+      "frase_con_hueco": "Nous ___ acheter une voiture.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "allons",
+      "solucion": "Nous allons acheter une voiture.",
+      "solucion_es": "Vamos a comprar un coche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de aller para nous."
+    },
+    {
+      "prompt": "Conjuga para ils ('ir')",
+      "frase_con_hueco": "Ils ___ signer le contrat.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "vont",
+      "solucion": "Ils vont signer le contrat.",
+      "solucion_es": "Ellos van a firmar el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de aller para ils."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je vais partir demain.",
+      "orden": "Pasa la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne vais pas partir demain.",
+      "solucion_es": "No voy a marcharme mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación envuelve únicamente al verbo aller.",
+      "version_nativa": "Je vais pas partir demain.",
+      "version_nativa_es": "No voy a marcharme mañana."
+    },
+    {
+      "base": "Tu vas voyager bientôt.",
+      "orden": "Pasa la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu ne vas pas voyager bientôt.",
+      "solucion_es": "No vas a viajar pronto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de ne ... pas alrededor de vas.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il va acheter une voiture.",
+      "orden": "Cambia el sujeto a nous.",
+      "etiqueta": "Singular → Plural (nous)",
+      "solucion": "Nous allons acheter une voiture.",
+      "solucion_es": "Vamos a comprar un coche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de va a allons y ajuste del pronombre.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Ils vont signer le contrat.",
+      "orden": "Cambia el sujeto a je.",
+      "etiqueta": "Plural → Singular (je)",
+      "solucion": "Je vais signer le contrat.",
+      "solucion_es": "Voy a firmar el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de vont a vais.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Voy a partir mañana.",
+          "pista_es": "je",
+          "solucion": "Je vais partir demain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vas a partir mañana.",
+          "pista_es": "tu",
+          "solucion": "Tu vas partir demain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Vamos a partir mañana.",
+          "pista_es": "nous",
+          "solucion": "Nous allons partir demain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No vamos a partir mañana.",
+          "pista_es": "negación",
+          "solucion": "Nous n'allons pas partir demain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un colega sobre los planes y proyectos inmediatos en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que vas a organizar un viaje pronto.",
+        "keywords": [
+          "vais",
+          "organiser",
+          "voyage"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que vas a preparar la reunión mañana.",
+        "keywords": [
+          "vais",
+          "préparer",
+          "réunion"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Qu'est-ce que tu vas faire demain ?",
+    "turnos_locales": [
+      "Je vais préparer la réunion.",
+      "Et après, tu vas signer le contrat ?",
+      "Oui, je vais signer le contrat bientôt."
+    ],
+    "ejemplo_nativo": "Je vais organiser un voyage et je vais préparer la réunion.",
+    "ejemplo_nativo_es": "Voy a organizar un viaje y voy a preparar la reunión."
+  },
+  "nodos": [
+    {
+      "id": "fr-u22-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u22-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u22-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u22-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u22-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un colega sobre los planes y proyectos inmediatos en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que vas a organizar un viaje pronto.",
+            "keywords": [
+              "vais",
+              "organiser",
+              "voyage"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que vas a preparar la reunión mañana.",
+            "keywords": [
+              "vais",
+              "préparer",
+              "réunion"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Qu'est-ce que tu vas faire demain ?",
+        "turnos_locales": [
+          "Je vais préparer la réunion.",
+          "Et après, tu vas signer le contrat ?",
+          "Oui, je vais signer le contrat bientôt."
+        ],
+        "ejemplo_nativo": "Je vais organiser un voyage et je vais préparer la réunion.",
+        "ejemplo_nativo_es": "Voy a organizar un viaje y voy a preparar la reunión."
+      }
+    }
+  ]
+}

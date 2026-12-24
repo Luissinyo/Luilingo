@@ -1,0 +1,733 @@
+{
+  "id": "fr-u26",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 26: Los pronombres mágicos Y y EN",
+  "titulo_i18n": {
+    "es": "Unidad 26: Los pronombres mágicos Y y EN",
+    "en": "Unit 26: The magical pronouns Y and EN",
+    "cs": "Jednotka 26: Magická zájmena Y a EN"
+  },
+  "descripcion": "Domina los pronombres y (lugares) y en (cantidades y partitivos).",
+  "descripcion_i18n": {
+    "es": "Domina los pronombres y (lugares) y en (cantidades y partitivos).",
+    "en": "Master the pronouns y (places) and en (quantities and partitives).",
+    "cs": "Zvládněte zájmena y (místa) a en (množství a partitivní členy)."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "El pronombre 'y' sustituye a un lugar precedido por 'à', 'en' o 'sur' (voy y vais). El pronombre 'en' sustituye a un sustantivo introducido por un artículo partitivo o de cantidad (j'en veux).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El pronombre Y para lugares",
+        "formula": "sujeto + y + verbo (ej. j'y vais)",
+        "ejemplos": [
+          "Je vais à Paris. -> J'y vais. (Voy a París. -> Voy allí.)",
+          "Tu penses à ton projet ? Oui, j'y pense. (¿Piensas en tu proyecto? Sí, pienso en él.)"
+        ],
+        "excepcion": "No se suele usar 'y' para personas; para personas usamos tonic pronouns (à lui, à elle)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "El pronombre EN para cantidades",
+        "formula": "sujeto + en + verbo (ej. j'en veux)",
+        "ejemplos": [
+          "Je veux du pain. -> J'en veux. (Quiero pan. -> Quiero.)",
+          "Tu as des pommes ? Oui, j'en ai trois. (¿Tienes manzanas? Sí, tengo tres.)"
+        ],
+        "excepcion": "Los números cardinales (un, deux, trois) se repiten al final de la frase junto con 'en'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Combinación y verbos complejos",
+        "formula": "sujeto + y + en + verbo (o infinitivo)",
+        "ejemplos": [
+          "Il y en a. (Hay.)",
+          "Je n'y vais pas. (No voy allí.)"
+        ],
+        "excepcion": "El orden exacto ante el verbo es siempre: me/te/se/nous/vous + le/la/les + lui/leur + y + en + verbo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "y",
+        "funcion": "allí / a eso",
+        "uso": "Je m'y rends demain."
+      },
+      {
+        "palabra": "en",
+        "funcion": "de ello / de eso / cantidad",
+        "uso": "J'en prends deux."
+      },
+      {
+        "palabra": "ailleurs",
+        "funcion": "en otra parte",
+        "uso": "Je préfère aller ailleurs."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "aller",
+      "traduccion": "ir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "vais",
+          "ejemplo": "J'y vais maintenant.",
+          "ejemplo_es": "Voy allí ahora mismo."
+        },
+        {
+          "persona": "Tú",
+          "forma": "vas",
+          "ejemplo": "Tu y vas souvent ?",
+          "ejemplo_es": "¿Vas allí a menudo?"
+        },
+        {
+          "persona": "Él / Ella",
+          "forma": "va",
+          "ejemplo": "Il y va cet après-midi.",
+          "ejemplo_es": "Él va allí esta tarde."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "allons",
+          "ejemplo": "Nous y allons ensemble.",
+          "ejemplo_es": "Vamos allí juntos."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vouloir",
+      "traduccion": "querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "veux",
+          "ejemplo": "J'en veux un peu.",
+          "ejemplo_es": "Quiero un poco de eso."
+        },
+        {
+          "persona": "Tú",
+          "forma": "veux",
+          "ejemplo": "Tu en veux encore ?",
+          "ejemplo_es": "¿Quieres más?"
+        },
+        {
+          "persona": "Él / Ella",
+          "forma": "veut",
+          "ejemplo": "Elle en veut toujours plus.",
+          "ejemplo_es": "Ella siempre quiere más."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "voulons",
+          "ejemplo": "Nous en voulons pour demain.",
+          "ejemplo_es": "Queremos para mañana."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "supermarché",
+      "traduccion": "supermercado",
+      "ipa": "/sypɛʁmaʁʃe/",
+      "aprox": "siupermarshé",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "supermarchés",
+      "ejemplo": "Je vais au supermarché.",
+      "ejemplo_es": "Voy al supermercado."
+    },
+    {
+      "palabra": "voyage",
+      "traduccion": "viaje",
+      "ipa": "/vwajaʒ/",
+      "aprox": "vuayash",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "voyages",
+      "ejemplo": "Je pense à ce voyage.",
+      "ejemplo_es": "Pienso en este viaje."
+    },
+    {
+      "palabra": "quartier",
+      "traduccion": "barrio",
+      "ipa": "/kaʁtje/",
+      "aprox": "cartié",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "quartiers",
+      "ejemplo": "J'habite dans ce quartier.",
+      "ejemplo_es": "Vivo en este barrio."
+    },
+    {
+      "palabra": "piscine",
+      "traduccion": "piscina",
+      "ipa": "/pisin/",
+      "aprox": "pisin",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "piscines",
+      "ejemplo": "Je nage à la piscine.",
+      "ejemplo_es": " Nado en la piscina."
+    },
+    {
+      "palabra": "chocolat",
+      "traduccion": "chocolate",
+      "ipa": "/ʃɔkɔla/",
+      "aprox": "shocolá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "chocolats",
+      "ejemplo": "Je mange du chocolat.",
+      "ejemplo_es": "Como chocolate."
+    },
+    {
+      "palabra": "résultat",
+      "traduccion": "resultado",
+      "ipa": "/ʁezylta/",
+      "aprox": "rezultá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "résultats",
+      "ejemplo": "J'attends un résultat.",
+      "ejemplo_es": "Espero un resultado."
+    },
+    {
+      "palabra": "décision",
+      "traduccion": "decisión",
+      "ipa": "/desizjɔ̃/",
+      "aprox": "desisyón",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "décisions",
+      "ejemplo": "Je prends une décision.",
+      "ejemplo_es": "Tomo una decisión."
+    },
+    {
+      "palabra": "bibliothèque",
+      "traduccion": "biblioteca",
+      "ipa": "/bib.li.ɔ.tɛk/",
+      "aprox": "bib-li-o-tek",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "bibliothèques",
+      "ejemplo": "Je vais souvent à la bibliothèque pour y étudier tranquillement.",
+      "ejemplo_es": "Voy a menudo a la biblioteca para estudiar allí tranquilamente."
+    },
+    {
+      "palabra": "auparavant",
+      "traduccion": "/antes, previamente/",
+      "ipa": "/o.pa.ʁa.vɑ̃/",
+      "aprox": "o-pa-ra-van",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Auparavant, il n'y avait pas autant de circulation dans cette rue.",
+      "ejemplo_es": "Antes no había tanto tráfico en esta calle."
+    },
+    {
+      "palabra": "profiter",
+      "traduccion": "aprovechar / disfrutar",
+      "ipa": "/pʁɔ.fi.te/",
+      "aprox": "pro-fi-té",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous voulons profiter de cette occasion pour en parler ouvertement.",
+      "ejemplo_es": "Queremos aprovechar esta ocasión para hablar de ello abiertamente."
+    },
+    {
+      "palabra": "immédiatement",
+      "traduccion": "inmediatamente",
+      "ipa": "/i.me.dja.tɛm.ɑ̃/",
+      "aprox": "i-me-dia-ta-man",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut répondre immédiatement si tu veux en savoir plus.",
+      "ejemplo_es": "Hay que responder inmediatamente si quieres saber más al respecto."
+    },
+    {
+      "palabra": "garage",
+      "traduccion": "garaje",
+      "ipa": "/ɡa.ʁaʒ/",
+      "aprox": "ga-razh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "garages",
+      "ejemplo": "La voiture est garée dans le garage et j'y vais pour la récupérer.",
+      "ejemplo_es": "El coche está aparcado en el garaje y voy allí para recogerlo."
+    },
+    {
+      "palabra": "discuter",
+      "traduccion": "discutir / charlar",
+      "ipa": "/dis.ky.te/",
+      "aprox": "dis-ki-té",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu peux discuter de ce problème et en tirer des conclusions.",
+      "ejemplo_es": "Puedes discutir sobre este problema y sacar conclusiones de él."
+    },
+    {
+      "palabra": "simultanément",
+      "traduccion": "simultáneamente",
+      "ipa": "/si.myl.ta.ne.mɑ̃/",
+      "aprox": "si-mil-ta-ne-man",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Les deux tâches doivent être exécutées simultanément pour y parvenir.",
+      "ejemplo_es": "Las dos tareas deben ejecutarse simultáneamente para lograrlo."
+    },
+    {
+      "palabra": "bouteille",
+      "traduccion": "botella",
+      "ipa": "/bu.tɛj/",
+      "aprox": "bu-téi",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "bouteilles",
+      "ejemplo": "Il y a une bouteille de vin rouge et je viens d'en verser un verre.",
+      "ejemplo_es": "Hay una botella de vino rojo y acabo de servirme un vaso."
+    }
+  ],
+  "glosario_extra": {
+    "prends": {
+      "traduccion": "tomo",
+      "ipa": "/pʁɑ̃/",
+      "aprox": "prán"
+    },
+    "bois": {
+      "traduccion": "bebo",
+      "ipa": "/bwɑ/",
+      "aprox": "buá"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'y vais maintenant.",
+      "es": "Voy allí ahora mismo.",
+      "es_alt": [
+        "Voy para allá ahora."
+      ],
+      "nota": "Uso del pronombre y para indicar movimiento a un lugar.",
+      "nativa": "J'y go.",
+      "nativa_es": "Me voy para allá."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu y vas ce soir ?",
+      "es": "¿Vas allí esta noche?",
+      "es_alt": [
+        "¿Vas para allá esta noche?"
+      ],
+      "nota": "Pregunta informal con el pronombre y.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il y va en taxi.",
+      "es": "Él va allí en taxi.",
+      "es_alt": [
+        "Va para allá en taxi."
+      ],
+      "nota": "Sustitución de lugar con y.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous y allons ensemble.",
+      "es": "Vamos allí juntos.",
+      "es_alt": [
+        "Vamos para allá juntos."
+      ],
+      "nota": "Primera persona del plural con y.",
+      "nativa": "On y va ensemble.",
+      "nativa_es": "Vamos para allá juntos."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elles y restent longtemps.",
+      "es": "Ellas se quedan allí mucho tiempo.",
+      "es_alt": [
+        "Ellas se quedan allí un buen rato."
+      ],
+      "nota": "El pronombre y también funciona con verbos de permanencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'en veux un peu.",
+      "es": "Quiero un poco de eso.",
+      "es_alt": [
+        "Quiero un poco."
+      ],
+      "nota": "Uso del pronombre en para sustituir partitivos.",
+      "nativa": "J'en veux.",
+      "nativa_es": "Quiero de eso."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu en prends deux.",
+      "es": "Tomas dos de eso.",
+      "es_alt": [
+        "Agarras dos."
+      ],
+      "nota": "El pronombre en mantiene la cantidad numérica al final.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il en boit tous les jours.",
+      "es": "Él bebe de eso todos los días.",
+      "es_alt": [
+        "Bebe de eso cada día."
+      ],
+      "nota": "Uso de en con bebidas y frecuencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous en achetons beaucoup.",
+      "es": "Compramos mucho de eso.",
+      "es_alt": [
+        "Compramos un montón."
+      ],
+      "nota": "Cantidad con el pronombre en.",
+      "nativa": "On en achète plein.",
+      "nativa_es": "Compramos un montón."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous en voulez encore ?",
+      "es": "¿Queréis más de eso?",
+      "es_alt": [
+        "¿Queréis otro poco?"
+      ],
+      "nota": "Pregunta de cortesía o habitual con en.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je m'y rends tout de suite.",
+      "es": "Me dirijo allí ahora mismo.",
+      "es_alt": [
+        "Voy para allá enseguida."
+      ],
+      "nota": "Verbo reflexivo con y.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu en parles à ton chef ?",
+      "es": "¿Hablas de eso con tu jefe?",
+      "es_alt": [
+        "¿Le comentas eso a tu jefe?"
+      ],
+      "nota": "Verbo con de + pronombre en.",
+      "nativa": "Tu en parles au boss ?",
+      "nativa_es": "¿Hablas de eso con el jefe?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il y a un problème ici.",
+      "es": "Hay un problema aquí.",
+      "es_alt": [
+        "Existe un problema aquí."
+      ],
+      "nota": "La expresión fija il y a contiene el pronombre y.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous n'y allons pas.",
+      "es": "No vamos allí.",
+      "es_alt": [
+        "No vamos para allá."
+      ],
+      "nota": "Negación que envuelve al pronombre y y al verbo.",
+      "nativa": "On n'y va pas.",
+      "nativa_es": "No vamos para allá."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous n'en prenez pas ?",
+      "es": "¿No tomáis de eso?",
+      "es_alt": [
+        "¿No cogéis?"
+      ],
+      "nota": "Negación con el pronombre en.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elles en ont assez.",
+      "es": "Ellas están hartas de eso.",
+      "es_alt": [
+        "Ya han tenido suficiente de eso."
+      ],
+      "nota": "Expresión idiomática en avoir assez.",
+      "nativa": "Elles en ont marre.",
+      "nativa_es": "Están hasta las narices de eso."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je ___ vais maintenant.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "y",
+      "solucion": "J'y vais maintenant.",
+      "solucion_es": "Voy allí ahora mismo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre y se coloca antes del verbo."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('tú')",
+      "frase_con_hueco": "Tu ___ veux un peu ?",
+      "infinitivo": "vouloir",
+      "palabra_objetivo": "en",
+      "solucion": "Tu en veux un poco ?",
+      "solucion_es": "¿Quieres un poco de eso?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre en sustituye al partitivo."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('él')",
+      "frase_con_hueco": "Il ___ va en taxi.",
+      "infinitivo": "aller",
+      "palabra_objetivo": "y",
+      "solucion": "Il y va en taxi.",
+      "solucion_es": "Él va allí en taxi.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de lugar con y."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('nosotros')",
+      "frase_con_hueco": "Nous ___ achetons beaucoup.",
+      "infinitivo": "acheter",
+      "palabra_objetivo": "en",
+      "solucion": "Nous en achetons beaucoup.",
+      "solucion_es": "Compramos mucho de eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de en con cantidades."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('vosotros')",
+      "frase_con_hueco": "Vous ___ parlez souvent ?",
+      "infinitivo": "parler",
+      "palabra_objetivo": "en",
+      "solucion": "Vous en parlez souvent ?",
+      "solucion_es": "¿Habláis de eso a menudo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbos con de usan en."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je vais au supermarché.",
+      "orden": "Sustituye el lugar por el pronombre y.",
+      "etiqueta": "Lugar → Pronombre Y",
+      "solucion": "J'y vais.",
+      "solucion_es": "Voy allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El lugar introducido por au se convierte en y.",
+      "version_nativa": "J'y go.",
+      "version_nativa_es": "Voy para allá."
+    },
+    {
+      "base": "Je veux du pain.",
+      "orden": "Sustituye el partitivo por el pronombre en.",
+      "etiqueta": "Partitivo → Pronombre EN",
+      "solucion": "J'en veux.",
+      "solucion_es": "Quiero de eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El artículo partitivo du pasa a ser en.",
+      "version_nativa": "J'en veux.",
+      "version_nativa_es": "Quiero."
+    },
+    {
+      "base": "Nous allons au cinéma.",
+      "orden": "Sustituye el destino por el pronombre y.",
+      "etiqueta": "Lugar → Pronombre Y",
+      "solucion": "Nous y allons.",
+      "solucion_es": "Vamos allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de y antes del verbo conjugado.",
+      "version_nativa": "On y va.",
+      "version_nativa_es": "Vamos para allá."
+    },
+    {
+      "base": "Tu bois de l'eau.",
+      "orden": "Sustituye el partitivo por el pronombre en.",
+      "etiqueta": "Partitivo → Pronombre EN",
+      "solucion": "Tu en bois.",
+      "solucion_es": "Bebes de eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elisión de en ante vocal.",
+      "version_nativa": "Tu en bois.",
+      "version_nativa_es": "Bebes."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Voy allí.",
+          "pista_es": "je + y + aller",
+          "solucion": "J'y vais.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Vas allí?",
+          "pista_es": "tu + y + aller",
+          "solucion": "Tu y vas ?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No vamos allí.",
+          "pista_es": "nous + ne y allons pas",
+          "solucion": "Nous n'y allons pas.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos van allí.",
+          "pista_es": "ils + y + aller",
+          "solucion": "Ils y vont.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Organizando una salida al supermercado y comprando provisiones.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que vas al supermercado usando el pronombre y",
+        "keywords": [
+          "y",
+          "vais"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide chocolate usando el pronombre en",
+        "keywords": [
+          "en",
+          "veux"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Tu vas au supermarché ce soir ?",
+    "turnos_locales": [
+      "Oui, j'y vais pour acheter des provisions.",
+      "Tu en veux aussi ?",
+      "Parfait, on y va ensemble !"
+    ],
+    "ejemplo_nativo": "Oui, j'y vais et j'en veux pour ce soir.",
+    "ejemplo_nativo_es": "Sí, voy allí y quiero de eso para esta noche."
+  },
+  "nodos": [
+    {
+      "id": "fr-u26-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u26-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u26-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u26-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u26-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Organizando una salida al supermercado y comprando provisiones.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que vas al supermercado usando el pronombre y",
+            "keywords": [
+              "y",
+              "vais"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide chocolate usando el pronombre en",
+            "keywords": [
+              "en",
+              "veux"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Tu vas au supermarché ce soir ?",
+        "turnos_locales": [
+          "Oui, j'y vais pour acheter des provisions.",
+          "Tu en veux aussi ?",
+          "Parfait, on y va ensemble !"
+        ],
+        "ejemplo_nativo": "Oui, j'y vais et j'en veux pour ce soir.",
+        "ejemplo_nativo_es": "Sí, voy allí y quiero de eso para esta noche."
+      }
+    }
+  ]
+}

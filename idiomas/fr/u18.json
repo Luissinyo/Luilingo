@@ -1,0 +1,822 @@
+{
+  "id": "fr-u18",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 18: El cuerpo, la salud y la farmacia",
+  "titulo_i18n": {
+    "es": "Unidad 18: El cuerpo, la salud y la farmacia",
+    "en": "Unit 18: The Body, Health, and Pharmacy",
+    "cs": "Jednotka 18: Tělo, zdraví a lékárna"
+  },
+  "descripcion": "Expresa dolores corporales y pide consejos médicos o medicamentos en la farmacia.",
+  "descripcion_i18n": {
+    "es": "Expresa dolores corporales y pide consejos médicos o medicamentos en la farmacia.",
+    "en": "Express body aches and ask for medical advice or medication at the pharmacy.",
+    "cs": "Vyjádřete tělesné bolesti a požádejte o lékařskou radu nebo lék v lékárně."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Utilizamos la estructura avoir mal a + artículo contracto para expresar dolores físicos específicos. Para la salud general y el descanso, combinamos verbos clave como se sentir, dormir y respirer.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El cuerpo y el dolor básico",
+        "formula": "avoir mal + à + artículo (au / à la / aux) + parte del cuerpo",
+        "ejemplos": [
+          "J'ai mal à la tête. (Me duele la cabeza.)",
+          "Tu as mal au dos. (Te duele la espalda.)"
+        ],
+        "excepcion": "Ante vocal se usa à l' (ej. à l'œil)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Sensaciones y descanso",
+        "formula": "se sentir / dormir + adverbio o complemento",
+        "ejemplos": [
+          "Je ne me sens pas bien. (No me siento bien.)",
+          "Je veux dormir un peu. (Quiero dormir un poco.)"
+        ],
+        "excepcion": "Los verbos reflexivos como se sentir cambian el pronombre según la persona."
+      },
+      {
+        "bloque": 3,
+        "titulo": "La farmacia y los remedios",
+        "formula": "respirer / demander + médicament / ordonnance",
+        "ejemplos": [
+          "Il faut respirer lentement. (Hay que respirar lentamente.)",
+          "Je cherche une pharmacie ici. (Busco una farmacia aquí.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "donc",
+        "funcion": "por lo tanto / entonces",
+        "uso": "J'ai mal, donc je reste ici."
+      },
+      {
+        "palabra": "cependant",
+        "funcion": "sin embargo",
+        "uso": "Je suis fatigué, cependant je travaille."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dormir",
+      "traduccion": "dormir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je",
+          "forma": "dors",
+          "ejemplo": "Je dors huit heures par nuit.",
+          "ejemplo_es": "Duermo ocho horas por noche."
+        },
+        {
+          "persona": "Tu",
+          "forma": "dors",
+          "ejemplo": "Tu dors bien ici.",
+          "ejemplo_es": "Duermes bien aquí."
+        },
+        {
+          "persona": "Il",
+          "forma": "dort",
+          "ejemplo": "Il dort dans la chambre.",
+          "ejemplo_es": "Él duerme en la habitación."
+        },
+        {
+          "persona": "Nous",
+          "forma": "dormons",
+          "ejemplo": "Nous dormons tard le dimanche.",
+          "ejemplo_es": "Dormimos tarde el domingo."
+        },
+        {
+          "persona": "Vous",
+          "forma": "dormez",
+          "ejemplo": "Vous dormez beaucoup.",
+          "ejemplo_es": "Ustedes duermen mucho."
+        },
+        {
+          "persona": "Ils",
+          "forma": "dorment",
+          "ejemplo": "Ils dorment déjà.",
+          "ejemplo_es": "Ellos ya duermen."
+        }
+      ]
+    },
+    {
+      "infinitivo": "respirer",
+      "traduccion": "respirar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je",
+          "forma": "respire",
+          "ejemplo": "Je respire profondément.",
+          "ejemplo_es": "Respiro profundamente."
+        },
+        {
+          "persona": "Tu",
+          "forma": "respires",
+          "ejemplo": "Tu respires lentement.",
+          "ejemplo_es": "Respiras lentamente."
+        },
+        {
+          "persona": "Il",
+          "forma": "respire",
+          "ejemplo": "Il respire par le nez.",
+          "ejemplo_es": "Él respira por la nariz."
+        },
+        {
+          "persona": "Nous",
+          "forma": "respirons",
+          "ejemplo": "Nous respirons de l'air frais.",
+          "ejemplo_es": "Respiramos aire fresco."
+        },
+        {
+          "persona": "Vous",
+          "forma": "respirez",
+          "ejemplo": "Vous respirez trop vite.",
+          "ejemplo_es": "Respiráis demasiado rápido."
+        },
+        {
+          "persona": "Ils",
+          "forma": "respirent",
+          "ejemplo": "Ils respirent tranquillement.",
+          "ejemplo_es": "Ellos respiran tranquilamente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tête",
+      "traduccion": "cabeza",
+      "ipa": "/tɛt/",
+      "aprox": "tet",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "têtes",
+      "ejemplo": "J'ai mal à la tête.",
+      "ejemplo_es": "Me duele la cabeza."
+    },
+    {
+      "palabra": "dos",
+      "traduccion": "espalda",
+      "ipa": "/do/",
+      "aprox": "do",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dos",
+      "ejemplo": "Tu as mal au dos.",
+      "ejemplo_es": "Te duele la espalda."
+    },
+    {
+      "palabra": "ventre",
+      "traduccion": "vientre / estómagos",
+      "ipa": "/vɑ̃tʁ/",
+      "aprox": "vantr",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "ventres",
+      "ejemplo": "Il a mal au ventre.",
+      "ejemplo_es": "Le duele el vientre."
+    },
+    {
+      "palabra": "gorge",
+      "traduccion": "garganta",
+      "ipa": "/ɡɔʁʒ/",
+      "aprox": "gorzh",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "gorges",
+      "ejemplo": "J'ai mal à la gorge.",
+      "ejemplo_es": "Me duele la garganta."
+    },
+    {
+      "palabra": "corps",
+      "traduccion": "cuerpo",
+      "ipa": "/kɔʁ/",
+      "aprox": "kor",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "corps",
+      "ejemplo": "Tout mon corps est fatigué.",
+      "ejemplo_es": "Todo mi cuerpo está cansado."
+    },
+    {
+      "palabra": "avoir",
+      "traduccion": "tener",
+      "ipa": "/avwaʁ/",
+      "aprox": "avuar",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux avoir un peu d'aide.",
+      "ejemplo_es": "Puedo tener un poco de ayuda."
+    },
+    {
+      "palabra": "mal",
+      "traduccion": "mal / dolor",
+      "ipa": "/mal/",
+      "aprox": "mal",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "maux",
+      "ejemplo": "C'est un mal passager.",
+      "ejemplo_es": "Es un mal pasajero."
+    },
+    {
+      "palabra": "se sentir",
+      "traduccion": "sentirse",
+      "ipa": "/sə sɑ̃tiʁ/",
+      "aprox": "se santir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est important de se sentir bien chez soi.",
+      "ejemplo_es": "Es importante sentirse bien en casa."
+    },
+    {
+      "palabra": "dormir",
+      "traduccion": "dormir",
+      "ipa": "/dɔʁmiʁ/",
+      "aprox": "dormir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux dormir un peu ici.",
+      "ejemplo_es": "Quiero dormir un poco aquí."
+    },
+    {
+      "palabra": "fatigue",
+      "traduccion": "fatiga / cansancio",
+      "ipa": "/fatiɡ/",
+      "aprox": "fatig",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fatigues",
+      "ejemplo": "C'est la fatigue.",
+      "ejemplo_es": "Es la fatiga."
+    },
+    {
+      "palabra": "santé",
+      "traduccion": "salud",
+      "ipa": "/sɑ̃te/",
+      "aprox": "santé",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "santés",
+      "ejemplo": "La santé est très importante.",
+      "ejemplo_es": "La salud es muy importante."
+    },
+    {
+      "palabra": "médecin",
+      "traduccion": "médico",
+      "ipa": "/medsɛ̃/",
+      "aprox": "medsén",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "médecins",
+      "ejemplo": "Le médecin est ici.",
+      "ejemplo_es": "El médico está aquí."
+    },
+    {
+      "palabra": "malade",
+      "traduccion": "enfermo",
+      "ipa": "/malad/",
+      "aprox": "malad",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "malades",
+      "ejemplo": "Mon ami est malade.",
+      "ejemplo_es": "Mi amigo está enfermo."
+    },
+    {
+      "palabra": "fièvre",
+      "traduccion": "fiebre",
+      "ipa": "/fjɛvʁ/",
+      "aprox": "fievtr",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fièvres",
+      "ejemplo": "J'ai un peu de fièvre.",
+      "ejemplo_es": "Tengo un poco de fiebre."
+    },
+    {
+      "palabra": "respirer",
+      "traduccion": "respirar",
+      "ipa": "/ʁɛspiʁe/",
+      "aprox": "respiré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois respirer lentement.",
+      "ejemplo_es": "Debo respirar lentamente."
+    },
+    {
+      "palabra": "pharmacie",
+      "traduccion": "farmacia",
+      "ipa": "/faʁmasi/",
+      "aprox": "farmasí",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pharmacies",
+      "ejemplo": "La pharmacie est près d'ici.",
+      "ejemplo_es": "La farmacia está cerca de aquí."
+    },
+    {
+      "palabra": "médicament",
+      "traduccion": "medicamento",
+      "ipa": "/medikamɑ̃/",
+      "aprox": "medikamán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "médicaments",
+      "ejemplo": "C'est un bon médicament.",
+      "ejemplo_es": "Es un buen medicamento."
+    },
+    {
+      "palabra": "ordonnance",
+      "traduccion": "receta médica",
+      "ipa": "/ɔʁdɔnɑ̃s/",
+      "aprox": "ordonáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ordonnances",
+      "ejemplo": "Voici l'ordonnance.",
+      "ejemplo_es": "Aquí está la receta médica."
+    },
+    {
+      "palabra": "conseil",
+      "traduccion": "consejo",
+      "ipa": "/kɔ̃sɛj/",
+      "aprox": "konséy",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "conseils",
+      "ejemplo": "Merci pour le conseil.",
+      "ejemplo_es": "Gracias por el consejo."
+    },
+    {
+      "palabra": "pharmacien",
+      "traduccion": "farmacéutico",
+      "ipa": "/faʁmasjɛ̃/",
+      "aprox": "farmasién",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pharmaciens",
+      "ejemplo": "Le pharmacien aide l'ami.",
+      "ejemplo_es": "El farmacéutico ayuda al amigo."
+    }
+  ],
+  "glosario_extra": {
+    "air": {
+      "traduccion": "aire",
+      "ipa": "/ɛʁ/",
+      "aprox": "er"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'ai mal à la tête.",
+      "es": "Me duele la cabeza.",
+      "es_alt": [
+        "Tengo dolor de cabeza."
+      ],
+      "nota": "Uso de avoir mal à la para dolores.",
+      "nativa": "J'ai la tête qui tourne.",
+      "nativa_es": "Me da vueltas la cabeza."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu as mal au dos.",
+      "es": "Te duele la espalda.",
+      "es_alt": [
+        "Tienes dolor de espalda."
+      ],
+      "nota": "au se usa con sustantivos masculinos singulares.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il a mal au ventre.",
+      "es": "Le duele el vientre.",
+      "es_alt": [
+        "Tiene dolor de estómago."
+      ],
+      "nota": "Tercera persona singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "J'ai mal à la gorge.",
+      "es": "Me duele la garganta.",
+      "es_alt": [
+        "Tengo dolor de garganta."
+      ],
+      "nota": "à la para femenino singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mon corps est fatigué.",
+      "es": "Mi cuerpo está cansado.",
+      "es_alt": [
+        "Todo mi cuerpo está fatigado."
+      ],
+      "nota": "Combinación con adjetivo conocido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je ne me sens pas bien.",
+      "es": "No me siento bien.",
+      "es_alt": [
+        "No me encuentro bien."
+      ],
+      "nota": "Negación con se sentir.",
+      "nativa": "Je suis patraque.",
+      "nativa_es": "Estoy indispuesto."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux dormir un peu.",
+      "es": "Quiero dormir un poco.",
+      "es_alt": [
+        "Quiero descansar un rato."
+      ],
+      "nota": "Uso del verbo dormir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mon ami est malade.",
+      "es": "Mi amigo está enfermo.",
+      "es_alt": [
+        "El amigo está enfermo."
+      ],
+      "nota": "Adjetivo de salud.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai un peu de fièvre.",
+      "es": "Tengo un poco de fiebre.",
+      "es_alt": [
+        "Tengo algo de fiebre."
+      ],
+      "nota": "Artículo partitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le médecin est ici.",
+      "es": "El médico está aquí.",
+      "es_alt": [
+        "Aquí está el doctor."
+      ],
+      "nota": "Sustantivo de profesión médica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je dois respirer lentement.",
+      "es": "Debo respirar lentamente.",
+      "es_alt": [
+        "Tengo que respirar despacio."
+      ],
+      "nota": "Verbo respirer con adverbio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La pharmacie est près d'ici.",
+      "es": "La farmacia está cerca de aquí.",
+      "es_alt": [
+        "Hay una farmacia cerca de aquí."
+      ],
+      "nota": "Ubicación en el mundo real.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est un bon médicament.",
+      "es": "Es un buen medicamento.",
+      "es_alt": [
+        "Este es un buen remedio."
+      ],
+      "nota": "Presentación de producto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voici l'ordonnance.",
+      "es": "Aquí está la receta médica.",
+      "es_alt": [
+        "Esta es la receta."
+      ],
+      "nota": "Presentativo voici con receta.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Merci pour le conseil.",
+      "es": "Gracias por el consejo.",
+      "es_alt": [
+        "Te agradezco el consejo."
+      ],
+      "nota": "Agradecimiento final.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le pharmacien aide l'ami.",
+      "es": "El farmacéutico ayuda al amigo.",
+      "es_alt": [
+        "El farmacéutico le ayuda al amigo."
+      ],
+      "nota": "Integración total de roles y verbos.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('dormir')",
+      "frase_con_hueco": "Je ___ huit heures par nuit.",
+      "infinitivo": "dormir",
+      "palabra_objetivo": "dors",
+      "solucion": "Je dors huit heures par nuit.",
+      "solucion_es": "Duermo ocho horas por noche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de dormir."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('dormir')",
+      "frase_con_hueco": "Tu ___ bien ici.",
+      "infinitivo": "dormir",
+      "palabra_objetivo": "dors",
+      "solucion": "Tu dors bien ici.",
+      "solucion_es": "Duermes bien aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'je' ('respirer')",
+      "frase_con_hueco": "Je ___ profondément.",
+      "infinitivo": "respirer",
+      "palabra_objetivo": "respire",
+      "solucion": "Je respire profondément.",
+      "solucion_es": "Respiro profundamente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular de primer grupo en primera persona."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('respirer')",
+      "frase_con_hueco": "Nous ___ de l'air frais.",
+      "infinitivo": "respirer",
+      "palabra_objetivo": "respirons",
+      "solucion": "Nous respirons de l'air frais.",
+      "solucion_es": "Respiramos aire fresco.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('dormir')",
+      "frase_con_hueco": "Il ___ dans la chambre.",
+      "infinitivo": "dormir",
+      "palabra_objetivo": "dort",
+      "solucion": "Il dort dans la chambre.",
+      "solucion_es": "Él duerme en la habitación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular de dormir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'ai mal à la tête.",
+      "orden": "Pasa la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'ai pas mal à la tête.",
+      "solucion_es": "No me duele la cabeza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de ne ... pas alrededor del verbo avoir.",
+      "version_nativa": "J'ai plus mal à la tête.",
+      "version_nativa_es": "Ya no me duele la cabeza."
+    },
+    {
+      "base": "Je me sens bien.",
+      "orden": "Pasa la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne me sens pas bien.",
+      "solucion_es": "No me siento bien.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre reflexivo va junto al verbo dentro de la negación.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Tu as mal au dos.",
+      "orden": "Convierte la frase en pregunta usando est-ce que.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que tu as mal au dos?",
+      "solucion_es": "¿Te duele la espalda?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de est-ce que al inicio.",
+      "version_nativa": "Tu as mal au dos?",
+      "version_nativa_es": "¿Te duele la espalda?"
+    },
+    {
+      "base": "C'est un bon médicament.",
+      "orden": "Pasa la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Ce n'est pas un bon médicament.",
+      "solucion_es": "No es un buen medicamento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con c'est.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Tengo dolor de cabeza.",
+          "pista_es": "je / tête",
+          "solucion": "J'ai mal à la tête.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Te duele la cabeza.",
+          "pista_es": "tu",
+          "solucion": "Tu as mal à la tête.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No te duele la cabeza.",
+          "pista_es": "negativo",
+          "solucion": "Tu n'as pas mal à la tête.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Te duele la cabeza?",
+          "pista_es": "est-ce que",
+          "solucion": "Est-ce que tu n'as pas mal à la tête?",
+          "soluciones_alternativas": [
+            "Est-ce que tu as mal à la tête?"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Llegas a la farmacia sintiéndote mal y pides ayuda al farmacéutico.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda y expresa que no te sientes bien.",
+        "keywords": [
+          "bonjour",
+          "sentir",
+          "mal"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que te duele la cabeza y tienes fiebre.",
+        "keywords": [
+          "tête",
+          "fièvre"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pide un buen medicamento y da las gracias.",
+        "keywords": [
+          "médicament",
+          "merci"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour, comment je peux vous aider aujourd'hui?",
+    "turnos_locales": [
+      "Bonjour, je ne me sens pas très bien.",
+      "J'ai mal à la tête et un peu de fièvre.",
+      "C'est parfait, merci pour le conseil."
+    ],
+    "ejemplo_nativo": "Bonjour! J'ai mal à la tête et je ne me sens pas bien. Je cherche un bon médicament.",
+    "ejemplo_nativo_es": "¡Buenos días! Me duele la cabeza y no me siento bien. Busco un buen medicamento."
+  },
+  "nodos": [
+    {
+      "id": "fr-u18-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u18-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u18-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u18-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u18-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Llegas a la farmacia sintiéndote mal y pides ayuda al farmacéutico.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda y expresa que no te sientes bien.",
+            "keywords": [
+              "bonjour",
+              "sentir",
+              "mal"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que te duele la cabeza y tienes fiebre.",
+            "keywords": [
+              "tête",
+              "fièvre"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pide un buen medicamento y da las gracias.",
+            "keywords": [
+              "médicament",
+              "merci"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour, comment je peux vous aider aujourd'hui?",
+        "turnos_locales": [
+          "Bonjour, je ne me sens pas très bien.",
+          "J'ai mal à la tête et un peu de fièvre.",
+          "C'est parfait, merci pour le conseil."
+        ],
+        "ejemplo_nativo": "Bonjour! J'ai mal à la tête et je ne me sens pas bien. Je cherche un bon médicament.",
+        "ejemplo_nativo_es": "¡Buenos días! Me duele la cabeza y no me siento bien. Busco un buen medicamento."
+      }
+    }
+  ]
+}
