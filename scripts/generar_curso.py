@@ -380,107 +380,270 @@ TEMARIO_FR = [
     (65, 4, "Maestría práctica: conversación abierta y síntesis", "síntesis integral de tiempos, pronombres y registros", "Sostener una charla completa sobre tu experiencia, valores y proyectos en francés."),
 ]
 
-# Palabras claramente españolas (sin homógrafos compartidos con francés como tu, la, de, en, un, nos, su, es, bien, mal, si, me, te, se, le, son)
-SPANISH_HINTS = {
-    "hola", "adios", "adiós", "gracias", "por", "favor", "buenos", "buenas", "dias", "días",
-    "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "él",
-    "ella", "nosotros", "ellos", "soy", "eres", "estoy", "estás", "está", "somos",
-    "estamos", "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "ahí", "ahi",
-    "el", "los", "las", "una", "unos", "unas", "del", "al", "con",
-    "para", "qué", "cómo", "como", "dónde", "donde", "quién", "quien", "muy",
-    "agua", "tiempo", "tengo", "tienes", "tiene", "quiero", "quiere",
-    "necesito", "necesita", "mi", "mis", "sus", "pero", "porque", "aunque", "hoy",
-    "mañana", "ayer", "frío", "calor", "cansado", "cansada", "feliz", "llamo", "nombre",
-    "encantado", "encantada", "hasta", "luego", "mucho", "gusto", "españa", "usted", "ustedes",
-    "no", "voy", "vas", "va", "vamos", "van", "trabajo", "entiendo", "entiendes", "sabe",
-    "saber", "hago", "haces", "hace", "hacer", "puedo", "puede", "gusta", "hay", "todo",
-    "nada", "siempre", "nunca", "también", "cuando", "cuándo", "cuánto", "más", "menos",
-    "sin", "sobre", "entre", "desde", "hacia", "lo", "les", "debo", "debes", "debe",
-    "debemos", "comprender", "comprendo", "pregunta", "preguntas", "respuesta"
+# =========================================================================
+# DETECCIÓN DIFERENCIAL DE IDIOMA (es / fr / cs / en)
+# =========================================================================
+
+# Tokens funcionales y léxico de alta frecuencia exclusivos de cada idioma
+# (se excluyen homógrafos compartidos con español como un, la, de, en, tu, me, te, se, si, son, es, no, a, bien, mal, que, café)
+LANG_EXCLUSIVE_TOKENS = {
+    "es": {
+        "el", "los", "las", "una", "unos", "unas", "del", "al", "con", "para", "por", "sin",
+        "sobre", "entre", "desde", "hacia", "yo", "tú", "él", "ella", "ellos", "ellas",
+        "nosotros", "nosotras", "vosotros", "usted", "ustedes", "esto", "eso", "aquello",
+        "este", "esta", "estos", "estas", "ese", "esa", "esos", "esas", "mis", "tus", "sus",
+        "nuestro", "nuestra", "nuestros", "nuestras", "lo", "les", "algo", "nada", "todo",
+        "todos", "todas", "alguien", "nadie", "mucho", "mucha", "muchos", "muchas", "poco",
+        "poca", "pocos", "pocas", "muy", "más", "menos", "también", "tampoco", "siempre",
+        "nunca", "todavía", "aún", "aquí", "allí", "ahí", "hoy", "mañana", "ayer", "ahora",
+        "después", "antes", "luego", "pronto", "tarde", "temprano", "pero", "porque", "aunque",
+        "cuando", "cuándo", "donde", "dónde", "como", "cómo", "quien", "quién", "qué", "cuál",
+        "cuánto", "cuánta", "cuántos", "cuántas", "sí", "hola", "adiós", "gracias", "perdón",
+        "disculpa", "favor", "buenos", "buenas", "días", "tardes", "noches",
+        "soy", "eres", "somos", "estoy", "estás", "está", "estamos", "están",
+        "tengo", "tienes", "tiene", "tenemos", "tienen", "quiero", "quieres", "quiere",
+        "queremos", "quieren", "necesito", "necesitas", "necesita", "necesitamos",
+        "puedo", "puedes", "puede", "podemos", "pueden", "debo", "debes", "debe", "debemos",
+        "voy", "vas", "va", "vamos", "van", "hago", "haces", "hace", "hacemos", "hacen", "hacer",
+        "digo", "dices", "dice", "decimos", "sabe", "sabes", "sabemos", "saben", "saber",
+        "entiendo", "entiendes", "entiende", "entendemos", "comprendo", "comprendes", "comprende",
+        "comprender", "gusta", "gustan", "hay", "había", "será", "estará", "tomo", "tomas",
+        "toma", "tomamos", "busco", "buscas", "busca", "buscamos", "trabajo", "trabajas",
+        "trabaja", "trabajamos", "vivo", "vives", "vive", "vivimos", "hablo", "hablas", "habla",
+        "hablamos", "llamo", "llamas", "llama", "encantado", "encantada", "cansado", "cansada",
+        "buen", "bueno", "buena", "malo", "mala", "nuevo", "nueva", "viejo", "vieja",
+        "pequeño", "pequeña", "amigo", "amiga", "casa", "calle", "ciudad", "agua", "comida",
+        "dinero", "tiempo", "llave", "cocina", "pregunta", "preguntas", "respuesta", "coche",
+        "estación", "aeropuerto", "tienda", "oficina", "escuela", "médico", "hermano", "hermana",
+        "padre", "madre", "hijo", "hija", "hombre", "mujer", "niño", "niña", "gente", "cosa",
+        "cosas", "vez", "veces", "año", "años", "mes", "meses", "semana", "semanas", "hora",
+        "horas", "noche", "día", "españa"
+    },
+    "fr": {
+        "je", "vous", "nous", "ils", "elles", "suis", "sommes", "êtes", "sont", "avons", "avez",
+        "ont", "dois", "doit", "devons", "devez", "peux", "peut", "pouvons", "pouvez", "veux",
+        "veut", "voulons", "voulez", "faut", "pas", "très", "avec", "dans", "pour", "chez",
+        "mais", "aussi", "toujours", "jamais", "comprendre", "comprends", "comprend", "question",
+        "voilà", "merci", "bonjour", "bonsoir", "salut", "oui", "non", "beaucoup", "trop", "peu",
+        "tout", "tous", "rien", "maintenant", "demain", "hier", "cet", "cette", "ces", "mon",
+        "mes", "ton", "tes", "notre", "votre", "leur", "leurs", "du", "des", "au", "aux", "est",
+        "était", "étais", "vont", "vais", "allons", "allez", "venir", "viens", "vient", "faire",
+        "fais", "fait", "dire", "dis", "dit", "savoir", "sais", "sait", "voir", "vois", "voit",
+        "aller", "être", "avoir", "où", "quand", "comment", "pourquoi", "qui", "quoi", "quel",
+        "quelle", "quels", "quelles", "parce", "donc", "alors", "puis", "ensuite", "pendant",
+        "depuis", "avant", "après", "encore", "déjà", "ici", "là", "aujourd", "hui", "soir",
+        "matin", "semaine", "mois", "année", "heure", "temps", "maison", "travail", "ami",
+        "amie", "femme", "homme", "enfant", "rue", "ville", "gare", "voiture", "train", "clé",
+        "cuisine", "eau", "pain", "vin", "fromage", "petit", "petite", "grand", "grande",
+        "bon", "bonne", "mauvais", "nouveau", "nouvelle", "vieux", "vieille", "cher", "chère"
+    },
+    "cs": {
+        "já", "ty", "ona", "ono", "my", "vy", "oni", "ony", "jsem", "jsi", "jsme", "jste",
+        "jsou", "není", "nejsem", "nejsi", "nejsme", "nejste", "nejsou", "mám", "máš", "má",
+        "máme", "máte", "mají", "nemám", "chci", "chceš", "chce", "chceme", "chcete", "chtějí",
+        "nechci", "musím", "musíš", "musí", "musíme", "musíte", "můžu", "můžeš", "může",
+        "můžeme", "můžete", "jdu", "jdeš", "jde", "jdeme", "jdete", "jdou", "jedu", "jedeš",
+        "jede", "jedeme", "jedete", "jedou", "dělám", "děláš", "dělá", "děláme", "nedělám",
+        "mluvím", "mluvíš", "mluví", "mluvíme", "rozumím", "rozumíš", "rozumí", "nerozumím",
+        "vím", "víš", "ví", "nevím", "potřebuji", "potřebuješ", "potřebuje", "bydlím", "pracuji",
+        "studuji", "ahoj", "dobrý", "dobrá", "dobré", "dobře", "špatně", "děkuji", "díky",
+        "prosím", "ano", "tady", "tam", "kde", "kam", "kdy", "proč", "jak", "co", "kdo",
+        "kolik", "dnes", "zítra", "včera", "teď", "vždycky", "nikdy", "často", "trochu",
+        "hodně", "málo", "velmi", "moc", "taky", "také", "ale", "protože", "nebo", "když",
+        "jestli", "že", "tento", "tato", "toto", "tohle", "tenhle", "můj", "moje", "tvůj",
+        "tvoje", "náš", "naše", "váš", "vaše", "práce", "domů", "doma", "město", "ulice",
+        "obchod", "nádraží", "vlak", "autobus", "škola", "kancelář", "voda", "káva", "pivo",
+        "jídlo", "polévka", "účet", "chutná", "česky", "anglicky", "rád", "ráda", "všechno",
+        "nic", "něco", "nikdo", "někdo", "být", "mít", "jít", "jet", "chtít", "muset", "moci"
+    },
+    "en": {
+        "the", "and", "you", "your", "yours", "that", "this", "these", "those", "with", "from",
+        "they", "them", "their", "she", "her", "his", "him", "our", "ours", "are", "were", "was",
+        "been", "being", "have", "has", "had", "does", "did", "will", "would", "could", "should",
+        "must", "can", "not", "but", "because", "what", "where", "when", "why", "who", "how",
+        "which", "here", "there", "very", "good", "bad", "please", "thank", "thanks", "sorry",
+        "excuse", "hello", "hi", "bye", "goodbye", "want", "wants", "need", "needs", "like",
+        "likes", "know", "knows", "think", "thinks", "work", "works", "working", "going", "go",
+        "goes", "went", "today", "tomorrow", "yesterday", "always", "never", "often", "sometimes",
+        "really", "something", "nothing", "everything", "someone", "anyone", "everyone",
+        "understand", "speak", "speaks", "english", "my", "we", "he", "it", "its", "is", "am",
+        "of", "to", "in", "on", "at", "for", "by", "about", "into", "out", "up", "down", "off",
+        "over", "under", "again", "still", "just", "now", "then", "only", "also", "too", "much",
+        "many", "some", "any", "every", "each", "all", "both", "few", "more", "most", "other",
+        "such", "own", "same", "so", "than", "if", "or", "as", "yes", "yeah", "home", "house",
+        "work", "time", "day", "week", "month", "year", "morning", "night", "water", "coffee",
+        "food", "friend", "friends", "name", "live", "lives", "make", "makes", "take", "takes",
+        "get", "gets", "give", "gives", "look", "looks", "come", "comes", "see", "sees"
+    },
 }
 
-FRENCH_HINTS = {
-    "je", "vous", "nous", "ils", "elles", "suis", "sommes", "êtes", "sont", "avons", "avez", "ont",
-    "dois", "doit", "devons", "devez", "peux", "peut", "pouvons", "pouvez", "veux", "veut",
-    "voulons", "voulez", "faut", "pas", "très", "avec", "dans", "pour", "chez", "mais", "aussi",
-    "toujours", "jamais", "comprendre", "comprends", "comprend", "question", "voilà", "merci",
-    "bonjour", "bonsoir", "salut", "oui", "non", "beaucoup", "trop", "peu", "tout", "tous",
-    "rien", "maintenant", "demain", "hier", "cet", "cette", "ces", "mon", "mes", "ton", "tes",
-    "notre", "votre", "leur", "leurs", "du", "des", "au", "aux", "est", "était", "étais",
-    "vont", "vais", "allons", "allez", "venir", "viens", "vient", "faire", "fais", "fait",
-    "dire", "dis", "dit", "savoir", "sais", "sait", "voir", "vois", "voit", "aller", "être", "avoir"
+HOMOGRAFOS_CON_ES = {
+    "fr": {"un", "la", "de", "en", "tu", "me", "te", "se", "si", "son", "es", "no", "a", "mi", "le", "nos", "su", "para", "par", "bien", "mal", "que", "café", "taxi", "hotel", "bus", "metro", "menu", "bar", "film", "normal", "total", "real", "local", "final", "animal", "hospital", "urgent"},
+    "en": {"no", "a", "me", "bus", "taxi", "hotel", "bar", "menu", "club", "plan", "normal", "total", "real", "local", "final", "animal", "hospital", "simple", "control", "color", "doctor", "actor", "error", "motor", "radio", "video", "piano", "idea", "extra", "super", "ok"},
+    "cs": {"no", "a", "se", "si", "do", "to", "je", "ne", "ten", "ta", "mi", "ti", "te", "me", "na", "za", "od", "po", "pro", "v", "s", "z", "k", "u", "o", "bus", "taxi", "hotel", "bar", "film", "plan", "radio", "video", "piano", "metro", "menu"},
 }
 
-SPANISH_EXCLUSIVE_RE = re.compile(r"[ñ¿¡]")
-TARGET_EXCLUSIVE_RE = re.compile(r"[čďěňřšťůýžàâæçèêëîïôœùûÿ]")
-FRENCH_ELISION_RE = re.compile(r"\b(?:qu|[cdjlmnst])[’']", re.IGNORECASE)
+LANG_ORTHO_RE = {
+    "es_excl": re.compile(r"[ñ¿¡]"),
+    "es_acute": re.compile(r"[áéíóú]"),
+    "fr_excl": re.compile(r"[çèêëàâôûùîïœ]"),
+    "fr_elision": re.compile(r"\b(?:qu|[cdjlmnst])[’'][a-zà-ÿ]", re.IGNORECASE),
+    "cs_excl": re.compile(r"[ěščřžýůďťň]"),
+    "en_contraction": re.compile(
+        r"\b(?:i'm|you're|he's|she's|it's|we're|they're|don't|doesn't|didn't|won't|can't|"
+        r"couldn't|wouldn't|shouldn't|isn't|aren't|wasn't|weren't|haven't|hasn't|hadn't|"
+        r"i've|you've|we've|they've|i'll|you'll|he'll|she'll|we'll|they'll|let's|that's|"
+        r"there's|what's|where's|who's)\b",
+        re.IGNORECASE,
+    ),
+}
+
+LANG_MORPH_RE = {
+    "es": re.compile(r"\b[a-záéíóúñü]{3,}(?:amos|emos|imos|ando|iendo|ción|sión|mente|ado|ada|ido|ida)\b", re.IGNORECASE),
+    "fr": re.compile(r"\b[a-zà-ÿ]{3,}(?:eau|eaux|aux|eux|aient|ions|iez|oir|ment)\b", re.IGNORECASE),
+    "cs": re.compile(r"\b[a-záčďéěíňóřšťúůýž]{3,}(?:ím|íš|áme|áte|ají|eme|ete|ovat|nout|ství|ost)\b", re.IGNORECASE),
+    "en": re.compile(r"\b(?:th[aeiou][a-z]*|[a-z]{3,}(?:ing|tion|ness|ful|less))\b", re.IGNORECASE),
+}
 
 
-def puntaje_espanol(texto: str) -> int:
-    if not texto:
-        return 0
-    low = texto.lower()
-    if TARGET_EXCLUSIVE_RE.search(low) or FRENCH_ELISION_RE.search(low):
-        return 0
-    score = 5 if SPANISH_EXCLUSIVE_RE.search(low) else 0
-    word_hits = 0
-    for p in re.findall(r"[a-záéíóúñü]+", low):
-        if p in SPANISH_HINTS:
-            word_hits += 1
-            score += 2
-    # Solo suma por tildes compartidas (áéíóú) si ya hay evidencia léxica española;
-    # evita clasificar palabras checas o francesas (ej. "Nerozumím.", "Jdu do práce.") como español.
-    if word_hits > 0 and re.search(r"[áéíóú]", low):
-        score += 1
-    return score
+def puntuar_idioma(
+    texto: str,
+    lang: str,
+    vocab_extra: set[str] | None = None,
+    idioma_contraste: str = "",
+) -> float:
+    """Puntúa la evidencia exclusiva de que `texto` pertenece al idioma `lang` ('es'|'fr'|'cs'|'en')."""
+    if not texto or not lang:
+        return 0.0
+    low = texto.lower().replace("’", "'")
+    lang = lang.lower()
+    score = 0.0
 
+    has_fr_excl = bool(LANG_ORTHO_RE["fr_excl"].search(low) or LANG_ORTHO_RE["fr_elision"].search(low))
+    has_cs_excl = bool(LANG_ORTHO_RE["cs_excl"].search(low))
+    has_es_excl = bool(LANG_ORTHO_RE["es_excl"].search(low))
 
-def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
-    if not texto:
-        return 0
-    low = texto.lower()
-    score = 5 if TARGET_EXCLUSIVE_RE.search(low) else 0
-    if FRENCH_ELISION_RE.search(low):
-        score += 4
+    # 1. Señales ortográficas exclusivas
+    if lang == "es":
+        if has_fr_excl or has_cs_excl:
+            return 0.0
+        if has_es_excl:
+            score += 6.0
+    elif lang == "fr":
+        if has_es_excl or has_cs_excl:
+            return 0.0
+        if LANG_ORTHO_RE["fr_excl"].search(low):
+            score += 6.0
+        if LANG_ORTHO_RE["fr_elision"].search(low):
+            score += 5.0
+    elif lang == "cs":
+        if has_es_excl or has_fr_excl:
+            return 0.0
+        if has_cs_excl:
+            score += 6.0
+    elif lang == "en":
+        if has_es_excl or has_fr_excl or has_cs_excl:
+            return 0.0
+        if LANG_ORTHO_RE["en_contraction"].search(low):
+            score += 5.0
+
+    # 2. Tokens funcionales y léxico exclusivo (excluyendo homógrafos del par)
+    homografos = set()
+    if lang == "es" and idioma_contraste in HOMOGRAFOS_CON_ES:
+        homografos = HOMOGRAFOS_CON_ES[idioma_contraste]
+    elif lang in HOMOGRAFOS_CON_ES:
+        homografos = HOMOGRAFOS_CON_ES[lang]
+
+    lex = LANG_EXCLUSIVE_TOKENS.get(lang, set())
     tokens = re.findall(r"[^\W\d_']+", low)
-    for p in tokens:
-        if p in FRENCH_HINTS and p not in SPANISH_HINTS:
-            score += 2
+    word_hits = 0
+    for tok in tokens:
+        if tok in homografos:
             continue
-        if p in SPANISH_HINTS:
-            continue
-        if p in vocab_objetivo:
-            score += 2
-            continue
-        # Tolerancia ligera para formas conjugadas/negadas (ej. nerozumím -> rozumět, chutná -> chutnat)
-        cand = p[2:] if p.startswith("ne") and len(p) >= 5 else p
-        if len(cand) >= 4:
-            pref = cand[:4]
-            if any(len(w) >= 4 and w.startswith(pref) for w in vocab_objetivo):
-                score += 2
+        if tok in lex:
+            score += 2.5
+            word_hits += 1
+        elif vocab_extra and lang != "es":
+            if tok in vocab_extra and tok not in LANG_EXCLUSIVE_TOKENS["es"]:
+                score += 2.0
+                word_hits += 1
+            elif lang == "cs":
+                cand = tok[2:] if tok.startswith("ne") and len(tok) >= 5 else tok
+                if len(cand) >= 4:
+                    pref = cand[:4]
+                    if any(len(w) >= 4 and w.startswith(pref) for w in vocab_extra):
+                        score += 1.5
+                        word_hits += 1
+
+    # 3. Morfología característica (útil en frases cortas sin diacríticos)
+    morph_re = LANG_MORPH_RE.get(lang)
+    if morph_re:
+        morph_hits = 0
+        for m in morph_re.findall(low):
+            if m not in homografos and (lang != "fr" or m not in LANG_EXCLUSIVE_TOKENS["es"]):
+                morph_hits += 1
+        score += min(4.5, morph_hits * 1.5)
+
+    # 4. Tildes agudas compartidas (áéíóú): solo como refuerzo menor si ya hay señal léxica/morfológica
+    if lang == "es" and score > 0 and LANG_ORTHO_RE["es_acute"].search(low):
+        score += 1.0
+    elif lang == "cs" and score > 0 and LANG_ORTHO_RE["es_acute"].search(low):
+        score += 1.0
+
     return score
 
 
-def esta_invertido(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
+def esta_invertido(
+    texto_obj: str,
+    texto_es: str,
+    vocab_objetivo: set[str] | None = None,
+    lang_id: str = "",
+) -> bool:
+    """Detecta inversión objetivo↔es por puntuación diferencial (matemáticamente idempotente)."""
     if not texto_obj or not texto_es:
         return False
-    es_en_obj, es_en_es = puntaje_espanol(texto_obj), puntaje_espanol(texto_es)
-    obj_en_obj, obj_en_es = puntaje_objetivo(texto_obj, vocab_objetivo), puntaje_objetivo(texto_es, vocab_objetivo)
-    if obj_en_obj > obj_en_es or es_en_es > es_en_obj:
+    target = (lang_id or "").lower()
+    if target not in ("fr", "cs", "en"):
         return False
-    return (es_en_obj >= 2 and es_en_obj > es_en_es and obj_en_es >= obj_en_obj) or (
-        obj_en_es >= 2 and obj_en_es > obj_en_obj and es_en_obj >= es_en_es
-    )
+
+    s_obj_target = puntuar_idioma(texto_obj, target, vocab_objetivo, idioma_contraste="es")
+    s_es_es = puntuar_idioma(texto_es, "es", idioma_contraste=target)
+    s_obj_es = puntuar_idioma(texto_obj, "es", idioma_contraste=target)
+    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste="es")
+
+    ajuste_actual = (s_obj_target + s_es_es) - (s_obj_es + s_es_target)
+    ajuste_invertido = -ajuste_actual
+    return ajuste_invertido >= 3.0 and (s_es_target >= 2.0 or s_obj_es >= 2.0)
 
 
-def es_sin_traducir(texto_obj: str, texto_es: str, vocab_objetivo: set[str]) -> bool:
-    if not texto_obj or not texto_es:
+def _normalizar_para_igualdad(texto: str) -> str:
+    return re.sub(r"[^\w\s]+", " ", (texto or "").lower()).strip()
+
+
+def es_sin_traducir(
+    texto_obj: str,
+    texto_es: str,
+    vocab_objetivo: set[str] | None = None,
+    lang_id: str = "",
+) -> bool:
+    """Marca error solo si `es` está vacío, copiado de `objetivo` o claramente en el idioma objetivo."""
+    if not texto_es or not str(texto_es).strip():
         return True
-    t1 = re.sub(r"[^\w\s]+", " ", texto_obj.lower()).strip()
-    t2 = re.sub(r"[^\w\s]+", " ", texto_es.lower()).strip()
-    if t1 == t2 and len(t1.split()) >= 2:
+    if not texto_obj or not str(texto_obj).strip():
+        return False
+
+    t1 = _normalizar_para_igualdad(texto_obj)
+    t2 = _normalizar_para_igualdad(texto_es)
+    if t1 and t1 == t2 and len(t1.split()) >= 2:
         return True
-    return puntaje_espanol(texto_es) == 0 and puntaje_objetivo(texto_es, vocab_objetivo) >= 4
+
+    target = (lang_id or "").lower()
+    if target not in ("fr", "cs", "en"):
+        return False
+
+    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste="es")
+    s_es_es = puntuar_idioma(texto_es, "es", idioma_contraste=target)
+    return s_es_target >= 4.0 and (s_es_target - s_es_es) >= 2.0
 
 
 MODELOS_RESPALDO = [
@@ -706,7 +869,7 @@ CONTEXTO:
 
 REGLAS CRÍTICAS DE CALIDAD:
 1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
-2. IDIOMA ESTRICTO POR CAMPO: NUNCA escribas {cfg['nombre']} dentro de los campos "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" o "ejemplo_nativo_es": esos campos van SIEMPRE en español natural sin notas entre paréntesis como "(primitivo)" o "(literal)".
+2. IDIOMA ESTRICTO POR CAMPO (NUNCA INVERTIR): "objetivo", "ejemplo", "solucion", "nativa", "version_nativa" y "ejemplo_nativo" van SIEMPRE en {cfg['nombre']}. "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" y "ejemplo_nativo_es" van SIEMPRE en español natural (sin notas entre paréntesis como "(primitivo)" o "(literal)").
 3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera 18-20 palabras/expresiones NUEVAS y específicas en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo específico o conector para poder formar frases naturales.
 4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
 5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español).
@@ -921,11 +1084,12 @@ def validar_y_sanear_unidad(
         for tok in re.findall(r"[^\W\d_']+", (v.get("palabra") or "").lower()):
             vocab_objetivo.add(tok)
 
+    lang_id = cfg["id"]
     clozes_rotos = []
     for v in vocab:
         if not cfg.get("reglas_motor", {}).get("tiene_genero", True):
             v["genero"] = ""
-        if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo):
+        if esta_invertido(v.get("ejemplo", ""), v.get("ejemplo_es", ""), vocab_objetivo, lang_id=lang_id):
             v["ejemplo"], v["ejemplo_es"] = v["ejemplo_es"], v["ejemplo"]
             reparados += 1
         ej = (v.get("ejemplo") or "").strip()
@@ -937,11 +1101,14 @@ def validar_y_sanear_unidad(
         raise ValueError(f"Demasiados ejemplos sin la palabra literal para cloze ({len(clozes_rotos)}): {', '.join(clozes_rotos)}")
 
     for f in frases:
-        if esta_invertido(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo):
+        if esta_invertido(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo, lang_id=lang_id):
             f["objetivo"], f["es"] = f["es"], f["objetivo"]
             f["es_alt"] = []
             reparados += 1
-        if es_sin_traducir(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo):
+        if f.get("nativa") and f.get("nativa_es") and esta_invertido(f.get("nativa", ""), f.get("nativa_es", ""), vocab_objetivo, lang_id=lang_id):
+            f["nativa"], f["nativa_es"] = f["nativa_es"], f["nativa"]
+            reparados += 1
+        if es_sin_traducir(f.get("objetivo", ""), f.get("es", ""), vocab_objetivo, lang_id=lang_id):
             raise ValueError(f"Frase sin traducir al español: {f.get('objetivo')} / {f.get('es')}")
 
     for ev in data.get("ejercicios_verbo", []):
@@ -1306,7 +1473,7 @@ def main():
                 total_frases += 1
                 obj_txt = f.get("objetivo", "")
                 frases_objetivo.append(obj_txt)
-                if es_sin_traducir(obj_txt, f.get("es", ""), vocab_obj):
+                if es_sin_traducir(obj_txt, f.get("es", ""), vocab_obj, lang_id=cfg["id"]):
                     sin_traducir.append(f"{ufile.name}: {obj_txt} -> {f.get('es')}")
                 for tok in _extract_tokens_unicode(obj_txt, cfg["id"]):
                     if not _stem_match_known(tok, unit_known, cfg["id"]):
