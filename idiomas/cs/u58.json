@@ -1,0 +1,749 @@
+{
+  "id": "cs-u58",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 58: Noticias, sociedad y actualidad",
+  "titulo_i18n": {
+    "es": "Unidad 58: Noticias, sociedad y actualidad",
+    "en": "Unit 58: News, society and current affairs",
+    "cs": "Jednotka 58: Zprávy, společnost a aktuální dění"
+  },
+  "descripcion": "Comprende titulares de prensa, debates sociales y temas de actualidad.",
+  "descripcion_i18n": {
+    "es": "Comprende titulares de prensa, debates sociales y temas de actualidad.",
+    "en": "Understand press headlines, social debates and current topics.",
+    "cs": "Rozumějte novinovým titulkům, společenským debatám a aktuálním tématům."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En los medios de comunicación checos se emplean verbos precisos para informar sobre decisiones oficiales, anuncios públicos y cambios sociales. El orden de las palabras suele destacar el tema principal al inicio de la frase.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Titulares y anuncios oficiales",
+        "formula": "Sustantivo (Nominativo) + Oznámit + Objeto",
+        "ejemplos": [
+          "Vláda oznámit novinku. (El gobierno anuncia la novedad.)",
+          "Zpráva přinést důležitý fakt. (La noticia aporta un dato importante.)"
+        ],
+        "excepcion": "Los verbos en infinitivo tras modales mantienen su forma intacta al final."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Economía básica y decisiones",
+        "formula": "Rozhodnout + o + Caso 6 (Locativo)",
+        "ejemplos": [
+          "Ekonomika může ovlivnit trh. (La economía puede influir en el mercado.)",
+          "Cena ukázat nový směr. (El precio muestra una nueva dirección.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Medioambiente y sociedad",
+        "formula": "Změnit se + v + Caso 4 (Acusativo)",
+        "ejemplos": [
+          "Klima se může změnit. (El clima puede cambiar.)",
+          "Společnost chce chránit přírodu. (La sociedad quiere proteger la naturaleza.)"
+        ],
+        "excepcion": "Los verbos reflexivos con 'se' colocan el pronombre en posición clítica estándar."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "například",
+        "funcion": "por ejemplo",
+        "uso": "Ekonomika může ovlivnit trh, například cenu."
+      },
+      {
+        "palabra": "protože",
+        "funcion": "porque",
+        "uso": "Vláda chce oznámit změnu, protože společnost mluvit o krizi."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "oznámit",
+      "traduccion": "anunciar",
+      "tiempo": "Presente | Pasado | Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "oznámím",
+          "ejemplo": "Já chci oznámit zprávu.",
+          "ejemplo_es": "Yo quiero anunciar la noticia."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "oznámíš",
+          "ejemplo": "Ty můžeš oznámit fakt.",
+          "ejemplo_es": "Tú puedes anunciar el hecho."
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "oznámí",
+          "ejemplo": "Vláda chce oznámit rozhodnutí.",
+          "ejemplo_es": "El gobierno quiere anunciar la decisión."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rozhodnout",
+      "traduccion": "decidir",
+      "tiempo": "Presente | Pasado | Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "rozhodnu",
+          "ejemplo": "Já chci rozhodnout spor.",
+          "ejemplo_es": "Yo quiero decidir la disputa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "rozhodneš",
+          "ejemplo": "Ty můžeš rozhodnout věc.",
+          "ejemplo_es": "Tú puedes decidir el asunto."
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "rozhodne",
+          "ejemplo": "Soud chce rozhodnout případ.",
+          "ejemplo_es": "El tribunal quiere decidir el caso."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "vláda",
+      "traduccion": "gobierno",
+      "ipa": "/ˈvlaːda/",
+      "aprox": "vlada",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vlády",
+      "ejemplo": "Vláda chce oznámit novinku.",
+      "ejemplo_es": "El gobierno quiere anunciar la novedad."
+    },
+    {
+      "palabra": "společnost",
+      "traduccion": "sociedad",
+      "ipa": "/ˈspolɛt͡ʃnost/",
+      "aprox": "spoletchnost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "společnosti",
+      "ejemplo": "Společnost chce chránit přírodu.",
+      "ejemplo_es": "La sociedad quiere proteger la naturaleza."
+    },
+    {
+      "palabra": "krize",
+      "traduccion": "crisis",
+      "ipa": "/ˈkrɪzɛ/",
+      "aprox": "kricse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "krize",
+      "ejemplo": "Krize může ovlivnit trh.",
+      "ejemplo_es": "La crisis puede influir en el mercado."
+    },
+    {
+      "palabra": "ekonomika",
+      "traduccion": "economía",
+      "ipa": "/ˈɛkonomɪka/",
+      "aprox": "ekonomika",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ekonomiky",
+      "ejemplo": "Ekonomika ukázat nový směr.",
+      "ejemplo_es": "La economía muestra una nueva dirección."
+    },
+    {
+      "palabra": "trh",
+      "traduccion": "mercado",
+      "ipa": "/tr̩x/",
+      "aprox": "trj",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "trhy",
+      "ejemplo": "Trh je dnes velmi nestabilní.",
+      "ejemplo_es": "El mercado es hoy muy inestable."
+    },
+    {
+      "palabra": "cena",
+      "traduccion": "precio",
+      "ipa": "/ˈt͡sɛna/",
+      "aprox": "cena",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ceny",
+      "ejemplo": "Cena může ovlivnit nákup.",
+      "ejemplo_es": "El precio puede influir en la compra."
+    },
+    {
+      "palabra": "inflace",
+      "traduccion": "inflación",
+      "ipa": "/ˈɪnflat͡sɛ/",
+      "aprox": "inflatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "inflace",
+      "ejemplo": "Inflace může ovlivnit život.",
+      "ejemplo_es": "La inflación puede influir en la vida."
+    },
+    {
+      "palabra": "mzda",
+      "traduccion": "salario",
+      "ipa": "/ˈmzda/",
+      "aprox": "mzda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mzdy",
+      "ejemplo": "Mzda je dnes téma dne.",
+      "ejemplo_es": "El salario es hoy el tema del día."
+    },
+    {
+      "palabra": "dan",
+      "traduccion": "impuesto",
+      "ipa": "/dan/",
+      "aprox": "dan",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "daně",
+      "ejemplo": "Dan může ovlivnit firmu.",
+      "ejemplo_es": "El impuesto puede influir en la empresa."
+    },
+    {
+      "palabra": "firma",
+      "traduccion": "empresa",
+      "ipa": "/ˈfɪrma/",
+      "aprox": "firma",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "firmy",
+      "ejemplo": "Firma chce oznámit plán.",
+      "ejemplo_es": "La empresa quiere anunciar el plan."
+    },
+    {
+      "palabra": "debata",
+      "traduccion": "debate",
+      "ipa": "/ˈdɛbata/",
+      "aprox": "debata",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "debaty",
+      "ejemplo": "Debata může rozhodnout spor.",
+      "ejemplo_es": "El debate puede decidir la disputa."
+    },
+    {
+      "palabra": "příroda",
+      "traduccion": "naturaleza",
+      "ipa": "/ˈr̝iːroda/",
+      "aprox": "rrhiroda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "přírody",
+      "ejemplo": "Příroda je dnes v ohrožení.",
+      "ejemplo_es": "La naturaleza está hoy en peligro."
+    },
+    {
+      "palabra": "klima",
+      "traduccion": "clima",
+      "ipa": "/ˈklɪma/",
+      "aprox": "klima",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "klimata",
+      "ejemplo": "Klima se může změnit.",
+      "ejemplo_es": "El clima puede cambiar."
+    },
+    {
+      "palabra": "energie",
+      "traduccion": "energía",
+      "ipa": "/ˈɛnɛrɡɪjɛ/",
+      "aprox": "energije",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "energie",
+      "ejemplo": "Energie může ovlivnit dům.",
+      "ejemplo_es": "La energía puede influir en la casa."
+    },
+    {
+      "palabra": "odpad",
+      "traduccion": "residuos / basura",
+      "ipa": "/ˈodpat/",
+      "aprox": "odpat",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "odpady",
+      "ejemplo": "Odpad je velký problém.",
+      "ejemplo_es": "La basura es un gran problema."
+    },
+    {
+      "palabra": "oznámit",
+      "traduccion": "anunciar",
+      "ipa": "/ˈoznaːmɪt/",
+      "aprox": "oznamit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vláda chce oznámit zprávu.",
+      "ejemplo_es": "El gobierno quiere anunciar la noticia."
+    },
+    {
+      "palabra": "změnit se",
+      "traduccion": "cambiar",
+      "ipa": "/ˈzmɛnɪt sɛ/",
+      "aprox": "zmenit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Změnit se dá rychle.",
+      "ejemplo_es": "Cambiar se puede rápido."
+    }
+  ],
+  "glosario_extra": {
+    "velmi": {
+      "traduccion": "muy",
+      "ipa": "/ˈvɛlmɪ/",
+      "aprox": "velmi"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Zpráva je dnes velmi zajímavá.",
+      "es": "La noticia es muy interesante hoy.",
+      "es_alt": [
+        "Hoy la noticia resulta muy interesante."
+      ],
+      "nota": "Uso del nominativo sujeto con adjetivo.",
+      "nativa": "Zpráva je dneska dost zajímavá.",
+      "nativa_es": "La noticia hoy está bastante interesante."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vláda chce oznámit novinku.",
+      "es": "El gobierno quiere anunciar la novedad.",
+      "es_alt": [
+        "El gobierno desea dar el anuncio."
+      ],
+      "nota": "Verbo modal chtít + infinitivo oznámit.",
+      "nativa": "Vláda chce říct novinku.",
+      "nativa_es": "El gobierno quiere decir la novedad."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Společnost chce chránir přírodu.",
+      "es": "La sociedad quiere proteger la naturaleza.",
+      "es_alt": [
+        "La sociedad desea cuidar la naturaleza."
+      ],
+      "nota": "Estructura de sujeto y verbo modal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Krize může ovlivnit trh.",
+      "es": "La crisis puede influir en el mercado.",
+      "es_alt": [
+        "La crisis puede afectar al mercado."
+      ],
+      "nota": "Verbo modal moci + infinitivo ovlivnit.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ekonomika ukázat nový směr.",
+      "es": "La economía muestra una nueva dirección.",
+      "es_alt": [
+        "La economía enseña un nuevo rumbo."
+      ],
+      "nota": "Uso de infinitivo descriptivo en titular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cena může ovlivnit nákup.",
+      "es": "El precio puede influir en la compra.",
+      "es_alt": [
+        "El precio puede afectar la adquisición."
+      ],
+      "nota": "Combinación de vocabulario económico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Inflace může ovlivnit život.",
+      "es": "La inflación puede influir en la vida.",
+      "es_alt": [
+        "La inflación puede afectar la vida."
+      ],
+      "nota": "Oración simple con modal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mzda je dnes téma dne.",
+      "es": "El salario es hoy el tema del día.",
+      "es_alt": [
+        "El sueldo es hoy el tema principal."
+      ],
+      "nota": "Sustantivos en nominativo directo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dan může ovlivnit firmu.",
+      "es": "El impuesto puede influir en la empresa.",
+      "es_alt": [
+        "El impuesto puede afectar a la compañía."
+      ],
+      "nota": "Sujeto y objeto directo claro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debata může rozhodnout spor.",
+      "es": "El debate puede decidir la disputa.",
+      "es_alt": [
+        "El debate puede resolver el conflicto."
+      ],
+      "nota": "Uso del verbo decidir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Rozhodnutí je velmi těžké.",
+      "es": "La decisión es muy difícil.",
+      "es_alt": [
+        "El fallo resulta muy duro."
+      ],
+      "nota": "Adjetivo neutro atributivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Klima se může změnit.",
+      "es": "El clima puede cambiar.",
+      "es_alt": [
+        "El clima tiene la posibilidad de cambiar."
+      ],
+      "nota": "Verbo reflexivo con se.",
+      "nativa": "Klima se asi změní.",
+      "nativa_es": "El clima probablemente cambiará."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Energie může ovlivnit dům.",
+      "es": "La energía puede influir en la casa.",
+      "es_alt": [
+        "La energía puede afectar al hogar."
+      ],
+      "nota": "Sujeto, modal y objeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Odpad je velký problém.",
+      "es": "La basura es un gran problema.",
+      "es_alt": [
+        "Los residuos son un gran problema."
+      ],
+      "nota": "Sustantivo masculino inanimado.",
+      "nativa": "Odpad je fakt velký problém.",
+      "nativa_es": "La basura es un problema la mar de grande."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Firma chce oznámit plán.",
+      "es": "La empresa quiere anunciar el plan.",
+      "es_alt": [
+        "La compañía desea dar a conocer el plan."
+      ],
+      "nota": "Verbo oznámit con complemento directo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Problém je velmi vážný.",
+      "es": "El problema es muy grave.",
+      "es_alt": [
+        "La cuestión resulta muy seria."
+      ],
+      "nota": "Atributo con masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'vláda' (el gobierno - ella)",
+      "frase_con_hueco": "Vláda chce ___ zprávu.",
+      "infinitivo": "oznámit",
+      "palabra_objetivo": "oznámit",
+      "solucion": "Vláda chce oznámit zprávu.",
+      "solucion_es": "El gobierno quiere anunciar la noticia.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo modal rige infinitivo."
+    },
+    {
+      "prompt": "Conjuga para 'klima' (el clima)",
+      "frase_con_hueco": "Klima se může ___.",
+      "infinitivo": "změnit se",
+      "palabra_objetivo": "změnit",
+      "solucion": "Klima se může změnit.",
+      "solucion_es": "El clima puede cambiar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo reflexivo con 'se'."
+    },
+    {
+      "prompt": "Conjuga para 'debata' (el debate)",
+      "frase_con_hueco": "Debata může ___ spor.",
+      "infinitivo": "rozhodnout",
+      "palabra_objetivo": "rozhodnout",
+      "solucion": "Debata může rozhodnout spor.",
+      "solucion_es": "El debate puede decidir la disputa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo tras verbo modal."
+    },
+    {
+      "prompt": "Conjuga para 'ekonomika' (la economía)",
+      "frase_con_hueco": "Ekonomika může ___ trh.",
+      "infinitivo": "ovlivnit",
+      "palabra_objetivo": "ovlivnit",
+      "solucion": "Ekonomika může ovlivnit trh.",
+      "solucion_es": "La economía puede influir en el mercado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo estándar."
+    },
+    {
+      "prompt": "Conjuga para 'firma' (la empresa)",
+      "frase_con_hueco": "Firma chce ___ plán.",
+      "infinitivo": "oznámit",
+      "palabra_objetivo": "oznámit",
+      "solucion": "Firma chce oznámit plán.",
+      "solucion_es": "La empresa quiere anunciar el plan.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura modal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Vláda chce oznámit zprávu.",
+      "orden": "Cambia de afirmativo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Vláda nechce oznámit zprávu.",
+      "solucion_es": "El gobierno no quiere anunciar la noticia.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo 'ne-' en el verbo modal.",
+      "version_nativa": "Vláda zprávu nechce oznámit.",
+      "version_nativa_es": "El gobierno la noticia no la quiere anunciar."
+    },
+    {
+      "base": "Klima se může změnit.",
+      "orden": "Cambia de afirmativo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Klima se nemůže změnit.",
+      "solucion_es": "El clima no puede cambiar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación en el modal 'moci'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Debata může rozhodnout spor.",
+      "orden": "Cambia de afirmativo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Debata nemůže rozhodnout spor.",
+      "solucion_es": "El debate no puede decidir la disputa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con 'nemůže'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Ekonomika může ovlivnit trh.",
+      "orden": "Cambia de afirmativo a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Ekonomika nemůže ovlivnit trh.",
+      "solucion_es": "La economía no puede influir en el mercado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación correcta del modal.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "El gobierno quiere anunciar la noticia.",
+          "pista_es": "Usa 'vláda' y 'oznámit'",
+          "solucion": "Vláda chce oznámit zprávu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El gobierno no quiere anunciar la noticia.",
+          "pista_es": "Añade negación ne-",
+          "solucion": "Vláda nechce oznámit zprávu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El clima puede cambiar.",
+          "pista_es": "Usa 'klima' y 'změnit se'",
+          "solucion": "Klima se může změnit.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El clima no puede cambiar.",
+          "pista_es": "Añade negación al modal",
+          "solucion": "Klima se nemůže změnit.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás leyendo las noticias del día y comentas con un compañero sobre economía, clima y decisiones gubernamentales.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Comenta que la noticia es muy interesante.",
+        "keywords": [
+          "zpráva",
+          "zajímavá"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que el gobierno quiere anunciar un cambio.",
+        "keywords": [
+          "vláda",
+          "oznámit"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Añade que la crisis puede influir en el mercado.",
+        "keywords": [
+          "krize",
+          "trh"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co říká dnešní zpráva?",
+    "turnos_locales": [
+      "Vláda chce oznámit nový plán.",
+      "Ekonomika může ovlivnit trh.",
+      "Klima se může také změnit."
+    ],
+    "ejemplo_nativo": "Dnešní zpráva je zajímavá, protože vláda chce oznámit rozhodnutí a krize může ovlivnit trh.",
+    "ejemplo_nativo_es": "La noticia de hoy es interesante porque el gobierno quiere anunciar una decisión y la crisis puede influir en el mercado."
+  },
+  "nodos": [
+    {
+      "id": "cs-u58-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u58-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u58-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u58-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u58-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás leyendo las noticias del día y comentas con un compañero sobre economía, clima y decisiones gubernamentales.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Comenta que la noticia es muy interesante.",
+            "keywords": [
+              "zpráva",
+              "zajímavá"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que el gobierno quiere anunciar un cambio.",
+            "keywords": [
+              "vláda",
+              "oznámit"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Añade que la crisis puede influir en el mercado.",
+            "keywords": [
+              "krize",
+              "trh"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co říká dnešní zpráva?",
+        "turnos_locales": [
+          "Vláda chce oznámit nový plán.",
+          "Ekonomika může ovlivnit trh.",
+          "Klima se může také změnit."
+        ],
+        "ejemplo_nativo": "Dnešní zpráva je zajímavá, protože vláda chce oznámit rozhodnutí a krize může ovlivnit trh.",
+        "ejemplo_nativo_es": "La noticia de hoy es interesante porque el gobierno quiere anunciar una decisión y la crisis puede influir en el mercado."
+      }
+    }
+  ]
+}

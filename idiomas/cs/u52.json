@@ -1,0 +1,692 @@
+{
+  "id": "cs-u52",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 52: Verbos de movimiento con prefijos",
+  "titulo_i18n": {
+    "es": "Unidad 52: Verbos de movimiento con prefijos",
+    "en": "Unit 52: Prefixed movement verbs",
+    "cs": "Jednotka 52: Slovesa pohybu s předponami"
+  },
+  "descripcion": "Domina los prefijos espaciales en los verbos de movimiento.",
+  "descripcion_i18n": {
+    "es": "Domina los prefijos espaciales en los verbos de movimiento.",
+    "en": "Master spatial prefixes in movement verbs.",
+    "cs": "Zvládněte prostorové předpony u sloves pohybu."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En checo, añadir prefijos a jít y jet transforma por completo la dirección espacial: llegada, salida, entrada o paso. El prefijo actúa como brújula integrada dentro del verbo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Llegada y salida básica",
+        "formula": "přijít (llegar a pie) / odejít (irse a pie)",
+        "ejemplos": [
+          "Přijít včas je nutné. (Llegar a tiempo es necesario.)",
+          "Odejít brzy je možné. (Irse temprano es posible.)"
+        ],
+        "excepcion": "El uso a pie (jít) contrasta con vehículos (jet)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Entrar y salir de espacios",
+        "formula": "vejít (entrar) / vyjít (salir)",
+        "ejemplos": [
+          "Vejít dovnitř je snadné. (Entrar dentro es fácil.)",
+          "Vyjít ven je zdravé. (Salir fuera es saludable.)"
+        ],
+        "excepcion": "Se usa el acusativo con preposiciones de dirección."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Trayectos completos y alcances",
+        "formula": "projít (atravesar) / dojít (llegar hasta el final)",
+        "ejemplos": [
+          "Projít město je fajn. (Atravesar la ciudad está bien.)",
+          "Dojít až tam je úkol. (Llegar hasta allí es una tarea.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "přitom",
+        "funcion": "al mismo tiempo",
+        "uso": "Přijít pozdě a přitom mlčet je divné."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "přijít",
+      "traduccion": "llegar a pie",
+      "tiempo": "Presente / Pasado / Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "přijdu",
+          "ejemplo": "Já přijdu brzy.",
+          "ejemplo_es": "Yo llegaré pronto."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "přijdeš",
+          "ejemplo": "Ty přijdeš včas.",
+          "ejemplo_es": "Tú llegarás a tiempo."
+        }
+      ]
+    },
+    {
+      "infinitivo": "odejít",
+      "traduccion": "irse a pie",
+      "tiempo": "Presente / Pasado / Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "odejdu",
+          "ejemplo": "Já odejdu hned.",
+          "ejemplo_es": "Yo me iré ahora mismo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "odejdeš",
+          "ejemplo": "Ty odejdeš dnes.",
+          "ejemplo_es": "Tú te irás hoy."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "odejít",
+      "traduccion": "irse a pie",
+      "ipa": "/ˈo.ɟɛ.jiːt/",
+      "aprox": "odeyiit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Odejít brzy je možné.",
+      "ejemplo_es": "Irse temprano es posible."
+    },
+    {
+      "palabra": "branka",
+      "traduccion": "verja",
+      "ipa": "/ˈbran.ka/",
+      "aprox": "branka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "branky",
+      "ejemplo": "Ta branka je zavřená.",
+      "ejemplo_es": "Esa verja está cerrada."
+    },
+    {
+      "palabra": "schod",
+      "traduccion": "peldaño",
+      "ipa": "/ˈsxod/",
+      "aprox": "sjod",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "schody",
+      "ejemplo": "Každý schod je vysoký.",
+      "ejemplo_es": "Cada peldaño es alto."
+    },
+    {
+      "palabra": "vejít",
+      "traduccion": "entrar a pie",
+      "ipa": "/ˈvɛ.jiːt/",
+      "aprox": "veyiit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vejít dovnitř je snadné.",
+      "ejemplo_es": "Entrar dentro es fácil."
+    },
+    {
+      "palabra": "vyjít",
+      "traduccion": "salir a pie",
+      "ipa": "/ˈvɪ.jiːt/",
+      "aprox": "viyiit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vyjít ven je zdravé.",
+      "ejemplo_es": "Salir fuera es saludable."
+    },
+    {
+      "palabra": "budova",
+      "traduccion": "edificio",
+      "ipa": "/ˈbu.do.va/",
+      "aprox": "budova",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "budovy",
+      "ejemplo": "Stará budova je velká.",
+      "ejemplo_es": "El edificio viejo es grande."
+    },
+    {
+      "palabra": "střecha",
+      "traduccion": "tejado",
+      "ipa": "/ˈstřɛ.xa/",
+      "aprox": "stryeja",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "střechy",
+      "ejemplo": "Červená střecha je vidět.",
+      "ejemplo_es": "El tejado rojo se ve."
+    },
+    {
+      "palabra": "projít",
+      "traduccion": "atravesar a pie",
+      "ipa": "/ˈpro.jiːt/",
+      "aprox": "proyiit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Projít město je fajn.",
+      "ejemplo_es": "Atravesar la ciudad está bien."
+    },
+    {
+      "palabra": "dojít",
+      "traduccion": "llegar hasta a pie",
+      "ipa": "/ˈdo.jiːt/",
+      "aprox": "doyiit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dojít až tam je úkol.",
+      "ejemplo_es": "Llegar hasta allí es una tarea."
+    },
+    {
+      "palabra": "překročit",
+      "traduccion": "cruzar, traspasar",
+      "aprox": "pzhekrochit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci překročit tuto hranici.",
+      "ejemplo_es": "Quiero cruzar esta frontera."
+    },
+    {
+      "palabra": "rozcestí",
+      "traduccion": "cruce de caminos, bifurcación",
+      "aprox": "rozcesti",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "rozcestí",
+      "ejemplo": "Rozcestí je zcela prázdné.",
+      "ejemplo_es": "El cruce de caminos está completamente vacío."
+    },
+    {
+      "palabra": "podchod",
+      "traduccion": "paso subterráneo",
+      "aprox": "podjod",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "podchody",
+      "ejemplo": "Tmavý podchod slouží chodcům.",
+      "ejemplo_es": "El paso subterráneo oscuro sirve a los peatones."
+    },
+    {
+      "palabra": "obcházet",
+      "traduccion": "rodear, evadir",
+      "aprox": "objazet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím obcházet celou stavbu.",
+      "ejemplo_es": "Tengo que rodear toda la construcción."
+    },
+    {
+      "palabra": "zabloudit",
+      "traduccion": "perderse, desorientarse",
+      "aprox": "zabloudit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Může zabloudit v lese.",
+      "ejemplo_es": "Puede perderse en el bosque."
+    },
+    {
+      "palabra": "přibližně",
+      "traduccion": "aproximadamente",
+      "aprox": "prizblizhnie",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přibližně trvá cesta hodinu.",
+      "ejemplo_es": "Aproximadamente el viaje dura una hora."
+    },
+    {
+      "palabra": "nadchod",
+      "traduccion": "pasarela elevada, puente peatonal",
+      "aprox": "nadjod",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "nadchody",
+      "ejemplo": "Nový nadchod spojuje obě budovy.",
+      "ejemplo_es": "La nueva pasarela elevada conecta ambos edificios."
+    },
+    {
+      "palabra": "couvnout",
+      "traduccion": "retroceder, dar marcha atrás",
+      "aprox": "tsuvnout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíš couvnout s autem.",
+      "ejemplo_es": "Tienes que dar marcha atrás con el coche."
+    }
+  ],
+  "glosario_extra": {
+    "tento": {
+      "traduccion": "este",
+      "ipa": "/ˈtɛn.to/",
+      "aprox": "tento"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Těžký balík je tady.",
+      "es": "El paquete pesado está aquí.",
+      "es_alt": [
+        "El pesado paquete se encuentra aquí."
+      ],
+      "nota": "Uso de sustantivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ztracený klíč je starý.",
+      "es": "La llave perdida es vieja.",
+      "es_alt": [
+        "La vieja llave está perdida."
+      ],
+      "nota": "Adjetivo pospuesto o antepuesto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento chodník je úzký.",
+      "es": "Esta acera es estrecha.",
+      "es_alt": [
+        "Este camino peatonal es estrecho."
+      ],
+      "nota": "Demostrativo tento.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ta branka je zavřená.",
+      "es": "Esa verja está cerrada.",
+      "es_alt": [
+        "Aquella verquilla está cerrada."
+      ],
+      "nota": "Femenino ta.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Každý schod je vysoký.",
+      "es": "Cada peldaño es alto.",
+      "es_alt": [
+        "Todo escalón es alto."
+      ],
+      "nota": "Uso de každý.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Stará budova je velká.",
+      "es": "El edificio viejo es grande.",
+      "es_alt": [
+        "La vieja construcción es grande."
+      ],
+      "nota": "Sustantivo neutro/femenino con adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hlavní náměstí je tiché.",
+      "es": "La plaza principal está silenciosa.",
+      "es_alt": [
+        "El principal foro está callado."
+      ],
+      "nota": "Náměstí es neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Železná brána je otevřená.",
+      "es": "La puerta de hierro está abierta.",
+      "es_alt": [
+        "La verja metálica está abierta."
+      ],
+      "nota": "Adjetivo de material železná.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Červená střecha je vidět.",
+      "es": "El tejado rojo se ve.",
+      "es_alt": [
+        "La roja techumbre es visible."
+      ],
+      "nota": "Construcción impersonal je vidět.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Špinavé okno je velké.",
+      "es": "La ventana sucia es grande.",
+      "es_alt": [
+        "El ventanal sucio es grande."
+      ],
+      "nota": "Okno es neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zelený park je krásný.",
+      "es": "El parque verde es hermoso.",
+      "es_alt": [
+        "El parque verde es bonito."
+      ],
+      "nota": "Masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dlouhý most je pevný.",
+      "es": "El puente largo es firme.",
+      "es_alt": [
+        "El largo puente es sólido."
+      ],
+      "nota": "Masculino inanimado most.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kluzká ulice je nebezpečná.",
+      "es": "La calle resbaladiza es peligrosa.",
+      "es_alt": [
+        "La vía resbaladiza es peligrosa."
+      ],
+      "nota": "Femenino ulice.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Velká zahrada je úrodná.",
+      "es": "El jardín grande es fértil.",
+      "es_alt": [
+        "La gran huerta es fértil."
+      ],
+      "nota": "Femenino zahrada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento park je velmi tichý.",
+      "es": "Este parque es muy silencioso.",
+      "es_alt": [
+        "Este parque está muy callado."
+      ],
+      "nota": "Uso combinado de adverbio y adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nová ulice je dlouhá.",
+      "es": "La nueva calle es larga.",
+      "es_alt": [
+        "La nueva vía es extensa."
+      ],
+      "nota": "Frase cohesiva final.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para přijít (llegar)",
+      "frase_con_hueco": "Já ___ brzy.",
+      "infinitivo": "přijít",
+      "palabra_objetivo": "přijdu",
+      "solucion": "Já přijdu brzy.",
+      "solucion_es": "Yo llegaré pronto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro/presente perfecto de přijít."
+    },
+    {
+      "prompt": "Conjuga para odejít (irse)",
+      "frase_con_hueco": "Ty ___ hned.",
+      "infinitivo": "odejít",
+      "palabra_objetivo": "odejdeš",
+      "solucion": "Ty odejdeš hned.",
+      "solucion_es": "Tú te irás ahora mismo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de odejít."
+    },
+    {
+      "prompt": "Conjuga para vejít (entrar)",
+      "frase_con_hueco": "Já ___ dovnitř.",
+      "infinitivo": "vejít",
+      "palabra_objetivo": "vejdu",
+      "solucion": "Já vejdu dovnitř.",
+      "solucion_es": "Yo entraré dentro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona de vejít."
+    },
+    {
+      "prompt": "Conjuga para vyjít (salir)",
+      "frase_con_hueco": "Ty ___ ven.",
+      "infinitivo": "vyjít",
+      "palabra_objetivo": "vyjdeš",
+      "solucion": "Ty vyjdeš ven.",
+      "solucion_es": "Tú saldrás fuera.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de vyjít."
+    },
+    {
+      "prompt": "Conjuga para projít (atravesar)",
+      "frase_con_hueco": "Já ___ park.",
+      "infinitivo": "projít",
+      "palabra_objetivo": "projdu",
+      "solucion": "Já projdu park.",
+      "solucion_es": "Yo atravesaré el parque.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona de projít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Těžký balík je tady.",
+      "orden": "Cambia el adjetivo de pesado a ligero (lehký).",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Lehký balík je tady.",
+      "solucion_es": "El paquete ligero está aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia en masculino inanimado.",
+      "version_nativa": "Lehký balík je tady.",
+      "version_nativa_es": "El paquete ligero está aquí."
+    },
+    {
+      "base": "Stará budova je velká.",
+      "orden": "Cambia el adjetivo de viejo a nuevo (nová).",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Nová budova je velká.",
+      "solucion_es": "El edificio nuevo es grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia en femenino.",
+      "version_nativa": "Nová budova je velká.",
+      "version_nativa_es": "El edificio nuevo es grande."
+    },
+    {
+      "base": "Zelený park je krásný.",
+      "orden": "Cambia el adjetivo de verde a pequeño (malý).",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Malý park je krásný.",
+      "solucion_es": "El parque pequeño es hermoso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia en masculino inanimado.",
+      "version_nativa": "Malý park je krásný.",
+      "version_nativa_es": "El parque pequeño es hermoso."
+    },
+    {
+      "base": "Špinavé okno je velké.",
+      "orden": "Cambia el adjetivo de sucio a limpio (čisté).",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Čisté okno je velké.",
+      "solucion_es": "La ventana limpia es grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia en neutro.",
+      "version_nativa": "Čisté okno je velké.",
+      "version_nativa_es": "La ventana limpia es grande."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo llegaré pronto.",
+          "pista_es": "Usa přijít",
+          "solucion": "Já přijdu brzy.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú llegarás pronto.",
+          "pista_es": "Cambia a tú",
+          "solucion": "Ty přijdeš brzy.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Yo me iré ahora mismo.",
+          "pista_es": "Usa odejít",
+          "solucion": "Já odejdu hned.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú te irás hoy.",
+          "pista_es": "Cambia a tú y hoy",
+          "solucion": "Ty odejdeš dnes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablar sobre desplazamientos urbanos y la llegada a lugares de la ciudad.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que vas a llegar pronto.",
+        "keywords": [
+          "přijdu",
+          "brzy"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Kdy přijdeš do parku?",
+    "turnos_locales": [
+      "Já přijdu brzy.",
+      "Tento park je krásný.",
+      "Na shledanou!"
+    ],
+    "ejemplo_nativo": "Já přijdu brzy do parku.",
+    "ejemplo_nativo_es": "Llegaré pronto al parque."
+  },
+  "nodos": [
+    {
+      "id": "cs-u52-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u52-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u52-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u52-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u52-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablar sobre desplazamientos urbanos y la llegada a lugares de la ciudad.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que vas a llegar pronto.",
+            "keywords": [
+              "přijdu",
+              "brzy"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Kdy přijdeš do parku?",
+        "turnos_locales": [
+          "Já přijdu brzy.",
+          "Tento park je krásný.",
+          "Na shledanou!"
+        ],
+        "ejemplo_nativo": "Já přijdu brzy do parku.",
+        "ejemplo_nativo_es": "Llegaré pronto al parque."
+      }
+    }
+  ]
+}

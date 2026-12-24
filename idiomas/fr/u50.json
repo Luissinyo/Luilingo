@@ -1,0 +1,789 @@
+{
+  "id": "fr-u50",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 50: Conectores de contraste y concesión",
+  "titulo_i18n": {
+    "es": "Unidad 50: Conectores de contraste y concesión",
+    "en": "Unit 50: Contrast and Concession Connectors",
+    "cs": "Jednotka 50: Kontrastní a koncesivní spojky"
+  },
+  "descripcion": "Domina mais, pourtant, cependant, bien que y a pesar de para matizar argumentos en francés.",
+  "descripcion_i18n": {
+    "es": "Domina mais, pourtant, cependant, bien que y a pesar de para matizar argumentos en francés.",
+    "en": "Master mais, pourtant, cependant, bien que, and despite to nuance arguments in French.",
+    "cs": "Zvládněte mais, pourtant, cependant, bien que a navzdory pro vyjádření kontrastu."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Los conectores de contraste y concesión permiten oponer ideas con matices de inesperada realidad. 'Mais' y 'cependant' introducen una simple oposición, mientras que 'bien que' exige obligatoriamente el modo subjuntivo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Contraste directo con mais y pourtant",
+        "formula": "Idee 1 + mais / pourtant + Idee 2",
+        "ejemplos": [
+          "Il est fatigué, mais il travaille. (Está cansado, pero trabaja.)",
+          "Elle a échoué, pourtant elle est intelligente. (Fracasó, sin embargo es inteligente.)"
+        ],
+        "excepcion": "'Pourtant' suele colocarse tras el verbo o al inicio de la frase con coma."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Registro formal con cependant",
+        "formula": "Sujeto + verbe, cependant + sujet + verbe",
+        "ejemplos": [
+          "Le projet est risqué, cependant nous acceptons. (El proyecto es arriesgado, sin embargo aceptamos.)",
+          "Le prix est élevé, cependant la qualité prime. (El precio es alto, sin embargo prima la calidad.)"
+        ],
+        "excepcion": "'Cependant' es más formal que 'mais' y muy frecuente en textos escritos y oratoria."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Concesión con bien que (+ Subjuntivo) y malgré",
+        "formula": "Bien que + [Subjuntivo] // Malgré + [Sustantivo]",
+        "ejemplos": [
+          "Bien qu'il pleuve, nous sortons. (Aunque llueve, salimos.)",
+          "Malgré la pluie, nous sortons. (A pesar de la lluvia, salimos.)"
+        ],
+        "excepcion": "'Bien que' contrae su vocal ante 'a, e, i, o, u, h' mudas (bien qu'il...)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pourtant",
+        "funcion": "sin embargo / no obstante",
+        "uso": "Il n'a rien préparé, pourtant il a réussi."
+      },
+      {
+        "palabra": "cependant",
+        "funcion": "no obstante / sin embargo formal",
+        "uso": "La situation est complexe, cependant il existe une solution."
+      },
+      {
+        "palabra": "bien que",
+        "funcion": "a pesar de que / aunque",
+        "uso": "Bien qu'il soit tard, nous continuons."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "admettre",
+      "traduccion": "admitir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "admets",
+          "ejemplo": "J'admets mon erreur.",
+          "ejemplo_es": "Admito mi error."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "admets",
+          "ejemplo": "Tu admets la vérité.",
+          "ejemplo_es": "Admites la verdad."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "admet",
+          "ejemplo": "Il admet ses torts.",
+          "ejemplo_es": "Él admite sus culpas."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "admettons",
+          "ejemplo": "Nous admettons ce fait.",
+          "ejemplo_es": "Admitimos este hecho."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "admettez",
+          "ejemplo": "Vous admettez la difficulté.",
+          "ejemplo_es": "Admiten la dificultad."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "admettent",
+          "ejemplo": "Ils admettent leur retard.",
+          "ejemplo_es": "Admiten su retraso."
+        }
+      ]
+    },
+    {
+      "infinitivo": "reconnaitre",
+      "traduccion": "reconocer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "reconnais",
+          "ejemplo": "Je reconnais ce visage.",
+          "ejemplo_es": "Reconozco este rostro."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "reconnais",
+          "ejemplo": "Tu reconnais ton erreur.",
+          "ejemplo_es": "Reconoces tu error."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "reconnaît",
+          "ejemplo": "Il reconnaît sa faute.",
+          "ejemplo_es": "Él reconoce su culpa."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "reconnaissons",
+          "ejemplo": "Nous reconnaissons la valeur.",
+          "ejemplo_es": "Reconocemos el valor."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "reconnaissez",
+          "ejemplo": "Vous reconnaissez le danger.",
+          "ejemplo_es": "Reconocen el peligro."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "reconnaissent",
+          "ejemplo": "Ils reconnaissent le problème.",
+          "ejemplo_es": "Reconocen el problema."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "malgré",
+      "traduccion": "a pesar de",
+      "ipa": "/mal.ɡʁe/",
+      "aprox": "malgré",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Malgré la pluie, nous sortons.",
+      "ejemplo_es": "A pesar de la lluvia, salimos."
+    },
+    {
+      "palabra": "admettre",
+      "traduccion": "admitir",
+      "ipa": "/ad.mɛtʁ/",
+      "aprox": "admetr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois admettre mon erreur.",
+      "ejemplo_es": "Debo admitir mi error."
+    },
+    {
+      "palabra": "reconnaitre",
+      "traduccion": "reconocer",
+      "ipa": "/ʁə.kɔ.nɛtʁ/",
+      "aprox": "reconetr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux reconnaitre ce visage.",
+      "ejemplo_es": "Puedo reconocer este rostro."
+    },
+    {
+      "palabra": "toutefois",
+      "traduccion": "no obstante",
+      "ipa": "/tut.fwa/",
+      "aprox": "tutfoá",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il fait froid, toutefois le soleil brille.",
+      "ejemplo_es": "Hace frío, no obstante brilla el sol."
+    },
+    {
+      "palabra": "bien que",
+      "traduccion": "aunque",
+      "ipa": "/bjɛ̃ kə/",
+      "aprox": "bién ke",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Bien que fatigué, il continue de travailler.",
+      "ejemplo_es": "Aunque está cansado, sigue trabajando."
+    },
+    {
+      "palabra": "argument",
+      "traduccion": "argumento",
+      "ipa": "/aʁ.ɡy.mɑ̃/",
+      "aprox": "argiumán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "arguments",
+      "ejemplo": "Son argument est solide.",
+      "ejemplo_es": "Su argumento es sólido."
+    },
+    {
+      "palabra": "contradiction",
+      "traduccion": "contradicción",
+      "ipa": "/kɔ̃.tʁa.dik.sjɔ̃/",
+      "aprox": "contradiksión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "contradictions",
+      "ejemplo": "Je vois une contradiction ici.",
+      "ejemplo_es": "Veo una contradicción aquí."
+    },
+    {
+      "palabra": "nuance",
+      "traduccion": "matiz",
+      "ipa": "/nɥɑ̃s/",
+      "aprox": "niuáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nuances",
+      "ejemplo": "Il faut saisir cette nuance.",
+      "ejemplo_es": "Hay que captar este matiz."
+    },
+    {
+      "palabra": "paradoxe",
+      "traduccion": "paradoja",
+      "ipa": "/pa.ʁa.dɔks/",
+      "aprox": "paradoks",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paradoxes",
+      "ejemplo": "C'est un vrai paradoxe.",
+      "ejemplo_es": "Es una verdadera paradoja."
+    },
+    {
+      "palabra": "opposition",
+      "traduccion": "oposición",
+      "ipa": "/ɔ.po.zi.sjɔ̃/",
+      "aprox": "opozisión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "oppositions",
+      "ejemplo": "Il y a une vive opposition.",
+      "ejemplo_es": "Hay una viva oposición."
+    },
+    {
+      "palabra": "soumettre",
+      "traduccion": "someter",
+      "ipa": "/su.mɛtʁ/",
+      "aprox": "sumetr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous devons soumettre le dossier.",
+      "ejemplo_es": "Debemos someter el expediente."
+    },
+    {
+      "palabra": "concession",
+      "traduccion": "concesión",
+      "ipa": "/kɔ̃.sɛ.sjɔ̃/",
+      "aprox": "consésión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "concessions",
+      "ejemplo": "Elle fait une concession importante.",
+      "ejemplo_es": "Ella hace una concesión importante."
+    },
+    {
+      "palabra": "dépit",
+      "traduccion": "despecho / a pesar de",
+      "ipa": "/de.pi/",
+      "aprox": "depí",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dépits",
+      "ejemplo": "Il a réussi en dépit des obstacles.",
+      "ejemplo_es": "Tuvo éxito a pesar de los obstáculos."
+    },
+    {
+      "palabra": "obstacle",
+      "traduccion": "obstáculo",
+      "ipa": "/ɔb.stakl/",
+      "aprox": "obstakl",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "obstacles",
+      "ejemplo": "Chaque obstacle renforce notre volonté.",
+      "ejemplo_es": "Cada obstáculo refuerza nuestra voluntad."
+    },
+    {
+      "palabra": "limite",
+      "traduccion": "límite",
+      "ipa": "/li.mit/",
+      "aprox": "limit",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "limites",
+      "ejemplo": "Il y a une limite à tout.",
+      "ejemplo_es": "Hay un límite para todo."
+    },
+    {
+      "palabra": "contester",
+      "traduccion": "impugnar / cuestionar",
+      "ipa": "/kɔ̃.tɛs.te/",
+      "aprox": "contested",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ils veulent contester la décision.",
+      "ejemplo_es": "Quieren impugnar la decisión."
+    },
+    {
+      "palabra": "persister",
+      "traduccion": "persistir",
+      "ipa": "/pɛʁ.sis.te/",
+      "aprox": "persisted",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut persister malgré tout.",
+      "ejemplo_es": "Hay que persistir a pesar de todo."
+    }
+  ],
+  "glosario_extra": {
+    "dossier": {
+      "traduccion": "expediente",
+      "ipa": "/dɔ.sje/",
+      "aprox": "dosié"
+    },
+    "décision": {
+      "traduccion": "decisión",
+      "ipa": "/de.si.zjɔ̃/",
+      "aprox": "desisión"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Il est fatigué, mais il travaille.",
+      "es": "Está cansado, pero trabaja.",
+      "es_alt": [
+        "Él está cansado, pero trabaja."
+      ],
+      "nota": "Uso básico de 'mais' para contrastar dos ideas directas.",
+      "nativa": "Il est crevé, mais il bosse.",
+      "nativa_es": "Está reventado, pero curra."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle a échoué, pourtant elle est intelligente.",
+      "es": "Fracasó, sin embargo es inteligente.",
+      "es_alt": [
+        "Ella falló, no obstante es inteligente."
+      ],
+      "nota": "Empleo de 'pourtant' tras coma para introducir un contraste inesperado.",
+      "nativa": "Elle s'est plantée, pourtant elle est brillante.",
+      "nativa_es": "La cagó, sin embargo es brillante."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "J'admets mon erreur.",
+      "es": "Admito mi error.",
+      "es_alt": [
+        "Reconozco mi equivocación."
+      ],
+      "nota": "Conjugación del verbo 'admettre' en primera persona del presente.",
+      "nativa": "J'avoue ma gaffe.",
+      "nativa_es": "Confieso mi metedura de pata."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je reconnais ce visage.",
+      "es": "Reconozco este rostro.",
+      "es_alt": [
+        "Reconozco esta cara."
+      ],
+      "nota": "Uso del verbo 'reconnaître' en presente.",
+      "nativa": "Je vois bien qui c'est.",
+      "nativa_es": "Ya veo quién es."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il fait froid, toutefois le soleil brille.",
+      "es": "Hace frío, no obstante brilla el sol.",
+      "es_alt": [
+        "Hace frío, sin embargo el sol brilla."
+      ],
+      "nota": "Introducción del conector formal 'toutefois'.",
+      "nativa": "Il caille, mais le soleil tape.",
+      "nativa_es": "Pelá frío, pero el sol pega."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le projet est risqué, cependant nous acceptons.",
+      "es": "El proyecto es arriesgado, no obstante aceptamos.",
+      "es_alt": [
+        "El proyecto es arriesgado, sin embargo aceptamos."
+      ],
+      "nota": "Uso de 'cependant' para un registro argumentativo formal.",
+      "nativa": "Le projet craint, mais on dit oui.",
+      "nativa_es": "El proyecto pinta mal, pero decimos que sí."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Son argument est solide.",
+      "es": "Su argumento es sólido.",
+      "es_alt": [
+        "Su planteamiento es sólido."
+      ],
+      "nota": "Vocabulario de argumentación en un contexto de debate.",
+      "nativa": "Son argument tient la route.",
+      "nativa_es": "Su argumento se sostiene."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je vois une contradiction ici.",
+      "es": "Veo una contradicción aquí.",
+      "es_alt": [
+        "Aquí veo una contradicción."
+      ],
+      "nota": "Sustantivo 'contradiction' combinado con el verbo ver.",
+      "nativa": "Ça cloche grave ici.",
+      "nativa_es": "Aquí hay algo que falla un montón."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut saisir cette nuance.",
+      "es": "Hay que captar este matiz.",
+      "es_alt": [
+        "Es necesario entender este matiz."
+      ],
+      "nota": "Uso del sustantivo femenino 'nuance'.",
+      "nativa": "Faut piger la nuance.",
+      "nativa_es": "Hay que pillar el matiz."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "C'est un vrai paradoxe.",
+      "es": "Es una verdadera paradoja.",
+      "es_alt": [
+        "Es un auténtico paradoxo."
+      ],
+      "nota": "Estructura con el sustantivo masculino 'paradoxe'.",
+      "nativa": "C'est un truc de fou.",
+      "nativa_es": "Es cosa de locos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Bien qu'il pleuve, nous sortons.",
+      "es": "Aunque llueva, salimos.",
+      "es_alt": [
+        "A pesar de que llueve, salimos."
+      ],
+      "nota": "Estructura concesiva con 'bien que' seguida de subjuntivo ('pleuve').",
+      "nativa": "Même s'il pleut, on sort.",
+      "nativa_es": "Incluso si llueve, salimos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Malgré la pluie, nous sortons.",
+      "es": "A pesar de la lluvia, salimos.",
+      "es_alt": [
+        "Pese a la lluvia, salimos."
+      ],
+      "nota": "Uso de la preposición 'malgré' seguida directamente de sustantivo.",
+      "nativa": "Malgré la flotte, on y va.",
+      "nativa_es": "A pesar del aguacero, vamos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous devons soumettre le dossier.",
+      "es": "Debemos someter el expediente.",
+      "es_alt": [
+        "Tenemos que presentar el expediente."
+      ],
+      "nota": "Verbo 'soumettre' en una frase con el modal 'devoir'.",
+      "nativa": "On doit balancer le dossier.",
+      "nativa_es": "Tenemos que enviar el expediente."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chaque obstacle renforce notre volonté.",
+      "es": "Cada obstáculo refuerza nuestra voluntad.",
+      "es_alt": [
+        "Todo obstáculo fortalece nuestra voluntad."
+      ],
+      "nota": "Vocabulario abstracto avanzado sobre la superación.",
+      "nativa": "Chaque galère nous rend plus forts.",
+      "nativa_es": "Cada faena nos hace más fuertes."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ils veulent contester la décision.",
+      "es": "Quieren impugnar la decisión.",
+      "es_alt": [
+        "Desean cuestionar la resolución."
+      ],
+      "nota": "Verbo 'contester' con infinitivo secundario.",
+      "nativa": "Ils veulent attaquer la décision.",
+      "nativa_es": "Quieren recurrir la decisión."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il faut persister malgré tout.",
+      "es": "Hay que persistir a pesar de todo.",
+      "es_alt": [
+        "Es necesario insistir pese a todo."
+      ],
+      "nota": "Combinación del verbo 'persister' con la expresión 'malgré tout'.",
+      "nativa": "Faut rien lâcher malgré tout.",
+      "nativa_es": "No hay que soltar nada a pesar de todo."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "___ mon erreur avec franchise.",
+      "infinitivo": "admettre",
+      "palabra_objetivo": "J'admets",
+      "solucion": "J'admets mon erreur avec franchise.",
+      "solucion_es": "Admito mi error con franqueza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo admettre pierde la 't' en singular con je/tu pero suena igual."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('tú')",
+      "frase_con_hueco": "___ ce visage dans la foule.",
+      "infinitivo": "reconnaitre",
+      "palabra_objetivo": "Tu reconnais",
+      "solucion": "Tu reconnais ce visage dans la foule.",
+      "solucion_es": "Reconoces este rostro entre la multitud.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reconnaître mantiene la grafía con circumflejo en la tercera persona."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('nosotros')",
+      "frase_con_hueco": "___ le dossier au directeur.",
+      "infinitivo": "soumettre",
+      "palabra_objetivo": "Nous soumettons",
+      "solucion": "Nous soumettons le dossier au directeur.",
+      "solucion_es": "Sometemos el expediente al director.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los verbos derivados de mettre doblan la 't' en plural."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('ellos')",
+      "frase_con_hueco": "Ils ___ cette décision injuste.",
+      "infinitivo": "contester",
+      "palabra_objetivo": "contestent",
+      "solucion": "Ils contestent cette décision injuste.",
+      "solucion_es": "Impugnan esta decisión injusta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular de primer grupo (-er) con terminación -ent muda en plural."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('ustedes')",
+      "frase_con_hueco": "Vous ___ malgré les difficultés.",
+      "infinitivo": "persister",
+      "palabra_objetivo": "persistez",
+      "solucion": "Vous persistez malgré les difficultés.",
+      "solucion_es": "Persistís a pesar de las dificultades.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural con la terminación estándar -ez."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Il est fatigué, mais il travaille.",
+      "orden": "Sustituye 'mais' por 'cependant'.",
+      "etiqueta": "Conector → Conector formal",
+      "solucion": "Il est fatigué, cependant il travaille.",
+      "solucion_es": "Está cansado, no obstante trabaja.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cependant se integra manteniendo el mismo orden sintáctico.",
+      "version_nativa": "Il est crevé, pourtant il bosse.",
+      "version_nativa_es": "Está reventado, sin embargo curra."
+    },
+    {
+      "base": "Bien qu'il pleuve, nous sortons.",
+      "orden": "Sustituye la concesión 'bien que' por la preposición 'malgré'.",
+      "etiqueta": "Cláusula subordinada → Preposición",
+      "solucion": "Malgré la pluie, nous sortons.",
+      "solucion_es": "A pesar de la lluvia, salimos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Bien que exige verbo en subjuntivo; a su vez, a pesar exige sustantivo directo.",
+      "version_nativa": "Malgré la flotte, on y va.",
+      "version_nativa_es": "A pesar del aguacero, vamos."
+    },
+    {
+      "base": "J'admets mon erreur.",
+      "orden": "Pasa la frase a la forma negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'admets pas mon erreur.",
+      "solucion_es": "No admito mi error.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne ... pas envuelve al verbo conjugado (con elisión j'n' -> n').",
+      "version_nativa": "J'admets pas mon erreur.",
+      "version_nativa_es": "No admito mi error (coloquial)."
+    },
+    {
+      "base": "Son argument est solide.",
+      "orden": "Pasa el sujeto y el verbo al plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Ses arguments sont solides.",
+      "solucion_es": "Sus argumentos son sólidos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se pluralizan determinante, sustantivo y adjetivo con 's'.",
+      "version_nativa": "Ses arguments tiennent la route.",
+      "version_nativa_es": "Sus argumentos se sostienen."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo admito",
+          "pista_es": "admettre (je)",
+          "solucion": "J'admets",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú admites",
+          "pista_es": "admettre (tu)",
+          "solucion": "Tu admets",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros admitimos",
+          "pista_es": "admettre (nous)",
+          "solucion": "Nous admettons",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos admiten",
+          "pista_es": "admettre (ils)",
+          "solucion": "Ils admettent",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás discutiendo un proyecto laboral complejo y argumentas utilizando matices y concesiones.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Usa un conector de contraste formal como 'cependant'.",
+        "keywords": [
+          "cependant"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Introduce una cláusula con 'bien que' y subjuntivo.",
+        "keywords": [
+          "bien que"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Reconoce un error con el verbo 'admettre'.",
+        "keywords": [
+          "admets"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Le projet est difficile, mais penses-tu qu'il faut continuer ?",
+    "turnos_locales": [
+      "Oui, j'admets que les obstacles sont nombreux.",
+      "Cependant, nous devons persister malgré tout.",
+      "Bien que la situation soit complexe, nous allons réussir."
+    ],
+    "ejemplo_nativo": "J'admets que c'est risqué, cependant nous devons foncer.",
+    "ejemplo_nativo_es": "Admito que es arriesgado, no obstante debemos lanzarnos."
+  },
+  "nodos": [
+    {
+      "id": "fr-u50-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u50-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u50-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u50-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u50-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás discutiendo un proyecto laboral complejo y argumentas utilizando matices y concesiones.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Usa un conector de contraste formal como 'cependant'.",
+            "keywords": [
+              "cependant"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Introduce una cláusula con 'bien que' y subjuntivo.",
+            "keywords": [
+              "bien que"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Reconoce un error con el verbo 'admettre'.",
+            "keywords": [
+              "admets"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Le projet est difficile, mais penses-tu qu'il faut continuer ?",
+        "turnos_locales": [
+          "Oui, j'admets que les obstacles sont nombreux.",
+          "Cependant, nous devons persister malgré tout.",
+          "Bien que la situation soit complexe, nous allons réussir."
+        ],
+        "ejemplo_nativo": "J'admets que c'est risqué, cependant nous devons foncer.",
+        "ejemplo_nativo_es": "Admito que es arriesgado, no obstante debemos lanzarnos."
+      }
+    }
+  ]
+}

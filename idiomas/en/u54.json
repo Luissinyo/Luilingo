@@ -1,0 +1,693 @@
+{
+  "id": "en-u54",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 54: Deducción y probabilidad",
+  "titulo_i18n": {
+    "es": "Unidad 54: Deducción y probabilidad",
+    "en": "Unit 54: Deduction and Probability",
+    "cs": "Jednotka 54: Dedukce a pravděpodobnost"
+  },
+  "descripcion": "Expresa certeza, duda y suposiciones lógicas utilizando verbos modales.",
+  "descripcion_i18n": {
+    "es": "Expresa certeza, duda y suposiciones lógicas utilizando verbos modales.",
+    "en": "Express certainty, doubt, and logical assumptions using modal verbs.",
+    "cs": "Vyjadřujte jistotu, pochybnosti a logické předpoklady pomocí modálních sloves."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utilizamos verbos modales como might, may, must y can't para deducir situaciones basándonos en pistas actuales. Must indica fuerte certeza de que algo es verdad, mientras que can't indica certeza de lo contrario. Might y may expresan posibilidad.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Posibilidad con might y may",
+        "formula": "Sujeto + might / may + verbo base",
+        "ejemplos": [
+          "It might rain later today. (Podría llover más tarde hoy.)",
+          "She may know the answer. (Ella quizás sepa la respuesta.)"
+        ],
+        "excepcion": "May es ligeramente más formal que might."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Certeza lógica con must be",
+        "formula": "Sujeto + must be + adjetivo / sustantivo",
+        "ejemplos": [
+          "He must be exhausted after work. (Él debe de estar agotado después del trabajo.)",
+          "That must be a difficult challenge. (Eso debe de ser un reto difícil.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Imposibilidad lógica con can't be",
+        "formula": "Sujeto + can't be + adjetivo / sustantivo",
+        "ejemplos": [
+          "This can't be true right now. (Esto no puede ser verdad ahora mismo.)",
+          "They can't be serious about this. (Ellos no pueden hablar en serio sobre esto.)"
+        ],
+        "excepcion": "Nunca uses mustn't para deducciones negativas; siempre se usa can't."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "perhaps",
+        "funcion": "indica posibilidad o cautela",
+        "uso": "Perhaps we should check the schedule."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "might",
+      "trudccion": "poder (posibilidad)",
+      "tiempo": "Presente Modal",
+      "formas": [
+        {
+          "persona": "I / You / He / They",
+          "forma": "might",
+          "ejemplo": "I might visit London next month.",
+          "ejemplo_es": "Podría visitar Londres el mes que viene."
+        }
+      ]
+    },
+    {
+      "infinitivo": "must",
+      "traduccion": "deber (certeza)",
+      "tiempo": "Presente Modal",
+      "formas": [
+        {
+          "persona": "I / You / He / They",
+          "forma": "must be",
+          "ejemplo": "You must be freezing outside.",
+          "ejemplo_es": "Debes de estar congelándote fuera."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "might",
+      "traduccion": "podría",
+      "ipa": "/maɪt/",
+      "aprox": "mait",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "It might snow tonight.",
+      "ejemplo_es": "Podría nevar esta noche."
+    },
+    {
+      "palabra": "may",
+      "traduccion": "quizás / puede",
+      "ipa": "/meɪ/",
+      "aprox": "mei",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She may arrive late.",
+      "ejemplo_es": "Ella puede llegar tarde."
+    },
+    {
+      "palabra": "doubt",
+      "traduccion": "duda",
+      "ipa": "/daʊt/",
+      "aprox": "dáut",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "doubts",
+      "ejemplo": "I have some serious doubt about this.",
+      "ejemplo_es": "Tengo serias dudas sobre esto."
+    },
+    {
+      "palabra": "assumption",
+      "traduccion": "suposición",
+      "ipa": "/əˈsʌmpʃən/",
+      "aprox": "asámpshon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "assumptions",
+      "ejemplo": "That assumption is completely wrong.",
+      "ejemplo_es": "Esa suposición es completamente errónea."
+    },
+    {
+      "palabra": "evidence",
+      "traduccion": "evidencia",
+      "ipa": "/ˈevɪdəns/",
+      "aprox": "évidens",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "There is clear evidence here.",
+      "ejemplo_es": "Hay evidencia clara aquí."
+    },
+    {
+      "palabra": "clue",
+      "traduccion": "pista",
+      "ipa": "/kluː/",
+      "aprox": "klú",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "clues",
+      "ejemplo": "We need another clue to solve it.",
+      "ejemplo_es": "Necesitamos otra pista para resolverlo."
+    },
+    {
+      "palabra": "certainty",
+      "traduccion": "certeza",
+      "ipa": "/ˈsɜːtnti/",
+      "aprox": "sértanti",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "certainties",
+      "ejemplo": "Nothing is said with absolute certainty.",
+      "ejemplo_es": "Nada se dice con absoluta certeza."
+    },
+    {
+      "palabra": "obvious",
+      "traduccion": "obvio",
+      "ipa": "/ˈɒbviəs/",
+      "aprox": "óbvias",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The solution is quite obvious.",
+      "ejemplo_es": "La solución es bastante obvia."
+    },
+    {
+      "palabra": "logic",
+      "traduccion": "lógica",
+      "ipa": "/ˈlɒdʒɪk/",
+      "aprox": "lódshik",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Your logic makes total sense.",
+      "ejemplo_es": "Tu lógica tiene todo el sentido."
+    },
+    {
+      "palabra": "guess",
+      "traduccion": "adivinar",
+      "ipa": "/ɡes/",
+      "aprox": "ges",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "guesses",
+      "ejemplo": "Take a guess at the final score.",
+      "ejemplo_es": "Haz una suposición sobre el marcador final."
+    },
+    {
+      "palabra": "theory",
+      "traduccion": "teoría",
+      "ipa": "/ˈθɪəri/",
+      "aprox": "zíri",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "theories",
+      "ejemplo": "That is an interesting theory.",
+      "ejemplo_es": "Esa es una teoría interesante."
+    },
+    {
+      "palabra": "impossible",
+      "traduccion": "imposible",
+      "ipa": "/ɪmˈpɒsəbl/",
+      "aprox": "impósabl",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "It feels impossible to finish now.",
+      "ejemplo_es": "Se siente imposible terminar ahora."
+    },
+    {
+      "palabra": "unlikely",
+      "traduccion": "improbable",
+      "ipa": "/ʌnˈlaɪkli/",
+      "aprox": "anláikli",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Rain is unlikely this afternoon.",
+      "ejemplo_es": "La lluvia es improbable esta tarde."
+    },
+    {
+      "palabra": "doubtful",
+      "traduccion": "dudoso",
+      "ipa": "/ˈdaʊtfl/",
+      "aprox": "dáutful",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "That outcome remains doubtful.",
+      "ejemplo_es": "Ese resultado sigue siendo dudoso."
+    }
+  ],
+  "glosario_extra": {
+    "schedule": {
+      "traduccion": "horario",
+      "ipa": "/ˈskedʒuːl/",
+      "aprox": "skédshul"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "It might rain later today.",
+      "es": "Podría llover más tarde hoy.",
+      "es_alt": [
+        "Es posible que llueva más tarde."
+      ],
+      "nota": "Uso de might para posibilidad.",
+      "nativa": "It could rain later.",
+      "nativa_es": "Podría llover más tarde."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She may know the answer.",
+      "es": "Ella quizás sepa la respuesta.",
+      "es_alt": [
+        "Puede que ella sepa la respuesta."
+      ],
+      "nota": "May introduce posibilidad formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Perhaps we can find another way.",
+      "es": "Tal vez podamos encontrar otra manera.",
+      "es_alt": [
+        "Quizás encontremos otra forma."
+      ],
+      "nota": "Perhaps como conector inicial.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "There is clear evidence here.",
+      "es": "Hay evidencia clara aquí.",
+      "es_alt": [
+        "Aquí hay pruebas claras."
+      ],
+      "nota": "Sustantivo evidence.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "We need another clue to solve it.",
+      "es": "Necesitamos otra pista para resolverlo.",
+      "es_alt": [
+        "Nos hace falta otra pista para solucionarlo."
+      ],
+      "nota": "Uso de clue.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He must be exhausted after work.",
+      "es": "Él debe de estar agotado después del trabajo.",
+      "es_alt": [
+        "Seguro que está agotado tras trabajar."
+      ],
+      "nota": "Must be para deducción lógica positiva.",
+      "nativa": "He's gotta be dead tired.",
+      "nativa_es": "Debe estar muerto de cansancio."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "That must be a difficult challenge.",
+      "es": "Eso debe de ser un reto difícil.",
+      "es_alt": [
+        "Ese seguro que es un desafío difícil."
+      ],
+      "nota": "Certeza lógica con sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "The solution is quite obvious.",
+      "es": "La solución es bastante obvia.",
+      "es_alt": [
+        "El arreglo resulta bastante obvio."
+      ],
+      "nota": "Adjetivo obvious.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Your logic makes total sense.",
+      "es": "Tu lógica tiene todo el sentido.",
+      "es_alt": [
+        "Tu razonamiento tiene mucho sentido."
+      ],
+      "nota": "Sustantivo logic.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She will definitely come tonight.",
+      "es": "Ella vendrá definitivamente esta noche.",
+      "es_alt": [
+        "Seguro que se presenta esta noche."
+      ],
+      "nota": "Definite certainty.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "This can't be true right now.",
+      "es": "Esto no puede ser verdad ahora mismo.",
+      "es_alt": [
+        "Es imposible que esto sea verdad ahora."
+      ],
+      "nota": "Can't be para imposibilidad lógica.",
+      "nativa": "This ain't right.",
+      "nativa_es": "Esto no está bien."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They can't be serious about this.",
+      "es": "Ellos no pueden hablar en serio sobre esto.",
+      "es_alt": [
+        "Es imposible que vayan en serio con esto."
+      ],
+      "nota": "Deducción negativa fuerte.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Rain is unlikely this afternoon.",
+      "es": "La lluvia es improbable esta tarde.",
+      "es_alt": [
+        "Es poco probable que llueva esta tarde."
+      ],
+      "nota": "Uso de unlikely.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "It feels impossible to finish now.",
+      "es": "Se siente imposible terminar ahora.",
+      "es_alt": [
+        "Parece imposible acabar ahora."
+      ],
+      "nota": "Adjetivo impossible.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I am not sure about this plan.",
+      "es": "No estoy seguro sobre este plan.",
+      "es_alt": [
+        "Dudo de este plan."
+      ],
+      "nota": "Expresando duda personal.",
+      "nativa": "I'm on the fence about this.",
+      "nativa_es": "Estoy indeciso con esto."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "That outcome remains doubtful.",
+      "es": "Ese resultado sigue siendo dudoso.",
+      "es_alt": [
+        "Ese desenlace continúa siendo incierto."
+      ],
+      "nota": "Uso de doubtful.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para expresar posibilidad ('podría llover')",
+      "frase_con_hueco": "It ___ rain later today.",
+      "infinitivo": "might",
+      "palabra_objetivo": "might",
+      "solucion": "It might rain later today.",
+      "solucion_es": "Podría llover más tarde hoy.",
+      "soluciones_alternativas": [
+        "may"
+      ],
+      "nota_gramatical": "Might indica menor certeza."
+    },
+    {
+      "prompt": "Conjuga para expresar certeza lógica ('debe de estar')",
+      "frase_con_hueco": "He ___ be exhausted after work.",
+      "infinitivo": "must",
+      "palabra_objetivo": "must",
+      "solucion": "He must be exhausted after work.",
+      "solucion_es": "Él debe de estar agotado después del trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Must be denota deducción muy segura."
+    },
+    {
+      "prompt": "Conjuga para expresar imposibilidad lógica ('no puede ser')",
+      "frase_con_hueco": "This ___ be true right now.",
+      "infinitivo": "can't",
+      "palabra_objetivo": "can't",
+      "solucion": "This can't be true right now.",
+      "solucion_es": "Esto no puede ser verdad ahora mismo.",
+      "soluciones_alternativas": [
+        "cannot"
+      ],
+      "nota_gramatical": "Can't be niega una suposición de forma lógica."
+    },
+    {
+      "prompt": "Conjuga para expresar posibilidad formal ('puede llegar')",
+      "frase_con_hueco": "She ___ arrive late.",
+      "infinitivo": "may",
+      "palabra_objetivo": "may",
+      "solucion": "She may arrive late.",
+      "solucion_es": "Ella puede llegar tarde.",
+      "soluciones_alternativas": [
+        "might"
+      ],
+      "nota_gramatical": "May es válido para probabilidad neutra."
+    },
+    {
+      "prompt": "Conjuga para expresar certeza con verbo modal",
+      "frase_con_hueco": "You ___ understand my perspective.",
+      "infinitivo": "must",
+      "palabra_objetivo": "must",
+      "solucion": "You must understand my perspective.",
+      "solucion_es": "Debes comprender mi perspectiva.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Must expresa necesidad u obligación lógica."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "It might rain later today.",
+      "orden": "Cambia la posibilidad a certeza lógica positiva.",
+      "etiqueta": "Posibilidad → Certeza",
+      "solucion": "It must rain later today.",
+      "solucion_es": "Debe llover más tarde hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de might por must.",
+      "version_nativa": "It's bound to rain later.",
+      "version_nativa_es": "Seguro que llueve más tarde."
+    },
+    {
+      "base": "He must be exhausted after work.",
+      "orden": "Transforma la certeza en imposibilidad lógica.",
+      "etiqueta": "Certeza → Imposibilidad",
+      "solucion": "He can't be exhausted after work.",
+      "solucion_es": "Él no puede estar agotado después del trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de must a can't.",
+      "version_nativa": "He can't possibly be tired.",
+      "version_nativa_es": "Es imposible que esté cansado."
+    },
+    {
+      "base": "She may arrive late.",
+      "orden": "Cambia la frase usando might.",
+      "etiqueta": "Sinónimo modal",
+      "solucion": "She might arrive late.",
+      "solucion_es": "Ella podría llegar tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "May y might son intercambiables en muchos contextos.",
+      "version_nativa": "She might be running late.",
+      "version_nativa_es": "Puede que venga con retraso."
+    },
+    {
+      "base": "This can't be true right now.",
+      "orden": "Transforma la frase a posibilidad.",
+      "etiqueta": "Imposibilidad → Posibilidad",
+      "solucion": "This might be true right now.",
+      "solucion_es": "Esto podría ser verdad ahora mismo.",
+      "soluciones_alternativas": [
+        "This may be true right now."
+      ],
+      "nota_gramatical": "Cambio de can't a might.",
+      "version_nativa": "This could actually be true.",
+      "version_nativa_es": "Esto de verdad podría ser cierto."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — deduce probabilidad cambiando formas:",
+      "pasos": [
+        {
+          "prompt_es": "Podría llover hoy.",
+          "pista_es": "Usa might",
+          "solucion": "It might rain today.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Debe de estar cansado.",
+          "pista_es": "Usa must be",
+          "solucion": "He must be tired.",
+          "soluciones_alternativas": [],
+          "version_nativa": "He's gotta be tired.",
+          "version_nativa_es": "Debe estar cansado."
+        },
+        {
+          "prompt_es": "No puede ser verdad.",
+          "pista_es": "Usa can't be",
+          "solucion": "It can't be true.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Quizás ella lo sepa.",
+          "pista_es": "Usa may",
+          "solucion": "She may know it.",
+          "soluciones_alternativas": [
+            "She might know it."
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás discutiendo un misterio o una situación extraña con un compañero de trabajo y analizáis las pistas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica una posibilidad sobre lo que ocurrió.",
+        "keywords": [
+          "might",
+          "may"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Expresa una conclusión lógica con certeza.",
+        "keywords": [
+          "must be"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Descarta una teoría por imposibilidad.",
+        "keywords": [
+          "can't be"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Why do you think the office lights are still on?",
+    "turnos_locales": [
+      "Someone might still be working.",
+      "Or it must be an automatic timer.",
+      "It can't be a mistake because the door is locked."
+    ],
+    "ejemplo_nativo": "Someone might still be inside finishing a report, or it must be the night shift.",
+    "ejemplo_nativo_es": "Alguien podría seguir dentro terminando un informe, o debe de ser el turno de noche."
+  },
+  "nodos": [
+    {
+      "id": "en-u54-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u54-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u54-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u54-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u54-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás discutiendo un misterio o una situación extraña con un compañero de trabajo y analizáis las pistas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica una posibilidad sobre lo que ocurrió.",
+            "keywords": [
+              "might",
+              "may"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Expresa una conclusión lógica con certeza.",
+            "keywords": [
+              "must be"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Descarta una teoría por imposibilidad.",
+            "keywords": [
+              "can't be"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Why do you think the office lights are still on?",
+        "turnos_locales": [
+          "Someone might still be working.",
+          "Or it must be an automatic timer.",
+          "It can't be a mistake because the door is locked."
+        ],
+        "ejemplo_nativo": "Someone might still be inside finishing a report, or it must be the night shift.",
+        "ejemplo_nativo_es": "Alguien podría seguir dentro terminando un informe, o debe de ser el turno de noche."
+      }
+    }
+  ]
+}

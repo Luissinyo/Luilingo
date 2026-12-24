@@ -1,0 +1,720 @@
+{
+  "id": "en-u47",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 47: Secuencia narrativa y biografía",
+  "titulo_i18n": {
+    "es": "Unidad 47: Secuencia narrativa y biografía",
+    "en": "Unit 47: Narrative Sequence and Biography",
+    "cs": "Jednotka 47: Vyprávěcí sekvence a biografie"
+  },
+  "descripcion": "Aprende a encadenar eventos biográficos usando conectores temporales y verbos clave.",
+  "descripcion_i18n": {
+    "es": "Aprende a encadenar eventos biográficos usando conectores temporales y verbos clave.",
+    "en": "Learn to link biographical events using time connectors and key verbs.",
+    "cs": "Naučte se propojit biografické události pomocí časových spojek a klíčových sloves."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para relatar una biografía o secuencia de eventos, utilizamos conectores cronológicos como 'first', 'then', 'afterwards' y 'finally'. Combinados con el pasado simple, permiten ordenar historias con total naturalidad.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Inicios y primeros pasos biográficos",
+        "formula": "First / Before + sujeto + verbo en pasado",
+        "ejemplos": [
+          "First, I grew up in a small town. (Primero, crecí en un pueblo pequeño.)",
+          "Before that, she lived in London. (Antes de eso, ella vivía en Londres.)"
+        ],
+        "excepcion": "Recuerda mantener el orden temporal lógico al iniciar la frase."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Transiciones y cambios de etapa",
+        "formula": "Then / Afterwards + sujeto + moved / changed",
+        "ejemplos": [
+          "Then, they moved to the capital. (Luego, se mudaron a la capital.)",
+          "Afterwards, he became a professional musician. (Después, se convirtió en músico profesional.)"
+        ],
+        "excepcion": "El verbo 'to become' es irregular (became en pasado)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Conclusión y logro final de la historia",
+        "formula": "Finally + sujeto + verbo principal en pasado",
+        "ejemplos": [
+          "Finally, she achieved her lifelong dream. (Finalmente, logró el sueño de toda su vida.)",
+          "Ultimately, he found peace in the countryside. (En última instancia, encontró la paz en el campo.)"
+        ],
+        "excepcion": "Usa 'finally' para cerrar una secuencia narrativa de eventos."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "first",
+        "funcion": "indica el comienzo de una secuencia",
+        "uso": "First, we lived in Spain."
+      },
+      {
+        "palabra": "then",
+        "funcion": "conecta el siguiente paso inmediato",
+        "uso": "Then, she moved to Paris."
+      },
+      {
+        "palabra": "finally",
+        "funcion": "introduce el desenlace o conclusión",
+        "uso": "Finally, he became a doctor."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to grow up",
+      "traduccion": "crecer",
+      "tiempo": "Pasado simple",
+      "formas": [
+        {
+          "persona": "I / You / He / She / We / They",
+          "forma": "grew up",
+          "ejemplo": "I grew up near the mountains.",
+          "ejemplo_es": "Crecí cerca de las montañas."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to become",
+      "traduccion": "convertirse en / llegar a ser",
+      "tiempo": "Pasado simple",
+      "formas": [
+        {
+          "persona": "I / You / He / She / We / They",
+          "forma": "became",
+          "ejemplo": "She became an engineer last year.",
+          "ejemplo_es": "Ella se convirtió en ingeniera el año pasado."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hometown",
+      "traduccion": "ciudad natal",
+      "ipa": "/ˈhəʊm.taʊn/",
+      "aprox": "jóum-taun",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "hometowns",
+      "ejemplo": "I left my hometown at age eighteen.",
+      "ejemplo_es": "Dejé mi ciudad natal a los dieciocho años."
+    },
+    {
+      "palabra": "background",
+      "traduccion": "trasfondo / origen",
+      "ipa": "/ˈbæk.ɡraʊnd/",
+      "aprox": "bák-graund",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "backgrounds",
+      "ejemplo": "We come from a similar background.",
+      "ejemplo_es": "Venimos de un trasfondo similar."
+    },
+    {
+      "palabra": "origin",
+      "traduccion": "origen",
+      "ipa": "/ˈɒr.ɪ.dʒɪn/",
+      "aprox": "ó-ri-yin",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "origins",
+      "ejemplo": "The origin of the story is unknown.",
+      "ejemplo_es": "El origen de la historia es desconocido."
+    },
+    {
+      "palabra": "neighborhood",
+      "traduccion": "barrio",
+      "ipa": "/ˈneɪ.bə.hʊd/",
+      "aprox": "néi-bo-jud",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "neighborhoods",
+      "ejemplo": "We explored the quiet neighborhood together.",
+      "ejemplo_es": "Exploramos el tranquilo barrio juntos."
+    },
+    {
+      "palabra": "relocation",
+      "traduccion": "reubicación / traslado",
+      "ipa": "/ˌriː.ləʊˈkeɪ.ʃən/",
+      "aprox": "rii-lóu-kéi-shon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "relocations",
+      "ejemplo": "The relocation took two whole weeks.",
+      "ejemplo_es": "La reubicación tomó dos semanas enteras."
+    },
+    {
+      "palabra": "adaptation",
+      "traduccion": "adaptación",
+      "ipa": "/ˌæd.əpˈteɪ.ʃən/",
+      "aprox": "á-dap-téi-shon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "adaptations",
+      "ejemplo": "Their adaptation to the city was fast.",
+      "ejemplo_es": "Su adaptación a la ciudad fue rápida."
+    },
+    {
+      "palabra": "transition",
+      "traduccion": "transición",
+      "ipa": "/trænˈzɪʃ.ən/",
+      "aprox": "tran-zís-hon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "transitions",
+      "ejemplo": "That career transition changed his life.",
+      "ejemplo_es": "Esa transición profesional cambió su vida."
+    },
+    {
+      "palabra": "resolution",
+      "traduccion": "resolución",
+      "ipa": "/ˌrez.əˈluː.ʃən/",
+      "aprox": "ré-zo-lú-shon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "resolutions",
+      "ejemplo": "The resolution of the conflict took months.",
+      "ejemplo_es": "La resolución del conflicto tomó meses."
+    },
+    {
+      "palabra": "conclusion",
+      "traduccion": "conclusión",
+      "ipa": "/kənˈkluː.ʒən/",
+      "aprox": "kan-klú-zhon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "conclusions",
+      "ejemplo": "We came to a clear conclusion.",
+      "ejemplo_es": "Llegamos a una conclusión clara."
+    },
+    {
+      "palabra": "turning point",
+      "traduccion": "punto de inflexión",
+      "ipa": "/ˈtɜː.nɪŋ ˌpɔɪnt/",
+      "aprox": "tér-ning póint",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "turning points",
+      "ejemplo": "That meeting was a turning point for the project.",
+      "ejemplo_es": "Esa reunión fue un punto de inflexión para el proyecto."
+    },
+    {
+      "palabra": "heirloom",
+      "traduccion": "reliquia familiar",
+      "ipa": "/ˈeə.luːm/",
+      "aprox": "éarlum",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "heirlooms",
+      "ejemplo": "She decided to keep the silver pocket watch as a precious heirloom from her grandfather.",
+      "ejemplo_es": "Ella decidió quedarse con el reloj de bolsillo de plata como una preciosa reliquia de su abuelo."
+    },
+    {
+      "palabra": "chronicle",
+      "traduccion": "crónica / registrar",
+      "ipa": "/ˈkrɒn.ɪ.kl̩/",
+      "aprox": "krónikl",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Biographers often try to chronicle every major event in a subject's public and private life.",
+      "ejemplo_es": "Los biógrafos a menudo intentan registrar cada evento importante en la vida pública y privada de un sujeto."
+    },
+    {
+      "palabra": "epilogue",
+      "traduccion": "epílogo",
+      "ipa": "/ˈep.ɪ.lɒɡ/",
+      "aprox": "épi-log",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "epilogues",
+      "ejemplo": "The brief epilogue reveals what happened to the characters twenty years later.",
+      "ejemplo_es": "El breve epílogo revela qué pasó con los personajes veinte años después."
+    },
+    {
+      "palabra": "tombstone",
+      "traduccion": "lápida",
+      "ipa": "/ˈtuːm.stəʊn/",
+      "aprox": "túm-stoun",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "tombstones",
+      "ejemplo": "His birth and death dates were carefully carved into the grey granite tombstone.",
+      "ejemplo_es": "Sus fechas de nacimiento y muerte fueron cuidadosamente talladas en la lápida de granito gris."
+    },
+    {
+      "palabra": "biographical",
+      "traduccion": "biográfico",
+      "ipa": "/ˌbaɪ.əˈɡræf.ɪ.kəl/",
+      "aprox": "bái-o-gráf-i-kal",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The historian gathered various biographical documents to write a definitive account of her career.",
+      "ejemplo_es": "El historiador recopiló varios documentos biográficos para escribir un relato definitivo de su carrera."
+    }
+  ],
+  "glosario_extra": {
+    "safe": {
+      "traduccion": "seguro",
+      "ipa": "/seɪf/",
+      "aprox": "séif"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "First, I grew up in my hometown.",
+      "es": "Primero, crecí en mi ciudad natal.",
+      "es_alt": [
+        "Primero crecí en mi pueblo natal."
+      ],
+      "nota": "Uso de 'first' y el verbo 'to grow up' en pasado.",
+      "nativa": "First off, I grew up in my hometown.",
+      "nativa_es": "Para empezar, crecí en mi ciudad natal."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She remembered her peaceful childhood.",
+      "es": "Ella recordaba su pacífica infancia.",
+      "es_alt": [
+        "Ella recordó su infancia tranquila."
+      ],
+      "nota": "Empleo del sustantivo 'childhood'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He shared a nice memory from his origin.",
+      "es": "Él compartió un lindo recuerdo de su origen.",
+      "es_alt": [
+        "Él compartió un buen recuerdo de sus orígenes."
+      ],
+      "nota": "Vocabulario de 'memory' y 'origin'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "That background shaped his early journey.",
+      "es": "Ese trasfondo formó su trayectoria inicial.",
+      "es_alt": [
+        "Ese origen moldeó su viaje temprano."
+      ],
+      "nota": "Uso de 'background' y 'journey'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Graduating high school was a major milestone.",
+      "es": "Graduarse de la escuela secundaria fue un hito importante.",
+      "es_alt": [
+        "Terminar el instituto fue un gran acontecimiento."
+      ],
+      "nota": "Empleo de 'milestone'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Then, they moved to a quiet neighborhood.",
+      "es": "Luego, se mudaron a un barrio tranquilo.",
+      "es_alt": [
+        "Después, se mudaron a una vecindad tranquila."
+      ],
+      "nota": "Uso de 'then' junto al verbo 'to move' y 'neighborhood'.",
+      "nativa": "Then, they shifted to a quiet neighborhood.",
+      "nativa_es": "Luego, se trasladaron a un barrio tranquilo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "The relocation required a complex adaptation.",
+      "es": "La reubicación requirió una adaptación compleja.",
+      "es_alt": [
+        "El traslado exigió una adaptación compleja."
+      ],
+      "nota": "Uso de 'relocation' y 'adaptation'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "This transition brought a valuable experience.",
+      "es": "Esta transición trajo una valiosa experiencia.",
+      "es_alt": [
+        "Esta transición aportó una valiosa experiencia."
+      ],
+      "nota": "Vocabulario de 'transition' y 'experience'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He overcame every challenge during the process.",
+      "es": "Él superó cada desafío durante el proceso.",
+      "es_alt": [
+        "Él venció cada reto durante el proceso."
+      ],
+      "nota": "Uso de 'challenge'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She showed amazing progress in her career.",
+      "es": "Ella mostró un progreso increíble en su carrera.",
+      "es_alt": [
+        "Ella demostró un avance asombroso en su carrera."
+      ],
+      "nota": "Uso de 'progress'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Finally, he became a successful director.",
+      "es": "Finalmente, se convirtió en un director exitoso.",
+      "es_alt": [
+        "Por fin, llegó a ser un director exitoso."
+      ],
+      "nota": "Uso de 'finally' y el verbo 'to become' en pasado.",
+      "nativa": "At last, he became a successful director.",
+      "nativa_es": "Por fin, se convirtió en un director exitoso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "That project was a true turning point.",
+      "es": "Ese proyecto fue un verdadero punto de inflexión.",
+      "es_alt": [
+        "Ese proyecto supuso un auténtico punto de inflexión."
+      ],
+      "nota": "Uso de la expresión 'turning point'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Reaching this achievement felt incredible.",
+      "es": "Alcanzar este logro se sintió increíble.",
+      "es_alt": [
+        "Llegar a este logro se sintió increíble."
+      ],
+      "nota": "Empleo de 'achievement'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "The final resolution arrived after months.",
+      "es": "La resolución final llegó después de meses.",
+      "es_alt": [
+        "El desenlace final llegó al cabo de unos meses."
+      ],
+      "nota": "Uso de 'resolution'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They arrived at their desired destination.",
+      "es": "Llegaron a su destino deseado.",
+      "es_alt": [
+        "Llegaron a su destino anhelado."
+      ],
+      "nota": "Empleo de 'destination'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "To sum up, the conclusion was very positive.",
+      "es": "En resumen, la conclusión fue muy positiva.",
+      "es_alt": [
+        "Para concluir, el balance fue muy positivo."
+      ],
+      "nota": "Uso de 'conclusion'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' ('crecí')",
+      "frase_con_hueco": "First, I ___ up in that town.",
+      "infinitivo": "to grow up",
+      "palabra_objetivo": "grew",
+      "solucion": "First, I grew up in that town.",
+      "solucion_es": "Primero, crecí en ese pueblo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple de 'to grow up'."
+    },
+    {
+      "prompt": "Conjuga para 'she' ('se convirtió')",
+      "frase_con_hueco": "Then, she ___ a great artist.",
+      "infinitivo": "to become",
+      "palabra_objetivo": "became",
+      "solucion": "Then, she became a great artist.",
+      "solucion_es": "Luego, ella se convirtió en una gran artista.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple irregular de 'to become'."
+    },
+    {
+      "prompt": "Conjuga para 'they' ('se mudaron')",
+      "frase_con_hueco": "Afterwards, they ___ to London.",
+      "infinitivo": "to move",
+      "palabra_objetivo": "moved",
+      "solucion": "Afterwards, they moved to London.",
+      "solucion_es": "Después, se mudaron a Londres.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado regular con terminación '-ed'."
+    },
+    {
+      "prompt": "Conjuga para 'he' ('creció')",
+      "frase_con_hueco": "He ___ up near the beach.",
+      "infinitivo": "to grow up",
+      "palabra_objetivo": "grew",
+      "solucion": "He grew up near the beach.",
+      "solucion_es": "Él creció cerca de la playa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple de 'to grow up'."
+    },
+    {
+      "prompt": "Conjuga para 'we' ('nos convertimos')",
+      "frase_con_hueco": "Finally, we ___ partners.",
+      "infinitivo": "to become",
+      "palabra_objetivo": "became",
+      "solucion": "Finally, we became partners.",
+      "solucion_es": "Finalmente, nos convertimos en socios.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple de 'to become' para la primera persona del plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "First, I grew up in a small town.",
+      "orden": "Cambia el sujeto a 'he'",
+      "etiqueta": "Sujeto: I → He",
+      "solucion": "First, he grew up in a small town.",
+      "solucion_es": "Primero, él creció en un pueblo pequeño.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo en pasado simple 'grew' no cambia según la persona.",
+      "version_nativa": "First off, he grew up in a small town.",
+      "version_nativa_es": "Para empezar, él creció en un pueblo pequeño."
+    },
+    {
+      "base": "Then, she became a manager.",
+      "orden": "Pasa la frase a negativa usando el auxiliar en pasado",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Then, she did not become a manager.",
+      "solucion_es": "Luego, ella no se convirtió en gerente.",
+      "soluciones_alternativas": [
+        "Then, she didn't become a manager."
+      ],
+      "nota_gramatical": "En pasado simple negativo usamos 'did not' y el verbo vuelve a su forma base ('become').",
+      "version_nativa": "Then, she didn't become a manager.",
+      "version_nativa_es": "Luego, ella no se convirtió en gerente."
+    },
+    {
+      "base": "Afterwards, they moved to Paris.",
+      "orden": "Convierte la frase en una pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Did they move to Paris afterwards?",
+      "solucion_es": "¿Se mudaron a París después?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Las preguntas en pasado simple inician con el auxiliar 'Did' y el verbo principal regresa al infinitivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Finally, he became a doctor.",
+      "orden": "Cambia el sujeto plural a 'they'",
+      "etiqueta": "Sujeto: he → they",
+      "solucion": "Finally, they became doctors.",
+      "solucion_es": "Finalmente, se convirtieron en médicos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo 'became' se mantiene invariable, pero el sustantivo pasa al plural 'doctors'.",
+      "version_nativa": "At last, they became doctors.",
+      "version_nativa_es": "Por fin, se convirtieron en médicos."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Primero, crecí en Madrid.",
+          "pista_es": "Usa 'First' y 'grew up'",
+          "solucion": "First, I grew up in Madrid.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Luego, él se mudó a Londres.",
+          "pista_es": "Usa 'Then' y 'moved'",
+          "solucion": "Then, he moved to London.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella no se convirtió en actriz.",
+          "pista_es": "Usa 'did not become'",
+          "solucion": "She did not become an actress.",
+          "soluciones_alternativas": [
+            "She didn't become an actress."
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Se convirtieron en socios finalmente?",
+          "pista_es": "Usa 'Did ... become'",
+          "solucion": "Did they become partners finally?",
+          "soluciones_alternativas": [
+            "Did they finally become partners?"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Conversas con un amigo sobre tu biografía, tu infancia, los lugares en los que has vivido y cómo lograste tus metas actuales.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica dónde creciste usando un conector inicial.",
+        "keywords": [
+          "First",
+          "grew up",
+          "hometown"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona una mudanza y un cambio importante.",
+        "keywords": [
+          "Then",
+          "moved",
+          "transition"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye comentando en qué te convertiste.",
+        "keywords": [
+          "Finally",
+          "became",
+          "achievement"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hi! Could you tell me a bit about your background and how you started your journey?",
+    "turnos_locales": [
+      "That sounds like a fascinating childhood!",
+      "How did you handle the transition to a new neighborhood?",
+      "That is truly an amazing achievement!"
+    ],
+    "ejemplo_nativo": "First, I grew up in a small hometown. Then, I moved to the city, and finally, I became a professional designer.",
+    "ejemplo_es": "Primero, crecí en un pueblo natal pequeño. Luego, me mudé a la ciudad y, finalmente, me convertí en diseñador profesional."
+  },
+  "nodos": [
+    {
+      "id": "en-u47-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u47-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u47-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u47-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u47-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Conversas con un amigo sobre tu biografía, tu infancia, los lugares en los que has vivido y cómo lograste tus metas actuales.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica dónde creciste usando un conector inicial.",
+            "keywords": [
+              "First",
+              "grew up",
+              "hometown"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona una mudanza y un cambio importante.",
+            "keywords": [
+              "Then",
+              "moved",
+              "transition"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye comentando en qué te convertiste.",
+            "keywords": [
+              "Finally",
+              "became",
+              "achievement"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hi! Could you tell me a bit about your background and how you started your journey?",
+        "turnos_locales": [
+          "That sounds like a fascinating childhood!",
+          "How did you handle the transition to a new neighborhood?",
+          "That is truly an amazing achievement!"
+        ],
+        "ejemplo_nativo": "First, I grew up in a small hometown. Then, I moved to the city, and finally, I became a professional designer.",
+        "ejemplo_es": "Primero, crecí en un pueblo natal pequeño. Luego, me mudé a la ciudad y, finalmente, me convertí en diseñador profesional."
+      }
+    }
+  ]
+}

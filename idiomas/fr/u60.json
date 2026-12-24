@@ -1,0 +1,759 @@
+{
+  "id": "fr-u60",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 60: Viajes complejos e imprevistos",
+  "titulo_i18n": {
+    "es": "Unidad 60: Viajes complejos e imprevistos",
+    "en": "Unit 60: Complex travel and unexpected events",
+    "cs": "Jednotka 60: Složité cestování a neočekávané události"
+  },
+  "descripcion": "Gestión de retrasos, cancelaciones, equipaje perdido y reclamaciones formales.",
+  "descripcion_i18n": {
+    "es": "Gestión de retrasos, cancelaciones, equipaje perdido y reclamaciones formales.",
+    "en": "Handling delays, cancellations, lost luggage and formal claims.",
+    "cs": "Řešení zpoždění, zrušení, ztracených zavazadel a formálních reklamací."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Para gestionar imprevistos en aeropuertos y estaciones, combinamos verbos de acción directa como annuler o rembourser con estructuras modales y conectores de causa. Es fundamental usar el registro formal o cortés (vous) al tratar con personal de atención al cliente.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Bloque 1: Problemas con billetes y reservas",
+        "formula": "verbo modal + infinitivo (annuler, reporter)",
+        "ejemplos": [
+          "Je dois annuler mon vol. (Debo cancelar mi vuelo.)",
+          "Il faut reporter le voyage. (Hay que posponer el viaje.)"
+        ],
+        "excepcion": "Los verbos de modificación de agenda exigen complementos directos claros."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Bloque 2: Reclamaciones y devoluciones",
+        "formula": "demande de + sustantivo (rembourser, réclamer)",
+        "ejemplos": [
+          "Je veux me faire rembourser. (Quiero que me reembolsen.)",
+          "Il faut réclamer une indemnisation. (Hay que reclamar una indemnización.)"
+        ],
+        "excepcion": "Se usa la voz reflexiva para el reembolso personal."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Bloque 3: Incidencias de equipaje e imprevistos graves",
+        "formula": "subordinación con parce que / suite à",
+        "ejemplos": [
+          "Ma valise est perdue suite à la grève. (Mi maleta está perdida debido a la huelga.)",
+          "Le train a un retard important. (El tren tiene un retraso importante.)"
+        ],
+        "excepcion": "Los conectores de causa exigen concordancia precisa de género."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "par conséquent",
+        "funcion": "por consiguiente",
+        "uso": "Le vol est annulé, par conséquent nous demandons un remboursement."
+      },
+      {
+        "palabra": "suite à",
+        "funcion": "a raíz de / debido a",
+        "uso": "Suite à un problème technique, le départ est reporté."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "annuler",
+      "traduccion": "cancelar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "j'annule",
+          "ejemplo": "J'annule ma réservation immédiatement.",
+          "ejemplo_es": "Cancelo mi reserva inmediatamente."
+        },
+        {
+          "persona": "tu",
+          "forma": "annules",
+          "ejemplo": "Tu annules ton voyage à cause de la grève.",
+          "ejemplo_es": "Cancelas tu viaje debido a la huelga."
+        },
+        {
+          "persona": "il/elle",
+          "forma": "annule",
+          "ejemplo": "La compagnie annule le vol.",
+          "ejemplo_es": "La compañía cancela el vuelo."
+        },
+        {
+          "persona": "nous",
+          "forma": "annulons",
+          "ejemplo": "Nous annulons nos billets de train.",
+          "ejemplo_es": "Cancelamos nuestros billetes de tren."
+        },
+        {
+          "persona": "vous",
+          "forma": "annulez",
+          "ejemplo": "Vous annulez votre séjour en avance.",
+          "ejemplo_es": "Canceláis vuestra estancia con antelación."
+        },
+        {
+          "persona": "ils/elles",
+          "forma": "annulent",
+          "ejemplo": "Ils annulent leur participation.",
+          "ejemplo_es": "Ellos cancelan su participación."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rembourser",
+      "traduccion": "reembolsar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "rembourse",
+          "ejemplo": "Je demande qu'on me rembourse.",
+          "ejemplo_es": "Pido que me reembolsen."
+        },
+        {
+          "persona": "tu",
+          "forma": "rembourses",
+          "ejemplo": "Tu rembourses les frais au client.",
+          "ejemplo_es": "Reembolsas los gastos al cliente."
+        },
+        {
+          "persona": "il/elle",
+          "forma": "rembourse",
+          "ejemplo": "L'agence rembourse la totalité.",
+          "ejemplo_es": "La agencia reembolsa la totalidad."
+        },
+        {
+          "persona": "nous",
+          "forma": "remboursons",
+          "ejemplo": "Nous remboursons les billets perdus.",
+          "ejemplo_es": "Reembolsamos los billetes perdidos."
+        },
+        {
+          "persona": "vous",
+          "forma": "remboursez",
+          "ejemplo": "Vous remboursez quand exactement ?",
+          "ejemplo_es": "¿Cuándo reembolsan exactamente?"
+        },
+        {
+          "persona": "ils/elles",
+          "forma": "remboursent",
+          "ejemplo": "Ils ne remboursent pas les taxes.",
+          "ejemplo_es": "Ellos no reembolsan las tasas."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rembourser",
+      "traduccion": "reembolsar",
+      "ipa": "/ʁɑ̃.buʁ.se/",
+      "aprox": "ranbursé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ils refusent de me rembourser le billet.",
+      "ejemplo_es": "Se niegan a reembolsarme el billete."
+    },
+    {
+      "palabra": "reporter",
+      "traduccion": "posponer",
+      "ipa": "/ʁə.pɔʁ.te/",
+      "aprox": "reporté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je souhaite reporter mon voyage au mois prochain.",
+      "ejemplo_es": "Deseo posponer mi viaje al próximo mes."
+    },
+    {
+      "palabra": "réclamer",
+      "traduccion": "reclamar",
+      "ipa": "/ʁe.kla.me/",
+      "aprox": "reklamé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut réclamer une indemnisation pour le retard.",
+      "ejemplo_es": "Hay que reclamar una indemnización por el retraso."
+    },
+    {
+      "palabra": "retard",
+      "traduccion": "retraso",
+      "ipa": "/ʁə.taʁ/",
+      "aprox": "retar",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "retards",
+      "ejemplo": "Le train a un retard important de deux heures.",
+      "ejemplo_es": "El tren tiene un retraso importante de dos horas."
+    },
+    {
+      "palabra": "grève",
+      "traduccion": "huelga",
+      "ipa": "/ɡʁɛv/",
+      "aprox": "grev",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "grèves",
+      "ejemplo": "La grève des contrôleurs aériens bloque le trafic.",
+      "ejemplo_es": "La huelga de controladores aéreos bloquea el tráfico."
+    },
+    {
+      "palabra": "bagage",
+      "traduccion": "equipaje",
+      "ipa": "/ba.ɡaʒ/",
+      "aprox": "bagazh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bagages",
+      "ejemplo": "Mon bagage n'est pas arrivé sur le tapis.",
+      "ejemplo_es": "Mi equipaje no ha llegado a la cinta."
+    },
+    {
+      "palabra": "indemnisation",
+      "traduccion": "indemnización",
+      "ipa": "/ɛ̃.dɛ.ma.ni.za.sjɔ̃/",
+      "aprox": "indenmizasión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "indemnisations",
+      "ejemplo": "Nous demandons une indemnisation pour ce préjudice.",
+      "ejemplo_es": "Pedimos una indemnización por este perjuicio."
+    },
+    {
+      "palabra": "guichet",
+      "traduccion": "taquilla",
+      "ipa": "/ɡi.ʃɛ/",
+      "aprox": "guishé",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "guichets",
+      "ejemplo": "Il y a une longue file d'attente au guichet.",
+      "ejemplo_es": "Hay una larga cola en la taquilla."
+    },
+    {
+      "palabra": "correspondance",
+      "traduccion": "conexión / enlace",
+      "ipa": "/kɔ.ʁɛs.pɔ̃.sɑ̃s/",
+      "aprox": "corespans",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "correspondances",
+      "ejemplo": "J'ai raté ma correspondance à cause du retard.",
+      "ejemplo_es": "He perdido mi conexión debido al retraso."
+    },
+    {
+      "palabra": "annulation",
+      "traduccion": "anulación",
+      "ipa": "/a.ny.la.sjɔ̃/",
+      "aprox": "anulasion",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "annulations",
+      "ejemplo": "L'annulation du vol a ruiné notre planning.",
+      "ejemplo_es": "La anulación del vuelo arruinó nuestra planificación."
+    },
+    {
+      "palabra": "imprévu",
+      "traduccion": "imprevisto",
+      "ipa": "/ɛ̃.pʁe.vy/",
+      "aprox": "inprevú",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "imprévus",
+      "ejemplo": "Nous devons gérer un imprévu de dernière minute.",
+      "ejemplo_es": "Debemos gestionar un imprevisto de última hora."
+    },
+    {
+      "palabra": "réclamation",
+      "traduccion": "reclamación",
+      "ipa": "/ʁe.kla.ma.sjɔ̃/",
+      "aprox": "reklamasion",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "réclamations",
+      "ejemplo": "Je souhaite déposer une réclamation officielle.",
+      "ejemplo_es": "Deseo presentar una reclamación oficial."
+    },
+    {
+      "palabra": "souci",
+      "traduccion": "problema / preocupación",
+      "ipa": "/su.si/",
+      "aprox": "susí",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "soucis",
+      "ejemplo": "Il y a un petit souci technique avec l'avion.",
+      "ejemplo_es": "Hay un pequeño problema técnico con el avión."
+    },
+    {
+      "palabra": "vol",
+      "traduccion": "vuelo",
+      "ipa": "/vɔl/",
+      "aprox": "vol",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "vols",
+      "ejemplo": "Notre vol est reporté à demain matin.",
+      "ejemplo_es": "Nuestro vuelo está pospuesto para mañana por la mañana."
+    }
+  ],
+  "glosario_extra": {
+    "compagnie": {
+      "traduccion": "compañía",
+      "ipa": "/kɔ̃.pa.ɲi/",
+      "aprox": "kanpanyi"
+    },
+    "frais": {
+      "traduccion": "gastos",
+      "ipa": "/fʁɛ/",
+      "aprox": "fre"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je dois annuler mon vol à cause de la tempête.",
+      "es": "Debo cancelar mi vuelo debido a la tormenta.",
+      "es_alt": [
+        "Tengo que cancelar mi vuelo por la tormenta."
+      ],
+      "nota": "Uso del verbo annuler con obligación directa.",
+      "nativa": "Faut que j'annule mon vol, c'la tempête.",
+      "nativa_es": "Tengo que cancelar mi vuelo, vaya tormenta."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut reporter le voyage au mois prochain.",
+      "es": "Hay que posponer el viaje al próximo mes.",
+      "es_alt": [
+        "Es necesario aplazar el viaje para el mes que viene."
+      ],
+      "nota": "Empleo de reporter para modificar fechas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Le train a un retard important de deux heures.",
+      "es": "El tren tiene un retraso importante de dos horas.",
+      "es_alt": [
+        "El tren lleva un retraso considerable de dos horas."
+      ],
+      "nota": "Uso de retard y adjetivo calificativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La grève des contrôleurs aériens bloque le trafic.",
+      "es": "La huelga de controladores aéreos bloquea el tráfico.",
+      "es_alt": [
+        "El paro de los controladores bloquea la circulación."
+      ],
+      "nota": "Vocabulario de imprevistos laborales.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je dois modifier mon billet d'avion.",
+      "es": "Debo modificar mi billete de avión.",
+      "es_alt": [
+        "Tengo que cambiar mi billete de avión."
+      ],
+      "nota": "Estructura básica con billet y vol.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ils refusent de me rembourser le billet.",
+      "es": "Se niegan a reembolsarme el billete.",
+      "es_alt": [
+        "Rechazan devolverme el dinero del billete."
+      ],
+      "nota": "Uso de rembourser en estructura de negativa indirecta.",
+      "nativa": "Ils veulent pas me rembourser mon billet.",
+      "nativa_es": "No me quieren reembolsar el billete."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut réclamer une indemnisation pour le retard.",
+      "es": "Hay que reclamar una indemnización por el retraso.",
+      "es_alt": [
+        "Es necesario pedir una compensación por la demora."
+      ],
+      "nota": "Combinación de réclamer e indemnisation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il y a une longue file d'attente au guichet.",
+      "es": "Hay una larga cola en la taquilla.",
+      "es_alt": [
+        "Se ve una fila larga en la ventanilla."
+      ],
+      "nota": "Uso de guichet para atención al cliente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai raté ma correspondance à cause du retard.",
+      "es": "He perdido mi conexión debido al retraso.",
+      "es_alt": [
+        "He fallado mi enlace por culpa del retraso."
+      ],
+      "nota": "Uso de correspondance en situaciones de tránsito.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous demandons une indemnisation pour ce préjudice.",
+      "es": "Pedimos una indemnización por este perjuicio.",
+      "es_alt": [
+        "Solicitamos una compensación por este daño."
+      ],
+      "nota": "Registro formal en plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mon bagage n'est pas arrivé sur le tapis.",
+      "es": "Mi equipaje no ha llegado a la cinta.",
+      "es_alt": [
+        "Mi maleta no salió en la cinta transportadora."
+      ],
+      "nota": "Incidencia típica de equipaje perdido.",
+      "nativa": "Mon sac est pas là sur le tapis.",
+      "nativa_es": "Mi bolsa no está ahí en la cinta."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mon sac à dos est perdu depuis ce matin.",
+      "es": "Mi mochila está perdida desde esta mañana.",
+      "es_alt": [
+        "Mi mochila lleva perdida desde la mañana."
+      ],
+      "nota": "Empleo del adjetivo perdu con duración.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous devons gérer un imprévu de dernière minute.",
+      "es": "Debemos gestionar un imprevisto de última hora.",
+      "es_alt": [
+        "Tenemos que solucionar un contratiempo de última hora."
+      ],
+      "nota": "Uso de imprévu con modal de obligación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je souhaite déposer une réclamation officielle.",
+      "es": "Deseo presentar una reclamación oficial.",
+      "es_alt": [
+        "Quiero poner una queja formal."
+      ],
+      "nota": "Expresión formal para atención al pasajero.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le bureau des objets trouvés est fermé.",
+      "es": "La oficina de objetos perdidos está cerrada.",
+      "es_alt": [
+        "El despacho de objetos perdidos se encuentra cerrado."
+      ],
+      "nota": "Uso de bureau y objets trouvés.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il y a un petit souci technique avec l'avion.",
+      "es": "Hay un pequeño problema técnico con el avión.",
+      "es_alt": [
+        "Existe un leve contratiempo técnico con la aeronave."
+      ],
+      "nota": "Uso coloquial de souci para problemas.",
+      "nativa": "Y a un p'tit souci technique.",
+      "nativa_es": "Hay un pequeño problemilla técnico."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je ___ mon vol à cause de la tempête.",
+      "infinitivo": "annuler",
+      "palabra_objetivo": "annule",
+      "solucion": "Je dois annuler mon vol à cause de la tempête.",
+      "solucion_es": "Debo cancelar mi vuelo debido a la tormenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular con el verbo annuler."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('tú')",
+      "frase_con_hueco": "Tu ___ ton voyage à cause de la grève.",
+      "infinitivo": "annuler",
+      "palabra_objetivo": "annules",
+      "solucion": "Tu annules ton voyage à cause de la grève.",
+      "solucion_es": "Cancelas tu viaje debido a la huelga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular (terminación en -es)."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('nosotros')",
+      "frase_con_hueco": "Nous ___ nos billets de train.",
+      "infinitivo": "annuler",
+      "palabra_objetivo": "annulons",
+      "solucion": "Nous annulons nos billets de train.",
+      "solucion_es": "Cancelamos nuestros billetes de tren.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural (terminación en -ons)."
+    },
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je demande qu'on me ___.",
+      "infinitivo": "rembourser",
+      "palabra_objetivo": "rembourse",
+      "solucion": "Je demande qu'on me rembourse.",
+      "solucion_es": "Pido que me reembolsen.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Modo subjuntivo/presente con el verbo rembourser."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('ellos')",
+      "frase_con_hueco": "Ils ne ___ pas les taxes.",
+      "infinitivo": "rembourser",
+      "palabra_objetivo": "remboursent",
+      "solucion": "Ils ne remboursent pas les taxes.",
+      "solucion_es": "Ellos no reembolsan las tasas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del plural con negación en dos partes."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je dois annuler mon vol.",
+      "orden": "Pasa la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne dois pas annuler mon vol.",
+      "solucion_es": "No debo cancelar mi vuelo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de ne... pas alrededor del verbo modal.",
+      "version_nativa": "Faut pas que j'annule mon vol.",
+      "version_nativa_es": "No tengo que cancelar mi vuelo."
+    },
+    {
+      "base": "Ils refusent de me rembourser le billet.",
+      "orden": "Cambia el sujeto plural a singular (Il).",
+      "etiqueta": "Plural → Singular",
+      "solucion": "Il refuse de me rembourser le billet.",
+      "solucion_es": "Él se niega a reembolsarme el billete.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de la tercera persona del singular.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Mon bagage n'est pas arrivé.",
+      "orden": "Pasa la frase a afirmativa.",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "Mon bagage est arrivé.",
+      "solucion_es": "Mi equipaje ha llegado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Eliminación de la partícula negativa ne... pas.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Le train a un retard important.",
+      "orden": "Haz la frase interrogativa con inversión o 'est-ce que'.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que le train a un retard important ?",
+      "solucion_es": "¿Tiene el tren un retraso importante?",
+      "soluciones_alternativas": [
+        "Le train a-t-il un retard important ?"
+      ],
+      "nota_gramatical": "Uso de Est-ce que para la pregunta.",
+      "version_nativa": "Le train a du retard ou quoi ?",
+      "version_nativa_es": "¿El tren lleva retraso o qué?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Cancelo mi vuelo.",
+          "pista_es": "annuler (je)",
+          "solucion": "J'annule mon vol",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Cancelas tu vuelo.",
+          "pista_es": "annuler (tu)",
+          "solucion": "Tu annules ton vol",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos cancelan el vuelo.",
+          "pista_es": "annuler (ils)",
+          "solucion": "Ils annulent le vol",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros cancelamos el vuelo.",
+          "pista_es": "annuler (nous)",
+          "solucion": "Nous annulons le vol",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Te encuentras en el mostrador de atención al cliente de un aeropuerto porque tu vuelo se ha cancelado y tu equipaje no aparece.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que tu vuelo está cancelado y necesitas una solución.",
+        "keywords": [
+          "annuler",
+          "vol"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que tu equipaje está perdido y quieres reclamar.",
+        "keywords": [
+          "bagage",
+          "réclamation"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Solicita un reembolso completo o una indemnización.",
+        "keywords": [
+          "rembourser",
+          "indemnisation"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour, mon vol est annulé à cause de la grève et je ne trouve pas mon bagage.",
+    "turnos_locales": [
+      "Je comprends votre situation, nous avons un retard important aujourd'hui.",
+      "Voulez-vous reporter votre voyage ou demander un remboursement total ?",
+      "Je vous invite à déposer une réclamation officielle au guichet."
+    ],
+    "ejemplo_nativo": "Je souhaite me faire rembourser et déposer une réclamation immédiatement.",
+    "ejemplo_nativo_es": "Deseo que me reembolsen y presentar una reclamación inmediatamente."
+  },
+  "nodos": [
+    {
+      "id": "fr-u60-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u60-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u60-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u60-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u60-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Te encuentras en el mostrador de atención al cliente de un aeropuerto porque tu vuelo se ha cancelado y tu equipaje no aparece.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que tu vuelo está cancelado y necesitas una solución.",
+            "keywords": [
+              "annuler",
+              "vol"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que tu equipaje está perdido y quieres reclamar.",
+            "keywords": [
+              "bagage",
+              "réclamation"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Solicita un reembolso completo o una indemnización.",
+            "keywords": [
+              "rembourser",
+              "indemnisation"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour, mon vol est annulé à cause de la grève et je ne trouve pas mon bagage.",
+        "turnos_locales": [
+          "Je comprends votre situation, nous avons un retard important aujourd'hui.",
+          "Voulez-vous reporter votre voyage ou demander un remboursement total ?",
+          "Je vous invite à déposer une réclamation officielle au guichet."
+        ],
+        "ejemplo_nativo": "Je souhaite me faire rembourser et déposer une réclamation immédiatement.",
+        "ejemplo_nativo_es": "Deseo que me reembolsen y presentar una reclamación inmediatamente."
+      }
+    }
+  ]
+}

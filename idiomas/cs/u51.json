@@ -1,0 +1,714 @@
+{
+  "id": "cs-u51",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 51: Verbos reflexivos (se / si) y reciprocidad",
+  "titulo_i18n": {
+    "es": "Unidad 51: Verbos reflexivos (se / si) y reciprocidad",
+    "en": "Unit 51: Reflexive verbs (se / si) and reciprocity",
+    "cs": "Jednotka 51: Zvratná slovesa (se / si) a reciprocita"
+  },
+  "descripcion": "Domina el uso correcto de los pronombres reflexivos se y si en checo.",
+  "descripcion_i18n": {
+    "es": "Domina el uso correcto de los pronombres reflexivos se y si en checo.",
+    "en": "Master the correct use of reflexive pronouns se and si in Czech.",
+    "cs": "Zvládněte správné použití zvratných zájmen se a si v češtině."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En checo, 'se' indica acción reflexiva directa (acusativo), mientras que 'si' indica dativo reflexivo (a sí mismo / para sí). Estos pronombres deben ocupar la segunda posición en la frase, nunca al inicio.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Colocación de 'se' / 'si'",
+        "formula": "Sujeto + clítico (se/si) + verbo + resto",
+        "ejemplos": [
+          "Já se těším. (Me alegro.)",
+          "Bát se je přirozené. (Tener miedo es natural.)"
+        ],
+        "excepcion": "Si el verbo inicia la frase por énfasis, el clítico va inmediatamente después."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Acusativo (se) vs Dativo (si)",
+        "formula": "Verbo + se (a uno mismo) / si (para uno mismo)",
+        "ejemplos": [
+          "Pamatovat si něco. (Recordar algo para uno.)",
+          "Mýt se vodou. (Lavarse con agua.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Reciprocidad y acuerdos",
+        "formula": "Domluvit se + s + instrumental",
+        "ejemplos": [
+          "Musíme se domluvit. (Debemos ponernos de acuerdo.)",
+          "Potkat se s přítelem. (Encontrarse con un amigo.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "protože",
+        "funcion": "porque",
+        "uso": "Těším se, protože slunce svítí."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "těšit se",
+      "traduccion": "alegrarse / tener ilusión",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "těším se",
+          "ejemplo": "Já se těším na víkend.",
+          "ejemplo_es": "Me alegro por el fin de semana."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "těšíš se",
+          "ejemplo": "Ty se těšíš domů.",
+          "ejemplo_es": "Te alegras de volver a casa."
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "těší se",
+          "ejemplo": "Ona se těší na zprávu.",
+          "ejemplo_es": "Ella espera con ilusión el mensaje."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "těšíme se",
+          "ejemplo": "My se těšíme na jaro.",
+          "ejemplo_es": "Nos alegramos por la primavera."
+        }
+      ]
+    },
+    {
+      "infinitivo": "pamatovat si",
+      "traduccion": "recordar / acordarse de",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "pamatuji si",
+          "ejemplo": "Já si pamatuji všechno.",
+          "ejemplo_es": "Yo recuerdo todo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "pamatuješ si",
+          "ejemplo": "Ty si pamatuješ jméno.",
+          "ejemplo_es": "Tú recuerdas el nombre."
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "pamatuje si",
+          "ejemplo": "On si pamatuje cestu.",
+          "ejemplo_es": "Él recuerda el camino."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "pamatujeme si",
+          "ejemplo": "My si pamatujeme detail.",
+          "ejemplo_es": "Nosotros recordamos el detalle."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "naděje",
+      "traduccion": "esperanza",
+      "ipa": "/naɟɛjɛ/",
+      "aprox": "nadieye",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "naděje",
+      "ejemplo": "Naděje umírá poslední.",
+      "ejemplo_es": "La esperanza muere al último."
+    },
+    {
+      "palabra": "setkání",
+      "traduccion": "encuentro",
+      "ipa": "/sɛtkaːɲiː/",
+      "aprox": "setkani",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "setkání",
+      "ejemplo": "Setkání je zítra.",
+      "ejemplo_es": "El encuentro es mañana."
+    },
+    {
+      "palabra": "dohoda",
+      "traduccion": "acuerdo",
+      "ipa": "/dohoda/",
+      "aprox": "dohoda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dohody",
+      "ejemplo": "Dohoda je platná.",
+      "ejemplo_es": "El acuerdo es válido."
+    },
+    {
+      "palabra": "šance",
+      "traduccion": "oportunidad / posibilidad",
+      "ipa": "/ʃant͡sɛ/",
+      "aprox": "shantse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "šance",
+      "ejemplo": "Šance je velká.",
+      "ejemplo_es": "La oportunidad es grande."
+    },
+    {
+      "palabra": "hřeben",
+      "traduccion": "peine",
+      "ipa": "/ˈr̝̊ɛbɛn/",
+      "aprox": "zhyében",
+      "categoria": "Sustantivo",
+      "genero": "m. inan.",
+      "plural": "hřebeny",
+      "ejemplo": "Učeš se tímto hřeben před odchodem.",
+      "ejemplo_es": " Péinate con este peine antes de salir."
+    },
+    {
+      "palabra": "zkrácení",
+      "traduccion": "acortamiento / reducción",
+      "ipa": "/ˈzpraːtsɛɲiː/",
+      "aprox": "zkratseni",
+      "categoria": "Sustantivo",
+      "genero": "n.",
+      "plural": "zkrácení",
+      "ejemplo": "Zkrácení se plánuje na příští týden.",
+      "ejemplo_es": "El acortamiento se planea para la próxima semana."
+    },
+    {
+      "palabra": "mikroskop",
+      "traduccion": "microscopio",
+      "ipa": "/ˈmɪkroskop/",
+      "aprox": "mikroskop",
+      "categoria": "Sustantivo",
+      "genero": "m. inan.",
+      "plural": "mikroskopy",
+      "ejemplo": "Mikroskop se používá v laboratoři denně.",
+      "ejemplo_es": "El microscopio se usa en el laboratorio diariamente."
+    },
+    {
+      "palabra": "rozloučit se",
+      "traduccion": "despedirse",
+      "ipa": "/ˈrozlouʧɪt sɛ/",
+      "aprox": "rozlouchit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíme se rozloučit se všemi hosty.",
+      "ejemplo_es": "Debemos despedirnos de todos los invitados."
+    },
+    {
+      "palabra": "připravit se",
+      "traduccion": "prepararse",
+      "ipa": "/ˈpr̝̊ɪpravɪt sɛ/",
+      "aprox": "przhipravit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu se připravit se na zkoušku.",
+      "ejemplo_es": "Me prepararé para el examen."
+    },
+    {
+      "palabra": "potkat se",
+      "traduccion": "encontrarse (mutuamente)",
+      "ipa": "/ˈpotkat sɛ/",
+      "aprox": "potkat se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budeme se potkat se u vchodu.",
+      "ejemplo_es": "Nos encontraremos en la entrada."
+    },
+    {
+      "palabra": "hádat se",
+      "traduccion": "discutir / pelearse",
+      "ipa": "/ˈɦaːdat sɛ/",
+      "aprox": "híadat se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Hádat se o maličkostech nemá vůbec žádný smysl.",
+      "ejemplo_es": "Pelearse por pequeñeces no tiene ningún sentido."
+    },
+    {
+      "palabra": "smát se",
+      "traduccion": "reírse",
+      "ipa": "/ˈsmaːt sɛ/",
+      "aprox": "smát se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Smát se vlastní hlouposti je známka nadhledu.",
+      "ejemplo_es": "Reírse de la propia estupidez es señal de perspectiva."
+    },
+    {
+      "palabra": "starat se",
+      "traduccion": "ocuparse / encargarse",
+      "ipa": "/ˈstarat sɛ/",
+      "aprox": "starat se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Starat se o rodinu vyžaduje hodně energie.",
+      "ejemplo_es": "Ocuparse de la familia requiere mucha energía."
+    },
+    {
+      "palabra": "přizpůsobit se",
+      "traduccion": "adaptarse",
+      "ipa": "/ˈpřizpuːsobit sɛ/",
+      "aprox": "přizpúsobit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přizpůsobit se novému prostředí trvá nějaký čas.",
+      "ejemplo_es": "Adaptarse al nuevo entorno lleva un tiempo."
+    },
+    {
+      "palabra": "spolehnout se",
+      "traduccion": "confiar en / contar con",
+      "ipa": "/ˈspoleɦnout sɛ/",
+      "aprox": "spolejnout se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Spolehnout se na kolegu je v krizové situaci klíčové.",
+      "ejemplo_es": "Confiar en el colega es clave en una situación de crisis."
+    }
+  ],
+  "glosario_extra": {
+    "velký": {
+      "traduccion": "grande",
+      "ipa": "/vɛlkiː/",
+      "aprox": "velki"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Strach je velký.",
+      "es": "El miedo es grande.",
+      "es_alt": [
+        "El temor es grande."
+      ],
+      "nota": "Uso de sustantivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Naděje umírá poslední.",
+      "es": "La esperanza muere al último.",
+      "es_alt": [
+        "La esperanza es lo último que se pierde."
+      ],
+      "nota": "Frase idiomática con naděje.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Setkání je zítra.",
+      "es": "El encuentro es mañana.",
+      "es_alt": [
+        "La cita es mañana."
+      ],
+      "nota": "Sustantivo neutro en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Překvapení je krásné.",
+      "es": "La sorpresa es hermosa.",
+      "es_alt": [
+        "El sobresalto es hermoso."
+      ],
+      "nota": "Adjetivo concordando con neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Rozhodnutí je správné.",
+      "es": "La decisión es correcta.",
+      "es_alt": [
+        "El dictamen es correcto."
+      ],
+      "nota": "Concordancia con rozhodnutí.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Minulost je pryč.",
+      "es": "El pasado ya pasó.",
+      "es_alt": [
+        "El pasado quedó atrás."
+      ],
+      "nota": "Uso de minulost.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Budoucnost je neznámá.",
+      "es": "El futuro es desconocido.",
+      "es_alt": [
+        "El porvenir es incierto."
+      ],
+      "nota": "Adjetivo femenino en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zpráva je dlouhá.",
+      "es": "El mensaje es largo.",
+      "es_alt": [
+        "La noticia es larga."
+      ],
+      "nota": "Uso de zpráva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Otázka je těžká.",
+      "es": "La pregunta es difícil.",
+      "es_alt": [
+        "La cuestión es pesada."
+      ],
+      "nota": "Uso de otázka.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Odpověď je jasná.",
+      "es": "La respuesta es clara.",
+      "es_alt": [
+        "La contestación es evidente."
+      ],
+      "nota": "Uso de odpověď.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Omyl je lidský.",
+      "es": "El error es humano.",
+      "es_alt": [
+        "La equivocación es humana."
+      ],
+      "nota": "Uso de omyl.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pravda je důležitá.",
+      "es": "La verdad es importante.",
+      "es_alt": [
+        "La verdad importa."
+      ],
+      "nota": "Uso de pravda.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tajemství je bezpečné.",
+      "es": "El secreto es seguro.",
+      "es_alt": [
+        "El misterio está a salvo."
+      ],
+      "nota": "Uso de tajemství.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pohoda je tady.",
+      "es": "La tranquilidad está aquí.",
+      "es_alt": [
+        "El bienestar se encuentra aquí."
+      ],
+      "nota": "Uso de pohoda.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Schůzka je nutná.",
+      "es": "La reunión es necesaria.",
+      "es_alt": [
+        "La cita es obligatoria."
+      ],
+      "nota": "Uso de schůzka.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Výsledek je dobrý.",
+      "es": "El resultado es bueno.",
+      "es_alt": [
+        "El fruto es bueno."
+      ],
+      "nota": "Uso de výsledek.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' ('alegrarse')",
+      "frase_con_hueco": "Já ___ na víkend.",
+      "infinitivo": "těšit se",
+      "palabra_objetivo": "se těším",
+      "solucion": "Já se těším na víkend.",
+      "solucion_es": "Me alegro por el fin de semana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El clítico 'se' va en segunda posición."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('alegrarse')",
+      "frase_con_hueco": "Ty ___ domů.",
+      "infinitivo": "těšit se",
+      "palabra_objetivo": "se těšíš",
+      "solucion": "Ty se těšíš domů.",
+      "solucion_es": "Te alegras de volver a casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona singular del verbo reflexivo."
+    },
+    {
+      "prompt": "Conjuga para 'yo' ('recordar')",
+      "frase_con_hueco": "Já ___ všechno.",
+      "infinitivo": "pamatovat si",
+      "palabra_objetivo": "si pamatuji",
+      "solucion": "Já si pamatuji všechno.",
+      "solucion_es": "Yo recuerdo todo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre dativo 'si' acompaña a pamatovat."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('recordar')",
+      "frase_con_hueco": "Ty ___ jméno.",
+      "infinitivo": "pamatovat si",
+      "palabra_objetivo": "si pamatuješ",
+      "solucion": "Ty si pamatuješ jméno.",
+      "solucion_es": "Tú recuerdas el nombre.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso correcto de 'si' en segunda persona."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' ('alegrarse')",
+      "frase_con_hueco": "My ___ na jaro.",
+      "infinitivo": "těšit se",
+      "palabra_objetivo": "se těšíme",
+      "solucion": "My se těšíme na jaro.",
+      "solucion_es": "Nos alegramos por la primavera.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona plural con 'se'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Já se těším.",
+      "orden": "Cambia a la persona 'tú'",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Ty se těšíš.",
+      "solucion_es": "Te alegras.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de terminación y pronombre.",
+      "version_nativa": "Těšíš se?",
+      "version_nativa_es": "¿Te alegras?"
+    },
+    {
+      "base": "Já si pamatuji.",
+      "orden": "Cambia a la persona 'nosotros'",
+      "etiqueta": "Yo → Nosotros",
+      "solucion": "My si pamatujeme.",
+      "solucion_es": "Recordamos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio al plural primera persona.",
+      "version_nativa": "Pamatujeme si to.",
+      "version_nativa_es": "Lo recordamos."
+    },
+    {
+      "base": "Strach je velký.",
+      "orden": "Cambia el adjetivo a 'pequeño' (malý)",
+      "etiqueta": "Grande → Pequeño",
+      "solucion": "Strach je malý.",
+      "solucion_es": "El miedo es pequeño.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de adjetivo masculino inanimado.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Pravda je důležitá.",
+      "orden": "Cambia el adjetivo a 'clara' (jasná)",
+      "etiqueta": "Importante → Clara",
+      "solucion": "Pravda je jasná.",
+      "solucion_es": "La verdad es clara.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de adjetivo femenino.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo me alegro",
+          "pista_es": "těšit se (ja)",
+          "solucion": "Já se těším",
+          "soluciones_alternativas": [],
+          "version_nativa": "Těším se",
+          "version_nativa_es": "Me alegro"
+        },
+        {
+          "prompt_es": "Tú te alegras",
+          "pista_es": "těšit se (ty)",
+          "solucion": "Ty se těšíš",
+          "soluciones_alternativas": [],
+          "version_nativa": "Těšíš se",
+          "version_nativa_es": "Te alegras"
+        },
+        {
+          "prompt_es": "Nosotros nos alegramos",
+          "pista_es": "těšit se (my)",
+          "solucion": "My se těšíme",
+          "soluciones_alternativas": [],
+          "version_nativa": "Těšíme se",
+          "version_nativa_es": "Nos alegramos"
+        },
+        {
+          "prompt_es": "Ellos se alegran",
+          "pista_es": "těšit se (oni)",
+          "solucion": "Oni se těší",
+          "soluciones_alternativas": [],
+          "version_nativa": "Těší se",
+          "version_nativa_es": "Se alegran"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablando sobre planes, expectativas y recuerdos en una charla cotidiana.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expresa ilusión por algo usando 'těšit se'",
+        "keywords": [
+          "těším se"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que recuerdas un detalle usando 'pamatovat si'",
+        "keywords": [
+          "pamatuji si"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Na co se těšíš?",
+    "turnos_locales": [
+      "Já se těším na setkání.",
+      "Pamatuji si tu zprávu.",
+      "Měj se hezky!"
+    ],
+    "ejemplo_nativo": "Těším se na schůzku a všechno si pamatuji.",
+    "ejemplo_nativo_es": "Me alegro por la reunión y recuerdo todo."
+  },
+  "nodos": [
+    {
+      "id": "cs-u51-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u51-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u51-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u51-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u51-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablando sobre planes, expectativas y recuerdos en una charla cotidiana.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Expresa ilusión por algo usando 'těšit se'",
+            "keywords": [
+              "těším se"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que recuerdas un detalle usando 'pamatovat si'",
+            "keywords": [
+              "pamatuji si"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Na co se těšíš?",
+        "turnos_locales": [
+          "Já se těším na setkání.",
+          "Pamatuji si tu zprávu.",
+          "Měj se hezky!"
+        ],
+        "ejemplo_nativo": "Těším se na schůzku a všechno si pamatuji.",
+        "ejemplo_nativo_es": "Me alegro por la reunión y recuerdo todo."
+      }
+    }
+  ]
+}

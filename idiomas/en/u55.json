@@ -1,0 +1,687 @@
+{
+  "id": "en-u55",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 55: Estilo indirecto cotidiano",
+  "titulo_i18n": {
+    "es": "Unidad 55: Estilo indirecto cotidiano",
+    "en": "Unit 55: Everyday Reported Speech",
+    "cs": "Jednotka 55: Každodenní nepřímá řeč"
+  },
+  "descripcion": "Aprende a contar lo que otros dijeron, pidieron o preguntaron en situaciones reales.",
+  "descripcion_i18n": {
+    "es": "Aprende a contar lo que otros dijeron, pidieron o preguntaron en situaciones reales.",
+    "en": "Learn to report what others said, asked, or requested in real situations.",
+    "cs": "Naučte se vyprávět, co ostatní řekli, o co požádali nebo na co se ptali."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Para reportar declaraciones usamos 'said that', para menciones directas a alguien usamos 'told me', y para preguntas usamos 'asked if'. El tiempo verbal suele retroceder un paso al pasado.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Reportar declaraciones con 'said that'",
+        "formula": "Subject + said that + reported clause",
+        "ejemplos": [
+          "She said that she was tired. (Ella dijo que estaba cansada.)",
+          "He said that he knew the truth. (Él dijo que sabía la verdad.)"
+        ],
+        "excepcion": "El 'that' es opcional y se puede omitir en conversaciones informales."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Reportar información a alguien con 'told me'",
+        "formula": "Subject + told me + (that) + reported clause",
+        "ejemplos": [
+          "They told me that the meeting was cancelled. (Me dijeron que la reunión fue cancelada.)",
+          "She told me the secret. (Ella me contó el secreto.)"
+        ],
+        "excepcion": "Siempre requiere un objeto directo tras 'told' (told me, told him, told us)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Reportar preguntas con 'asked if'",
+        "formula": "Subject + asked if + subject + verb",
+        "ejemplos": [
+          "He asked if I was ready. (Él preguntó si yo estaba listo.)",
+          "She asked if they could help. (Ella preguntó si podían ayudar.)"
+        ],
+        "excepcion": "No se usa la estructura de pregunta directa (auxiliar + sujeto) en la cláusula reportada."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "meanwhile",
+        "funcion": "mientras tanto",
+        "uso": "Meanwhile, she said that everything was fine."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to say",
+      "traduccion": "decir",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Yo / Él / Ella",
+          "forma": "said",
+          "ejemplo": "He said that he would come.",
+          "ejemplo_es": "Él dijo que vendría."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to tell",
+      "traduccion": "decir / contar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Yo / Él / Ella",
+          "forma": "told",
+          "ejemplo": "She told me the whole story.",
+          "ejemplo_es": "Ella me contó toda la historia."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "rumour",
+      "traduccion": "rumor",
+      "ipa": "/ˈruːmər/",
+      "aprox": "rúmer",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "rumours",
+      "ejemplo": "I heard a strange rumour yesterday.",
+      "ejemplo_es": "Escuché un extraño rumor ayer."
+    },
+    {
+      "palabra": "complaint",
+      "traduccion": "queja",
+      "ipa": "/kəmˈpleɪnt/",
+      "aprox": "compléint",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "complaints",
+      "ejemplo": "The manager received a formal complaint.",
+      "ejemplo_es": "El gerente recibió una queja formal."
+    },
+    {
+      "palabra": "excuse",
+      "traduccion": "excusa",
+      "ipa": "/ɪkˈskjuːs/",
+      "aprox": "ikskiús",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "excuses",
+      "ejemplo": "He always finds a clever excuse.",
+      "ejemplo_es": "Él siempre encuentra una excusa inteligente."
+    },
+    {
+      "palabra": "warning",
+      "traduccion": "advertencia",
+      "ipa": "/ˈwɔːnɪŋ/",
+      "aprox": "uórning",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "warnings",
+      "ejemplo": "They ignored the safety warning.",
+      "ejemplo_es": "Ignoraron la advertencia de seguridad."
+    },
+    {
+      "palabra": "statement",
+      "traduccion": "declaración",
+      "ipa": "/ˈsteɪtmənt/",
+      "aprox": "stéitmant",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "statements",
+      "ejemplo": "The police released an official statement.",
+      "ejemplo_es": "La policía emitió una declaración oficial."
+    },
+    {
+      "palabra": "belief",
+      "traduccion": "creencia",
+      "ipa": "/bɪˈliːf/",
+      "aprox": "bilíf",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "beliefs",
+      "ejemplo": "That is a common cultural belief.",
+      "ejemplo_es": "Esa es una creencia cultural común."
+    },
+    {
+      "palabra": "to confess",
+      "traduccion": "confesar",
+      "ipa": "/kənˈfes/",
+      "aprox": "confés",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need to confess my mistake.",
+      "ejemplo_es": "Necesito confesar mi error."
+    },
+    {
+      "palabra": "to deny",
+      "traduccion": "negar",
+      "ipa": "/dɪˈnaɪ/",
+      "aprox": "dinái",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She continues to deny the accusations.",
+      "ejemplo_es": "Ella continúa negando las acusaciones."
+    },
+    {
+      "palabra": "to announce",
+      "traduccion": "anunciar",
+      "ipa": "/əˈnaʊns/",
+      "aprox": "anáuns",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They plan to announce the winner soon.",
+      "ejemplo_es": "Planean anunciar al ganador pronto."
+    },
+    {
+      "palabra": "to whisper",
+      "traduccion": "susurrar",
+      "ipa": "/ˈwɪspər/",
+      "aprox": "uísper",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want to whisper a secret in your ear.",
+      "ejemplo_es": "Quiero susurrar un secreto en tu oído."
+    },
+    {
+      "palabra": "to reply",
+      "traduccion": "responder",
+      "ipa": "/rɪˈplaɪ/",
+      "aprox": "riplái",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I need to reply to this message now.",
+      "ejemplo_es": "Necesito responder a este mensaje ahora."
+    },
+    {
+      "palabra": "certain",
+      "traduccion": "seguro",
+      "ipa": "/ˈsɜːtn/",
+      "aprox": "sêrtn",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am certain about this decision.",
+      "ejemplo_es": "Estoy seguro acerca de esta decisión."
+    },
+    {
+      "palabra": "curious",
+      "traduccion": "curioso",
+      "ipa": "/ˈkjʊəriəs/",
+      "aprox": "kiúrias",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She is curious about the new project.",
+      "ejemplo_es": "Ella tiene curiosidad sobre el nuevo proyecto."
+    },
+    {
+      "palabra": "anyway",
+      "traduccion": "de todos modos",
+      "ipa": "/ˈeniweɪ/",
+      "aprox": "éniuei",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Anyway, let us continue our work.",
+      "ejemplo_es": "De todos modos, continuemos nuestro trabajo."
+    }
+  ],
+  "glosario_extra": {
+    "truth": {
+      "traduccion": "verdad",
+      "ipa": "/truːθ/",
+      "aprox": "trúz"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "She said that the rumour was false.",
+      "es": "Ella dijo que el rumor era falso.",
+      "es_alt": [
+        "Ella afirmó que el rumor era falso"
+      ],
+      "nota": "Uso clásico de 'said that'.",
+      "nativa": "She said the rumour was false.",
+      "nativa_es": "Ella dijo que el rumor era falso."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He said that his excuse was valid.",
+      "es": "Él dijo que su excusa era válida.",
+      "es_alt": [
+        "Él afirmó que su excusa era válida"
+      ],
+      "nota": "Mantiene la coherencia temporal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "They said that the statement was official.",
+      "es": "Ellos dijeron que la declaración era oficial.",
+      "es_alt": [
+        "Afirmaron que la declaración era oficial"
+      ],
+      "nota": "Declaración formal reportada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She said that her promise was real.",
+      "es": "Ella dijo que su promesa era real.",
+      "es_alt": [
+        "Afirmó que su promesa era real"
+      ],
+      "nota": "Reportando un compromiso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He said that the warning was necessary.",
+      "es": "Él dijo que la advertencia era necesaria.",
+      "es_alt": [
+        "Afirmó que el aviso era necesario"
+      ],
+      "nota": "Reportando una precaución.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She told me that the complaint was serious.",
+      "es": "Ella me dijo que la queja era grave.",
+      "es_alt": [
+        "Me contó que la queja era seria"
+      ],
+      "nota": "Uso obligatorio de objeto tras 'told'.",
+      "nativa": "She told me the complaint was serious.",
+      "nativa_es": "Me dijo que la queja era seria."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He told me that he would confess everything.",
+      "es": "Él me dijo que confesaría todo.",
+      "es_alt": [
+        "Me contó que lo confesaría todo"
+      ],
+      "nota": "Reportando una intención futura en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "They told me that they had to deny it.",
+      "es": "Me dijeron que tenían que negarlo.",
+      "es_alt": [
+        "Me contaron que debían negarlo"
+      ],
+      "nota": "Uso de 'told me' con negación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She told me that she could explain the process.",
+      "es": "Ella me dijo que podía explicar el proceso.",
+      "es_alt": [
+        "Me contó que sabía explicar el proceso"
+      ],
+      "nota": "Habilidad reportada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He told me that the outcome was doubtful.",
+      "es": "Él me dijo que el resultado era dudoso.",
+      "es_alt": [
+        "Me contó que el resultado dudoso"
+      ],
+      "nota": "Informando sobre incertidumbre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She asked if the new rule was obvious.",
+      "es": "Ella preguntó si la nueva regla era obvia.",
+      "es_alt": [
+        "Consultó si la regla era obvia"
+      ],
+      "nota": "Pregunta indirecta con 'asked if'.",
+      "nativa": "She was wondering if the rule was obvious.",
+      "nativa_es": "Se preguntaba si la regla era obvia."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He asked if I was certain about the plan.",
+      "es": "Él preguntó si yo estaba seguro sobre el plan.",
+      "es_alt": [
+        "Consultó si tenía seguridad en el plan"
+      ],
+      "nota": "Verificando certeza.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They asked if we were curious about the details.",
+      "es": "Ellos preguntaron si teníamos curiosidad por los detalles.",
+      "es_alt": [
+        "Consultaron si nos interesaban los detalles"
+      ],
+      "nota": "Pregunta sobre curiosidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She asked if he had replied to the email.",
+      "es": "Ella preguntó si él había respondido al correo.",
+      "es_alt": [
+        "Consultó si contestó el mensaje"
+      ],
+      "nota": "Preguntando por una acción pasada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He asked if I would suggest another option.",
+      "es": "Él preguntó si yo sugeriría otra opción.",
+      "es_alt": [
+        "Consultó si propondría otra alternativa"
+      ],
+      "nota": "Pregunta condicional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She asked if they stopped talking suddenly.",
+      "es": "Ella preguntó si ellos dejaron de hablar de repente.",
+      "es_alt": [
+        "Consultó si pararon de hablar de golpe"
+      ],
+      "nota": "Cierre de bloque con suceso repentino.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para pasado ('decir')",
+      "frase_con_hueco": "She ___ that she was ready.",
+      "infinitivo": "to say",
+      "palabra_objetivo": "said",
+      "solucion": "She said that she was ready.",
+      "solucion_es": "Ella dijo que estaba lista.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple de say."
+    },
+    {
+      "prompt": "Conjuga para pasado ('contar a mí')",
+      "frase_con_hueco": "He ___ me the truth.",
+      "infinitivo": "to tell",
+      "palabra_objetivo": "told",
+      "solucion": "He told me the truth.",
+      "solucion_es": "Él me dijo la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple de tell con objeto directo."
+    },
+    {
+      "prompt": "Conjuga para pasado ('preguntar si')",
+      "frase_con_hueco": "They ___ if we were coming.",
+      "infinitivo": "to ask",
+      "palabra_objetivo": "asked",
+      "solucion": "They asked if we were coming.",
+      "solucion_es": "Ellos preguntaron si íbamos a venir.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado simple para preguntas indirectas."
+    },
+    {
+      "prompt": "Conjuga para pasado ('explicar')",
+      "frase_con_hueco": "She ___ the plan clearly.",
+      "infinitivo": "to explain",
+      "palabra_objetivo": "explained",
+      "solucion": "She explained the plan clearly.",
+      "solucion_es": "Ella explicó el plan claramente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular en pasado."
+    },
+    {
+      "prompt": "Conjuga para pasado ('negar')",
+      "frase_con_hueco": "He ___ the accusations.",
+      "infinitivo": "to deny",
+      "palabra_objetivo": "denied",
+      "solucion": "He denied the accusations.",
+      "solucion_es": "Él negó las acusaciones.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular acabado en consonante + y."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "She said that the room was clean.",
+      "orden": "Cambia 'said that' por 'told me that'",
+      "etiqueta": "Declaración → Reporte directo a mí",
+      "solucion": "She told me that the room was clean.",
+      "solucion_es": "Ella me dijo que la habitación estaba limpia.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de told con objeto me.",
+      "version_nativa": "She told me the room was clean.",
+      "version_nativa_es": "Me dijo que la habitación estaba limpia."
+    },
+    {
+      "base": "He told me that the test was hard.",
+      "orden": "Transforma a pregunta indirecta con 'asked if'",
+      "etiqueta": "Declaración → Pregunta indirecta",
+      "solucion": "He asked if the test was hard.",
+      "solucion_es": "Él preguntó si el examen era difícil.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de afirmación por duda.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "They asked if the door was open.",
+      "orden": "Cambia a declaración con 'said that'",
+      "etiqueta": "Pregunta → Declaración",
+      "solucion": "They said that the door was open.",
+      "solucion_es": "Ellos dijeron que la puerta estaba abierta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "De pregunta indirecta a afirmación.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "She whispered that she was tired.",
+      "orden": "Cambia el sujeto a plural (They)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "They whispered that they were tired.",
+      "solucion_es": "Ellos susurraron que estaban cansados.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de sujeto y verbo to be.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Ella dijo que estaba segura.",
+          "pista_es": "said that",
+          "solucion": "She said that she was certain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She said she was certain.",
+          "version_nativa_es": "Dijo que estaba segura."
+        },
+        {
+          "prompt_es": "Él me dijo que estaba seguro.",
+          "pista_es": "told me",
+          "solucion": "He told me that he was certain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "He told me he was certain.",
+          "version_nativa_es": "Me dijo que estaba seguro."
+        },
+        {
+          "prompt_es": "Ellos preguntaron si estaba seguro.",
+          "pista_es": "asked if",
+          "solucion": "They asked if he was certain.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella preguntó si era obvio.",
+          "pista_es": "asked if",
+          "solucion": "She asked if it was obvious.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Conversando sobre un rumor reciente y lo que otros han comentado.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica lo que alguien dijo usando 'said that'",
+        "keywords": [
+          "said that",
+          "rumour"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona lo que te contaron con 'told me'",
+        "keywords": [
+          "told me",
+          "complaint"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta si alguien consultó algo usando 'asked if'",
+        "keywords": [
+          "asked if",
+          "certain"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Did you hear what they were discussing earlier?",
+    "turnos_locales": [
+      "She said that the recent rumour was completely false.",
+      "And he told me that the official complaint was serious.",
+      "Anyway, let us focus on our work now."
+    ],
+    "ejemplo_nativo": "She said that the rumour was false, and he told me the complaint was serious.",
+    "ejemplo_nativo_es": "Ella dijo que el rumor era falso, y él me contó que la queja era grave."
+  },
+  "nodos": [
+    {
+      "id": "en-u55-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u55-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u55-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u55-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u55-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Conversando sobre un rumor reciente y lo que otros han comentado.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica lo que alguien dijo usando 'said that'",
+            "keywords": [
+              "said that",
+              "rumour"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona lo que te contaron con 'told me'",
+            "keywords": [
+              "told me",
+              "complaint"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta si alguien consultó algo usando 'asked if'",
+            "keywords": [
+              "asked if",
+              "certain"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Did you hear what they were discussing earlier?",
+        "turnos_locales": [
+          "She said that the recent rumour was completely false.",
+          "And he told me that the official complaint was serious.",
+          "Anyway, let us focus on our work now."
+        ],
+        "ejemplo_nativo": "She said that the rumour was false, and he told me the complaint was serious.",
+        "ejemplo_nativo_es": "Ella dijo que el rumor era falso, y él me contó que la queja era grave."
+      }
+    }
+  ]
+}

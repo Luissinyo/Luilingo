@@ -1,0 +1,720 @@
+{
+  "id": "cs-u60",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 60: Viajes complejos e imprevistos",
+  "titulo_i18n": {
+    "es": "Unidad 60: Viajes complejos e imprevistos",
+    "en": "Unit 60: Complex travel and unexpected events",
+    "cs": "Jednotka 60: Složité cestování a neočekávané události"
+  },
+  "descripcion": "Domina la gestión de vuelos cancelados y reclamaciones de equipaje.",
+  "descripcion_i18n": {
+    "es": "Domina la gestión de vuelos cancelados y reclamaciones de equipaje.",
+    "en": "Master handling canceled flights and luggage claims.",
+    "cs": "Zvládněte řešení zrušených letů a reklamace zavazadel."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Gestiona imprevistos combinando verbos de acción directa y conectores temporales. En checo, el sujeto se omite si la terminación verbal indica la persona.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Uso de verbos modales con infinitivo en imprevistos",
+        "formula": "budu / chci + infinitivo (ej. zrušit, přeložit)",
+        "ejemplos": [
+          "Budu chtít zrušit let. (Quiero cancelar el vuelo.)",
+          "Chci přeložit let. (Quiero cambiar de fecha el vuelo.)"
+        ],
+        "excepcion": "Los verbos reflexivos con 'se' colocan el infinitivo al inicio."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expresar pérdida y reclamación",
+        "formula": "ztratit / reklamovat + sustantivo",
+        "ejemplos": [
+          "Mohu ztratit kufr. (Puedo perder la maleta.)",
+          "Budu reklamovat kufr. (Voy a reclamar la maleta.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Tiempos y urgencia en aeropuertos",
+        "formula": "stihnout + sustantivo / ne- + verbo",
+        "ejemplos": [
+          "Můžu stihnout letadlo. (Puedo alcanzar el avión.)",
+          "Nemůžu stihnout vlak. (No puedo alcanzar el tren.)"
+        ],
+        "excepcion": "La negación siempre usa el prefijo 'ne-' unido al verbo principal."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "bohužel",
+        "funcion": "desgraciadamente",
+        "uso": "Bohužel budu chtít zrušit let."
+      },
+      {
+        "palabra": "okamžitě",
+        "funcion": "inmediatamente",
+        "uso": "Okamžitě budu reklamovat kufr."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "zrušit",
+      "traduccion": "cancelar",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "budu zrušit",
+          "ejemplo": "Budu chtít zrušit let.",
+          "ejemplo_es": "Quiero cancelar el vuelo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "budeš zrušit",
+          "ejemplo": "Budeš chtít zrušit let?",
+          "ejemplo_es": "¿Quieres cancelar el vuelo?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "reklamovat",
+      "traduccion": "reclamar",
+      "tiempo": "Presente / Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "budu reklamovat",
+          "ejemplo": "Budu reklamovat kufr.",
+          "ejemplo_es": "Voy a reclamar la maleta."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "budeš reklamovat",
+          "ejemplo": "Budeš reklamovat kufr?",
+          "ejemplo_es": "¿Vas a reclamar la maleta?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "let",
+      "traduccion": "vuelo",
+      "ipa": "/lɛt/",
+      "aprox": "let",
+      "categoria": "Sustantivo",
+      "genero": "inanimado",
+      "plural": "lety",
+      "ejemplo": "Tento let je zrušen.",
+      "ejemplo_es": "Este vuelo está cancelado."
+    },
+    {
+      "palabra": "zrušit",
+      "traduccion": "cancelar",
+      "ipa": "/zruʃɪt/",
+      "aprox": "zrušit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu chtít zrušit let.",
+      "ejemplo_es": "Quiero cancelar el vuelo."
+    },
+    {
+      "palabra": "přeložit",
+      "traduccion": "posponer / cambiar de fecha",
+      "ipa": "/pr̝̊ɛlɔʒɪt/",
+      "aprox": "prshelozhit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu chtít přeložit let.",
+      "ejemplo_es": "Quiero cambiar de fecha el vuelo."
+    },
+    {
+      "palabra": "přepážka",
+      "traduccion": "mostrador / ventanilla",
+      "ipa": "/pr̝̊ɛpaʒka/",
+      "aprox": "prshepashka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "přepážky",
+      "ejemplo": "Tato přepážka je otevřená.",
+      "ejemplo_es": "Este mostrador está abierto."
+    },
+    {
+      "palabra": "palubka",
+      "traduccion": "tarjeta de embarque",
+      "ipa": "/palubka/",
+      "aprox": "palubka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "palubky",
+      "ejemplo": "Moje palubka je tady.",
+      "ejemplo_es": "Mi tarjeta de embarque está aquí."
+    },
+    {
+      "palabra": "reklamace",
+      "traduccion": "reclamación",
+      "ipa": "/rɛklamatsɛ/",
+      "aprox": "reklamatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "reklamace",
+      "ejemplo": "Tato reklamace je nutná.",
+      "ejemplo_es": "Esta reclamación es necesaria."
+    },
+    {
+      "palabra": "náhrada",
+      "traduccion": "compensación / reembolso",
+      "ipa": "/naːɦrada/",
+      "aprox": "nahrada",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "náhrady",
+      "ejemplo": "Finanční náhrada je jistá.",
+      "ejemplo_es": "La compensación financiera es segura."
+    },
+    {
+      "palabra": "letištní",
+      "traduccion": "aeroportuario",
+      "ipa": "/lɛtɪʃtniː/",
+      "aprox": "letishtni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Letištní personál je ochotný.",
+      "ejemplo_es": "El personal del aeropuerto es servicial."
+    },
+    {
+      "palabra": "komplikovaný",
+      "traduccion": "complicado",
+      "ipa": "/komplɪkovaniː/",
+      "aprox": "komplikovani",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Každý problém je komplikovaný.",
+      "ejemplo_es": "Cada problema es complicado."
+    },
+    {
+      "palabra": "detektivka",
+      "traduccion": "maleta extraviada",
+      "ipa": "/dɛtɛktɪfka/",
+      "aprox": "detektivka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "detektivky",
+      "ejemplo": "Detektivka byla podána u reklamačního okénka.",
+      "ejemplo_es": "La maleta extraviada fue reportada en la ventanilla de reclamaciones."
+    },
+    {
+      "palabra": "náhradní",
+      "traduccion": "sustituto / de reemplazo",
+      "ipa": "/naːɦradniː/",
+      "aprox": "najradni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "náhradní",
+      "ejemplo": "Náhradní autobus přijede za dvě hodiny.",
+      "ejemplo_es": "El autobús de reemplazo llegará en dos horas."
+    },
+    {
+      "palabra": "odškodnění",
+      "traduccion": "indemnización",
+      "ipa": "/otʃkotɲɛɲiː/",
+      "aprox": "otchkotniedhni",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "odškodnění",
+      "ejemplo": "Odškodnění za zrušený let bude vyplaceno online.",
+      "ejemplo_es": "La indemnización por el vuelo cancelado será pagada en línea."
+    },
+    {
+      "palabra": "přeplněný",
+      "traduccion": "sobreocupado / lleno",
+      "ipa": "/pr̝ɛplɲɛniː/",
+      "aprox": "przeplnieni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "přeplnění",
+      "ejemplo": "Přeplněný hotelový pokoj nám odmítli vyměnit.",
+      "ejemplo_es": "Se negaron a cambiarnos la habitación de hotel sobreocupada."
+    },
+    {
+      "palabra": "urguet",
+      "traduccion": "urgir / reclamar con insistencia",
+      "ipa": "/urgɛt/",
+      "aprox": "urhuet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu urguet vydání ztraceného zavazadla na přepážce.",
+      "ejemplo_es": "Voy a urgir la entrega del equipaje perdido en el mostrador."
+    },
+    {
+      "palabra": "nepředvídaný",
+      "traduccion": "imprevisto / no previsto",
+      "ipa": "/nɛpr̝ɛdvɪdaniː/",
+      "aprox": "neprzedvidani",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "nepředvídaní",
+      "ejemplo": "Nepředvídaný výdaj zhatil náš celý cestovní plán.",
+      "ejemplo_es": "El gasto imprevisto arruinó todo nuestro plan de viaje."
+    }
+  ],
+  "glosario_extra": {
+    "tento": {
+      "traduccion": "este",
+      "ipa": "/tɛnto/",
+      "aprox": "tento"
+    },
+    "můj": {
+      "traduccion": "mi",
+      "ipa": "/muːj/",
+      "aprox": "muy"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Budu chtít zrušit let.",
+      "es": "Quiero cancelar el vuelo.",
+      "es_alt": [
+        "Voy a querer cancelar el vuelo."
+      ],
+      "nota": "Uso de verbo modal con infinitivo.",
+      "nativa": "Chci zrušit let.",
+      "nativa_es": "Quiero cancelar el vuelo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Budeš chtít přeložit let?",
+      "es": "¿Quieres cambiar de fecha el vuelo?",
+      "es_alt": [
+        "¿Vas a querer posponer el vuelo?"
+      ],
+      "nota": "Pregunta con verbo modal en futuro.",
+      "nativa": "Chceš přeložit let?",
+      "nativa_es": "¿Quieres cambiar el vuelo?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento let je zrušen.",
+      "es": "Este vuelo está cancelado.",
+      "es_alt": [
+        "El vuelo está cancelado."
+      ],
+      "nota": "Pasiva de estado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Budu chtít přeložit let.",
+      "es": "Quiero cambiar de fecha el vuelo.",
+      "es_alt": [
+        "Voy a posponer el vuelo."
+      ],
+      "nota": "Afirmación con infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Budeš chtít zrušit let?",
+      "es": "¿Quieres cancelar el vuelo?",
+      "es_alt": [
+        "¿Vas a querer cancelar el vuelo?"
+      ],
+      "nota": "Pregunta directa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Můžu ztratit kufr.",
+      "es": "Puedo perder la maleta.",
+      "es_alt": [
+        "Es posible que pierda la maleta."
+      ],
+      "nota": "Uso de posibilidad.",
+      "nativa": "Asi ztratím kufr.",
+      "nativa_es": "Seguramente perderé la maleta."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Budu reklamovat kufr.",
+      "es": "Voy a reclamar la maleta.",
+      "es_alt": [
+        "Reclamaré la maleta."
+      ],
+      "nota": "Acción futura directa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Můj kufr je ztracen.",
+      "es": "Mi maleta está perdida.",
+      "es_alt": [
+        "El equipaje está perdido."
+      ],
+      "nota": "Estado del equipaje.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tato reklamace je nutná.",
+      "es": "Esta reclamación es necesaria.",
+      "es_alt": [
+        "Es necesaria esta reclamación."
+      ],
+      "nota": "Sustantivo con adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ztracený kufr je velký problém.",
+      "es": "La maleta perdida es un gran problema.",
+      "es_alt": [
+        "Un equipaje perdido es un gran problema."
+      ],
+      "nota": "Frase nominal completa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci stihnout letadlo.",
+      "es": "Quiero alcanzar el avión.",
+      "es_alt": [
+        "Quiero llegar a tiempo al avión."
+      ],
+      "nota": "Uso del verbo stihnout.",
+      "nativa": "Musím stihnout letadlo.",
+      "nativa_es": "Tengo que alcanzar el avión."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento případ je urgentní.",
+      "es": "Este caso es urgente.",
+      "es_alt": [
+        "El caso es urgente."
+      ],
+      "nota": "Adjetivo de nivel superior.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Okamžitě chci pomoct.",
+      "es": "Quiero ayudar inmediatamente.",
+      "es_alt": [
+        "Quiero asistencia inmediata."
+      ],
+      "nota": "Con adverbio de tiempo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Finanční náhrada je jistá.",
+      "es": "La compensación financiera es segura.",
+      "es_alt": [
+        "Es seguro el reembolso."
+      ],
+      "nota": "Vocabulario avanzado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Každý poplatek je vysoký.",
+      "es": "Cada tasa es alta.",
+      "es_alt": [
+        "Todas las tarifas son altas."
+      ],
+      "nota": "Estructura distributiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Letištní personál je ochotný.",
+      "es": "El personal del aeropuerto es servicial.",
+      "es_alt": [
+        "El personal es muy amable."
+      ],
+      "nota": "Adjetivo compuesto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para Já ('Quiero cancelar')",
+      "frase_con_hueco": "___ chtít zrušit let.",
+      "infinitivo": "zrušit",
+      "palabra_objetivo": "Budu",
+      "solucion": "Budu chtít zrušit let.",
+      "solucion_es": "Quiero cancelar el vuelo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro del verbo modal."
+    },
+    {
+      "prompt": "Conjuga para Ty ('Quieres cambiar de fecha')",
+      "frase_con_hueco": "___ chtít přeložit let?",
+      "infinitivo": "přeložit",
+      "palabra_objetivo": "Budeš",
+      "solucion": "Budeš chtít přeložit let?",
+      "solucion_es": "¿Quieres cambiar de fecha el vuelo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona de futuro."
+    },
+    {
+      "prompt": "Conjuga para Já ('Voy a reclamar')",
+      "frase_con_hueco": "___ reklamovat kufr.",
+      "infinitivo": "reklamovat",
+      "palabra_objetivo": "Budu",
+      "solucion": "Budu reklamovat kufr.",
+      "solucion_es": "Voy a reclamar la maleta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro simple."
+    },
+    {
+      "prompt": "Conjuga para Ty ('Vas a reclamar')",
+      "frase_con_hueco": "___ reklamovat kufr?",
+      "infinitivo": "reklamovat",
+      "palabra_objetivo": "Budeš",
+      "solucion": "Budeš reklamovat kufr?",
+      "solucion_es": "¿Vas a reclamar la maleta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pregunta en futuro."
+    },
+    {
+      "prompt": "Conjuga para Já ('Quiero alcanzar')",
+      "frase_con_hueco": "Chci ___ letadlo.",
+      "infinitivo": "stihnout",
+      "palabra_objetivo": "stihnout",
+      "solucion": "Chci stihnout letadlo.",
+      "solucion_es": "Quiero alcanzar el avión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo tras modal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Budu chtít zrušit let.",
+      "orden": "Cambia a pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Budeš chtít zrušit let?",
+      "solucion_es": "¿Quieres cancelar el vuelo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión de persona en pregunta.",
+      "version_nativa": "Chceš zrušit let?",
+      "version_nativa_es": "¿Quieres cancelar el vuelo?"
+    },
+    {
+      "base": "Budu reklamovat kufr.",
+      "orden": "Cambia a pregunta con tú",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Budeš reklamovat kufr?",
+      "solucion_es": "¿Vas a reclamar la maleta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de 1ª a 2ª persona.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Můžu ztratit kufr.",
+      "orden": "Cambia el verbo a futuro",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Budu ztratit kufr.",
+      "solucion_es": "Voy a perder la maleta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso auxiliar de futuro.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Chci stihnout letadlo.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nechci stihnout letadlo.",
+      "solucion_es": "No quiero alcanzar el avión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- en el verbo modal.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Quiero cancelar el vuelo.",
+          "pista_es": "zrušit",
+          "solucion": "Budu chtít zrušit let.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Chci zrušit let.",
+          "version_nativa_es": "Quiero cancelar el vuelo."
+        },
+        {
+          "prompt_es": "¿Quieres cancelar el vuelo?",
+          "pista_es": "ty",
+          "solucion": "Budeš chtít zrušit let?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Chceš zrušit let?",
+          "version_nativa_es": "¿Quieres cancelar el vuelo?"
+        },
+        {
+          "prompt_es": "Voy a reclamar la maleta.",
+          "pista_es": "reklamovat",
+          "solucion": "Budu reklamovat kufr.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Vas a reclamar la maleta?",
+          "pista_es": "ty",
+          "solucion": "Budeš reklamovat kufr?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en el mostrador del aeropuerto gestionando un vuelo cancelado y una maleta perdida.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que quieres cancelar el vuelo.",
+        "keywords": [
+          "zrušit",
+          "let"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que vas a reclamar el equipaje perdido.",
+        "keywords": [
+          "reklamovat",
+          "kufr"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pide ayuda urgente para alcanzar el avión.",
+        "keywords": [
+          "stihnout",
+          "urgentní"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, jak vám můžu pomoct?",
+    "turnos_locales": [
+      "Tento let je zrušen.",
+      "Chcete přeložit let nebo vrátit peníze?",
+      "Rozumím, vyřešíme to."
+    ],
+    "ejemplo_nativo": "Budu chtít zrušit let a okamžitě reklamovat ztracený kufr.",
+    "ejemplo_nativo_es": "Quiero cancelar el vuelo y reclamar inmediatamente la maleta perdida."
+  },
+  "nodos": [
+    {
+      "id": "cs-u60-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u60-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u60-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u60-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u60-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en el mostrador del aeropuerto gestionando un vuelo cancelado y una maleta perdida.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que quieres cancelar el vuelo.",
+            "keywords": [
+              "zrušit",
+              "let"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que vas a reclamar el equipaje perdido.",
+            "keywords": [
+              "reklamovat",
+              "kufr"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pide ayuda urgente para alcanzar el avión.",
+            "keywords": [
+              "stihnout",
+              "urgentní"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, jak vám můžu pomoct?",
+        "turnos_locales": [
+          "Tento let je zrušen.",
+          "Chcete přeložit let nebo vrátit peníze?",
+          "Rozumím, vyřešíme to."
+        ],
+        "ejemplo_nativo": "Budu chtít zrušit let a okamžitě reklamovat ztracený kufr.",
+        "ejemplo_nativo_es": "Quiero cancelar el vuelo y reclamar inmediatamente la maleta perdida."
+      }
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "id": "cs-u53",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 53: Pasiva y expresiones impersonales",
+  "titulo_i18n": {
+    "es": "Unidad 53: Pasiva y expresiones impersonales",
+    "en": "Unit 53: Passive and impersonal expressions",
+    "cs": "Jednotka 53: Pasivum a neosobní výrazy"
+  },
+  "descripcion": "Aprende a expresar procesos, normas y situaciones sin mencionar un sujeto directo.",
+  "descripcion_i18n": {
+    "es": "Aprende a expresar procesos, normas y situaciones sin mencionar un sujeto directo.",
+    "en": "Learn to express processes, rules, and situations without mentioning a direct subject.",
+    "cs": "Naučte se vyjadřovat procesy, pravidla a situace bez zmínky přímého podmětu."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En checo, las estructuras impersonales se forman usando la partícula reflexiva 'se' junto con la tercera persona del singular, o mediante participios pasivos con el verbo 'být'. Esto permite generalizar acciones o describir estados sin especificar quién los realiza.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Construcciones impersonales con 'se'",
+        "formula": "Verbo 3ª persona sing. + se (ej. říká se)",
+        "ejemplos": [
+          "Říká se, že to funguje. (Se dice que funciona.)",
+          "Dělá se to takhle. (Se hace así.)"
+        ],
+        "excepcion": "El pronombre 'se' se coloca siempre en la segunda posición de la oración."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Pasiva de estado con participio neutro",
+        "formula": "Je / Bude + participio neutro en -o/-no",
+        "ejemplos": [
+          "Je otevřeno. (Está abierto.)",
+          "Bylo napsáno. (Fue escrito.)"
+        ],
+        "excepcion": "El género del participio en expresiones impersonales absolutas es siempre neutro singular."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Reglas, carteles y prohibiciones impersonales",
+        "formula": "Nesmí se + infinitivo",
+        "ejemplos": [
+          "Tady se nesmí kouřit. (Aquí no se permite fumar.)",
+          "Vstup je zakázán. (La entrada está prohibida.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "například",
+        "funcion": "por ejemplo",
+        "uso": "Například se to může stát."
+      },
+      {
+        "palabra": "přesto",
+        "funcion": "a pesar de ello",
+        "uso": "Přesto je otevřeno."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "říkat",
+      "traduccion": "decir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Impersonal (se dice)",
+          "forma": "říká se",
+          "ejemplo": "Říká se, že zítra bude pršet.",
+          "ejemplo_es": "Se dice que mañana lloverá."
+        }
+      ]
+    },
+    {
+      "infinitivo": "dělat",
+      "traduccion": "hacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Impersonal (se hace)",
+          "forma": "dělá se",
+          "ejemplo": "Dělá se to velmi rychle.",
+          "ejemplo_es": "Se hace muy rápidamente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pravidlo",
+      "traduccion": "regla",
+      "ipa": "/ˈpravɪdlo/",
+      "aprox": "pravidlo",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "pravidla",
+      "ejemplo": "Pravidlo je jasné.",
+      "ejemplo_es": "La regla es clara."
+    },
+    {
+      "palabra": "tabule",
+      "traduccion": "pizarra",
+      "ipa": "/ˈtabulɛ/",
+      "aprox": "tabule",
+      "categoria": "Sustantivo",
+      "genero": "feminine",
+      "plural": "tabule",
+      "ejemplo": "Tabule je čistá.",
+      "ejemplo_es": "La pizarra está limpia."
+    },
+    {
+      "palabra": "kartel",
+      "traduccion": "cartel",
+      "ipa": "/ˈkartɛl/",
+      "aprox": "kartel",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "kartely",
+      "ejemplo": "Kartel je velký.",
+      "ejemplo_es": "El cartel es grande."
+    },
+    {
+      "palabra": "otevřeno",
+      "traduccion": "abierto",
+      "ipa": "/ˈɔtɛvřɛnɔ/",
+      "aprox": "otevshehno",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je otevřeno.",
+      "ejemplo_es": "Está abierto."
+    },
+    {
+      "palabra": "zavřeno",
+      "traduccion": "cerrado",
+      "ipa": "/ˈzavřɛnɔ/",
+      "aprox": "zavshehno",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je zavřeno.",
+      "ejemplo_es": "Está cerrado."
+    },
+    {
+      "palabra": "napsáno",
+      "traduccion": "escrito",
+      "ipa": "/ˈnapsaːnɔ/",
+      "aprox": "napsano",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je napsáno.",
+      "ejemplo_es": "Está escrito."
+    },
+    {
+      "palabra": "zakázáno",
+      "traduccion": "prohibido",
+      "ipa": "/ˈzakaːzaːnɔ/",
+      "aprox": "zakazano",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je zakázáno.",
+      "ejemplo_es": "Está prohibido."
+    },
+    {
+      "palabra": "povoleno",
+      "traduccion": "permitido",
+      "ipa": "/ˈpovɔlɛnɔ/",
+      "aprox": "povolenoh",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je povoleno.",
+      "ejemplo_es": "Está permitido."
+    },
+    {
+      "palabra": "připraveno",
+      "traduccion": "preparado",
+      "ipa": "/ˈpřipravɛnɔ/",
+      "aprox": "pshispravenoh",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je připraveno.",
+      "ejemplo_es": "Está preparado."
+    },
+    {
+      "palabra": "ukázáno",
+      "traduccion": "mostrado",
+      "ipa": "/ˈukaːzaːnɔ/",
+      "aprox": "ukazano",
+      "categoria": "Adjetivo",
+      "genero": "neuter",
+      "plural": "",
+      "ejemplo": "Je ukázáno.",
+      "ejemplo_es": "Está mostrado."
+    },
+    {
+      "palabra": "vstup",
+      "traduccion": "entrada",
+      "ipa": "/ˈvstup/",
+      "aprox": "vstup",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "vstupy",
+      "ejemplo": "Vstup je volný.",
+      "ejemplo_es": "La entrada es libre."
+    },
+    {
+      "palabra": "výstup",
+      "traduccion": "salida",
+      "ipa": "/ˈviːstup/",
+      "aprox": "vistup",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "výstupy",
+      "ejemplo": "Výstup je jasný.",
+      "ejemplo_es": "La salida es clara."
+    },
+    {
+      "palabra": "pokyn",
+      "traduccion": "instrucción",
+      "ipa": "/ˈpokɪn/",
+      "aprox": "pokin",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "pokyny",
+      "ejemplo": "Pokyn je daný.",
+      "ejemplo_es": "La instrucción está dada."
+    },
+    {
+      "palabra": "systém",
+      "traduccion": "sistema",
+      "ipa": "/ˈsistɛm/",
+      "aprox": "sistem",
+      "categoria": "Sustantivo",
+      "genero": "masculine inanimate",
+      "plural": "systémy",
+      "ejemplo": "Systém je nový.",
+      "ejemplo_es": "El sistema es nuevo."
+    }
+  ],
+  "glosario_extra": {
+    "tady": {
+      "traduccion": "aquí",
+      "ipa": "/ˈtadɪ/",
+      "aprox": "tadi"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Říká se, že pravidlo je jasné.",
+      "es": "Se dice que la regla es clara.",
+      "es_alt": [
+        "Comentan que la norma es clara."
+      ],
+      "nota": "Uso impersonal básico con 'říká se'.",
+      "nativa": "Říká se, že to pravidlo je jasné.",
+      "nativa_es": "Se dice que esa regla es clara."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dělá se to podle nového pravidla.",
+      "es": "Se hace según la nueva regla.",
+      "es_alt": [
+        "Esto se hace bajo la nueva regla."
+      ],
+      "nota": "Estructura impersonal pasiva con 'dělá se'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zpráva se šíří velmi rychle.",
+      "es": "La noticia se propaga muy rápidamente.",
+      "es_alt": [
+        "El mensaje se difunde con rapidez."
+      ],
+      "nota": "Verbo reflexivo con valor pasivo/impersonal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Situace je složitá, ale proces je jasný.",
+      "es": "La situación es complicada, pero el proceso es claro.",
+      "es_alt": [
+        "El panorama es complejo, mas el proceso es claro."
+      ],
+      "nota": "Contraste usando vocabulario del bloque.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Fakt je jistý a tabule je čistá.",
+      "es": "El hecho es seguro y la pizarra está limpia.",
+      "es_alt": [
+        "Es un hecho seguro y la pizarra se ve limpia."
+      ],
+      "nota": "Combinación simple de enunciados declarativos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tady je dnes otevřeno.",
+      "es": "Aquí está abierto hoy.",
+      "es_alt": [
+        "Hoy hay abierto aquí."
+      ],
+      "nota": "Uso de 'otevřeno' como pasiva de estado.",
+      "nativa": "Dnes je tady otevřeno.",
+      "nativa_es": "Hoy está abierto por aquí."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Všechno je už napsáno.",
+      "es": "Ya está todo escrito.",
+      "es_alt": [
+        "Todo se encuentra escrito ya."
+      ],
+      "nota": "Formación de pasiva con el participio 'napsáno'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je přísně zakázáno kouřit.",
+      "es": "Está estrictamente prohibido fumar.",
+      "es_alt": [
+        "Prohibido fumar terminantemente."
+      ],
+      "nota": "Estructura impersonal con adjetivo neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vstup je volný a je povoleno vstoupit.",
+      "es": "La entrada es libre y está permitido entrar.",
+      "es_alt": [
+        "El acceso es libre y se permite el ingreso."
+      ],
+      "nota": "Combinación de 'vstup' y 'povoleno'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Všechno je připraveno na proces.",
+      "es": "Todo está preparado para el proceso.",
+      "es_alt": [
+        "Todo se halla listo de cara al proceso."
+      ],
+      "nota": "Uso de 'připraveno' con sustantivo del bloque 1.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tady je vstup a tam je výstup.",
+      "es": "Aquí está la entrada y allí está la salida.",
+      "es_alt": [
+        "Por aquí se entra y por allá se sale."
+      ],
+      "nota": "Señalización clara en lugares públicos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Každý pokyn je jasně ukázáno.",
+      "es": "Cada instrucción está claramente mostrada.",
+      "es_alt": [
+        "Cada directriz se muestra con claridad."
+      ],
+      "nota": "Empleo de 'pokyn' y 'ukázáno'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Omyl je vyloučen, systém funguje.",
+      "es": "El error está descartado, el sistema funciona.",
+      "es_alt": [
+        "Se descarta el fallo; el sistema opera."
+      ],
+      "nota": "Expresión formal para procesos técnicos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Důkaz je ukázáno na tabuli.",
+      "es": "La prueba está mostrada en la pizarra.",
+      "es_alt": [
+        "La evidencia se muestra en la pizarra."
+      ],
+      "nota": "Combinación de elementos visuales y pasiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Říká se, že nový systém je otevřeno pro každého.",
+      "es": "Se dice que el nuevo sistema está abierto para todos.",
+      "es_alt": [
+        "Comentan que el nuevo sistema abre a todos."
+      ],
+      "nota": "Fusión de impersonalidad verbal y pasiva de estado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Když je zavřeno, vstup je zakázáno.",
+      "es": "Cuando está cerrado, la entrada está prohibida.",
+      "es_alt": [
+        "Al estar cerrado, se prohíbe el acceso."
+      ],
+      "nota": "Frase compleja que resume las normas del entorno.",
+      "nativa": "Když je zavřeno, vstupovat se nesmí.",
+      "nativa_es": "Cuando está cerrado, no se debe entrar."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para impersonal ('se dice')",
+      "frase_con_hueco": "___, že je to pravda.",
+      "infinitivo": "říkat",
+      "palabra_objetivo": "Říká se",
+      "solucion": "Říká se, že je to pravda.",
+      "solucion_es": "Se dice que es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura impersonal de presente con 'se'."
+    },
+    {
+      "prompt": "Conjuga para impersonal ('se hace')",
+      "frase_con_hueco": "___ to podle pokynů.",
+      "infinitivo": "dělat",
+      "palabra_objetivo": "Dělá se",
+      "solucion": "Dělá se to podle pokynů.",
+      "solucion_es": "Se hace según las instrucciones.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del verbo reflexivo impersonal."
+    },
+    {
+      "prompt": "Completa con la pasiva de estado ('está abierto')",
+      "frase_con_hueco": "Dnes je tady ___.",
+      "infinitivo": "otevřít",
+      "palabra_objetivo": "otevřeno",
+      "solucion": "Dnes je tady otevřeno.",
+      "solucion_es": "Hoy está abierto aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio neutro en -o para expresar estado impersonal."
+    },
+    {
+      "prompt": "Completa con la pasiva de estado ('está escrito')",
+      "frase_con_hueco": "Všechno je už ___ na tabuli.",
+      "infinitivo": "napsat",
+      "palabra_objetivo": "napsáno",
+      "solucion": "Všechno je už napsáno na tabuli.",
+      "solucion_es": "Ya está todo escrito en la pizarra.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio neutro de pasado con 'být'."
+    },
+    {
+      "prompt": "Completa con la pasiva de estado ('está prohibido')",
+      "frase_con_hueco": "Je strictně ___ vstupovat.",
+      "infinitivo": "zakázat",
+      "palabra_objetivo": "zakázáno",
+      "solucion": "Je přísně zakázáno vstupovat.",
+      "solucion_es": "Está estrictamente prohibido entrar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Construcción impersonal para normativas."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je otevřeno.",
+      "orden": "Cambia de afirmativo a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je zavřeno.",
+      "solucion_es": "Está cerrado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución del participio de apertura por el de cierre.",
+      "version_nativa": "Teď je zavřeno.",
+      "version_nativa_es": "Ahora está cerrado."
+    },
+    {
+      "base": "Vstup je povoleno.",
+      "orden": "Transforma 'povoleno' al antónimo 'zakázáno'.",
+      "etiqueta": "Permitido → Prohibido",
+      "solucion": "Vstup je zakázáno.",
+      "solucion_es": "La entrada está prohibida.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión de la regla de acceso.",
+      "version_nativa": "Vstup je přísně zakázán.",
+      "version_nativa_es": "La entrada está estrictamente prohibida."
+    },
+    {
+      "base": "Říká se to.",
+      "orden": "Añade un sujeto subordinado sobre el proceso.",
+      "etiqueta": "Simple → Complejo",
+      "solucion": "Říká se, že proces je dlouhý.",
+      "solucion_es": "Se dice que el proceso es largo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Incorporación de una cláusula subordinada con 'že'.",
+      "version_nativa": "Říká se, že ten proces je dlouhý.",
+      "version_nativa_es": "Se dice que ese proceso es largo."
+    },
+    {
+      "base": "Všechno je napsáno.",
+      "orden": "Añade el lugar 'na tabuli'.",
+      "etiqueta": "Añadir complemento",
+      "solucion": "Všechno je napsáno na tabuli.",
+      "solucion_es": "Todo está escrito en la pizarra.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ampliación de la frase con ubicación.",
+      "version_nativa": "Všechno je už napsané na tabuli.",
+      "version_nativa_es": "Ya todo está escrito en la pizarra."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Se dice",
+          "pista_es": "impersonal presente",
+          "solucion": "Říká se",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Se hace",
+          "pista_es": "impersonal presente",
+          "solucion": "Dělá se",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Está abierto",
+          "pista_es": "pasiva estado neutro",
+          "solucion": "Je otevřeno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Está prohibido",
+          "pista_es": "pasiva estado neutro",
+          "solucion": "Je zakázáno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en un edificio público leyendo carteles informativos y comentando las normas con otra persona.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica si está abierto o cerrado según el cartel.",
+        "keywords": [
+          "otevřeno",
+          "zavřeno"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona lo que se dice sobre el proceso.",
+        "keywords": [
+          "říká se",
+          "proces"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Señala si la entrada está permitida o prohibida.",
+        "keywords": [
+          "vstup",
+          "zakázáno"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Prosím vás, víte, jestli je tady dnes otevřeno?",
+    "turnos_locales": [
+      "Ano, podle tabule je otevřeno.",
+      "Říká se, že nový systém je už připraven.",
+      "Ale pozor, vstup je dnes zakázán."
+    ],
+    "ejemplo_nativo": "Ano, je otevřeno a na tabuli je napsáno, že vstup je povolen.",
+    "ejemplo_nativo_es": "Sí, está abierto y en la pizarra está escrito que la entrada está permitida."
+  },
+  "nodos": [
+    {
+      "id": "cs-u53-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u53-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u53-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u53-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u53-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en un edificio público leyendo carteles informativos y comentando las normas con otra persona.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica si está abierto o cerrado según el cartel.",
+            "keywords": [
+              "otevřeno",
+              "zavřeno"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona lo que se dice sobre el proceso.",
+            "keywords": [
+              "říká se",
+              "proces"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Señala si la entrada está permitida o prohibida.",
+            "keywords": [
+              "vstup",
+              "zakázáno"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Prosím vás, víte, jestli je tady dnes otevřeno?",
+        "turnos_locales": [
+          "Ano, podle tabule je otevřeno.",
+          "Říká se, že nový systém je už připraven.",
+          "Ale pozor, vstup je dnes zakázán."
+        ],
+        "ejemplo_nativo": "Ano, je otevřeno a na tabuli je napsáno, že vstup je povolen.",
+        "ejemplo_nativo_es": "Sí, está abierto y en la pizarra está escrito que la entrada está permitida."
+      }
+    }
+  ]
+}

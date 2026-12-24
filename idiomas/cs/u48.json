@@ -1,0 +1,718 @@
+{
+  "id": "cs-u48",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 48: Gimnasio total de tiempos y aspectos",
+  "titulo_i18n": {
+    "es": "Unidad 48: Gimnasio total de tiempos y aspectos",
+    "en": "Unit 48: Total Tense and Aspect Gym",
+    "cs": "Jednotka 48: Celkové posilovny časů a vidů"
+  },
+  "descripcion": "Domina el salto fluido entre presente, pasado, futuro y condicional con aspecto perfecto.",
+  "descripcion_i18n": {
+    "es": "Domina el salto fluido entre presente, pasado, futuro y condicional con aspecto perfecto.",
+    "en": "Master smooth jumps between present, past, future, and conditional with perfective aspect.",
+    "cs": "Zvládněte plynulé přechody mezi přítomným, minulým, budoucím a podmiňovacím způsobem."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El checo combina el tiempo verbal con el aspecto (perfectivo/imperfectivo). Para alternar con soltura, usa marcadores temporales precisos y recuerda que los verbos modales permiten mantener el infinitivo al inicio.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Marcadores y pasado perfecto",
+        "formula": "Marcador temporal + verbo en pasado (aspecto perfecto)",
+        "ejemplos": [
+          "Včera jsem to vyřešil. (Ayer lo resolví.)",
+          "Nakonec jsme se rozhodli. (Al final nos decidimos.)"
+        ],
+        "excepcion": "Los verbos reflexivos con 'se' colocan el infinitivo al principio para evitar errores con clíticos."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Futuro y condicional avanzado",
+        "formula": "budu/budeš + infinitivo o verbo en condicional (-l by)",
+        "ejemplos": [
+          "Budeš chtít kávu? (¿Querrás café?)",
+          "Kdybych měl čas, pomohl bych. (Si tuviera tiempo, ayudaría.)"
+        ],
+        "excepcion": "La negación se antepone con 'ne-' directamente al verbo conjugado."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Matices y discurso fluido",
+        "formula": "Conector lógico + oración compleja en múltiples tiempos",
+        "ejemplos": [
+          "Přestože pršelo, stihli jsme vlak. (Aunque llovía, alcanzamos el tren.)",
+          "Je nutné pochopit situaci. (Es necesario entender la situación.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "nakonec",
+        "funcion": "al final / por fin",
+        "uso": "Nakonec jsme to zvládli."
+      },
+      {
+        "palabra": "přestože",
+        "funcion": "a pesar de que / aunque",
+        "uso": "Přestože to bylo těžké, podařilo se to."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vyřešit",
+      "traduccion": "resolver",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vyřešil jsem",
+          "ejemplo": "Včera jsem vyřešil problém.",
+          "ejemplo_es": "Ayer resolví el problema."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "vyřešil jsi",
+          "ejemplo": "Vyřešil jsi ten úkol rychle.",
+          "ejemplo_es": "Resolviste esa tarea rápido."
+        },
+        {
+          "persona": "On / Ona (él / ella)",
+          "forma": "vyřešil / vyřešila",
+          "ejemplo": "Ona to vyřešila hned.",
+          "ejemplo_es": "Ella lo resolvió de inmediato."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rozhodnout",
+      "traduccion": "decidir",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "rozhodnu",
+          "ejemplo": "Zítra se rozhodnu.",
+          "ejemplo_es": "Mañana me decidiré."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "rozhodneme",
+          "ejemplo": "Brzy se rozhodneme.",
+          "ejemplo_es": "Pronto nos decidiremos."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "rozhodnou",
+          "ejemplo": "Oni se rozhodnou dnes.",
+          "ejemplo_es": "Ellos se decidirán hoy."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "přestože",
+      "traduccion": "aunque",
+      "ipa": "/ˈpr̩stɔʒɛ/",
+      "aprox": "préstozhe",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přestože byla zima, venku bylo hezky.",
+      "ejemplo_es": "Aunque hacía frío, afuera estaba agradable."
+    },
+    {
+      "palabra": "jistě",
+      "traduccion": "seguramente",
+      "ipa": "/ˈjistɛ/",
+      "aprox": "yiste",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jistě to zvládneš.",
+      "ejemplo_es": "Seguramente lo lograrás."
+    },
+    {
+      "palabra": "důvod",
+      "traduccion": "motivo",
+      "ipa": "/ˈduːvot/",
+      "aprox": "duuvot",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "důvody",
+      "ejemplo": "Důvod je zcela jasný.",
+      "ejemplo_es": "El motivo está completamente claro."
+    },
+    {
+      "palabra": "nakopnout",
+      "traduccion": "dar una patada inicial / arrancar",
+      "ipa": "/ˈnakopnʊt/",
+      "aprox": "nakopnut",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu nakopnout celý proces hned ráno.",
+      "ejemplo_es": "Arrancaré todo el proceso justo por la mañana."
+    },
+    {
+      "palabra": "vzpěrač",
+      "traduccion": "halterófilo / levantador de pesas",
+      "ipa": "/ˈfspɛrtr̩atʃ/",
+      "aprox": "vzpieratch",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "vzpěrači",
+      "ejemplo": "Vzpěrač zvedá těžkou činku nad hlavu.",
+      "ejemplo_es": "El halterófilo levanta la barra pesada por encima de la cabeza."
+    },
+    {
+      "palabra": "stopky",
+      "traduccion": "cronómetro",
+      "ipa": "/ˈstopkɪ/",
+      "aprox": "stopki",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "stopky",
+      "ejemplo": "Stopky měří přesný čas každého kola.",
+      "ejemplo_es": "El cronómetro mide el tiempo exacto de cada vuelta."
+    },
+    {
+      "palabra": "trénink",
+      "traduccion": "entrenamiento",
+      "ipa": "/ˈtrɛːnɪŋk/",
+      "aprox": "trenink",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "tréninky",
+      "ejemplo": "Intenzivní trénink začíná přesně v pět hodin.",
+      "ejemplo_es": "El entrenamiento intenso empieza exactamente a las cinco."
+    },
+    {
+      "palabra": "vytrvalost",
+      "traduccion": "resistencia / perseverancia",
+      "ipa": "/ˈvɪtrvalost/",
+      "aprox": "vitrvalost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vytrvalosti",
+      "ejemplo": "Vytrvalost pomáhá zvládnout všechny gramatické aspekty.",
+      "ejemplo_es": "La perseverancia ayuda a dominar todos los aspectos gramaticales."
+    },
+    {
+      "palabra": "vyčerpávající",
+      "traduccion": "agotador",
+      "ipa": "/ˈvɪtʃɛrpaːvajɪntsiː/",
+      "aprox": "vitcherpávaiyintsi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "To bylo opravdu vyčerpávající cvičení.",
+      "ejemplo_es": "Ese fue un ejercicio realmente agotador."
+    },
+    {
+      "palabra": "zlepšovat se",
+      "traduccion": "mejorar (reflexivo)",
+      "ipa": "/ˈzlɛpʃovat sɛ/",
+      "aprox": "zlepshovat se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zlepšovat se vyžaduje hodně trpělivosti.",
+      "ejemplo_es": "Mejorar requiere mucha paciencia."
+    },
+    {
+      "palabra": "překonat",
+      "traduccion": "superar",
+      "ipa": "/ˈpr̝̊ɛkonat/",
+      "aprox": "przhiekonat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíš překonat svůj vlastní strach.",
+      "ejemplo_es": "Tienes que superar tu propio miedo."
+    },
+    {
+      "palabra": "konzistence",
+      "traduccion": "constancia, consistencia",
+      "ipa": "/ˈkonzɪstɛntsɛ/",
+      "aprox": "konzistentse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "konzistence",
+      "ejemplo": "Klíčem k úspěchu je každodenní konzistence.",
+      "ejemplo_es": "La clave del éxito es la constancia diaria."
+    },
+    {
+      "palabra": "předvídat",
+      "traduccion": "prever, anticipar",
+      "ipa": "/ˈpr̝̊ɛdvɪdat/",
+      "aprox": "przhiedvidat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nelze předvídat každé zranění.",
+      "ejemplo_es": "No se puede prever cada lesión."
+    },
+    {
+      "palabra": "odhodlání",
+      "traduccion": "determinación",
+      "ipa": "/ˈodɦodlaːɲiː/",
+      "aprox": "odhodlanii",
+      "categoria": "Sustantivo",
+      "genero": "neuter",
+      "plural": "odhodlání",
+      "ejemplo": "Skvělé odhodlání pomohlo týmu vyhrát.",
+      "ejemplo_es": "La gran determinación ayudó al equipo a ganar."
+    }
+  ],
+  "glosario_extra": {
+    "spor": {
+      "traduccion": "disputa",
+      "ipa": "/spor/",
+      "aprox": "spor"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera jsme vyřešili tento problém.",
+      "es": "Ayer resolvimos este problema.",
+      "es_alt": [
+        "Ayer solucionamos este problema."
+      ],
+      "nota": "Uso de pasado perfecto con marcador temporal.",
+      "nativa": "Včera jsme to hned vyřešili.",
+      "nativa_es": "Ayer lo resolvimos de inmediato."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nakonec se situace zlepšila.",
+      "es": "Al final la situación mejoró.",
+      "es_alt": [
+        "A la postre la situación mejoró."
+      ],
+      "nota": "Conector nakonec al inicio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Výsledek byl velmi dobrý.",
+      "es": "El resultado fue muy bueno.",
+      "es_alt": [
+        "El resultado estuvo muy bien."
+      ],
+      "nota": "Sustantivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Odpověď je zcela jasná.",
+      "es": "La respuesta está completamente clara.",
+      "es_alt": [
+        "La respuesta es muy clara."
+      ],
+      "nota": "Estructura simple en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Problém už známe.",
+      "es": "Ya conocemos el problema.",
+      "es_alt": [
+        "Ya sabemos cuál es el problema."
+      ],
+      "nota": "Verbo en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zítra se rozhodneme o dalším kroku.",
+      "es": "Mañana decidiremos sobre el siguiente paso.",
+      "es_alt": [
+        "Mañana tomaremos una decisión sobre el siguiente paso."
+      ],
+      "nota": "Uso de futuro con aspecto perfecto.",
+      "nativa": "Zítra to rozsekneme.",
+      "nativa_es": "Mañana zanjaremos esto."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Možná to zkusíme ještě jednou.",
+      "es": "Quizás lo intentemos una vez más.",
+      "es_alt": [
+        "Tal vez lo probemos otra vez."
+      ],
+      "nota": "Expresión de probabilidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jistě to zvládnete bez chyby.",
+      "es": "Seguramente lo lograrán sin errores.",
+      "es_alt": [
+        "Seguro que lo conseguís sin fallos."
+      ],
+      "nota": "Tratamiento formal plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Důvod je pro nás neznámý.",
+      "es": "El motivo es desconocido para nosotros.",
+      "es_alt": [
+        "La razón nos es desconocida."
+      ],
+      "nota": "Adjetivo predicativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Otázka zůstává otevřená.",
+      "es": "La pregunta sigue abierta.",
+      "es_alt": [
+        "La cuestión permanece abierta."
+      ],
+      "nota": "Verbo zůstávat en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Přestože byla situace složitá, nakonec jsme vyhráli.",
+      "es": "Aunque la situación era complicada, al final ganamos.",
+      "es_alt": [
+        "A pesar de que la situación era difícil, al final vencimos."
+      ],
+      "nota": "Oración subordinada concesiva y conector.",
+      "nativa": "I když to bylo těžký, nakonec jsme vyhráli.",
+      "nativa_es": "Aunque estuvo difícil, al final ganamos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Změna přinese nové překvapení.",
+      "es": "El cambio traerá una nueva sorpresa.",
+      "es_alt": [
+        "La modificación traerá una nueva sorpresa."
+      ],
+      "nota": "Futuro simple con verbo imperfectivo/perfectivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pravda vyjde najevo v budoucnu.",
+      "es": "La verdad saldrá a la luz en el futuro.",
+      "es_alt": [
+        "La verdad se sabrá en el futuro."
+      ],
+      "nota": "Expresión idiomática con vyjít najevo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Každá chyba nás něco naučí.",
+      "es": "Cada error nos enseña algo.",
+      "es_alt": [
+        "Todo fallo nos enseña algo."
+      ],
+      "nota": "Futuro con valor general.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budoucnost ukáže správný směr.",
+      "es": "El futuro mostrará la dirección correcta.",
+      "es_alt": [
+        "El porvenir señalará el rumbo adecuado."
+      ],
+      "nota": "Sujeto abstracto y verbo de acción.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nakonec se všechno v dobré obrátí.",
+      "es": "Al final todo saldrá bien.",
+      "es_alt": [
+        "A la postre todo se tornará favorable."
+      ],
+      "nota": "Frase idiomática final.",
+      "nativa": "Všechno dobře dopadne.",
+      "nativa_es": "Todo saldrá bien."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para já ('yo') en pasado",
+      "frase_con_hueco": "Včera jsem to ___.",
+      "infinitivo": "vyřešit",
+      "palabra_objetivo": "vyřešil",
+      "solucion": "Včera jsem to vyřešil.",
+      "solucion_es": "Ayer lo resolví.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado masculino singular."
+    },
+    {
+      "prompt": "Conjuga para my ('nosotros') en futuro",
+      "frase_con_hueco": "Zítra se ___.",
+      "infinitivo": "rozhodnout",
+      "palabra_objetivo": "rozhodneme",
+      "solucion": "Zítra se rozhodneme.",
+      "solucion_es": "Mañana nos decidiremos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro perfecto en 1.ª persona plural."
+    },
+    {
+      "prompt": "Conjuga para ty ('tú') en pasado",
+      "frase_con_hueco": "___ jsi ten problém?",
+      "infinitivo": "vyřešit",
+      "palabra_objetivo": "Vyřešil",
+      "solucion": "Vyřešil jsi ten problém?",
+      "solucion_es": "¿Resolviste ese problema?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pregunta en pasado."
+    },
+    {
+      "prompt": "Conjuga para on ('él') en pasado",
+      "frase_con_hueco": "Nakonec všechno ___.",
+      "infinitivo": "vyřešit",
+      "palabra_objetivo": "vyřešil",
+      "solucion": "Nakonec všechno vyřešil.",
+      "solucion_es": "Al final él lo resolvió todo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado con sujeto tácito masculino."
+    },
+    {
+      "prompt": "Conjuga para oni ('ellos') en futuro",
+      "frase_con_hueco": "Oni se ___ zítra.",
+      "infinitivo": "rozhodnout",
+      "palabra_objetivo": "rozhodnou",
+      "solucion": "Oni se rozhodnou zítra.",
+      "solucion_es": "Ellos se decidirán mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro perfecto en 3.ª persona plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Včera jsem vyřešil problém.",
+      "orden": "Cambia la frase a futuro.",
+      "etiqueta": "Pasado → Futuro",
+      "solucion": "Zítra vyřeším problém.",
+      "solucion_es": "Mañana resolveré el problema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conversión de tiempo pasado a futuro perfecto.",
+      "version_nativa": "Zítra to vyřeším.",
+      "version_nativa_es": "Mañana lo resolveré."
+    },
+    {
+      "base": "Zítra se rozhodneme.",
+      "orden": "Cambia la frase a pasado.",
+      "etiqueta": "Futuro → Pasado",
+      "solucion": "Včera jsme se rozhodli.",
+      "solucion_es": "Ayer nos decidimos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conversión de futuro a pasado plural.",
+      "version_nativa": "Včera jsme se taky rozhodli.",
+      "version_nativa_es": "Ayer también nos decidimos."
+    },
+    {
+      "base": "Výsledek je dobrý.",
+      "orden": "Cambia la frase a pasado.",
+      "etiqueta": "Presente → Pasado",
+      "solucion": "Výsledek byl dobrý.",
+      "solucion_es": "El resultado fue bueno.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo 'být' cambia del presente 'je' al pasado 'byl'.",
+      "version_nativa": "Výsledek byl fakt dobrej.",
+      "version_nativa_es": "El resultado estuvo de verdad bien."
+    },
+    {
+      "base": "Zkusíme to znovu.",
+      "orden": "Cambia la frase a pasado.",
+      "etiqueta": "Futuro → Pasado",
+      "solucion": "Zkusili jsme to znovu.",
+      "solucion_es": "Lo intentamos otra vez.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo perfecto pasa de forma futura a pasada.",
+      "version_nativa": "Zkusili jsme to znova.",
+      "version_nativa_es": "Lo probamos otra vez."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo resolví el problema ayer.",
+          "pista_es": "pasado, já",
+          "solucion": "Včera jsem vyřešil problém.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros resolvimos el problema ayer.",
+          "pista_es": "pasado, my",
+          "solucion": "Včera jsme vyřešili problém.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros decidiremos mañana.",
+          "pista_es": "futuro, my",
+          "solucion": "Zítra se rozhodneme.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Quizás lo intentemos de nuevo.",
+          "pista_es": "možná, my",
+          "solucion": "Možná to zkusíme znovu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un colega sobre cómo resolver una situación complicada en el trabajo y tomar una decisión.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que ayer resolviste el problema principal.",
+        "keywords": [
+          "včera",
+          "vyřešil",
+          "problém"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que mañana os decidiréis sobre el siguiente paso.",
+        "keywords": [
+          "zítra",
+          "rozhodneme"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye que al final todo saldrá bien.",
+        "keywords": [
+          "nakonec",
+          "dobře"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Jaká je aktuální situace v práci?",
+    "turnos_locales": [
+      "Včera jsem vyřešil hlavní problém.",
+      "Zítra se rozhodneme o dalším kroku.",
+      "Nakonec to bude dobré. Měj se!"
+    ],
+    "ejemplo_nativo": "Včera jsem vyřešil hlavní problém, zítra se rozhodneme o dalším kroku a nakonec to bude dobré.",
+    "ejemplo_nativo_es": "Ayer resolví el problema principal, mañana nos decidiremos sobre el siguiente paso y al final estará bien."
+  },
+  "nodos": [
+    {
+      "id": "cs-u48-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u48-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u48-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u48-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u48-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un colega sobre cómo resolver una situación complicada en el trabajo y tomar una decisión.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que ayer resolviste el problema principal.",
+            "keywords": [
+              "včera",
+              "vyřešil",
+              "problém"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que mañana os decidiréis sobre el siguiente paso.",
+            "keywords": [
+              "zítra",
+              "rozhodneme"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye que al final todo saldrá bien.",
+            "keywords": [
+              "nakonec",
+              "dobře"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Jaká je aktuální situace v práci?",
+        "turnos_locales": [
+          "Včera jsem vyřešil hlavní problém.",
+          "Zítra se rozhodneme o dalším kroku.",
+          "Nakonec to bude dobré. Měj se!"
+        ],
+        "ejemplo_nativo": "Včera jsem vyřešil hlavní problém, zítra se rozhodneme o dalším kroku a nakonec to bude dobré.",
+        "ejemplo_nativo_es": "Ayer resolví el problema principal, mañana nos decidiremos sobre el siguiente paso y al final estará bien."
+      }
+    }
+  ]
+}

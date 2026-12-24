@@ -1,0 +1,790 @@
+{
+  "id": "fr-u53",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 53: Conditionnel passé y reproches / arrepentimientos",
+  "titulo_i18n": {
+    "es": "Unidad 53: Conditionnel passé y reproches / arrepentimientos",
+    "en": "Unit 53: Past Conditional & Reproaches / Regrets",
+    "cs": "Jednotka 53: Minulý kondicionál a výčitky / lítost"
+  },
+  "descripcion": "Expresa arrepentimientos y reproches pasados con el conditionnel passé.",
+  "descripcion_i18n": {
+    "es": "Expresa arrepentimientos y reproches pasados con el conditionnel passé.",
+    "en": "Express past regrets and reproaches with the past conditional.",
+    "cs": "Vyjadřujte minulé lítosti a výčitky pomocí minulého kondicionálu."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "El conditionnel passé se forma con el auxiliar 'avoir' o 'être' en condicional simple (j'aurais, je serais) más el participio pasado. Se usa para reproches y arrepentimientos sobre hechos pasados.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Estructura base con j'aurais dû",
+        "formula": "j'aurais / tu aurais + dû + infinitivo",
+        "ejemplos": [
+          "J'aurais dû écouter tes conseils. (Debería haber escuchado tus consejos.)",
+          "Tu aurais dû vérifier avant. (Deberías haberlo comprobado antes.)"
+        ],
+        "excepcion": "El verbo 'devoir' siempre precede al verbo principal en infinitivo."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Hipótesis y reproches con tu aurais pu",
+        "formula": "tu aurais pu + infinitivo",
+        "ejemplos": [
+          "Tu aurais pu prévenir plus tôt. (Podrías haber avisado antes.)",
+          "Elle aurait pu refuser cette offre. (Ella podría haber rechazado esta oferta.)"
+        ],
+        "excepcion": "El verbo 'pouvoir' indica capacidad pasada no utilizada."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Hipótesis irreales con si j'avais su",
+        "formula": "si + plus-que-parfait + conditionnel passé",
+        "ejemplos": [
+          "Si j'avais su, je serais resté chez moi. (Si lo hubiera sabido, me habría quedado en casa.)",
+          "S'il était venu, nous aurions gagné. (Si hubiera venido, habríamos ganado.)"
+        ],
+        "excepcion": "La cláusula condicional requiere el plus-que-parfait tras 'si'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pourtant",
+        "funcion": "Indica contraste o oposición inesperada",
+        "uso": "Pourtant, tu aurais dû savoir la vérité."
+      },
+      {
+        "palabra": "davantage",
+        "funcion": "Indica mayor cantidad o grado",
+        "uso": "Il aurait fallu travailler davantage."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "devoir",
+      "traduccion": "deber",
+      "tiempo": "Conditionnel passé",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "j'aurais dû",
+          "ejemplo": "J'aurais dû partir plus tôt.",
+          "ejemplo_es": "Debería haberme marchado antes."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "tu aurais dû",
+          "ejemplo": "Tu aurais dû m'appeler.",
+          "ejemplo_es": "Deberías haberme llamado."
+        },
+        {
+          "persona": "il / elle (él / ella)",
+          "forma": "il aurait dû",
+          "ejemplo": "Il aurait dû signer le contrat.",
+          "ejemplo_es": "Él debería haber firmado el contrato."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "nous aurions dû",
+          "ejemplo": "Nous aurions dû réserver.",
+          "ejemplo_es": "Deberíamos haber reservado."
+        },
+        {
+          "persona": "vous (vosotros)",
+          "forma": "vous auriez dû",
+          "ejemplo": "Vous auriez dû patienter.",
+          "ejemplo_es": "Deberíais haber esperado."
+        },
+        {
+          "persona": "ils / elles (ellos / ellas)",
+          "forma": "ils auraient dû",
+          "ejemplo": "Ils auraient dû arriver à l'heure.",
+          "ejemplo_es": "Ellos deberían haber llegado a la hora."
+        }
+      ]
+    },
+    {
+      "infinitivo": "pouvoir",
+      "traduccion": "poder",
+      "tiempo": "Conditionnel passé",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "forma": "j'aurais pu",
+          "ejemplo": "J'aurais pu faire un effort.",
+          "ejemplo_es": "Podría haber hecho un esfuerzo."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "tu aurais pu",
+          "ejemplo": "Tu aurais pu m'aider un peu.",
+          "ejemplo_es": "Podrías haberme ayudado un poco."
+        },
+        {
+          "persona": "il / elle (él / ella)",
+          "forma": "elle aurait pu",
+          "ejemplo": "Elle aurait pu dire la vérité.",
+          "ejemplo_es": "Ella podría haber dicho la verdad."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "nous aurions pu",
+          "ejemplo": "Nous aurions pu gagner ce match.",
+          "ejemplo_es": "Habríamos podido ganar este partido."
+        },
+        {
+          "persona": "vous (vosotros)",
+          "forma": "vous auriez pu",
+          "ejemplo": "Vous auriez pu prévenir la veille.",
+          "ejemplo_es": "Habríais podido avisar el día anterior."
+        },
+        {
+          "persona": "ils / elles (ellos / ellas)",
+          "forma": "ils auraient pu",
+          "ejemplo": "Ils auraient pu participer davantage.",
+          "ejemplo_es": "Ellos podrían haber participado más."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "le regret",
+      "traduccion": "el arrepentimiento",
+      "ipa": "/lə ʁə.ɡʁɛ/",
+      "aprox": "luh ruh-gret",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les regrets",
+      "ejemplo": "Le regret arrive souvent trop tard dans la vie.",
+      "ejemplo_es": "El arrepentimiento llega a menudo demasiado tarde en la vida."
+    },
+    {
+      "palabra": "l'erreur",
+      "traduccion": "el error",
+      "ipa": "/l‿ɛ.ʁœʁ/",
+      "aprox": "leh-rur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les erreurs",
+      "ejemplo": "Je ne veux pas commettre l'erreur de signer sans lire.",
+      "ejemplo_es": "No quiero cometer el error de firmar sin leer."
+    },
+    {
+      "palabra": "l'opportunité",
+      "traduccion": "la oportunidad",
+      "ipa": "/l‿ɔ.pɔʁ.ty.ni.te/",
+      "aprox": "lo-por-tiu-ni-te",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les opportunités",
+      "ejemplo": "L'opportunité s'est présentée au mauvais moment.",
+      "ejemplo_es": "La oportunidad se presentó en el mal momento."
+    },
+    {
+      "palabra": "le malentendu",
+      "traduccion": "el malentendido",
+      "ipa": "/lə ma.lɑ̃.ty.dy/",
+      "aprox": "luh ma-lan-tiu-di",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les malentendus",
+      "ejemplo": "Le malentendu entre nous a gâché la soirée.",
+      "ejemplo_es": "El malentendido entre nosotros arruinó la velada."
+    },
+    {
+      "palabra": "la franchise",
+      "traduccion": "la franqueza",
+      "ipa": "/la fʁɑ̃.ʃiz/",
+      "aprox": "la fran-shiz",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les franchises",
+      "ejemplo": "La franchise est indispensable pour avancer.",
+      "ejemplo_es": "La franqueza es indispensable para avanzar."
+    },
+    {
+      "palabra": "fulminer",
+      "traduccion": "fulminar (cargarse de ira)",
+      "ipa": "/fyl.mi.ne/",
+      "aprox": "fil-mi-nei",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut éviter de fulminer pour si peu.",
+      "ejemplo_es": "Hay que evitar fulminar por tan poco."
+    },
+    {
+      "palabra": "le remords",
+      "traduccion": "el remordimiento",
+      "ipa": "/lə ʁə.mɔʁ/",
+      "aprox": "luh ruh-mor",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les remords",
+      "ejemplo": "Le remords ronge l'esprit des coupables.",
+      "ejemplo_es": "El remordimiento roe la mente de los culpables."
+    },
+    {
+      "palabra": "l'échec",
+      "traduccion": "el fracaso",
+      "ipa": "/l‿e.ʃɛk/",
+      "aprox": "lei-shek",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les échecs",
+      "ejemplo": "L'échec nous enseigne souvent plus que le succès.",
+      "ejemplo_es": "El fracaso a menudo nos enseña más que el éxito."
+    },
+    {
+      "palabra": "le reproche",
+      "traduccion": "el reproche",
+      "ipa": "/lə ʁə.pʁɔʃ/",
+      "aprox": "luh ruh-prosh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les reproches",
+      "ejemplo": "Le reproche constant ne sert absolument à rien.",
+      "ejemplo_es": "El reproche constante no sirve absolutamente para nada."
+    },
+    {
+      "palabra": "le compromis",
+      "traduccion": "el compromiso (acuerdo)",
+      "ipa": "/lə kɔ̃.pʁɔ.mi/",
+      "aprox": "luh kon-pro-mi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les compromis",
+      "ejemplo": "Ils doivent trouver le compromis avant la fin de la réunion.",
+      "ejemplo_es": "Deben encontrar el compromiso antes de que termine la reunión."
+    },
+    {
+      "palabra": "la négligence",
+      "traduccion": "la negligencia",
+      "ipa": "/la ne.ɡli.ʒɑ̃s/",
+      "aprox": "la neg-li-zhans",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les négligences",
+      "ejemplo": "Il faut éviter la négligence dans ce type de travail.",
+      "ejemplo_es": "Hay que evitar la negligencia en este tipo de trabajo."
+    },
+    {
+      "palabra": "le soupçon",
+      "traduccion": "la sospecha",
+      "ipa": "/lə su.psɔ̃/",
+      "aprox": "luh su-pson",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les soupçons",
+      "ejemplo": "Le soupçon a détruit leur amitié de longue date.",
+      "ejemplo_es": "La sospecha destruyó su amistad de larga fecha."
+    },
+    {
+      "palabra": "dissimuler",
+      "traduccion": "disimular",
+      "ipa": "/di.si.my.le/",
+      "aprox": "di-si-miu-lei",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il ne faut jamais dissimuler la vérité.",
+      "ejemplo_es": "Nunca hay que disimular la verdad."
+    },
+    {
+      "palabra": "la lucidité",
+      "traduccion": "la lucidez",
+      "ipa": "/la ly.si.di.te/",
+      "aprox": "la liu-si-di-te",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les lucidités",
+      "ejemplo": "La lucidité manquait cruellement dans cette affaire.",
+      "ejemplo_es": "La lucidez faltaba cruelmente en este asunto."
+    },
+    {
+      "palabra": "le discernement",
+      "traduccion": "el discernimiento",
+      "ipa": "/lə di.sɛʁ.nə.mɑ̃/",
+      "aprox": "luh di-ser-nuh-man",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les discernements",
+      "ejemplo": "Le discernement permet de choisir la bonne voie.",
+      "ejemplo_es": "El discernimiento permite elegir el buen camino."
+    },
+    {
+      "palabra": "l'aveu",
+      "traduccion": "la confesión",
+      "ipa": "/l‿a.vø/",
+      "aprox": "la-vö",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les aveux",
+      "ejemplo": "Il a signé l'aveu devant le juge.",
+      "ejemplo_es": "Él firmó la confesión ante el juez."
+    },
+    {
+      "palabra": "davantage",
+      "traduccion": "más / aún más",
+      "ipa": "/da.vɑ̃.taʒ/",
+      "aprox": "da-van-tazh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il aurait fallu réfléchir davantage avant d'agir.",
+      "ejemplo_es": "Habría hecho falta reflexionar más antes de actuar."
+    }
+  ],
+  "glosario_extra": {
+    "tard": {
+      "traduccion": "tarde",
+      "ipa": "/taʁ/",
+      "aprox": "tar"
+    },
+    "hier": {
+      "traduccion": "ayer",
+      "ipa": "/jɛʁ/",
+      "aprox": "yer"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'aurais dû écouter tes précieux conseils.",
+      "es": "Debería haber escuchado tus valiosos consejos.",
+      "es_alt": [
+        "Tendría que haber escuchado tus consejos valiosos."
+      ],
+      "nota": "Uso típico de j'aurais dû para expresar arrepentimiento personal.",
+      "nativa": "J'aurais dû t'écouter, franchement.",
+      "nativa_es": "Debería haberte escuchado, francamente."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu aurais dû éviter cette erreur monumentale.",
+      "es": "Deberías haber evitado este error monumental.",
+      "es_alt": [
+        "Tendrías que haber evitado este error enorme."
+      ],
+      "nota": "Reproche directo usando tu aurais dû y el vocabulario de la unidad.",
+      "nativa": "T'aurais dû faire gaffe à cette erreur.",
+      "nativa_es": "Tendrías que haber tenido cuidado con este error."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pourtant, nous aurions dû saisir cette opportunité.",
+      "es": "Sin embargo, deberíamos haber aprovechado esta oportunidad.",
+      "es_alt": [
+        "No obstante, tendríamos que haber tomado esta oportunidad."
+      ],
+      "nota": "Combinación de conector y conditionnel passé.",
+      "nativa": "On aurait dû saisir l'occase, franchement.",
+      "nativa_es": "Habríamos tenido que aprovechar la ocasión, francamente."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il aurait dû clarifier ce malentendu immédiatement.",
+      "es": "Él debería haber aclarado este malentendido inmediatamente.",
+      "es_alt": [
+        "Él tendría que haber aclarado este malentendido al instante."
+      ],
+      "nota": "Tercera persona del singular en pasado condicional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous auriez dû faire preuve de plus de franchise.",
+      "es": "Vosotros deberíais haber demostrado más franqueza.",
+      "es_alt": [
+        "Ustedes habrían tenido que mostrar más franqueza."
+      ],
+      "nota": "Tratamiento de cortesía o plural con vous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu aurais pu m'éviter ce terrible remords.",
+      "es": "Podrías haberme evitado este terrible remordimiento.",
+      "es_alt": [
+        "Habrías podido ahorrarme este remordimiento terrible."
+      ],
+      "nota": "Uso de tu aurais pu para reprochar falta de apoyo.",
+      "nativa": "T'aurais pu zapper ce remords.",
+      "nativa_es": "Podrías haberte saltado este remordimiento."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle aurait pu prévenir avant cet échec total.",
+      "es": "Ella podría haber avisado antes de este fracaso total.",
+      "es_alt": [
+        "Ella habría podido avisar antes del fracaso absoluto."
+      ],
+      "nota": "Estructura con pouvoir en pasado condicional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous aurions pu trouver un compromis équitable.",
+      "es": "Habríamos podido encontrar un compromiso justo.",
+      "es_alt": [
+        "Nosotros podríamos haber hallado un acuerdo equitativo."
+      ],
+      "nota": "Primera persona del plural con nous aurions pu.",
+      "nativa": "On aurait pu négocier un compromis sympa.",
+      "nativa_es": "Habríamos podido negociar un compromiso agradable."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous auriez pu éviter cette grave négligence.",
+      "es": "Habríais podido evitar esta grave negligencia.",
+      "es_alt": [
+        "Ustedes podrían haber evitado esta negligencia seria."
+      ],
+      "nota": "Reproche formal sobre un descuido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ils auraient pu dissimuler leurs soupçons déplacés.",
+      "es": "Ellos podrían haber disimulado sus sospechas fuera de lugar.",
+      "es_alt": [
+        "Ellos habrían podido ocultar sus sospechas inoportunas."
+      ],
+      "nota": "Uso de dissimuler y soupçon en una frase compleja.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si j'avais su, j'aurais fait preuve de plus de lucidité.",
+      "es": "Si lo hubiera sabido, habría demostrado más lucidez.",
+      "es_alt": [
+        "De haberlo sabido, habría tenido más lucidez."
+      ],
+      "nota": "Estructura condicional clásica con plus-que-parfait y conditionnel passé.",
+      "nativa": "Si j'avais su, j'aurais été plus lucide.",
+      "nativa_es": "Si lo hubiera sabido, habría sido más lúcido."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si tu avais eu davantage de discernement, tu n'aurais pas fulminé.",
+      "es": "Si hubieras tenido más discernimiento, no habrías fulminado.",
+      "es_alt": [
+        "Si hubieras tenido mayor discernimiento, no te habrías enojado tanto."
+      ],
+      "nota": "Hipótesis pasada con negación en la consecuencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "S'il avait fait cet aveu, nous aurions évité l'échec.",
+      "es": "Si él hubiera hecho esta confesión, habríamos evitado el fracaso.",
+      "es_alt": [
+        "De haber hecho esta confesión, habríamos evitado el fracaso."
+      ],
+      "nota": "Conexión entre el aveu y el éxito o fracaso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si vous aviez écouté mon conseil, vous n'auriez pas eu de regrets.",
+      "es": "Si hubierais escuchado mi consejo, no habríais tenido arrepentimientos.",
+      "es_alt": [
+        "Si usted hubiera escuchado mi consejo, no habría tenido remordimientos."
+      ],
+      "nota": "Consecuencia directa de ignorar advertencias pasadas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si elles avaient su la vérité, elles auraient agi différemment.",
+      "es": "Si ellas hubieran sabido la verdad, habrían actuado de manera diferente.",
+      "es_alt": [
+        "De haber conocido la verdad, habrían obrado de otro modo."
+      ],
+      "nota": "Femenino plural en la condición hipotética.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si j'avais écouté mon intuition, j'aurais évité ce malentendu.",
+      "es": "Si hubiera escuchado mi intuición, habría evitado este malentendido.",
+      "es_alt": [
+        "De haber seguido mi intuición, me habría ahorrado este malentendido."
+      ],
+      "nota": "Síntesis perfecta de hipótesis y vocabulario de la unidad.",
+      "nativa": "Si j'avais écouté mon sexto, j'aurais évité le quiproquo.",
+      "nativa_es": "Si hubiera seguido mi sexto sentido, habría evitado el malentendido."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para je (yo) el verbo devoir en conditionnel passé",
+      "frase_con_hueco": "___ dû partir plus tôt.",
+      "infinitivo": "devoir",
+      "palabra_objetivo": "j'aurais",
+      "solucion": "J'aurais dû partir plus tôt.",
+      "solucion_es": "Debería haberme marchado antes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del auxiliar avoir en condicional con el participio dû."
+    },
+    {
+      "prompt": "Conjuga para tu (tú) el verbo pouvoir en conditionnel passé",
+      "frase_con_hueco": "Tu ___ pu m'aider un peu.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "aurais",
+      "solucion": "Tu aurais pu m'aider un peu.",
+      "solucion_es": "Podrías haberme ayudado un poco.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pouvoir forma su conditionnel passé con aurais."
+    },
+    {
+      "prompt": "Conjuga para nous (nosotros) el verbo devoir en conditionnel passé",
+      "frase_con_hueco": "Nous ___ dû prévoir cette situation.",
+      "infinitivo": "devoir",
+      "palabra_objetivo": "aurions",
+      "solucion": "Nous aurions dû prévoir cette situation.",
+      "solucion_es": "Deberíamos haber previsto esta situación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural del condicional de avoir."
+    },
+    {
+      "prompt": "Conjuga para vous (vosotros) el verbo pouvoir en conditionnel passé",
+      "frase_con_hueco": "Vous ___ pu arriver à l'heure.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "auriez",
+      "solucion": "Vous auriez pu arriver à l'heure.",
+      "solucion_es": "Habríais podido llegar a la hora.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural con auriez."
+    },
+    {
+      "prompt": "Conjuga para il (él) el verbo devoir en conditionnel passé",
+      "frase_con_hueco": "Il ___ dû signer le document.",
+      "infinitivo": "devoir",
+      "palabra_objetivo": "aurait",
+      "solucion": "Il aurait dû signer le document.",
+      "solucion_es": "Él debería haber firmado el documento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular con aurait."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Tu aurais dû écouter mes conseils.",
+      "orden": "Pasa la frase a la negación",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu n'aurais pas dû écouter mes conseils.",
+      "solucion_es": "No deberías haber escuchado mis consejos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne ... pas envuelve al auxiliar (n'aurais pas).",
+      "version_nativa": "T'aurais pas dû écouter mes conseils.",
+      "version_nativa_es": "No tendrías que haber escuchado mis consejos."
+    },
+    {
+      "base": "J'aurais pu éviter cette erreur.",
+      "orden": "Cambia el sujeto de je a nous",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous aurions pu éviter cette erreur.",
+      "solucion_es": "Habríamos podido evitar este error.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar cambia de aurais a aurions según el sujeto.",
+      "version_nativa": "On aurait pu éviter cette erreur.",
+      "version_nativa_es": "Habríamos podido evitar este error."
+    },
+    {
+      "base": "Il aurait dû dire la vérité.",
+      "orden": "Pasa la frase a la interrogativa por inversión",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Aurait-il dû dire la vérité ?",
+      "solucion_es": "¿Debería haber dicho la verdad?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión del auxiliar y el pronombre en conditionnel passé.",
+      "version_nativa": "Il aurait dû dire la vérité, non ?",
+      "version_nativa_es": "Él debería haber dicho la verdad, ¿no?"
+    },
+    {
+      "base": "Tu aurais pu prévenir plus tôt.",
+      "orden": "Pasa la frase a la negación",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu n'aurais pas pu prévenir plus tôt.",
+      "solucion_es": "No habrías podido avisar antes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de ne ... pas alrededor de aurais.",
+      "version_nativa": "T'aurais pas pu prévenir plus tôt ?",
+      "version_nativa_es": "¿No habrías podido avisar antes?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo debería haber hablado",
+          "pista_es": "devoir (je)",
+          "solucion": "j'aurais dû parler",
+          "soluciones_alternativas": [],
+          "version_nativa": "j'aurais dû parler",
+          "version_nativa_es": "Debería haber hablado"
+        },
+        {
+          "prompt_es": "Tú deberías haber hablado",
+          "pista_es": "devoir (tu)",
+          "solucion": "tu aurais dû parler",
+          "soluciones_alternativas": [],
+          "version_nativa": "t'aurais dû parler",
+          "version_nativa_es": "Tendrías que haber hablado"
+        },
+        {
+          "prompt_es": "Nosotros habríamos podido hablar",
+          "pista_es": "pouvoir (nous)",
+          "solucion": "nous aurions pu parler",
+          "soluciones_alternativas": [],
+          "version_nativa": "on aurait pu parler",
+          "version_nativa_es": "Habríamos podido hablar"
+        },
+        {
+          "prompt_es": "Vosotros no habríais podido hablar",
+          "pista_es": "pouvoir (vous, negación)",
+          "solucion": "vous n'auriez pas pu parler",
+          "soluciones_alternativas": [],
+          "version_nativa": "vous n'auriez pas pu parler",
+          "version_nativa_es": "No habríais podido hablar"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discute con un compañero sobre un error del pasado y los arrepentimientos consiguientes.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Manifiesta un arrepentimiento usando j'aurais dû.",
+        "keywords": [
+          "j'aurais dû",
+          "regret"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Haz un reproche utilizando tu aurais pu.",
+        "keywords": [
+          "tu aurais pu",
+          "erreur"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Plantea una hipótesis con si j'avais su.",
+        "keywords": [
+          "si j'avais su",
+          "lucidité"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Qu'est-ce que tu penses de nos erreurs d'hier ?",
+    "turnos_locales": [
+      "J'aurais dû réfléchir davantage avant d'agir.",
+      "Tu aurais pu m'avertir pour éviter ce malentendu.",
+      "Si j'avais su, j'aurais agi avec plus de discernement."
+    ],
+    "ejemplo_nativo": "Si j'avais su toute la vérité, j'aurais pris une autre décision.",
+    "ejemplo_nativo_es": "Si hubiera sabido toda la verdad, habría tomado otra decisión."
+  },
+  "nodos": [
+    {
+      "id": "fr-u53-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u53-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u53-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u53-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u53-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discute con un compañero sobre un error del pasado y los arrepentimientos consiguientes.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Manifiesta un arrepentimiento usando j'aurais dû.",
+            "keywords": [
+              "j'aurais dû",
+              "regret"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Haz un reproche utilizando tu aurais pu.",
+            "keywords": [
+              "tu aurais pu",
+              "erreur"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Plantea una hipótesis con si j'avais su.",
+            "keywords": [
+              "si j'avais su",
+              "lucidité"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Qu'est-ce que tu penses de nos erreurs d'hier ?",
+        "turnos_locales": [
+          "J'aurais dû réfléchir davantage avant d'agir.",
+          "Tu aurais pu m'avertir pour éviter ce malentendu.",
+          "Si j'avais su, j'aurais agi avec plus de discernement."
+        ],
+        "ejemplo_nativo": "Si j'avais su toute la vérité, j'aurais pris une autre décision.",
+        "ejemplo_nativo_es": "Si hubiera sabido toda la verdad, habría tomado otra decisión."
+      }
+    }
+  ]
+}

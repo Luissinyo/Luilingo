@@ -1,0 +1,690 @@
+{
+  "id": "cs-u49",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 49: Conectores de causa, contraste y condición",
+  "titulo_i18n": {
+    "es": "Unidad 49: Conectores de causa, contraste y condición",
+    "en": "Unit 49: Connectors of cause, contrast and condition",
+    "cs": "Jednotka 49: Spojky příčiny, kontrastu a podmínky"
+  },
+  "descripcion": "Domina porque, aunque y las estructuras condicionales avanzadas en checo.",
+  "descripcion_i18n": {
+    "es": "Domina porque, aunque y las estructuras condicionales avanzadas en checo.",
+    "en": "Master because, although, and advanced conditional structures in Czech.",
+    "cs": "Zvládněte spojky protože, i když a pokročilé podmínkové věty v češtině."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utiliza conectores lógicos para unir oraciones complejas. 'Protože' explica causas directas, mientras que 'i když' y 'přestože' introducen contrastes y concesiones naturales.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Causa y razón con protože",
+        "formula": "Cláusula principal + protože + cláusula subordinada",
+        "ejemplos": [
+          "Jdu domů, protože prší. (Voy a casa porque llueve.)",
+          "Studuji češtinu, protože je krásná. (Estudio checo porque es hermoso.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Contraste con i když y přestože",
+        "formula": "I když / Přestože + cláusula, cláusula principal",
+        "ejemplos": [
+          "I když prší, jdu ven. (Aunque llueve, salgo.)",
+          "Přestože je unavený, pracuje. (Aunque está cansado, trabaja.)"
+        ],
+        "excepcion": "Přestože es ligeramente más formal que i když."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Condición y finalidad con kdyby y aby",
+        "formula": "Kdyby (condición irreal) / Aby (finalidad) + verbo",
+        "ejemplos": "Kdybych měl peníze, koupil bych to. (Si tuviera dinero, lo compraría.)",
+        "excepcion": "Aby requiere que el sujeto de ambas cláusulas sea diferente o tenga un propósito claro."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "protože",
+        "funcion": "porque",
+        "uso": "Nevím to, protože jsem tam nebyl."
+      },
+      {
+        "palabra": "přestože",
+        "funcion": "a pesar de que / aunque",
+        "uso": "Přestože nemám čas, pomůžu vám."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "myslet si",
+      "traduccion": "pensar / opinar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "myslím si",
+          "ejemplo": "Myslím si, že to je pravda.",
+          "ejemplo_es": "Pienso que eso es verdad."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "myslíš si",
+          "ejemplo": "Co si myslíš o tomto filmu?",
+          "ejemplo_es": "Qué piensas de esta película?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "zůstat",
+      "traduccion": "quedarse",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc.)",
+          "forma": "zůstal jsem",
+          "ejemplo": "Zůstal jsem doma, protože pršelo.",
+          "ejemplo_es": "Me quedé en casa porque llovía."
+        },
+        {
+          "persona": "Já (yo, fem.)",
+          "forma": "zůstala jsem",
+          "ejemplo": "Zůstala jsem v kanceláři déle.",
+          "ejemplo_es": "Me quedé en la oficina más tiempo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "i když",
+      "traduccion": "aunque",
+      "ipa": "/iː k들eʃ/",
+      "aprox": "i kdesh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I když prší, jdeme ven.",
+      "ejemplo_es": "Aunque llueve, salimos."
+    },
+    {
+      "palabra": "kdyby",
+      "traduccion": "si (condicional)",
+      "ipa": "/ˈɡdɪbɪ/",
+      "aprox": "gdibi",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdyby měl čas, pomohl by.",
+      "ejemplo_es": "Si él tuviera tiempo, ayudaría."
+    },
+    {
+      "palabra": "aby",
+      "traduccion": "para que",
+      "ipa": "/ˈabɪ/",
+      "aprox": "abi",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pracuji tvrdě, aby se měl dobře.",
+      "ejemplo_es": "Trabajo duro para que esté bien."
+    },
+    {
+      "palabra": "snaha",
+      "traduccion": "esfuerzo",
+      "ipa": "/ˈsnaha/",
+      "aprox": "snaha",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "snahy",
+      "ejemplo": "Snaha je vidět.",
+      "ejemplo_es": "El esfuerzo se nota."
+    },
+    {
+      "palabra": "význam",
+      "traduccion": "significado / importancia",
+      "ipa": "/ˈviːzmam/",
+      "aprox": "vizmam",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "významy",
+      "ejemplo": "Význam je jasný.",
+      "ejemplo_es": "El significado es claro."
+    },
+    {
+      "palabra": "příčina",
+      "traduccion": "causa",
+      "ipa": "/ˈpr̝iːt͡ʃɪna/",
+      "aprox": "prichina",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "příčiny",
+      "ejemplo": "Příčina je neznámá.",
+      "ejemplo_es": "La causa es desconocida."
+    },
+    {
+      "palabra": "následek",
+      "traduccion": "consecuencia",
+      "ipa": "/ˈnaːslɛdɛk/",
+      "aprox": "nasledek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "následky",
+      "ejemplo": "Následek špatného rozhodnutí bude viditelný zítra.",
+      "ejemplo_es": "La consecuencia de la mala decisión será visible mañana."
+    },
+    {
+      "palabra": "rozpor",
+      "traduccion": "contraste / contradicción",
+      "ipa": "/ˈrozpor/",
+      "aprox": "rozpor",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "rozpory",
+      "ejemplo": "Zřejmý rozpor mezi daty způsobí zpoždění projektu.",
+      "ejemplo_es": "El contraste evidente entre los datos causará un retraso en el proyecto."
+    },
+    {
+      "palabra": "jelikož",
+      "traduccion": "puesto que / ya que",
+      "ipa": "/ˈjɛlɪkoʃ/",
+      "aprox": "jelikoz",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jelikož selhal hlavní server, administrátor restartuje systém.",
+      "ejemplo_es": "Puesto que falló el servidor principal, el administrador reinicia el sistema."
+    },
+    {
+      "palabra": "za předpokladu",
+      "traduccion": "a condición de que / bajo el supuesto de",
+      "ipa": "/za ˈpr̝ɛdpokladu/",
+      "aprox": "za prsedpokladu",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Za předpokladu schválení rozpočtu ředitel podepíše kontrakt.",
+      "ejemplo_es": "A condición de que se apruebe el presupuesto, el director firmará el contrato."
+    },
+    {
+      "palabra": "naopak",
+      "traduccion": "por el contrario",
+      "ipa": "/ˈnaopal/",
+      "aprox": "naopak",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tento materiál není drahý, naopak stojí velmi málo.",
+      "ejemplo_es": "Este material no es caro; por el contrario, cuesta muy poco."
+    },
+    {
+      "palabra": "začínat",
+      "traduccion": "comenzar / iniciar",
+      "ipa": "/ˈzaTʃiːnat/",
+      "aprox": "zachinat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu začínat novou fázi výzkumu hned zítra ráno.",
+      "ejemplo_es": "Comenzaré una nueva fase de investigación mañana mismo por la mañana."
+    },
+    {
+      "palabra": "podmiňovat",
+      "traduccion": "condicionar",
+      "ipa": "/ˈpodmiɲovat/",
+      "aprox": "podminsuovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu podmiňovat podpis smlouvy dodáním všech dokumentů.",
+      "ejemplo_es": "Condicionaré la firma del contrato a la entrega de todos los documentos."
+    }
+  ],
+  "glosario_extra": {
+    "jasný": {
+      "traduccion": "claro",
+      "ipa": "/ˈjasniː/",
+      "aprox": "yasni"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Zůstal jsem doma, protože pršelo.",
+      "es": "Me quedé en casa porque llovía.",
+      "es_alt": [
+        "Me quedé en casa porque estaba lloviendo."
+      ],
+      "nota": "Uso de 'protože' para introducir una causa.",
+      "nativa": "Zůstal jsem doma, protože chcalo.",
+      "nativa_es": "Me quedé en casa porque llovía a cántaros (coloquial)."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Důvod je jednoduchý, protože nemám čas.",
+      "es": "El motivo es simple porque no tengo tiempo.",
+      "es_alt": [
+        "La razón es simple porque no tengo tiempo."
+      ],
+      "nota": "Conexión directa entre un sustantivo y la causa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Výsledek je dobrý, protože snaha byla velká.",
+      "es": "El resultado es bueno porque el esfuerzo fue grande.",
+      "es_alt": [
+        "El resultado es bueno porque hubo mucho esfuerzo."
+      ],
+      "nota": "Combinando vocabulario de resultados.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Otázka je těžká, protože situace je složitá.",
+      "es": "La pregunta es difícil porque la situación es compleja.",
+      "es_alt": [
+        "La pregunta es difícil porque la situación es complicada."
+      ],
+      "nota": "Estructura causal estándar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Odpověď je správná, protože záměr byl dobrý.",
+      "es": "La respuesta es correcta porque la intención era buena.",
+      "es_alt": [
+        "La respuesta es correcta porque la intención fue buena."
+      ],
+      "nota": "Causa y justificación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I když prší, jdu ven.",
+      "es": "Aunque llueve, salgo.",
+      "es_alt": [
+        "Aunque está lloviendo, salgo fuera."
+      ],
+      "nota": "Uso de 'i když' para concesión.",
+      "nativa": "I když prší, valím ven.",
+      "nativa_es": "Aunque llueve, me largo afuera."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Přestože je zima, slunce svítí.",
+      "es": "A pesar de que hace frío, el sol brilla.",
+      "es_alt": [
+        "Aunque hace frío, brilla el sol."
+      ],
+      "nota": "Conector más formal 'přestože'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Problém je velký, i když řešení existuje.",
+      "es": "El problema es grande, aunque la solución existe.",
+      "es_alt": [
+        "El problema es grande aunque existe solución."
+      ],
+      "nota": "Contraste en mitad de la frase.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rozhodnutí je správné, přestože situace je těžká.",
+      "es": "La decisión es correcta a pesar de que la situación es difícil.",
+      "es_alt": [
+        "La decisión es correcta aunque la situación es dura."
+      ],
+      "nota": "Combinando sustantivo y contraste.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Možnost je otevřená, i když otázka zůstává.",
+      "es": "La posibilidad está abierta, aunque la pregunta permanece.",
+      "es_alt": [
+        "La opción está abierta aunque la pregunta sigue."
+      ],
+      "nota": "Uso fluido de conectores de contraste.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdybych měl peníze, koupil bych to.",
+      "es": "Si tuviera dinero, lo compraría.",
+      "es_alt": [
+        "Si tuviese dinero, compraría eso."
+      ],
+      "nota": "Condicional irreal con 'kdyby'.",
+      "nativa": "Kdybych měl prachy, koupil bych to.",
+      "nativa_es": "Si tuviera pasta, lo compraría (coloquial)."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pracuji tvrdě, aby se měl dobře.",
+      "es": "Trabajo duro para que esté bien.",
+      "es_alt": [
+        "Trabajo duro para que le vaya bien."
+      ],
+      "nota": "Uso de 'aby' para expresar finalidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Podmínka je jasná, aby výsledek byl perfektní.",
+      "es": "La condición es clara para que el resultado sea perfecto.",
+      "es_alt": [
+        "La condición es clara a fin de que el resultado sea perfecto."
+      ],
+      "nota": "Finalidad con sustantivo previo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdyby byla možnost, zůstal bych déle.",
+      "es": "Si hubiera posibilidad, me quedaría más tiempo.",
+      "es_alt": [
+        "Si hubiese opción, me quedaría más."
+      ],
+      "nota": "Condicional pasado/irreal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Záměr je dobrý, aby význam byl pochopen.",
+      "es": "La intención es buena para que el significado sea comprendido.",
+      "es_alt": [
+        "El propósito es bueno para que se entienda el sentido."
+      ],
+      "nota": "Finalidad compleja.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdybych věděl odpověď, řekl bych to.",
+      "es": "Si supiera la respuesta, lo diría.",
+      "es_alt": [
+        "Si conociese la respuesta, lo diría."
+      ],
+      "nota": "Estructura condicional clásica.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo - pasado masc.) el verbo zůstat",
+      "frase_con_hueco": "___ doma, protože pršelo.",
+      "infinitivo": "zůstat",
+      "palabra_objetivo": "Zůstal jsem",
+      "solucion": "Zůstal jsem doma, protože pršelo.",
+      "solucion_es": "Me quedé en casa porque llovía.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado masculino singular."
+    },
+    {
+      "prompt": "Conjuga para 'ja' (yo - presente) el verbo myslet si",
+      "frase_con_hueco": "___, že to je pravda.",
+      "infinitivo": "myslet si",
+      "palabra_objetivo": "Myslím si",
+      "solucion": "Myslím si, že to je pravda.",
+      "solucion_es": "Pienso que eso es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente primera persona singular."
+    },
+    {
+      "prompt": "Completa con la forma condicional del verbo mit para 'já'",
+      "frase_con_hueco": "Kdybych ___ peníze, koupil bych to.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "měl",
+      "solucion": "Kdybych měl peníze, koupil bych to.",
+      "solucion_es": "Si tuviera dinero, lo compraría.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Condicional irreal."
+    },
+    {
+      "prompt": "Completa con el verbo prší en presente",
+      "frase_con_hueco": "I když ___, jdu ven.",
+      "infinitivo": "pršet",
+      "palabra_objetivo": "prší",
+      "solucion": "I když prší, jdu ven.",
+      "solucion_es": "Aunque llueve, salgo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo impersonal."
+    },
+    {
+      "prompt": "Completa con la forma de pasado femenino para zůstat",
+      "frase_con_hueco": "___ v kanceláři déle.",
+      "infinitivo": "zůstat",
+      "palabra_objetivo": "Zůstala jsem",
+      "solucion": "Zůstala jsem v kanceláři déle.",
+      "solucion_es": "Me quedé en la oficina más tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado femenino singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Zůstal jsem doma, protože pršelo.",
+      "orden": "Cambia la causa a contraste usando 'i když'.",
+      "etiqueta": "Causa → Contraste",
+      "solucion": "I když pršelo, nezůstal jsem doma.",
+      "solucion_es": "Aunque llovía, no me quedé en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de conector causal por concesivo.",
+      "version_nativa": "I když chcalo, nezůstal jsem doma.",
+      "version_nativa_es": "Aunque llovía a cántaros, no me quedé en casa."
+    },
+    {
+      "base": "I když prší, jdu ven.",
+      "orden": "Transforma al condicional irreal con 'kdyby'.",
+      "etiqueta": "Indicativo → Condicional",
+      "solucion": "Kdyby pršelo, nešel bych ven.",
+      "solucion_es": "Si lloviera, no saldría fuera.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura condicional hipotética.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Myslím si, že to je pravda.",
+      "orden": "Pásalo a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nemyslím si, že to je pravda.",
+      "solucion_es": "No pienso que eso sea verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con prefijo ne-.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Pracuji tvrdě, aby se měl dobře.",
+      "orden": "Cambia el sujeto a pasado condicional.",
+      "etiqueta": "Finalidad → Condicional",
+      "solucion": "Kdybych pracoval tvrdě, měl bych se dobře.",
+      "solucion_es": "Si trabajara duro, me iría bien.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Transformación de finalidad a condición.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Pienso que es verdad.",
+          "pista_es": "myslet si (yo)",
+          "solucion": "Myslím si, že to je pravda.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No pienso que sea verdad.",
+          "pista_es": "negativo",
+          "solucion": "Nemyslím si, že to je pravda.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Qué piensas tú?",
+          "pista_es": "tú",
+          "solucion": "Co si myslíš?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Pensaba que era verdad.",
+          "pista_es": "pasado",
+          "solucion": "Myslel jsem si, že to je pravda.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discute con un compañero las razones, condiciones y decisiones sobre un proyecto en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica el motivo de una decisión usando 'protože'.",
+        "keywords": [
+          "protože",
+          "důvod"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Introduce un contraste usando 'i když' o 'přestože'.",
+        "keywords": [
+          "i když",
+          "problém"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Plantea una condición hipotética con 'kdyby'.",
+        "keywords": [
+          "kdyby",
+          "možnost"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Proč je tato situace tak složitá?",
+    "turnos_locales": [
+      "Zůstal jsem v kanceláři, protože problém je velký.",
+      "I když máme řešení, situace je těžká.",
+      "Kdybychom měli víc času, výsledek by byl lepší."
+    ],
+    "ejemplo_nativo": "Zůstal jsem v kanceláři, protože problém je velký, i když řešení existuje.",
+    "ejemplo_nativo_es": "Me quedé en la oficina porque el problema es grande, aunque la solución existe."
+  },
+  "nodos": [
+    {
+      "id": "cs-u49-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u49-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u49-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u49-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u49-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discute con un compañero las razones, condiciones y decisiones sobre un proyecto en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica el motivo de una decisión usando 'protože'.",
+            "keywords": [
+              "protože",
+              "důvod"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Introduce un contraste usando 'i když' o 'přestože'.",
+            "keywords": [
+              "i když",
+              "problém"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Plantea una condición hipotética con 'kdyby'.",
+            "keywords": [
+              "kdyby",
+              "možnost"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Proč je tato situace tak složitá?",
+        "turnos_locales": [
+          "Zůstal jsem v kanceláři, protože problém je velký.",
+          "I když máme řešení, situace je těžká.",
+          "Kdybychom měli víc času, výsledek by byl lepší."
+        ],
+        "ejemplo_nativo": "Zůstal jsem v kanceláři, protože problém je velký, i když řešení existuje.",
+        "ejemplo_nativo_es": "Me quedé en la oficina porque el problema es grande, aunque la solución existe."
+      }
+    }
+  ]
+}

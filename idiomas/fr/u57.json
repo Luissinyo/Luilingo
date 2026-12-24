@@ -1,0 +1,741 @@
+{
+  "id": "fr-u57",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 57: Debate, argumentación y matices",
+  "titulo_i18n": {
+    "es": "Unidad 57: Debate, argumentación y matices",
+    "en": "Unit 57: Debate, Argumentation and Nuances",
+    "cs": "Jednotka 57: Debata, argumentace a nuance"
+  },
+  "descripcion": "Domina fórmulas para defender posturas, discrepar con diplomacia y estructurar argumentos.",
+  "descripcion_i18n": {
+    "es": "Domina fórmulas para defender posturas, discrepar con diplomacia y estructurar argumentos.",
+    "en": "Master formulas to defend stances, disagree diplomatically and structure arguments.",
+    "cs": "Zvládněte formule k obhajobě postojů, diplomatickému nesouhlasu a strukturování argumentů."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utiliza conectores de opinión como 'à mon avis' o 'il me semble que' para introducir matices en un debate. Para contraponer posturas, emplea 'd'un côté... de l'autre' manteniendo la cohesión discursiva.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Introducir una opinión personal",
+        "formula": "à mon avis / il me semble que + sujeto + verbo",
+        "ejemplos": [
+          "À mon avis, cette solution est idéale. (En mi opinión, esta solución es ideal.)",
+          "Il me semble que nous avons raison. (Me parece que tenemos razón.)"
+        ],
+        "excepcion": "Tras 'il me semble que' el verbo principal va en indicativo si expresa certeza moderada."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Discrepar con diplomacia",
+        "formula": "je comprends ton point de vue, mais...",
+        "ejemplos": [
+          "Je comprends ton point de vue, mais c'est difficile. (Entiendo tu punto de vista, pero es difícil.)",
+          "Je ne suis pas tout à fait d'accord. (No estoy del todo de acuerdo.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Contrastar argumentos",
+        "formula": "d'un côté... de l'autre...",
+        "ejemplos": [
+          "D'un côté c'est bien, de l'autre c'est risqué. (Por un lado está bien, por el otro es arriesgado.)",
+          "En revanche, il faut considérer le coût. (En cambio, hay que considerar el coste.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en revanche",
+        "funcion": "contrastar una idea anterior",
+        "uso": "En revanche, le résultat est incertain."
+      },
+      {
+        "palabra": "par conséquent",
+        "funcion": "introducir una consecuencia lógica",
+        "uso": "Par conséquent, nous devons agir vite."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "soutenir",
+      "traduccion": "sostener / defender",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "soutiens",
+          "ejemplo": "Je soutiens cette initiative.",
+          "ejemplo_es": "Defiendo esta iniciativa."
+        },
+        {
+          "persona": "tu",
+          "forma": "soutiens",
+          "ejemplo": "Tu soutiens une idée forte.",
+          "ejemplo_es": "Tú defiendes una idea fuerte."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "soutient",
+          "ejemplo": "Il soutient son collègue.",
+          "ejemplo_es": "Él apoya a su colega."
+        },
+        {
+          "persona": "nous",
+          "forma": "soutenons",
+          "ejemplo": "Nous soutenons le projet.",
+          "ejemplo_es": "Apoyamos el proyecto."
+        },
+        {
+          "persona": "vous",
+          "forma": "soutenez",
+          "ejemplo": "Vous soutenez la proposition.",
+          "ejemplo_es": "Ustedes defienden la propuesta."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "soutiennent",
+          "ejemplo": "Ils soutiennent la réforme.",
+          "ejemplo_es": "Ellos defienden la reforma."
+        }
+      ]
+    },
+    {
+      "infinitivo": "nuancer",
+      "traduccion": "matizar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "nuance",
+          "ejemplo": "Je nuance mes propos.",
+          "ejemplo_es": "Matizo mis palabras."
+        },
+        {
+          "persona": "tu",
+          "forma": "nuances",
+          "ejemplo": "Tu nuances ta critique.",
+          "ejemplo_es": "Matizas tu crítica."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "nuance",
+          "ejemplo": "Elle nuance son argumentation.",
+          "ejemplo_es": "Ella matiza su argumentación."
+        },
+        {
+          "persona": "nous",
+          "forma": "nuançons",
+          "ejemplo": "Nous nuançons notre avis.",
+          "ejemplo_es": "Matizamos nuestra opinión."
+        },
+        {
+          "persona": "vous",
+          "forma": "nuancez",
+          "ejemplo": "Vous nuancez le débat.",
+          "ejemplo_es": "Matizáis el debate."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "nuancent",
+          "ejemplo": "Ils nuancent leurs déclarations.",
+          "ejemplo_es": "Ellos matizan sus declaraciones."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "avis",
+      "traduccion": "opinión / parecer",
+      "ipa": "/a.vi/",
+      "aprox": "a.ví",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "avis",
+      "ejemplo": "À mon avis, c'est une erreur.",
+      "ejemplo_es": "En mi opinión, es un error."
+    },
+    {
+      "palabra": "posture",
+      "traduccion": "postura",
+      "ipa": "/pɔs.tyʁ/",
+      "aprox": "pos.tiur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "postures",
+      "ejemplo": "Cette posture est intenable.",
+      "ejemplo_es": "Esta postura es insostenible."
+    },
+    {
+      "palabra": "débat",
+      "traduccion": "debate",
+      "ipa": "/de.ba/",
+      "aprox": "de.bá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "débats",
+      "ejemplo": "Le débat reste ouvert.",
+      "ejemplo_es": "El debate sigue abierto."
+    },
+    {
+      "palabra": "fondé",
+      "traduccion": "fundado / con fundamento",
+      "ipa": "/fɔ̃.de/",
+      "aprox": "fon.dé",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "fondés",
+      "ejemplo": "Ton doute est bien fondé.",
+      "ejemplo_es": "Tu duda está bien fundada."
+    },
+    {
+      "palabra": "considérer",
+      "traduccion": "considerar",
+      "ipa": "/kɔ̃.si.de.ʁe/",
+      "aprox": "con.si.de.ré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois considérer toutes les options.",
+      "ejemplo_es": "Debo considerar todas las opciones."
+    },
+    {
+      "palabra": "opposer",
+      "traduccion": "oponer",
+      "ipa": "/ɔ.po.ze/",
+      "aprox": "o.po.zé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "On peut opposer deux visions.",
+      "ejemplo_es": "Se pueden oponer dos visiones."
+    },
+    {
+      "palabra": "contraire",
+      "traduccion": "contrario",
+      "ipa": "/kɔ̃.tʁɛʁ/",
+      "aprox": "con.trer",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "contraires",
+      "ejemplo": "C'est l'avis contraire.",
+      "ejemplo_es": "Es la opinión contraria."
+    },
+    {
+      "palabra": "convaincre",
+      "traduccion": "convencer",
+      "ipa": "/kɔ̃.vɛ̃kʁ/",
+      "aprox": "con.vénkr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut convaincre le public.",
+      "ejemplo_es": "Hay que convencer al público."
+    },
+    {
+      "palabra": "enjeux",
+      "traduccion": "retos / desafíos / apuestas",
+      "ipa": "/ɑ̃.ʒø/",
+      "aprox": "án.jö",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "enjeux",
+      "ejemplo": "Les enjeux sont immenses.",
+      "ejemplo_es": "Los retos son inmensos."
+    },
+    {
+      "palabra": "perspective",
+      "traduccion": "perspectiva",
+      "ipa": "/pɛʁ.spɛk.tiv/",
+      "aprox": "pers.pek.tív",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "perspectives",
+      "ejemplo": "Changeons de perspective.",
+      "ejemplo_es": "Cambiemos de perspectiva."
+    },
+    {
+      "palabra": "divergence",
+      "traduccion": "divergencia",
+      "ipa": "/di.vɛʁ.ʒɑ̃s/",
+      "aprox": "di.vér.zhans",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "divergences",
+      "ejemplo": "Il y a une divergence nette.",
+      "ejemplo_es": "Hay una divergencia clara."
+    },
+    {
+      "palabra": "mesuré",
+      "traduccion": "medido / prudente",
+      "ipa": "/mə.zy.ʁe/",
+      "aprox": "me.zü.ré",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "mesurés",
+      "ejemplo": "Son propos reste mesuré.",
+      "ejemplo_es": "Su discurso sigue siendo medido."
+    },
+    {
+      "palabra": "fondement",
+      "traduccion": "fundamento",
+      "ipa": "/fɔ̃d.mɑ̃/",
+      "aprox": "fond.mán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "fondements",
+      "ejemplo": "Le fondement est solide.",
+      "ejemplo_es": "El fundamento es sólido."
+    }
+  ],
+  "glosario_extra": {
+    "solide": {
+      "traduccion": "sólido",
+      "ipa": "/sɔ.lid/",
+      "aprox": "so.lid"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "À mon avis, cet argument est très pertinent.",
+      "es": "En mi opinión, este argumento es muy pertinente.",
+      "es_alt": [
+        "Para mí, este argumento es muy acertado."
+      ],
+      "nota": "Uso de 'à mon avis' para abrir un turno de opinión.",
+      "nativa": "Perso, cet argument est hyper pertinent.",
+      "nativa_es": "Personalmente, este argumento es súper pertinente."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il me semble que votre posture est bien fondée.",
+      "es": "Me parece que vuestra postura está bien fundada.",
+      "es_alt": [
+        "Me da la impresión de que vuestra postura tiene fundamento."
+      ],
+      "nota": "Fórmula 'il me semble que' seguida de indicativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous devons discuter de ce débat calmement.",
+      "es": "Debemos discutir sobre este debate con calma.",
+      "es_alt": [
+        "Tenemos que debatir esto tranquilamente."
+      ],
+      "nota": "Combinación del verbo auxiliar y el infinitivo 'discuter'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ton avis est toujours fondé sur des faits.",
+      "es": "Tu opinión siempre está basada en hechos.",
+      "es_alt": [
+        "Tu parecer siempre se fundamenta en hechos."
+      ],
+      "nota": "Empleo del adjetivo 'fondé'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je soutiens cette idée dans le débat.",
+      "es": "Defiendo esta idea en el debate.",
+      "es_alt": [
+        "Apoyo esta idea dentro del debate."
+      ],
+      "nota": "Conjugación de 'soutenir' en primera persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je comprends ta nuance, mais je ne suis pas d'accord.",
+      "es": "Entiendo tu matiz, pero no estoy de acuerdo.",
+      "es_alt": [
+        "Comprendo tu matización, mas no coincido."
+      ],
+      "nota": "Discrepancia diplomática introducida con concesión previa.",
+      "nativa": "Je vois la nuance, mais bon, pas trop d'accord.",
+      "nativa_es": "Veo el matiz, pero bueno, no muy de acuerdo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu peux considérer une perspective contraire.",
+      "es": "Puedes considerar una perspectiva contraria.",
+      "es_alt": [
+        "Tienes la opción de considerar un punto de vista opuesto."
+      ],
+      "nota": "Uso de 'considérer' y 'contraire'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je suis favorable à ton argument pertinent.",
+      "es": "Soy favorable a tu argumento pertinente.",
+      "es_alt": [
+        "Apoyo tu argumento pertinente."
+      ],
+      "nota": "Estructura 'être favorable à'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous devons opposer deux visions différentes.",
+      "es": "Debemos oponer dos visiones diferentes.",
+      "es_alt": [
+        "Es necesario contraponer dos visiones distintas."
+      ],
+      "nota": "Uso de 'opposer' con infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu arrives à convaincre le public avec aisance.",
+      "es": "Consigues convencer al público con soltura.",
+      "es_alt": [
+        "Logras convencer a la audiencia con facilidad."
+      ],
+      "nota": "Verbo 'convaincre' en segunda persona.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "D'un côté les enjeux sont grands, de l'autre c'est risqué.",
+      "es": "Por un lado los retos son grandes, por el otro es arriesgado.",
+      "es_alt": [
+        "Por una parte hay mucho en juego, por otra es peligroso."
+      ],
+      "nota": "Estructura clásica de contraste 'd'un côté... de l'autre...'.",
+      "nativa": "D'un côté y a de gros enjeux, de l'autre c'est chaud.",
+      "nativa_es": "Por un lado hay grandes retos, por el otro está difícil."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il faut conclure malgré notre divergence.",
+      "es": "Hay que concluir a pesar de nuestra divergencia.",
+      "es_alt": [
+        "Es hora de cerrar a pesar de nuestras diferencias."
+      ],
+      "nota": "Uso de 'conclure' y 'divergence'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Son discours reste mesuré face aux critiques.",
+      "es": "Su discurso sigue siendo medido frente a las críticas.",
+      "es_alt": [
+        "Sus palabras se mantienen prudentes ante las críticas."
+      ],
+      "nota": "Empleo del adjetivo 'mesuré'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous partageons les mêmes fondements.",
+      "es": "Compartimos los mismos fundamentos.",
+      "es_alt": [
+        "Tenemos en común las mismas bases."
+      ],
+      "nota": "Verbo 'partager' y sustantivo 'fondement'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je nuance mes propos pour éviter tout malentendu.",
+      "es": "Matizo mis palabras para evitar cualquier malentendido.",
+      "es_alt": [
+        "Ajusto mis declaraciones para prevenir malentendidos."
+      ],
+      "nota": "Verbo protagonista 'nuancer' conjugado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "D'un côté nous soutenons le projet, de l'autre nous avons des doutes.",
+      "es": "Por un lado apoyamos el proyecto, por el otro tenemos dudas.",
+      "es_alt": [
+        "Por una parte defendemos el proyecto, por otra nos surgen dudas."
+      ],
+      "nota": "Síntesis de argumentación avanzada.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('soutenir')",
+      "frase_con_hueco": "___ cette proposition avec conviction.",
+      "infinitivo": "soutenir",
+      "palabra_objetivo": "Je soutiens",
+      "solucion": "Je soutiens cette proposition avec conviction.",
+      "solucion_es": "Defiendo esta propuesta con convicción.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo 'soutenir' cambia su raíz en singular (je soutiens)."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('nuancer')",
+      "frase_con_hueco": "___ ton avis pour être plus précis.",
+      "infinitivo": "nuancer",
+      "palabra_objetivo": "Tu nuances",
+      "solucion": "Tu nuances ton avis pour être plus précis.",
+      "solucion_es": "Matizas tu opinión para ser más preciso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo regular de la primera categoría (-er)."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('soutenir')",
+      "frase_con_hueco": "___ le débat avec des arguments solides.",
+      "infinitivo": "soutenir",
+      "palabra_objetivo": "Nous soutenons",
+      "solucion": "Nous soutenons le débat avec des arguments solides.",
+      "solucion_es": "Apoyamos el debate con argumentos sólidos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En el plural recuperamos la consonante 'n' (nous soutenons)."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('nuancer')",
+      "frase_con_hueco": "___ vos propos dans cette discussion.",
+      "infinitivo": "nuancer",
+      "palabra_objetivo": "Vous nuancez",
+      "solucion": "Vous nuancez vos propos dans cette discussion.",
+      "solucion_es": "Matizáis vuestras palabras en esta discusión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Terminación estándar -ez para la segunda persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('soutenir')",
+      "frase_con_hueco": "___ une posture très ferme.",
+      "infinitivo": "soutenir",
+      "palabra_objetivo": "Ils soutiennent",
+      "solucion": "Ils soutiennent une posture très ferme.",
+      "solucion_es": "Ellos defienden una postura muy firme.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Doble 'n' en la tercera persona del plural (ils soutiennent)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je soutiens cet argument.",
+      "orden": "Pasa la frase a la forma negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne soutiens pas cet argument.",
+      "solucion_es": "No defiendo este argumento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de 'ne... pas' alrededor del verbo conjugado.",
+      "version_nativa": "Je soutiens pas cet argument.",
+      "version_nativa_es": "No defiendo este argumento (coloquial sin 'ne')."
+    },
+    {
+      "base": "Tu nuances ton avis.",
+      "orden": "Cambia el sujeto a 'nous'.",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Nous nuançons notre avis.",
+      "solucion_es": "Matizamos nuestra opinión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Atención a la ç en la primera persona del plural (nuançons) para mantener el sonido /s/.",
+      "version_nativa": "On nuance notre avis.",
+      "version_nativa_es": "Matizamos nuestra opinión (con 'on')."
+    },
+    {
+      "base": "C'est un argument pertinent.",
+      "orden": "Pasa el sustantivo y adjetivo al plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Ce sont des arguments pertinents.",
+      "solucion_es": "Son argumentos pertinentes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de 'c'est' a 'ce sont' y adición de 's' al plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il me semble que c'est fondé.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Il ne me semble pas que ce soit fondé.",
+      "solucion_es": "No me parece que esté fundado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación afecta al verbo principal 'sembler'.",
+      "version_nativa": "Ça me semble pas fondé.",
+      "version_nativa_es": "No me parece fundado."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Defiendo este punto de vista.",
+          "pista_es": "soutenir (je)",
+          "solucion": "Je soutiens ce point de vue.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Je soutiens ce point de vue.",
+          "version_nativa_es": "Defiendo este punto de vista."
+        },
+        {
+          "prompt_es": "Tú defiendes este punto de vista.",
+          "pista_es": "soutenir (tu)",
+          "solucion": "Tu soutiens ce point de vue.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Tu soutiens ce point de vue.",
+          "version_nativa_es": "Tú defiendes este punto de vista."
+        },
+        {
+          "prompt_es": "Nosotros defendemos este punto de vista.",
+          "pista_es": "soutenir (nous)",
+          "solucion": "Nous soutenons ce point de vue.",
+          "soluciones_alternativas": [],
+          "version_nativa": "On soutient ce point de vue.",
+          "version_nativa_es": "Defendemos este punto de vista."
+        },
+        {
+          "prompt_es": "Ellos defienden este punto de vista.",
+          "pista_es": "soutenir (ils)",
+          "solucion": "Ils soutiennent ce point de vue.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Ils soutiennent ce point de vue.",
+          "version_nativa_es": "Ellos defienden este punto de vista."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás participando en un debate formal sobre un proyecto de ciudad y debes exponer tu opinión, matizar y contraponer argumentos.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Da tu opinión inicial usando una fórmula de la unidad.",
+        "keywords": [
+          "avis",
+          "semble"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Discrepa con diplomacia y matiza tu postura.",
+        "keywords": [
+          "nuance",
+          "comprends"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Usa el contraste 'd'un côté... de l'autre...' para concluir.",
+        "keywords": [
+          "côté",
+          "conclure"
+        ]
+      }
+    ],
+    "pregunta_inicial": "À mon avis, ce nouveau projet urbain est très pertinent. Qu'en penses-tu ?",
+    "turnos_locales": [
+      "Je comprends ton point de vue, mais il y a des divergences.",
+      "D'un côté c'est favorable, de l'autre c'est risqué.",
+      "Il est temps de conclure ce débat."
+    ],
+    "ejemplo_nativo": "À mon avis, c'est un bon projet, mais je nuance : d'un côté il y a des avantages, de l'autre des risques.",
+    "ejemplo_es": "En mi opinión es un buen proyecto, pero lo matizo: por un lado hay ventajas, por el otro riesgos."
+  },
+  "nodos": [
+    {
+      "id": "fr-u57-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u57-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u57-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u57-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u57-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás participando en un debate formal sobre un proyecto de ciudad y debes exponer tu opinión, matizar y contraponer argumentos.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Da tu opinión inicial usando una fórmula de la unidad.",
+            "keywords": [
+              "avis",
+              "semble"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Discrepa con diplomacia y matiza tu postura.",
+            "keywords": [
+              "nuance",
+              "comprends"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Usa el contraste 'd'un côté... de l'autre...' para concluir.",
+            "keywords": [
+              "côté",
+              "conclure"
+            ]
+          }
+        ],
+        "pregunta_inicial": "À mon avis, ce nouveau projet urbain est très pertinent. Qu'en penses-tu ?",
+        "turnos_locales": [
+          "Je comprends ton point de vue, mais il y a des divergences.",
+          "D'un côté c'est favorable, de l'autre c'est risqué.",
+          "Il est temps de conclure ce débat."
+        ],
+        "ejemplo_nativo": "À mon avis, c'est un bon projet, mais je nuance : d'un côté il y a des avantages, de l'autre des risques.",
+        "ejemplo_es": "En mi opinión es un buen proyecto, pero lo matizo: por un lado hay ventajas, por el otro riesgos."
+      }
+    }
+  ]
+}

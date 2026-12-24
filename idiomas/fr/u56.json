@@ -1,0 +1,743 @@
+{
+  "id": "fr-u56",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 56: Salud, bienestar y sistema sanitario",
+  "titulo_i18n": {
+    "es": "Unidad 56: Salud, bienestar y sistema sanitario",
+    "en": "Unit 56: Health, wellness and healthcare system",
+    "cs": "Jednotka 56: Zdraví, wellness a systém zdravotní péče"
+  },
+  "descripcion": "Domina el vocabulario médico y sanitario avanzado para explicar síntomas y citas en francés.",
+  "descripcion_i18n": {
+    "es": "Domina el vocabulario médico y sanitario avanzado para explicar síntomas y citas en francés.",
+    "en": "Master advanced medical vocabulary to explain symptoms and appointments in French.",
+    "cs": "Zvládněte pokročilou lékařskou slovní zásobu k vysvětlení příznaků a schůzek."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utiliza los verbos protagonistas para describir acciones médicas precisas como consultar, recetar, curar o prevenir. Presta atención a la concordancia de género en términos sanitarios.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Síntomas y consulta médica inicial",
+        "formula": "sujeto + verbe + symptôme / consultation",
+        "ejemplos": [
+          "Je dois consulter un médecin généraliste. (Debo consultar a un médico generalista.)",
+          "Il faut prévenir les complications de santé. (Hay que prevenir las complicaciones de salud.)"
+        ],
+        "excepcion": "Los nombres de síntomas femeninos requieren artículos acordes (la fièvre, la toux)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Tratamientos y prescripciones",
+        "formula": "médecin + prescrire + médicament / ordonnance",
+        "ejemplos": [
+          "Le médecin peut prescrire un traitement adapté. (El médico puede recetar un tratamiento adecuado.)",
+          "Je prends un comprimé par jour. (Tomo un comprimido al día.)"
+        ],
+        "excepcion": "La negación se aplica al verbo auxiliar o conjugado (ne ... pas)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Bienestar y recuperación general",
+        "formula": "sujeto + guérir + de la maladie / du stress",
+        "ejemplos": [
+          "Elle espère guérir rapidement de sa grippe. (Ella espera curarse rápidamente de su gripe.)",
+          "Le repos favorise le bien-être général. (El descanso favorece el bienestar general.)"
+        ],
+        "excepcion": "Guérir puede ser transitivo o intransitivo según el contexto."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "par conséquent",
+        "funcion": "por consiguiente",
+        "uso": "Il a de la fièvre, par conséquent il reste au lit."
+      },
+      {
+        "palabra": "enfin",
+        "funcion": "por fin / finalmente",
+        "uso": "Enfin, le patient commence à guérir."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "consulter",
+      "traduccion": "consultar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "consulte",
+          "ejemplo": "Je consulte mon médecin traitant.",
+          "ejemplo_es": "Consulto a mi médico de cabecera."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "consultes",
+          "ejemplo": "Tu consultes un spécialiste.",
+          "ejemplo_es": "Consultas a un especialista."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "consulte",
+          "ejemplo": "Il consulte aux urgences.",
+          "ejemplo_es": "Él consulta en urgencias."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "consultons",
+          "ejemplo": "Nous consultons le dossier médical.",
+          "ejemplo_es": "Consultamos el expediente médico."
+        },
+        {
+          "persona": "Vous (vosotros / usted)",
+          "forma": "consultez",
+          "ejemplo": "Vous consultez trop tard.",
+          "ejemplo_es": "Consultáis demasiado tarde."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "consultent",
+          "ejemplo": "Ils consultent en ligne.",
+          "ejemplo_es": "Consultan en línea."
+        }
+      ]
+    },
+    {
+      "infinitivo": "prescrire",
+      "traduccion": "recetar / prescribir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "prescris",
+          "ejemplo": "Je prescris un médicament efficace.",
+          "ejemplo_es": "Receto un medicamento eficaz."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "prescris",
+          "ejemplo": "Tu prescris du repos.",
+          "ejemplo_es": "Recetas reposo."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "prescrit",
+          "ejemplo": "Elle prescrit une ordonnance.",
+          "ejemplo_es": "Ella receta una receta médica."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "prescrivons",
+          "ejemplo": "Nous prescrivons des analyses.",
+          "ejemplo_es": "Recetamos análisis."
+        },
+        {
+          "persona": "Vous (vosotros / usted)",
+          "forma": "prescrivez",
+          "ejemplo": "Vous prescrivez mal ce sirop.",
+          "ejemplo_es": "Recetáis mal este jarabe."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "prescrivent",
+          "ejemplo": "Ils prescrivent une thérapie.",
+          "ejemplo_es": "Recetan una terapia."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "consulter",
+      "traduccion": "consultar",
+      "ipa": "/kɔ̃sylte/",
+      "aprox": "consulté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois consulter un spécialiste rapidement.",
+      "ejemplo_es": "Debo consultar a un especialista rápidamente."
+    },
+    {
+      "palabra": "toux",
+      "traduccion": "tos",
+      "ipa": "/tu/",
+      "aprox": "tu",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "toux",
+      "ejemplo": "Cette toux sèche m'inquiète beaucoup.",
+      "ejemplo_es": "Esta tos seca me preocupa mucho."
+    },
+    {
+      "palabra": "douleur",
+      "traduccion": "dolor",
+      "ipa": "/dulœʁ/",
+      "aprox": "dulur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "douleurs",
+      "ejemplo": "J'ai une vive douleur dans le dos.",
+      "ejemplo_es": "Tengo un dolor agudo en la espalda."
+    },
+    {
+      "palabra": "prévenir",
+      "traduccion": "prevenir",
+      "ipa": "/pʁevniʁ/",
+      "aprox": "prevnir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut prévenir les risques de contagion.",
+      "ejemplo_es": "Hay que prevenir los riesgos de contagio."
+    },
+    {
+      "palabra": "prescrire",
+      "traduccion": "recetar",
+      "ipa": "/pʁɛskʁiʁ/",
+      "aprox": "prescrir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le docteur va prescrire un traitement.",
+      "ejemplo_es": "El doctor va a recetar un tratamiento."
+    },
+    {
+      "palabra": "traitement",
+      "traduccion": "tratamiento",
+      "ipa": "/tʁɛtəmɑ̃/",
+      "aprox": "trettamán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "traitements",
+      "ejemplo": "Le traitement dure une semaine entière.",
+      "ejemplo_es": "El tratamiento dura una semana entera."
+    },
+    {
+      "palabra": "infirmier",
+      "traduccion": "enfermero",
+      "ipa": "/ɛ̃fiʁmje/",
+      "aprox": "enfirmié",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "infirmiers",
+      "ejemplo": "L'infirmier vérifie votre tension artérielle.",
+      "ejemplo_es": "El enfermero verifica su tensión arterial."
+    },
+    {
+      "palabra": "urgence",
+      "traduccion": "urgencia",
+      "ipa": "/yʁʒɑ̃s/",
+      "aprox": "urzháns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "urgences",
+      "ejemplo": "C'est une situation d'urgence.",
+      "ejemplo_es": "Es una situación de urgencia."
+    },
+    {
+      "palabra": "guérir",
+      "traduccion": "curar",
+      "ipa": "/ɡeʁiʁ/",
+      "aprox": "gerir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il va guérir grâce au bon repos.",
+      "ejemplo_es": "Él se va a curar gracias al buen descanso."
+    },
+    {
+      "palabra": "bien-être",
+      "traduccion": "bienestar",
+      "ipa": "/bjɛnɛtʁ/",
+      "aprox": "bienetr",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bien-êtres",
+      "ejemplo": "Le sport apporte un grand bien-être physique.",
+      "ejemplo_es": "El deporte aporta un gran bienestar físico."
+    },
+    {
+      "palabra": "patient",
+      "traduccion": "paciente",
+      "ipa": "/pasjɑ̃/",
+      "aprox": "pasián",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "patients",
+      "ejemplo": "Le patient attend dans la salle d'attente.",
+      "ejemplo_es": "El paciente espera en la sala de espera."
+    },
+    {
+      "palabra": "clinique",
+      "traduccion": "clínica",
+      "ipa": "/klinik/",
+      "aprox": "klinik",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cliniques",
+      "ejemplo": "Cette clinique privée est très moderne.",
+      "ejemplo_es": "Esta clínica privada es muy moderna."
+    }
+  ],
+  "glosario_extra": {
+    "généraliste": {
+      "traduccion": "generalista",
+      "ipa": "/ʒe.ne.ʁa.list/",
+      "aprox": "yeneralíst"
+    },
+    "tension": {
+      "traduccion": "tensión",
+      "ipa": "/tɑ̃.sjɔ̃/",
+      "aprox": "tansión"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je dois consulter un médecin généraliste car j'ai de la fièvre.",
+      "es": "Debo consultar a un médico generalista porque tengo fiebre.",
+      "es_alt": [
+        "Tengo que ver a un médico de cabecera porque tengo fiebre."
+      ],
+      "nota": "Uso de 'consulter' y 'fièvre'.",
+      "nativa": "Il faut que je voie un généraliste, j'ai de la fièvre.",
+      "nativa_es": "Tengo que ver a un generalista, tengo fiebre."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Le premier symptôme est une toux persistante.",
+      "es": "El primer síntoma es una tos persistente.",
+      "es_alt": [
+        "El síntoma inicial es una tos constante."
+      ],
+      "nota": "Estructura descriptiva con 'symptôme' y 'toux'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "J'ai une vive douleur dans le dos ce matin.",
+      "es": "Tengo un dolor agudo en la espalda esta mañana.",
+      "es_alt": [
+        "Siento un dolor fuerte en la espalda hoy."
+      ],
+      "nota": "Expresión de dolor físico.",
+      "nativa": "J'ai mal au dos depuis ce matin.",
+      "nativa_es": "Me duele la espalda desde esta mañana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut prévenir les risques de contagion en hiver.",
+      "es": "Hay que prevenir los riesgos de contagio en invierno.",
+      "es_alt": [
+        "Es necesario prevenir los riesgos de contagio en invierno."
+      ],
+      "nota": "Verbo 'prévenir' con infinitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Le médecin examine attentivement le patient.",
+      "es": "El médico examina atentamente al paciente.",
+      "es_alt": [
+        "El doctor revisa con atención al paciente."
+      ],
+      "nota": "Concordancia con 'médecin' y 'patient'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le docteur va prescrire un traitement adapté.",
+      "es": "El doctor va a recetar un tratamiento adecuado.",
+      "es_alt": [
+        "El médico va a prescribir un tratamiento apropiado."
+      ],
+      "nota": "Uso del verbo 'prescrire'.",
+      "nativa": "Le médecin va me donner une ordonnance.",
+      "nativa_es": "El médico me va a dar una receta."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Prenez ce médicament toutes les huit heures.",
+      "es": "Tome este medicamento cada ocho horas.",
+      "es_alt": [
+        "Tomad este medicamento cada ocho horas."
+      ],
+      "nota": "Imperativo formal con 'médicament'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "L'infirmier vérifie votre tension artérielle à la pharmacie.",
+      "es": "El enfermero verifica su tensión arterial en la farmacia.",
+      "es_alt": [
+        "El enfermero comprueba vuestra presión en la farmacia."
+      ],
+      "nota": "Vocabulario de enfermería y farmacia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous devons aller aux urgences de la clinique.",
+      "es": "Debemos ir a urgencias de la clínica.",
+      "es_alt": [
+        "Tenemos que acudir a urgencias de la clínica."
+      ],
+      "nota": "Combinación de 'urgence' y 'clinique'.",
+      "nativa": "Il faut foncer aux urgences de la clinique.",
+      "nativa_es": "Hay que volar a urgencias de la clínica."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cette ordonnance contient trois médicaments différents.",
+      "es": "Esta receta médica contiene tres medicamentos diferentes.",
+      "es_alt": [
+        "Esta prescripción incluye tres fármacos distintos."
+      ],
+      "nota": "Uso de 'ordonnance' y 'médicament'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle espère guérir rapidement de sa grosse fatigue.",
+      "es": "Ella espera curarse rápidamente de su gran fatiga.",
+      "es_alt": [
+        "Confía en recuperarse pronto de su fuerte cansancio."
+      ],
+      "nota": "Verbo 'guérir' combinado con 'fatigue'.",
+      "nativa": "Elle va s'en remettre très vite.",
+      "nativa_es": "Ella se va a recuperar muy rápido."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La santé et le bien-être sont essentiels pour vivre heureux.",
+      "es": "La salud y el bienestar son esenciales para vivir feliz.",
+      "es_alt": [
+        "La salud y el bienestar resultan fundamentales para vivir bien."
+      ],
+      "nota": "Conceptos abstractos de salud.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le patient fatigué se repose dans sa chambre.",
+      "es": "El paciente fatigado descansa en su habitación.",
+      "es_alt": [
+        "El enfermo cansado reposa en su cuarto."
+      ],
+      "nota": "Uso de 'patient' y 'fatigue'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Par conséquent, le traitement commence à porter ses fruits.",
+      "es": "Por consiguiente, el tratamiento empieza a dar sus frutos.",
+      "es_alt": [
+        "Por lo tanto, el tratamiento comienza a funcionar."
+      ],
+      "nota": "Conector 'par conséquent' con 'traitement'.",
+      "nativa": "Du coup, le traitement marche super bien.",
+      "nativa_es": "Así que el tratamiento funciona súper bien."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Enfin, le médecin annonce que vous pouvez guérir.",
+      "es": "Finalmente, el médico anuncia que podéis curaros.",
+      "es_alt": [
+        "Por fin, el doctor comunica que podéis sanar."
+      ],
+      "nota": "Uso del conector 'enfin' y el verbo 'guérir'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cette clinique moderne garantit un bien-être total.",
+      "es": "Esta clínica moderna garantiza un bienestar total.",
+      "es_alt": [
+        "Este centro médico moderno asegura un bienestar absoluto."
+      ],
+      "nota": "Cierre con 'clinique' y 'bien-être'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je ___ un médecin généraliste.",
+      "infinitivo": "consulter",
+      "palabra_objetivo": "consulte",
+      "solucion": "Je consulte un médecin généraliste.",
+      "solucion_es": "Consulto a un médico generalista.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo, 1ª persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('tú')",
+      "frase_con_hueco": "Tu ___ un traitement adapté.",
+      "infinitivo": "prescrire",
+      "palabra_objetivo": "prescris",
+      "solucion": "Tu prescris un traitement adapté.",
+      "solucion_es": "Recetas un tratamiento adecuado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo de un verbo de 3ª grupo."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('él')",
+      "frase_con_hueco": "Il va ___ de sa maladie.",
+      "infinitivo": "guérir",
+      "palabra_objetivo": "guérir",
+      "solucion": "Il va guérir de sa maladie.",
+      "solucion_es": "Él se va a curar de su enfermedad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo tras verbo auxiliar 'aller'."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('nosotros')",
+      "frase_con_hueco": "Nous ___ les risques de contagion.",
+      "infinitivo": "prévenir",
+      "palabra_objetivo": "prévenons",
+      "solucion": "Nous prévenons les risques de contagion.",
+      "solucion_es": "Prevenimos los riesgos de contagio.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo, 1ª persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('usted')",
+      "frase_con_hueco": "Vous ___ ce médicament le soir.",
+      "infinitivo": "consulter",
+      "palabra_objetivo": "consultez",
+      "solucion": "Vous consultez ce médicament le soir.",
+      "solucion_es": "Usted consulta este medicamento por la noche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo, 2ª persona del plural (cortesía)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je consulte un médecin généraliste.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne consulte pas un médecin généraliste.",
+      "solucion_es": "No consulto a un médico generalista.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura de negación ne ... pas rodeando al verbo conjugado.",
+      "version_nativa": "Je consulte pas de généraliste.",
+      "version_nativa_es": "No consulto a ningún generalista."
+    },
+    {
+      "base": "Le médecin prescrit un traitement.",
+      "orden": "Cambia el sujeto al plural (Les médecins)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Les médecins prescrivent un traitement.",
+      "solucion_es": "Los médicos recetan un tratamiento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de sujeto plural y verbo en 3ª persona del plural.",
+      "version_nativa": "Les médecins prescrivent un traitement.",
+      "version_nativa_es": "Los médicos recetan un tratamiento."
+    },
+    {
+      "base": "Tu as de la fièvre.",
+      "orden": "Convierte la frase en pregunta mediante inversión o entonación",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "As-tu de la fièvre ?",
+      "solucion_es": "¿Tienes fiebre?",
+      "soluciones_alternativas": [
+        "Est-ce que tu as de la fièvre ?"
+      ],
+      "nota_gramatical": "Inversión verbo-sujeto en interrogación.",
+      "version_nativa": "Tu as de la fièvre ?",
+      "version_nativa_es": "¿Tienes fiebre?"
+    },
+    {
+      "base": "Elle va guérir rapidement.",
+      "orden": "Pasa la frase al pasado reciente (venir de + infinitivo)",
+      "etiqueta": "Futuro/Presente → Pasado reciente",
+      "solucion": "Elle vient de guérir rapidement.",
+      "solucion_es": "Ella acaba de curarse rápidamente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del verbo venir de para acciones recién terminadas.",
+      "version_nativa": "Elle vient de guérir vite.",
+      "version_nativa_es": "Ella acaba de curarse rápido."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo consulto al médico",
+          "pista_es": "consulter (je)",
+          "solucion": "Je consulte le médecin",
+          "soluciones_alternativas": [],
+          "version_nativa": "Je vois le doc",
+          "version_nativa_es": "Veo al doc"
+        },
+        {
+          "prompt_es": "Tú consultas al médico",
+          "pista_es": "consulter (tu)",
+          "solucion": "Tu consultes le médecin",
+          "soluciones_alternativas": [],
+          "version_nativa": "Tu vois le doc",
+          "version_nativa_es": "Ves al doc"
+        },
+        {
+          "prompt_es": "Nosotros consultamos al médico",
+          "pista_es": "consulter (nous)",
+          "solucion": "Nous consultons le médecin",
+          "soluciones_alternativas": [],
+          "version_nativa": "On consulte le médecin",
+          "version_nativa_es": "Consultamos al médico"
+        },
+        {
+          "prompt_es": "Ellos consultan al médico",
+          "pista_es": "consulter (ils)",
+          "solucion": "Ils consultent le médecin",
+          "soluciones_alternativas": [],
+          "version_nativa": "Ils voient le médecin",
+          "version_nativa_es": "Ven al médico"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en la consulta médica explicándole tus síntomas al doctor para recibir un diagnóstico y receta.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que tienes fiebre y tos.",
+        "keywords": [
+          "fièvre",
+          "toux",
+          "symptôme"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide una receta o tratamiento.",
+        "keywords": [
+          "prescrire",
+          "ordonnance",
+          "médicament"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Muestra alivio y habla de tu bienestar.",
+        "keywords": [
+          "guérir",
+          "santé",
+          "bien-être"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour, quel est votre principal symptôme aujourd'hui ?",
+    "turnos_locales": [
+      "J'ai de la fièvre et une toux sèche depuis hier.",
+      "Le médecin va prescrire une ordonnance pour la pharmacie.",
+      "Merci docteur, je vais guérir et retrouver la santé."
+    ],
+    "ejemplo_nativo": "Bonjour docteur, j'ai de la fièvre et une toux persistante. Pouvez-vous me prescrire un traitement ?",
+    "ejemplo_nativo_es": "Buenos días doctor, tengo fiebre y una tos persistente. ¿Puede recetarme un tratamiento?"
+  },
+  "nodos": [
+    {
+      "id": "fr-u56-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u56-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u56-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u56-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u56-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en la consulta médica explicándole tus síntomas al doctor para recibir un diagnóstico y receta.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que tienes fiebre y tos.",
+            "keywords": [
+              "fièvre",
+              "toux",
+              "symptôme"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide una receta o tratamiento.",
+            "keywords": [
+              "prescrire",
+              "ordonnance",
+              "médicament"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Muestra alivio y habla de tu bienestar.",
+            "keywords": [
+              "guérir",
+              "santé",
+              "bien-être"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour, quel est votre principal symptôme aujourd'hui ?",
+        "turnos_locales": [
+          "J'ai de la fièvre et une toux sèche depuis hier.",
+          "Le médecin va prescrire une ordonnance pour la pharmacie.",
+          "Merci docteur, je vais guérir et retrouver la santé."
+        ],
+        "ejemplo_nativo": "Bonjour docteur, j'ai de la fièvre et une toux persistante. Pouvez-vous me prescrire un traitement ?",
+        "ejemplo_nativo_es": "Buenos días doctor, tengo fiebre y una tos persistente. ¿Puede recetarme un tratamiento?"
+      }
+    }
+  ]
+}

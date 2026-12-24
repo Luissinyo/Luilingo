@@ -1,0 +1,682 @@
+{
+  "id": "cs-u63",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 63: Estilo indirecto y contar lo que dijeron",
+  "titulo_i18n": {
+    "es": "Unidad 63: Estilo indirecto y contar lo que dijeron",
+    "en": "Unit 63: Reported speech and telling what they said",
+    "cs": "Jednotka 63: Nepřímá řeč a vyprávění o tom, co říkali"
+  },
+  "descripcion": "Aprende a transmitir conversaciones, preguntas y promesas ajenas.",
+  "descripcion_i18n": {
+    "es": "Aprende a transmitir conversaciones, preguntas y promesas ajenas.",
+    "en": "Learn to report conversations, questions, and other people's promises.",
+    "cs": "Naučte se předávat cizí rozhovory, otázky a sliby."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Para relatar lo que alguien dijo, se utiliza el nexo 'že' (que) seguido del verbo conjugado en el tiempo correspondiente. En preguntas indirectas, usamos 'jestli' (si).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Transmitir afirmaciones con 'říkal, že'",
+        "formula": "Říkal, že + [frase afirmativa]",
+        "ejemplos": [
+          "Říkal, že přišel pozdě. (Él dijo que llegó tarde.)",
+          "Ona říkala, že nemá čas. (Ella dijo que no tiene tiempo.)"
+        ],
+        "excepcion": "El género del participio (říkal/říkala) debe coincidir con la persona que habla."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Preguntas indirectas con 'ptal se, jestli'",
+        "formula": "Ptal se, jestli + [pregunta indirecta]",
+        "ejemplos": [
+          "Ptal se, jestli to víš. (Él preguntó si lo sabes.)",
+          "Ona se ptala, jestli přijdeš. (Ella preguntó si vendrás.)"
+        ],
+        "excepcion": "Se usa 'jestli' para preguntas totales (sí/no)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Promesas con 'slíbil, že'",
+        "formula": "Slíbil, že + [futuro o presente]",
+        "ejemplos": [
+          "Slíbil, že to udělá. (Él prometió que lo hará.)",
+          "Slíbila, že pomůže. (Ella prometió que ayudará.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "že",
+        "funcion": "que (conjunción para estilo indirecto)",
+        "uso": "Říkal, že přijde."
+      },
+      {
+        "palabra": "jestli",
+        "funcion": "si (para preguntas indirectas)",
+        "uso": "Ptal se, jestli máš čas."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "říkat",
+      "traduccion": "decir",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo - masc)",
+          "forma": "říkal jsem",
+          "ejemplo": "Říkal jsem, že to koupím.",
+          "ejemplo_es": "Dije que lo compraré."
+        },
+        {
+          "persona": "Ona (ella)",
+          "forma": "říkala",
+          "ejemplo": "Ona říkala, že je to pravda.",
+          "ejemplo_es": "Ella dijo que es verdad."
+        }
+      ]
+    },
+    {
+      "infinitivo": "slíbit",
+      "traduccion": "prometer",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "On (él)",
+          "forma": "slíbil",
+          "ejemplo": "Slíbil, že zavolá.",
+          "ejemplo_es": "Él prometió que llamará."
+        },
+        {
+          "persona": "Ona (ella)",
+          "forma": "slíbila",
+          "ejemplo": "Slíbila, že pomůže.",
+          "ejemplo_es": "Ella prometió que ayudará."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "slib",
+      "traduccion": "promesa",
+      "ipa": "/slɪp/",
+      "aprox": "slip",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "sliby",
+      "ejemplo": "Slib je důležitý.",
+      "ejemplo_es": "La promesa es importante."
+    },
+    {
+      "palabra": "rozhovor",
+      "traduccion": "conversación",
+      "ipa": "/ˈrozɦovor/",
+      "aprox": "rozhovor",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "rozhovory",
+      "ejemplo": "Rozhovor je dlouhý.",
+      "ejemplo_es": "La conversación es larga."
+    },
+    {
+      "palabra": "hádka",
+      "traduccion": "discusión",
+      "ipa": "/ˈhaːtka/",
+      "aprox": "hatka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hádky",
+      "ejemplo": "Hádka je zbytečná.",
+      "ejemplo_es": "La discusión es innecesaria."
+    },
+    {
+      "palabra": "omluva",
+      "traduccion": "disculpa",
+      "ipa": "/ˈomluva/",
+      "aprox": "omluva",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "omluvy",
+      "ejemplo": "Omluva je nutná.",
+      "ejemplo_es": "La disculpa es necesaria."
+    },
+    {
+      "palabra": "informace",
+      "traduccion": "información",
+      "ipa": "/ˈɪnformat͡sɛ/",
+      "aprox": "informatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "informace",
+      "ejemplo": "Informace je nová.",
+      "ejemplo_es": "La información es nueva."
+    },
+    {
+      "palabra": "předvečer",
+      "traduccion": "víspera",
+      "ipa": "/ˈpr̝̊ɛdvɛt͡ʃɛr/",
+      "aprox": "prshedvetcher",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "předvečery",
+      "ejemplo": "Předvečer byl ideální chvílí, kdy mi oznámil, že odjíždí.",
+      "ejemplo_es": "La víspera fue el momento ideal en que me anunció que se marchaba."
+    },
+    {
+      "palabra": "dodatečně",
+      "traduccion": "con posterioridad / tardíamente",
+      "ipa": "/ˈdodatɛt͡ʃnɛ/",
+      "aprox": "dodatetshne",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dodatečně přiznal, že celou zprávu slyšel v rozhlase.",
+      "ejemplo_es": "Con posterioridad admitió que había oído toda la noticia en la radio."
+    },
+    {
+      "palabra": "vyvrátit",
+      "traduccion": "desmentir / refutar",
+      "ipa": "/ˈvɪvraːtɪt/",
+      "aprox": "vivratit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu vyvrátit toto nepravdivé tvrzení, které o mně šíří.",
+      "ejemplo_es": "Voy a desmentir esta afirmación falsa que están difundiendo sobre mí."
+    },
+    {
+      "palabra": "naznačit",
+      "traduccion": "insinuar / sugerir",
+      "ipa": "/ˈnaznat͡ʃɪt/",
+      "aprox": "naznatshit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci naznačit, že pravda je úplně někde jinde.",
+      "ejemplo_es": "Quiero insinuar que la verdad está completamente en otra parte."
+    },
+    {
+      "palabra": "obvinění",
+      "traduccion": "acusación",
+      "ipa": "/ˈobvinɛɲiː/",
+      "aprox": "obviniegni",
+      "categoria": "Sustantivo",
+      "genero": "n.",
+      "plural": "obvinění",
+      "ejemplo": "Toto obvinění bylo naprosto nepodložené, jak tvrdil šéf.",
+      "ejemplo_es": "Esta acusación era totalmente infundada, como afirmó el jefe."
+    },
+    {
+      "palabra": "prohlášení",
+      "traduccion": "declaración / comunicado",
+      "ipa": "/ˈproɦlaːʃɛɲiː/",
+      "aprox": "proglashegni",
+      "categoria": "Sustantivo",
+      "genero": "n.",
+      "plural": "prohlášení",
+      "ejemplo": "Oficiální prohlášení potvrdilo to, co ministr včera hlásil.",
+      "ejemplo_es": "El comunicado oficial confirmó lo que el ministro informó ayer."
+    },
+    {
+      "palabra": "vyzvědač",
+      "traduccion": "espía",
+      "ipa": "/ˈvɪzvɛdat͡ʃ/",
+      "aprox": "vizvedatch",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "vyzvědači",
+      "ejemplo": "Zajatý vyzvědač nakonec prozradil, kde skrývají dokumenty.",
+      "ejemplo_es": "El espía capturado finalmente reveló dónde esconden los documentos."
+    }
+  ],
+  "glosario_extra": {
+    "dnes": {
+      "traduccion": "hoy",
+      "ipa": "/dnɛs/",
+      "aprox": "dnes"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Zpráva je důležitá.",
+      "es": "El mensaje es importante.",
+      "es_alt": [
+        "La noticia es importante."
+      ],
+      "nota": "Uso de sustantivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Otázka je těžká.",
+      "es": "La pregunta es difícil.",
+      "es_alt": [
+        "La cuestión es difícil."
+      ],
+      "nota": "Estructura simple con sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pravda je jasná.",
+      "es": "La verdad está clara.",
+      "es_alt": [
+        "La verdad es clara."
+      ],
+      "nota": "Afirmación directa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Lež je špatná.",
+      "es": "La mentira es mala.",
+      "es_alt": [
+        "Mentir es malo."
+      ],
+      "nota": "Sustantivo sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Slib je důležitý.",
+      "es": "La promesa es importante.",
+      "es_alt": [
+        "El compromiso es importante."
+      ],
+      "nota": "Vocabulario del bloque 1.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rozhovor je dlouhý.",
+      "es": "La conversación es larga.",
+      "es_alt": [
+        "La charla es larga."
+      ],
+      "nota": "Introducción de léxico de interacción.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hádka je zbytečná.",
+      "es": "La discusión es innecesaria.",
+      "es_alt": [
+        "La pelea es innecesaria."
+      ],
+      "nota": "Sustantivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Omluva je nutná.",
+      "es": "La disculpa es necesaria.",
+      "es_alt": [
+        "El perdón es necesario."
+      ],
+      "nota": "Estructura formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pochybnost je normální.",
+      "es": "La duda es normal.",
+      "es_alt": [
+        "Dudar es normal."
+      ],
+      "nota": "Uso de adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Situace je složitá.",
+      "es": "La situación es compleja.",
+      "es_alt": [
+        "La situación es difícil."
+      ],
+      "nota": "Vocabulario avanzado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Informace je nová.",
+      "es": "La información es nueva.",
+      "es_alt": [
+        "El dato es nuevo."
+      ],
+      "nota": "Último bloque de vocabulario.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Plán je dobrý.",
+      "es": "El plan es bueno.",
+      "es_alt": [
+        "El proyecto es bueno."
+      ],
+      "nota": "Sustantivo masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Reakce je rychlá.",
+      "es": "La reacción es rápida.",
+      "es_alt": [
+        "La respuesta es rápida."
+      ],
+      "nota": "Adjetivo de velocidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Myšlenka je zajímavá.",
+      "es": "El pensamiento es interesante.",
+      "es_alt": [
+        "La idea es interesante."
+      ],
+      "nota": "Sustantivo abstracto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Důkaz je jasný.",
+      "es": "La prueba está clara.",
+      "es_alt": [
+        "El testimonio es claro."
+      ],
+      "nota": "Vocabulario de verificación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Výsledek je pozitivní.",
+      "es": "El resultado es positivo.",
+      "es_alt": [
+        "El desenlace es positivo."
+      ],
+      "nota": "Cierre del bloque 3.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'říkat' (decir) en pasado",
+      "frase_con_hueco": "Ona ___ že je to pravda.",
+      "infinitivo": "říkat",
+      "palabra_objetivo": "říkala",
+      "solucion": "Ona říkala, že je to pravda.",
+      "solucion_es": "Ella dijo que es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio femenino toma '-a'."
+    },
+    {
+      "prompt": "Conjuga para 'slíbit' (prometer) en pasado",
+      "frase_con_hueco": "On ___ že pomůže.",
+      "infinitivo": "slíbit",
+      "palabra_objetivo": "slíbil",
+      "solucion": "On slíbil, že pomůže.",
+      "solucion_es": "Él prometió que ayudará.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio masculino singular no animado/animado."
+    },
+    {
+      "prompt": "Conjuga para 'říkat' (decir) con yo (masculino)",
+      "frase_con_hueco": "Já ___ že to koupím.",
+      "infinitivo": "říkat",
+      "palabra_objetivo": "říkal jsem",
+      "solucion": "Já říkal jsem, že to koupím.",
+      "solucion_es": "Dije que lo compraré.",
+      "soluciones_alternativas": [
+        "Říkal jsem, že to koupím."
+      ],
+      "nota_gramatical": "Uso del verbo auxiliar 'jsem'."
+    },
+    {
+      "prompt": "Conjuga para 'slíbit' (prometer) en femenino pasado",
+      "frase_con_hueco": "Ona ___ že zavolá.",
+      "infinitivo": "slíbit",
+      "palabra_objetivo": "slíbila",
+      "solucion": "Ona slíbila, že zavolá.",
+      "solucion_es": "Ella prometió que llamará.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concuerda en género femenino."
+    },
+    {
+      "prompt": "Completa con el verbo decir en pasado",
+      "frase_con_hueco": "Oni ___ že přijdou.",
+      "infinitivo": "říkat",
+      "palabra_objetivo": "říkali",
+      "solucion": "Oni říkali, že přijdou.",
+      "solucion_es": "Ellos dijeron que vendrán.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Plural masculino animado."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Zpráva je důležitá.",
+      "orden": "Pasa la frase a negativa cambiando el verbo 'je' por 'není'",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Zpráva není důležitá.",
+      "solucion_es": "El mensaje no es importante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone 'ne-' al verbo.",
+      "version_nativa": "Zpráva není důležitá.",
+      "version_nativa_es": "El mensaje no es importante."
+    },
+    {
+      "base": "Otázka je těžká.",
+      "orden": "Cambia el adjetivo por su opuesto 'lehká' (fácil)",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Otázka je lehká.",
+      "solucion_es": "La pregunta es fácil.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de género.",
+      "version_nativa": "Otázka je lehká.",
+      "version_nativa_es": "La pregunta es fácil."
+    },
+    {
+      "base": "Pravda je jasná.",
+      "orden": "Pasa la frase al pasado usando el verbo 'být' (byla)",
+      "etiqueta": "Presente → Pasado",
+      "solucion": "Pravda byla jasná.",
+      "solucion_es": "La verdad estaba clara.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del pretérito del verbo ser.",
+      "version_nativa": "Pravda byla jasná.",
+      "version_nativa_es": "La verdad estaba clara."
+    },
+    {
+      "base": "Slib je důležitý.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Slib není důležitý.",
+      "solucion_es": "La promesa no es importante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación estándar.",
+      "version_nativa": "Slib není důležitý.",
+      "version_nativa_es": "La promesa no es importante."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "El mensaje es importante.",
+          "pista_es": "Afirmativa",
+          "solucion": "Zpráva je důležitá.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El mensaje no es importante.",
+          "pista_es": "Negativa",
+          "solucion": "Zpráva není důležitá.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La pregunta es difícil.",
+          "pista_es": "Nueva frase",
+          "solucion": "Otázka je těžká.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La pregunta no es difícil.",
+          "pista_es": "Negativa",
+          "solucion": "Otázka není těžká.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás conversando con un amigo sobre lo que otros dijeron y los planes actuales.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que la información es nueva.",
+        "keywords": [
+          "informace",
+          "nová"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que el plan es bueno.",
+        "keywords": [
+          "plán",
+          "dobrý"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Habla sobre el resultado.",
+        "keywords": [
+          "výsledek"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co říkal o tom plánu?",
+    "turnos_locales": [
+      "Říkal, že informovat bude brzy.",
+      "A jaký byl výsledek?",
+      "Výsledek je pozitivní."
+    ],
+    "ejemplo_nativo": "Říkal, že ten plán je dobrý a výsledek bude pozitivní.",
+    "ejemplo_nativo_es": "Él dijo que ese plan es bueno y que el resultado será positivo."
+  },
+  "nodos": [
+    {
+      "id": "cs-u63-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u63-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u63-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u63-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u63-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás conversando con un amigo sobre lo que otros dijeron y los planes actuales.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que la información es nueva.",
+            "keywords": [
+              "informace",
+              "nová"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que el plan es bueno.",
+            "keywords": [
+              "plán",
+              "dobrý"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Habla sobre el resultado.",
+            "keywords": [
+              "výsledek"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co říkal o tom plánu?",
+        "turnos_locales": [
+          "Říkal, že informovat bude brzy.",
+          "A jaký byl výsledek?",
+          "Výsledek je pozitivní."
+        ],
+        "ejemplo_nativo": "Říkal, že ten plán je dobrý a výsledek bude pozitivní.",
+        "ejemplo_nativo_es": "Él dijo que ese plan es bueno y que el resultado será positivo."
+      }
+    }
+  ]
+}

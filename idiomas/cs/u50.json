@@ -1,0 +1,755 @@
+{
+  "id": "cs-u50",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 50: Checo coloquial vs. formal (obecná čeština)",
+  "titulo_i18n": {
+    "es": "Unidad 50: Checo coloquial vs. formal (obecná čeština)",
+    "en": "Unit 50: Colloquial vs. Formal Czech (obecná čeština)",
+    "cs": "Jednotka 50: Hovorová vs. spisovná čeština (obecná čeština)"
+  },
+  "descripcion": "Domina las diferencias clave entre el checo escrito y el habla coloquial de la calle.",
+  "descripcion_i18n": {
+    "es": "Domina las diferencias clave entre el checo escrito y el habla coloquial de la calle.",
+    "en": "Master the key differences between written Czech and everyday colloquial speech.",
+    "cs": "Zvládněte klíčové rozdíly mezi psanou češtinou a každodenní mluvenou mluvou."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "El checo coloquial (obecná čeština) altera vocales largas, simplifica terminaciones y usa vocabulario cotidiano diferente al estándar formal (spisovná čeština).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Adjetivos y saludos coloquiales",
+        "formula": "dobrý -> dobrej | velký -> velkej",
+        "ejemplos": [
+          "Dobrej den, pane pokladní. (Buenos días, señor cajero.)",
+          "Tohle je velkej problém. (Esto es un gran problema.)"
+        ],
+        "excepcion": "Los adjetivos femeninos y neutros cambian con otras reglas menores."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Modales y variantes informales",
+        "formula": "mohu -> můžu | ano -> jo",
+        "ejemplos": [
+          "Jo, já to můžu udělat. (Sí, yo puedo hacer eso.)",
+          "Nemůžu dneska přijít. (No puedo venir hoy.)"
+        ],
+        "excepcion": "En contextos estrictamente formales o escritos, usa siempre 'mohu' y 'ano'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Vocabulario expresivo de la calle",
+        "formula": "palabra coloquial + verbo modal",
+        "ejemplos": [
+          "Chci koupit ten chlap. (Quiero comprar ese tipo.)",
+          "Ta ženská je moc milá. (Esa mujer es muy amable.)"
+        ],
+        "excepcion": "Evita estas formas en situaciones profesionales o institucionales."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hele",
+        "funcion": "oye / mira para llamar la atención",
+        "uso": "Hele, ten chlap je tady."
+      },
+      {
+        "palabra": "takže",
+        "funcion": "así que / por lo tanto",
+        "uso": "Takže to můžeme udělat."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "moci",
+      "traduccion": "poder",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "můžu",
+          "ejemplo": "Já to můžu udělat.",
+          "ejemplo_es": "Yo puedo hacer eso."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "můžeš",
+          "ejemplo": "Můžeš mi pomoct?",
+          "ejemplo_es": "¿Puedes ayudarme?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "vědět",
+      "traduccion": "saber",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vím",
+          "ejemplo": "Já to vím přesně.",
+          "ejemplo_es": "Yo sé eso exactamente."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "ví",
+          "ejemplo": "On ví všechno.",
+          "ejemplo_es": "Él sabe todo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chlap",
+      "traduccion": "tipo / hombre",
+      "ipa": "/xlap/",
+      "aprox": "jláp",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "chlapi",
+      "ejemplo": "Ten chlap je v obchodě.",
+      "ejemplo_es": "Ese tipo está en la tienda."
+    },
+    {
+      "palabra": "ženská",
+      "traduccion": "mujer / tía",
+      "ipa": "/ˈʒɛnskaː/",
+      "aprox": "zhénska",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ženské",
+      "ejemplo": "Ta ženská mluví česky.",
+      "ejemplo_es": "Esa mujer habla checo."
+    },
+    {
+      "palabra": "strana",
+      "traduccion": "lado / página",
+      "ipa": "/ˈstrana/",
+      "aprox": "strana",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "strany",
+      "ejemplo": "Tato strana je bílá.",
+      "ejemplo_es": "Esta página es blanca."
+    },
+    {
+      "palabra": "dobrej",
+      "traduccion": "bueno (coloquial)",
+      "ipa": "/ˈdobrɛj/",
+      "aprox": "dobrei",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "dobří",
+      "ejemplo": "Dobrej den všem.",
+      "ejemplo_es": "Buenos días a todos."
+    },
+    {
+      "palabra": "velkej",
+      "traduccion": "grande (coloquial)",
+      "ipa": "/ˈvɛlkɛj/",
+      "aprox": "vélkei",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "velcí",
+      "ejemplo": "Velkej dům stojí tam.",
+      "ejemplo_es": "Una casa grande está allí."
+    },
+    {
+      "palabra": "jo",
+      "traduccion": "sí (coloquial)",
+      "ipa": "/jo/",
+      "aprox": "io",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Jo, to je pravda.",
+      "ejemplo_es": "Sí, eso es verdad."
+    },
+    {
+      "palabra": "hele",
+      "traduccion": "oye / mira",
+      "ipa": "/ˈhɛlɛ/",
+      "aprox": "hele",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Hele, ten chlap čeká.",
+      "ejemplo_es": "Oye, ese tipo está esperando."
+    },
+    {
+      "palabra": "fajn",
+      "traduccion": "bien / genial",
+      "ipa": "/fajn/",
+      "aprox": "fain",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "To kafe je fajn.",
+      "ejemplo_es": "Ese café está bien."
+    },
+    {
+      "palabra": "kafe",
+      "traduccion": "café",
+      "ipa": "/ˈkafɛ/",
+      "aprox": "kafe",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "kafe",
+      "ejemplo": "Teplé kafe voní.",
+      "ejemplo_es": "El café caliente huele bien."
+    },
+    {
+      "palabra": "chlapa",
+      "traduccion": "tipo (acusativo/genitivo)",
+      "ipa": "/ˈxlapa/",
+      "aprox": "jlapa",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "chlapy",
+      "ejemplo": "Vidím toho chlapa.",
+      "ejemplo_es": "Veo a ese tipo."
+    },
+    {
+      "palabra": "peněz",
+      "traduccion": "dinero (genitivo)",
+      "ipa": "/ˈpɛnɛs/",
+      "aprox": "penes",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "peníze",
+      "ejemplo": "Nemám dost peněz.",
+      "ejemplo_es": "No tengo suficiente dinero."
+    },
+    {
+      "palabra": "krám",
+      "traduccion": "tienda (coloquial)",
+      "ipa": "/kraːm/",
+      "aprox": "kram",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "krámy",
+      "ejemplo": "Mám v plánu navštívit tenhle starý krám hned ráno.",
+      "ejemplo_es": "Tengo planeado visitar esta vieja tienda mañana mismo."
+    },
+    {
+      "palabra": "vykecávat",
+      "traduccion": "charlar / parlotear (coloquial)",
+      "ipa": "/ˈvɪkɛtsaːvat/",
+      "aprox": "viketsavat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu celý večer jen tak vykecávat s kamarády.",
+      "ejemplo_es": "Me voy a pasar toda la noche charlando sin parar con mis amigos."
+    },
+    {
+      "palabra": "makat",
+      "traduccion": "currar / trabajar duro (coloquial)",
+      "ipa": "/ˈmakat/",
+      "aprox": "makat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu muset tvrdě makat, abych stihl všechny termíny.",
+      "ejemplo_es": "Tendré que currar duro para cumplir con todos los plazos."
+    },
+    {
+      "palabra": "pár",
+      "traduccion": "par / unos cuantos",
+      "ipa": "/paːr/",
+      "aprox": "par",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "páry",
+      "ejemplo": "Mám pro tebe jen pár důležitých zpráv.",
+      "ejemplo_es": "Solo tengo un par de noticias importantes para ti."
+    },
+    {
+      "palabra": "průšvih",
+      "traduccion": "lío / apuro / problema grave (coloquial)",
+      "ipa": "/ˈpruːʃvɪɦ/",
+      "aprox": "prushvih",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "průšvihy",
+      "ejemplo": "Máme doma velký průšvih kvůli ztraceným klíčům.",
+      "ejemplo_es": "Tenemos un gran lío en casa por las llaves perdidas."
+    },
+    {
+      "palabra": "ksicht",
+      "traduccion": "cara / jeta (coloquial)",
+      "ipa": "/ksɪxt/",
+      "aprox": "ksiht",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "ksichty",
+      "ejemplo": "Mám divný pocit, když ho vidím přímo do očí v tom jeho divném rozpoložení, ale raději odvrátím ksicht.",
+      "ejemplo_es": "Tengo una sensación extraña cuando lo miro directamente a los ojos en esa situación extraña, pero prefiero apartar la cara."
+    },
+    {
+      "palabra": "čumět",
+      "traduccion": "mirar embobado / quedarse lelo (coloquial)",
+      "ipa": "/ˈtʃumɛt/",
+      "aprox": "chumet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu jen tak z okna čumět na projíždějící auta.",
+      "ejemplo_es": "Me voy a quedar mirando embobado los coches que pasan desde la ventana."
+    }
+  ],
+  "glosario_extra": {
+    "vidím": {
+      "traduccion": "veo",
+      "ipa": "/ˈvidim/",
+      "aprox": "vídim"
+    },
+    "nemám": {
+      "traduccion": "no tengo",
+      "ipa": "/ˈnɛmaːm/",
+      "aprox": "nemám"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Dobrej den, ten chlap je tady.",
+      "es": "Buenos días, ese tipo está aquí.",
+      "es_alt": [
+        "Hola, el hombre está aquí."
+      ],
+      "nota": "Uso del adjetivo coloquial 'dobrej' y el sustantivo 'chlap'.",
+      "nativa": "Dobrej, chlap je tady.",
+      "nativa_es": "Buenas, el tío está aquí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To auto je velkej problém.",
+      "es": "Ese coche es un gran problema.",
+      "es_alt": [
+        "Ese auto es un problema grande."
+      ],
+      "nota": "Adjetivo masculino coloquial 'velkej' con sustantivo neutro modificado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ta ženská mluví česky.",
+      "es": "Esa mujer habla checo.",
+      "es_alt": [
+        "Esa tía habla checo."
+      ],
+      "nota": "Empleo de 'ženská' en contexto coloquial diario.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nová práce je fajn.",
+      "es": "El nuevo trabajo está bien.",
+      "es_alt": [
+        "El nuevo empleo es genial."
+      ],
+      "nota": "Uso del adjetivo invariable 'fajn' en la calle.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Staré město je krásné.",
+      "es": "La ciudad vieja es hermosa.",
+      "es_alt": [
+        "El casco antiguo es bello."
+      ],
+      "nota": "Estructura estándar preservada en topónimo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jo, já můžu mluví česky.",
+      "es": "Sí, yo puedo hablar checo.",
+      "es_alt": [
+        "Claro, puedo hablar checo."
+      ],
+      "nota": "Combinación de 'jo' y 'můžu'.",
+      "nativa": "Jo, já můžu kecat česky.",
+      "nativa_es": "Sí, puedo parlotear en checo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hele, ten chlap čeká.",
+      "es": "Oye, ese tipo está esperando.",
+      "es_alt": [
+        "Mira, el hombre aguarda."
+      ],
+      "nota": "Marcador conversacional 'hele'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "To kafe je fakt dobré.",
+      "es": "Ese café es realmente bueno.",
+      "es_alt": [
+        "Ese café está buenísimo."
+      ],
+      "nota": "Intensificador coloquial 'fakt'.",
+      "nativa": "To kafe je fakt dobrej.",
+      "nativa_es": "Ese café está de puta madre."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Můžeš mi dát peníze?",
+      "es": "¿Puedes darme dinero?",
+      "es_alt": [
+        "¿Me das dinero?"
+      ],
+      "nota": "Uso del verbo modal con 'peníze'.",
+      "nativa": "Můžeš mi hodit peníze?",
+      "nativa_es": "¿Me pasas pasta?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Studené pivo je fajn.",
+      "es": "La cerveza fría está bien.",
+      "es_alt": [
+        "Una cerveza fría es genial."
+      ],
+      "nota": "Sustantivo 'pivo' con adjetivo y 'fajn'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Celý týden je dlouhý.",
+      "es": "Toda la semana es larga.",
+      "es_alt": [
+        "El semana entera es larga."
+      ],
+      "nota": "Vocabulario temporal avanzado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento večer je tichý.",
+      "es": "Esta tarde es silenciosa.",
+      "es_alt": [
+        "Esta noche está tranquila."
+      ],
+      "nota": "Sustantivo 'večer' en frase descriptiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tato strana je bílá.",
+      "es": "Esta página es blanca.",
+      "es_alt": [
+        "Este lado es blanco."
+      ],
+      "nota": "Uso de 'strana' como página o lado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vidím toho chlapa.",
+      "es": "Veo a ese tipo.",
+      "es_alt": [
+        "Diviso a ese hombre."
+      ],
+      "nota": "Uso de la palabra puente 'vidím' con acusativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nemám dost peněz.",
+      "es": "No tengo suficiente dinero.",
+      "es_alt": [
+        "Me falta dinero."
+      ],
+      "nota": "Uso de la palabra puente 'nemám' con genitivo.",
+      "nativa": "Nemám ani korunu.",
+      "nativa_es": "No tengo ni una corona."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ten chlap je fakt milý.",
+      "es": "Ese tipo es realmente amable.",
+      "es_alt": [
+        "Ese hombre es muy majo."
+      ],
+      "nota": "Cierre integrando registro informal y adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'já' (poder)",
+      "frase_con_hueco": "Já ___ mluvit česky.",
+      "infinitivo": "moci",
+      "palabra_objetivo": "můžu",
+      "solucion": "Já můžu mluvit česky.",
+      "solucion_es": "Yo puedo hablar checo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Forma coloquial muy común 'můžu' en lugar de 'mohu'."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (poder)",
+      "frase_con_hueco": "___ mi pomoct?",
+      "infinitivo": "moci",
+      "palabra_objetivo": "Můžeš",
+      "solucion": "Můžeš mi pomoct?",
+      "solucion_es": "¿Puedes ayudarme?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona singular del verbo moci."
+    },
+    {
+      "prompt": "Conjuga para 'já' (saber)",
+      "frase_con_hueco": "Já to ___ přesně.",
+      "infinitivo": "vědět",
+      "palabra_objetivo": "vím",
+      "solucion": "Já to vím přesně.",
+      "solucion_es": "Yo sé eso exactamente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona irregular del verbo vědět."
+    },
+    {
+      "prompt": "Conjuga para 'on' (saber)",
+      "frase_con_hueco": "On ___ všechno.",
+      "infinitivo": "vědět",
+      "palabra_objetivo": "ví",
+      "solucion": "On ví všechno.",
+      "solucion_es": "Él sabe todo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular del verbo vědět."
+    },
+    {
+      "prompt": "Conjuga para 'já' (hacer/poder)",
+      "frase_con_hueco": "Já to ___ udělat.",
+      "infinitivo": "moci",
+      "palabra_objetivo": "můžu",
+      "solucion": "Já to můžu udělat.",
+      "solucion_es": "Yo puedo hacer eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Construcción modal básica con infinitivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "To je velký problém.",
+      "orden": "Pasa el adjetivo formal al registro coloquial.",
+      "etiqueta": "Estándar → Coloquial",
+      "solucion": "To je velkej problém.",
+      "solucion_es": "Eso es un gran problema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de terminación -ý por -ej en adjetivo masculino.",
+      "version_nativa": "To je fakt velkej problém.",
+      "version_nativa_es": "Eso es un problema realmente grande."
+    },
+    {
+      "base": "Dobrý den všem.",
+      "orden": "Convierte el saludo al registro de la calle.",
+      "etiqueta": "Formal → Coloquial",
+      "solucion": "Dobrej den všem.",
+      "solucion_es": "Buenos días a todos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de dobrý por dobrej.",
+      "version_nativa": "Dobrej!",
+      "version_nativa_es": "¡Buenas!"
+    },
+    {
+      "base": "Mohu to udělat.",
+      "orden": "Sustituye el modal escrito por la forma hablada.",
+      "etiqueta": "Escrito → Oral",
+      "solucion": "Můžu to udělat.",
+      "solucion_es": "Puedo hacer eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de 'můžu' en lugar de 'mohu'.",
+      "version_nativa": "Já to můžu spíchnout.",
+      "version_nativa_es": "Yo puedo apañar eso."
+    },
+    {
+      "base": "Ano, to je pravda.",
+      "orden": "Cambia el adverbio de afirmación por el coloquial.",
+      "etiqueta": "Estándar → Coloquial",
+      "solucion": "Jo, to je pravda.",
+      "solucion_es": "Sí, eso es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de 'ano' a 'jo'.",
+      "version_nativa": "Jo, jasně.",
+      "version_nativa_es": "Sí, claro."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo puedo hacer eso.",
+          "pista_es": "Usa můžu",
+          "solucion": "Já to můžu udělat.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Já to můžu střihnout.",
+          "version_nativa_es": "Yo me encargo de eso."
+        },
+        {
+          "prompt_es": "¿Puedes tú ayudarme?",
+          "pista_es": "Usa můžeš",
+          "solucion": "Můžeš mi pomoct?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Můžeš mi píchnout?",
+          "version_nativa_es": "¿Me echas una mano?"
+        },
+        {
+          "prompt_es": "Sí, yo sé eso.",
+          "pista_es": "Usa jo y vím",
+          "solucion": "Jo, já to vím.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Jo, to vím přesně.",
+          "version_nativa_es": "Sí, eso lo sé fijo."
+        },
+        {
+          "prompt_es": "Oye, ese tipo es amable.",
+          "pista_es": "Usa hele y chlap",
+          "solucion": "Hele, ten chlap je milý.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Hele, ten chlap je v pohodě.",
+          "version_nativa_es": "Oye, ese tío es guay."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Conversas en una cafetería de Praga con un amigo usando expresiones de la calle.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda de forma coloquial y pide un café.",
+        "keywords": [
+          "dobrej",
+          "kafe"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Confirma que puedes pagar.",
+        "keywords": [
+          "jo",
+          "můžu",
+          "peníze"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Comenta que el tipo de al lado es genial.",
+        "keywords": [
+          "chlap",
+          "fajn"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrej den, dáš si kafe?",
+    "turnos_locales": [
+      "Jo, to kafe je fajn.",
+      "Ten chlap má peníze.",
+      "Takže měj se hezky!"
+    ],
+    "ejemplo_nativo": "Dobrej, jo, já si dám kafe, ten chlap je fajn a peníze mám.",
+    "ejemplo_es": "Buenas, sí, me tomo un café, ese tío es genial y tengo dinero."
+  },
+  "nodos": [
+    {
+      "id": "cs-u50-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u50-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u50-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u50-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u50-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Conversas en una cafetería de Praga con un amigo usando expresiones de la calle.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda de forma coloquial y pide un café.",
+            "keywords": [
+              "dobrej",
+              "kafe"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Confirma que puedes pagar.",
+            "keywords": [
+              "jo",
+              "můžu",
+              "peníze"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Comenta que el tipo de al lado es genial.",
+            "keywords": [
+              "chlap",
+              "fajn"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrej den, dáš si kafe?",
+        "turnos_locales": [
+          "Jo, to kafe je fajn.",
+          "Ten chlap má peníze.",
+          "Takže měj se hezky!"
+        ],
+        "ejemplo_nativo": "Dobrej, jo, já si dám kafe, ten chlap je fajn a peníze mám.",
+        "ejemplo_es": "Buenas, sí, me tomo un café, ese tío es genial y tengo dinero."
+      }
+    }
+  ]
+}

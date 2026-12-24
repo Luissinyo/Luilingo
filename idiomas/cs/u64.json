@@ -1,0 +1,737 @@
+{
+  "id": "cs-u64",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 64: Negociación, diplomacia y cortesía avanzada",
+  "titulo_i18n": {
+    "es": "Unidad 64: Negociación, diplomacia y cortesía avanzada",
+    "en": "Unit 64: Negotiation, Diplomacy and Advanced Politeness",
+    "cs": "Jednotka 64: Vyjednávání, diplomacie a pokročilá zdvořilost"
+  },
+  "descripcion": "Domina fórmulas de cortesía avanzada, suaviza peticiones y rechaza propuestas con tacto.",
+  "descripcion_i18n": {
+    "es": "Domina fórmulas de cortesía avanzada, suaviza peticiones y rechaza propuestas con tacto.",
+    "en": "Master advanced politeness formulas, soften requests and tactfully reject proposals.",
+    "cs": "Zvládněte pokročilé zdvořilostní formule, změkčete žádosti a takticky odmítněte návrhy."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Para negociar y mostrar diplomacia en checo, se emplean verbos en condicional y fórmulas atenuadas como 'mohl bych' o 'domnívám se'. Estas estructuras eliminan la brusquedad y permiten rechazar propuestas manteniendo una excelente relación profesional o social.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Peticiones suavizadas con condicional",
+        "formula": "mohl bych + infinitivo",
+        "ejemplos": [
+          "Mohl bych poprosit o radu? (¿Podría pedir un consejo?)",
+          "Mohl bych vidět smlouvu? (¿Podría ver el contrato?)"
+        ],
+        "excepcion": "El género del participio condicional debe coincidir con el hablante (-l para masculino, -la para femenino)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Cortesía interrogativa negativa",
+        "formula": "nevadilo by vám + infinitivo",
+        "ejemplos": [
+          "Nevadilo by vám počkat? (¿Le importaría esperar?)",
+          "Nevadilo by vám podepsat to? (¿Le importaría firmar esto?)"
+        ],
+        "excepcion": "La respuesta afirmativa a esta pregunta en checo suele expresarse con ' vůbec ne ' (en absoluto)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Opinión diplomática y acuerdos",
+        "formula": "domnívám se, že + oración",
+        "ejemplos": [
+          "Domnívám se, že to stačí. (Considero que eso es suficiente.)",
+          "Domnívám se, že máte pravdu. (Opino que tiene razón.)"
+        ],
+        "excepcion": "Se usa el verbo reflexivo 'domnívat se' con el pronombre en acusativo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "nicméně",
+        "funcion": "sin embargo / no obstante",
+        "uso": "Návrh je dobrý, nicméně máme problém."
+      },
+      {
+        "palabra": "přestože",
+        "funcion": "a pesar de que",
+        "uso": "Přestože rozumím, nesouhlasím."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "poprosit",
+      "traduccion": "pedir / rogar",
+      "tiempo": "Condicional",
+      "formas": [
+        {
+          "persona": "Já (yo m.)",
+          "forma": "mohl bych poprosit",
+          "ejemplo": "Mohl bych poprosit o chvíli trpělivosti.",
+          "ejemplo_es": "Podría pedir un momento de paciencia."
+        },
+        {
+          "persona": "Já (yo f.)",
+          "forma": "mohla bych poprosit",
+          "ejemplo": "Mohla bych poprosit o vysvětlení.",
+          "ejemplo_es": "Podría pedir una explicación."
+        }
+      ]
+    },
+    {
+      "infinitivo": "domnívat se",
+      "traduccion": "opinar / suponer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "domnívám se",
+          "ejemplo": "Domnívám se, že cena je vysoká.",
+          "ejemplo_es": "Opino que el precio es alto."
+        },
+        {
+          "persona": "Vy (usted)",
+          "forma": "domníváte se",
+          "ejemplo": "Domníváte se, že to vyjde?",
+          "ejemplo_es": "¿Considera usted que esto saldrá bien?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "přijatelný",
+      "traduccion": "aceptable",
+      "ipa": "/ˈpr̝̊ijatɛlnyː/",
+      "aprox": "przhiyatelni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "přijatelní",
+      "ejemplo": "Přijatelný výsledek je tady.",
+      "ejemplo_es": "Un resultado aceptable está aquí."
+    },
+    {
+      "palabra": "nevýhodný",
+      "traduccion": "desventajoso",
+      "ipa": "/ˈnɛviːɦodnyː/",
+      "aprox": "nevyhodni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "nevýhodní",
+      "ejemplo": "Nevýhodný obchod končí.",
+      "ejemplo_es": "El negocio desventajoso termina."
+    },
+    {
+      "palabra": "odborník",
+      "traduccion": "experto",
+      "ipa": "/ˈodborɲiːk/",
+      "aprox": "odbornik",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "odborníci",
+      "ejemplo": "Odborník mluví jasně.",
+      "ejemplo_es": "El experto habla claramente."
+    },
+    {
+      "palabra": "výhrada",
+      "traduccion": "objeción",
+      "ipa": "/ˈviːɦrada/",
+      "aprox": "vihrada",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "výhrady",
+      "ejemplo": "Výhrada je oprávněná.",
+      "ejemplo_es": "La objeción está justificada."
+    },
+    {
+      "palabra": "diskuze",
+      "traduccion": "debate",
+      "ipa": "/ˈdɪskuzɛ/",
+      "aprox": "diskuze",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "diskuze",
+      "ejemplo": "Diskuze začíná hned.",
+      "ejemplo_es": "El debate empieza ahora mismo."
+    },
+    {
+      "palabra": "vyjednávání",
+      "traduccion": "negociación",
+      "ipa": "/ˈvɪjɛdnaːvaːɲiː/",
+      "aprox": "viyednavani",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "vyjednávání",
+      "ejemplo": "Vyjednávání pokračuje zítra.",
+      "ejemplo_es": "La negociación continúa mañana."
+    },
+    {
+      "palabra": "pochopení",
+      "traduccion": "comprensión / entendimiento",
+      "ipa": "/ˈpoxɔpɛɲiː/",
+      "aprox": "pohopeni",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "pochopení",
+      "ejemplo": "Pochopení situace pomáhá.",
+      "ejemplo_es": "La comprensión de la situación ayuda."
+    },
+    {
+      "palabra": "závazek",
+      "traduccion": "compromiso / obligación",
+      "ipa": "/ˈzaːvazɛk/",
+      "aprox": "zavazek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "závazky",
+      "ejemplo": "Závazek je velký.",
+      "ejemplo_es": "El compromiso es grande."
+    },
+    {
+      "palabra": "koncese",
+      "traduccion": "concesión",
+      "ipa": "/ˈkontsɛsɛ/",
+      "aprox": "kontsesse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "koncese",
+      "ejemplo": "Koncese musí být oboustranná pro úspěšný výsledek.",
+      "ejemplo_es": "La concesión debe ser bilateral para un resultado exitoso."
+    },
+    {
+      "palabra": "klauzule",
+      "traduccion": "cláusula",
+      "ipa": "/ˈklawzulɛ/",
+      "aprox": "klauzule",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "klauzule",
+      "ejemplo": "Tato klauzule chrání naše zájmy v případě sporu.",
+      "ejemplo_es": "Esta cláusula protege nuestros intereses en caso de disputa."
+    },
+    {
+      "palabra": "ratifikovat",
+      "traduccion": "ratificar",
+      "ipa": "/ˈratɪfɪkovat/",
+      "aprox": "ratifikovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budou ratifikovat novou dohodu do konce tohoto týdne.",
+      "ejemplo_es": "Van a ratificar el nuevo acuerdo antes de que termine esta semana."
+    },
+    {
+      "palabra": "vetovat",
+      "traduccion": "vetar",
+      "ipa": "/ˈvɛtovat/",
+      "aprox": "vetovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budou vetovat jakýkoliv návrh bez předchozí konzultace.",
+      "ejemplo_es": "Van a vetar cualquier propuesta sin consulta previa."
+    },
+    {
+      "palabra": "diplomat",
+      "traduccion": "diplomático",
+      "ipa": "/ˈdɪplomat/",
+      "aprox": "diplomat",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "diplomati",
+      "ejemplo": "Zkušený diplomat dokáže zmírnit napětí v sále.",
+      "ejemplo_es": "Un diplomático experimentado sabe cómo calmar la tensión en la sala."
+    },
+    {
+      "palabra": "ratifikace",
+      "traduccion": "ratificación",
+      "ipa": "/ˈratɪfɪkat͡sɛ/",
+      "aprox": "ratifikatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ratifikace",
+      "ejemplo": "Ratifikace smlouvy si vyžádá ještě mnoho času.",
+      "ejemplo_es": "La ratificación del tratado requerirá aún mucho tiempo."
+    },
+    {
+      "palabra": "arbitráž",
+      "traduccion": "arbitraje",
+      "ipa": "/ˈarbitraːʒ/",
+      "aprox": "arbitrazh",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "arbitráže",
+      "ejemplo": "Nezávislá arbitráž rozhodne o konečném rozdělení majetku.",
+      "ejemplo_es": "Un arbitraje independiente decidirá sobre la división final de los bienes."
+    },
+    {
+      "palabra": "ultimátum",
+      "traduccion": "ultimátum",
+      "ipa": "/ˈultimaːtum/",
+      "aprox": "ultimatum",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "ultimátumy",
+      "ejemplo": "Vedení odmítá přijmout jakékoliv ultimátum pod tlakem.",
+      "ejemplo_es": "La dirección se niega a aceptar cualquier ultimátum bajo presión."
+    },
+    {
+      "palabra": "konzultace",
+      "traduccion": "consulta",
+      "ipa": "/ˈkonzultat͡sɛ/",
+      "aprox": "konzultatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "konzultace",
+      "ejemplo": "Důvěrná konzultace proběhla za zavřenými dveřmi.",
+      "ejemplo_es": "La consulta confidencial se llevó a cabo a puerta cerrada."
+    }
+  ],
+  "glosario_extra": {
+    "vůbec": {
+      "traduccion": "en absoluto",
+      "ipa": "/ˈvuːbɛt͡s/",
+      "aprox": "vubets"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Mohl bych poprosit o nový návrh?",
+      "es": "¿Podría pedir una nueva propuesta?",
+      "es_alt": [
+        "¿Sería posible solicitar una propuesta nueva?"
+      ],
+      "nota": "Fórmula muy educada para pedir cambios.",
+      "nativa": "Šlo by dostat nový návrh?",
+      "nativa_es": "¿Se podría conseguir una nueva propuesta?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Smlouva je velmi důležitá.",
+      "es": "El contrato es muy importante.",
+      "es_alt": [
+        "El contrato resulta de gran importancia."
+      ],
+      "nota": "Uso de sustantivo en nominativo como sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Podmínka je naprosto jasná.",
+      "es": "La condición es totalmente clara.",
+      "es_alt": [
+        "La condición queda sumamente clara."
+      ],
+      "nota": "Afirmación diplomática directa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kompromis je pro nás dobrý.",
+      "es": "El compromiso es bueno para nosotros.",
+      "es_alt": [
+        "El acuerdo intermedio nos beneficia."
+      ],
+      "nota": "Estableciendo bases de negociación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Termín je užitečný pro všechny.",
+      "es": "El plazo es útil para todos.",
+      "es_alt": [
+        "La fecha límite conviene a todos."
+      ],
+      "nota": "Evaluación de plazos temporales.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nevadilo by vám změnit termín?",
+      "es": "¿Le importaría cambiar el plazo?",
+      "es_alt": [
+        "¿Les causaría molestia modificar la fecha límite?"
+      ],
+      "nota": "Cortesía avanzada con interrogación negativa.",
+      "nativa": "Vadilo by vám posunout termín?",
+      "nativa_es": "¿Molestaría posponer el plazo?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Schůzka je naplánována na zítra.",
+      "es": "La reunión está programada para mañana.",
+      "es_alt": [
+        "El encuentro quedó fijado para mañana."
+      ],
+      "nota": "Coordinación de agendas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Možnost je teď otevřená.",
+      "es": "La posibilidad está abierta ahora.",
+      "es_alt": [
+        "La opción permanece abierta por ahora."
+      ],
+      "nota": "Dejando puertas abiertas en la negociación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Přijatelný výsledek je blízko.",
+      "es": "Un resultado aceptable está cerca.",
+      "es_alt": [
+        "Nos acercamos a un resultado aceptable."
+      ],
+      "nota": "Optimismo diplomático moderado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nevýhodný obchod nikdo nechce.",
+      "es": "Nadie quiere un negocio desventajoso.",
+      "es_alt": [
+        "Ninguna de las partes busca un trato perjudicial."
+      ],
+      "nota": "Estableciendo límites claros.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Domnívám se, že to je výhodné.",
+      "es": "Considero que esto es ventajoso.",
+      "es_alt": [
+        "Opino que esto resulta beneficioso."
+      ],
+      "nota": "Expresando opinión con tacto.",
+      "nativa": "Podle mě je to výhodné.",
+      "nativa_es": "A mi juicio esto es ventajoso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Odborník má zajímavou výhradu.",
+      "es": "El experto tiene una objeción interesante.",
+      "es_alt": [
+        "El especialista plantea un reparo interesante."
+      ],
+      "nota": "Integrando la voz de terceros en el diálogo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Předběžný plán ukazuje strategii.",
+      "es": "El plan preliminar muestra la estrategia.",
+      "es_alt": [
+        "La planificación previa expone la estrategia."
+      ],
+      "nota": "Análisis estratégico conjunto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Diskuze přináší lepší výsledky.",
+      "es": "El debate aporta mejores resultados.",
+      "es_alt": [
+        "La discusión genera mejores conclusiones."
+      ],
+      "nota": "Valorando el intercambio de ideas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vyjednávání vyžaduje velké pochopení.",
+      "es": "La negociación requiere gran comprensión.",
+      "es_alt": [
+        "Negociar demanda mucha empatía."
+      ],
+      "nota": "Reconocimiento de la complejidad negociadora.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Závazek je pro nás přijatelný.",
+      "es": "El compromiso es aceptable para nosotros.",
+      "es_alt": [
+        "La obligación asumida nos resulta aceptable."
+      ],
+      "nota": "Cierre diplomático de un acuerdo.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' condicional masculino ('podría pedir')",
+      "frase_con_hueco": "___ bych poprosit o radu.",
+      "infinitivo": "poprosit",
+      "palabra_objetivo": "Mohl",
+      "solucion": "Mohl bych poprosit o radu.",
+      "solucion_es": "Podría pedir un consejo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de 'mohl' para sujeto masculino singular."
+    },
+    {
+      "prompt": "Conjuga para 'yo' condicional femenino ('podría pedir')",
+      "frase_con_hueco": "___ bych poprosit o schůzku.",
+      "infinitivo": "poprosit",
+      "palabra_objetivo": "Mohla",
+      "solucion": "Mohla bych poprosit o schůzku.",
+      "solucion_es": "Podría pedir una reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de 'mohla' para sujeto femenino singular."
+    },
+    {
+      "prompt": "Conjuga para 'usted' presente ('opina')",
+      "frase_con_hueco": "Co ___ se na to?",
+      "infinitivo": "domnívat se",
+      "palabra_objetivo": "domníváte",
+      "solucion": "Co domníváte se na to?",
+      "solucion_es": "¿Qué opina usted sobre esto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona formal del plural."
+    },
+    {
+      "prompt": "Completa con la forma negativa de cortesía ('¿le importaría')",
+      "frase_con_hueco": "___ by vám podepsat smlouvu?",
+      "infinitivo": "nevadit",
+      "palabra_objetivo": "Nevadilo",
+      "solucion": "Nevadilo by vám podepsat smlouvu?",
+      "solucion_es": "¿Le importaría firmar el contrato?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Construcción impersonal en pasado neutro."
+    },
+    {
+      "prompt": "Conjuga 'yo' presente ('opino')",
+      "frase_con_hueco": "___ se, že to stačí.",
+      "infinitivo": "domnívat se",
+      "palabra_objetivo": "Domnívám",
+      "solucion": "Domnívám se, že to stačí.",
+      "solucion_es": "Opino que eso es suficiente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Mohl bych poprosit o návrh?",
+      "orden": "Cambia a sujeto femenino.",
+      "etiqueta": "Masculino → Femenino",
+      "solucion": "Mohla bych poprosit o návrh?",
+      "solucion_es": "¿Podría (f.) pedir una propuesta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ajuste de género en el participio condicional.",
+      "version_nativa": "Šlo by dostat návrh?",
+      "version_nativa_es": "¿Se podría conseguir una propuesta?"
+    },
+    {
+      "base": "Domnívám se, že je to dobré.",
+      "orden": "Cambia el sujeto a 'nosotros' (domníváme se).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Domníváme se, že je to dobré.",
+      "solucion_es": "Opinamos que esto es bueno.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de primera persona singular a plural.",
+      "version_nativa": "Myslíme si, že je to dobré.",
+      "version_nativa_es": "Pensamos que esto es bueno."
+    },
+    {
+      "base": "Smlouva je přijatelná.",
+      "orden": "Cambia el sustantivo a plural (Smlouvy).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Smlouvy jsou přijatelné.",
+      "solucion_es": "Los contratos son aceptables.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de plural en femenino inanimado.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Nevadilo by vám počkat?",
+      "orden": "Pásalo a afirmación directa eliminando la negativa.",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "Vadilo by vám počkat?",
+      "solucion_es": "¿Le molestaría esperar?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Eliminación del prefijo ne-.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad del verbo opinar:",
+      "pasos": [
+        {
+          "prompt_es": "Yo opino que sí",
+          "pista_es": "domnívat se (já)",
+          "solucion": "Domnívám se, že ano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros opinamos que sí",
+          "pista_es": "domnívat se (my)",
+          "solucion": "Domníváme se, že ano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros no opinamos eso",
+          "pista_es": "ne- + domnívat se (my)",
+          "solucion": " Nedomníváme se to",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Ustedes opinan eso?",
+          "pista_es": "domnívat se (vy)",
+          "solucion": "Domníváte se to?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una reunión de negocios con un socio checo discutiendo los términos de un nuevo contrato comercial.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide cortésmente revisar una nueva propuesta.",
+        "keywords": [
+          "Mohl bych poprosit",
+          "návrh"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica diplomáticamente tu opinión sobre el plazo.",
+        "keywords": [
+          "Domnívám se",
+          "termín"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Acepta el compromiso final de forma cordial.",
+        "keywords": [
+          "kompromis",
+          "přijatelný"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, vítám vás na dnešním jednání. Jaký je váš názor na smlouvu?",
+    "turnos_locales": [
+      "Rozumím vašim obavám, podíváme se na to.",
+      "Tento termín můžeme samozřejmě upravit.",
+      "Výborně, těším se na naši spolupráci."
+    ],
+    "ejemplo_nativo": "Mohl bych poprosit o malou změnu v textu? Domnívám se, že tento kompromis je pro obě strany naprosto přijatelný.",
+    "ejemplo_nativo_es": "¿Podría pedir un pequeño cambio en el texto? Considero que este compromiso es totalmente aceptable para ambas partes."
+  },
+  "nodos": [
+    {
+      "id": "cs-u64-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u64-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u64-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u64-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u64-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una reunión de negocios con un socio checo discutiendo los términos de un nuevo contrato comercial.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide cortésmente revisar una nueva propuesta.",
+            "keywords": [
+              "Mohl bych poprosit",
+              "návrh"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica diplomáticamente tu opinión sobre el plazo.",
+            "keywords": [
+              "Domnívám se",
+              "termín"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Acepta el compromiso final de forma cordial.",
+            "keywords": [
+              "kompromis",
+              "přijatelný"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, vítám vás na dnešním jednání. Jaký je váš názor na smlouvu?",
+        "turnos_locales": [
+          "Rozumím vašim obavám, podíváme se na to.",
+          "Tento termín můžeme samozřejmě upravit.",
+          "Výborně, těším se na naši spolupráci."
+        ],
+        "ejemplo_nativo": "Mohl bych poprosit o malou změnu v textu? Domnívám se, že tento kompromis je pro obě strany naprosto přijatelný.",
+        "ejemplo_nativo_es": "¿Podría pedir un pequeño cambio en el texto? Considero que este compromiso es totalmente aceptable para ambas partes."
+      }
+    }
+  ]
+}

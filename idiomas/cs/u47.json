@@ -1,0 +1,736 @@
+{
+  "id": "cs-u47",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 47: Narrar historias y conectores de tiempo",
+  "titulo_i18n": {
+    "es": "Unidad 47: Narrar historias y conectores de tiempo",
+    "en": "Unit 47: Storytelling and Time Connectors",
+    "cs": "Jednotka 47: Vyprávění příběhů a časové spojky"
+  },
+  "descripcion": "Encadena acontecimientos pasados usando marcadores temporales precisos y conectores.",
+  "descripcion_i18n": {
+    "es": "Encadena acontecimientos pasados usando marcadores temporales precisos y conectores.",
+    "en": "Link past events using precise time markers and connectors.",
+    "cs": "Spojujte minulé události pomocí přesných časových značek a spojek."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para estructurar una narración en checo, utiliza marcadores de secuencia como nejdřív (primero), pak (luego), mezitím (mientras tanto) y nakonec (al final). Estos adverbios dictan el flujo cronológico del relato sin necesidad de alterar la estructura verbal principal.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Inicio de secuencia con nejdřív",
+        "formula": "Nejdřív + [sujeto en nominativo] + [verbo principal]",
+        "ejemplos": [
+          "Nejdřív přišel starý dopis. (Primero llegó una carta vieja.)",
+          "Nejdřív byla zima velmi studená. (Primero el invierno fue muy frío.)"
+        ],
+        "excepcion": "El marcador temporal suele ocupar la primera posición absoluta de la frase."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Simultaneidad con zatímco y mezitím",
+        "formula": "Zatímco + [oración subordinada] , [oración principal] / Mezitím + [verbo]",
+        "ejemplos": [
+          "Zatímco on mluvil, ona psala. (Mientras él hablaba, ella escribía.)",
+          "Mezitím zazvonil tichý telefon. (Mientras tanto sonó un teléfono silencioso.)"
+        ],
+        "excepcion": "Zatímco introduce contraste o acción simultánea directa."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Desenlace con nakonec",
+        "formula": "Nakonec + [verbo conjugado en pasado]",
+        "ejemplos": [
+          "Nakonec našel ztracený klíč. (Al final encontró la llave perdida.)",
+          "Nakonec všichni lidé odešli. (Al final se fueron todas las personas.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "nejdřív",
+        "funcion": "primero / en primer lugar",
+        "uso": "Nejdřív otevřel starou knihu."
+      },
+      {
+        "palabra": "pak",
+        "funcion": "luego / después",
+        "uso": "Pak zavřel okno."
+      },
+      {
+        "palabra": "mezitím",
+        "funcion": "mientras tanto",
+        "uso": "Mezitím připravil teplý čaj."
+      },
+      {
+        "palabra": "zatímco",
+        "funcion": "mientras que",
+        "uso": "Zatímco venku pršelo, on četl."
+      },
+      {
+        "palabra": "nakonec",
+        "funcion": "al final / por fin",
+        "uso": "Nakonec všechno pochopil."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vyprávět",
+      "traduccion": "contar / narrar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc.)",
+          "forma": "vyprávěl jsem",
+          "ejemplo": "Dlouho jsem vyprávěl zajímavý příběh.",
+          "ejemplo_es": "Conté una historia interesante durante mucho tiempo."
+        },
+        {
+          "persona": "Ty (tú, fem.)",
+          "forma": "vyprávěla jsi",
+          "ejemplo": "Vyprávěla jsi hezkou pohádku.",
+          "ejemplo_es": "Contaste un cuento bonito."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "vyprávěl",
+          "ejemplo": "On vyprávěl celou pravdu.",
+          "ejemplo_es": "Él contó toda la verdad."
+        }
+      ]
+    },
+    {
+      "infinitivo": "zavřít",
+      "traduccion": "cerrar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc.)",
+          "forma": "zavřel jsem",
+          "ejemplo": "Zavřel jsem těžké dveře.",
+          "ejemplo_es": "Cerré la puerta pesada."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "zavřeli jsme",
+          "ejemplo": "Zavřeli jsme okno.",
+          "ejemplo_es": "Cerramos la ventana."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "zavřeli",
+          "ejemplo": "Zavřeli starý obchod.",
+          "ejemplo_es": "Cerraron la tienda vieja."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "nejdřív",
+      "traduccion": "primero",
+      "ipa": "/ˈnɛj.dřív/",
+      "aprox": "neidriv",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejdřív přišel starý dopis.",
+      "ejemplo_es": "Primero llegó una carta vieja."
+    },
+    {
+      "palabra": "zatímco",
+      "traduccion": "mientras",
+      "ipa": "/ˈza.tiːm.t͡sɔ/",
+      "aprox": "zatimco",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zatímco on mluvil, ona psala.",
+      "ejemplo_es": "Mientras él hablaba, ella escribía."
+    },
+    {
+      "palabra": "ztracený",
+      "traduccion": "perdido",
+      "ipa": "/ˈstrat.sɛ.niː/",
+      "aprox": "stratseni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ztracený klíč ležel na stole.",
+      "ejemplo_es": "La llave perdida estaba sobre la mesa."
+    },
+    {
+      "palabra": "nečekaný",
+      "traduccion": "inesperado",
+      "ipa": "/ˈnɛ.t͡ʃɛ.ka.niː/",
+      "aprox": "nechekani",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nečekaný host vstoupil dovnitř.",
+      "ejemplo_es": "Un huésped inesperado entró."
+    },
+    {
+      "palabra": "okamžik",
+      "traduccion": "instante / momento",
+      "ipa": "/ˈɔ.kam.ʒɪk/",
+      "aprox": "okamzhik",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "okamžiky",
+      "ejemplo": "Tento okamžik trval věčně.",
+      "ejemplo_es": "Este instante duró eternamente."
+    },
+    {
+      "palabra": "pozoruhodný",
+      "traduccion": "notable / remarkable",
+      "ipa": "/ˈpɔ.zɔ.ru.ɦɔd.niː/",
+      "aprox": "pozoruhodni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pozoruhodný objev změnil vědu.",
+      "ejemplo_es": "Un descubrimiento notable cambió la ciencia."
+    },
+    {
+      "palabra": "vysvětlení",
+      "traduccion": "explicación",
+      "ipa": "/ˈvɪ.svjɛt.lɛ.niː/",
+      "aprox": "visvietlenii",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "vysvětlení",
+      "ejemplo": "Jasné vysvětlení uklidnilo dav.",
+      "ejemplo_es": "Una explicación clara calmó a la multitud."
+    },
+    {
+      "palabra": "stín",
+      "traduccion": "sombra",
+      "ipa": "/stiːn/",
+      "aprox": "stiin",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "stíny",
+      "ejemplo": "Dlouhý stín padal na zeď.",
+      "ejemplo_es": "Una sombra larga caía sobre la pared."
+    },
+    {
+      "palabra": "odvaha",
+      "traduccion": "valor / coraje",
+      "ipa": "/ˈɔd.va.ɦa/",
+      "aprox": "odvaha",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "odvahy",
+      "ejemplo": "Nová odvaha pomohla vyhrát.",
+      "ejemplo_es": "El nuevo coraje ayudó a ganar."
+    },
+    {
+      "palabra": "poklad",
+      "traduccion": "tesoro",
+      "ipa": "/ˈpoklat/",
+      "aprox": "poklat",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "poklady",
+      "ejemplo": "Ukrytý poklad ležel na dně staré truhly.",
+      "ejemplo_es": "El tesoro escondido yacía en el fondo del viejo cofre."
+    },
+    {
+      "palabra": "truhla",
+      "traduccion": "cofre / baúl",
+      "ipa": "/ˈtruɦla/",
+      "aprox": "truhla",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "truhly",
+      "ejemplo": "Těžká dřevěná truhla skrývala rodinná tajemství.",
+      "ejemplo_es": "El pesado cofre de madera ocultaba secretos familiares."
+    },
+    {
+      "palabra": "odhalit",
+      "traduccion": "revelar / descubrir",
+      "ipa": "/ˈodɦalit/",
+      "aprox": "odhalit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu odhalit pravdu o této záhadě.",
+      "ejemplo_es": "Revelaré la verdad sobre este misterio."
+    },
+    {
+      "palabra": "záhada",
+      "traduccion": "misterio",
+      "ipa": "/ˈzaːɦada/",
+      "aprox": "zaajada",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "záhady",
+      "ejemplo": "Nevysvětlitelná záhada znepokojovala celou vesnici.",
+      "ejemplo_es": "El misterio inexplicable inquietaba a todo el pueblo."
+    },
+    {
+      "palabra": "předtím",
+      "traduccion": "antes de eso / previamente",
+      "ipa": "/ˈpr̝̊ɛtciːm/",
+      "aprox": "przhietchiim",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Předtím nikdo netušil, co se stát chystá.",
+      "ejemplo_es": "Antes de eso, nadie sospechaba lo que iba a suceder."
+    }
+  ],
+  "glosario_extra": {
+    "venku": {
+      "traduccion": "afuera",
+      "ipa": "/ˈvɛn.ku/",
+      "aprox": "venku"
+    },
+    "klíč": {
+      "traduccion": "llave",
+      "ipa": "/kliːt͡s/",
+      "aprox": "kliich"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Nejdřív přišel starý dopis.",
+      "es": "Primero llegó una carta vieja.",
+      "es_alt": [
+        "Al principio llegó una carta antigua."
+      ],
+      "nota": "Uso de nejdřív para iniciar la secuencia narrativa.",
+      "nativa": "Nejdřív dorazil starý dopis.",
+      "nativa_es": "Primero llegó una carta vieja."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pak byla zima velmi studená.",
+      "es": "Luego el invierno fue muy frío.",
+      "es_alt": [
+        "Después hizo mucho frío en invierno."
+      ],
+      "nota": "Continuación de la narración con pak.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento příběh je velmi dlouhý.",
+      "es": "Esta historia es muy larga.",
+      "es_alt": [
+        "Este relato es sumamente largo."
+      ],
+      "nota": "Presentación del tema narrativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tajemství zůstalo skryté.",
+      "es": "El secreto permaneció oculto.",
+      "es_alt": [
+        "El secreto quedó escondido."
+      ],
+      "nota": "Estructura descriptiva en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ztracený klíč ležel na stole.",
+      "es": "La llave perdida estaba sobre la mesa.",
+      "es_alt": [
+        "El klíč perdido yacía en la mesa."
+      ],
+      "nota": "Combinación de adjetivo y sustantivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mezitím zazvonil tichý telefon.",
+      "es": "Mientras tanto sonó un teléfono silencioso.",
+      "es_alt": [
+        "Entretanto sonó un teléfono discreto."
+      ],
+      "nota": "Uso del conector temporal mezitím.",
+      "nativa": "Mezitím zazvonil tichý mobil.",
+      "nativa_es": "Mientras tanto sonó un móvil silencioso."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zatímco on mluvil, ona psala.",
+      "es": "Mientras él hablaba, ella escribía.",
+      "es_alt": [
+        "Entre tanto él hablaba, ella redactaba."
+      ],
+      "nota": "Simultaneidad con zatímco.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nečekaný host vstoupil dovnitř.",
+      "es": "Un huésped inesperado entró.",
+      "es_alt": [
+        "Un visitante imprevisto entró adentro."
+      ],
+      "nota": "Introduce un evento sorpresivo en el relato.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Správné rozhodnutí zachránilo situaci.",
+      "es": "La decisión correcta salvó la situación.",
+      "es_alt": [
+        "La acertada resolución salvó el caso."
+      ],
+      "nota": "Sujeto, verbo y objeto directo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Temná minulost zůstala za námi.",
+      "es": "El pasado oscuro quedó atrás.",
+      "es_alt": [
+        "La oscura historia anterior quedó atrás."
+      ],
+      "nota": "Uso de minulost.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nakonec našel ztracený klíč.",
+      "es": "Al final encontró la llave perdida.",
+      "es_alt": [
+        "Por fin halló la llave extraviada."
+      ],
+      "nota": "Desenlace con nakonec.",
+      "nativa": "Nakonec ten klíč našel.",
+      "nativa_es": "Al final encontró esa llave."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento okamžik trval věčně.",
+      "es": "Este instante duró eternamente.",
+      "es_alt": [
+        "Este momento duró para siempre."
+      ],
+      "nota": "Clímax narrativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Složitý problém vyžaduje čas.",
+      "es": "Un problema complicado requiere tiempo.",
+      "es_alt": [
+        "Un asunto complejo demanda tiempo."
+      ],
+      "nota": "Reflexión dentro de la narración.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pozoruhodný objev změnil vědu.",
+      "es": "Un descubrimiento notable cambió la ciencia.",
+      "es_alt": [
+        "Un hallazgo notable transformó la ciencia."
+      ],
+      "nota": "Desenlace científico o de misterio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dlouhý stín padal na zeď.",
+      "es": "Una sombra larga caía sobre la pared.",
+      "es_alt": [
+        "Una prolongada sombra caía en el muro."
+      ],
+      "nota": "Descripción ambiental final.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Těžký důsledek překvapil všechny.",
+      "es": "Una consecuencia grave sorprendió a todos.",
+      "es_alt": [
+        "Un duro desenlace asombró a todos."
+      ],
+      "nota": "Cierre de la historia con consecuencia.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para el pasado de vyprávět (yo, masc.)",
+      "frase_con_hueco": "___ zajímavý příběh.",
+      "infinitivo": "vyprávět",
+      "palabra_objetivo": "Vyprávěl jsem",
+      "solucion": "Vyprávěl jsem zajímavý příběh.",
+      "solucion_es": "Conté una historia interesante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo vyprávět en pasado masculino singular + auxiliar jsem."
+    },
+    {
+      "prompt": "Conjuga para el pasado de zavřít (nosotros)",
+      "frase_con_hueco": "___ staré okno.",
+      "infinitivo": "zavřít",
+      "palabra_objetivo": "Zavřeli jsme",
+      "solucion": "Zavřeli jsme staré okno.",
+      "solucion_es": "Cerramos la ventana vieja.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Forma plural masculina animada para primera persona."
+    },
+    {
+      "prompt": "Conjuga para el pasado de vyprávět (tú, fem.)",
+      "frase_con_hueco": "___ hezkou pohádku.",
+      "infinitivo": "vyprávět",
+      "palabra_objetivo": "Vyprávěla jsi",
+      "solucion": "Vyprávěla jsi hezkou pohádku.",
+      "solucion_es": "Contaste un cuento bonito.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio femenino (-ěla) + auxiliar de 2ª persona (jsi)."
+    },
+    {
+      "prompt": "Conjuga para el pasado de zavřít (él)",
+      "frase_con_hueco": "___ těžké dveře.",
+      "infinitivo": "zavřít",
+      "palabra_objetivo": "Zavřel",
+      "solucion": "Zavřel těžké dveře.",
+      "solucion_es": "Él cerró la puerta pesada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En 3ª persona del singular no se usa verbo auxiliar."
+    },
+    {
+      "prompt": "Completa con el pasado de vyprávět (ellos)",
+      "frase_con_hueco": "___ celou pravdu.",
+      "infinitivo": "vyprávět",
+      "palabra_objetivo": "Vyprávěli",
+      "solucion": "Vyprávěli celou pravdu.",
+      "solucion_es": "Contaron toda la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio plural masculino animado (-ěli)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Nejdřív přišel starý dopis.",
+      "orden": "Cambia el inicio temporal de nejdřív a nakonec.",
+      "etiqueta": "Secuencia temporal → Desenlace",
+      "solucion": "Nakonec přišel starý dopis.",
+      "solucion_es": "Al final llegó una carta vieja.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de marcador de inicio por marcador de fin.",
+      "version_nativa": "Nakonec dorazil starý dopis.",
+      "version_nativa_es": "Al final llegó una carta vieja."
+    },
+    {
+      "base": "Zavřel jsem těžké dveře.",
+      "orden": "Pasa la oración a la 1ª persona del plural (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Zavřeli jsme těžké dveře.",
+      "solucion_es": "Cerramos la puerta pesada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de participio singular (-l) a plural (-li) y auxiliar jsem por jsme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Tento příběh je velmi dlouhý.",
+      "orden": "Transforma el adjetivo dlouhý por krátký (corto).",
+      "etiqueta": "Antónimo de adjetivo",
+      "solucion": "Tento příběh je velmi krátký.",
+      "solucion_es": "Esta historia es muy corta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución léxica manteniendo la estructura sintáctica.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Mezitím zazvonil tichý telefon.",
+      "orden": "Sustituye mezitím por nejdřív.",
+      "etiqueta": "Cambio de conector temporal",
+      "solucion": "Nejdřív zazvonil tichý telefon.",
+      "solucion_es": "Primero sonó un teléfono silencioso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reemplazo de conector de simultaneidad por marcador de inicio.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo conté una historia.",
+          "pista_es": "vyprávět (já, masc.)",
+          "solucion": "Vyprávěl jsem příběh.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú contaste una historia.",
+          "pista_es": "vyprávět (ty, masc.)",
+          "solucion": "Vyprávěl jsi příběh.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él contó una historia.",
+          "pista_es": "vyprávět (on)",
+          "solucion": "Vyprávěl příběh.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros contamos una historia.",
+          "pista_es": "vyprávět (my)",
+          "solucion": "Vyprávěli jsme příběh.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás charlando con un amigo sobre un misterioso acontecimiento del pasado usando conectores de tiempo.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica qué pasó primero usando 'nejdřív'.",
+        "keywords": [
+          "nejdřív",
+          "přišel"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona qué ocurrió mientras tanto usando 'mezitím'.",
+        "keywords": [
+          "mezitím",
+          "zazvonil"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye la narración con 'nakonec'.",
+        "keywords": [
+          "nakonec",
+          "našel"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co se stalo včera večer?",
+    "turnos_locales": [
+      "Nejdřív přišel starý dopis.",
+      "Mezitím zazvonil tichý telefon.",
+      "Nakonec našel ztracený klíč."
+    ],
+    "ejemplo_nativo": "Nejdřív přišel starý dopis, mezitím zazvonil tichý telefon a nakonec našel ztracený klíč.",
+    "ejemplo_nativo_es": "Primero llegó una carta vieja, mientras tanto sonó un teléfono silencioso y al final encontró la llave perdida."
+  },
+  "nodos": [
+    {
+      "id": "cs-u47-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u47-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u47-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u47-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u47-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás charlando con un amigo sobre un misterioso acontecimiento del pasado usando conectores de tiempo.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica qué pasó primero usando 'nejdřív'.",
+            "keywords": [
+              "nejdřív",
+              "přišel"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona qué ocurrió mientras tanto usando 'mezitím'.",
+            "keywords": [
+              "mezitím",
+              "zazvonil"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye la narración con 'nakonec'.",
+            "keywords": [
+              "nakonec",
+              "našel"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co se stalo včera večer?",
+        "turnos_locales": [
+          "Nejdřív přišel starý dopis.",
+          "Mezitím zazvonil tichý telefon.",
+          "Nakonec našel ztracený klíč."
+        ],
+        "ejemplo_nativo": "Nejdřív přišel starý dopis, mezitím zazvonil tichý telefon a nakonec našel ztracený klíč.",
+        "ejemplo_nativo_es": "Primero llegó una carta vieja, mientras tanto sonó un teléfono silencioso y al final encontró la llave perdida."
+      }
+    }
+  ]
+}

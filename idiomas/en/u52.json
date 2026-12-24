@@ -1,0 +1,737 @@
+{
+  "id": "en-u52",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 52: Oraciones relativas",
+  "titulo_i18n": {
+    "es": "Unidad 52: Oraciones relativas",
+    "en": "Unit 52: Relative clauses",
+    "cs": "Jednotka 52: Vztažné věty"
+  },
+  "descripcion": "Define personas, objetos y lugares con precisión usando pronombres relativos naturales.",
+  "descripcion_i18n": {
+    "es": "Define personas, objetos y lugares con precisión usando pronombres relativos naturales.",
+    "en": "Define people, objects and places accurately using natural relative pronouns.",
+    "cs": "Definujte osoby, předměty a místa přesně pomocí přirozených vztažných zájmen."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utiliza 'who' para personas, 'which' para cosas y 'that' para ambos. Emplea 'where' para lugares y 'whose' para indicar posesión sin cortar la fluidez de la frase.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Personas y cosas con who, which y that",
+        "formula": "sustantivo + who / which / that + verbo",
+        "ejemplos": [
+          "I met the artist who painted this.",
+          "This is the novel which won the prize."
+        ],
+        "excepcion": "That es muy común en lenguaje coloquial reemplazando a who o which."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Lugares con where",
+        "formula": "lugar + where + sujeto + verbo",
+        "ejemplos": [
+          "This is the cafe where we met.",
+          "I visited the city where she was born."
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Posesión con whose",
+        "formula": "sustantivo + whose + cosa poseída + verbo",
+        "ejemplos": [
+          "She is the author whose books inspire me.",
+          "I know the musician whose guitar was stolen."
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "furthermore",
+        "funcion": "además",
+        "uso": "Furthermore, the relative clause adds precise detail."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to recognize",
+      "traduccion": "reconocer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "recognize",
+          "ejemplo": "I recognize the person who called you.",
+          "ejemplo_es": "Reconozco a la persona que te llamó."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "recognize",
+          "ejemplo": "Do you recognize the building where we met?",
+          "ejemplo_es": "¿Reconoces el edificio donde nos conocimos?"
+        },
+        {
+          "persona": "he/she/it (él/ella/ello)",
+          "forma": "recognizes",
+          "ejemplo": "She recognizes the melody which is playing.",
+          "ejemplo_es": "Ella reconoce la melodía que está sonando."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to belong",
+      "traduccion": "pertenecer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "belong",
+          "ejemplo": "I belong to the club whose members are artists.",
+          "ejemplo_es": "Pertenezco al club cuyos miembros son artistas."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "belong",
+          "ejemplo": "You belong to the team which won the trophy.",
+          "ejemplo_es": "Perteneces al equipo que ganó el trofeo."
+        },
+        {
+          "persona": "he/she/it (él/ella/ello)",
+          "forma": "belongs",
+          "ejemplo": "This suitcase belongs to the passenger whose flight was delayed.",
+          "ejemplo_es": "Esta maleta pertenece al pasajero cuyo vuelo se retrasó."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "artist",
+      "traduccion": "artista",
+      "ipa": "/ˈɑːtɪst/",
+      "aprox": "átist",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "artists",
+      "ejemplo": "I know an artist who paints stunning landscapes.",
+      "ejemplo_es": "Conozco a un artista que pinta paisajes impresionantes."
+    },
+    {
+      "palabra": "novel",
+      "traduccion": "novela",
+      "ipa": "/ˈnɒvəl/",
+      "aprox": "nóvel",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "novels",
+      "ejemplo": "She read a novel which changed her perspective.",
+      "ejemplo_es": "Ella leyó una novela que cambió su perspectiva."
+    },
+    {
+      "palabra": "gadget",
+      "traduccion": "artefacto",
+      "ipa": "/ˈɡædʒɪt/",
+      "aprox": "gádshyt",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "gadgets",
+      "ejemplo": "This is a gadget that simplifies daily chores.",
+      "ejemplo_es": "Este es un aparato que simplifica las tareas diarias."
+    },
+    {
+      "palabra": "framework",
+      "traduccion": "marco de trabajo",
+      "ipa": "/ˈfreɪmwɜːk/",
+      "aprox": "fréimwerk",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "frameworks",
+      "ejemplo": "We need a framework which guarantees efficiency.",
+      "ejemplo_es": "Necesitamos un marco de trabajo que garantice la eficiencia."
+    },
+    {
+      "palabra": "headquarters",
+      "traduccion": "sede central",
+      "ipa": "/ˈhedkwɔːtəz/",
+      "aprox": "hédkuoters",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "headquarters",
+      "ejemplo": "This is the building where our headquarters are located.",
+      "ejemplo_es": "Este es el edificio donde se encuentra nuestra sede central."
+    },
+    {
+      "palabra": "studio",
+      "traduccion": "estudio",
+      "ipa": "/ˈstjuːdiəʊ/",
+      "aprox": "stiudio",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "studios",
+      "ejemplo": "She works in the studio where the masterpieces are created.",
+      "ejemplo_es": "Ella trabaja en el estudio donde se crean las obras maestras."
+    },
+    {
+      "palabra": "theater",
+      "traduccion": "teatro",
+      "ipa": "/ˈθɪətə/",
+      "aprox": "zíata",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "theaters",
+      "ejemplo": "We visited the historic theater where the play debuted.",
+      "ejemplo_es": "Visitamos el teatro histórico donde se estrenó la obra."
+    },
+    {
+      "palabra": "facility",
+      "traduccion": "instalación",
+      "ipa": "/fəˈsɪləti/",
+      "aprox": "fasílati",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "facilities",
+      "ejemplo": "This is the research facility where scientists work.",
+      "ejemplo_es": "Esta es la instalación de investigación donde trabajan los científicos."
+    },
+    {
+      "palabra": "locate",
+      "traduccion": "ubicar",
+      "ipa": "/ləʊˈkeɪt/",
+      "aprox": "lóukeit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They locate the office where the meeting takes place.",
+      "ejemplo_es": "Ellos ubican la oficina donde se lleva a cabo la reunión."
+    },
+    {
+      "palabra": "reside",
+      "traduccion": "residir",
+      "ipa": "/rɪˈzaɪd/",
+      "aprox": "risáid",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want to reside in a quiet countryside.",
+      "ejemplo_es": "Quiero residir en un campo tranquilo."
+    },
+    {
+      "palabra": "author",
+      "traduccion": "autor",
+      "ipa": "/ˈɔːθə/",
+      "aprox": "óza",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "authors",
+      "ejemplo": "She is the author whose books inspire me.",
+      "ejemplo_es": "Ella es la autora cuyos libros me inspiran."
+    },
+    {
+      "palabra": "musician",
+      "traduccion": "músico",
+      "ipa": "/mjuˈzɪʃn/",
+      "aprox": "miusíshn",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "musicians",
+      "ejemplo": "I met the musician whose guitar was stolen.",
+      "ejemplo_es": "Conocí al músico cuya guitarra fue robada."
+    },
+    {
+      "palabra": "entrepreneur",
+      "traduccion": "emprendedor",
+      "ipa": "/ˌɒntrəprəˈnɜː/",
+      "aprox": "ontrapraná",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "entrepreneurs",
+      "ejemplo": "He is the entrepreneur whose company launched the new app.",
+      "ejemplo_es": "Él es el emprendedor cuya empresa lanzó la nueva aplicación."
+    },
+    {
+      "palabra": "architect",
+      "traduccion": "arquitecto",
+      "ipa": "/ˈɑːkɪtekt/",
+      "aprox": "árkitekt",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "architects",
+      "ejemplo": "She is the architect whose design won the international award.",
+      "ejemplo_es": "Ella es la arquitecta cuyo diseño ganó el premio internacional."
+    },
+    {
+      "palabra": "inspire",
+      "traduccion": "inspirar",
+      "ipa": "/ɪnˈspaɪə/",
+      "aprox": "inspáia",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They inspire students whose goals are ambitious.",
+      "ejemplo_es": "Ellos inspiran a estudiantes cuyas metas son ambiciosas."
+    },
+    {
+      "palabra": "exhibit",
+      "traduccion": "exhibir",
+      "ipa": "/ɪɡˈzɪbɪt/",
+      "aprox": "igzíbit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We need to exhibit the new painting in the main hall.",
+      "ejemplo_es": "Necesitamos exhibir la nueva pintura en la sala principal."
+    }
+  ],
+  "glosario_extra": {
+    "stunning": {
+      "traduccion": "impresionante",
+      "ipa": "/ˈstʌnɪŋ/",
+      "aprox": "stánin"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "I know an artist who paints stunning landscapes.",
+      "es": "Conozco a un artista que pinta paisajes impresionantes.",
+      "es_alt": [
+        "Conozco a un pintor que hace paisajes increíbles."
+      ],
+      "nota": "Uso de 'who' para definir personas.",
+      "nativa": "I know this artist who does amazing landscapes.",
+      "nativa_es": "Conozco a este artista que hace paisajes increíbles."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She read a novel which changed her perspective.",
+      "es": "Ella leyó una novela que cambió su perspectiva.",
+      "es_alt": [
+        "Leyó un libro que le cambió la perspectiva."
+      ],
+      "nota": "Uso de 'which' para objetos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He is the colleague who helped me yesterday.",
+      "es": "Él es el colega que me ayudó ayer.",
+      "es_alt": [
+        "Es el compañero que me echó una mano ayer."
+      ],
+      "nota": "Sustitución posible por 'that'.",
+      "nativa": "He's the guy that helped me out yesterday.",
+      "nativa_es": "Es el tipo que me ayudó ayer."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "This is a gadget that simplifies daily chores.",
+      "es": "Este es un aparato que simplifica las tareas diarias.",
+      "es_alt": [
+        "Es un dispositivo que facilita las tareas del día a día."
+      ],
+      "nota": "Uso de 'that' para cosas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "We need a framework which guarantees efficiency.",
+      "es": "Necesitamos un marco de trabajo que garantice la eficiencia.",
+      "es_alt": [
+        "Requerimos un sistema que asegure la eficiencia."
+      ],
+      "nota": "Oración relativa técnica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "This is the building where our headquarters are located.",
+      "es": "Este es el edificio donde se encuentra nuestra sede central.",
+      "es_alt": [
+        "Aquí es donde está nuestra oficina principal."
+      ],
+      "nota": "Uso de 'where' para lugares.",
+      "nativa": "This is where our main office is.",
+      "nativa_es": "Aquí es donde está nuestra oficina principal."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I love the quiet neighborhood where I live.",
+      "es": "Me encanta el tranquilo vecindario donde vivo.",
+      "es_alt": [
+        "Adoro la zona tranquila en la que vivo."
+      ],
+      "nota": "Oración relativa de lugar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She works in the studio where the masterpieces are created.",
+      "es": "Ella trabaja en el estudio donde se crean las obras maestras.",
+      "es_alt": [
+        "Trabaja en el taller donde se hacen las obras maestras."
+      ],
+      "nota": "Conexión natural de lugar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "We visited the historic theater where the play debuted.",
+      "es": "Visitamos el teatro histórico donde se estrenó la obra.",
+      "es_alt": [
+        "Fuimos al teatro antiguo donde debutó la obra."
+      ],
+      "nota": "Pasado con 'where'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "This is the research facility where scientists work.",
+      "es": "Esta es la instalación de investigación donde trabajan los científicos.",
+      "es_alt": [
+        "Es el centro de investigación en el que trabajan los científicos."
+      ],
+      "nota": "Vocabulario científico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She is the author whose books inspire me.",
+      "es": "Ella es la autora cuyos libros me inspiran.",
+      "es_alt": [
+        "Es la escritora cuyos libros me motivan."
+      ],
+      "nota": "Uso de 'whose' para posesión.",
+      "nativa": "She's the writer whose books inspire me so much.",
+      "nativa_es": "Es la escritora cuyos libros me inspiran tanto."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I met the musician whose guitar was stolen.",
+      "es": "Conocí al músico cuya guitarra fue robada.",
+      "es_alt": [
+        "Me encontré con el músico al que le robaron la guitarra."
+      ],
+      "nota": "Estructura posesiva relativa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He is the entrepreneur whose company launched the new app.",
+      "es": "Él es el emprendedor cuya empresa lanzó la nueva aplicación.",
+      "es_alt": [
+        "Es el empresario cuya firma sacó la nueva app."
+      ],
+      "nota": "Posesión con 'whose' en negocios.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She is the architect whose design won the international award.",
+      "es": "Ella es la arquitecta cuyo diseño ganó el premio internacional.",
+      "es_alt": [
+        "Es la arquitecta cuyo proyecto se llevó el galardón internacional."
+      ],
+      "nota": "Posesión formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They inspire students whose goals are ambitious.",
+      "es": "Ellos inspiran a estudiantes cuyas metas son ambiciosas.",
+      "es_alt": [
+        "Motivan a alumnos que tienen objetivos ambiciosos."
+      ],
+      "nota": "Relativa plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "The gallery exhibits works whose value is immense.",
+      "es": "La galería exhibe obras cuyo valor es inmenso.",
+      "es_alt": [
+        "El museo expone piezas cuyo valor es incalculable."
+      ],
+      "nota": "Arte y posesión abstracta.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' (reconocer)",
+      "frase_con_hueco": "I ___ the person who called you.",
+      "infinitivo": "to recognize",
+      "palabra_objetivo": "recognize",
+      "solucion": "I recognize the person who called you.",
+      "solucion_es": "Reconozco a la persona que te llamó.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente simple en primera persona."
+    },
+    {
+      "prompt": "Conjuga para 'she' (reconocer)",
+      "frase_con_hueco": "She ___ the melody which is playing.",
+      "infinitivo": "to recognize",
+      "palabra_objetivo": "recognizes",
+      "solucion": "She recognizes the melody which is playing.",
+      "solucion_es": "Ella reconoce la melodía que está sonando.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añade -s en tercera persona de singular."
+    },
+    {
+      "prompt": "Conjuga para 'you' (pertenecer)",
+      "frase_con_hueco": "You ___ to the team which won.",
+      "infinitivo": "to belong",
+      "palabra_objetivo": "belong",
+      "solucion": "You belong to the team which won.",
+      "solucion_es": "Perteneces al equipo que ganó.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente simple con 'you'."
+    },
+    {
+      "prompt": "Conjuga para 'it' (pertenecer)",
+      "frase_con_hueco": "This suitcase ___ to the passenger whose flight was delayed.",
+      "infinitivo": "to belong",
+      "palabra_objetivo": "belongs",
+      "solucion": "This suitcase belongs to the passenger whose flight was delayed.",
+      "solucion_es": "Esta maleta pertenece al pasajero cuyo vuelo se retrasó.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular (it -> belongs)."
+    },
+    {
+      "prompt": "Conjuga para 'they' (ubicar)",
+      "frase_con_hueco": "They ___ the office where the meeting takes place.",
+      "infinitivo": "to locate",
+      "palabra_objetivo": "locate",
+      "solucion": "They locate the office where the meeting takes place.",
+      "solucion_es": "Ellos ubican la oficina donde se lleva a cabo la reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente plural sin cambios."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "I know an artist who paints stunning landscapes.",
+      "orden": "Cambia el sujeto a 'She' y ajusta el verbo.",
+      "etiqueta": "Sujeto singular → Tercera persona",
+      "solucion": "She knows an artist who paints stunning landscapes.",
+      "solucion_es": "Ella conoce a un artista que pinta paisajes impresionantes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Modificación de know a knows.",
+      "version_nativa": "She happens to know an artist who paints stunning landscapes.",
+      "version_nativa_es": "Ella casualmente conoce a un artista que pinta paisajes impresionantes."
+    },
+    {
+      "base": "This is the building where our headquarters are located.",
+      "orden": "Haz la frase negativa cambiando 'is' por 'is not'.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "This is not the building where our headquarters are located.",
+      "solucion_es": "Este no es el edificio donde se encuentra nuestra sede central.",
+      "soluciones_alternativas": [
+        "This isn't the building where our headquarters are located."
+      ],
+      "nota_gramatical": "Negación del verbo to be.",
+      "version_nativa": "This isn't the building where our headquarters are.",
+      "version_nativa_es": "Este no es el edificio donde está nuestra sede."
+    },
+    {
+      "base": "She is the author whose books inspire me.",
+      "orden": "Cambia el pronombre a plural 'They are'.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "They are authors whose books inspire me.",
+      "solucion_es": "Ellos son autores cuyos libros me inspiran.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ajuste de sujeto y sustantivo plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "We visited the historic theater where the play debuted.",
+      "orden": "Haz la frase interrogativa con el auxiliar 'Did'.",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Did you visit the historic theater where the play debuted?",
+      "solucion_es": "¿Visitaste el teatro histórico donde se estrenó la obra?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de did para pasado simple interrogativo.",
+      "version_nativa": "Did you check out the historic theater where the play debuted?",
+      "version_nativa_es": "¿Echaste un vistazo al teatro histórico donde se estrenó la obra?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo reconozco al artista.",
+          "pista_es": "I + recognize",
+          "solucion": "I recognize the artist.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella reconoce al artista.",
+          "pista_es": "She + recognizes",
+          "solucion": "She recognizes the artist.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Reconoces al artista?",
+          "pista_es": "Do you...",
+          "solucion": "Do you recognize the artist?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No reconozco al artista.",
+          "pista_es": "I do not...",
+          "solucion": "I do not recognize the artist.",
+          "soluciones_alternativas": [
+            "I don't recognize the artist."
+          ],
+          "version_nativa": "I don't recognize the artist.",
+          "version_nativa_es": "No reconozco al artista."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Conversación sobre la presentación de un nuevo proyecto en la oficina principal.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona el edificio donde trabajas usando 'where'.",
+        "keywords": [
+          "building",
+          "where"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Habla de un colega que te ayudó usando 'who'.",
+        "keywords": [
+          "colleague",
+          "who"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Haz referencia a un autor cuyos libros te inspiran usando 'whose'.",
+        "keywords": [
+          "author",
+          "whose"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Could you describe the place where you work and the people who inspire you?",
+    "turnos_locales": [
+      "I work in the building where our headquarters are located.",
+      "My colleague is the person who helped me with the framework.",
+      "I always read the author whose books inspire my projects."
+    ],
+    "ejemplo_nativo": "I work in the building where our headquarters are, and my colleague is the one who helped me with the framework.",
+    "ejemplo_nativo_es": "Trabajo en el edificio donde está nuestra sede y mi colega es quien me ayudó con el marco de trabajo."
+  },
+  "nodos": [
+    {
+      "id": "en-u52-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u52-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u52-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u52-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u52-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Conversación sobre la presentación de un nuevo proyecto en la oficina principal.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona el edificio donde trabajas usando 'where'.",
+            "keywords": [
+              "building",
+              "where"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Habla de un colega que te ayudó usando 'who'.",
+            "keywords": [
+              "colleague",
+              "who"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Haz referencia a un autor cuyos libros te inspiran usando 'whose'.",
+            "keywords": [
+              "author",
+              "whose"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Could you describe the place where you work and the people who inspire you?",
+        "turnos_locales": [
+          "I work in the building where our headquarters are located.",
+          "My colleague is the person who helped me with the framework.",
+          "I always read the author whose books inspire my projects."
+        ],
+        "ejemplo_nativo": "I work in the building where our headquarters are, and my colleague is the one who helped me with the framework.",
+        "ejemplo_nativo_es": "Trabajo en el edificio donde está nuestra sede y mi colega es quien me ayudó con el marco de trabajo."
+      }
+    }
+  ]
+}

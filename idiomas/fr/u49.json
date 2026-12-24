@@ -1,0 +1,761 @@
+{
+  "id": "fr-u49",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 49: Conectores lógicos de causa y consecuencia",
+  "titulo_i18n": {
+    "es": "Unidad 49: Conectores lógicos de causa y consecuencia",
+    "en": "Unit 49: Logical connectors of cause and consequence",
+    "cs": "Jednotka 49: Logické spojky příčiny a důsledku"
+  },
+  "descripcion": "Domina los conectores causales y consecutivos para explicar motivos y resultados con precisión.",
+  "descripcion_i18n": {
+    "es": "Domina los conectores causales y consecutivos para explicar motivos y resultados con precisión.",
+    "en": "Master causal and consecutive connectors to explain reasons and results accurately.",
+    "cs": "Zvládněte příčinné a důsledkové spojky pro přesné vysvětlení důvodů a výsledků."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Utiliza 'parce que' para explicar causas generales y 'puisque' cuando la causa es evidente o conocida por el interlocutor. Para consecuencias directas, usa 'donc' o 'alors'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Causas comunes con parce que y puisque",
+        "formula": "Sujeto + verbo + parce que / puisque + causa",
+        "ejemplos": [
+          "Je reste ici parce que je suis fatigué. (Me quedo aquí porque estoy cansado.)",
+          "Puisque tu es là, tu peux m'aider. (Ya que estás aquí, puedes ayudarme.)"
+        ],
+        "excepcion": "No se puede usar 'parce que' al inicio absoluto de una oración para responder."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Causas valorativas con grâce à y à cause de",
+        "formula": "grâce à (+ positivo) / à cause de (+ negativo)",
+        "ejemplos": [
+          "Grâce à ton aide, j'ai réussi. (Gracias a tu ayuda, tuve éxito.)",
+          "À cause de la pluie, nous restons. (A causa de la lluvia, nos quedamos.)"
+        ],
+        "excepcion": "Ambos van seguidos obligatoriamente de un sustantivo o pronombre, nunca de un verbo conjugado."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Consecuencias lógicas con donc y alors",
+        "formula": "Hecho + donc / alors + consecuencia",
+        "ejemplos": [
+          "Il pleut, donc je prends mon parapluie. (Llueve, así que cojo mi paraguas.)",
+          "Tu es prêt ? Alors, allons-y ! (¿Estás listo? ¡Pues entonces, vámonos!)"
+        ],
+        "excepcion": "'Alors' es más coloquial y dinámico para el diálogo que 'donc'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "parce que",
+        "funcion": "porque (causa general)",
+        "uso": "Je souris parce que je suis heureux."
+      },
+      {
+        "palabra": "puisque",
+        "funcion": "puesto que / ya que",
+        "uso": "Puisque tu sais la vérité, explique-la."
+      },
+      {
+        "palabra": "grâce à",
+        "funcion": "gracias a (positivo)",
+        "uso": "Réussir grâce à son effort."
+      },
+      {
+        "palabra": "à cause de",
+        "funcion": "a causa de (negativo)",
+        "uso": "Retard à cause de la circulation."
+      },
+      {
+        "palabra": "donc",
+        "funcion": "por lo tanto / entonces",
+        "uso": "Je pense, donc je suis."
+      },
+      {
+        "palabra": "alors",
+        "funcion": "así que / entonces",
+        "uso": "Il est tard, alors partons."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "expliquer",
+      "traduccion": "explicar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "explique",
+          "ejemplo": "J'explique la situation clairement.",
+          "ejemplo_es": "Explico la situación claramente."
+        },
+        {
+          "persona": "tu",
+          "forma": "expliques",
+          "ejemplo": "Tu expliques ton choix.",
+          "ejemplo_es": "Explicas tu elección."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "explique",
+          "ejemplo": "Elle explique le problème.",
+          "ejemplo_es": "Ella explica el problema."
+        },
+        {
+          "persona": "nous",
+          "forma": "expliquons",
+          "ejemplo": "Nous expliquons les faits.",
+          "ejemplo_es": "Explicamos los hechos."
+        },
+        {
+          "persona": "vous",
+          "forma": "expliquez",
+          "ejemplo": "Vous expliquez bien.",
+          "ejemplo_es": "Ustedes explican bien."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "expliquent",
+          "ejemplo": "Ils expliquent leur absence.",
+          "ejemplo_es": "Ellos explican su ausencia."
+        }
+      ]
+    },
+    {
+      "infinitivo": "provoquer",
+      "traduccion": "provocar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "provoque",
+          "ejemplo": "Je provoque un changement.",
+          "ejemplo_es": "Provoco un cambio."
+        },
+        {
+          "persona": "tu",
+          "forma": "provoques",
+          "ejemplo": "Tu provoques un débat.",
+          "ejemplo_es": " Provocas un debate."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "provoque",
+          "ejemplo": "Le vent provoque des dégâts.",
+          "ejemplo_es": "El viento provoca daños."
+        },
+        {
+          "persona": "nous",
+          "forma": "provoquons",
+          "ejemplo": "Nous provoquons une réaction.",
+          "ejemplo_es": "Provocamos una reacción."
+        },
+        {
+          "persona": "vous",
+          "forma": "provoquez",
+          "ejemplo": "Vous provoquez la surprise.",
+          "ejemplo_es": "Provocáis la sorpresa."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "provoquent",
+          "ejemplo": "Elles provoquent l'admiration.",
+          "ejemplo_es": "Ellas provocan la admiración."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "puisque",
+      "traduccion": "puesto que",
+      "ipa": "/pɥisk/",
+      "aprox": "puisk",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puisque tu es libre, viens.",
+      "ejemplo_es": "Puesto que estás libre, ven."
+    },
+    {
+      "palabra": "la cause",
+      "traduccion": "la causa",
+      "ipa": "/la koz/",
+      "aprox": "la koz",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les causes",
+      "ejemplo": "Il faut trouver la cause exacte.",
+      "ejemplo_es": "Hay que encontrar la causa exacta."
+    },
+    {
+      "palabra": "le motif",
+      "traduccion": "el motivo",
+      "ipa": "/lə mɔtif/",
+      "aprox": "le motif",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les motifs",
+      "ejemplo": "Quel est le motif de ton refus ?",
+      "ejemplo_es": "¿Cuál es el motivo de tu rechazo?"
+    },
+    {
+      "palabra": "justifier",
+      "traduccion": "justificar",
+      "ipa": "/ʒystifje/",
+      "aprox": "zhustifíe",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut justifier ton retard.",
+      "ejemplo_es": "Hay que justificar tu retraso."
+    },
+    {
+      "palabra": "l'argument",
+      "traduccion": "el argumento",
+      "ipa": "/laʁɡymɑ̃/",
+      "aprox": "largüamá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les arguments",
+      "ejemplo": "Je trouve que l'argument est très solide.",
+      "ejemplo_es": "Me parece que el argumento es muy sólido."
+    },
+    {
+      "palabra": "grâce à",
+      "traduccion": "gracias a",
+      "ipa": "/ɡʁɑs a/",
+      "aprox": "gras a",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Réussir grâce à son effort.",
+      "ejemplo_es": "Triunfar gracias a su esfuerzo."
+    },
+    {
+      "palabra": "à cause de",
+      "traduccion": "a causa de",
+      "ipa": "/a koz də/",
+      "aprox": "a kots de",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Retard à cause de la circulation.",
+      "ejemplo_es": "Retraso a causa del tráfico."
+    },
+    {
+      "palabra": "provoquer",
+      "traduccion": "provocar",
+      "ipa": "/pʁɔvɔke/",
+      "aprox": "provoke",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il ne faut pas provoquer de conflits.",
+      "ejemplo_es": "No hay que provocar conflictos."
+    },
+    {
+      "palabra": "entraîner",
+      "traduccion": "acarrear / ocasionar",
+      "ipa": "/ɑ̃tʁɛne/",
+      "aprox": "antrene",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Cette erreur va entraîner des problèmes.",
+      "ejemplo_es": "Este error va a acarrear problemas."
+    },
+    {
+      "palabra": "la conséquence",
+      "traduccion": "la consecuencia",
+      "ipa": "/la kɔ̃sekɑ̃s/",
+      "aprox": "la kosekáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les conséquences",
+      "ejemplo": "Il faut assumer la conséquence.",
+      "ejemplo_es": "Hay que asumir la consecuencia."
+    },
+    {
+      "palabra": "l'effet",
+      "traduccion": "el efecto",
+      "ipa": "/l‿efɛ/",
+      "aprox": "lefe",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les effets",
+      "ejemplo": "J'ai remarqué que l'effet est immédiat.",
+      "ejemplo_es": "He notado que el efecto es inmediato."
+    },
+    {
+      "palabra": "résulter",
+      "traduccion": "resultar",
+      "ipa": "/ʁezylte/",
+      "aprox": "rezülte",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Des erreurs peuvent résulter de la fatigue.",
+      "ejemplo_es": "Pueden resultar errores de la fatiga."
+    },
+    {
+      "palabra": "ainsi",
+      "traduccion": "así / por consiguiente",
+      "ipa": "/ɛ̃si/",
+      "aprox": "ensí",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il a fini tôt, ainsi il se repose.",
+      "ejemplo_es": "Terminó pronto, por consiguiente descansa."
+    },
+    {
+      "palabra": "aboutir",
+      "traduccion": "culminar / desembocar",
+      "ipa": "/abutiʁ/",
+      "aprox": "abutir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Les négociations vont aboutir bientôt.",
+      "ejemplo_es": "Las negociaciones van a culminar pronto."
+    }
+  ],
+  "glosario_extra": {
+    "fatigue": {
+      "traduccion": "fatiga",
+      "ipa": "/fatig/",
+      "aprox": "fatig"
+    },
+    "refus": {
+      "traduccion": "rechazo",
+      "ipa": "/ʁəfy/",
+      "aprox": "refü"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je reste à la maison parce que je suis fatigué.",
+      "es": "Me quedo en casa porque estoy cansado.",
+      "es_alt": [
+        "Me quedo en casa porque tengo fatiga."
+      ],
+      "nota": "Uso clásico de 'parce que' para introducir la causa.",
+      "nativa": "Je reste chez moi parce que je suis crevé.",
+      "nativa_es": "Me quedo en mi casa porque estoy reventado."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Puisque tu es là, tu peux m'aider avec l'argument.",
+      "es": "Puesto que estás aquí, puedes ayudarme con el argumento.",
+      "es_alt": [
+        "Ya que estás aquí, puedes ayudarme con el argumento."
+      ],
+      "nota": "'Puisque' asume que la causa es un hecho sabido por ambos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "J'explique la cause exacte du motif.",
+      "es": "Explico la causa exacta del motivo.",
+      "es_alt": [
+        "Explico la causa exacta de la razón."
+      ],
+      "nota": "Combina el verbo 'expliquer' con vocabulario preciso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut justifier ton refus avec un bon argument.",
+      "es": "Hay que justificar tu rechazo con un buen argumento.",
+      "es_alt": [
+        "Es necesario justificar tu negativa con un buen argumento."
+      ],
+      "nota": "Estructura impersonal 'il faut' seguida de infinitivo.",
+      "nativa": "Faut justifier ton refus avec du solide.",
+      "nativa_es": "Hay que justificar tu rechazo con algo sólido."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu expliques bien pourquoi tu choisis cette option.",
+      "es": "Explicas bien por qué eliges esta opción.",
+      "es_alt": [
+        "Expliques muy bien por qué escoges esta opción."
+      ],
+      "nota": "Uso del verbo conjugado en segunda persona singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous avons réussi grâce à ton aide précieuse.",
+      "es": "Tuvimos éxito gracias a tu valiosa ayuda.",
+      "es_alt": [
+        "Lo logramos gracias a tu valiosa ayuda."
+      ],
+      "nota": "'Grâce à' se emplea exclusivamente para causas positivas.",
+      "nativa": "On a assuré grâce à ton aide.",
+      "nativa_es": "Triunfamos gracias a tu ayuda."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le vol est annulé à cause de la mauvaise météo.",
+      "es": "El vuelo está cancelado a causa del mal tiempo.",
+      "es_alt": [
+        "El vuelo se cancela debido al mal tiempo."
+      ],
+      "nota": "'À cause de' introduce circunstancias negativas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cette erreur va entraîner de graves problèmes.",
+      "es": "Este error va a acarrear graves problemas.",
+      "es_alt": [
+        "Este error va a provocar problemas serios."
+      ],
+      "nota": "El verbo 'entraîner' conecta una acción con su secuela.",
+      "nativa": "Cette gaffe va nous amener des ennuis.",
+      "nativa_es": "Esta pifia nos va a traer problemas."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je provoque une discussion intéressante.",
+      "es": "Provoco una discusión interesante.",
+      "es_alt": [
+        "Genero un debate interesante."
+      ],
+      "nota": "Conjugación en primera persona del verbo 'provoquer'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut analyser chaque conséquence et chaque effet.",
+      "es": "Hay que analizar cada consecuencia y cada efecto.",
+      "es_alt": [
+        "Es necesario analizar todas las consecuencias y efectos."
+      ],
+      "nota": "Uso de sustantivos abstractos de nivel avanzado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il pleut beaucoup, donc je prends mon parapluie.",
+      "es": "Llueve mucho, por lo tanto cojo mi paraguas.",
+      "es_alt": [
+        "Llueve mucho, así que cojo mi paraguas."
+      ],
+      "nota": "'Donc' expresa una consecuencia directa y lógica.",
+      "nativa": "Il pleut des cordes, donc je prends mon parapluie.",
+      "nativa_es": "Llueve a cántaros, así que cojo mi paraguas."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu es fatigué ? Alors, repose-toi un peu !",
+      "es": "¿Estás cansado? Entonces, ¡descansa un poco!",
+      "es_alt": [
+        "¿Estás fatigado? ¡Pues descansa un rato!"
+      ],
+      "nota": "'Alors' dinamiza la transición hacia la consecuencia en diálogo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le travail est fini, ainsi nous pouvons partir.",
+      "es": "El trabajo ha terminado, por consiguiente podemos marchar.",
+      "es_alt": [
+        "El trabajo se acabó, así que podemos irnos."
+      ],
+      "nota": "'Ainsi' aporta un registro más formal y escrito.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le train est annulé, par conséquent nous prenons le bus.",
+      "es": "El tren está anulado, por consiguiente cogemos el autobús.",
+      "es_alt": [
+        "El tren fue cancelado, por lo cual tomamos el autobús."
+      ],
+      "nota": "Conector formal largo para situaciones complejas.",
+      "nativa": "Le train est annulé, du coup on prend le car.",
+      "nativa_es": "El tren está cancelado, de repente cogemos el autocar."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ces efforts vont aboutir à un excellent résultat.",
+      "es": "Estos esfuerzos van a culminar en un excelente resultado.",
+      "es_alt": [
+        "Estos esfuerzos desembocarán en un resultado excelente."
+      ],
+      "nota": "Verbo 'aboutir' combinado con el sustantivo 'résultat'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Des erreurs peuvent résulter d'un manque d'attention.",
+      "es": "Pueden resultar errores de una falta de atención.",
+      "es_alt": [
+        "De una falta de atención pueden derivarse errores."
+      ],
+      "nota": "El verbo 'résulter' expresa el origen derivado de un proceso.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('explicar')",
+      "frase_con_hueco": "Je ___ la situation à tout le monde.",
+      "infinitivo": "expliquer",
+      "palabra_objetivo": "explique",
+      "solucion": "Je explique la situation à tout le monde.",
+      "solucion_es": "Explico la situación a todo el mundo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo expliquer elimina la 'e' ante vocal, escribiéndose J'explique."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('provocar')",
+      "frase_con_hueco": "Tu ___ un grand débat avec tes mots.",
+      "infinitivo": "provoquer",
+      "palabra_objetivo": "provoques",
+      "solucion": "Tu provoques un grand débat avec tes mots.",
+      "solucion_es": " Provocas un gran debate con tus palabras.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Terminación en '-es' para la segunda persona del singular en verbos regulares de primer grupo."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('explicar')",
+      "frase_con_hueco": "Nous ___ le motif de notre décision.",
+      "infinitivo": "expliquer",
+      "palabra_objetivo": "expliquons",
+      "solucion": "Nous expliquons le motif de notre decisión.",
+      "solucion_es": "Explicamos el motivo de nuestra decisión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La primera persona del plural toma la terminación '-ons'."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('provocar')",
+      "frase_con_hueco": "Vous ___ un changement radical.",
+      "infinitivo": "provoquer",
+      "palabra_objetivo": "provoquez",
+      "solucion": "Vous provoquez un changement radical.",
+      "solucion_es": "Provocáis un cambio radical.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La segunda persona del plural utiliza la terminación '-ez'."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('explicar')",
+      "frase_con_hueco": "Ils ___ les conséquences de l'acte.",
+      "infinitivo": "expliquer",
+      "palabra_objetivo": "expliquent",
+      "solucion": "Ils expliquent les conséquences de l'acte.",
+      "solucion_es": "Ellos explican las consecuencias del acto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La tercera persona del plural usa '-ent' (la 'ent' final es muda)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je reste à la maison parce que je suis fatigué.",
+      "orden": "Sustituye 'parce que' por 'puisque'.",
+      "etiqueta": "Conector → Conector",
+      "solucion": "Je reste à la maison puisque je suis fatigué.",
+      "solucion_es": "Me quedo en casa puesto que estoy cansado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de matiz causal sin alterar la estructura básica.",
+      "version_nativa": "Je reste chez moi puisque je suis crevé.",
+      "version_nativa_es": "Me quedo en mi casa puesto que estoy reventado."
+    },
+    {
+      "base": "Le vol est annulé à cause de la météo.",
+      "orden": "Transforma la frase para expresar una consecuencia usando 'donc'.",
+      "etiqueta": "Causa → Consecuencia",
+      "solucion": "La météo est mauvaise, donc le vol est annulé.",
+      "solucion_es": "El tiempo es malo, por lo tanto el vuelo está cancelado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión lógica entre causa y efecto utilizando 'donc'.",
+      "version_nativa": "Il fait mauvais, du coup le vol est annulé.",
+      "version_nativa_es": "Hace mal tiempo, de repente el vuelo está cancelado."
+    },
+    {
+      "base": "Tu réussis grâce à ton effort.",
+      "orden": "Pasa la frase al negativo usando 'à cause de' (adaptando el contexto).",
+      "etiqueta": "Positivo → Negativo",
+      "solucion": "Tu échoues à cause de ton manque d'effort.",
+      "solucion_es": "Fracasas a causa de tu falta de esfuerzo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de 'grâce à' por 'à cause de' y ajuste léxico.",
+      "version_nativa": "Tu rates ton coup à cause de ton manque d'effort.",
+      "version_nativa_es": "Fallas tu intento a causa de tu falta de esfuerzo."
+    },
+    {
+      "base": "J'explique le motif clairement.",
+      "orden": "Cambia el sujeto a la primera persona del plural (nous).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous expliquons le motif clairement.",
+      "solucion_es": "Explicamos el motivo claramente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación plural del verbo y concordancia.",
+      "version_nativa": "On explique le motif clairement.",
+      "version_nativa_es": "Explicamos el motivo claramente."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Explico el problema.",
+          "pista_es": "je / expliquer",
+          "solucion": "J'explique le problème.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Explicas el problema.",
+          "pista_es": "tu / expliquer",
+          "solucion": "Tu expliques le problème.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Explicamos el problema.",
+          "pista_es": "nous / expliquer",
+          "solucion": "Nous expliquons le problème.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Explican el problema.",
+          "pista_es": "ils / expliquer",
+          "solucion": "Ils expliquent le problème.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás discutiendo un problema logístico en el trabajo y debes explicar las causas y consecuencias a un colega.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica la causa de un retraso usando un conector.",
+        "keywords": [
+          "parce que",
+          "à cause de"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona una consecuencia directa utilizando un conector.",
+        "keywords": [
+          "donc",
+          "alors"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Pourquoi le projet est en retard cette semaine ?",
+    "turnos_locales": [
+      "Le projet est en retard à cause de la circulation.",
+      "Ah je vois, donc nous devons modifier le planning.",
+      "Exactement, alors prévenons le client."
+    ],
+    "ejemplo_nativo": "Le projet est en retard parce que nous avons un problème technique, donc nous devons agir vite.",
+    "ejemplo_nativo_es": "El proyecto está retrasado porque tenemos un problema técnico, así que debemos actuar rápido."
+  },
+  "nodos": [
+    {
+      "id": "fr-u49-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u49-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u49-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u49-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u49-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás discutiendo un problema logístico en el trabajo y debes explicar las causas y consecuencias a un colega.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica la causa de un retraso usando un conector.",
+            "keywords": [
+              "parce que",
+              "à cause de"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona una consecuencia directa utilizando un conector.",
+            "keywords": [
+              "donc",
+              "alors"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Pourquoi le projet est en retard cette semaine ?",
+        "turnos_locales": [
+          "Le projet est en retard à cause de la circulation.",
+          "Ah je vois, donc nous devons modifier le planning.",
+          "Exactement, alors prévenons le client."
+        ],
+        "ejemplo_nativo": "Le projet est en retard parce que nous avons un problème technique, donc nous devons agir vite.",
+        "ejemplo_nativo_es": "El proyecto está retrasado porque tenemos un problema técnico, así que debemos actuar rápido."
+      }
+    }
+  ]
+}

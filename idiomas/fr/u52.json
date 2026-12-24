@@ -1,0 +1,741 @@
+{
+  "id": "fr-u52",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 52: Doble pronombre (je te le donne, il m'en parle)",
+  "titulo_i18n": {
+    "es": "Unidad 52: Doble pronombre (je te le donne, il m'en parle)",
+    "en": "Unit 52: Double pronouns (je te le donne, il m'en parle)",
+    "cs": "Jednotka 52: Dvojitá zájmena (je te le donne, il m'en parle)"
+  },
+  "descripcion": "Domina el orden avanzado de dos pronombres combinados ante el verbo en francés.",
+  "descripcion_i18n": {
+    "es": "Domina el orden avanzado de dos pronombres combinados ante el verbo en francés.",
+    "en": "Master the advanced order of two combined pronouns before the verb in French.",
+    "cs": "Zvládněte pokročilé pořadí dvou kombinovaných zájmen před slovesem ve francouzštině."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Cuando usamos dos pronombres complementos (objeto directo e indirecto o partículas como y/en) antes del verbo, siguen un orden estricto: me/te/se/nous/vous van antes de le/la/les, y estos últimos van antes de lui/leur, quedando y y en siempre al final.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Combinación OD + OI (me, te, nous, vous + le, la, les)",
+        "formula": "me/te/nous/vous + le/la/les + verbo",
+        "ejemplos": [
+          "Je te le donne. (Te lo doy.)",
+          "Il me la prête. (Él me la presta.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Combinación con lui y leur",
+        "formula": "le/la/les + lui/leur + verbo",
+        "ejemplos": [
+          "Je le lui explique. (Se lo explico a él/ella.)",
+          "Il les leur vend. (Él se los vende a ellos.)"
+        ],
+        "excepcion": "Lui y leur van siempre después de los pronombres de objeto directo le, la, les."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Uso de los pronombres y y en al final",
+        "formula": "pronombre + y / en + verbo",
+        "ejemplos": [
+          "Tu m'en donnes. (Me das de eso.)",
+          "Il y en a. (Hay de eso allí.)"
+        ],
+        "excepcion": "Y y en siempre ocupan la posición más cercana al verbo, detrás de cualquier otro pronombre."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "auparavant",
+        "funcion": "anteriormente",
+        "uso": "Auparavant, il ne m'en parlait pas."
+      },
+      {
+        "palabra": "désormais",
+        "funcion": "a partir de ahora",
+        "uso": "Désormais, je te le confie."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "confier",
+      "traduccion": "confiar / encargar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "confie",
+          "ejemplo": "Je te le confie.",
+          "ejemplo_es": "Te lo confío."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "confies",
+          "ejemplo": "Tu me le confies.",
+          "ejemplo_es": "Me lo confías."
+        },
+        {
+          "persona": "Il/Elle (él/ella)",
+          "forma": "confie",
+          "ejemplo": "Il le lui confie.",
+          "ejemplo_es": "Se lo confía."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "confions",
+          "ejemplo": "Nous vous le confions.",
+          "ejemplo_es": "Os lo confiamos."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "confiez",
+          "ejemplo": "Vous le leur confiez.",
+          "ejemplo_es": "Se lo confiáis a ellos."
+        },
+        {
+          "persona": "Ils/Elles (ellos/ellas)",
+          "forma": "confient",
+          "ejemplo": "Ils nous les confient.",
+          "ejemplo_es": "Ellos nos los confían."
+        }
+      ]
+    },
+    {
+      "infinitivo": "prêter",
+      "traduccion": "prestar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "prête",
+          "ejemplo": "Je te la prête.",
+          "ejemplo_es": "Te la presto."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "prêtes",
+          "ejemplo": "Tu me la prêtes.",
+          "ejemplo_es": "Me la prestas."
+        },
+        {
+          "persona": "Il/Elle (él/ella)",
+          "forma": "prête",
+          "ejemplo": "Il la lui prête.",
+          "ejemplo_es": "Él se la presta."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "prêtons",
+          "ejemplo": "Nous vous la prêtons.",
+          "ejemplo_es": "Os la prestamos."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "prêtez",
+          "ejemplo": "Vous la leur prêtez.",
+          "ejemplo_es": "Se la prestáis a ellos."
+        },
+        {
+          "persona": "Ils/Elles (ellos/ellas)",
+          "forma": "prêtent",
+          "ejemplo": "Ils nous les prêtent.",
+          "ejemplo_es": "Ellos nos los prestan."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "preuve",
+      "traduccion": "prueba",
+      "ipa": "/pʁœv/",
+      "aprox": "pruev",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "preuves",
+      "ejemplo": "Nous cherchons une preuve solide.",
+      "ejemplo_es": "Buscamos una prueba sólida."
+    },
+    {
+      "palabra": "avocat",
+      "traduccion": "abogado",
+      "ipa": "/a.vɔ.ka/",
+      "aprox": "avoká",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "avocats",
+      "ejemplo": "L'avocat analyse le document.",
+      "ejemplo_es": "El abogado analiza el documento."
+    },
+    {
+      "palabra": "gerant",
+      "traduccion": "gerente",
+      "ipa": "/ʒe.ʁɑ̃/",
+      "aprox": "yerán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "gerants",
+      "ejemplo": "Le gerant signe l'accord.",
+      "ejemplo_es": "El gerente firma el acuerdo."
+    },
+    {
+      "palabra": "partager",
+      "traduccion": "compartir",
+      "ipa": "/paʁ.ta.ʒe/",
+      "aprox": "partajé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois partager mon idée.",
+      "ejemplo_es": "Debo compartir mi idea."
+    },
+    {
+      "palabra": "materiel",
+      "traduccion": "material",
+      "ipa": "/ma.tɛ.ʁjɛl/",
+      "aprox": "materiel",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "materiels",
+      "ejemplo": "Il prépare le materiel nécessaire.",
+      "ejemplo_es": "Él prepara el material necesario."
+    },
+    {
+      "palabra": "brouillon",
+      "traduccion": "borrador",
+      "ipa": "/bʁu.jɔ̃/",
+      "aprox": "bru-yón",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "brouillons",
+      "ejemplo": "Tu me le prêtes ton brouillon pour vérifier les chiffres ?",
+      "ejemplo_es": "¿Me prestas tu borrador para verificar las cifras?"
+    },
+    {
+      "palabra": "soustitre",
+      "traduccion": "subtítulo",
+      "ipa": "/su.ti.tʁə/",
+      "aprox": "su-ti-tr",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "sous-titres",
+      "ejemplo": "Je le traduis ce soustitre pour la vidéo corporative.",
+      "ejemplo_es": "Traduzco este subtítulo para el vídeo corporativo."
+    },
+    {
+      "palabra": "attribuer",
+      "traduccion": "atribuir",
+      "ipa": "/a.tʁi.bɥe/",
+      "aprox": "a-tri-bu-é",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut attribuer cette prime aux meilleurs employés.",
+      "ejemplo_es": "Hay que atribuir esta prima a los mejores empleados."
+    },
+    {
+      "palabra": "provisoirement",
+      "traduccion": "provisionalmente",
+      "ipa": "/pʁɔ.vi.zwaʁ.mɑ̃/",
+      "aprox": "pro-vi-zwar-mán",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je te le installe provisoirement sur ton ordinateur.",
+      "ejemplo_es": "Te lo instalo provisionalmente en tu ordenador."
+    },
+    {
+      "palabra": "en outre",
+      "traduccion": "además",
+      "ipa": "/ɑ̃.tʁutʁ/",
+      "aprox": "an utr",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "En outre, il te le propose pour résoudre le problème.",
+      "ejemplo_es": "Además, él te lo propone para resolver el problema."
+    },
+    {
+      "palabra": "vigilant",
+      "traduccion": "vigilante / atento",
+      "ipa": "/vi.ʒi.lɑ̃/",
+      "aprox": "viyilán",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "vigilants",
+      "ejemplo": "Je te trouve très vigilant quand on te le donne.",
+      "ejemplo_es": "Te encuentro muy atento cuando te lo dan."
+    },
+    {
+      "palabra": "bénéficier",
+      "traduccion": "beneficiarse",
+      "ipa": "/be.ne.fi.sje/",
+      "aprox": "benefisié",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu vas bénéficier et il t'en offre la chance.",
+      "ejemplo_es": "Vas a beneficiarte y él te ofrece la oportunidad."
+    },
+    {
+      "palabra": "équitable",
+      "traduccion": "equitativo",
+      "ipa": "/e.ki.tabl/",
+      "aprox": "ekitabl",
+      "categoria": "Adjetivo",
+      "genero": "masculino y femenino",
+      "plural": "équitables",
+      "ejemplo": "C'est un accord équitable que je te le propose.",
+      "ejemplo_es": "Es un acuerdo equitativo el que te propongo."
+    }
+  ],
+  "glosario_extra": {
+    "maintenant": {
+      "traduccion": "ahora",
+      "ipa": "/mɛ̃.tna/",
+      "aprox": "mentná"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je te le donne.",
+      "es": "Te lo doy.",
+      "es_alt": [
+        "Te lo estoy dando."
+      ],
+      "nota": "Doble pronombre básico OD + OI.",
+      "nativa": "Je te l'file.",
+      "nativa_es": "Te lo paso."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il me la prête.",
+      "es": "Él me la presta.",
+      "es_alt": [
+        "Me la presta a mí."
+      ],
+      "nota": "Orden: me + la + verbo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu me les montres.",
+      "es": "Me los enseñas.",
+      "es_alt": [
+        "Tú me los enseñas."
+      ],
+      "nota": "Plural de objeto directo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous vous le confions.",
+      "es": "Os lo confiamos.",
+      "es_alt": [
+        "Se lo confiamos a vosotros."
+      ],
+      "nota": "Uso formal del plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle me le vend.",
+      "es": "Ella me lo vende.",
+      "es_alt": [
+        "Ella me lo vende a mí."
+      ],
+      "nota": "Verbo vender en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je le lui explique.",
+      "es": "Se lo explico a él.",
+      "es_alt": [
+        "Yo se lo explico a ella."
+      ],
+      "nota": "El pronombre lui va después de le.",
+      "nativa": "Je lui explique ça.",
+      "nativa_es": "Le explico eso."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu la leur apportes.",
+      "es": "Se la traes a ellos.",
+      "es_alt": [
+        "Tú se la traes a ellas."
+      ],
+      "nota": "leur representa a un grupo en indirecto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il le lui transmet.",
+      "es": "Él se lo transmite.",
+      "es_alt": [
+        "Él se lo transmite a ella."
+      ],
+      "nota": "Combinación le + lui.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous les leur montrons.",
+      "es": "Se los mostramos a ellos.",
+      "es_alt": [
+        "Nosotros se los enseñamos."
+      ],
+      "nota": "plural directo + lui/leur.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous le lui vendez.",
+      "es": "Se lo vendéis a él.",
+      "es_alt": [
+        "Usted se lo vende."
+      ],
+      "nota": "Tratamiento formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu m'en donnes.",
+      "es": "Me das de eso.",
+      "es_alt": [
+        "Tú me das un poco."
+      ],
+      "nota": "Uso del partitivo con pronombre en.",
+      "nativa": "Tu m'en files.",
+      "nativa_es": "Me pasas de eso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il y en a.",
+      "es": "Hay de eso.",
+      "es_alt": [
+        "Hay."
+      ],
+      "nota": "Combinación y + en obligatoria.",
+      "nativa": "Y en a.",
+      "nativa_es": "Hay."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je lui en parle.",
+      "es": "Le hablo de ello.",
+      "es_alt": [
+        "Yo le hablo de eso."
+      ],
+      "nota": "lui antes de en.",
+      "nativa": "Je lui en cause.",
+      "nativa_es": "Le comento de eso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous leur en donnons.",
+      "es": "Les damos de eso.",
+      "es_alt": [
+        "Les damos un poco."
+      ],
+      "nota": "leur seguido de en.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu m'y conduis.",
+      "es": "Me conduces allí.",
+      "es_alt": [
+        "Me llevas allí."
+      ],
+      "nota": "me + y antes del verbo.",
+      "nativa": "Tu m'mènes là-bas.",
+      "nativa_es": "Me llevas allí."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il nous y invite.",
+      "es": "Nos invita allí.",
+      "es_alt": [
+        "Él nos invita a ese lugar."
+      ],
+      "nota": "nos + y.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('confiar')",
+      "frase_con_hueco": "Je te le ___.",
+      "infinitivo": "confier",
+      "palabra_objetivo": "confie",
+      "solucion": "Je te le confie.",
+      "solucion_es": "Te lo confío.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo con -e."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('prestar')",
+      "frase_con_hueco": "Tu me la ___.",
+      "infinitivo": "prêter",
+      "palabra_objetivo": "prêtes",
+      "solucion": "Tu me la prêtes.",
+      "solucion_es": "Me la prestas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular con -es."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('explicar')",
+      "frase_con_hueco": "Il le lui ___.",
+      "infinitivo": "expliquer",
+      "palabra_objetivo": "explique",
+      "solucion": "Il le lui explique.",
+      "solucion_es": "Se lo explica.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('prestar')",
+      "frase_con_hueco": "Nous vous la ___.",
+      "infinitivo": "prêter",
+      "palabra_objetivo": "prêtons",
+      "solucion": "Nous vous la prêtons.",
+      "solucion_es": "Os la prestamos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural con -ons."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('confiar')",
+      "frase_con_hueco": "Vous le leur ___.",
+      "infinitivo": "confier",
+      "palabra_objetivo": "confiez",
+      "solucion": "Vous le leur confiez.",
+      "solucion_es": "Se lo confiáis.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural con -ez."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je te le donne.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne te le donne pas.",
+      "solucion_es": "No te lo doy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne ... pas envuelve a todo el bloque verbal y pronominal.",
+      "version_nativa": "Je te l'donne pas.",
+      "version_nativa_es": "No te lo doy."
+    },
+    {
+      "base": "Il le lui explique.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Il ne le lui explique pas.",
+      "solucion_es": "Él no se lo explica.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los pronombres siguen pegados al verbo dentro de la negación.",
+      "version_nativa": "Il lui l'explique pas.",
+      "version_nativa_es": "No se lo explica."
+    },
+    {
+      "base": "Tu m'en donnes.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu ne m'en donnes pas.",
+      "solucion_es": "No me das de eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El pronombre 'en' también va dentro del bloque negativo.",
+      "version_nativa": "Tu m'en donnes pas.",
+      "version_nativa_es": "No me das de eso."
+    },
+    {
+      "base": "Je lui en parle.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne lui en parle pas.",
+      "solucion_es": "No le hablo de eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mantén el orden estricto de pronombres en la negación.",
+      "version_nativa": "Je lui en parle pas.",
+      "version_nativa_es": "No le hablo de eso."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Te lo doy.",
+          "pista_es": "je / donner",
+          "solucion": "Je te le donne.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Je te l'donne.",
+          "version_nativa_es": "Te lo doy."
+        },
+        {
+          "prompt_es": "Se lo doy.",
+          "pista_es": "il / lui",
+          "solucion": "Je le lui donne.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Je lui donne ça.",
+          "version_nativa_es": "Le doy eso."
+        },
+        {
+          "prompt_es": "No se lo doy.",
+          "pista_es": "negativa",
+          "solucion": "Je ne le lui donne pas.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Je lui l'donne pas.",
+          "version_nativa_es": "No se lo doy."
+        },
+        {
+          "prompt_es": "Te doy de eso.",
+          "pista_es": "con en",
+          "solucion": "Je t'en donne.",
+          "soluciones_alternativas": [],
+          "version_nativa": "J't'en donne.",
+          "version_nativa_es": "Te doy de eso."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un colega sobre la entrega de un informe importante y el uso de los expedientes.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirma que le das el expediente a tu colega",
+        "keywords": [
+          "dossier",
+          "donne"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica que se lo transmites al gerente",
+        "keywords": [
+          "transmets",
+          "gerant"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye diciendo que hay una solución",
+        "keywords": [
+          "solution",
+          "conclure"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Tu me donnes le dossier maintenant ?",
+    "turnos_locales": [
+      "Oui, je te le donne tout de suite.",
+      "Parfait, tu le transmets au gerant ?",
+      "Oui, je le lui transmets et on trouve une solution."
+    ],
+    "ejemplo_nativo": "Oui, je te le donne et je le lui transmets.",
+    "ejemplo_nativo_es": "Sí, te lo doy y se lo transmito a él."
+  },
+  "nodos": [
+    {
+      "id": "fr-u52-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u52-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u52-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u52-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u52-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un colega sobre la entrega de un informe importante y el uso de los expedientes.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Confirma que le das el expediente a tu colega",
+            "keywords": [
+              "dossier",
+              "donne"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica que se lo transmites al gerente",
+            "keywords": [
+              "transmets",
+              "gerant"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye diciendo que hay una solución",
+            "keywords": [
+              "solution",
+              "conclure"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Tu me donnes le dossier maintenant ?",
+        "turnos_locales": [
+          "Oui, je te le donne tout de suite.",
+          "Parfait, tu le transmets au gerant ?",
+          "Oui, je le lui transmets et on trouve une solution."
+        ],
+        "ejemplo_nativo": "Oui, je te le donne et je le lui transmets.",
+        "ejemplo_nativo_es": "Sí, te lo doy y se lo transmito a él."
+      }
+    }
+  ]
+}

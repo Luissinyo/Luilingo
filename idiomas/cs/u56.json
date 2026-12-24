@@ -1,0 +1,732 @@
+{
+  "id": "cs-u56",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 56: Salud avanzada y emergencias",
+  "titulo_i18n": {
+    "es": "Unidad 56: Salud avanzada y emergencias",
+    "en": "Unit 56: Advanced health and emergencies",
+    "cs": "Jednotka 56: Pokročilé zdraví a pohotovost"
+  },
+  "descripcion": "Domina el vocabulario médico avanzado y la gestión de emergencias en checo.",
+  "descripcion_i18n": {
+    "es": "Domina el vocabulario médico avanzado y la gestión de emergencias en checo.",
+    "en": "Master advanced medical vocabulary and emergency management in Czech.",
+    "cs": "Zvládněte pokročilou lékařskou slovní zásobu a zvládání nouzových situací v češtině."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En situaciones médicas y de emergencia, el uso de verbos reflexivos y modales estructurados es clave para dar explicaciones precisas. Los sujetos en nominativo y los infinitivos iniciales evitan errores complejos con los clíticos.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Síntomas y evaluación médica",
+        "formula": "Sujeto (Nominativo) + Verbo + Síntoma",
+        "ejemplos": [
+          "Bolest je velká. (El dolor es grande.)",
+          "Teplota je vysoká. (La temperatura es alta.)"
+        ],
+        "excepcion": "Los sustantivos deben ir en nominativo estricto."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Recetas y farmacia",
+        "formula": "Lékárna + Rezept + Lék",
+        "ejemplos": [
+          "Lékárna je blízko. (La farmacia está cerca.)",
+          "Recept je platný. (La receta es válida.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Urgencias y recuperación",
+        "formula": "Infinitivo al inicio + Verbo auxiliar",
+        "ejemplos": [
+          "Zotavit se je nutné. (Recuperarse es necesario.)",
+          "Poradit je možné. (Aconsejar es posible.)"
+        ],
+        "excepcion": "Mantén el infinitivo puro al inicio para evitar saltos de clíticos."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "okamžitě",
+        "funcion": "inmediatamente",
+        "uso": "Volat okamžitě je nutné. (Llamar inmediatamente es necesario.)"
+      },
+      {
+        "palabra": "přesto",
+        "funcion": "a pesar de ello",
+        "uso": "Bolest je velká, přesto pacient čeká. (El dolor es grande, a pesar de ello el paciente espera.)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vyšetřit",
+      "traduccion": "examinar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vyšetřím",
+          "ejemplo": "Já vyšetřím pacienta.",
+          "ejemplo_es": "Yo examino al paciente."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "vyšetříš",
+          "ejemplo": "Ty vyšetříš ruku.",
+          "ejemplo_es": "Tú examinas la mano."
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "vyšetří",
+          "ejemplo": "Lékař vyšetří krk.",
+          "ejemplo_es": "El médico examina el cuello."
+        }
+      ]
+    },
+    {
+      "infinitivo": "předepsat",
+      "traduccion": "recetar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "předepíšu",
+          "ejemplo": "Já předepíšu lék.",
+          "ejemplo_es": "Yo receto el medicamento."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "předepíšeš",
+          "ejemplo": "Ty předepíšeš kapky.",
+          "ejemplo_es": "Tú recestas gotas."
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "předepíše",
+          "ejemplo": "Doktor předepíše sirup.",
+          "ejemplo_es": "El doctor receta jarabe."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "teplota",
+      "traduccion": "fiebre / temperatura",
+      "ipa": "/tɛplota/",
+      "aprox": "téplota",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "teploty",
+      "ejemplo": "Teplota je vysoká.",
+      "ejemplo_es": "La temperatura es alta."
+    },
+    {
+      "palabra": "mdloba",
+      "traduccion": "desmayo",
+      "ipa": "/mdloba/",
+      "aprox": "mdloba",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mdloby",
+      "ejemplo": "Mdloba je nebezpečná.",
+      "ejemplo_es": "El desmayo es peligroso."
+    },
+    {
+      "palabra": "alergie",
+      "traduccion": "alergia",
+      "ipa": "/alɛrɡɪjɛ/",
+      "aprox": "álerguie",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "alergie",
+      "ejemplo": "Alergie je silná.",
+      "ejemplo_es": "La alergia es fuerte."
+    },
+    {
+      "palabra": "vyšetřit",
+      "traduccion": "examinar",
+      "ipa": "/vɪʃɛtrɪt/",
+      "aprox": "víšetřrit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vyšetřit je nutné.",
+      "ejemplo_es": "Examinar es necesario."
+    },
+    {
+      "palabra": "pacient",
+      "traduccion": "paciente",
+      "ipa": "/pat͡sɪjɛnt/",
+      "aprox": "patsíyent",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "pacienti",
+      "ejemplo": "Pacient je klidný.",
+      "ejemplo_es": "El paciente está tranquilo."
+    },
+    {
+      "palabra": "recept",
+      "traduccion": "receta médica",
+      "ipa": "/rɛt͡sɛpt/",
+      "aprox": "résept",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "recepty",
+      "ejemplo": "Recept je platný.",
+      "ejemplo_es": "La receta es válida."
+    },
+    {
+      "palabra": "předepsat",
+      "traduccion": "recetar",
+      "ipa": "/pr̝̊ɛdɛpsat/",
+      "aprox": "předepsat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Předepsat je možné.",
+      "ejemplo_es": "Recetar es posible."
+    },
+    {
+      "palabra": "pojišťovna",
+      "traduccion": "aseguradora",
+      "ipa": "/pojɪʃcovna/",
+      "aprox": "poyishchovna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pojišťovny",
+      "ejemplo": "Pojišťovna je spolehlivá.",
+      "ejemplo_es": "La aseguradora es confiable."
+    },
+    {
+      "palabra": "pojistka",
+      "traduccion": "póliza de seguro",
+      "ipa": "/pojɪstka/",
+      "aprox": "poyistka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pojistky",
+      "ejemplo": "Pojistka je důležitá.",
+      "ejemplo_es": "La póliza es importante."
+    },
+    {
+      "palabra": "dávka",
+      "traduccion": "dosis",
+      "ipa": "/daːvka/",
+      "aprox": "davka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dávky",
+      "ejemplo": "Dávka je správná.",
+      "ejemplo_es": "La dosis es correcta."
+    },
+    {
+      "palabra": "zotavit se",
+      "traduccion": "recuperarse",
+      "ipa": "/zotavɪt sɛ/",
+      "aprox": "zotavit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zotavit se je snadné.",
+      "ejemplo_es": "Recuperarse es fácil."
+    },
+    {
+      "palabra": "poradit",
+      "traduccion": "aconsejar / asesorar",
+      "ipa": "/poradɪt/",
+      "aprox": "poradit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Poradit je nutné.",
+      "ejemplo_es": "Aconsejar es necesario."
+    },
+    {
+      "palabra": "sanitka",
+      "traduccion": "ambulancia",
+      "ipa": "/sanɪtka/",
+      "aprox": "sanitka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sanitky",
+      "ejemplo": "Sanitka je rychlá.",
+      "ejemplo_es": "La ambulancia es rápida."
+    },
+    {
+      "palabra": "pohotovost",
+      "traduccion": "urgencias",
+      "ipa": "/pohotovost/",
+      "aprox": "pohotovost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pohotovosti",
+      "ejemplo": "Pohotovost je blízko.",
+      "ejemplo_es": "Urgencias está cerca."
+    },
+    {
+      "palabra": "záchrana",
+      "traduccion": "rescate",
+      "ipa": "/zaːxrana/",
+      "aprox": "zajrana",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "záchrany",
+      "ejemplo": "Záchrana je úspěšná.",
+      "ejemplo_es": "El rescate es exitoso."
+    }
+  ],
+  "glosario_extra": {
+    "velká": {
+      "traduccion": "grande",
+      "ipa": "/vɛlkaː/",
+      "aprox": "velka"
+    },
+    "vysoká": {
+      "traduccion": "alta",
+      "ipa": "/vɪsokaː/",
+      "aprox": "visoka"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Bolest je velká.",
+      "es": "El dolor es grande.",
+      "es_alt": [
+        "Duele mucho."
+      ],
+      "nota": "Uso de nominativo con sustantivo abstracto.",
+      "nativa": "Strašná bolest.",
+      "nativa_es": "Dolor terrible."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Teplota je vysoká.",
+      "es": "La temperatura es alta.",
+      "es_alt": [
+        "Tengo fiebre alta."
+      ],
+      "nota": "Descripción clásica de fiebre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kašel je nepříjemný.",
+      "es": "La tos es desagradable.",
+      "es_alt": [
+        "La tos molesta."
+      ],
+      "nota": "Adjetivo calificativo estándar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Alergie je silná.",
+      "es": "La alergia es fuerte.",
+      "es_alt": [
+        "La alergia es intensa."
+      ],
+      "nota": "Sintagma nominal simple.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pacient je klidný.",
+      "es": "El paciente está tranquilo.",
+      "es_alt": [
+        "El paciente se muestra calmo."
+      ],
+      "nota": "Estado anímico del paciente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Lékárna je otevřená.",
+      "es": "La farmacia está abierta.",
+      "es_alt": [
+        "La farmacia se encuentra abierta."
+      ],
+      "nota": "Femenino con adjetivo en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Recept je platný.",
+      "es": "La receta es válida.",
+      "es_alt": [
+        "El récipe es válido."
+      ],
+      "nota": "Verificación de receta médica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pojišťovna je spolehlivá.",
+      "es": "La aseguradora es confiable.",
+      "es_alt": [
+        "La compañía de seguros es confiable."
+      ],
+      "nota": "Contexto de seguros médicos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Lék je drahý.",
+      "es": "El medicamento es caro.",
+      "es_alt": [
+        "La medicina cuesta mucho."
+      ],
+      "nota": "Masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dávka je správná.",
+      "es": "La dosis es correcta.",
+      "es_alt": [
+        "La cantidad recetada es correcta."
+      ],
+      "nota": "Indicación farmacéutica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zotavit se je snadné.",
+      "es": "Recuperarse es fácil.",
+      "es_alt": [
+        "Es fácil recuperarse."
+      ],
+      "nota": "Infinitivo reflexivo al inicio.",
+      "nativa": "Jde to rychle.",
+      "nativa_es": "Va rápido."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Poradit je nutné.",
+      "es": "Aconsejar es necesario.",
+      "es_alt": [
+        "Es necesario dar consejo."
+      ],
+      "nota": "Uso del verbo poradit.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Sanitka je rychlá.",
+      "es": "La ambulancia es rápida.",
+      "es_alt": [
+        "La ambulancia corre mucho."
+      ],
+      "nota": "Vehículo de emergencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pohotovost je blízko.",
+      "es": "Urgencias está cerca.",
+      "es_alt": [
+        "El servicio de urgencias está cerca."
+      ],
+      "nota": "Adverbio de lugar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Záchrana je úspěšná.",
+      "es": "El rescate es exitoso.",
+      "es_alt": [
+        "La operación de rescate tiene éxito."
+      ],
+      "nota": "Resultado de emergencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Riziko je velké.",
+      "es": "El riesgo es grande.",
+      "es_alt": [
+        "El peligro es alto."
+      ],
+      "nota": "Sustantivo neutro.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo)",
+      "frase_con_hueco": "Já ___ pacienta.",
+      "infinitivo": "vyšetřit",
+      "palabra_objetivo": "vyšetřím",
+      "solucion": "Já vyšetřím pacienta.",
+      "solucion_es": "Yo examino al paciente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de indicativo."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú)",
+      "frase_con_hueco": "Ty ___ lék.",
+      "infinitivo": "předepsat",
+      "palabra_objetivo": "předepíšeš",
+      "solucion": "Ty předepíšeš lék.",
+      "solucion_es": "Tú recestas el medicamento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'ona' (ella)",
+      "frase_con_hueco": "Ona ___ ruku.",
+      "infinitivo": "vyšetřit",
+      "palabra_objetivo": "vyšetří",
+      "solucion": "Ona vyšetří ruku.",
+      "solucion_es": "Ella examina la mano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'já' (yo)",
+      "frase_con_hueco": "Já ___ kapky.",
+      "infinitivo": "předepsat",
+      "palabra_objetivo": "předepíšu",
+      "solucion": "Já předepíšu kapky.",
+      "solucion_es": "Yo receto gotas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona singular."
+    },
+    {
+      "prompt": "Conjuga en infinitivo reflexivo",
+      "frase_con_hueco": "___ je snadné.",
+      "infinitivo": "zotavit se",
+      "palabra_objetivo": "Zotavit se",
+      "solucion": "Zotavit se je snadné.",
+      "solucion_es": "Recuperarse es fácil.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo al inicio de oración."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Bolest je velká.",
+      "orden": "Cambia el adjetivo a 'malá' (pequeña)",
+      "etiqueta": "Grande → Pequeño",
+      "solucion": "Bolest je malá.",
+      "solucion_es": "El dolor es pequeño.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de género femenino.",
+      "version_nativa": "Malá bolest.",
+      "version_nativa_es": "Dolor pequeño."
+    },
+    {
+      "base": "Teplota je vysoká.",
+      "orden": "Cambia el adjetivo a 'nízká' (baja)",
+      "etiqueta": "Alta → Baja",
+      "solucion": "Teplota je nízká.",
+      "solucion_es": "La temperatura es baja.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de temperatura.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Lékárna je otevřená.",
+      "orden": "Cambia el adjetivo a 'zavřená' (cerrada)",
+      "etiqueta": "Abierta → Cerrada",
+      "solucion": "Lékárna je zavřená.",
+      "solucion_es": "La farmacia está cerrada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de estado.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Sanitka je rychlá.",
+      "orden": "Cambia el adjetivo a 'pomalá' (lenta)",
+      "etiqueta": "Rápida → Lenta",
+      "solucion": "Sanitka je pomalá.",
+      "solucion_es": "La ambulancia es lenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Modificación de atributos.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo examino al paciente.",
+          "pista_es": "vyšetřit (já)",
+          "solucion": "Já vyšetřím pacienta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú examinas al paciente.",
+          "pista_es": "vyšetřit (ty)",
+          "solucion": "Ty vyšetříš pacienta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Yo receto el medicamento.",
+          "pista_es": "předepsat (já)",
+          "solucion": "Já předepíšu lék.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú recetas el medicamento.",
+          "pista_es": "předepsat (ty)",
+          "solucion": "Ty předepíšeš lék.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en el centro de urgencias explicando tus síntomas y consultando sobre la receta y el seguro.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que tienes dolor y fiebre alta.",
+        "keywords": [
+          "bolest",
+          "teplota"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si la farmacia está cerca y si la receta es válida.",
+        "keywords": [
+          "lékárna",
+          "recept"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que la ambulancia y urgencias están listas.",
+        "keywords": [
+          "sanitka",
+          "pohotovost"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, jaká je vaše bolest a teplota?",
+    "turnos_locales": [
+      "Bolest je velká a teplota je vysoká.",
+      "Lékárna je blízko a recept je platný.",
+      "Sanitka a pohotovost jsou připravené."
+    ],
+    "ejemplo_nativo": "Bolest je velká, ale lékárna je blízko a recept je platný.",
+    "ejemplo_nativo_es": "El dolor es grande, pero la farmacia está cerca y la receta es válida."
+  },
+  "nodos": [
+    {
+      "id": "cs-u56-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u56-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u56-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u56-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u56-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en el centro de urgencias explicando tus síntomas y consultando sobre la receta y el seguro.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que tienes dolor y fiebre alta.",
+            "keywords": [
+              "bolest",
+              "teplota"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si la farmacia está cerca y si la receta es válida.",
+            "keywords": [
+              "lékárna",
+              "recept"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que la ambulancia y urgencias están listas.",
+            "keywords": [
+              "sanitka",
+              "pohotovost"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, jaká je vaše bolest a teplota?",
+        "turnos_locales": [
+          "Bolest je velká a teplota je vysoká.",
+          "Lékárna je blízko a recept je platný.",
+          "Sanitka a pohotovost jsou připravené."
+        ],
+        "ejemplo_nativo": "Bolest je velká, ale lékárna je blízko a recept je platný.",
+        "ejemplo_nativo_es": "El dolor es grande, pero la farmacia está cerca y la receta es válida."
+      }
+    }
+  ]
+}

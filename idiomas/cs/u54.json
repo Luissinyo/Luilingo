@@ -1,0 +1,727 @@
+{
+  "id": "cs-u54",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 54: Trabajo, reuniones y correo profesional",
+  "titulo_i18n": {
+    "es": "Unidad 54: Trabajo, reuniones y correo profesional",
+    "en": "Unit 54: Work, meetings and professional email",
+    "cs": "Jednotka 54: Práce, schůzky a profesionální e-mail"
+  },
+  "descripcion": "Domina el correo corporativo, la gestión de plazos y la negociación en reuniones.",
+  "descripcion_i18n": {
+    "es": "Domina el correo corporativo, la gestión de plazos y la negociación en reuniones.",
+    "en": "Master corporate email, deadline management and meeting negotiations.",
+    "cs": "Zvládněte firemní e-mail, správu termínů a vyjednávání na schůzkách."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En el registro profesional checo se valora la precisión y la cortesía formal. Los verbos modales y los prefijos orientados a resultados marcan el tono ejecutivo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Estructura del correo y verbos de acción",
+        "formula": "subjekt + modal (chci/musím) + infinitivo",
+        "ejemplos": [
+          "Budu chtít poslat e-mail. (Querré enviar un correo.)",
+          "Budu muset domluvit schůzku. (Tendré que acordar una reunión.)"
+        ],
+        "excepcion": "Los pronombres personales se omiten si la desinencia verbal ya define la persona."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Propuestas y plazos formales",
+        "formula": "navrhnout + dativo + acusativo",
+        "ejemplos": [
+          "Budu chtít navrhnout termín. (Querré proponer un plazo.)",
+          "Budu chtít schválit rozpočet. (Querré aprobar el presupuesto.)"
+        ],
+        "excepcion": "El verbo navrhnout requiere la persona en dativo o contexto directo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Resolución de problemas y cierre",
+        "formula": "vyřešit + problém (acusativo)",
+        "ejemplos": [
+          "Budu chtít vyřešit problém. (Querré resolver el problema.)",
+          "Budu muset odeslat zprávu. (Tendré que enviar el mensaje.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "přitom",
+        "funcion": "mientras tanto / al mismo tiempo",
+        "uso": "Schůzka probíhá a přitom řešíme detaily."
+      },
+      {
+        "palabra": "nakonec",
+        "funcion": "al final / por fin",
+        "uso": "Nakonec se podařilo všechno domluvit."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "domluvit",
+      "traduccion": "acordar / concertar",
+      "tiempo": "Presente / Futuro con modal",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "domluvím",
+          "ejemplo": "Budu chtít domluvit termín.",
+          "ejemplo_es": "Querré concertar una cita."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "domluvíš",
+          "ejemplo": "Budeš chtít domluvit schůzku.",
+          "ejemplo_es": "Querrás concertar una reunión."
+        },
+        {
+          "persona": "Ono (él/ella/ello)",
+          "forma": "domluví",
+          "ejemplo": "Bude chtít domluvit detail.",
+          "ejemplo_es": "Querrá acordar el detalle."
+        }
+      ]
+    },
+    {
+      "infinitivo": "navrhnout",
+      "traduccion": "proponer / diseñar",
+      "tiempo": "Presente / Futuro con modal",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "navrhnu",
+          "ejemplo": "Budu chtít navrhnout řešení.",
+          "ejemplo_es": "Querré proponer una solución."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "navrhneš",
+          "ejemplo": "Budeš chtít navrhnout plán.",
+          "ejemplo_es": "Querrás proponer un plan."
+        },
+        {
+          "persona": "Ono (él/ella/ello)",
+          "forma": "navrhne",
+          "ejemplo": "Bude chtít navrhnout změnu.",
+          "ejemplo_es": "Querrá proponer un cambio."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "požadavek",
+      "traduccion": "requisito / demanda",
+      "ipa": "/ˈpoʐadavɛk/",
+      "aprox": "pozhadavéc",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "požadavky",
+      "ejemplo": "Požadavek je přísný.",
+      "ejemplo_es": "El requisito es estricto."
+    },
+    {
+      "palabra": "domluvit",
+      "traduccion": "acordar",
+      "ipa": "/ˈdomluvɪt/",
+      "aprox": "domluvit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu chtít domluvit detaily.",
+      "ejemplo_es": "Querré acordar los detalles."
+    },
+    {
+      "palabra": "předběžný",
+      "traduccion": "preliminar",
+      "ipa": "/ˈpr̝ɛdbɛʒniː/",
+      "aprox": "priedbezni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "předběžní",
+      "ejemplo": "Předběžný termín je tady.",
+      "ejemplo_es": "El plazo preliminar está aquí."
+    },
+    {
+      "palabra": "hlavní",
+      "traduccion": "principal",
+      "ipa": "/ˈɦlavniː/",
+      "aprox": "hlavni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "hlavní",
+      "ejemplo": "Hlavní požadavek je splněn.",
+      "ejemplo_es": "El requisito principal está cumplido."
+    },
+    {
+      "palabra": "urgentní",
+      "traduccion": "urgente",
+      "ipa": "/ˈurɡɛntniː/",
+      "aprox": "urguentni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "urgentní",
+      "ejemplo": "Urgentní e-mail čeká.",
+      "ejemplo_es": "El correo urgente espera."
+    },
+    {
+      "palabra": "schválit",
+      "traduccion": "aprobar",
+      "ipa": "/ˈsɦvaːlɪt/",
+      "aprox": "shvalit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu chtít schválit rozpočet.",
+      "ejemplo_es": "Querré aprobar el presupuesto."
+    },
+    {
+      "palabra": "rozpočet",
+      "traduccion": "presupuesto",
+      "ipa": "/ˈrozpotʃɛt/",
+      "aprox": "rozpoczet",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "rozpočty",
+      "ejemplo": "Rozpočet je schválený.",
+      "ejemplo_es": "El presupuesto está aprobado."
+    },
+    {
+      "palabra": "strategie",
+      "traduccion": "estrategia",
+      "ipa": "/ˈstratɛɡɪjɛ/",
+      "aprox": "strategiye",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "strategie",
+      "ejemplo": "Strategie je jasná.",
+      "ejemplo_es": "La estrategia es clara."
+    },
+    {
+      "palabra": "oficiální",
+      "traduccion": "oficial",
+      "ipa": "/ˈofitsi̯aːlniː/",
+      "aprox": "ofitsialni",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "oficiální",
+      "ejemplo": "Oficiální dokument leží zde.",
+      "ejemplo_es": "El documento oficial yace aquí."
+    },
+    {
+      "palabra": "priorita",
+      "traduccion": "prioridad",
+      "ipa": "/ˈprioriːta/",
+      "aprox": "priorita",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "priority",
+      "ejemplo": "Priorita je dána.",
+      "ejemplo_es": "La prioridad está dada."
+    },
+    {
+      "palabra": "sešívačka",
+      "traduccion": "grapadora",
+      "ipa": "/ˈsɛʃiːvatʃka/",
+      "aprox": "seshívachka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sešívačky",
+      "ejemplo": "Na stole leží sešívačka a několik dokumentů.",
+      "ejemplo_es": "En la mesa hay una grapadora y varios documentos."
+    },
+    {
+      "palabra": "zakladač",
+      "traduccion": "archivador, carpeta de anillas",
+      "ipa": "/ˈzakladaːtʃ/",
+      "aprox": "zakladach",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "zakladače",
+      "ejemplo": "Modrý zakladač obsahuje smlouvy z minulého roku.",
+      "ejemplo_es": "El archivador azul contiene los contratos del año pasado."
+    },
+    {
+      "palabra": "skenovat",
+      "traduccion": "escanear",
+      "ipa": "/ˈskɛnovat/",
+      "aprox": "skenovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Asistentka bude skenovat všechny přijaté faktury.",
+      "ejemplo_es": "La asistente escaneará todas las facturas recibidas."
+    },
+    {
+      "palabra": "archivovat",
+      "traduccion": "archivar",
+      "ipa": "/ˈarxivotat/",
+      "aprox": "arjívovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Účetní bude archivovat daňové doklady po skončení auditu.",
+      "ejemplo_es": "El contable archivará los documentos fiscales después de que termine la auditoría."
+    },
+    {
+      "palabra": "přeposlat",
+      "traduccion": "reenviar",
+      "ipa": "/ˈpřeposlat/",
+      "aprox": "přeposlat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Manažer bude přeposlat důležitý email celému týmu.",
+      "ejemplo_es": "El gerente reenviará el correo importante a todo el equipo."
+    }
+  ],
+  "glosario_extra": {
+    "dokument": {
+      "traduccion": "documento",
+      "ipa": "/ˈdokumɛnt/",
+      "aprox": "dokument"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Schůzka je důležitá.",
+      "es": "La reunión es importante.",
+      "es_alt": [
+        "La junta es importante."
+      ],
+      "nota": "Uso de sujeto en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Termín je dnes.",
+      "es": "El plazo es hoy.",
+      "es_alt": [
+        "La fecha límite es hoy."
+      ],
+      "nota": "Afirmación temporal directa.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zpráva je dlouhá.",
+      "es": "El mensaje es largo.",
+      "es_alt": [
+        "El informe es largo."
+      ],
+      "nota": "Atributo de género femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Odpověď je jasná.",
+      "es": "La respuesta es clara.",
+      "es_alt": [
+        "La contestación es clara."
+      ],
+      "nota": "Adjetivo en femenino singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Požadavek je přísný.",
+      "es": "El requisito es estricto.",
+      "es_alt": [
+        "La exigencia es estricta."
+      ],
+      "nota": "Sustantivo masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Předběžný termín je tady.",
+      "es": "El plazo preliminar está aquí.",
+      "es_alt": [
+        "La fecha provisional está aquí."
+      ],
+      "nota": "Combinación con adjetivo calificativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hlavní požadavek je splněn.",
+      "es": "El requisito principal está cumplido.",
+      "es_alt": [
+        "La exigencia principal se ha cumplido."
+      ],
+      "nota": "Uso de participio como atributo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Urgentní e-mail čeká.",
+      "es": "El correo urgente espera.",
+      "es_alt": [
+        "El email urgente está pendiente."
+      ],
+      "nota": "Vocabulario de correo profesional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Projekt je úspěšný.",
+      "es": "El proyecto es exitoso.",
+      "es_alt": [
+        "El proyecto tiene éxito."
+      ],
+      "nota": "Contexto corporativo general.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rozpočet je schválený.",
+      "es": "El presupuesto está aprobado.",
+      "es_alt": [
+        "El presupuesto ya cuenta con aprobación."
+      ],
+      "nota": "Verbo schválit en forma de participio pasivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Výsledek je skvělý.",
+      "es": "El resultado es genial.",
+      "es_alt": [
+        "El resultado es excelente."
+      ],
+      "nota": "Evaluación final de un proceso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Strategie je jasná.",
+      "es": "La estrategia es clara.",
+      "es_alt": [
+        "El plan estratégico es claro."
+      ],
+      "nota": "Estructura atributiva estándar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Oficiální dokument leží zde.",
+      "es": "El documento oficial yace aquí.",
+      "es_alt": [
+        "El documento oficial está aquí."
+      ],
+      "nota": "Sustantivo puente document.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Efektivní postup funguje.",
+      "es": "El procedimiento efectivo funciona.",
+      "es_alt": [
+        "El método eficaz funciona."
+      ],
+      "nota": "Adjetivo de desempeño profesional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Priorita je dána.",
+      "es": "La prioridad está dada.",
+      "es_alt": [
+        "La prioridad está establecida."
+      ],
+      "nota": "Cierre enfático de bloque.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budu chtít domluvit termín.",
+      "es": "Querré concertar una cita.",
+      "es_alt": [
+        "Voy a querer acordar una fecha."
+      ],
+      "nota": "Futuro modal con infinitivo exacto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para domluvit ('acordar')",
+      "frase_con_hueco": "Budeš chtít ___ termín.",
+      "infinitivo": "domluvit",
+      "palabra_objetivo": "domluvit",
+      "solucion": "Budeš chtít domluvit termín.",
+      "solucion_es": "Querrás acordar una fecha.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se mantiene el infinitivo tras el verbo modal en futuro."
+    },
+    {
+      "prompt": "Conjuga para navrhnout ('proponer')",
+      "frase_con_hueco": "Budu chtít ___ řešení.",
+      "infinitivo": "navrhnout",
+      "palabra_objetivo": "navrhnout",
+      "solucion": "Budu chtít navrhnout řešení.",
+      "solucion_es": "Querré proponer una solución.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura modal con infinitivo invariable."
+    },
+    {
+      "prompt": "Conjuga para poslat ('enviar')",
+      "frase_con_hueco": "Bude chtít ___ dokument.",
+      "infinitivo": "poslat",
+      "palabra_objetivo": "poslat",
+      "solucion": "Bude chtít poslat dokument.",
+      "solucion_es": "Querrá enviar el documento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona con futuro modal."
+    },
+    {
+      "prompt": "Conjuga para schválit ('aprobar')",
+      "frase_con_hueco": "Budu chtít ___ rozpočet.",
+      "infinitivo": "schválit",
+      "palabra_objetivo": "schválit",
+      "solucion": "Budu chtít schválit rozpočet.",
+      "solucion_es": "Querré aprobar el presupuesto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo prefijado de acción completada."
+    },
+    {
+      "prompt": "Conjuga para vyřešit ('resolver')",
+      "frase_con_hueco": "Budeš chtít ___ problém.",
+      "infinitivo": "vyřešit",
+      "palabra_objetivo": "vyřešit",
+      "solucion": "Budeš chtít vyřešit problém.",
+      "solucion_es": "Querrás resolver el problema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitivo directo tras auxiliar modal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Schůzka je důležitá.",
+      "orden": "Pasa la frase al futuro modal con chtít",
+      "etiqueta": "Presente → Futuro modal",
+      "solucion": "Schůzka bude důležitá.",
+      "solucion_es": "La reunión será importante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio del verbo býti al tiempo futuro.",
+      "version_nativa": "Schůzka bude důležitá.",
+      "version_nativa_es": "La reunión será importante."
+    },
+    {
+      "base": "Termín je dnes.",
+      "orden": "Pasa el sujeto a plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Termíny jsou dnes.",
+      "solucion_es": "Los plazos son hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de plural en sustantivo y verbo.",
+      "version_nativa": "Termíny jsou dnes.",
+      "version_nativa_es": "Los plazos son hoy."
+    },
+    {
+      "base": "Projekt je úspěšný.",
+      "orden": "Aplica negación al verbo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Projekt není úspěšný.",
+      "solucion_es": "El proyecto no es exitoso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al verbo je (není).",
+      "version_nativa": "Projekt není úspěšný.",
+      "version_nativa_es": "El proyecto no es exitoso."
+    },
+    {
+      "base": "Rozpočet je schválený.",
+      "orden": "Pasa la frase a interrogativa",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Je rozpočet schválený?",
+      "solucion_es": "¿Está aprobado el presupuesto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión y entonación de pregunta.",
+      "version_nativa": "Je rozpočet schválený?",
+      "version_nativa_es": "¿Está aprobado el presupuesto?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad:",
+      "pasos": [
+        {
+          "prompt_es": "Quiero concertar una cita.",
+          "pista_es": "1ª persona singular",
+          "solucion": "Budu chtít domluvit schůzku.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No quiero concertar una cita.",
+          "pista_es": "Negación",
+          "solucion": "Nebudu chtít domluvit schůzku.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Quieres concertar una cita?",
+          "pista_es": "2ª persona interrogativa",
+          "solucion": "Budeš chtít domluvit schůzku?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Querrás concertar una cita.",
+          "pista_es": "Futuro afirmativo",
+          "solucion": "Budeš chtít domluvit schůzku.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una reunión de trabajo coordinando los detalles del proyecto con un colega.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirma que la reunión es importante y el plazo es hoy.",
+        "keywords": [
+          "schůzka",
+          "termín"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Propón resolver el problema del presupuesto.",
+        "keywords": [
+          "navrhnout",
+          "rozpočet"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Indica que el resultado y la estrategia son claros.",
+        "keywords": [
+          "výsledek",
+          "strategie"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, je schůzka dnes?",
+    "turnos_locales": [
+      "Ano, termín je dnes.",
+      "Budeme chtít navrhnout nový rozpočet.",
+      "Výsledek i strategie jsou naprosto jasné."
+    ],
+    "ejemplo_nativo": "Schůzka je důležitá, termín je dnes a budeme chtít vyřešit rozpočet.",
+    "ejemplo_nativo_es": "La reunión es importante, el plazo es hoy y querremos resolver el presupuesto."
+  },
+  "nodos": [
+    {
+      "id": "cs-u54-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u54-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u54-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u54-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u54-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una reunión de trabajo coordinando los detalles del proyecto con un colega.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Confirma que la reunión es importante y el plazo es hoy.",
+            "keywords": [
+              "schůzka",
+              "termín"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Propón resolver el problema del presupuesto.",
+            "keywords": [
+              "navrhnout",
+              "rozpočet"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Indica que el resultado y la estrategia son claros.",
+            "keywords": [
+              "výsledek",
+              "strategie"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, je schůzka dnes?",
+        "turnos_locales": [
+          "Ano, termín je dnes.",
+          "Budeme chtít navrhnout nový rozpočet.",
+          "Výsledek i strategie jsou naprosto jasné."
+        ],
+        "ejemplo_nativo": "Schůzka je důležitá, termín je dnes a budeme chtít vyřešit rozpočet.",
+        "ejemplo_nativo_es": "La reunión es importante, el plazo es hoy y querremos resolver el presupuesto."
+      }
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "id": "fr-u63",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 63: Subjonctif passé y concordancia avanzada",
+  "titulo_i18n": {
+    "es": "Unidad 63: Subjonctif passé y concordancia avanzada",
+    "en": "Unit 63: Subjonctif Passé and Advanced Agreement",
+    "cs": "Jednotka 63: Subjonctif passé a pokročilá shoda"
+  },
+  "descripcion": "Domina el subjonctif passé para expresar anterioridad y matices temporales complejos.",
+  "descripcion_i18n": {
+    "es": "Domina el subjonctif passé para expresar anterioridad y matices temporales complejos.",
+    "en": "Master the subjonctif passé to express anteriority and complex temporal nuances.",
+    "cs": "Zvládněte subjonctif passé pro vyjádření předčasnosti a složitých časových odstínů."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "El subjonctif passé se forma con el auxiliar 'avoir' o 'être' en subjonctif présent seguido del participio pasado. Se emplea en subordinadas cuando la acción pasada es anterior a la del verbo principal.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación del auxiliar en subjonctif",
+        "formula": "que + je (aie / sois) + participio",
+        "ejemplos": [
+          "Bien qu'il soit parti, je reste ici. (Aunque se haya marchado, me quedo aquí.)",
+          "Je doute qu'elle ait fini. (Dudo que ella haya terminado.)"
+        ],
+        "excepcion": "Los verbos de movimiento usan 'être' y concuerdan en género y número."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Anterioridad con conjunciones",
+        "formula": "avant que + ne + [subj. passé]",
+        "ejemplos": [
+          "Avant qu'il ne soit venu, nous avions tout préparé. (Antes de que hubiera venido, lo teníamos todo preparado.)",
+          "Il faut partir avant que la pluie n'arrive. (Hay que irse antes de que llegue la lluvia.)"
+        ],
+        "excepcion": "El 'ne' pleonástico tras 'avant que' es formal pero muy frecuente."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Matices avanzados y concordancia",
+        "formula": "subordinada + concordancia de participio",
+        "ejemplos": [
+          "Je regrette qu'elles soient venues si tard. (Lamento que hayan venido tan tarde.)",
+          "Bien qu'elle ait réussi, elle reste prudente. (Aunque haya tenido éxito, sigue siendo prudente.)"
+        ],
+        "excepcion": "Con 'avoir', el participio solo concuerda si el complemento directo precede al verbo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "bien que",
+        "funcion": "concesión (aunque)",
+        "uso": "Bien qu'il soit fatigué, il travaille."
+      },
+      {
+        "palabra": "avant que",
+        "funcion": "anterioridad temporal (antes de que)",
+        "uso": "Pars avant qu'il ne pleuve."
+      },
+      {
+        "palabra": "quoique",
+        "funcion": "a pesar de que",
+        "uso": "Quoique tu aies raison, écoute-moi."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "partir",
+      "truducion": "partir / marcharse",
+      "tiempo": "Subjonctif passé",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "aie / sois parti(e)",
+          "ejemplo": "Je doute que je sois parti trop tôt.",
+          "ejemplo_es": "Dudo que me haya marchado demasiado pronto."
+        },
+        {
+          "persona": "tu",
+          "forma": "aies / sois parti(e)",
+          "ejemplo": "Il faut que tu sois parti avant midi.",
+          "ejemplo_es": "Es necesario que te hayas marchado antes del mediodía."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "ait / soit parti(e)",
+          "ejemplo": "Bien qu'il soit parti, le dossier est ici.",
+          "ejemplo_es": "Aunque se haya marchado, el expediente está aquí."
+        },
+        {
+          "persona": "nous",
+          "forma": "ayons / soyons partis(es)",
+          "ejemplo": "Avant que nous soyons partis, fermez tout.",
+          "ejemplo_es": "Antes de que nos hayamos marchado, cerradlo todo."
+        },
+        {
+          "persona": "vous",
+          "forma": "ayez / soyez partis(es)",
+          "ejemplo": "Je suis surpris que vous soyez partis si vite.",
+          "ejemplo_es": "Me sorprende que os hayáis marchado tan rápido."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "aient / soient partis(es)",
+          "ejemplo": "Quoique les clients soient partis, le bureau est ouvert.",
+          "ejemplo_es": "Aunque los clientes se hayan marchado, la oficina está abierta."
+        }
+      ]
+    },
+    {
+      "infinitivo": "venir",
+      "traduccion": "venir",
+      "tiempo": "Subjonctif passé",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "sois venu(e)",
+          "ejemplo": "Je regrette que je sois venu sans prévenir.",
+          "ejemplo_es": "Lamento haber venido sin avisar."
+        },
+        {
+          "persona": "tu",
+          "forma": "sois venu(e)",
+          "ejemplo": "Il est rare que tu sois venu si tard.",
+          "ejemplo_es": "Es raro que hayas venido tan tarde."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "soit venu(e)",
+          "ejemplo": "Avant qu'il ne soit venu, nous étions calmes.",
+          "ejemplo_es": "Antes de que hubiera venido, estábamos tranquilos."
+        },
+        {
+          "persona": "nous",
+          "forma": "soyons venus(es)",
+          "ejemplo": "Bien que nous soyons venus en retard, on nous a acceptés.",
+          "ejemplo_es": "Aunque hayamos venido con retraso, nos han aceptado."
+        },
+        {
+          "persona": "vous",
+          "forma": "soyez venus(es)",
+          "ejemplo": "Je doute que vous soyez venus exprès pour cela.",
+          "ejemplo_es": "Dudo que hayáis venido expresamente para eso."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "soient venus(es)",
+          "ejemplo": "Bien qu'elles soient venues hier, personne ne les a vues.",
+          "ejemplo_es": "Aunque hayan venido ayer, nadie las ha visto."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "antériorité",
+      "traduccion": "anterioridad",
+      "ipa": "/ɑ̃.te.ʁjo.ʁi.te/",
+      "aprox": "anteriorité",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "antériorités",
+      "ejemplo": "Cette règle marque l'antériorité dans le temps.",
+      "ejemplo_es": "Esta regla marca la anterioridad en el tiempo."
+    },
+    {
+      "palabra": "subordonnée",
+      "traduccion": "subordinada",
+      "ipa": "/sy.bɔʁ.dɔ.ne/",
+      "aprox": "subordoné",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "subordonnées",
+      "ejemplo": "La proposition subordonnée exige le subjonctif.",
+      "ejemplo_es": "La proposición subordinada exige el subjuntivo."
+    },
+    {
+      "palabra": "concordance",
+      "traduccion": "concordancia",
+      "ipa": "/kɔ̃.kɔʁ.dɑ̃s/",
+      "aprox": "concordáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "concordances",
+      "ejemplo": "La concordance des temps est parfois complexe.",
+      "ejemplo_es": "La concordancia de los tiempos es a veces compleja."
+    },
+    {
+      "palabra": "exigence",
+      "traduccion": "exigencia",
+      "ipa": "/ɛɡ.zi.ʒɑ̃s/",
+      "aprox": "egzigáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "exigences",
+      "ejemplo": "C'est une exigence grammaticale stricte.",
+      "ejemplo_es": "Es una exigencia gramatical estricta."
+    },
+    {
+      "palabra": "supposer",
+      "traduccion": "suponer",
+      "ipa": "/sy.po.ze/",
+      "aprox": "supozé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut supposer qu'ils ont compris.",
+      "ejemplo_es": "Hay que suponer que han comprendido."
+    },
+    {
+      "palabra": "constater",
+      "traduccion": "constatar",
+      "ipa": "/kɔ̃s.ta.te/",
+      "aprox": "constaté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois constater les dégâts.",
+      "ejemplo_es": "Debo constatar los daños."
+    },
+    {
+      "palabra": "précéder",
+      "traduccion": "preceder",
+      "ipa": "/pʁe.se.de/",
+      "aprox": "precedé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "L'action doit précéder la parole.",
+      "ejemplo_es": "La acción debe preceder a la palabra."
+    },
+    {
+      "palabra": "valable",
+      "traduccion": "válido",
+      "ipa": "/va.labʁ/",
+      "aprox": "valabl",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "valables",
+      "ejemplo": "Cet argument reste valable.",
+      "ejemplo_es": "Este argumento sigue siendo válido."
+    },
+    {
+      "palabra": "subsequent",
+      "traduccion": "subsecuente",
+      "ipa": "/syp.sɛ.kɑ̃/",
+      "aprox": "sipsekan",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "subséquents",
+      "ejemplo": "Le plan subsequent sera appliqué.",
+      "ejemplo_es": "El plan subsecuente será aplicado."
+    },
+    {
+      "palabra": "quoique",
+      "traduccion": "aunque",
+      "ipa": "/kwa.kik/",
+      "aprox": "kuak",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quoique tu aies raison, sois indulgent.",
+      "ejemplo_es": "Aunque tengas razón, sé indulgente."
+    },
+    {
+      "palabra": "promptement",
+      "traduccion": "prontamente",
+      "ipa": "/pʁɔ̃pt.mɑ̃/",
+      "aprox": "prontman",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Répondez promptement à cette exigence.",
+      "ejemplo_es": "Responded prontamente a esta exigencia."
+    },
+    {
+      "palabra": "parapheur",
+      "traduccion": "carpe / portafolios",
+      "ipa": "/paʁa.fœʁ/",
+      "aprox": "paraför",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "des parapheurs",
+      "ejemplo": "Il faut signer ce parapheur avant que le directeur ne soit parti.",
+      "ejemplo_es": "Hay que firmar este portafolios antes de que el director se haya ido."
+    },
+    {
+      "palabra": "boulon",
+      "traduccion": "perno / tuerca",
+      "ipa": "/bu.lɔ̃/",
+      "aprox": "bulón",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "des boulons",
+      "ejemplo": "Bien qu'on ait serré chaque boulon, la machine vibre encore.",
+      "ejemplo_es": "Aunque se haya apretado cada perno, la máquina todavía vibra."
+    },
+    {
+      "palabra": "calibrer",
+      "traduccion": "calibrar",
+      "ipa": "/ka.li.bʁe/",
+      "aprox": "calibré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est impératif de calibrer l'instrument avant que l'expérience n'ait commencé.",
+      "ejemplo_es": "Es imperativo calibrar el instrumento antes de que el experimento haya comenzado."
+    },
+    {
+      "palabra": "rétrospectivement",
+      "traduccion": "retrospectivamente",
+      "ipa": "/ʁe.tʁɔ.spɛk.tiv.mɑ̃/",
+      "aprox": "retrospectivman",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est rare qu'on ait évalué les risques rétrospectivement avec autant de précision.",
+      "ejemplo_es": "Es raro que se hayan evaluado los riesgos retrospectivamente con tanta precisión."
+    },
+    {
+      "palabra": "inopiné",
+      "traduccion": "inesperado / inopinado",
+      "ipa": "/i.nɔ.pi.ne/",
+      "aprox": "inopiné",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "des inopinés",
+      "ejemplo": "C'est un changement inopiné bien que la direction l'ait approuvé hier.",
+      "ejemplo_es": "Es un cambio inesperado aunque la dirección lo haya aprobado ayer."
+    },
+    {
+      "palabra": "obsolète",
+      "traduccion": "obsoleto",
+      "ipa": "/ɔb.sɔ.lɛt/",
+      "aprox": "obsolet",
+      "categoria": "Adjetivo",
+      "genero": "masculino y femenino",
+      "plural": "des obsolètes",
+      "ejemplo": "Il est regrettable que ce protocole soit devenu obsolète avant qu'on ne l'ait remplacé.",
+      "ejemplo_es": "Es lamentable que este protocolo se haya vuelto obsoleto antes de que lo hayamos reemplazado."
+    }
+  ],
+  "glosario_extra": {
+    "résultat": {
+      "traduccion": "resultado",
+      "ipa": "/ʁe.zyl.ta/",
+      "aprox": "rezultá"
+    },
+    "temps": {
+      "traduccion": "tiempo",
+      "ipa": "/tɑ̃/",
+      "aprox": "tán"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Bien qu'il soit parti, la règle reste valable.",
+      "es": "Aunque se haya marchado, la regla sigue siendo válida.",
+      "es_alt": [
+        "A pesar de haberse marchado, la norma continúa siendo válida."
+      ],
+      "nota": "Uso de bien que + subjonctif passé (parti).",
+      "nativa": "Bien qu'il soit parti, la règle est toujours valable.",
+      "nativa_es": "Aunque se haya pirado, la regla sigue vigente."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je doute qu'elle ait compris cette nuance.",
+      "es": "Dudo que ella haya comprendido este matiz.",
+      "es_alt": [
+        "Tengo dudas de que haya entendido este matiz."
+      ],
+      "nota": "Doute rige subjonctif passé (ait compris).",
+      "nativa": "Je doute fort qu'elle ait capté la nuance.",
+      "nativa_es": "Dudo mucho que haya pillado el matiz."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est possible que nous ayons fait une hypothèse.",
+      "es": "Es posible que hayamos hecho una hipótesis.",
+      "es_alt": [
+        "Cabe la posibilidad de que hayamos planteado una hipótesis."
+      ],
+      "nota": "Il est possible que + avoir au subjonctif passé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je regrette que tu aies redouté cet examen.",
+      "es": "Lamento que hayas temido este examen.",
+      "es_alt": [
+        "Siento que le hayas tenido miedo a este examen."
+      ],
+      "nota": "Regretter rige subjonctif passé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Bien qu'il soit venu, nous avons des doutes.",
+      "es": "Aunque haya venido, tenemos dudas.",
+      "es_alt": [
+        "Aunque haya venido, tenemos dudas."
+      ],
+      "nota": "Verbo venir con el auxiliar être y concordancia.",
+      "nativa": "Même s'il est venu, on a des doutes.",
+      "nativa_es": "Aunque haya venido, tenemos dudas."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Avant qu'il ne soit venu, nous avions tout préparé.",
+      "es": "Antes de que hubiera venido, lo teníamos todo preparado.",
+      "es_alt": [
+        "Antes de su llegada, habíamos preparado todo."
+      ],
+      "nota": "Avant que con ne pleonástico y subjonctif passé.",
+      "nativa": "Avant qu'il n'arrive, on avait tout préparé.",
+      "nativa_es": "Antes de que llegara, lo teníamos todo listo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut partir avant que la pluie n'arrive.",
+      "es": "Hay que irse antes de que llegue la lluvia.",
+      "es_alt": [
+        "Debemos marchar antes de que empiece a llover."
+      ],
+      "nota": "Subordinación temporal con avant que.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux supposer qu'ils ont respecté cette exigence.",
+      "es": "Quiero suponer que han respetado esta exigencia.",
+      "es_alt": [
+        "Prefiero pensar que han cumplido con esta exigencia."
+      ],
+      "nota": "Uso de supposer con indicativo en subordinada de certeza.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut constater les dégâts ultérieurs.",
+      "es": "Hay que constatar los daños posteriores.",
+      "es_alt": [
+        "Es necesario verificar los desperfectos ulteriores."
+      ],
+      "nota": "Infinitivo con adjetivo del bloque 2.",
+      "nativa": "Faut voir les dégâts par la suite.",
+      "nativa_es": "Hay que ver los daños después."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cependant, cette règle reste valable désormais.",
+      "es": "Sin embargo, esta regla sigue siendo válida a partir de ahora.",
+      "es_alt": [
+        "No obstante, esta norma continúa vigente desde ahora."
+      ],
+      "nota": "Conector cependant y expresión désormais.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quoique tu aies réussi, il faut travailler davantage.",
+      "es": "Aunque hayas tenido éxito, hay que trabajar más.",
+      "es_alt": [
+        "A pesar de que hayas triunfado, es necesario esforzarse más."
+      ],
+      "nota": "Quoique + subjonctif passé + davantage.",
+      "nativa": "Même si t'as réussi, faut bosser plus.",
+      "nativa_es": "Aunque hayas aprobado, hay que currar más."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je suis surpris qu'elles soient venues si tard.",
+      "es": "Me sorprende que ellas hayan venido tan tarde.",
+      "es_alt": [
+        "Me extraña que hayan aparecido tan tarde."
+      ],
+      "nota": "Concordancia femenina plural en el participio (venues).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il est indispensable que l'action précède la parole.",
+      "es": "Es indispensable que la acción preceda a la palabra.",
+      "es_alt": [
+        "Resulta fundamental que los actos vayan antes que las palabras."
+      ],
+      "nota": "Subjonctif présent con preceder.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Désormais, nous devons agir ainsi dans chaque cas subséquent.",
+      "es": "En adelante, debemos actuar así en cada caso subsecuente.",
+      "es_alt": [
+        "A partir de ahora, tenemos que proceder de este modo en cada situación posterior."
+      ],
+      "nota": "Sintaxis avanzada con vocabulario específico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Répondez promptement pour que le résultat soit valable.",
+      "es": "Responded prontamente para que el resultado sea válido.",
+      "es_alt": [
+        "Contestad con rapidez a fin de que el resultado tenga validez."
+      ],
+      "nota": "Pour que + subjonctif présent.",
+      "nativa": "Répondez vite pour que ce soit bon.",
+      "nativa_es": "Contestad rápido para que esté bien."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Bien qu'il ait constaté le problème, il n'a rien dit.",
+      "es": "Aunque haya constatado el problema, no ha dicho nada.",
+      "es_alt": [
+        "A pesar de haber advertido el problema, no pronunció palabra."
+      ],
+      "nota": "Bien que + subjonctif passé con ver lateral de constatación.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'il' en subjonctif passé ('partir')",
+      "frase_con_hueco": "Bien qu'il ___ parti, le travail continue.",
+      "infinitivo": "partir",
+      "palabra_objetivo": "soit",
+      "solucion": "Bien qu'il soit parti, le travail continue.",
+      "solucion_es": "Aunque se haya marchado, el trabajo continúa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Partir usa el auxiliar être en tiempos compuestos."
+    },
+    {
+      "prompt": "Conjuga para 'tu' en subjonctif passé ('finir')",
+      "frase_con_hueco": "Je doute que tu ___ fini ton rapport.",
+      "infinitivo": "finir",
+      "palabra_objetivo": "aies",
+      "solucion": "Je doute que tu aies fini ton rapport.",
+      "solucion_es": "Dudo que hayas terminado tu informe.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Finir usa el auxiliar avoir."
+    },
+    {
+      "prompt": "Conjuga para 'nous' en subjonctif passé ('venir')",
+      "frase_con_hueco": "Avant que nous ___ venús... non, soyons venus.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "soyons",
+      "solucion": "Avant que nous soyons venus, prévenez-nous.",
+      "solucion_es": "Antes de que hayamos venido, avisadnos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Venir requiere el auxiliar être con concordancia plural."
+    },
+    {
+      "prompt": "Conjuga para 'elles' en subjonctif passé ('partir')",
+      "frase_con_hueco": "Il est dommage qu'elles ___ parties.",
+      "infinitivo": "partir",
+      "palabra_objetivo": "soient",
+      "solucion": "Il est dommage qu'elles soient parties.",
+      "solucion_es": "Es una pena que se hayan marchado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de género femenino plural (soient ... parties)."
+    },
+    {
+      "prompt": "Conjuga para 'vous' en subjonctif passé ('avoir')",
+      "frase_con_hueco": "Bien que vous ___ eu des doutes, tout va bien.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "ayez",
+      "solucion": "Bien que vous ayez eu des doutes, tout va bien.",
+      "solucion_es": "Aunque hayáis tenido dudas, todo va bien.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo avoir usa su propio auxiliar en participio (eu)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Bien qu'il soit parti, je reste.",
+      "orden": "Pasa el verbo de la subordinada al presente simple de subjuntivo.",
+      "etiqueta": "Passé → Présent",
+      "solucion": "Bien qu'il parte, je reste.",
+      "solucion_es": "Aunque se marche, me quedo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de subjonctif passé a subjonctif présent.",
+      "version_nativa": "Bien qu'il parte, je reste.",
+      "version_nativa_es": "Aunque se marche, me quedo."
+    },
+    {
+      "base": "Je doute qu'elle ait fini.",
+      "orden": "Cambia el sujeto de la subordinada a plural (elles).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Je doute qu'elles aient fini.",
+      "solucion_es": "Dudo que ellas hayan terminado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Modificación del auxiliar avoir a la tercera persona del plural.",
+      "version_nativa": "Je doute qu'elles aient fini.",
+      "version_nativa_es": "Dudo que hayan acabado."
+    },
+    {
+      "base": "Avant qu'il ne soit venu, nous étions là.",
+      "orden": "Transforma la oración negativa/pleonástica a afirmativa estándar sin 'ne'.",
+      "etiqueta": "Pleonástico → Estándar",
+      "solucion": "Avant qu'il soit venu, nous étions là.",
+      "solucion_es": "Antes de que hubiera venido, estábamos allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Eliminación del ne literario tras avant que.",
+      "version_nativa": "Avant qu'il arrive, on était là.",
+      "version_nativa_es": "Antes de que llegara, estábamos ahí."
+    },
+    {
+      "base": "Bien qu'elle soit venue, il travaille.",
+      "orden": "Pasa el sujeto de la subordinada al masculino singular (il).",
+      "etiqueta": "Femenino → Masculino",
+      "solucion": "Bien qu'il soit venu, il travaille.",
+      "solucion_es": "Aunque él haya venido, trabaja.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ajuste de concordancia del participio pasado con el sujeto masculino.",
+      "version_nativa": "Bien qu'il soit venu, il bosse.",
+      "version_nativa_es": "Aunque haya venido, curra."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma del subjonctif passé:",
+      "pasos": [
+        {
+          "prompt_es": "Aunque yo me haya marchado...",
+          "pista_es": "je / partir",
+          "solucion": "Bien que je sois parti",
+          "soluciones_alternativas": [
+            "Bien que je sois partie"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Aunque tú te hayas marchado...",
+          "pista_es": "tu / partir",
+          "solucion": "Bien que tu sois parti",
+          "soluciones_alternativas": [
+            "Bien que tu sois partie"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Aunque nosotros nos hayamos marchado...",
+          "pista_es": "nous / partir",
+          "solucion": "Bien que nous soyons partis",
+          "soluciones_alternativas": [
+            "Bien que nous soyons parties"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Aunque ellos se hayan marchado...",
+          "pista_es": "ils / partir",
+          "solucion": "Bien que ils soient partis",
+          "soluciones_alternativas": [
+            "Bien qu'ils soient partis"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discusión técnica en la oficina sobre un informe y la necesidad de revisar los matices antes de la fecha límite.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expresa una concesión usando subjonctif passé.",
+        "keywords": [
+          "bien que",
+          "soit"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona una anterioridad temporal con 'avant que'.",
+        "keywords": [
+          "avant que",
+          "ne"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour, penses-tu que le dossier est prêt pour la réunion ?",
+    "turnos_locales": [
+      "Bien qu'il soit complet, il reste des nuances à vérifier.",
+      "Il faut agir promptement avant que le directeur ne vienne.",
+      "Parfait, faisons le point dès maintenant."
+    ],
+    "ejemplo_nativo": "Bien que nous ayons fini, je veux vérifier chaque détail avant qu'il ne soit trop tard.",
+    "ejemplo_nativo_es": "Aunque hayamos terminado, quiero comprobar cada detalle antes de que sea demasiado tarde."
+  },
+  "nodos": [
+    {
+      "id": "fr-u63-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u63-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u63-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u63-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u63-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discusión técnica en la oficina sobre un informe y la necesidad de revisar los matices antes de la fecha límite.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Expresa una concesión usando subjonctif passé.",
+            "keywords": [
+              "bien que",
+              "soit"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona una anterioridad temporal con 'avant que'.",
+            "keywords": [
+              "avant que",
+              "ne"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour, penses-tu que le dossier est prêt pour la réunion ?",
+        "turnos_locales": [
+          "Bien qu'il soit complet, il reste des nuances à vérifier.",
+          "Il faut agir promptement avant que le directeur ne vienne.",
+          "Parfait, faisons le point dès maintenant."
+        ],
+        "ejemplo_nativo": "Bien que nous ayons fini, je veux vérifier chaque détail avant qu'il ne soit trop tard.",
+        "ejemplo_nativo_es": "Aunque hayamos terminado, quiero comprobar cada detalle antes de que sea demasiado tarde."
+      }
+    }
+  ]
+}

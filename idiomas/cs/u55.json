@@ -1,0 +1,776 @@
+{
+  "id": "cs-u55",
+  "etapa_num": 4,
+  "etapa_titulo": "Fase 4: Cohesión y Registro Nativo",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unidad 55: Burocracia, vivienda y alquiler",
+  "titulo_i18n": {
+    "es": "Unidad 55: Burocracia, vivienda y alquiler",
+    "en": "Unit 55: Bureaucracy, Housing & Renting",
+    "cs": "Jednotka 55: Burokracie, bydlení a pronájem"
+  },
+  "descripcion": "Domina el vocabulario esencial para contratos de alquiler, fianzas y trámites en Chequia.",
+  "descripcion_i18n": {
+    "es": "Domina el vocabulario esencial para contratos de alquiler, fianzas y trámites en Chequia.",
+    "en": "Master essential vocabulary for rental agreements, deposits and paperwork in Czechia.",
+    "cs": "Zvládněte nezbytnou slovní zásobu pro nájemní smlouvy, kauce a úřady v Česku."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "En esta unidad abordamos la gestión de viviendas y trámites administrativos. Los verbos de acción van acompañados de sustantivos en nominativo y acusativo específicos del sector inmobiliario y burocrático.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Contratos y vivienda",
+        "formula": "Sustantivo en nominativo + slova o dokumenty",
+        "ejemplos": [
+          "Smlouva je připravená. (El contrato está preparado.)",
+          "Pronájem je drahý. (El alquiler es caro.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Trámites y empadronamiento",
+        "formula": "Verbo de acción + nahlásit / vyřídit",
+        "ejemplos": [
+          "Budu chtít nahlásit změnu. (Querré notificar el cambio.)",
+          "Vyřídit to je nutné. (Resolver eso es necesario.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Facturas y fianzas",
+        "formula": "Předpis + kauce / faktura / poplatek",
+        "ejemplos": [
+          "Kauce je nutná. (La fianza es necesaria.)",
+          "Faktura je vysoká. (La factura es alta.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "přitom",
+        "funcion": "mientras tanto / al mismo tiempo",
+        "uso": "Přitom je nutné podepsat dokument."
+      },
+      {
+        "palabra": "nakonec",
+        "funcion": "al final",
+        "uso": "Nakonec bude nutné vyřídit vše."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "podepsat",
+      "traduccion": "firmar",
+      "tiempo": "Presente | Pasado | Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "podepíšu",
+          "ejemplo": "Budu chtít podepsat smlouvu.",
+          "ejemplo_es": "Querré firmar el contrato."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "podepíšeš",
+          "ejemplo": "Budeš chtít podepsat papír.",
+          "ejemplo_es": "Querrás firmar el papel."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vyřídit",
+      "traduccion": "tramitar / resolver",
+      "tiempo": "Presente | Pasado | Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "vyřídím",
+          "ejemplo": "Budu chtít vyřídit doklad.",
+          "ejemplo_es": "Querré tramitar el documento."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "vyřídíš",
+          "ejemplo": "Budeš chtít vyřídit úřad.",
+          "ejemplo_es": "Querrás tramitar la oficina."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pronájem",
+      "traduccion": "alquiler",
+      "ipa": "/ˈpronájem/",
+      "aprox": "pronáyem",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "pronájmy",
+      "ejemplo": "Pronájem je drahý.",
+      "ejemplo_es": "El alquiler es caro."
+    },
+    {
+      "palabra": "majitel",
+      "traduccion": "propietario / dueño",
+      "ipa": "/ˈmajɪtɛl/",
+      "aprox": "mayitel",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "majitelé",
+      "ejemplo": "Majitel je přísný.",
+      "ejemplo_es": "El propietario es estricto."
+    },
+    {
+      "palabra": "nájemce",
+      "traduccion": "inquilino",
+      "ipa": "/ˈnájɛmt͡sɛ/",
+      "aprox": "náyemtse",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "nájemci",
+      "ejemplo": "Nájemce je spokojený.",
+      "ejemplo_es": "El inquilino está contento."
+    },
+    {
+      "palabra": "kauce",
+      "traduccion": "fianza / depósito",
+      "ipa": "/ˈkaut͡sɛ/",
+      "aprox": "kautse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kauce",
+      "ejemplo": "Kauce je vysoká.",
+      "ejemplo_es": "La fianza es alta."
+    },
+    {
+      "palabra": "plyn",
+      "traduccion": "gas",
+      "ipa": "/plɪn/",
+      "aprox": "plin",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "plyny",
+      "ejemplo": "Plyn je důležitý.",
+      "ejemplo_es": "El gas es importante."
+    },
+    {
+      "palabra": "pronajmout",
+      "traduccion": "alquilar (ceder/tomar en alquiler)",
+      "ipa": "/ˈpronajmout/",
+      "aprox": "pronaymout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pronajmout je možné.",
+      "ejemplo_es": "Alquilar es posible."
+    },
+    {
+      "palabra": "úřad",
+      "traduccion": "oficina pública / gestoría",
+      "ipa": "/ˈuːrat/",
+      "aprox": "úrat",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "úřady",
+      "ejemplo": "Úřad je otevřený.",
+      "ejemplo_es": "La oficina pública está abierta."
+    },
+    {
+      "palabra": "formulář",
+      "traduccion": "formulario",
+      "ipa": "/ˈformulář/",
+      "aprox": "formulář",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "formuláře",
+      "ejemplo": "Formulář je dlouhý.",
+      "ejemplo_es": "El formulario es largo."
+    },
+    {
+      "palabra": "nahlásit",
+      "traduccion": "notificar / empadronar / declarar",
+      "ipa": "/ˈnahlaːsɪt/",
+      "aprox": "nahlasit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nahlásit je povinné.",
+      "ejemplo_es": "Notificar es obligatorio."
+    },
+    {
+      "palabra": "nájemní smlouva",
+      "traduccion": "contrato de alquiler",
+      "ipa": "/ˈnaːjɛmɲiː ˈsmou̯va/",
+      "traduccion_es": "contrato de alquiler",
+      "aprox": "náiemni smouva",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nájemní smlouvy",
+      "ejemplo": "Nájemní smlouva musí být podepsána oběma stranami.",
+      "ejemplo_es": "El contrato de alquiler debe ser firmado por ambas partes."
+    },
+    {
+      "palabra": "výpovědní lhůta",
+      "traduccion": "plazo de preaviso",
+      "ipa": "/ˈviːpovjɛdniː ˈlhuːta/",
+      "traduccion_es": "plazo de preaviso",
+      "aprox": "viípoviedni ljuta",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "výpovědní lhůty",
+      "ejemplo": "Výpovědní lhůta trvá tři měsíce.",
+      "aprox_es": "viípoviedni ljuta trva tří mjesiće",
+      "ejemplo_es": "El plazo de preaviso dura tres meses."
+    },
+    {
+      "palabra": "hypotéka",
+      "traduccion": "hipoteca",
+      "ipa": "/hɪpoˈtɛːka/",
+      "traduccion_es": "hipoteca",
+      "aprox": "hipotéka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hypotéky",
+      "ejemplo": "Hypotéka je schválena bankou.",
+      "aprox_es": "hipotéka ie schválena bankou",
+      "ejemplo_es": "La hipoteca está aprobada por el banco."
+    },
+    {
+      "palabra": "přepis",
+      "traduccion": "cambio de titularidad / transcripción",
+      "ipa": "/ˈpřɛpɪs/",
+      "traduccion_es": "cambio de titularidad / transcripción",
+      "aprox": "přepis",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "přepisy",
+      "ejemplo": "Přepis energií proběhne zítra.",
+      "aprox_es": "přepis energií probiehnie ziítra",
+      "ejemplo_es": "El cambio de titularidad de los suministros se realizará mañana."
+    },
+    {
+      "palabra": "revize",
+      "traduccion": "inspección técnica / revisión",
+      "ipa": "/ˈrɛvɪzɛ/",
+      "traduccion_es": "inspección técnica / revisión",
+      "aprox": "revize",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "revize",
+      "ejemplo": "Revize plynového kotle je povinná.",
+      "aprox_es": "revize plinového kotle ie povinná",
+      "ejemplo_es": "La revisión de la caldera de gas es obligatoria."
+    },
+    {
+      "palabra": "exekuce",
+      "traduccion": "ejecución hipotecaria / embargo",
+      "ipa": "/ˈɛksɛkut͡sɛ/",
+      "traduccion_es": "ejecución hipotecaria / embargo",
+      "aprox": "eksekutse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "exekuce",
+      "ejemplo": "Exekuce ohrožuje tento majetek.",
+      "aprox_es": "eksekutse ohrožuie tento maíetek",
+      "ejemplo_es": "El embargo pone en peligro esta propiedad."
+    },
+    {
+      "palabra": "podnájemník",
+      "traduccion": "subarrendatario",
+      "ipa": "/ˈpodnaːjɛmɲiːk/",
+      "traduccion_es": "subarrendatario",
+      "aprox": "podnáiemniik",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "podnájemníci",
+      "ejemplo": "Podnájemník zaplatil nájem včas.",
+      "aprox_es": "podnáiemniik zaplatil náiem včas",
+      "ejemplo_es": "El subarrendatario pagó el alquiler a tiempo."
+    },
+    {
+      "palabra": "kolaudace",
+      "traduccion": "certificación de fin de obra / licencia de ocupación",
+      "ipa": "/ˈkolaudat͡sɛ/",
+      "traduccion_es": "certificación de fin de obra / licencia de ocupación",
+      "aprox": "kolaudatse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kolaudace",
+      "ejemplo": "Kolaudace budovy proběhla úspěšně.",
+      "aprox_es": "kolaudatse budovi probiehla úspieshnie",
+      "ejemplo_es": "La licencia de ocupación del edificio se llevó a cabo con éxito."
+    },
+    {
+      "palabra": "katastr",
+      "traduccion": "catastro",
+      "ipa": "/ˈkatastr̩/",
+      "traduccion_es": "catastro",
+      "aprox": "katastr",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "katastry",
+      "ejemplo": "Katastr nemovitostí registruje nového vlastníka.",
+      "aprox_es": "katastr niemovitostí registruie nového vlastníka",
+      "ejemplo_es": "El catastro inmobiliario registra al nuevo propietario."
+    },
+    {
+      "palabra": "plná moc",
+      "traduccion": "poder (notarial / representación)",
+      "ipa": "/ˈplnaː ˈmot͡s/",
+      "traduccion_es": "poder (notarial / representación)",
+      "aprox": "plná mots",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "plné moci",
+      "ejemplo": "Plná moc musí být úředně ověřena.",
+      "aprox_es": "plná mots musí biít úřednie ověřena",
+      "ejemplo_es": "El poder debe estar autenticado oficialmente."
+    }
+  ],
+  "glosario_extra": {
+    "povinnost": {
+      "traduccion": "obligación",
+      "ipa": "/ˈpovɪnost/",
+      "aprox": "povinost"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Smlouva je připravená.",
+      "es": "El contrato está preparado.",
+      "es_alt": [
+        "El contrato está listo."
+      ],
+      "nota": "Uso del sustantivo básico del Bloque 1.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pronájem je drahý.",
+      "es": "El alquiler es caro.",
+      "es_alt": [
+        "La renta es cara."
+      ],
+      "nota": "Expresión directa sobre precios de vivienda.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Byt je velký.",
+      "es": "El piso es grande.",
+      "es_alt": [
+        "El apartamento es grande."
+      ],
+      "nota": "Descripción básica de inmueble.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Majitel je přísný.",
+      "es": "El propietario es estricto.",
+      "es_alt": [
+        "El dueño es exigente."
+      ],
+      "nota": "Característica del arrendador.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Klíč je nový.",
+      "es": "La llave es nueva.",
+      "es_alt": [
+        "El llavero es nuevo."
+      ],
+      "nota": "Objeto cotidiano de entrega de piso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kauce je vysoká.",
+      "es": "La fianza es alta.",
+      "es_alt": [
+        "El depósito es alto."
+      ],
+      "nota": "Introducción de costes de garantía.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Poplatek je nízký.",
+      "es": "La tasa es baja.",
+      "es_alt": [
+        "El recargo es bajo."
+      ],
+      "nota": "Tasas comunes de comunidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Faktura je jasná.",
+      "es": "La factura está clara.",
+      "es_alt": [
+        "La factura es transparente."
+      ],
+      "nota": "Control de suministros.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voda je studená.",
+      "es": "El agua está fría.",
+      "es_alt": [
+        "El suministro de agua está frío."
+      ],
+      "nota": "Control básico de servicios.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Plyn je důležitý.",
+      "es": "El gas es importante.",
+      "es_alt": [
+        "El suministro de gas importa."
+      ],
+      "nota": "Suministro energético.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Úřad je otevřený.",
+      "es": "La oficina pública está abierta.",
+      "es_alt": [
+        "La oficina está abierta."
+      ],
+      "nota": "Gestiones administrativas oficiales.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Formulář je dlouhý.",
+      "es": "El formulario es largo.",
+      "es_alt": [
+        "El impreso es extenso."
+      ],
+      "nota": "Papeleo burocrático.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dokument je platný.",
+      "es": "El documento es válido.",
+      "es_alt": [
+        "El papel tiene validez."
+      ],
+      "nota": "Validez legal de documentos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nahlásit je povinné.",
+      "es": "Notificar es obligatorio.",
+      "es_alt": [
+        "Empadronar o declarar es obligatorio."
+      ],
+      "nota": "Obligación legal en Chequia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vyřídit je snadné.",
+      "es": "Tramitar es fácil.",
+      "es_alt": [
+        "Resolver los trámites es fácil."
+      ],
+      "nota": "Conclusión positiva de gestiones.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pronajmout je možné.",
+      "es": "Alquilar es posible.",
+      "es_alt": [
+        "Es posible alquilar el piso."
+      ],
+      "nota": "Cierre de opciones inmobiliarias.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para Já ('firmar')",
+      "frase_con_hueco": "Já ___ smlouvu.",
+      "infinitivo": "podepsat",
+      "palabra_objetivo": "podepíšu",
+      "solucion": "Já podepíšu smlouvu.",
+      "solucion_es": "Yo firmaré el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación del verbo podepsat en 1ª persona singular."
+    },
+    {
+      "prompt": "Conjuga para Ty ('firmar')",
+      "frase_con_hueco": "Ty ___ papír.",
+      "infinitivo": "podepsat",
+      "palabra_objetivo": "podepíšeš",
+      "solucion": "Ty podepíšeš papír.",
+      "solucion_es": "Tú firmarás el papel.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación del verbo podepsat en 2ª persona singular."
+    },
+    {
+      "prompt": "Conjuga para Já ('tramitar')",
+      "frase_con_hueco": "Já ___ dokument.",
+      "infinitivo": "vyřídit",
+      "palabra_objetivo": "vyřídím",
+      "solucion": "Já vyřídím dokument.",
+      "solucion_es": "Yo tramitaré el documento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación del verbo vyřídit en 1ª persona singular."
+    },
+    {
+      "prompt": "Conjuga para Ty ('tramitar')",
+      "frase_con_hueco": "Ty ___ úřad.",
+      "infinitivo": "vyřídit",
+      "palabra_objetivo": "vyřídíš",
+      "solucion": "Ty vyřídíš úřad.",
+      "solucion_es": "Tú tramitarás en la oficina.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación del verbo vyřídit en 2ª persona singular."
+    },
+    {
+      "prompt": "Conjuga para Já ('notificar')",
+      "frase_con_hueco": "Já ___ změnu.",
+      "infinitivo": "nahlásit",
+      "palabra_objetivo": "nahlásím",
+      "solucion": "Já nahlásím změnu.",
+      "solucion_es": "Yo notificaré el cambio.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación del verbo nahlásit en 1ª persona singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Smlouva je připravená.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Smlouva není připravená.",
+      "solucion_es": "El contrato no está preparado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con prefijo ne- en el verbo byť (není).",
+      "version_nativa": "Smlouva není hotová.",
+      "version_nativa_es": "El contrato no está listo."
+    },
+    {
+      "base": "Pronájem je drahý.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Pronájem není drahý.",
+      "solucion_es": "El alquiler no es caro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación estándar de la cualidad.",
+      "version_nativa": "Pronájem není drahý.",
+      "version_nativa_es": "El alquiler no es caro."
+    },
+    {
+      "base": "Úřad je otevřený.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Úřad není otevřený.",
+      "solucion_es": "La oficina pública no está abierta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación del estado del úřad.",
+      "version_nativa": "Úřad je zavřený.",
+      "version_nativa_es": "La oficina está cerrada."
+    },
+    {
+      "base": "Kauce je vysoká.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Kauce není vysoká.",
+      "solucion_es": "La fianza no es alta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación del importe de la fianza.",
+      "version_nativa": "Kauce není velká.",
+      "version_nativa_es": "La fianza no es grande."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo firmaré el contrato",
+          "pista_es": "podepsat (Já)",
+          "solucion": "Já podepíšu smlouvu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Podepíšu smlouvu.",
+          "version_nativa_es": "Firmaré el contrato."
+        },
+        {
+          "prompt_es": "Tú firmarás el contrato",
+          "pista_es": "podepsat (Ty)",
+          "solucion": "Ty podepíšeš smlouvu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Podepíšeš smlouvu.",
+          "version_nativa_es": "Firmarás el contrato."
+        },
+        {
+          "prompt_es": "Yo tramitaré el documento",
+          "pista_es": "vyřídit (Já)",
+          "solucion": "Já vyřídím dokument.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Vyřídím dokument.",
+          "version_nativa_es": "Tramitaré el documento."
+        },
+        {
+          "prompt_es": "Tú tramitarás el documento",
+          "pista_es": "vyřídit (Ty)",
+          "solucion": "Ty vyřídíš dokument.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Vyřídíš dokument.",
+          "version_nativa_es": "Tramitarás el documento."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con el propietario para alquilar un piso y revisar el contrato.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirma que el contrato está preparado.",
+        "keywords": [
+          "smlouva",
+          "připravená"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta por el importe de la fianza.",
+        "keywords": [
+          "kauce"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Indica que vas a firmar el documento.",
+        "keywords": [
+          "podepsat",
+          "dokument"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, je smlouva na byt připravená?",
+    "turnos_locales": [
+      "Ano, smlouva je připravená a kauce je vysoká.",
+      "Nezapomeňte podepsat dokument na úřadě.",
+      "Na shledanou a hodně štěstí!"
+    ],
+    "ejemplo_nativo": "Dobrý den, smlouva je připravená, kauce je v pořádku a já jdu podepsat dokument.",
+    "ejemplo_nativo_es": "Buenos días, el contrato está preparado, la fianza está en orden y voy a firmar el documento."
+  },
+  "nodos": [
+    {
+      "id": "cs-u55-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u55-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u55-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u55-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u55-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con el propietario para alquilar un piso y revisar el contrato.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Confirma que el contrato está preparado.",
+            "keywords": [
+              "smlouva",
+              "připravená"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta por el importe de la fianza.",
+            "keywords": [
+              "kauce"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Indica que vas a firmar el documento.",
+            "keywords": [
+              "podepsat",
+              "dokument"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, je smlouva na byt připravená?",
+        "turnos_locales": [
+          "Ano, smlouva je připravená a kauce je vysoká.",
+          "Nezapomeňte podepsat dokument na úřadě.",
+          "Na shledanou a hodně štěstí!"
+        ],
+        "ejemplo_nativo": "Dobrý den, smlouva je připravená, kauce je v pořádku a já jdu podepsat dokument.",
+        "ejemplo_nativo_es": "Buenos días, el contrato está preparado, la fianza está en orden y voy a firmar el documento."
+      }
+    }
+  ]
+}
