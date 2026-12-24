@@ -611,11 +611,41 @@ def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, st
     return (num, 5, f"{t} ({num - 65})", v, f)
 
 
-def construir_prompt_unidad(cfg: dict, num: int, fase: int, titulo: str, verbos_clave: str, foco: str, prev_vocab: list[str]) -> str:
+def construir_prompt_unidad(
+    cfg: dict,
+    num: int,
+    fase: int,
+    titulo: str,
+    verbos_clave: str,
+    foco: str,
+    prev_vocab: list[str],
+    feedback_reintento: str = "",
+) -> str:
     fase_titulo, color = FASES_META[fase]
     fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"})
     vocab_ctx = prev_vocab if len(prev_vocab) <= 220 else (prev_vocab[:50] + ["..."] + prev_vocab[-170:])
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
+
+    es_sintesis = any(
+        kw in f"{titulo} {foco}".lower()
+        for kw in ("síntesis", "sintesis", "repaso", "conversación completa", "conversacion completa")
+    )
+    bloque_sintesis = ""
+    if es_sintesis:
+        bloque_sintesis = (
+            "\n⚠️ REGLA ESPECIAL DE UNIDAD DE SÍNTESIS / REPASO (OBLIGATORIA):\n"
+            "- La síntesis y el repaso de la fase se hacen en \"frases\", \"ejercicios_verbo\" (huecos), \"transformaciones\", \"rafagas\" y \"conversacion\" combinando activamente el vocabulario previo.\n"
+            "- Sin embargo, el array \"vocabulario\" DEBE contener EXCLUSIVAMENTE 18-20 palabras o expresiones 100 % NUEVAS que NO aparezcan en la lista de palabras ya conocidas.\n"
+            "- Prioriza para \"vocabulario\" conectores de discurso, adverbios frecuentes, reacciones cotidianas y expresiones puente útiles para enlazar lo aprendido en la fase.\n"
+        )
+
+    bloque_reintento = ""
+    if feedback_reintento:
+        bloque_reintento = (
+            "\n🚨 CORRECCIÓN OBLIGATORIA RESPECTO AL INTENTO ANTERIOR (NO REPETIR ESTE ERROR):\n"
+            f"- Motivo del rechazo anterior: {feedback_reintento}\n"
+            "- Asegúrate de NO incluir en \"vocabulario\" ninguna de las palabras repetidas mencionadas arriba ni ninguna palabra de la lista de palabras ya conocidas.\n"
+        )
 
     guia_cs = ""
     if cfg["id"] == "cs":
@@ -636,7 +666,7 @@ CONTEXTO:
 - Foco pedagógico: {foco}
 - Notas del idioma: {cfg['notas_idioma']}
 - Palabras YA conocidas (NO las repitas en "vocabulario" como nuevas, pero SÍ úsalas activamente dentro de "frases" y ejercicios):
-  {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}
+  {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}{bloque_sintesis}{bloque_reintento}
 
 REGLAS CRÍTICAS DE CALIDAD:
 1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
@@ -1402,11 +1432,15 @@ Entradas a corregir:
 
         prev_vocab = cargar_vocabulario_previo(lang_dir, num)
         prev_vocab_set = cargar_set_vocabulario_previo(lang_dir, num)
-        prompt = construir_prompt_unidad(cfg, num, fase, titulo, verbos_clave, foco, prev_vocab)
 
         exito = False
+        feedback_reintento = ""
         for intento in range(1, 4):
             try:
+                prompt = construir_prompt_unidad(
+                    cfg, num, fase, titulo, verbos_clave, foco, prev_vocab,
+                    feedback_reintento=feedback_reintento,
+                )
                 print(f"⚙️  U{num:02d} (Fase {fase}): {titulo} [intento {intento}]...", end=" ", flush=True)
                 raw = llamar_gemini(api_key, args.modelo, prompt)
                 unidad, rep = validar_y_sanear_unidad(raw, cfg, num, fase, titulo, vocab_previo=prev_vocab_set)
@@ -1420,6 +1454,8 @@ Entradas a corregir:
                 print(f"Error: HTTP Error {err.code}: {err.reason} (esperando {espera:.1f}s)")
                 time.sleep(espera)
             except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError, RuntimeError) as err:
+                if isinstance(err, ValueError):
+                    feedback_reintento = str(err)
                 es_rate_limit = "429" in str(err) or "503" in str(err)
                 espera = min(50.0, (14.0 * (2 ** (intento - 1)) if es_rate_limit else 6.0) + random.uniform(0.3, 1.5))
                 print(f"Error: {err} (esperando {espera:.1f}s)")
