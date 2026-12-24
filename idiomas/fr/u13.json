@@ -1,0 +1,798 @@
+{
+  "id": "fr-u13",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 13: La casa, habitaciones y preposiciones",
+  "titulo_i18n": {
+    "es": "Unidad 13: La casa, habitaciones y preposiciones",
+    "en": "Unit 13: The house, rooms and prepositions",
+    "cs": "Jednotka 13: Dům, místnosti a předložky"
+  },
+  "descripcion": "Aprende a describir tu piso, las habitaciones de la casa y a situar objetos con preposiciones.",
+  "descripcion_i18n": {
+    "es": "Aprende a describir tu piso, las habitaciones de la casa y a situar objetos con preposiciones.",
+    "en": "Learn to describe your apartment, rooms and place objects with prepositions.",
+    "cs": "Nauč se popsat svůj byt, místnosti a umístit předměty pomocí předložek."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Utiliza las preposiciones espaciales (dans, sur, sous, devant, derrière, à côté de) para situar elementos dentro de la casa. Recuerda que la preposición 'de' combinada con el artículo 'le' se contrae en 'du', y con 'les' en 'aux'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El hogar y la primera persona",
+        "formula": "je + verbo habituel (j'habite) + dans + la + habitación",
+        "ejemplos": [
+          "J'habite dans une belle maison. (Vivo en una hermosa casa.)",
+          "Je cherche la clé dans la cuisine. (Busco la llave en la cocina.)"
+        ],
+        "excepcion": "Delante de vocal, 'je' se convierte en 'j'' (j'habite, j'ai)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Habitaciones y ubicación básica",
+        "formula": "sustantivo + est + preposición (sur, sous, dans)",
+        "ejemplos": [
+          "Le livre est sur la table. (El libro está sobre la mesa.)",
+          "Le chat est sous le lit. (El gato está debajo de la cama.)"
+        ],
+        "excepcion": "Asegúrate de concordar el género del artículo definido (le, la, les)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Colocación avanzada de objetos",
+        "formula": "sujeto + verbe mettre + objeto + preposición compuesta",
+        "ejemplos": [
+          "Je mets le téléphone sur le bureau. (Pongo el teléfono sobre el escritorio.)",
+          "Le chien est derrière la porte. (El perro está detrás de la puerta.)"
+        ],
+        "excepcion": "Las preposiciones compuestas como 'à côté de' cambian según el artículo siguiente ('à côté de la', 'à côté du')."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "dans",
+        "funcion": "en / dentro de",
+        "uso": "Le livre est dans le sac."
+      },
+      {
+        "palabra": "sur",
+        "funcion": "sobre / en",
+        "uso": "La clé est sur la table."
+      },
+      {
+        "palabra": "sous",
+        "funcion": "debajo de",
+        "uso": "Le chat est sous la chaise."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "habiter",
+      "traduccion": "vivir (residir)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "j'habite",
+          "ejemplo": "J'habite dans une grande maison.",
+          "ejemplo_es": "Vivo en una casa grande."
+        },
+        {
+          "persona": "Tú",
+          "forma": "habites",
+          "ejemplo": "Où habites-tu ?",
+          "ejemplo_es": "¿Dónde vives?"
+        },
+        {
+          "persona": "Él / Ella / Uno",
+          "forma": "habite",
+          "ejemplo": "Il habite près de la gare.",
+          "ejemplo_es": "Él vive cerca de la estación."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "habitons",
+          "ejemplo": "Nous habitons ici.",
+          "ejemplo_es": "Nosotros vivimos aquí."
+        },
+        {
+          "persona": "Vosotros / Usted",
+          "forma": "habitez",
+          "ejemplo": "Vous habitez à Paris.",
+          "ejemplo_es": "Usted vive en París."
+        },
+        {
+          "persona": "Ellos / Ellas",
+          "forma": "habitent",
+          "ejemplo": "Elles habitent dans cette rue.",
+          "ejemplo_es": "Ellas viven en esta calle."
+        }
+      ]
+    },
+    {
+      "infinitivo": "trouver",
+      "traduccion": "encontrar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "trouve",
+          "ejemplo": "Je trouve la clé.",
+          "ejemplo_es": "Encuentro la llave."
+        },
+        {
+          "persona": "Tú",
+          "forma": "trouves",
+          "ejemplo": "Tu trouves le livre ?",
+          "ejemplo_es": "¿Encuentras el libro?"
+        },
+        {
+          "persona": "Él / Ella / Uno",
+          "forma": "trouve",
+          "ejemplo": "Il trouve une solution.",
+          "ejemplo_es": "Él encuentra una solución."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "trouvons",
+          "ejemplo": "Nous trouvons le chat.",
+          "ejemplo_es": "Encontramos al gato."
+        },
+        {
+          "persona": "Vosotros / Usted",
+          "forma": "trouvez",
+          "ejemplo": "Vous trouvez le bureau.",
+          "ejemplo_es": "Encontráis la oficina."
+        },
+        {
+          "persona": "Ellos / Ellas",
+          "forma": "trouvent",
+          "ejemplo": "Ils trouvent la rue.",
+          "ejemplo_es": "Ellos encuentran la calle."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mettre",
+      "traduccion": "poner",
+      "ipa": "/mɛtʁ/",
+      "aprox": "metr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois mettre le livre sur la table.",
+      "ejemplo_es": "Debo poner el libro sobre la mesa."
+    },
+    {
+      "palabra": "chambre",
+      "traduccion": "habitación",
+      "ipa": "/ʃɑ̃bʁ/",
+      "aprox": "shombr",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "chambres",
+      "ejemplo": "La chambre est très grande.",
+      "ejemplo_es": "La habitación es muy grande."
+    },
+    {
+      "palabra": "salon",
+      "traduccion": "salón",
+      "ipa": "/sa.lɔ̃/",
+      "aprox": "salón",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "salons",
+      "ejemplo": "Le chat est dans le salon.",
+      "ejemplo_es": "El gato está en el salón."
+    },
+    {
+      "palabra": "salle de bains",
+      "traduccion": "cuarto de baño",
+      "ipa": "/sal də bɛ̃/",
+      "aprox": "sal de bèn",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "salles de bains",
+      "ejemplo": "La salle de bains est moderne.",
+      "ejemplo_es": "El cuarto de baño es moderno."
+    },
+    {
+      "palabra": "appartement",
+      "traduccion": "apartamento",
+      "ipa": "/a.paʁ.tə.mɑ̃/",
+      "aprox": "apartamón",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "appartements",
+      "ejemplo": "J'habite dans un petit appartement.",
+      "ejemplo_es": "Vivo en un apartamento pequeño."
+    },
+    {
+      "palabra": "porte",
+      "traduccion": "puerta",
+      "ipa": "/pɔʁt/",
+      "aprox": "port",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "portes",
+      "ejemplo": "La clé est près de la porte.",
+      "ejemplo_es": "La llave está cerca de la puerta."
+    },
+    {
+      "palabra": "fenêtre",
+      "traduccion": "ventana",
+      "ipa": "/fə.nɛtʁ/",
+      "aprox": "fenetr",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fenêtres",
+      "ejemplo": "Le chat regarde par la fenêtre.",
+      "ejemplo_es": "El gato mira por la ventana."
+    },
+    {
+      "palabra": "table",
+      "traduccion": "mesa",
+      "ipa": "/tabl/",
+      "aprox": "tabl",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tables",
+      "ejemplo": "Le pain est sur la table.",
+      "ejemplo_es": "El pan está sobre la mesa."
+    },
+    {
+      "palabra": "chaise",
+      "traduccion": "silla",
+      "ipa": "/ʃɛz/",
+      "aprox": "shez",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "chaises",
+      "ejemplo": "La chaise est petite.",
+      "ejemplo_es": "La silla es pequeña."
+    },
+    {
+      "palabra": "lit",
+      "traduccion": "cama",
+      "ipa": "/li/",
+      "aprox": "li",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "lits",
+      "ejemplo": "Le chat dort sur le lit.",
+      "ejemplo_es": "El gato duerme sobre la cama."
+    },
+    {
+      "palabra": "lampe",
+      "traduccion": "lámpara",
+      "ipa": "/lɑ̃p/",
+      "aprox": "lãp",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lampes",
+      "ejemplo": "La lampe est sur le bureau.",
+      "ejemplo_es": "La lámpara está sobre el escritorio."
+    },
+    {
+      "palabra": "dans",
+      "traduccion": "en / dentro de",
+      "ipa": "/dɑ̃/",
+      "aprox": "dã",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le livre est dans le salon.",
+      "ejemplo_es": "El libro está en el salón."
+    },
+    {
+      "palabra": "sur",
+      "traduccion": "sobre / en",
+      "ipa": "/syʁ/",
+      "aprox": "sur",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le téléphone est sur la table.",
+      "ejemplo_es": "El teléfono está sobre la mesa."
+    },
+    {
+      "palabra": "sous",
+      "traduccion": "debajo de",
+      "ipa": "/su/",
+      "aprox": "su",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le chien est sous la chaise.",
+      "ejemplo_es": "El perro está debajo de la silla."
+    },
+    {
+      "palabra": "devant",
+      "traduccion": "delante de",
+      "ipa": "/də.vɑ̃/",
+      "aprox": "devã",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La voiture est devant la maison.",
+      "ejemplo_es": "El coche está delante de la casa."
+    },
+    {
+      "palabra": "derrière",
+      "traduccion": "detrás de",
+      "ipa": "/dɛ.ʁjɛʁ/",
+      "aprox": "deriér",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le chat est derrière la porte.",
+      "ejemplo_es": "El gato está detrás de la puerta."
+    },
+    {
+      "palabra": "à côté de",
+      "traduccion": "al lado de",
+      "ipa": "/a kɔ.te də/",
+      "aprox": "a koté de",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La chaise est à côté de la table.",
+      "ejemplo_es": "La silla está al lado de la mesa."
+    }
+  ],
+  "glosario_extra": {
+    "sac": {
+      "traduccion": "bolso / bolsa",
+      "ipa": "/sak/",
+      "aprox": "sak"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'habite dans une grande maison.",
+      "es": "Vivo en una casa grande.",
+      "es_alt": [
+        "Resido en una gran casa."
+      ],
+      "nota": "Uso de habiter con contracción j' y la preposición dans.",
+      "nativa": "J'vis dans une grande maison.",
+      "nativa_es": "Vivo en una casa grande (coloquial)."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je cherche la clé dans la cuisine.",
+      "es": "Busco la llave en la cocina.",
+      "es_alt": [
+        "Estoy buscando la llave en la cocina."
+      ],
+      "nota": "Combinación del verbo chercher y preposición dans.",
+      "nativa": "Je cherche la clé en cuisine.",
+      "nativa_es": "Busco la llave en la cocina."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je trouve la chambre ici.",
+      "es": "Encuentro la habitación aquí.",
+      "es_alt": [
+        "Aquí encuentro la habitación."
+      ],
+      "nota": "Uso básico del verbo trouver con ici.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je dois mettre le livre sur la table.",
+      "es": "Debo poner el libro sobre la mesa.",
+      "es_alt": [
+        "Tengo que poner el libro en la mesa."
+      ],
+      "nota": "Introducción del verbo mettre y la preposición sur.",
+      "nativa": "Faut mettre le livre sur la table.",
+      "nativa_es": "Hay que poner el libro sobre la mesa."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "J'habite ici avec mon ami.",
+      "es": "Vivo aquí con mi amigo.",
+      "es_alt": [
+        "Resido aquí con mi amigo."
+      ],
+      "nota": "Repaso de habiter con vocabulario conocido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le chat est dans le salon.",
+      "es": "El gato está en el salón.",
+      "es_alt": [
+        "El gato se encuentra en la sala."
+      ],
+      "nota": "Ubicación de un animal en una habitación.",
+      "nativa": "Le chat est au salon.",
+      "nativa_es": "El gato está en el salón."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La chaise est à côté de la table.",
+      "es": "La silla está al lado de la mesa.",
+      "es_alt": [
+        "La silla se halla al lado de la mesa."
+      ],
+      "nota": "Uso de la preposición compuesta à côté de.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le livre est sur le lit dans la chambre.",
+      "es": "El libro está sobre la cama en la habitación.",
+      "es_alt": [
+        "El libro está en la cama de la habitación."
+      ],
+      "nota": "Combinación de dos preposiciones espaciales (sur y dans).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La lampe est sur le bureau.",
+      "es": "La lámpara está sobre el escritorio.",
+      "es_alt": [
+        "La lámpara está en la oficina / escritorio."
+      ],
+      "nota": "Uso de sur con mobiliario.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le chien est sous la table.",
+      "es": "El perro está debajo de la mesa.",
+      "es_alt": [
+        "El perro se encuentra bajo la mesa."
+      ],
+      "nota": "Uso de la preposición sous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je mets le téléphone sur le bureau.",
+      "es": "Pongo el teléfono sobre el escritorio.",
+      "es_alt": [
+        "Coloco el teléfono en el escritorio."
+      ],
+      "nota": "Acción con el verbo mettre y un objeto.",
+      "nativa": "Je pose le téléphone sur le bureau.",
+      "nativa_es": "Dejo el teléfono sobre el escritorio."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La voiture est devant la maison.",
+      "es": "El coche está delante de la casa.",
+      "es_alt": [
+        "El auto se encuentra frente a la casa."
+      ],
+      "nota": "Uso de la preposición devant.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le chat est derrière la porte.",
+      "es": "El gato está detrás de la puerta.",
+      "es_alt": [
+        "El gato se oculta detrás de la puerta."
+      ],
+      "nota": "Uso de la preposición derrière.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu habites dans un bel appartement ?",
+      "es": "¿Vives en un apartamento hermoso?",
+      "es_alt": [
+        "¿Resides en un bonito apartamento?"
+      ],
+      "nota": "Pregunta usando habiter y appartement.",
+      "nativa": "Tu vis dans un bel appart ?",
+      "nativa_es": "¿Vives en un piso chulo?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je cherche la clé de la chambre.",
+      "es": "Busco la llave de la habitación.",
+      "es_alt": [
+        "Estoy buscando la llave del cuarto."
+      ],
+      "nota": "Uso de chercher con contracción de posesión.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous trouvons le chat sous le lit dans la chambre.",
+      "es": "Encontramos al gato debajo de la cama en la habitación.",
+      "es_alt": [
+        "Hallamos al gato bajo la cama del dormitorio."
+      ],
+      "nota": "Oración compleja combinando sujetos, verbos y múltiples preposiciones.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' (yo) el verbo habiter",
+      "frase_con_hueco": "___ dans une grande maison.",
+      "infinitivo": "habiter",
+      "palabra_objetivo": "J'habite",
+      "solucion": "J'habite dans une grande maison.",
+      "solucion_es": "Vivo en una casa grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elisión obligatoria ante vocal: je + habite = j'habite."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (tú) el verbo chercher",
+      "frase_con_hueco": "Tu ___ la clé dans la cuisine.",
+      "infinitivo": "chercher",
+      "palabra_objetivo": "cherches",
+      "solucion": "Tu cherches la clé dans la cuisine.",
+      "solucion_es": "Buscas la llave en la cocina.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La terminación para la segunda persona del singular en verbos -er es -es."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (nosotros) el verbo trouver",
+      "frase_con_hueco": "Nous ___ le chat sous le lit.",
+      "infinitivo": "trouver",
+      "palabra_objetivo": "trouvons",
+      "solucion": "Nous trouvons le chat sous le lit.",
+      "solucion_es": "Encontramos al gato debajo de la cama.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La primera persona del plural (nous) siempre termina en -ons."
+    },
+    {
+      "prompt": "Conjuga para 'je' (yo) el verbo mettre",
+      "frase_con_hueco": "Je ___ le livre sur la table.",
+      "infinitivo": "mettre",
+      "palabra_objetivo": "mets",
+      "solucion": "Je mets le livre sur la table.",
+      "solucion_es": "Pongo el libro sobre la mesa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los verbos de la tercera conjugación como mettre terminan en -s en singular (je mets)."
+    },
+    {
+      "prompt": "Conjuga para 'vous' (ustedes/vosotros) el verbo habiter",
+      "frase_con_hueco": "Vous ___ à Paris dans un bel appartement.",
+      "infinitivo": "habiter",
+      "palabra_objetivo": "habitez",
+      "solucion": "Vous habitez à Paris dans un bel appartement.",
+      "solucion_es": "Vivís en París en un hermoso apartamento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La segunda persona del plural (vous) termina en -ez para los verbos regulares."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'habite dans une grande maison.",
+      "orden": "Cambia el sujeto a la forma de negación (no vivo en una casa grande).",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'habite pas dans une grande maison.",
+      "solucion_es": "No vivo en una casa grande.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne ... pas se convierte en n' ... pas ante vocal.",
+      "version_nativa": "J'vis pas dans une grande maison.",
+      "version_nativa_es": "No vivo en una casa grande (coloquial)."
+    },
+    {
+      "base": "Le chat est sur la table.",
+      "orden": "Cambia la preposición para indicar que está debajo de la mesa.",
+      "etiqueta": "Sustitución espacial",
+      "solucion": "Le chat est sous la table.",
+      "solucion_es": "El gato está debajo de la mesa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de sur (sobre) por sous (debajo).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Je cherche le livre.",
+      "orden": "Cambia el verbo a la primera persona del plural (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous cherchons le livre.",
+      "solucion_es": "Buscamos el libro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de pronombre je por nous y ajuste de la terminación verbal a -ons.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Je mets le téléphone sur le bureau.",
+      "orden": "Pasa la frase a la forma interrogativa con inversión o est-ce que.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que je mets le téléphone sur le bureau ?",
+      "solucion_es": "¿Pongo el teléfono sobre el escritorio?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade 'Est-ce que' al inicio para formar la pregunta de manera natural.",
+      "version_nativa": "Je mets le téléphone sur le bureau ?",
+      "version_nativa_es": "¿Pongo el teléfono en el escritorio? (con entonación)"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo vivo en París.",
+          "pista_es": "habiter (je)",
+          "solucion": "J'habite à Paris.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú buscas el libro.",
+          "pista_es": "chercher (tu)",
+          "solucion": "Tu cherches le livre.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros encontramos la llave.",
+          "pista_es": "trouver (nous)",
+          "solucion": "Nous trouvons la clé.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Yo pongo la lámpara sobre la mesa.",
+          "pista_es": "mettre (je)",
+          "solucion": "Je mets la lampe sur la table.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un amigo sobre tu nueva casa y dónde están guardadas las cosas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica en qué tipo de vivienda vives.",
+        "keywords": [
+          "habite",
+          "maison",
+          "appartement"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica dónde buscas un objeto (por ejemplo, la llave en la cocina).",
+        "keywords": [
+          "cherche",
+          "clé",
+          "cuisine"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Sitúa un objeto usando una preposición (sobre la mesa o debajo de la cama).",
+        "keywords": [
+          "sur",
+          "sous",
+          "table",
+          "lit"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Tu habites dans une maison ou dans un appartement ?",
+    "turnos_locales": [
+      "J'habite dans un bel appartement.",
+      "Et tu cherches quoi maintenant ?",
+      "Le livre est sur la table dans le salon."
+    ],
+    "ejemplo_nativo": "J'habite dans une maison. Je cherche la clé dans la cuisine et je la mets sur la table.",
+    "ejemplo_nativo_es": "Vivo en una casa. Busco la llave en la cocina y la pongo sobre la mesa."
+  },
+  "nodos": [
+    {
+      "id": "fr-u13-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u13-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u13-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u13-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u13-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un amigo sobre tu nueva casa y dónde están guardadas las cosas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica en qué tipo de vivienda vives.",
+            "keywords": [
+              "habite",
+              "maison",
+              "appartement"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica dónde buscas un objeto (por ejemplo, la llave en la cocina).",
+            "keywords": [
+              "cherche",
+              "clé",
+              "cuisine"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Sitúa un objeto usando una preposición (sobre la mesa o debajo de la cama).",
+            "keywords": [
+              "sur",
+              "sous",
+              "table",
+              "lit"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Tu habites dans une maison ou dans un appartement ?",
+        "turnos_locales": [
+          "J'habite dans un bel appartement.",
+          "Et tu cherches quoi maintenant ?",
+          "Le livre est sur la table dans le salon."
+        ],
+        "ejemplo_nativo": "J'habite dans une maison. Je cherche la clé dans la cuisine et je la mets sur la table.",
+        "ejemplo_nativo_es": "Vivo en una casa. Busco la llave en la cocina y la pongo sobre la mesa."
+      }
+    }
+  ]
+}

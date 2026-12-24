@@ -1,0 +1,811 @@
+{
+  "id": "fr-u14",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 14: Transporte, direcciones y la ciudad",
+  "titulo_i18n": {
+    "es": "Unidad 14: Transporte, direcciones y la ciudad",
+    "en": "Unit 14: Transport, directions and the city",
+    "cs": "Jednotka 14: Doprava, směr a město"
+  },
+  "descripcion": "Aprende a moverte en transporte urbano y a pedir indicaciones en la ciudad.",
+  "descripcion_i18n": {
+    "es": "Aprende a moverte en transporte urbano y a pedir indicaciones en la ciudad.",
+    "en": "Learn to get around by public transport and ask for directions in the city.",
+    "cs": "Nauč se pohybovat městskou dopravou a ptát se na cestu ve městě."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Utiliza los verbos de movimiento como prendre o tourner acompañados del imperativo para dar instrucciones claras en la ciudad. Recuerda que el sujeto es siempre obligatorio cuandoconjugas en otros tiempos.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Uso del verbo prendre para transporte",
+        "formula": "sujeto + prend / prenez + medio de transporte",
+        "ejemplos": [
+          "Je prends le métro. (Tomo el metro.)",
+          "Vous prenez le train. (Usted toma el tren.)"
+        ],
+        "excepcion": "El verbo prendre cambia su raíz en plural (nous prenons, vous prenez, ils prennent)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Instrucciones con el imperativo directo",
+        "formula": "Verbo (tourne / tournez) + complemento",
+        "ejemplos": [
+          "Tournez à gauche. (Gire a la izquierda.)",
+          "Traversez la rue. (Atraviese la calle.)"
+        ],
+        "excepcion": "En la segunda persona del singular (tu) de los verbos del primer grupo, desaparece la 's' final (tourne)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Ubicación y descensos en la ciudad",
+        "formula": "sujeto + descends / descendez + de + lugar",
+        "ejemplos": [
+          "Je descends à la station. (Me bajo en la estación.)",
+          "Où est l'arrêt de bus ? (¿Dónde está la parada de autobús ?)"
+        ],
+        "excepcion": "La contracción de à + le da au, y à + les da aux."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ensuite",
+        "funcion": "indicar secuencia posterior",
+        "uso": "Prenez le métro, ensuite tournez à droite."
+      },
+      {
+        "palabra": "à gauche",
+        "funcion": "indicar dirección",
+        "uso": "Tournez à gauche après la banque."
+      },
+      {
+        "palabra": "à droite",
+        "funcion": "indicar dirección",
+        "uso": "La station est à droite."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "prendre",
+      "traduccion": "tomar / coger",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "prends",
+          "ejemplo": "Je prends le bus tous les jours.",
+          "ejemplo_es": "Tomo el autobús todos los días."
+        },
+        {
+          "persona": "Tú",
+          "forma": "prends",
+          "ejemplo": "Tu prends le métro maintenant.",
+          "ejemplo_es": "Tomas el metro ahora."
+        },
+        {
+          "persona": "Él / Ella / Uno",
+          "forma": "prend",
+          "ejemplo": "Il prend le train pour voyager.",
+          "ejemplo_es": "Él toma el tren para viajar."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "prenons",
+          "ejemplo": "Nous prenons un taxi ensemble.",
+          "ejemplo_es": "Tomamos un taxi juntos."
+        },
+        {
+          "persona": "Vosotros / Ustedes",
+          "forma": "prenez",
+          "ejemplo": "Vous prenez la deuxième rue.",
+          "ejemplo_es": "Tomáis la segunda calle."
+        },
+        {
+          "persona": "Ellos / Ellas",
+          "forma": "prennent",
+          "ejemplo": "Ils prennent le vélo pour aller au travail.",
+          "ejemplo_es": "Ellos toman la bicicleta para ir al trabajo."
+        }
+      ]
+    },
+    {
+      "infinitivo": "descendre",
+      "traduccion": "bajar / descender",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "descends",
+          "ejemplo": "Je descends à cette station.",
+          "ejemplo_es": "Me bajo en esta estación."
+        },
+        {
+          "persona": "Tú",
+          "forma": "descends",
+          "ejemplo": "Tu descends du train.",
+          "ejemplo_es": "Te bajas del tren."
+        },
+        {
+          "persona": "Él / Ella / Uno",
+          "forma": "descend",
+          "ejemplo": "Elle descend de la voiture.",
+          "ejemplo_es": "Ella baja del coche."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "descendons",
+          "ejemplo": "Nous descendons ici.",
+          "ejemplo_es": "Bajamos aquí."
+        },
+        {
+          "persona": "Vosotros / Ustedes",
+          "forma": "descendez",
+          "ejemplo": "Vous descendez au prochain arrêt.",
+          "ejemplo_es": "Bajáis en la próxima parada."
+        },
+        {
+          "persona": "Ellos / Ellas",
+          "forma": "descendent",
+          "ejemplo": "Ils descendent maintenant.",
+          "ejemplo_es": "Ellos bajan ahora."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "prendre",
+      "traduccion": "tomar",
+      "ipa": "/pʁɑ̃dʁ/",
+      "aprox": "prandr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux prendre le métro.",
+      "ejemplo_es": "Quiero tomar el metro."
+    },
+    {
+      "palabra": "tourner",
+      "traduccion": "girar",
+      "ipa": "/tuʁne/",
+      "aprox": "turné",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut tourner à droite.",
+      "ejemplo_es": "Hay que girar a la derecha."
+    },
+    {
+      "palabra": "traverser",
+      "traduccion": "atravesar",
+      "ipa": "/tʁavɛʁse/",
+      "aprox": "traversé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois traverser la rue.",
+      "ejemplo_es": "Debo cruzar la calle."
+    },
+    {
+      "palabra": "descendre",
+      "traduccion": "bajar",
+      "ipa": "/desɑ̃dʁ/",
+      "aprox": "desandr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux descendre ici.",
+      "ejemplo_es": "Puedo bajar aquí."
+    },
+    {
+      "palabra": "gauche",
+      "traduccion": "izquierda",
+      "ipa": "/ɡoʃ/",
+      "aprox": "gosh",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "gauches",
+      "ejemplo": "La pharmacie est à gauche.",
+      "ejemplo_es": "La farmacia está a la izquierda."
+    },
+    {
+      "palabra": "droite",
+      "traduccion": "derecha",
+      "ipa": "/dʁwat/",
+      "aprox": "drwat",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "droites",
+      "ejemplo": "Le musée est à droite.",
+      "ejemplo_es": "El museo está a la derecha."
+    },
+    {
+      "palabra": "avenue",
+      "traduccion": "avenida",
+      "ipa": "/avny/",
+      "aprox": "avni",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "avenues",
+      "ejemplo": "J'habite sur cette avenue.",
+      "ejemplo_es": "Vivo en esta avenida."
+    },
+    {
+      "palabra": "station",
+      "traduccion": "estación",
+      "ipa": "/stasjɔ̃/",
+      "aprox": "stasion",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "stations",
+      "ejemplo": "La station est proche.",
+      "ejemplo_es": "La estación está cerca."
+    },
+    {
+      "palabra": "arrêt",
+      "traduccion": "parada",
+      "ipa": "/aʁɛ/",
+      "aprox": "aré",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "arrêts",
+      "ejemplo": "Le bus arrive à l'arrêt.",
+      "ejemplo_es": "El autobús llega a la parada."
+    },
+    {
+      "palabra": "plan",
+      "traduccion": "mapa / plano",
+      "ipa": "/plɑ̃/",
+      "aprox": "plan",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "plans",
+      "ejemplo": "Regardez le plan de la ville.",
+      "ejemplo_es": "Miren el plano de la ciudad."
+    },
+    {
+      "palabra": "carte",
+      "traduccion": "mapa / tarjeta",
+      "ipa": "/kaʁt/",
+      "aprox": "kart",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cartes",
+      "ejemplo": "J'ai une carte de transport.",
+      "ejemplo_es": "Tengo una tarjeta de transporte."
+    },
+    {
+      "palabra": "billet",
+      "traduccion": "billete / boleto",
+      "ipa": "/bijɛ/",
+      "aprox": "biyé",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "billets",
+      "ejemplo": "Je dois acheter un billet.",
+      "ejemplo_es": "Debo comprar un billete."
+    },
+    {
+      "palabra": "taxi",
+      "traduccion": "taxi",
+      "ipa": "/taksi/",
+      "aprox": "taksi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "taxis",
+      "ejemplo": "Il prend un taxi.",
+      "ejemplo_es": "Él toma un taxi."
+    },
+    {
+      "palabra": "feu",
+      "traduccion": "semáforo / fuego",
+      "ipa": "/fø/",
+      "aprox": "fó",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "feux",
+      "ejemplo": "Tournez après le feu rouge.",
+      "ejemplo_es": "Gire después del semáforo rojo."
+    },
+    {
+      "palabra": "pont",
+      "traduccion": "puente",
+      "ipa": "/pɔ̃/",
+      "aprox": "pon",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "ponts",
+      "ejemplo": "Le pont est très grand.",
+      "ejemplo_es": "El puente es muy grande."
+    },
+    {
+      "palabra": "carrefour",
+      "traduccion": "cruce / rotonda",
+      "ipa": "/kaʁfuʁ/",
+      "aprox": "karfur",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "carrefours",
+      "ejemplo": "Le restaurant est au carrefour.",
+      "ejemplo_es": "El restaurante está en el cruce."
+    },
+    {
+      "palabra": "perdu",
+      "traduccion": "perdido",
+      "ipa": "/pɛʁdy/",
+      "aprox": "perdú",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "perdus",
+      "ejemplo": "Je suis un peu perdu.",
+      "ejemplo_es": "Estoy un poco perdido."
+    },
+    {
+      "palabra": "rapide",
+      "traduccion": "rápido",
+      "ipa": "/ʁapid/",
+      "aprox": "rapid",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "rapides",
+      "ejemplo": "Le train est très rapide.",
+      "ejemplo_es": "El tren es muy rápido."
+    },
+    {
+      "palabra": "lent",
+      "traduccion": "lento",
+      "ipa": "/lɑ̃/",
+      "aprox": "lan",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "lents",
+      "ejemplo": "Le trafic est lent.",
+      "ejemplo_es": "El tráfico es lento."
+    }
+  ],
+  "glosario_extra": {
+    "pharmacie": {
+      "traduccion": "farmacia",
+      "ipa": "/faʁmasi/",
+      "aprox": "farmasí"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je prends le métro.",
+      "es": "Tomo el metro.",
+      "es_alt": [
+        "Yo cojo el metro."
+      ],
+      "nota": "Uso básico del verbo prendre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu prends le bus.",
+      "es": "Tú tomas el autobús.",
+      "es_alt": [
+        "Tú coges el bus."
+      ],
+      "nota": "Segunda persona con prendre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il prend le train.",
+      "es": "Él toma el tren.",
+      "es_alt": [
+        "Él coge el tren."
+      ],
+      "nota": "Tercera persona singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous prenons un taxi.",
+      "es": "Tomamos un taxi.",
+      "es_alt": [
+        "Nosotros cogemos un taxi."
+      ],
+      "nota": "Primera persona del plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous prenez le vélo.",
+      "es": "Ustedes toman la bicicleta.",
+      "es_alt": [
+        "Vosotros cogéis la bici."
+      ],
+      "nota": "Forma formal o plural con vous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tournez à gauche.",
+      "es": "Gire a la izquierda.",
+      "es_alt": [
+        "Giren a la izquierda.",
+        "Gira a la izquierda."
+      ],
+      "nota": "Imperativo con el verbo tourner.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tournez à droite.",
+      "es": "Gire a la derecha.",
+      "es_alt": [
+        "Gira a la derecha."
+      ],
+      "nota": "Indicación de dirección.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Traversez la rue.",
+      "es": "Atraviese la calle.",
+      "es_alt": [
+        "Cruza la calle."
+      ],
+      "nota": "Uso del verbo traverser.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Prenez la deuxième rue à gauche.",
+      "es": "Tome la segunda calle a la izquierda.",
+      "es_alt": [
+        "Coge la segunda calle a la izquierda."
+      ],
+      "nota": "Indicación combinada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Regardez le plan de la ville.",
+      "es": "Mire el plano de la ciudad.",
+      "es_alt": [
+        "Mira el mapa de la ciudad."
+      ],
+      "nota": "Uso del verbo ya conocido regarder.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je descends à cette station.",
+      "es": "Me bajo en esta estación.",
+      "es_alt": [
+        "Yo bajo en esta estación."
+      ],
+      "nota": "Uso del verbo descendre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Où est l'arrêt de bus ?",
+      "es": "¿Dónde está la parada de autobús?",
+      "es_alt": [
+        "¿Dónde queda la parada de autobús?"
+      ],
+      "nota": "Pregunta frecuente sobre transporte.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je suis un peu perdu.",
+      "es": "Estoy un poco perdido.",
+      "es_alt": [
+        "Me he perdido un poco."
+      ],
+      "nota": "Expresión útil al pedir ayuda.",
+      "nativa": "Je suis complètement perdu !",
+      "nativa_es": "¡Estoy completamente perdido!"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le train est très rapide.",
+      "es": "El tren es muy rápido.",
+      "es_alt": [
+        "El tren va muy rápido."
+      ],
+      "nota": "Descripción de medios de transporte.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tournez après le feu rouge.",
+      "es": "Gire después del semáforo rojo.",
+      "es_alt": [
+        "Doblen después del semáforo rojo."
+      ],
+      "nota": "Indicación detallada con referencias.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le restaurant est au carrefour.",
+      "es": "El restaurante está en el cruce.",
+      "es_alt": [
+        "El restaurante queda en la rotonda."
+      ],
+      "nota": "Uso del artículo contracto au.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je ___ le métro.",
+      "infinitivo": "prendre",
+      "palabra_objetivo": "prends",
+      "solucion": "Je prends le métro.",
+      "solucion_es": "Tomo el metro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de prendre."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('ustedes')",
+      "frase_con_hueco": "Vous ___ à gauche.",
+      "infinitivo": "tourner",
+      "palabra_objetivo": "tournez",
+      "solucion": "Vous tournez à gauche.",
+      "solucion_es": "Giran a la izquierda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural (o formal) del primer grupo."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('nosotros')",
+      "frase_con_hueco": "Nous ___ la rue.",
+      "infinitivo": "traverser",
+      "palabra_objetivo": "traversons",
+      "solucion": "Nous traversons la rue.",
+      "solucion_es": "Atravesamos la calle.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural del primer grupo."
+    },
+    {
+      "prompt": "Conjuga para 'je' ('yo')",
+      "frase_con_hueco": "Je ___ à cette station.",
+      "infinitivo": "descendre",
+      "palabra_objetivo": "descends",
+      "solucion": "Je descends à cette station.",
+      "solucion_es": "Me bajo en esta estación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de descendre."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('ellos')",
+      "frase_con_hueco": "Ils ___ le train.",
+      "infinitivo": "prendre",
+      "palabra_objetivo": "prennent",
+      "solucion": "Ils prennent le train.",
+      "solucion_es": "Ellos toman el tren.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del plural de prendre con doble n."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je prends le métro.",
+      "orden": "Cambia a la forma negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne prends pas le métro.",
+      "solucion_es": "No tomo el metro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura de negación ne ... pas alrededor del verbo.",
+      "version_nativa": "Je prends pas le métro.",
+      "version_nativa_es": "No tomo el metro (coloquial)."
+    },
+    {
+      "base": "Tu prends le bus.",
+      "orden": "Convierte la frase en pregunta usando est-ce que.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que tu prends le bus ?",
+      "solucion_es": "¿Tomas el autobús?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de est-ce que al inicio para formar preguntas.",
+      "version_nativa": "Tu prends le bus ?",
+      "version_nativa_es": "¿Tomas el bus? (entonación)"
+    },
+    {
+      "base": "Il descend du train.",
+      "orden": "Cambia el sujeto a 'nous'.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous descendons du train.",
+      "solucion_es": "Bajamos del tren.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de pronombre y conjugación correspondiente.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Tournez à droite.",
+      "orden": "Cambia la orden para la persona 'tu' (singular informal).",
+      "etiqueta": "Formal → Informal",
+      "solucion": "Tourne à droite.",
+      "solucion_es": "Gira a la derecha.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Eliminación de la 's' final en la forma de tu para verbos en -er.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo tomo el metro",
+          "pista_es": "je / prendre",
+          "solucion": "Je prends le métro.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros tomamos el metro",
+          "pista_es": "nous / prendre",
+          "solucion": "Nous prenons le métro.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ustedes toman el metro",
+          "pista_es": "vous / prendre",
+          "solucion": "Vous prenez le métro.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos toman el metro",
+          "pista_es": "ils / prendre",
+          "solucion": "Ils prennent le métro.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en el centro de la ciudad, te has perdido y le pides indicaciones a un transeúnte para llegar a la estación.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda y dile que estás perdido.",
+        "keywords": [
+          "bonjour",
+          "perdu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta dónde está la estación de metro.",
+        "keywords": [
+          "où",
+          "station"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Agradece las indicaciones.",
+        "keywords": [
+          "merci"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Je peux vous aider ?",
+    "turnos_locales": [
+      "Oui, je suis un peu perdu. Où est la station ?",
+      "Prenez cette rue, tournez à droite au feu et c'est là.",
+      "Merci beaucoup !"
+    ],
+    "ejemplo_nativo": "Bonjour, je cherche la station de métro, s'il vous plaît.",
+    "ejemplo_nativo_es": "Buenos días, busco la estación de metro, por favor."
+  },
+  "nodos": [
+    {
+      "id": "fr-u14-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u14-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u14-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u14-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u14-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en el centro de la ciudad, te has perdido y le pides indicaciones a un transeúnte para llegar a la estación.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda y dile que estás perdido.",
+            "keywords": [
+              "bonjour",
+              "perdu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta dónde está la estación de metro.",
+            "keywords": [
+              "où",
+              "station"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Agradece las indicaciones.",
+            "keywords": [
+              "merci"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Je peux vous aider ?",
+        "turnos_locales": [
+          "Oui, je suis un peu perdu. Où est la station ?",
+          "Prenez cette rue, tournez à droite au feu et c'est là.",
+          "Merci beaucoup !"
+        ],
+        "ejemplo_nativo": "Bonjour, je cherche la station de métro, s'il vous plaît.",
+        "ejemplo_nativo_es": "Buenos días, busco la estación de metro, por favor."
+      }
+    }
+  ]
+}

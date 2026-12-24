@@ -1,0 +1,765 @@
+{
+  "id": "fr-u15",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 15: Compras, ropa y precios",
+  "titulo_i18n": {
+    "es": "Unidad 15: Compras, ropa y precios",
+    "en": "Unit 15: Shopping, Clothing and Prices",
+    "cs": "Jednotka 15: Nakupování, oblečení a ceny"
+  },
+  "descripcion": "Domina el vocabulario de ropa, tallas, colores y cómo pagar en las tiendas.",
+  "descripcion_i18n": {
+    "es": "Domina el vocabulario de ropa, tallas, colores y cómo pagar en las tiendas.",
+    "en": "Master clothing vocabulary, sizes, colors, and how to pay in stores.",
+    "cs": "Zvládněte slovní zásobu oblečení, velikostí, barev a placení v obchodech."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Para hablar de compras usamos verbos clave como acheter (comprar), payer (pagar) y coûter (costar). Los adjetivos de color cambian según el género y número del sustantivo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Verbos de compras y artículos",
+        "formula": "sujeto + acheter / payer + objeto",
+        "ejemplos": [
+          "J'achète une chemise. (Compro una camisa)",
+          "Tu payes par carte. (Pagas con tarjeta)"
+        ],
+        "excepcion": "El verbo payer acepta dos formas en la ortografía (paie o paye)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Precios y el verbo coûter",
+        "formula": "cuánto cuesta -> combien coûte / combien coûtent",
+        "ejemplos": [
+          "Combien coûte ce pantalon ? (¿Cuánto cuesta este pantalón?)",
+          "Ça coûte vingt euros. (Eso cuesta veinte euros)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Pruebas y concordancia de colores",
+        "formula": "sujeto + essayer + prenda (ej. essayer la veste)",
+        "ejemplos": [
+          "Je veux essayer cette robe rouge. (Quiero probarme este vestido rojo)",
+          "La chemise bleue est belle. (La camisa azul es hermosa)"
+        ],
+        "excepcion": "Algunos colores como 'orange' o 'marron' no cambian en femenino."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "combien",
+        "funcion": "preguntar cantidad o precio",
+        "uso": "Combien ça coûte ?"
+      },
+      {
+        "palabra": "aussi",
+        "funcion": "añadir información (también)",
+        "uso": "Je veux aussi ce pantalon."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "acheter",
+      "traduccion": "comprar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "j'achète",
+          "ejemplo": "J'achète une belle chemise.",
+          "ejemplo_es": "Compro una camisa bonita."
+        },
+        {
+          "persona": "tú",
+          "forma": "achètes",
+          "ejemplo": "Tu achètes un pantalon noir.",
+          "ejemplo_es": "Compras un pantalón negro."
+        },
+        {
+          "persona": "él / ella / uno",
+          "forma": "achète",
+          "ejemplo": "Elle achète une robe rouge.",
+          "ejemplo_es": "Ella compra un vestido rojo."
+        },
+        {
+          "persona": "nosotros",
+          "forma": "achetons",
+          "ejemplo": "Nous achetons des chaussures.",
+          "ejemplo_es": "Compramos unos zapatos."
+        },
+        {
+          "persona": "vosotros / usted",
+          "forma": "achetez",
+          "ejemplo": "Vous achetez une veste.",
+          "ejemplo_es": "Usted compra una chaqueta."
+        },
+        {
+          "persona": "ellos / ellas",
+          "forma": "achètent",
+          "ejemplo": "Ils achètent des cadeaux.",
+          "ejemplo_es": "Ellos compran unos regalos."
+        }
+      ]
+    },
+    {
+      "infinitivo": "payer",
+      "traduccion": "pagar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "je paye",
+          "ejemplo": "Je paye avec ma carte.",
+          "ejemplo_es": "Pago con mi tarjeta."
+        },
+        {
+          "persona": "tú",
+          "forma": "payes",
+          "ejemplo": "Tu payes en espèces.",
+          "ejemplo_es": "Pagas en efectivo."
+        },
+        {
+          "persona": "él / ella / uno",
+          "forma": "paye",
+          "ejemplo": "Il paye l'addition.",
+          "ejemplo_es": "Él paga la cuenta."
+        },
+        {
+          "persona": "nosotros",
+          "forma": "payons",
+          "ejemplo": "Nous payons ensemble.",
+          "ejemplo_es": "Pagamos juntos."
+        },
+        {
+          "persona": "vosotros / usted",
+          "forma": "payez",
+          "ejemplo": "Vous payez par carte.",
+          "ejemplo_es": "Usted paga con tarjeta."
+        },
+        {
+          "persona": "ellos / ellas",
+          "forma": "payent",
+          "ejemplo": "Ils payent maintenant.",
+          "ejemplo_es": "Ellos pagan ahora."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chemise",
+      "traduccion": "camisa",
+      "ipa": "/ʃə.miz/",
+      "aprox": "shemíz",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "chemises",
+      "ejemplo": "J'aime cette chemise bleue.",
+      "ejemplo_es": "Me gusta esta camisa azul."
+    },
+    {
+      "palabra": "pantalon",
+      "traduccion": "pantalón",
+      "ipa": "/pɑ̃.tɑ̃/",
+      "aprox": "pantán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pantalons",
+      "ejemplo": "Le pantalon noir est élégant.",
+      "ejemplo_es": "El pantalón negro es elegante."
+    },
+    {
+      "palabra": "robe",
+      "traduccion": "vestido",
+      "ipa": "/ʁɔb/",
+      "aprox": "rob",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "robes",
+      "ejemplo": "Elle cherche une belle robe.",
+      "ejemplo_es": "Ella busca un vestido bonito."
+    },
+    {
+      "palabra": "espèces",
+      "traduccion": "efectivo",
+      "ipa": "/ɛs.pɛs/",
+      "aprox": "espés",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "espèces",
+      "ejemplo": "Il paye en espèces.",
+      "ejemplo_es": "Él paga en efectivo."
+    },
+    {
+      "palabra": "coûter",
+      "traduccion": "costar",
+      "ipa": "/ku.te/",
+      "aprox": "kuté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Combien peut coûter ce livre ?",
+      "ejemplo_es": "¿Cuánto puede costar este libro?"
+    },
+    {
+      "palabra": "prix",
+      "traduccion": "precio",
+      "ipa": "/pʁi/",
+      "aprox": "pri",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "prix",
+      "ejemplo": "Le prix est très bon.",
+      "ejemplo_es": "El precio es muy bueno."
+    },
+    {
+      "palabra": "euro",
+      "traduccion": "euro",
+      "ipa": "/œ.ʁo/",
+      "aprox": "óro",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "euros",
+      "ejemplo": "Ce livre coûte un euro.",
+      "ejemplo_es": "Este libro cuesta un euro."
+    },
+    {
+      "palabra": "taille",
+      "traduccion": "talla",
+      "ipa": "/taj/",
+      "aprox": "tay",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tailles",
+      "ejemplo": "Quelle est votre taille ?",
+      "ejemplo_es": "¿Cuál es su talla?"
+    },
+    {
+      "palabra": "cher",
+      "traduccion": "caro",
+      "ipa": "/ʃɛʁ/",
+      "aprox": "shér",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "chers",
+      "ejemplo": "Ce téléphone est trop cher.",
+      "ejemplo_es": "Este teléfono es demasiado caro."
+    },
+    {
+      "palabra": "essayer",
+      "traduccion": "probarse / intentar",
+      "ipa": "/e.se.je/",
+      "aprox": "eseyé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux essayer cette robe.",
+      "ejemplo_es": "Puedo probarme este vestido."
+    },
+    {
+      "palabra": "veste",
+      "traduccion": "chaqueta",
+      "ipa": "/vɛst/",
+      "aprox": "vest",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vestes",
+      "ejemplo": "J'achète une veste chaude.",
+      "ejemplo_es": "Compro una chaqueta caliente."
+    },
+    {
+      "palabra": "rouge",
+      "traduccion": "rojo",
+      "ipa": "/ʁuʒ/",
+      "aprox": "ruzh",
+      "categoria": "Adjetivo",
+      "genero": "neutro",
+      "plural": "rouges",
+      "ejemplo": "La voiture rouge est rapide.",
+      "ejemplo_es": "El coche rojo es rápido."
+    },
+    {
+      "palabra": "bleu",
+      "traduccion": "azul",
+      "ipa": "/blø/",
+      "aprox": "blö",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "bleus",
+      "ejemplo": "Il aime le ciel bleu.",
+      "ejemplo_es": "A él le gusta el cielo azul."
+    },
+    {
+      "palabra": "noir",
+      "traduccion": "negro",
+      "ipa": "/nwaʁ/",
+      "aprox": "nuár",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "noirs",
+      "ejemplo": "Le chat noir est là.",
+      "ejemplo_es": "El gato negro está ahí."
+    },
+    {
+      "palabra": "blanc",
+      "traduccion": "blanco",
+      "ipa": "/blɑ̃/",
+      "aprox": "blán",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "blancs",
+      "ejemplo": "Le papier est blanc.",
+      "ejemplo_es": "El papel es blanco."
+    }
+  ],
+  "glosario_extra": {
+    "combien": {
+      "traduccion": "cuánto",
+      "ipa": "/kɔ̃.bjɛ̃/",
+      "aprox": "conbién"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'achète une chemise.",
+      "es": "Compro una camisa.",
+      "es_alt": [
+        "Yo compro una camisa"
+      ],
+      "nota": "Uso del verbo acheter con un artículo femenino.",
+      "nativa": "J'm'achète une chemise.",
+      "nativa_es": "Me compro una camisa."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu payes par carte.",
+      "es": "Pagas con tarjeta.",
+      "es_alt": [
+        "Tú pagas con tarjeta"
+      ],
+      "nota": "Forma estándar de pago electrónico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle achète un pantalon.",
+      "es": "Ella compra un pantalón.",
+      "es_alt": [
+        "Ella compra un pantalón largo"
+      ],
+      "nota": "Uso del artículo masculino un.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je paye en espèces.",
+      "es": "Pago en efectivo.",
+      "es_alt": [
+        "Yo pago en efectivo"
+      ],
+      "nota": "Expresión habitual para pagos con monedas o billetes.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous achetons une robe.",
+      "es": "Compramos un vestido.",
+      "es_alt": [
+        "Nosotros compramos un vestido"
+      ],
+      "nota": "Conjugación plural del verbo acheter.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Combien coûte ce pantalon ?",
+      "es": "¿Cuánto cuesta este pantalón?",
+      "es_alt": [
+        "¿Cuánto vale este pantalón?"
+      ],
+      "nota": "Pregunta fundamental para saber el precio.",
+      "nativa": "C'est combien ce pantalon ?",
+      "nativa_es": "¿Cuánto es este pantalón?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cette chemise coûte vingt euros.",
+      "es": "Esta camisa cuesta veinte euros.",
+      "es_alt": [
+        "Esta camisa vale 20 euros"
+      ],
+      "nota": "Respuesta indicando el precio exacto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le prix est très cher.",
+      "es": "El precio es muy caro.",
+      "es_alt": [
+        "Es muy caro"
+      ],
+      "nota": "Combinación de precio y el adjetivo cher.",
+      "nativa": "C'est super cher.",
+      "nativa_es": "Es súper caro."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ce livre coûte dix euros.",
+      "es": "Este libro cuesta diez euros.",
+      "es_alt": [
+        "Este libro vale 10 euros"
+      ],
+      "nota": "Uso del verbo coûter con objetos cotidianos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Combien coûtent ces chaussures ?",
+      "es": "¿Cuánto cuestan estos zapatos?",
+      "es_alt": [
+        "¿Cuánto valen estos zapatos?"
+      ],
+      "nota": "Forma plural de coûter.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je peux essayer cette veste ?",
+      "es": "¿Puedo probarme esta chaqueta?",
+      "es_alt": [
+        "¿Me puedo probar esta chaqueta?"
+      ],
+      "nota": "Uso del verbo modal pouvoir y el verbo essayer.",
+      "nativa": "Je peux l'essayer ?",
+      "nativa_es": "¿Puedo probármela?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ce pantalon est trop grand.",
+      "es": "Este pantalón es demasiado grande.",
+      "es_alt": [
+        "Este pantalón me queda muy grande"
+      ],
+      "nota": "Expresar problemas de talla.",
+      "nativa": "Il est trop grand.",
+      "nativa_es": "Me queda muy grande."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je cherche une robe rouge.",
+      "es": "Busco un vestido rojo.",
+      "es_alt": [
+        "Estoy buscando un vestido rojo"
+      ],
+      "nota": "Combinación de prenda y color.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La chemise bleue est jolie.",
+      "es": "La camisa azul es bonita.",
+      "es_alt": [
+        "La camisa azul es hermosa"
+      ],
+      "nota": "Concordancia de género con adjetivo de color.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu as cette veste en noir ?",
+      "es": "¿Tienes esta chaqueta en negro?",
+      "es_alt": [
+        "¿Tienen esta chaqueta negra?"
+      ],
+      "nota": "Preguntar por colores alternativos.",
+      "nativa": "Vous l'avez en noir ?",
+      "nativa_es": "¿La tienen en negro?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je veux acheter une chemise blanche.",
+      "es": "Quiero comprar una camisa blanca.",
+      "es_alt": [
+        "Quiero comprar una camisa de color blanco"
+      ],
+      "nota": "Frase completa integrando compra, prenda y color.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' ('comprar')",
+      "frase_con_hueco": "J'___ une chemise.",
+      "infinitivo": "acheter",
+      "palabra_objetivo": "achète",
+      "solucion": "J'achète une chemise.",
+      "solucion_es": "Compro una camisa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación de acheter en primera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('pagar')",
+      "frase_con_hueco": "Tu ___ par carte.",
+      "infinitivo": "payer",
+      "palabra_objetivo": "payes",
+      "solucion": "Tu payes par carte.",
+      "solucion_es": "Pagas con tarjeta.",
+      "soluciones_alternativas": [
+        "Tu paies par carte."
+      ],
+      "nota_gramatical": "Conjugación de payer para la segunda persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' ('comprar')",
+      "frase_con_hueco": "Nous ___ une robe.",
+      "infinitivo": "acheter",
+      "palabra_objetivo": "achetons",
+      "solucion": "Nous achetons une robe.",
+      "solucion_es": "Compramos un vestido.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural de acheter."
+    },
+    {
+      "prompt": "Conjuga para 'él' ('costar')",
+      "frase_con_hueco": "Ce pantalon ___ vingt euros.",
+      "infinitivo": "coûter",
+      "palabra_objetivo": "coûte",
+      "solucion": "Ce pantalon coûte vingt euros.",
+      "solucion_es": "Este pantalón cuesta veinte euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular para indicar precio."
+    },
+    {
+      "prompt": "Conjuga para 'yo' ('probarse')",
+      "frase_con_hueco": "Je veux ___ cette veste.",
+      "infinitivo": "essayer",
+      "palabra_objetivo": "essayer",
+      "solucion": "Je veux essayer cette veste.",
+      "solucion_es": "Quiero probarme esta chaqueta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo en infinitivo tras el verbo modal vouloir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'achète une chemise.",
+      "orden": "Pasa la frase a la forma negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'achète pas de chemise.",
+      "solucion_es": "No compro ninguna camisa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El artículo indefinido cambia a 'de' en la negación.",
+      "version_nativa": "J'achète pas de chemise.",
+      "version_nativa_es": "No compro camisa."
+    },
+    {
+      "base": "Ce pantalon coûte vingt euros.",
+      "orden": "Convierte la frase en una pregunta usando 'Combien'.",
+      "etiqueta": "Declarativa → Interrogativa",
+      "solucion": "Combien coûte ce pantalon ?",
+      "solucion_es": "¿Cuánto cuesta este pantalón?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión del verbo y sujeto para preguntar precio.",
+      "version_nativa": "C'est combien ce pantalon ?",
+      "version_nativa_es": "¿Cuánto es este pantalón?"
+    },
+    {
+      "base": "La chemise est rouge.",
+      "orden": "Cambia el sujeto al plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Les chemises sont rouges.",
+      "solucion_es": "Las camisas son rojas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de plural en sustantivo, verbo y adjetivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Je paye par carte.",
+      "orden": "Cambia el pronombre de sujeto a 'nous'.",
+      "etiqueta": "Sustitución de sujeto",
+      "solucion": "Nous payons par carte.",
+      "solucion_es": "Pagamos con tarjeta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de la forma verbal payer para nous.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Compro una chaqueta.",
+          "pista_es": "acheter (yo)",
+          "solucion": "J'achète une veste.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Compras una chaqueta.",
+          "pista_es": "acheter (tú)",
+          "solucion": "Tu achètes une veste.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Compramos una chaqueta.",
+          "pista_es": "acheter (nosotros)",
+          "solucion": "Nous achetons une veste.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Compran una chaqueta.",
+          "pista_es": "acheter (ellos)",
+          "solucion": "Ils achètent une veste.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una tienda de ropa en París buscando una camisa y quieres saber el precio y cómo pagar.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta el precio de la camisa.",
+        "keywords": [
+          "combien",
+          "coûte"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que quieres comprar una camisa roja.",
+        "keywords": [
+          "acheter",
+          "rouge"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Responde que vas a pagar con tarjeta.",
+        "keywords": [
+          "payer",
+          "carte"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Je peux vous aider ?",
+    "turnos_locales": [
+      "Oui, je cherche une belle chemise.",
+      "Cette chemise rouge coûte trente euros.",
+      "Parfait, je la prends !"
+    ],
+    "ejemplo_nativo": "Bonjour, je cherche une chemise rouge. Combien coûte cette chemise ? Je veux l'acheter et payer par carte.",
+    "ejemplo_es": "Hola, busco una camisa roja. ¿Cuánto cuesta esta camisa? Quiero comprarla y pagar con tarjeta."
+  },
+  "nodos": [
+    {
+      "id": "fr-u15-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u15-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u15-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u15-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u15-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una tienda de ropa en París buscando una camisa y quieres saber el precio y cómo pagar.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta el precio de la camisa.",
+            "keywords": [
+              "combien",
+              "coûte"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que quieres comprar una camisa roja.",
+            "keywords": [
+              "acheter",
+              "rouge"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Responde que vas a pagar con tarjeta.",
+            "keywords": [
+              "payer",
+              "carte"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Je peux vous aider ?",
+        "turnos_locales": [
+          "Oui, je cherche une belle chemise.",
+          "Cette chemise rouge coûte trente euros.",
+          "Parfait, je la prends !"
+        ],
+        "ejemplo_nativo": "Bonjour, je cherche une chemise rouge. Combien coûte cette chemise ? Je veux l'acheter et payer par carte.",
+        "ejemplo_es": "Hola, busco una camisa roja. ¿Cuánto cuesta esta camisa? Quiero comprarla y pagar con tarjeta."
+      }
+    }
+  ]
+}

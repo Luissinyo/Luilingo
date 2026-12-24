@@ -1,0 +1,837 @@
+{
+  "id": "fr-u8",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unidad 8: Poder, deber y saber (modales)",
+  "titulo_i18n": {
+    "es": "Unidad 8: Poder, deber y saber (modales)",
+    "en": "Unit 8: Power, duty, and knowing (modals)",
+    "cs": "Jednotka 8: Moci, muset a vědět (modální slovesa)"
+  },
+  "descripcion": "Domina los verbos modales pouvoir, devoir y savoir para expresar permisos, obligaciones y habilidades.",
+  "descripcion_i18n": {
+    "es": "Domina los verbos modales pouvoir, devoir y savoir para expresar permisos, obligaciones y habilidades.",
+    "en": "Master modal verbs pouvoir, devoir, and savoir to express permissions, obligations, and abilities.",
+    "cs": "Zvládněte modální slovesa pouvoir, devoir a savoir k vyjádření povolení, povinností a schopností."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Los verbos modales van seguidos directamente por un verbo en infinitivo. El sujeto se coloca siempre delante y la negación (ne... pas) abraza al verbo conjugado.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Uso del verbo pouvoir (poder)",
+        "formula": "Sujeto + peux/pouvons + [infinitivo]",
+        "ejemplos": [
+          "Je peux parler français. (Puedo hablar francés.)",
+          "Tu peux venir ici. (Puedes venir aquí.)"
+        ],
+        "excepcion": "La forma de 'je' y 'tu' en pouvoir termina en -x."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Uso del verbo devoir (deber / obligación)",
+        "formula": "Sujeto + dois/devons + [infinitivo]",
+        "ejemplos": [
+          "Je dois travailler aujourd'hui. (Tengo que trabajar hoy.)",
+          "Tu dois partir maintenant. (Debes partir ahora.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Uso del verbo savoir (saber / habilidad)",
+        "formula": "Sujeto + sais/savons + [infinitivo]",
+        "ejemplos": [
+          "Je sais parler espagnol. (Sé hablar español.)",
+          "Tu sais nager. (Sabes nadar.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "maintenant",
+        "funcion": "ahora",
+        "uso": "Je peux partir maintenant."
+      },
+      {
+        "palabra": "demain",
+        "funcion": "mañana",
+        "uso": "Nous devons travailler demain."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pouvoir",
+      "traduccion": "poder",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "peux",
+          "ejemplo": "Je peux parler français.",
+          "ejemplo_es": "Puedo hablar francés."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "peux",
+          "ejemplo": "Tu peux venir ici.",
+          "ejemplo_es": "Puedes venir aquí."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "peut",
+          "ejemplo": "Il peut partir.",
+          "ejemplo_es": "Él puede irse."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "pouvons",
+          "ejemplo": "Nous pouvons voyager.",
+          "ejemplo_es": "Podemos viajar."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "pouvez",
+          "ejemplo": "Vous pouvez manger ici.",
+          "ejemplo_es": "Pueden comer aquí."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "peuvent",
+          "ejemplo": "Ils peuvent acheter du pain.",
+          "ejemplo_es": "Ellos pueden comprar pan."
+        }
+      ]
+    },
+    {
+      "infinitivo": "devoir",
+      "traduccion": "deber",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "dois",
+          "ejemplo": "Je dois travailler.",
+          "ejemplo_es": "Tengo que trabajar."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "dois",
+          "ejemplo": "Tu dois écouter.",
+          "ejemplo_es": "Debes escuchar."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "doit",
+          "ejemplo": "Elle doit partir.",
+          "ejemplo_es": "Ella debe irse."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "devons",
+          "ejemplo": "Nous devons payer l'addition.",
+          "ejemplo_es": "Debemos pagar la cuenta."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "devez",
+          "ejemplo": "Vous devez attendre.",
+          "ejemplo_es": "Deben esperar."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "doivent",
+          "ejemplo": "Ils doivent réussir.",
+          "ejemplo_es": "Ellos deben triunfar."
+        }
+      ]
+    },
+    {
+      "infinitivo": "savoir",
+      "traduccion": "saber",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "sais",
+          "ejemplo": "Je sais cuisiner.",
+          "ejemplo_es": "Sé cocinar."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "sais",
+          "ejemplo": "Tu sais nager.",
+          "ejemplo_es": "Sabes nadar."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "sait",
+          "ejemplo": "Il sait tout.",
+          "ejemplo_es": "Él lo sabe todo."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "savons",
+          "ejemplo": "Nous savons la vérité.",
+          "ejemplo_es": "Sabemos la verdad."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "savez",
+          "ejemplo": "Vous savez chanter.",
+          "ejemplo_es": "Saben cantar."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "savent",
+          "ejemplo": "Ils savent conduire.",
+          "ejemplo_es": "Ellos saben conducir."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pouvoir",
+      "traduccion": "poder",
+      "ipa": "/pu.vwaʁ/",
+      "aprox": "pu-vuá",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux pouvoir réussir.",
+      "ejemplo_es": "Quiero poder tener éxito."
+    },
+    {
+      "palabra": "savoir",
+      "traduccion": "saber",
+      "ipa": "/sa.vwaʁ/",
+      "aprox": "sa-vuá",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut savoir écouter.",
+      "ejemplo_es": "Hay que saber escuchar."
+    },
+    {
+      "palabra": "maintenant",
+      "traduccion": "ahora",
+      "ipa": "/mɛ̃.tna/",
+      "aprox": "mèn-ta-nó",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux partir maintenant.",
+      "ejemplo_es": "Puedo partir ahora."
+    },
+    {
+      "palabra": "demain",
+      "traduccion": "mañana",
+      "ipa": "/də.mɛ̃/",
+      "aprox": "de-mèn",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous devons travailler demain.",
+      "ejemplo_es": "Debemos trabajar mañana."
+    },
+    {
+      "palabra": "tard",
+      "traduccion": "tarde",
+      "ipa": "/taʁ/",
+      "aprox": "tar",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il ne faut pas arriver tard.",
+      "ejemplo_es": "No hay que llegar tarde."
+    },
+    {
+      "palabra": "tôt",
+      "traduccion": "temprano",
+      "ipa": "/to/",
+      "aprox": "to",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois partir tôt.",
+      "ejemplo_es": "Tengo que irme temprano."
+    },
+    {
+      "palabra": "aider",
+      "traduccion": "ayudar",
+      "ipa": "/e.de/",
+      "aprox": "e-dé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux aider.",
+      "ejemplo_es": "Puedo ayudar."
+    },
+    {
+      "palabra": "comprendre",
+      "traduccion": "comprender",
+      "ipa": "/kɔ̃.pʁɑ̃dʁ/",
+      "aprox": "con-prandr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois comprendre.",
+      "ejemplo_es": "Debo comprender."
+    },
+    {
+      "palabra": "expliquer",
+      "traduccion": "explicar",
+      "ipa": "/ɛks.pli.ke/",
+      "aprox": "eks-pli-ké",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux expliquer la leçon.",
+      "ejemplo_es": "Puedo explicar la lección."
+    },
+    {
+      "palabra": "payer",
+      "traduccion": "pagar",
+      "ipa": "/pɛ.je/",
+      "aprox": "pe-ié",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois payer.",
+      "ejemplo_es": "Tengo que pagar."
+    },
+    {
+      "palabra": "attendre",
+      "traduccion": "esperar",
+      "ipa": "/a.tɑ̃dʁ/",
+      "aprox": "a-tandr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous pouvez attendre ici.",
+      "ejemplo_es": "Pueden esperar aquí."
+    },
+    {
+      "palabra": "acheter",
+      "traduccion": "comprar",
+      "ipa": "/aʃ.te/",
+      "aprox": "ash-té",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut acheter du pain.",
+      "ejemplo_es": "Hay que comprar pan."
+    },
+    {
+      "palabra": "commander",
+      "traduccion": "pedir (ordenar)",
+      "ipa": "/kɔ.mɑ̃.de/",
+      "aprox": "co-man-dé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous pouvons commander.",
+      "ejemplo_es": "Podemos pedir."
+    },
+    {
+      "palabra": "cuisiner",
+      "traduccion": "cocinar",
+      "ipa": "/kɥi.zi.ne/",
+      "aprox": "kui-zi-né",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je sais cuisiner.",
+      "ejemplo_es": "Sé cocinar."
+    },
+    {
+      "palabra": "chanter",
+      "traduccion": "cantar",
+      "ipa": "/ʃɑ̃.te/",
+      "aprox": "shan-té",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu sais chanter.",
+      "ejemplo_es": "Sabes cantar."
+    },
+    {
+      "palabra": "danser",
+      "traduccion": "bailar",
+      "ipa": "/dɑ̃.se/",
+      "aprox": "dan-sé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elles savent danser.",
+      "ejemplo_es": "Ellas saben bailar."
+    },
+    {
+      "palabra": "conduire",
+      "traduccion": "conducir",
+      "ipa": "/kɔ̃.dɥiʁ/",
+      "aprox": "con-duir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je sais conduire.",
+      "ejemplo_es": "Sé conducir."
+    },
+    {
+      "palabra": "nager",
+      "traduccion": "nadar",
+      "ipa": "/na.ʒe/",
+      "aprox": "na-jé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il sait nager.",
+      "ejemplo_es": "Él sabe nadar."
+    }
+  ],
+  "glosario_extra": {
+    "faut": {
+      "traduccion": "hace falta / hay que",
+      "ipa": "/fo/",
+      "aprox": "fo"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je peux voyager maintenant.",
+      "es": "Puedo viajar ahora.",
+      "es_alt": [
+        "Tengo la posibilidad de viajar ahora."
+      ],
+      "nota": "Uso de pouvoir con conector temporal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu dois travailler demain.",
+      "es": "Debes trabajar mañana.",
+      "es_alt": [
+        "Tienes que trabajar mañana."
+      ],
+      "nota": "Obligación con devoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je sais nager.",
+      "es": "Sé nadar.",
+      "es_alt": [
+        "Tengo la habilidad de nadar."
+      ],
+      "nota": "Habilidad con savoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il ne peut pas venir tôt.",
+      "es": "Él no puede venir temprano.",
+      "es_alt": [
+        "No le es posible venir temprano."
+      ],
+      "nota": "Negación con pouvoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous devons partir tard.",
+      "es": "Debemos partir tarde.",
+      "es_alt": [
+        "Tenemos que marcharnos tarde."
+      ],
+      "nota": "Obligación en plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je peux aider ici.",
+      "es": "Puedo ayudar aquí.",
+      "es_alt": [
+        "Tengo la capacidad de ayudar aquí."
+      ],
+      "nota": "Permiso o capacidad con ayudar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu dois comprendre la question.",
+      "es": "Debes comprender la pregunta.",
+      "es_alt": [],
+      "nota": "Obligación y comprensión.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous pouvez payer l'addition.",
+      "es": "Pueden pagar la cuenta.",
+      "es_alt": [
+        "Ustedes pueden pagar la cuenta."
+      ],
+      "nota": "Tratamiento de cortesía (vous).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut acheter du pain.",
+      "es": "Hay que comprar pan.",
+      "es_alt": [
+        "Es necesario comprar pan."
+      ],
+      "nota": "Uso impersonal de falloir/devoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous devons attendre la voiture.",
+      "es": "Debemos esperar el coche.",
+      "es_alt": [
+        "Tenemos que aguardar el coche."
+      ],
+      "nota": "Obligación de espera.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je sais cuisiner très bien.",
+      "es": "Sé cocinar muy bien.",
+      "es_alt": [
+        "Tengo habilidad para cocinar muy bien."
+      ],
+      "nota": "Habilidad culinaria con savoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu sais chanter avec un ami.",
+      "es": "Sabes cantar con un amigo.",
+      "es_alt": [
+        "Tienes la habilidad de cantar con un amigo."
+      ],
+      "nota": "Savoir + infinitivo + compañía.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle sait danser la musique française.",
+      "es": "Ella sabe bailar la música francesa.",
+      "es_alt": [
+        "Ella tiene habilidad para bailar música francesa."
+      ],
+      "nota": "Savoir + danser.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous savons conduire en ville.",
+      "es": "Sabemos conducir en la ciudad.",
+      "es_alt": [
+        "Tenemos la capacidad de conducir en la ciudad."
+      ],
+      "nota": "Savoir en plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous pouvez commander un café.",
+      "es": "Pueden pedir un café.",
+      "es_alt": [
+        "Ustedes pueden ordenar un café."
+      ],
+      "nota": "Pouvoir aplicado a la restauración.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ils doivent trouver une idée.",
+      "es": "Ellos deben encontrar una idea.",
+      "es_alt": [
+        "Tienen que hallar una idea."
+      ],
+      "nota": "Obligación intelectual.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('poder')",
+      "frase_con_hueco": "Je ___ voyager maintenant.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "peux",
+      "solucion": "Je peux voyager maintenant.",
+      "solucion_es": "Puedo viajar ahora.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pouvoir en primera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('deber')",
+      "frase_con_hueco": "Tu ___ travailler demain.",
+      "infinitivo": "devoir",
+      "palabra_objetivo": "dois",
+      "solucion": "Tu dois travailler demain.",
+      "solucion_es": "Debes trabajar mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Devoir en segunda persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'je' ('saber')",
+      "frase_con_hueco": "Je ___ cuisiner très bien.",
+      "infinitivo": "savoir",
+      "palabra_objetivo": "sais",
+      "solucion": "Je sais cuisiner très bien.",
+      "solucion_es": "Sé cocinar muy bien.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Savoir en primera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('poder')",
+      "frase_con_hueco": "Nous ___ aider ici.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "pouvons",
+      "solucion": "Nous pouvons aider ici.",
+      "solucion_es": "Podemos ayudar aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pouvoir en primera persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('deber')",
+      "frase_con_hueco": "Vous ___ payer l'addition.",
+      "infinitivo": "devoir",
+      "palabra_objetivo": "devez",
+      "solucion": "Vous devez payer l'addition.",
+      "solucion_es": "Deben pagar la cuenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Devoir en segunda persona del plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je peux voyager.",
+      "orden": "Pásalo a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne peux pas voyager.",
+      "solucion_es": "No puedo viajar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación envuelve al verbo modal conjugado.",
+      "version_nativa": "Je peux pas voyager.",
+      "version_nativa_es": "No puedo viajar."
+    },
+    {
+      "base": "Tu dois travailler.",
+      "orden": "Cámbialo al plural (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous devons travailler.",
+      "solucion_es": "Debemos trabajar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de sujeto y forma verbal correspondiente.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Je sais nager.",
+      "orden": "Pásalo a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne sais pas nager.",
+      "solucion_es": "No sé nadar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Saber negativo.",
+      "version_nativa": "Je sais pas nager.",
+      "version_nativa_es": "No sé nadar."
+    },
+    {
+      "base": "Il peut partir.",
+      "orden": "Cámbialo al plural (ellos).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Ils peuvent partir.",
+      "solucion_es": "Ellos pueden irse.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pouvoir en tercera persona del plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Puedo hablar.",
+          "pista_es": "je / pouvoir",
+          "solucion": "Je peux parler.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Debes hablar.",
+          "pista_es": "tu / devoir",
+          "solucion": "Tu dois parler.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Sabemos hablar.",
+          "pista_es": "nous / savoir",
+          "solucion": "Nous savons parler.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Pueden hablar.",
+          "pista_es": "vous / pouvoir",
+          "solucion": "Vous pouvez parler.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás planeando actividades y horarios con un amigo en la ciudad.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica qué puedes hacer hoy.",
+        "keywords": [
+          "peux",
+          "maintenant"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona una obligación que tienes.",
+        "keywords": [
+          "dois",
+          "demain"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Explica qué habilidad tienes.",
+        "keywords": [
+          "sais",
+          "cuisiner"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Qu'est-ce que tu peux faire aujourd'hui ?",
+    "turnos_locales": [
+      "Je peux voyager maintenant.",
+      "Tu dois travailler demain.",
+      "Au revoir et à bientôt !"
+    ],
+    "ejemplo_nativo": "Je peux aider ici et je sais cuisiner très bien.",
+    "ejemplo_nativo_es": "Puedo ayudar aquí y sé cocinar muy bien."
+  },
+  "nodos": [
+    {
+      "id": "fr-u8-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u8-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u8-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u8-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u8-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás planeando actividades y horarios con un amigo en la ciudad.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica qué puedes hacer hoy.",
+            "keywords": [
+              "peux",
+              "maintenant"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona una obligación que tienes.",
+            "keywords": [
+              "dois",
+              "demain"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Explica qué habilidad tienes.",
+            "keywords": [
+              "sais",
+              "cuisiner"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Qu'est-ce que tu peux faire aujourd'hui ?",
+        "turnos_locales": [
+          "Je peux voyager maintenant.",
+          "Tu dois travailler demain.",
+          "Au revoir et à bientôt !"
+        ],
+        "ejemplo_nativo": "Je peux aider ici et je sais cuisiner très bien.",
+        "ejemplo_nativo_es": "Puedo ayudar aquí y sé cocinar muy bien."
+      }
+    }
+  ]
+}

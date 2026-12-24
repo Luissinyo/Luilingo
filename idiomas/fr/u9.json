@@ -1,0 +1,844 @@
+{
+  "id": "fr-u9",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unidad 9: Preguntas reales (où, quand, comment, pourquoi)",
+  "titulo_i18n": {
+    "es": "Unidad 9: Preguntas reales (où, quand, comment, pourquoi)",
+    "en": "Unit 9: Real questions (where, when, how, why)",
+    "cs": "Jednotka 9: Skutečné otázky (kde, kdy, jak, proč)"
+  },
+  "descripcion": "Aprende a formular preguntas directas usando où, quand, pourquoi y los verbos clave.",
+  "descripcion_i18n": {
+    "es": "Aprende a formular preguntas directas usando où, quand, pourquoi y los verbos clave.",
+    "en": "Learn to ask direct questions using où, quand, pourquoi and key verbs.",
+    "cs": "Naučte se klást přímé otázky pomocí où, quand, pourquoi a klíčových sloves."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Las preguntas en francés se pueden formar añadiendo 'est-ce que' al principio de una frase afirmativa o invirtiendo el sujeto y el verbo. Los interrogativos como où (dónde), quand (cuándo) y pourquoi (por qué) encabezan la oración.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Preguntar con où y quand",
+        "formula": "Où / Quand + est-ce que + sujeto + verbo",
+        "ejemplos": [
+          "Où est-ce que tu vas ? (¿Adónde vas?)",
+          "Quand est-ce qu'il vient ? (¿Cuándo viene él?)"
+        ],
+        "excepcion": "Con 'où', la elisión ocurre si la siguiente palabra empieza por vocal o h muda (ex. où habites-tu ?)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "El uso de pourquoi y pourquoi pas",
+        "formula": "Pourquoi + est-ce que + sujeto + verbo",
+        "ejemplos": [
+          "Pourquoi est-ce tu m'aides ? (¿Por qué me ayudas?)",
+          "Pourquoi est-ce qu'elle comprend ? (¿Por qué comprende ella?)"
+        ],
+        "excepcion": "Para responder siempre se utiliza 'parce que'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntas con connaître y otras formas",
+        "formula": "Interrogativo + verbo + sujeto (Inversión formal) o con est-ce que",
+        "ejemplos": [
+          "Comment est-ce que tu connais cette ville ? (¿Cómo conoces esta ciudad?)",
+          "Qui est-ce que tu viens voir ? (¿A quién vienes a ver?)"
+        ],
+        "excepcion": "Con 'qui' directo, la inversión puede omitirse usando 'est-ce que'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pourquoi",
+        "funcion": "por qué",
+        "uso": "Pourquoi est-ce que tu parles français ?"
+      },
+      {
+        "palabra": "quand",
+        "funcion": "cuándo",
+        "uso": "Quand est-ce que nous partons ?"
+      },
+      {
+        "palabra": "où",
+        "funcion": "dónde / adónde",
+        "uso": "Où est-ce qu'ils habitent ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "venir",
+      "traduccion": "venir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je",
+          "forma": "viens",
+          "ejemplo": "Je viens ici souvent.",
+          "ejemplo_es": "Vengo aquí a menudo."
+        },
+        {
+          "persona": "Tu",
+          "forma": "viens",
+          "ejemplo": "Tu viens avec nous ?",
+          "ejemplo_es": "¿Vienes con nosotros?"
+        },
+        {
+          "persona": "Il / Elle",
+          "forma": "vient",
+          "ejemplo": "Il vient demain.",
+          "ejemplo_es": "Él viene mañana."
+        },
+        {
+          "persona": "Nous",
+          "forma": "venons",
+          "ejemplo": "Nous venons ensemble.",
+          "ejemplo_es": "Venimos juntos."
+        },
+        {
+          "persona": "Vous",
+          "forma": "venez",
+          "ejemplo": "Vous venez au restaurant ?",
+          "ejemplo_es": "¿Vienen al restaurante?"
+        },
+        {
+          "persona": "Ils / Elles",
+          "forma": "viennent",
+          "ejemplo": "Elles viennent ce soir.",
+          "ejemplo_es": "Ellas vienen esta tarde."
+        }
+      ]
+    },
+    {
+      "infinitivo": "comprendre",
+      "traduccion": "comprender",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je",
+          "forma": "comprends",
+          "ejemplo": "Je comprends très bien.",
+          "ejemplo_es": "Comprendo muy bien."
+        },
+        {
+          "persona": "Tu",
+          "forma": "comprends",
+          "ejemplo": "Tu comprends l'espagnol ?",
+          "ejemplo_es": "¿Comprendes el español?"
+        },
+        {
+          "persona": "Il / Elle",
+          "forma": "comprend",
+          "ejemplo": "Elle comprend la question.",
+          "ejemplo_es": "Ella comprende la pregunta."
+        },
+        {
+          "persona": "Nous",
+          "forma": "comprennons",
+          "ejemplo": "Nous comprenons tout.",
+          "ejemplo_es": "Comprendemos todo."
+        },
+        {
+          "persona": "Vous",
+          "forma": "comprenez",
+          "ejemplo": "Vous comprenez le français ?",
+          "ejemplo_es": "¿Comprenden el francés?"
+        },
+        {
+          "persona": "Ils / Elles",
+          "forma": "comprennent",
+          "ejemplo": "Ils comprennent vite.",
+          "ejemplo_es": "Ellos comprenden rápido."
+        }
+      ]
+    },
+    {
+      "infinitivo": "connaître",
+      "traduccion": "conocer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je",
+          "forma": "connais",
+          "ejemplo": "Je connais cette ville.",
+          "ejemplo_es": "Conozco esta ciudad."
+        },
+        {
+          "persona": "Tu",
+          "forma": "connais",
+          "ejemplo": "Tu connais ce restaurant ?",
+          "ejemplo_es": "¿Conoces este restaurante?"
+        },
+        {
+          "persona": "Il / Elle",
+          "forma": "connaît",
+          "ejemplo": "Il connaît mon ami.",
+          "ejemplo_es": "Él conoce a mi amigo."
+        },
+        {
+          "persona": "Nous",
+          "forma": "connaissons",
+          "ejemplo": "Nous connaissons la musique.",
+          "ejemplo_es": "Conocemos la música."
+        },
+        {
+          "persona": "Vous",
+          "forma": "connaissez",
+          "ejemplo": "Vous connaissez Paris ?",
+          "ejemplo_es": "¿Conocen París?"
+        },
+        {
+          "persona": "Ils / Elles",
+          "forma": "connaissent",
+          "ejemplo": "Ils connaissent l'hôtel.",
+          "ejemplo_es": "Ellos conocen el hotel."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "quand",
+      "traduccion": "cuándo",
+      "ipa": "/kɑ̃/",
+      "aprox": "kan",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quand est-ce qu'on part ?",
+      "ejemplo_es": "¿Cuándo nos vamos?"
+    },
+    {
+      "palabra": "pourquoi",
+      "traduccion": "por qué",
+      "ipa": "/puʁ.kwa/",
+      "aprox": "pur-kuá",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pourquoi tu pleures ?",
+      "ejemplo_es": "¿Por qué lloras?"
+    },
+    {
+      "palabra": "venir",
+      "traduccion": "venir",
+      "ipa": "/və.niʁ/",
+      "aprox": "və-nír",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux venir avec toi.",
+      "ejemplo_es": "Quiero venir contigo."
+    },
+    {
+      "palabra": "connaître",
+      "traduccion": "conocer",
+      "ipa": "/kɔ.nɛtʁ/",
+      "aprox": "ko-nétr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois connaître cette règle.",
+      "ejemplo_es": "Debo conocer esta regla."
+    },
+    {
+      "palabra": "personne",
+      "traduccion": "nadie",
+      "ipa": "/pɛʁ.sɔn/",
+      "aprox": "pér-son",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il n'y a personne ici.",
+      "ejemplo_es": "No hay nadie aquí."
+    },
+    {
+      "palabra": "rien",
+      "traduccion": "nada",
+      "ipa": "/ʁjɛ̃/",
+      "aprox": "rién",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je ne veux rien.",
+      "ejemplo_es": "No quiero nada."
+    },
+    {
+      "palabra": "jamais",
+      "traduccion": "nunca",
+      "ipa": "/ʒa.mɛ/",
+      "aprox": "zha-mé",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il ne vient jamais.",
+      "ejemplo_es": "Él nunca viene."
+    },
+    {
+      "palabra": "peut-être",
+      "traduccion": "tal vez",
+      "ipa": "/pœt.ɛtʁ/",
+      "aprox": "pöt-étr",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Peut-être qu'il arrive.",
+      "ejemplo_es": "Tal vez él llega."
+    },
+    {
+      "palabra": "aussi",
+      "traduccion": "también",
+      "ipa": "/o.si/",
+      "aprox": "o-sí",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux venir aussi.",
+      "ejemplo_es": "Quiero venir también."
+    },
+    {
+      "palabra": "encore",
+      "traduccion": "todavía / aún",
+      "ipa": "/ɑ̃.kɔʁ/",
+      "aprox": "ãn-kor",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je suis encore là.",
+      "ejemplo_es": "Todavía estoy aquí."
+    },
+    {
+      "palabra": "déjà",
+      "traduccion": "ya",
+      "ipa": "/de.ʒa/",
+      "aprox": "de-zhá",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il est déjà là.",
+      "ejemplo_es": "Él ya está aquí."
+    },
+    {
+      "palabra": "vite",
+      "traduccion": "rápido",
+      "ipa": "/vit/",
+      "aprox": "vit",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut courir vite.",
+      "ejemplo_es": "Hay que correr rápido."
+    },
+    {
+      "palabra": "lentement",
+      "traduccion": "lentamente",
+      "ipa": "/lɑ̃t.mɑ̃/",
+      "aprox": "lãt-mã",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut parler lentement.",
+      "ejemplo_es": "Hay que hablar lentamente."
+    },
+    {
+      "palabra": "facile",
+      "traduccion": "fácil",
+      "ipa": "/fa.sil/",
+      "aprox": "fa-sil",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est facile à comprendre.",
+      "ejemplo_es": "Es fácil de comprender."
+    },
+    {
+      "palabra": "difficile",
+      "traduccion": "difícil",
+      "ipa": "/di.fi.sil/",
+      "aprox": "di-fi-sil",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est difficile à connaître.",
+      "ejemplo_es": "Es difícil de conocer."
+    },
+    {
+      "palabra": "problème",
+      "traduccion": "problema",
+      "ipa": "/pʁɔ.blɛm/",
+      "aprox": "pro-blém",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "problèmes",
+      "ejemplo": "Il y a un problème.",
+      "ejemplo_es": "Hay un problema."
+    },
+    {
+      "palabra": "solution",
+      "traduccion": "solución",
+      "ipa": "/sɔ.ly.sjɔ̃/",
+      "aprox": "so-ly-syõ",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "solutions",
+      "ejemplo": "Je cherche une solution.",
+      "ejemplo_es": "Busco una solución."
+    },
+    {
+      "palabra": "histoire",
+      "traduccion": "historia / cuento",
+      "ipa": "/is.twaʁ/",
+      "aprox": "is-twár",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "histoires",
+      "ejemplo": "C'est une belle histoire.",
+      "ejemplo_es": "Es una hermosa historia."
+    }
+  ],
+  "glosario_extra": {
+    "pleures": {
+      "traduccion": "lloras",
+      "ipa": "/plœʁ/",
+      "aprox": "plör"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Où est-ce que tu vas ?",
+      "es": "¿Adónde vas?",
+      "es_alt": [
+        "¿Dónde vas?"
+      ],
+      "nota": "Pregunta básica con où",
+      "nativa": "Tu vas où ?",
+      "nativa_es": "¿Dónde vas?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quand est-ce qu'il vient ?",
+      "es": "¿Cuándo viene él?",
+      "es_alt": [
+        "¿Cuándo viene?"
+      ],
+      "nota": "Pregunta de tiempo con quand",
+      "nativa": "Il vient quand ?",
+      "nativa_es": "¿Cuándo viene?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je viens ici demain.",
+      "es": "Vengo aquí mañana.",
+      "es_alt": [
+        "Voy a venir aquí mañana."
+      ],
+      "nota": "Uso del verbo venir",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu comprends le français ?",
+      "es": "¿Comprendes el francés?",
+      "es_alt": [
+        "¿Entiendes francés?"
+      ],
+      "nota": "Uso del verbo comprender",
+      "nativa": "Tu piges le français ?",
+      "nativa_es": "¿Coges el francés?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je connais cette ville.",
+      "es": "Conozco esta ciudad.",
+      "es_alt": [
+        "Sé cómo es esta ciudad."
+      ],
+      "nota": "Uso del verbo connaître",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pourquoi est-ce que tu m'aides ?",
+      "es": "¿Por qué me ayudas?",
+      "es_alt": [
+        "¿Por qué me estás ayudando?"
+      ],
+      "nota": "Pregunta de causa con pourquoi",
+      "nativa": "Tu m'aides pourquoi ?",
+      "nativa_es": "¿Me ayudas por qué?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je ne veux rien.",
+      "es": "No quiero nada.",
+      "es_alt": [
+        "No deseo nada."
+      ],
+      "nota": "Negación con rien",
+      "nativa": "Rien du tout.",
+      "nativa_es": "Nada de nada."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il ne vient jamais ici.",
+      "es": "Él nunca viene aquí.",
+      "es_alt": [
+        "Jamás viene por aquí."
+      ],
+      "nota": "Negación con jamais",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Peut-être qu'il y a un problème.",
+      "es": "Tal vez hay un problema.",
+      "es_alt": [
+        "Quizá haya un problema."
+      ],
+      "nota": "Uso de peut-être",
+      "nativa": "Y'a p't-être un blème.",
+      "nativa_es": "Quizá haya un problema."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu es déjà là ?",
+      "es": "¿Ya estás aquí?",
+      "es_alt": [
+        "¿Estás aquí ya?"
+      ],
+      "nota": "Uso de déjà",
+      "nativa": "T'es déjà là ?",
+      "nativa_es": "¿Ya estás aquí?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Comment est-ce qu'on résout ce problème ?",
+      "es": "¿Cómo resolvemos este problema?",
+      "es_alt": [
+        "¿Cómo se soluciona este problema?"
+      ],
+      "nota": "Pregunta con comment y problème",
+      "nativa": "On fait comment pour ce problème ?",
+      "nativa_es": "¿Cómo lo hacemos con este problema?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est facile à comprendre.",
+      "es": "Es fácil de comprender.",
+      "es_alt": [
+        "Es fácil de entender."
+      ],
+      "nota": "Uso de facile y comprendre",
+      "nativa": "C'est fingers in the nose.",
+      "nativa_es": "Es facilísimo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je cherche encore une solution.",
+      "es": "Todavía busco una solución.",
+      "es_alt": [
+        "Aún busco una solución."
+      ],
+      "nota": "Uso de encore y solution",
+      "nativa": "Je cherche toujours.",
+      "nativa_es": "Sigo buscando."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu connais cette histoire ?",
+      "es": "¿Conoces esta historia?",
+      "es_alt": [
+        "¿Te sabes esta historia?"
+      ],
+      "nota": "Uso de connaître e histoire",
+      "nativa": "Tu captes cette histoire ?",
+      "nativa_es": "¿Pillas esta historia?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il faut parler lentement.",
+      "es": "Hay que hablar lentamente.",
+      "es_alt": [
+        "Es necesario hablar despacio."
+      ],
+      "nota": "Uso de lentement",
+      "nativa": "Faut parler molo.",
+      "nativa_es": "Hay que hablar con calma."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Personne ne comprend rien.",
+      "es": "Nadie comprende nada.",
+      "es_alt": [
+        "Nadie entiende nada."
+      ],
+      "nota": "Doble negación con personne y rien",
+      "nativa": "Personne ne capte que dalle.",
+      "nativa_es": "Nadie pilla nada."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('venir')",
+      "frase_con_hueco": "Je ___ ici demain.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "viens",
+      "solucion": "Je viens ici demain.",
+      "solucion_es": "Vengo aquí mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de venir para je."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('comprendre')",
+      "frase_con_hueco": "Tu ___ cette question ?",
+      "infinitivo": "comprendre",
+      "palabra_objetivo": "comprends",
+      "solucion": "Tu comprends cette question ?",
+      "solucion_es": "¿Comprendes esta pregunta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de comprender para tu."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('connaître')",
+      "frase_con_hueco": "Il ___ cette ville.",
+      "infinitivo": "connaître",
+      "palabra_objetivo": "connaît",
+      "solucion": "Il connaît cette ville.",
+      "solucion_es": "Él conoce esta ciudad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de conocer para il (lleva circunflejo)."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('venir')",
+      "frase_con_hueco": "Nous ___ ensemble.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "venons",
+      "solucion": "Nous venons ensemble.",
+      "solucion_es": "Venimos juntos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de venir para nous."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('comprendre')",
+      "frase_con_hueco": "Vous ___ le français ?",
+      "infinitivo": "comprendre",
+      "palabra_objetivo": "comprenez",
+      "solucion": "Vous comprenez le français ?",
+      "solucion_es": "¿Comprenden el francés?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de comprender para vous."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Tu viens ici.",
+      "orden": "Transforma a pregunta usando est-ce que",
+      "etiqueta": "Afirmativo → Pregunta",
+      "solucion": "Est-ce que tu viens ici ?",
+      "solucion_es": "¿Vienes aquí?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade est-ce que al inicio.",
+      "version_nativa": "Tu viens ici ?",
+      "version_nativa_es": "¿Vienes aquí?"
+    },
+    {
+      "base": "Je comprends la leçon.",
+      "orden": "Transforma a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne comprends pas la leçon.",
+      "solucion_es": "No comprendo la lección.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura ne... pas alrededor del verbo.",
+      "version_nativa": "Je comprends pas la leçon.",
+      "version_nativa_es": "No comprendo la lección."
+    },
+    {
+      "base": "Il connaît mon ami.",
+      "orden": "Transforma la frase con la pregunta où",
+      "etiqueta": "Afirmativo → Pregunta con Où",
+      "solucion": "Où est-ce qu'il connaît mon ami ?",
+      "solucion_es": "¿Dónde conoce a mi amigo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Où se coloca al inicio con est-ce que.",
+      "version_nativa": "Il connaît mon ami où ?",
+      "version_nativa_es": "¿Dónde conoce a mi amigo?"
+    },
+    {
+      "base": "Tu veux venir.",
+      "orden": "Transforma a negativo con rien",
+      "etiqueta": "Afirmativo → Negativo con Rien",
+      "solucion": "Tu ne veux rien.",
+      "solucion_es": "No quieres nada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Rien sustituye a pas.",
+      "version_nativa": "Tu veux rien.",
+      "version_nativa_es": "No quieres nada."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Vengo aquí",
+          "pista_es": "je / venir",
+          "solucion": "Je viens ici.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Vienes aquí?",
+          "pista_es": "tu / venir",
+          "solucion": "Tu viens ici ?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Tu viens ici ?",
+          "version_nativa_es": "¿Vienes aquí?"
+        },
+        {
+          "prompt_es": "Él no viene aquí",
+          "pista_es": "il / negatif",
+          "solucion": "Il ne vient pas ici.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Il vient pas ici.",
+          "version_nativa_es": "No viene aquí."
+        },
+        {
+          "prompt_es": "¿Por qué no viene aquí?",
+          "pista_es": "pourquoi",
+          "solucion": "Pourquoi est-ce qu'il ne vient pas ici ?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Il vient pas ici pourquoi ?",
+          "version_nativa_es": "¿Por qué no viene aquí?"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en la ciudad y quieres saber información sobre un lugar y un problema con un amigo.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta dónde estás o a dónde vas.",
+        "keywords": [
+          "où",
+          "vas"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta por qué hay un problema.",
+        "keywords": [
+          "pourquoi",
+          "problème"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Indica que comprendes la solución.",
+        "keywords": [
+          "comprends",
+          "solution"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Où est-ce que tu vas ?",
+    "turnos_locales": [
+      "Je vais au restaurant avec mon ami.",
+      "Il y a un petit problème avec la voiture.",
+      "Ah d'accord, je comprends la solution maintenant !"
+    ],
+    "ejemplo_nativo": "Salut ! Je vais au restaurant, et je comprends le problème.",
+    "ejemplo_nativo_es": "¡Hola! Voy al restaurante y comprendo el problema."
+  },
+  "nodos": [
+    {
+      "id": "fr-u9-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u9-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u9-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u9-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u9-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en la ciudad y quieres saber información sobre un lugar y un problema con un amigo.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta dónde estás o a dónde vas.",
+            "keywords": [
+              "où",
+              "vas"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta por qué hay un problema.",
+            "keywords": [
+              "pourquoi",
+              "problème"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Indica que comprendes la solución.",
+            "keywords": [
+              "comprends",
+              "solution"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Où est-ce que tu vas ?",
+        "turnos_locales": [
+          "Je vais au restaurant avec mon ami.",
+          "Il y a un petit problème avec la voiture.",
+          "Ah d'accord, je comprends la solution maintenant !"
+        ],
+        "ejemplo_nativo": "Salut ! Je vais au restaurant, et je comprends le problème.",
+        "ejemplo_nativo_es": "¡Hola! Voy al restaurante y comprendo el problema."
+      }
+    }
+  ]
+}

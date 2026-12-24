@@ -1,0 +1,882 @@
+{
+  "id": "fr-u11",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unidad 11: Números, la hora y horarios",
+  "titulo_i18n": {
+    "es": "Unidad 11: Números, la hora y horarios",
+    "en": "Unit 11: Numbers, time, and schedules",
+    "cs": "Jednotka 11: Čísla, čas a harmonogramy"
+  },
+  "descripcion": "Aprende a decir la hora, los días de la semana y los horarios comerciales.",
+  "descripcion_i18n": {
+    "es": "Aprende a decir la hora, los días de la semana y los horarios comerciales.",
+    "en": "Learn to tell time, days of the week, and business hours.",
+    "cs": "Naučte se říkat čas, dny v týdnu a otevírací dobu."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Para decir la hora en francés se utiliza la fórmula 'Il est' seguida del número y la palabra 'heure' (hora) o 'heures'. Los días de la semana van precedidos habitualmente por 'le' para indicar rutina o el día en concreto.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Decir la hora exacta",
+        "formula": "Il est + [número] + heure(s)",
+        "ejemplos": [
+          "Il est une heure (Es la una)",
+          "Il est trois heures (Son las tres)"
+        ],
+        "excepcion": "Se usa 'midi' (mediodía) y 'minuit' (medianoche) sin la palabra heure."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Días de la semana",
+        "formula": "lundi, mardi, mercredi...",
+        "ejemplos": [
+          "Le lundi, je travaille (Los lunes trabajo)",
+          "Mardi, nous voyageons (El martes viajamos)"
+        ],
+        "excepcion": "Los días en francés se escriben en minúscula."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Horarios y verbos de apertura",
+        "formula": "Le magasin ouvre à + [hora]",
+        "ejemplos": [
+          "Le magasin ouvre à neuf heures (La tienda abre a las nueve)",
+          "Il finit à vingt heures (Termina a las veinte)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "à quelle heure",
+        "funcion": "a qué hora",
+        "uso": "À quelle heure tu arrives ?"
+      },
+      {
+        "palabra": "de ... à ...",
+        "funcion": "de ... a ...",
+        "uso": "Il travaille de neuf heures à dix-huit heures."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "commencer",
+      "traduccion": "empezar / comenzar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "commence",
+          "ejemplo": "Je commence à neuf heures.",
+          "ejemplo_es": "Empiezo a las nueve."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "commences",
+          "ejemplo": "Tu commences quand ?",
+          "ejemplo_es": "¿Cuándo empiezas?"
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "commence",
+          "ejemplo": "Le cours commence.",
+          "ejemplo_es": "La clase empieza."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "commençons",
+          "ejemplo": "Nous commençons ensemble.",
+          "ejemplo_es": "Empezamos juntos."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "commencez",
+          "ejemplo": "Vous commencez tôt.",
+          "ejemplo_es": "Empezáis temprano."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "commencent",
+          "ejemplo": "Ils commencent maintenant.",
+          "ejemplo_es": "Ellos empiezan ahora."
+        }
+      ]
+    },
+    {
+      "infinitivo": "finir",
+      "traduccion": "terminar / acabar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "finis",
+          "ejemplo": "Je finis à dix-neuf heures.",
+          "ejemplo_es": "Termino a las diecinueve horas."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "finis",
+          "ejemplo": "Tu finis tard.",
+          "ejemplo_es": "Terminas tarde."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "finit",
+          "ejemplo": "Il finit son travail.",
+          "ejemplo_es": "Termina su trabajo."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "finissons",
+          "ejemplo": "Nous finissons vite.",
+          "ejemplo_es": "Terminamos rápido."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "finissez",
+          "ejemplo": "Vous finissez quand ?",
+          "ejemplo_es": "¿Termináis cuándo?"
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "finissent",
+          "ejemplo": "Elles finissent le livre.",
+          "ejemplo_es": "Terminan el libro."
+        }
+      ]
+    },
+    {
+      "infinitivo": "ouvrir",
+      "traduccion": "abrir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "ouvre",
+          "ejemplo": "J'ouvre la porte.",
+          "ejemplo_es": "Abro la puerta."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "ouvres",
+          "ejemplo": "Tu ouvres à quelle heure ?",
+          "ejemplo_es": "¿A qué hora abres?"
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "ouvre",
+          "ejemplo": "La boutique ouvre.",
+          "ejemplo_es": "La tienda abre."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "ouvrons",
+          "ejemplo": "Nous ouvrons le matin.",
+          "ejemplo_es": "Abrimos por la mañana."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "ouvrez",
+          "ejemplo": "Vous ouvrez ici ?",
+          "ejemplo_es": "¿Abrís aquí?"
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "ouvrent",
+          "ejemplo": "Ils ouvrent tôt.",
+          "ejemplo_es": "Abren temprano."
+        }
+      ]
+    },
+    {
+      "infinitivo": "fermer",
+      "traduccion": "cerrar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "ferme",
+          "ejemplo": "Je ferme le bureau.",
+          "ejemplo_es": "Cierro la oficina."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "fermes",
+          "ejemplo": "Tu fermes la fenêtre.",
+          "ejemplo_es": "Cierras la ventana."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "ferme",
+          "ejemplo": "Il ferme tard.",
+          "ejemplo_es": "Cierra tarde."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "fermons",
+          "ejemplo": "Nous fermons le soir.",
+          "ejemplo_es": "Cerramos por la tarde-noche."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "fermez",
+          "ejemplo": "Vous fermez à minuit.",
+          "ejemplo_es": "Cerráis a medianoche."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "ferment",
+          "ejemplo": "Elles ferment le magasin.",
+          "ejemplo_es": "Cierran la tienda."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "heure",
+      "traduccion": "hora",
+      "ipa": "/œʁ/",
+      "aprox": "ur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "heures",
+      "ejemplo": "Il est quelle heure ?",
+      "ejemplo_es": "¿Qué hora es?"
+    },
+    {
+      "palabra": "lundi",
+      "traduccion": "lunes",
+      "ipa": "/lœ̃.di/",
+      "aprox": "lendi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "lundis",
+      "ejemplo": "Le lundi, je travaille.",
+      "ejemplo_es": "Los lunes trabajo."
+    },
+    {
+      "palabra": "mardi",
+      "traduccion": "martes",
+      "ipa": "/maʁ.di/",
+      "aprox": "mardi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "mardis",
+      "ejemplo": "Mardi, nous voyageons.",
+      "ejemplo_es": "El martes viajamos."
+    },
+    {
+      "palabra": "mercredi",
+      "traduccion": "miércoles",
+      "ipa": "/mɛʁ.kʁə.di/",
+      "aprox": "merkredi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "mercredis",
+      "ejemplo": "Mercredi, je suis libre.",
+      "ejemplo_es": "El miércoles estoy libre."
+    },
+    {
+      "palabra": "jeudi",
+      "traduccion": "jueves",
+      "ipa": "/ʒø.di/",
+      "aprox": "sodi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "jeudis",
+      "ejemplo": "Le jeudi, je reste ici.",
+      "ejemplo_es": "Los jueves me quedo aquí."
+    },
+    {
+      "palabra": "vendredi",
+      "traduccion": "viernes",
+      "ipa": "/vɑ̃.dʁə.di/",
+      "aprox": "vandredi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "vendredis",
+      "ejemplo": "Vendredi, c'est le weekend.",
+      "ejemplo_es": "El viernes es el fin de semana."
+    },
+    {
+      "palabra": "samedi",
+      "traduccion": "sábado",
+      "ipa": "/sam.di/",
+      "aprox": "samdi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "samedis",
+      "ejemplo": "Samedi, je fais du shopping.",
+      "ejemplo_es": "El sábado hago compras."
+    },
+    {
+      "palabra": "dimanche",
+      "traduccion": "domingo",
+      "ipa": "/di.mɑ̃ʃ/",
+      "aprox": "dimansh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dimanches",
+      "ejemplo": "Dimanche, je me repose.",
+      "ejemplo_es": "El domingo descanso."
+    },
+    {
+      "palabra": "midi",
+      "traduccion": "mediodía",
+      "ipa": "/mi.di/",
+      "aprox": "midi",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "midis",
+      "ejemplo": "Il est midi.",
+      "ejemplo_es": "Es mediodía."
+    },
+    {
+      "palabra": "minuit",
+      "traduccion": "medianoche",
+      "ipa": "/mi.nɥi/",
+      "aprox": "minui",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "minuits",
+      "ejemplo": "Il est minuit.",
+      "ejemplo_es": "Es medianoche."
+    },
+    {
+      "palabra": "commencer",
+      "traduccion": "empezar",
+      "ipa": "/kɔ.mɑ̃.se/",
+      "aprox": "comansé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux commencer maintenant.",
+      "ejemplo_es": "Quiero empezar ahora."
+    },
+    {
+      "palabra": "finir",
+      "traduccion": "terminar",
+      "ipa": "/fi.niʁ/",
+      "aprox": "finir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux finir tard.",
+      "ejemplo_es": "Puedo terminar tarde."
+    },
+    {
+      "palabra": "ouvrir",
+      "traduccion": "abrir",
+      "ipa": "/u.vʁiʁ/",
+      "aprox": "uvrir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois ouvrir la porte.",
+      "ejemplo_es": "Debo abrir la puerta."
+    },
+    {
+      "palabra": "fermer",
+      "traduccion": "cerrar",
+      "ipa": "/fɛʁ.me/",
+      "aprox": "fermé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut fermer le magasin.",
+      "ejemplo_es": "Hay que cerrar la tienda."
+    },
+    {
+      "palabra": "rendez-vous",
+      "traduccion": "cita",
+      "ipa": "/ʁɑ̃.de.vu/",
+      "aprox": "randevú",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "rendez-vous",
+      "ejemplo": "J'ai un rendez-vous.",
+      "ejemplo_es": "Tengo una cita."
+    },
+    {
+      "palabra": "horaire",
+      "traduccion": "horario",
+      "ipa": "/ɔ.ʁɛʁ/",
+      "aprox": "orér",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "horaires",
+      "ejemplo": "Quel est l'horaire ?",
+      "ejemplo_es": "¿Cuál es el horario?"
+    },
+    {
+      "palabra": "quotidien",
+      "traduccion": "cotidiano",
+      "ipa": "/kɔ.ti.djɛ̃/",
+      "aprox": "cotidián",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "quotidiens",
+      "ejemplo": "C'est mon quotidien.",
+      "ejemplo_es": "Es mi día a día."
+    },
+    {
+      "palabra": "agenda",
+      "traduccion": "agenda",
+      "ipa": "/a.ʒɑ̃.da/",
+      "aprox": "shanda",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "agendas",
+      "ejemplo": "Où est mon agenda ?",
+      "ejemplo_es": "¿Dónde está mi agenda?"
+    }
+  ],
+  "glosario_extra": {
+    "porte": {
+      "traduccion": "puerta",
+      "ipa": "/pɔʁt/",
+      "aprox": "port"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Il est quelle heure ?",
+      "es": "¿Qué hora es?",
+      "es_alt": [
+        "¿Qué hora tienes?"
+      ],
+      "nota": "Pregunta básica para la hora",
+      "nativa": "Quelle heure il est ?",
+      "nativa_es": "¿Qué hora es?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est une heure.",
+      "es": "Es la una.",
+      "es_alt": [
+        "Es la una en punto."
+      ],
+      "nota": "Uso de 'heure' en singular",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est midi.",
+      "es": "Es mediodía.",
+      "es_alt": [
+        "Es el mediodía."
+      ],
+      "nota": "Excepción sin la palabra heure",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est minuit.",
+      "es": "Es medianoche.",
+      "es_alt": [
+        "Es la medianoche."
+      ],
+      "nota": "Excepción sin la palabra heure",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est tard.",
+      "es": "Es tarde.",
+      "es_alt": [
+        "Se hace tarde."
+      ],
+      "nota": "Adverbio tard",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le lundi, je travaille.",
+      "es": "Los lunes trabajo.",
+      "es_alt": [
+        "El lunes trabajo."
+      ],
+      "nota": "Días de la semana con artículo",
+      "nativa": "Le lundi je bosse.",
+      "nativa_es": "El lunes curro."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mardi, nous voyageons.",
+      "es": "El martes viajamos.",
+      "es_alt": [
+        "Los martes viajamos."
+      ],
+      "nota": "Acción recurrente o puntual",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mercredi, je suis libre.",
+      "es": "El miércoles estoy libre.",
+      "es_alt": [
+        "Los miércoles estoy libre."
+      ],
+      "nota": "Uso de libre",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jeudi, je viens ici.",
+      "es": "El jueves vengo aquí.",
+      "es_alt": [
+        "Los jueves vengo aquí."
+      ],
+      "nota": "Combinación con venir",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vendredi, c'est le weekend.",
+      "es": "El viernes es el fin de semana.",
+      "es_alt": [
+        "Viernes es fin de semana."
+      ],
+      "nota": "Cierre de la semana laboral",
+      "nativa": "Vendredi c'est le week-end.",
+      "nativa_es": "Viernes es fin de semana."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je veux commencer à neuf heures.",
+      "es": "Quiero empezar a las nueve.",
+      "es_alt": [
+        "Quiero iniciar a las nueve."
+      ],
+      "nota": "Verbo comenzar + hora",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu finis à dix-neuf heures.",
+      "es": "Terminas a las diecinueve horas.",
+      "es_alt": [
+        "Acabas a las siete de la tarde."
+      ],
+      "nota": "Uso del verbo finir",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le magasin ouvre le matin.",
+      "es": "La tienda abre por la mañana.",
+      "es_alt": [
+        "El establecimiento abre por la mañana."
+      ],
+      "nota": "Verbo abrir",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il faut fermer le soir.",
+      "es": "Hay que cerrar por la tarde-noche.",
+      "es_alt": [
+        "Se debe cerrar por la noche."
+      ],
+      "nota": "Verbo cerrar",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'ai un rendez-vous important.",
+      "es": "Tengo una cita importante.",
+      "es_alt": [
+        "Tengo una cita relevante."
+      ],
+      "nota": "Uso de rendez-vous",
+      "nativa": "J'ai un rencard.",
+      "nativa_es": "Tengo una cita (informal)."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quel est l'horaire aujourd'hui ?",
+      "es": "¿Cuál es el horario hoy?",
+      "es_alt": [
+        "¿Qué horario hay hoy?"
+      ],
+      "nota": "Pregunta de horarios comerciales",
+      "nativa": "C'est quoi l'horaire aujourd'hui ?",
+      "nativa_es": "¿Cuál es el horario hoy?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' (comenzar)",
+      "frase_con_hueco": "Je ___ à neuf heures.",
+      "infinitivo": "commencer",
+      "palabra_objetivo": "commence",
+      "solucion": "Je commence à neuf heures.",
+      "solucion_es": "Empiezo a las nueve.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Terminación en -e para la primera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (terminar)",
+      "frase_con_hueco": "Tu ___ tard le soir.",
+      "infinitivo": "finir",
+      "palabra_objetivo": "finis",
+      "solucion": "Tu finis tard le soir.",
+      "solucion_es": "Terminas tarde por la noche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo del segundo grupo, segunda persona con -s."
+    },
+    {
+      "prompt": "Conjuga para 'il' (abrir)",
+      "frase_con_hueco": "Le magasin ___ à huit heures.",
+      "infinitivo": "ouvrir",
+      "palabra_objetivo": "ouvre",
+      "solucion": "Le magasin ouvre à huit heures.",
+      "solucion_es": "La tienda abre a las ocho.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo irregular de tipo -rir que conjuga como un verbo en -er en singular."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (cerrar)",
+      "frase_con_hueco": "Nous ___ le bureau à midi.",
+      "infinitivo": "fermer",
+      "palabra_objetivo": "fermons",
+      "solucion": "Nous fermons le bureau à midi.",
+      "solucion_es": "Cerramos la oficina al mediodía.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural con la terminación -ons."
+    },
+    {
+      "prompt": "Conjuga para 'vous' (comenzar)",
+      "frase_con_hueco": "Vous ___ le travail tôt.",
+      "infinitivo": "commencer",
+      "palabra_objetivo": "commencez",
+      "solucion": "Vous commencez le travail tôt.",
+      "solucion_es": "Empezáis el trabajo temprano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural con la terminación -ez."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je commence à neuf heures.",
+      "orden": "Pásalo a la forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne commence pas à neuf heures.",
+      "solucion_es": "No empiezo a las nueve.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación envuelve al verbo conjugado con ne ... pas.",
+      "version_nativa": "Je commence pas à neuf heures.",
+      "version_nativa_es": "No empiezo a las nueve."
+    },
+    {
+      "base": "Tu finis tard.",
+      "orden": "Pásalo a pregunta con inversión o est-ce que",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que tu finis tard ?",
+      "solucion_es": "¿Terminas tarde?",
+      "soluciones_alternativas": [
+        "Tu finis tard ?"
+      ],
+      "nota_gramatical": "Se añade est-ce que al inicio para formular la pregunta.",
+      "version_nativa": "Tu finis tard ?",
+      "version_nativa_es": "¿Terminas tarde?"
+    },
+    {
+      "base": "Il ouvre le magasin.",
+      "orden": "Pásalo a la primera persona del plural (nous)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous ouvrons le magasin.",
+      "solucion_es": "Abrimos la tienda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de sujeto y conjugación correspondiente.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Le lundi, je travaille.",
+      "orden": "Cambia el día al martes (mardi)",
+      "etiqueta": "Sustitución",
+      "solucion": "Le mardi, je travaille.",
+      "solucion_es": "Los martes trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de un complemento de tiempo por otro.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y el verbo:",
+      "pasos": [
+        {
+          "prompt_es": "Empiezo a las ocho.",
+          "pista_es": "commencer (je)",
+          "solucion": "Je commence à huit heures.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú abres la tienda.",
+          "pista_es": "ouvrir (tu)",
+          "solucion": "Tu ouvres le magasin.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros terminamos tarde.",
+          "pista_es": "finir (nous)",
+          "solucion": "Nous finissons tard.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos cierran a medianoche.",
+          "pista_es": "fermer (ils)",
+          "solucion": "Ils ferment à minuit.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una tienda o consultando horarios de atención con un conocido.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta qué hora es",
+        "keywords": [
+          "heure"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica a qué hora abres o empiezas",
+        "keywords": [
+          "commencer",
+          "ouvrir"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona un día de la semana para una cita",
+        "keywords": [
+          "rendez-vous",
+          "lundi"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Il est quelle heure ?",
+    "turnos_locales": [
+      "Il est neuf heures.",
+      "Le magasin ouvre le lundi.",
+      "Parfait, à bientôt !"
+    ],
+    "ejemplo_nativo": "Il est neuf heures et le magasin ouvre le lundi à neuf heures.",
+    "ejemplo_nativo_es": "Son las nueve y la tienda abre el lunes a las nueve."
+  },
+  "nodos": [
+    {
+      "id": "fr-u11-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u11-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u11-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u11-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u11-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una tienda o consultando horarios de atención con un conocido.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta qué hora es",
+            "keywords": [
+              "heure"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica a qué hora abres o empiezas",
+            "keywords": [
+              "commencer",
+              "ouvrir"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona un día de la semana para una cita",
+            "keywords": [
+              "rendez-vous",
+              "lundi"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Il est quelle heure ?",
+        "turnos_locales": [
+          "Il est neuf heures.",
+          "Le magasin ouvre le lundi.",
+          "Parfait, à bientôt !"
+        ],
+        "ejemplo_nativo": "Il est neuf heures et le magasin ouvre le lundi à neuf heures.",
+        "ejemplo_nativo_es": "Son las nueve y la tienda abre el lunes a las nueve."
+      }
+    }
+  ]
+}
