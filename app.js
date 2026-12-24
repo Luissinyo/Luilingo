@@ -25,12 +25,14 @@ const SRS_INTERVALS_MS = {
 const UI_LANG_META = {
   es: { name: "Spanish", code: "ES", tts: "es-ES" },
   en: { name: "English", code: "EN", tts: "en-GB" },
+  fr: { name: "French (Français)", code: "FR", tts: "fr-FR" },
   cs: { name: "Czech (Čeština)", code: "CS", tts: "cs-CZ" }
 };
 
 const WEEK_DAY_LABELS = {
   es: ["L", "M", "X", "J", "V", "S", "D"],
   en: ["M", "T", "W", "T", "F", "S", "S"],
+  fr: ["L", "M", "M", "J", "V", "S", "D"],
   cs: ["P", "Ú", "S", "Č", "P", "S", "N"]
 };
 
@@ -48,6 +50,7 @@ const UI_STRINGS = {
     ph_write_here: "Escribe aquí...",
     btn_mic: "Pulsar y hablar",
     mic_ready: "Pulsa el micrófono para pronunciar",
+    mic_unavailable: "Micrófono no disponible.",
     btn_check: "Comprobar",
     native_label: "Nativo:",
     btn_continue: "Continuar",
@@ -65,6 +68,7 @@ const UI_STRINGS = {
     guide_title: "Guía de unidad",
     settings_title: "Ajustes",
     lbl_ui_lang: "Idioma de la interfaz",
+    lbl_support_lang: "Idioma de apoyo (inmersión)",
     lbl_theme: "Apariencia",
     theme_dark: "Modo oscuro",
     theme_light: "Modo claro",
@@ -81,7 +85,21 @@ const UI_STRINGS = {
     saved_ok: "Guardado",
     btn_cancel: "Cancelar",
     btn_accept: "Aceptar",
+    btn_close: "Cerrar",
+    btn_exit: "Salir",
     btn_guide: "Guía",
+    btn_view_guide: "Ver guía",
+    btn_mute_audio: "Silenciar audio",
+    btn_disable_mic: "Desactivar micrófono",
+    btn_test_voice: "Probar voz",
+    confirm_title: "Confirmar",
+    aria_target_lang: "Idioma objetivo",
+    aria_streak_cal: "Calendario de racha",
+    aria_built_sentence: "Frase construida",
+    aria_word_pool: "Fichas disponibles",
+    aria_mic: "Micrófono",
+    aria_prev_month: "Mes anterior",
+    aria_next_month: "Mes siguiente",
     skip_stage: "Saltar fase",
     skip_unit: "Saltar",
     start_node: "EMPEZAR",
@@ -101,9 +119,15 @@ const UI_STRINGS = {
     btn_force_update: "Actualizar app",
     active_words: "Activas:",
     mastered_words: "dominadas",
-    offline_ready: "Listo offline",
-    offline_save: "Guardar offline",
-    offline_update: "Actualizar offline",
+    offline_ready: "Curso guardado",
+    offline_save: "Guardar curso",
+    offline_update: "Actualizar curso",
+    local_mode: "Modo local",
+    err_connection: "Sin conexión en este momento.",
+    err_cache_unsupported: "Almacenamiento local no disponible.",
+    err_save_course: "No se pudo guardar el curso.",
+    err_load_catalog: "No se pudo cargar el catálogo de cursos.",
+    err_load_index: "No se pudo cargar el índice de este idioma.",
     btn_next: "Siguiente",
     srs_up_to_date: "Estás al día",
     srs_practice_all: "Repasar adelantado ({n})",
@@ -158,6 +182,7 @@ const UI_STRINGS = {
     stat_accuracy: "Precisión",
     stat_rounds: "Rondas",
     stat_new: "Nuevas",
+    badge_exercise: "Ejercicio",
     badge_match: "Emparejar",
     badge_match_audio: "Emparejar · Audio",
     badge_order: "Ordenar frase",
@@ -204,6 +229,7 @@ const UI_STRINGS = {
     ph_write_here: "Type here...",
     btn_mic: "Tap to speak",
     mic_ready: "Tap the mic to pronounce",
+    mic_unavailable: "Microphone unavailable.",
     btn_check: "Check",
     native_label: "Native:",
     btn_continue: "Continue",
@@ -221,6 +247,7 @@ const UI_STRINGS = {
     guide_title: "Unit guide",
     settings_title: "Settings",
     lbl_ui_lang: "Interface language",
+    lbl_support_lang: "Support language (immersion)",
     lbl_theme: "Appearance",
     theme_dark: "Dark mode",
     theme_light: "Light mode",
@@ -237,7 +264,21 @@ const UI_STRINGS = {
     saved_ok: "Saved",
     btn_cancel: "Cancel",
     btn_accept: "Confirm",
+    btn_close: "Close",
+    btn_exit: "Exit",
     btn_guide: "Guide",
+    btn_view_guide: "View guide",
+    btn_mute_audio: "Mute audio",
+    btn_disable_mic: "Disable microphone",
+    btn_test_voice: "Test voice",
+    confirm_title: "Confirm",
+    aria_target_lang: "Target language",
+    aria_streak_cal: "Streak calendar",
+    aria_built_sentence: "Built sentence",
+    aria_word_pool: "Available tiles",
+    aria_mic: "Microphone",
+    aria_prev_month: "Previous month",
+    aria_next_month: "Next month",
     skip_stage: "Skip stage",
     skip_unit: "Skip",
     start_node: "START",
@@ -257,9 +298,15 @@ const UI_STRINGS = {
     btn_force_update: "Update app",
     active_words: "Active:",
     mastered_words: "mastered",
-    offline_ready: "Offline ready",
-    offline_save: "Save offline",
-    offline_update: "Update offline",
+    offline_ready: "Course saved",
+    offline_save: "Save course",
+    offline_update: "Update course",
+    local_mode: "Local mode",
+    err_connection: "No connection right now.",
+    err_cache_unsupported: "Local storage is not available.",
+    err_save_course: "Could not save course.",
+    err_load_catalog: "Could not load course catalog.",
+    err_load_index: "Could not load this language's index.",
     btn_next: "Next",
     srs_up_to_date: "You're all caught up",
     srs_practice_all: "Practice ahead ({n})",
@@ -314,6 +361,7 @@ const UI_STRINGS = {
     stat_accuracy: "Accuracy",
     stat_rounds: "Rounds",
     stat_new: "New",
+    badge_exercise: "Exercise",
     badge_match: "Match",
     badge_match_audio: "Match · Audio",
     badge_order: "Arrange sentence",
@@ -360,6 +408,7 @@ const UI_STRINGS = {
     ph_write_here: "Piš zde...",
     btn_mic: "Klepni a mluv",
     mic_ready: "Klepni na mikrofon a vyslov",
+    mic_unavailable: "Mikrofon není dostupný.",
     btn_check: "Zkontrolovat",
     native_label: "Rodilý mluvčí:",
     btn_continue: "Pokračovat",
@@ -374,9 +423,10 @@ const UI_STRINGS = {
     filter_weak: "Slabá",
     filter_mastered: "Zvládnutá",
     btn_reset_progress: "Resetovat uložený postup",
-    guide_title: "Průvodce lekcí",
+    guide_title: "Průvodce jednotkou",
     settings_title: "Nastavení",
     lbl_ui_lang: "Jazyk rozhraní",
+    lbl_support_lang: "Pomocný jazyk (imerze)",
     lbl_theme: "Vzhled",
     theme_dark: "Tmavý režim",
     theme_light: "Světlý režim",
@@ -393,7 +443,21 @@ const UI_STRINGS = {
     saved_ok: "Uloženo",
     btn_cancel: "Zrušit",
     btn_accept: "Potvrdit",
+    btn_close: "Zavřít",
+    btn_exit: "Odejít",
     btn_guide: "Průvodce",
+    btn_view_guide: "Zobrazit průvodce",
+    btn_mute_audio: "Ztlumit zvuk",
+    btn_disable_mic: "Vypnout mikrofon",
+    btn_test_voice: "Otestovat hlas",
+    confirm_title: "Potvrdit",
+    aria_target_lang: "Cílový jazyk",
+    aria_streak_cal: "Kalendář řady",
+    aria_built_sentence: "Sestavená věta",
+    aria_word_pool: "Dostupné dílky",
+    aria_mic: "Mikrofon",
+    aria_prev_month: "Předchozí měsíc",
+    aria_next_month: "Další měsíc",
     skip_stage: "Přeskočit fázi",
     skip_unit: "Přeskočit",
     start_node: "ZAČÍT",
@@ -414,9 +478,15 @@ const UI_STRINGS = {
     btn_force_update: "Aktualizovat aplikaci",
     active_words: "Aktivní:",
     mastered_words: "zvládnuto",
-    offline_ready: "Připraveno offline",
-    offline_save: "Uložit offline",
-    offline_update: "Aktualizovat offline",
+    offline_ready: "Kurz uložen",
+    offline_save: "Uložit kurz",
+    offline_update: "Aktualizovat kurz",
+    local_mode: "Místní režim",
+    err_connection: "Momentálně bez připojení.",
+    err_cache_unsupported: "Místní úložiště není dostupné.",
+    err_save_course: "Kurz se nepodařilo uložit.",
+    err_load_catalog: "Nepodařilo se načíst katalog kurzů.",
+    err_load_index: "Nepodařilo se načíst obsah tohoto jazyka.",
     btn_next: "Další",
     srs_up_to_date: "Máš hotovo",
     srs_practice_all: "Procvičit dopředu ({n})",
@@ -471,6 +541,7 @@ const UI_STRINGS = {
     stat_accuracy: "Přesnost",
     stat_rounds: "Kola",
     stat_new: "Nová",
+    badge_exercise: "Cvičení",
     badge_match: "Párování",
     badge_match_audio: "Párování · Audio",
     badge_order: "Seřadit větu",
@@ -503,48 +574,227 @@ const UI_STRINGS = {
     node_conversacion: "Praktický rozhovor",
     ai_needed_i18n: "Přidej API klíč v Nastavení pro překlad obsahu kurzu.",
     translating_content: "Překládání obsahu..."
+  },
+  fr: {
+    tab_path: "Parcours",
+    tab_notebook: "Carnet",
+    tab_review: "Révision",
+    loading_lesson: "Chargement de la leçon...",
+    btn_hint: "Indice",
+    btn_listen: "Écouter",
+    btn_slow: "Lent",
+    wb_hint: "Ordonne les tuiles",
+    wb_clear: "Effacer",
+    ph_write_here: "Écris ici...",
+    btn_mic: "Appuyer pour parler",
+    mic_ready: "Appuie sur le micro pour prononcer",
+    mic_unavailable: "Microphone indisponible.",
+    btn_check: "Vérifier",
+    native_label: "Natif :",
+    btn_continue: "Continuer",
+    ph_chat: "Écris ou parle...",
+    btn_send: "Envoyer",
+    btn_finish_lesson: "Terminer la leçon",
+    nb_vocab: "Vocabulaire",
+    nb_grammar: "Verbes et règles",
+    nb_connectors: "Connecteurs",
+    ph_search: "Chercher un mot ou un sens...",
+    filter_all: "Tous",
+    filter_weak: "Fragiles",
+    filter_mastered: "Maîtrisés",
+    btn_reset_progress: "Réinitialiser la progression",
+    guide_title: "Guide de l'unité",
+    settings_title: "Paramètres",
+    lbl_ui_lang: "Langue de l'interface",
+    lbl_support_lang: "Langue de référence (immersion)",
+    lbl_theme: "Apparence",
+    theme_dark: "Mode sombre",
+    theme_light: "Mode clair",
+    lbl_tts_voice: "Voix de lecture de l'appareil",
+    auto_voice: "Automatique",
+    lbl_sfx: "Effets sonores",
+    lbl_backup: "Sauvegarde",
+    btn_export: "Exporter",
+    btn_import: "Importer",
+    lbl_ai_tutor: "Tuteur IA (Optionnel · Google AI Studio)",
+    desc_ai_tutor: "Active-le pour évaluer les phrases libres, discuter et traduire le contenu.",
+    btn_disable_ai: "Désactiver l'IA",
+    btn_save: "Enregistrer",
+    saved_ok: "Enregistré",
+    btn_cancel: "Annuler",
+    btn_accept: "Confirmer",
+    btn_close: "Fermer",
+    btn_exit: "Quitter",
+    btn_guide: "Guide",
+    btn_view_guide: "Voir le guide",
+    btn_mute_audio: "Couper le son",
+    btn_disable_mic: "Désactiver le micro",
+    btn_test_voice: "Tester la voix",
+    confirm_title: "Confirmer",
+    aria_target_lang: "Langue cible",
+    aria_streak_cal: "Calendrier de série",
+    aria_built_sentence: "Phrase construite",
+    aria_word_pool: "Tuiles disponibles",
+    aria_mic: "Microphone",
+    aria_prev_month: "Mois précédent",
+    aria_next_month: "Mois suivant",
+    skip_stage: "Passer la phase",
+    skip_unit: "Passer",
+    start_node: "DÉMARRER",
+    round_badge: "Série {a}/{b}",
+    continue_lesson_btn: "Continuer",
+    start_lesson_btn: "Commencer",
+    unit_completed_badge: "Terminée",
+    unit_active_badge: "En cours",
+    unit_locked_badge: "Verrouillée",
+    toggle_expand_nodes: "Voir les blocs",
+    toggle_collapse_nodes: "Masquer les blocs",
+    goal_today: "Objectif du jour : {a}/{b}",
+    day_one: "jour",
+    day_many: "jours",
+    streak_title: "Série · {days}",
+    streak_best: "Meilleure série : {days}",
+    btn_force_update: "Mettre à jour l'app",
+    active_words: "Actifs :",
+    mastered_words: "maîtrisés",
+    offline_ready: "Cours enregistré",
+    offline_save: "Enregistrer le cours",
+    offline_update: "Mettre à jour le cours",
+    local_mode: "Mode local",
+    err_connection: "Pas de connexion pour le moment.",
+    err_cache_unsupported: "Stockage local indisponible.",
+    err_save_course: "Impossible d'enregistrer le cours.",
+    err_load_catalog: "Impossible de charger le catalogue des cours.",
+    err_load_index: "Impossible de charger l'index de cette langue.",
+    btn_next: "Suivant",
+    srs_up_to_date: "Tu es à jour",
+    srs_practice_all: "Réviser en avance ({n})",
+    srs_empty: "Aucune carte en révision pour l'instant. Termine le premier bloc pour commencer.",
+    srs_session_done: "Révision terminée",
+    srs_remaining_due: "Il reste {n} carte(s) à renforcer.",
+    srs_review_remaining: "Réviser le reste ({n})",
+    srs_reviewed_count: "Révisées",
+    nb_empty_vocab: "Les nouveaux mots de cette langue apparaîtront ici.",
+    nb_empty_filter: "Aucun mot pour ce filtre.",
+    nb_empty_grammar: "Les verbes et règles de cette langue apparaîtront ici.",
+    nb_empty_connectors: "Aucun connecteur débloqué pour le moment.",
+    drill_weak_btn: "Pratiquer ces {n} mots fragiles",
+    drill_verbs_btn: "Pratiquer ces verbes",
+    box_label: "Boîte {n}",
+    exact_ok: "Exact",
+    almost_ok: "Presque · petite faute",
+    almost_accents: "Presque · vérifie les accents",
+    almost_accents_retry: "Vérifie les accents (à refaire)",
+    review_points: "Vérifie ces points",
+    rule_summary: "Voir la règle grammaticale",
+    rule_formula: "Formule",
+    rule_exception: "Attention",
+    node_completed_title: "Bloc terminé",
+    placement_passed_title: "Test réussi",
+    placement_passed_desc: "{u} unité(s) débloquée(s) et {w} mots enregistrés dans ton Carnet (Boîte 2).",
+    placement_failed_title: "Presque !",
+    placement_failed_desc: "Il te faut au moins {min}/{total} bonnes réponses pour passer. Réessaie ou révise les unités précédentes.",
+    placement_retry: "Réessayer le test",
+    placement_unavailable: "Pas assez d'exercices pour ce test.",
+    course_switcher_title: "Changer de cours",
+    btn_change_course: "Changer",
+    course_active_badge: "Actif",
+    course_progress_label: "Progression",
+    onboarding_badge: "Test de niveau",
+    onboarding_title: "Tu connais déjà un peu le {lang} ?",
+    onboarding_desc: "Fais un test optionnel de {n} questions pour démarrer au bon niveau, ou commence depuis le début.",
+    onboarding_start: "Évaluer mon niveau",
+    onboarding_skip: "Commencer à l'Unité 1",
+    initial_placement_title: "Niveau estimé prêt",
+    initial_placement_from_u1: "Nous te conseillons de commencer à l'Unité 1 pour bâtir des bases solides.",
+    initial_placement_unlocked: "Tu commenceras à {unit}. {u} unités précédentes débloquées et {w} mots enregistrés dans ton Carnet (Boîte 2).",
+    back_to_path: "Retour au Parcours",
+    next_round_btn: "Série suivante ({a}/{b})",
+    next_node_btn: "Bloc suivant : {title}",
+    nb_show_more: "Afficher plus ({n} restants)",
+    course_stat_words: "{n} mots",
+    course_stat_nodes: "{n} blocs",
+    course_stat_due: "{n} à réviser",
+    course_stat_new: "Non commencé",
+    diacritics_aria: "Caractères spéciaux ({lang})",
+    stat_accuracy: "Précision",
+    stat_rounds: "Séries",
+    stat_new: "Nouveaux",
+    badge_exercise: "Exercice",
+    badge_match: "Associer",
+    badge_match_audio: "Associer · Audio",
+    badge_order: "Ordonner la phrase",
+    badge_new_word: "Nouveau mot",
+    badge_listen: "Écoute",
+    badge_verb: "Conjuguer",
+    badge_cloze: "Compléter",
+    badge_transform: "Transformation",
+    badge_burst: "Rafale verbale",
+    badge_produce: "Produire une phrase",
+    badge_translate: "Traduire",
+    badge_dictation: "Dictée",
+    badge_speak: "Prononcer",
+    badge_build: "Construire",
+    badge_retry: "Révision",
+    prompt_match_text: "Associe chaque mot à sa signification :",
+    prompt_match_audio: "Écoute chaque audio et associe-le au mot écrit :",
+    prompt_listen_choose: "Écoute et choisis la bonne signification :",
+    prompt_order_in: "Ordonne en {lang} :",
+    prompt_express_in: "Exprime-le en {lang} :",
+    prompt_translate_base: "Traduis en français :",
+    prompt_listen_write: "Écoute et écris en {lang} :",
+    prompt_read_speak: "Lis et répète à voix haute :",
+    prompt_translate_to: "Traduis en {lang} :",
+    prompt_produce_in: "Produis en {lang} :",
+    node_bloque_1: "Bloc 1 · Base",
+    node_bloque_2: "Bloc 2 · Structures",
+    node_bloque_3: "Bloc 3 · Connexion",
+    node_contexto: "Fluidité et Voix",
+    node_conversacion: "Dialogue pratique",
+    ai_needed_i18n: "Active ta clé API dans Paramètres pour traduire aussi le contenu du cours.",
+    translating_content: "Traduction du contenu..."
   }
 };
 
 const COURSE_LANG_NAMES = {
-  en: { es: "Inglés", en: "English", cs: "Angličtina" },
-  cs: { es: "Checo", en: "Czech", cs: "Čeština" },
-  fr: { es: "Francés", en: "French", cs: "Francouzština" },
-  de: { es: "Alemán", en: "German", cs: "Němčina" },
-  it: { es: "Italiano", en: "Italian", cs: "Italština" },
-  pt: { es: "Portugués", en: "Portuguese", cs: "Portugalština" }
+  en: { es: "Inglés", en: "English", fr: "Anglais", cs: "Angličtina" },
+  cs: { es: "Checo", en: "Czech", fr: "Tchèque", cs: "Čeština" },
+  fr: { es: "Francés", en: "French", fr: "Français", cs: "Francouzština" },
+  de: { es: "Alemán", en: "German", fr: "Allemand", cs: "Němčina" },
+  it: { es: "Italiano", en: "Italian", fr: "Italien", cs: "Italština" },
+  pt: { es: "Portugués", en: "Portuguese", fr: "Portugais", cs: "Portugalština" }
 };
 
 const GRAMMAR_META_I18N = {
-  "presente": { en: "Present", cs: "Přítomný čas" },
-  "pasado": { en: "Past", cs: "Minulý čas" },
-  "futuro": { en: "Future", cs: "Budoucí čas" },
-  "sustantivo": { en: "Noun", cs: "Podstatné jméno" },
-  "verbo": { en: "Verb", cs: "Sloveso" },
-  "adjetivo": { en: "Adjective", cs: "Přídavné jméno" },
-  "adverbio": { en: "Adverb", cs: "Příslovce" },
-  "preposición": { en: "Preposition", cs: "Předložka" },
-  "conector": { en: "Connector", cs: "Spojka" },
-  "pronombre": { en: "Pronoun", cs: "Zájmeno" },
-  "artículo": { en: "Article", cs: "Člen" },
-  "determinante": { en: "Determiner", cs: "Determinant" },
-  "expresión": { en: "Expression", cs: "Výraz" },
-  "saludo": { en: "Greeting", cs: "Pozdrav" },
-  "vocabulario": { en: "Vocabulary", cs: "Slovíčko" },
-  "descubierta": { en: "Discovered", cs: "Objeveno" }
+  "presente": { en: "Present", fr: "Présent", cs: "Přítomný čas" },
+  "pasado": { en: "Past", fr: "Passé", cs: "Minulý čas" },
+  "futuro": { en: "Future", fr: "Futur", cs: "Budoucí čas" },
+  "sustantivo": { en: "Noun", fr: "Nom", cs: "Podstatné jméno" },
+  "verbo": { en: "Verb", fr: "Verbe", cs: "Sloveso" },
+  "adjetivo": { en: "Adjective", fr: "Adjectif", cs: "Přídavné jméno" },
+  "adverbio": { en: "Adverb", fr: "Adverbe", cs: "Příslovce" },
+  "preposición": { en: "Preposition", fr: "Préposition", cs: "Předložka" },
+  "conector": { en: "Connector", fr: "Connecteur", cs: "Spojka" },
+  "pronombre": { en: "Pronoun", fr: "Pronom", cs: "Zájmeno" },
+  "artículo": { en: "Article", fr: "Article", cs: "Člen" },
+  "determinante": { en: "Determiner", fr: "Déterminant", cs: "Determinant" },
+  "expresión": { en: "Expression", fr: "Expression", cs: "Výraz" },
+  "saludo": { en: "Greeting", fr: "Salutation", cs: "Pozdrav" },
+  "vocabulario": { en: "Vocabulary", fr: "Vocabulaire", cs: "Slovíčko" },
+  "descubierta": { en: "Discovered", fr: "Découvert", cs: "Objeveno" }
 };
 
 const PERSON_GLOSS_I18N = {
-  "yo": { en: "I", cs: "já" },
-  "tú/usted": { en: "you", cs: "ty/vy" },
-  "tú": { en: "you", cs: "ty" },
-  "él": { en: "he", cs: "on" },
-  "ella": { en: "she", cs: "ona" },
-  "ello/cosa": { en: "it", cs: "to/ono" },
-  "nosotros": { en: "we", cs: "my" },
-  "vosotros": { en: "you pl.", cs: "vy" },
-  "ellos": { en: "they", cs: "oni" },
-  "ellos/ellas": { en: "they", cs: "oni/ony" }
+  "yo": { en: "I", fr: "je", cs: "já" },
+  "tú/usted": { en: "you", fr: "tu/vous", cs: "ty/vy" },
+  "tú": { en: "you", fr: "tu", cs: "ty" },
+  "él": { en: "he", fr: "il", cs: "on" },
+  "ella": { en: "she", fr: "elle", cs: "ona" },
+  "ello/cosa": { en: "it", fr: "cela", cs: "to/ono" },
+  "nosotros": { en: "we", fr: "nous", cs: "my" },
+  "vosotros": { en: "you pl.", fr: "vous", cs: "vy" },
+  "ellos": { en: "they", fr: "ils", cs: "oni" },
+  "ellos/ellas": { en: "they", fr: "ils/elles", cs: "oni/ony" }
 };
 
 const SRS_FALLBACKS_BY_UI = {
@@ -555,6 +805,10 @@ const SRS_FALLBACKS_BY_UI = {
   en: {
     sentences: ["The weather is nice today.", "I need some water.", "She works in an office.", "I am not tired today.", "Where are you from?", "I really like this city."],
     words: ["water", "coffee", "time", "to work", "to need", "today", "near", "friend"]
+  },
+  fr: {
+    sentences: ["Il fait beau aujourd'hui.", "J'ai besoin d'un peu d'eau.", "Elle travaille dans un bureau.", "Je ne suis pas fatigué aujourd'hui.", "D'où viens-tu ?", "J'aime beaucoup cette ville."],
+    words: ["eau", "café", "temps", "travailler", "avoir besoin", "aujourd'hui", "près", "ami"]
   },
   cs: {
     sentences: ["Dnes je hezké počasí.", "Potřebuji trochu vody.", "Pracuje v kanceláři.", "Dnes nejsem unavený.", "Odkud jsi?", "Toto město se mi moc líbí."],
@@ -673,12 +927,16 @@ const COMMON_GLOSSARIES_BY_LANG = {
 
 const state = {
   uiLang: localStorage.getItem("lc_ui_lang") || "es",
+  supportLang: localStorage.getItem("lc_support_lang") || "es",
   uiTheme: localStorage.getItem("lc_ui_theme") || "dark",
   contentDict: {},
   catalog: [],
   activeCourseBase: "",
+  rawCourse: null,
   course: null,
+  rawUnitCache: {},
   unitCache: {},
+  overlayCache: {},
   isCourseOfflineReady: false,
   isOfflineOutdated: false,
   isDownloadingOffline: false,
@@ -832,6 +1090,7 @@ const el = {
   guideModalBody: document.getElementById("guide-modal-body"),
   aiModal: document.getElementById("ai-modal"),
   uiLangSelect: document.getElementById("ui-lang-select"),
+  supportLangSelect: document.getElementById("support-lang-select"),
   uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
@@ -987,18 +1246,38 @@ const STATIC_COURSE_I18N = {
   "Comparar opciones, ciudades y precios (lepší, horší, větší, menší, levnější, dražší + než).": { en: "Compare options, cities, and prices (lepší, horší, větší, levnější + než).", cs: "Porovnávej možnosti, města a ceny pomocí druhého stupně." }
 };
 
+function getActiveCourseLang(courseObj = null) {
+  const src = courseObj || state.course || state.rawCourse;
+  const fromCode = String(src?.idioma_codigo || "").split("-")[0].toLowerCase();
+  if (fromCode) return fromCode;
+  const fromBase = String(state.activeCourseBase || "").split("/").pop().slice(0, 2).toLowerCase();
+  return fromBase || "en";
+}
+
+function getEffectiveContentLang(courseObj = null) {
+  const courseLang = getActiveCourseLang(courseObj);
+  if (state.uiLang !== courseLang) return state.uiLang;
+  // Inmersión (uiLang === courseLang): nunca traducir un curso a sí mismo (evita stůl -> stůl).
+  const sup = (state.supportLang || "es").toLowerCase();
+  if (sup && sup !== courseLang) return sup;
+  return courseLang === "es" ? "en" : "es";
+}
+
 function trContent(text = "") {
-  if (!text || state.uiLang === "es") return text;
+  const contentLang = getEffectiveContentLang();
+  if (!text || contentLang === "es") return text;
   const key = String(text).trim();
-  const staticHit = STATIC_COURSE_I18N[key]?.[state.uiLang];
+  const staticHit = STATIC_COURSE_I18N[key]?.[contentLang];
   const translated = staticHit || state.contentDict[key] || text;
-  return normalizeLocalizedText(translated, state.uiLang);
+  return normalizeLocalizedText(translated, contentLang);
 }
 
 function getLocalizedField(obj, field, i18nField) {
   if (!obj) return "";
+  const contentLang = getEffectiveContentLang();
+  if (contentLang === "es") return obj[field] || "";
   const map = obj[i18nField];
-  const direct = map && typeof map === "object" ? map[state.uiLang] : "";
+  const direct = map && typeof map === "object" ? map[contentLang] : "";
   if (typeof direct === "string" && direct.trim()) return direct.trim();
   return trContent(obj[field] || "");
 }
@@ -1016,8 +1295,225 @@ function getLocalizedUnitDesc(unit) {
   return getLocalizedField(unit, "descripcion", "descripcion_i18n");
 }
 
+function cloneJsonSafe(obj) {
+  if (obj === null || typeof obj !== "object") return obj;
+  try {
+    return structuredClone(obj);
+  } catch (e) {
+    return JSON.parse(JSON.stringify(obj));
+  }
+}
+
+async function fetchOverlayJson(basePath, lang, fileName) {
+  if (!basePath || !lang || lang === "es" || !fileName) return null;
+  const cacheKey = `${basePath}:${lang}:${fileName}`;
+  if (Object.prototype.hasOwnProperty.call(state.overlayCache, cacheKey)) {
+    return state.overlayCache[cacheKey];
+  }
+  try {
+    const res = await fetch(`./${basePath}/i18n/${lang}/${fileName}`, { cache: "no-cache" });
+    if (!res.ok) {
+      state.overlayCache[cacheKey] = null;
+      return null;
+    }
+    const data = await res.json();
+    state.overlayCache[cacheKey] = (data && typeof data === "object") ? data : null;
+    return state.overlayCache[cacheKey];
+  } catch (e) {
+    state.overlayCache[cacheKey] = null;
+    return null;
+  }
+}
+
+function aplicarTraduccionCurso(rawCourse, overlayIndex) {
+  if (!rawCourse || typeof rawCourse !== "object") return rawCourse;
+  const out = cloneJsonSafe(rawCourse);
+  if (!overlayIndex || typeof overlayIndex !== "object") return out;
+
+  const ovSecs = Array.isArray(overlayIndex.secciones) ? overlayIndex.secciones : [];
+  const ovUnitById = new Map();
+  ovSecs.forEach(s => {
+    (s?.unidades || []).forEach(u => {
+      if (u && u.id) ovUnitById.set(u.id, u);
+    });
+  });
+
+  (out.secciones || []).forEach((sec, sIdx) => {
+    const ovSec = ovSecs[sIdx] || ovSecs.find(s => s && s.id && s.id === sec.id);
+    if (ovSec?.titulo) sec.titulo = ovSec.titulo;
+    (sec.unidades || []).forEach((u, uIdx) => {
+      const ovU = ovUnitById.get(u.id) || ovSec?.unidades?.[uIdx];
+      if (!ovU) return;
+      if (ovU.titulo) u.titulo = ovU.titulo;
+      if (ovU.descripcion || ovU.subtitulo) u.descripcion = ovU.descripcion || ovU.subtitulo;
+    });
+  });
+
+  const ovGloss = overlayIndex.glosario_base || overlayIndex.glosario_global;
+  if (ovGloss && typeof ovGloss === "object" && out.glosario_base) {
+    Object.keys(ovGloss).forEach(k => {
+      const ovG = ovGloss[k];
+      if (!ovG || !out.glosario_base[k]) return;
+      if (typeof ovG === "string") {
+        out.glosario_base[k].traduccion = ovG;
+      } else if (typeof ovG === "object") {
+        if (ovG.traduccion) out.glosario_base[k].traduccion = ovG.traduccion;
+        if (ovG.categoria) out.glosario_base[k].categoria = ovG.categoria;
+        if (ovG.ejemplo_es) out.glosario_base[k].ejemplo_es = ovG.ejemplo_es;
+      }
+    });
+  }
+
+  return out;
+}
+
+function aplicarTraduccionUnidad(rawUnit, overlayUnit) {
+  if (!rawUnit || typeof rawUnit !== "object") return rawUnit;
+  const out = cloneJsonSafe(rawUnit);
+  if (!overlayUnit || typeof overlayUnit !== "object") return out;
+
+  if (overlayUnit.etapa_titulo) out.etapa_titulo = overlayUnit.etapa_titulo;
+  if (overlayUnit.titulo) out.titulo = overlayUnit.titulo;
+  if (overlayUnit.descripcion || overlayUnit.subtitulo) {
+    out.descripcion = overlayUnit.descripcion || overlayUnit.subtitulo;
+  }
+
+  const ovTeo = overlayUnit.teoria || overlayUnit.gramatica;
+  if (ovTeo && typeof ovTeo === "object" && out.teoria) {
+    if (ovTeo.regla_clave) out.teoria.regla_clave = ovTeo.regla_clave;
+    if (Array.isArray(ovTeo.reglas_bloque) && Array.isArray(out.teoria.reglas_bloque)) {
+      out.teoria.reglas_bloque.forEach((rb, i) => {
+        const ovRb = ovTeo.reglas_bloque[i];
+        if (!ovRb) return;
+        if (ovRb.titulo) rb.titulo = ovRb.titulo;
+        if (ovRb.formula) rb.formula = ovRb.formula;
+        if (Array.isArray(ovRb.ejemplos) && ovRb.ejemplos.length) rb.ejemplos = ovRb.ejemplos;
+        if (typeof ovRb.excepcion === "string") rb.excepcion = ovRb.excepcion;
+      });
+    }
+    if (Array.isArray(ovTeo.conectores) && Array.isArray(out.teoria.conectores)) {
+      out.teoria.conectores.forEach((c, i) => {
+        const ovC = ovTeo.conectores[i];
+        if (ovC?.funcion) c.funcion = ovC.funcion;
+      });
+    }
+  }
+
+  if (Array.isArray(overlayUnit.verbos) && Array.isArray(out.verbos)) {
+    out.verbos.forEach((vb, i) => {
+      const ovVb = overlayUnit.verbos[i];
+      if (!ovVb) return;
+      if (ovVb.traduccion) vb.traduccion = ovVb.traduccion;
+      if (ovVb.tiempo) vb.tiempo = ovVb.tiempo;
+      if (Array.isArray(ovVb.formas) && Array.isArray(vb.formas)) {
+        vb.formas.forEach((f, j) => {
+          const ovF = ovVb.formas[j];
+          if (!ovF) return;
+          if (ovF.persona) f.persona = ovF.persona;
+          if (ovF.ejemplo_es) f.ejemplo_es = ovF.ejemplo_es;
+        });
+      }
+    });
+  }
+
+  if (Array.isArray(overlayUnit.vocabulario) && Array.isArray(out.vocabulario)) {
+    out.vocabulario.forEach((v, i) => {
+      const ovV = overlayUnit.vocabulario[i];
+      if (!ovV) return;
+      if (ovV.traduccion) v.traduccion = ovV.traduccion;
+      if (ovV.categoria) v.categoria = ovV.categoria;
+      if (typeof ovV.genero === "string" && ovV.genero) v.genero = ovV.genero;
+      if (ovV.ejemplo_es) v.ejemplo_es = ovV.ejemplo_es;
+    });
+  }
+
+  if (overlayUnit.glosario_extra && typeof overlayUnit.glosario_extra === "object" && out.glosario_extra) {
+    Object.keys(overlayUnit.glosario_extra).forEach(k => {
+      const ovG = overlayUnit.glosario_extra[k];
+      if (!ovG || !out.glosario_extra[k]) return;
+      if (typeof ovG === "string") out.glosario_extra[k].traduccion = ovG;
+      else if (ovG.traduccion) out.glosario_extra[k].traduccion = ovG.traduccion;
+    });
+  }
+
+  if (Array.isArray(overlayUnit.frases) && Array.isArray(out.frases)) {
+    out.frases.forEach((f, i) => {
+      const ovF = overlayUnit.frases[i];
+      if (!ovF) return;
+      if (ovF.es) f.es = ovF.es;
+      if (Array.isArray(ovF.es_alt)) f.es_alt = ovF.es_alt;
+      if (typeof ovF.nota === "string" && ovF.nota) f.nota = ovF.nota;
+      if (typeof ovF.nativa_es === "string" && ovF.nativa_es) f.nativa_es = ovF.nativa_es;
+    });
+  }
+
+  if (Array.isArray(overlayUnit.ejercicios_verbo) && Array.isArray(out.ejercicios_verbo)) {
+    out.ejercicios_verbo.forEach((ev, i) => {
+      const ovEv = overlayUnit.ejercicios_verbo[i];
+      if (!ovEv) return;
+      if (ovEv.prompt) ev.prompt = ovEv.prompt;
+      if (ovEv.solucion_es) ev.solucion_es = ovEv.solucion_es;
+      if (ovEv.nota_gramatical) ev.nota_gramatical = ovEv.nota_gramatical;
+    });
+  }
+
+  if (Array.isArray(overlayUnit.transformaciones) && Array.isArray(out.transformaciones)) {
+    out.transformaciones.forEach((tr, i) => {
+      const ovTr = overlayUnit.transformaciones[i];
+      if (!ovTr) return;
+      if (ovTr.orden) tr.orden = ovTr.orden;
+      if (ovTr.etiqueta) tr.etiqueta = ovTr.etiqueta;
+      if (ovTr.solucion_es) tr.solucion_es = ovTr.solucion_es;
+      if (ovTr.nota_gramatical) tr.nota_gramatical = ovTr.nota_gramatical;
+      if (ovTr.version_nativa_es) tr.version_nativa_es = ovTr.version_nativa_es;
+    });
+  }
+
+  if (Array.isArray(overlayUnit.rafagas) && Array.isArray(out.rafagas)) {
+    out.rafagas.forEach((rf, i) => {
+      const ovRf = overlayUnit.rafagas[i];
+      if (!ovRf) return;
+      if (ovRf.titulo_rafaga) rf.titulo_rafaga = ovRf.titulo_rafaga;
+      if (Array.isArray(ovRf.pasos) && Array.isArray(rf.pasos)) {
+        rf.pasos.forEach((p, j) => {
+          const ovP = ovRf.pasos[j];
+          if (!ovP) return;
+          if (ovP.prompt_es) p.prompt_es = ovP.prompt_es;
+          if (ovP.pista_es) p.pista_es = ovP.pista_es;
+          if (ovP.version_nativa_es) p.version_nativa_es = ovP.version_nativa_es;
+        });
+      }
+    });
+  }
+
+  if (overlayUnit.conversacion && typeof overlayUnit.conversacion === "object" && out.conversacion) {
+    const ovConv = overlayUnit.conversacion;
+    if (ovConv.contexto_es) out.conversacion.contexto_es = ovConv.contexto_es;
+    if (ovConv.ejemplo_nativo_es) out.conversacion.ejemplo_nativo_es = ovConv.ejemplo_nativo_es;
+    if (Array.isArray(ovConv.misiones) && Array.isArray(out.conversacion.misiones)) {
+      out.conversacion.misiones.forEach((m, i) => {
+        const ovM = ovConv.misiones[i];
+        if (ovM?.texto) m.texto = ovM.texto;
+      });
+    }
+  }
+
+  return out;
+}
+
+async function refreshActiveCourseLocalization() {
+  if (!state.rawCourse) return;
+  const contentLang = getEffectiveContentLang(state.rawCourse);
+  const overlayIndex = contentLang !== "es"
+    ? await fetchOverlayJson(state.activeCourseBase, contentLang, "index.json")
+    : null;
+  state.course = aplicarTraduccionCurso(state.rawCourse, overlayIndex);
+  state.unitCache = {};
+  state.contentDict = loadContentDict(contentLang);
+}
+
 async function ensureContentTranslations(texts = []) {
-  const targetLang = state.uiLang;
+  const targetLang = getEffectiveContentLang();
   if (targetLang === "es") return false;
   state.contentDict = loadContentDict(targetLang);
 
@@ -1096,21 +1592,25 @@ function collectUnitTranslatableTexts(unit) {
 }
 
 async function syncAllVisibleTranslations(showHintIfNoKey = false) {
-  state.contentDict = loadContentDict(state.uiLang);
-  if (state.uiLang === "es") return;
+  const targetLang = getEffectiveContentLang();
+  state.contentDict = loadContentDict(targetLang);
+  if (targetLang === "es") return;
   if (!hasAI()) {
     if (showHintIfNoKey) showToast(t("ai_needed_i18n"), "warn", 3800);
     return;
   }
 
+  const hasIndexOverlay = Boolean(state.overlayCache[`${state.activeCourseBase}:${targetLang}:index.json`]);
   const texts = [];
-  (state.course?.secciones || []).forEach(sec => {
-    if (!sec.etapa_titulo_i18n?.[state.uiLang]) texts.push(sec.titulo);
-    (sec.unidades || []).forEach(u => {
-      if (!u.titulo_i18n?.[state.uiLang]) texts.push(u.titulo);
-      if (u.descripcion && !u.descripcion_i18n?.[state.uiLang]) texts.push(u.descripcion);
+  if (!hasIndexOverlay) {
+    (state.course?.secciones || []).forEach(sec => {
+      if (!sec.etapa_titulo_i18n?.[targetLang]) texts.push(sec.titulo);
+      (sec.unidades || []).forEach(u => {
+        if (!u.titulo_i18n?.[targetLang]) texts.push(u.titulo);
+        if (u.descripcion && !u.descripcion_i18n?.[targetLang]) texts.push(u.descripcion);
+      });
     });
-  });
+  }
   state.vocabList.forEach(v => texts.push(v.traduccion, v.ejemplo_es));
   state.srsCards.forEach(c => texts.push(c.spanish, c.ejemplo_es));
   state.notebook.forEach(n => {
@@ -1211,7 +1711,15 @@ function applyTranslations() {
   document.querySelectorAll("[data-i18n-placeholder]").forEach(node => {
     node.placeholder = t(node.dataset.i18nPlaceholder);
   });
+  document.querySelectorAll("[data-i18n-title]").forEach(node => {
+    node.title = t(node.dataset.i18nTitle);
+  });
+  document.querySelectorAll("[data-i18n-aria]").forEach(node => {
+    node.setAttribute("aria-label", t(node.dataset.i18nAria));
+  });
   refreshCourseSelectorLabels();
+  updateTopbarStreak();
+  syncOfflineButtonInSettings();
 }
 
 let swRefreshing = false;
@@ -1288,7 +1796,7 @@ async function purgeCourseUnitCache(courseBase = "") {
 
 async function forceAppUpdate() {
   if (forceUpdateInProgress) return;
-  if (!navigator.onLine) return showToast("Offline", "warn");
+  if (!navigator.onLine) return showToast(t("err_connection"), "warn");
 
   forceUpdateInProgress = true;
   const btn = document.getElementById("btn-force-update");
@@ -1394,7 +1902,7 @@ async function loadCatalogAndActiveCourse() {
     el.langSelector.value = targetBase;
     await loadCourseIndex(targetBase, preloadedCourse);
   } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar idiomas/cursos.json.</p>`;
+    el.roadmapContainer.innerHTML = `<p class="empty-state">${escapeHtml(t("err_load_catalog"))}</p>`;
   }
 }
 
@@ -1511,16 +2019,19 @@ function scheduleActiveUnitsPrefetch() {
 async function loadCourseIndex(basePath, preloadedCourse = null) {
   state.activeCourseBase = basePath.replace(/\/$/, "");
   localStorage.setItem("lc_active_course_dir", state.activeCourseBase);
+  state.rawUnitCache = {};
   state.unitCache = {};
 
   try {
     if (preloadedCourse && typeof preloadedCourse === "object") {
-      state.course = preloadedCourse;
+      state.rawCourse = preloadedCourse;
     } else {
       const res = await fetch(`./${state.activeCourseBase}/index.json`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      state.course = await res.json();
+      state.rawCourse = await res.json();
     }
+
+    await refreshActiveCourseLocalization();
 
     // Si cambió version_curso respecto a la última versión cacheada, purga u*.json obsoletas en SWR
     const cacheVerKey = `lc_swr_ver_${state.activeCourseBase}`;
@@ -1565,7 +2076,7 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
     });
     scheduleActiveUnitsPrefetch();
   } catch (e) {
-    el.roadmapContainer.innerHTML = `<p class="empty-state">No se pudo cargar el índice de este idioma.</p>`;
+    el.roadmapContainer.innerHTML = `<p class="empty-state">${escapeHtml(t("err_load_index"))}</p>`;
   }
 }
 
@@ -1574,20 +2085,31 @@ function getUnitFileUrl(unitMeta) {
 }
 
 async function loadUnitData(unitMeta) {
+  const contentLang = getEffectiveContentLang();
+  const cacheKey = `${unitMeta.id}:${contentLang}`;
   let merged = unitMeta;
   if (unitMeta.archivo) {
-    if (state.unitCache[unitMeta.id]) {
-      merged = state.unitCache[unitMeta.id];
+    if (state.unitCache[cacheKey]) {
+      merged = state.unitCache[cacheKey];
     } else {
-      const url = getUnitFileUrl(unitMeta);
-      const res = await fetch(url);
-      if (!res.ok) throw new Error(`No se pudo descargar ${unitMeta.archivo}`);
-      const fullData = await res.json();
-      merged = { ...unitMeta, ...fullData };
-      state.unitCache[unitMeta.id] = merged;
+      let rawUnit = state.rawUnitCache[unitMeta.id];
+      if (!rawUnit) {
+        const url = getUnitFileUrl(unitMeta);
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        rawUnit = await res.json();
+        state.rawUnitCache[unitMeta.id] = rawUnit;
+      }
+      const overlayUnit = contentLang !== "es"
+        ? await fetchOverlayJson(state.activeCourseBase, contentLang, unitMeta.archivo)
+        : null;
+      const localizedUnit = aplicarTraduccionUnidad(rawUnit, overlayUnit);
+      merged = { ...unitMeta, ...localizedUnit };
+      state.unitCache[cacheKey] = merged;
     }
   }
-  if (state.uiLang !== "es") {
+  const hasUnitOverlay = Boolean(unitMeta.archivo && state.overlayCache[`${state.activeCourseBase}:${contentLang}:${unitMeta.archivo}`]);
+  if (contentLang !== "es" && !hasUnitOverlay) {
     await ensureContentTranslations(collectUnitTranslatableTexts(merged));
   }
   return merged;
@@ -1616,7 +2138,7 @@ async function checkOfflineStatus() {
 
 async function downloadCourseOffline() {
   if (state.isDownloadingOffline || !state.course) return;
-  if (!("caches" in window)) return showToast("Offline no soportado.", "warn");
+  if (!("caches" in window)) return showToast(t("err_cache_unsupported"), "warn");
 
   const unitMetas = getFixedCourseUnitMetas().filter(u => u.archivo);
   const urls = ["./idiomas/cursos.json", `./${state.activeCourseBase}/index.json`, ...unitMetas.map(getUnitFileUrl)];
@@ -1646,7 +2168,7 @@ async function downloadCourseOffline() {
     state.isOfflineOutdated = false;
     showToast(t("offline_ready"), "ok", 2000);
   } catch (e) {
-    showToast("Error offline.", "err");
+    showToast(t("err_save_course"), "err");
   } finally {
     state.isDownloadingOffline = false;
     renderRoadmap();
@@ -1811,7 +2333,7 @@ function renderStreakCalendar() {
   if (titleEl) titleEl.textContent = t("streak_title", { days: formatDays(daily.streak) });
   if (bestEl) bestEl.textContent = t("streak_best", { days: formatDays(daily.bestStreak) });
 
-  const localeMap = { es: "es-ES", en: "en-US", cs: "cs-CZ" };
+  const localeMap = { es: "es-ES", en: "en-US", fr: "fr-FR", cs: "cs-CZ" };
   const locale = localeMap[state.uiLang] || "es-ES";
   const year = streakCalViewDate.getFullYear();
   const month = streakCalViewDate.getMonth();
@@ -2047,7 +2569,7 @@ function showToast(msg, type = "info", duration = 2800) {
   }, duration);
 }
 
-function showConfirmModal(message, title = "Confirmar") {
+function showConfirmModal(message, title = t("confirm_title")) {
   return new Promise((resolve) => {
     const modal = document.getElementById("confirm-modal");
     const titleEl = document.getElementById("confirm-modal-title");
@@ -3059,7 +3581,7 @@ async function openUnitGuide(unitMeta) {
     `;
     el.guideModal.classList.remove("hidden");
   } catch (e) {
-    showToast("Offline", "warn");
+    showToast(t("err_connection"), "warn");
   }
 }
 
@@ -4058,7 +4580,7 @@ async function runPlacementTest(priorUnitMetas, targetSectionIndex, targetUnitId
     renderCurrentExercise();
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Offline", "warn");
+    showToast(t("err_connection"), "warn");
     exitLesson();
   }
 }
@@ -4189,7 +4711,7 @@ async function runInitialPlacementTest() {
     renderCurrentExercise();
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Offline", "warn");
+    showToast(t("err_connection"), "warn");
     exitLesson();
   }
 }
@@ -4336,7 +4858,7 @@ async function startNode(unitMeta, nodeMeta) {
     }
   } catch (e) {
     el.lessonLoading.classList.add("hidden");
-    showToast("Offline", "warn");
+    showToast(t("err_connection"), "warn");
     exitLesson();
   }
 }
@@ -5164,7 +5686,7 @@ function toggleChatMic() {
 
 function startRecognitionInstance(onResultText, onStartUI, onEndUI) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) { onEndUI("Micrófono no disponible."); return; }
+  if (!SR) { onEndUI(t("mic_unavailable")); return; }
   try {
     if (state.activeRecognition) state.activeRecognition.abort();
     const rec = new SR();
@@ -5722,7 +6244,7 @@ async function checkAnswer() {
       return;
     } catch (err) {
       console.warn("Fallback offline local:", err);
-      showToast("Offline", "warn", 1800);
+      showToast(t("err_connection"), "warn", 1800);
     }
   }
 
@@ -6011,12 +6533,22 @@ function buildSRSClozeData(card) {
   return null;
 }
 
+function getLocalizedCardMeaning(card) {
+  if (!card) return "";
+  const gloss = state.course?.glosario_base || {};
+  const key = String(card.target || "").trim().toLowerCase();
+  if (key && gloss[key]?.traduccion) return gloss[key].traduccion;
+  return trContent(card.spanish);
+}
+
 function getSRSDistractors(card) {
   const targetWords = card.target.trim().split(/\s+/).length;
   const isSentence = card.tipo === "frase" || targetWords >= 3;
-  const correctLocalized = trContent(card.spanish);
+  const correctLocalized = getLocalizedCardMeaning(card);
   const correctNorm = normalize(correctLocalized);
-  const fallbacks = SRS_FALLBACKS_BY_UI[state.uiLang] || SRS_FALLBACKS_BY_UI.es;
+  const contentLang = getEffectiveContentLang();
+  const fallbacks = SRS_FALLBACKS_BY_UI[contentLang] || SRS_FALLBACKS_BY_UI[state.uiLang] || SRS_FALLBACKS_BY_UI.es;
+  const gloss = state.course?.glosario_base || {};
 
   if (isSentence) {
     const sentencePool = [];
@@ -6029,8 +6561,11 @@ function getSRSDistractors(card) {
         sentencePool.push(clean);
       }
     };
-    state.srsCards.forEach(c => { if (c.tipo === "frase") pushSent(trContent(c.spanish)); });
-    state.vocabList.forEach(v => pushSent(trContent(v.ejemplo_es)));
+    state.srsCards.forEach(c => { if (c.tipo === "frase") pushSent(getLocalizedCardMeaning(c)); });
+    state.vocabList.forEach(v => {
+      const g = gloss[String(v.palabra || "").trim().toLowerCase()];
+      pushSent(g?.ejemplo_es || trContent(v.ejemplo_es));
+    });
     fallbacks.sentences.forEach(pushSent);
     return shuffle(sentencePool).slice(0, 2);
   }
@@ -6045,7 +6580,10 @@ function getSRSDistractors(card) {
       wordPool.push(clean);
     }
   };
-  state.vocabList.forEach(v => pushWord(trContent(v.traduccion)));
+  state.vocabList.forEach(v => {
+    const g = gloss[String(v.palabra || "").trim().toLowerCase()];
+    pushWord(g?.traduccion || trContent(v.traduccion));
+  });
   fallbacks.words.forEach(pushWord);
   return shuffle(wordPool).slice(0, 2);
 }
@@ -6193,7 +6731,7 @@ function renderSRSView(resetSession = false) {
   if (box === 1) {
     const distractors = getSRSDistractors(card);
     const options = shuffle([
-      { label: trContent(card.spanish), ok: true },
+      { label: getLocalizedCardMeaning(card), ok: true },
       ...distractors.map(d => ({ label: d, ok: false }))
     ]);
 
@@ -6234,7 +6772,7 @@ function renderSRSView(resetSession = false) {
       : escapeHtml(t("prompt_produce_in", { lang: getLocalizedCourseName(state.course) }));
     const stimulusBoxHtml = isClozeMode
       ? `<div class="cloze-box"><div class="cloze-sentence">${escapeHtml(clozeData.masked).replace("____", `<span class="cloze-blank">&nbsp;</span>`).replace(/\s+([.,!?;:])/g, "$1")}</div></div>`
-      : `<div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(trContent(card.spanish))}</div></div>`;
+      : `<div class="rafaga-box"><div class="rafaga-prompt">${escapeHtml(getLocalizedCardMeaning(card))}</div></div>`;
 
     el.reviewSessionArea.innerHTML = `
       <div class="stage-meta"><span class="pill-tag ${tagCls}">${modeLabel}</span><span class="step-label">${state.srsIndex + 1} / ${sessionTotal}</span></div>
@@ -6321,7 +6859,7 @@ function handleSRSResult(card, evalResult, userText = "") {
     ${renderSolAudioRow(card.target, card.langCode)}
     <div class="srs-meta-row">
       ${usedSynonym ? `<span class="srs-synonym-ok">${icon("check", "ui-icon-xs")} "${escapeHtml(userText)}" · </span>` : ""}
-      ${escapeHtml(trContent(card.spanish))} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
+      ${escapeHtml(getLocalizedCardMeaning(card))} ${card.ipa ? `· <span class="ipa-code">${escapeHtml(card.ipa)}</span>` : ""} ${card.aprox ? `· <span class="aprox-sound">"${escapeHtml(card.aprox)}"</span>` : ""}
     </div>
     ${diagSection}
     <button id="btn-srs-next" type="button" class="btn-primary full-btn srs-next-btn">${escapeHtml(t("btn_next"))}</button>
@@ -6392,6 +6930,9 @@ function renderNotebook() {
       const box = boxMap.get(v.key) || 1;
       const boxCls = box >= 4 ? "b45" : box >= 2 ? "b23" : "b1";
       const showGender = getLangRules().tiene_genero !== false && !(v.langCode || "").toLowerCase().startsWith("en");
+      const glossHit = state.course?.glosario_base?.[String(v.palabra || "").toLowerCase()];
+      const displayTrans = (glossHit?.traduccion) ? glossHit.traduccion : trContent(v.traduccion);
+      const displayEjemploEs = (glossHit?.ejemplo_es) ? glossHit.ejemplo_es : trContent(v.ejemplo_es || "");
       return `
         <div class="acc-item">
           <div class="acc-header">
@@ -6400,19 +6941,19 @@ function renderNotebook() {
                 <span class="acc-main">${escapeHtml(v.palabra)}</span>
                 <span class="box-pill ${boxCls}">${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}</span>
               </div>
-              <span class="acc-sub">${escapeHtml(trContent(v.traduccion))}</span>
+              <span class="acc-sub">${escapeHtml(displayTrans)}</span>
             </div>
             <div class="acc-right"><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
           </div>
           <div class="acc-body">
             <div class="acc-meta-row">
-              <span class="cat-chip">${escapeHtml(translateMetaTerm(v.categoria))}</span>
+              <span class="cat-chip">${escapeHtml(translateMetaTerm(glossHit?.categoria || v.categoria))}</span>
               ${(showGender && v.genero) ? `<span class="cat-chip">${escapeHtml(trContent(v.genero))}</span>` : ""}
               ${v.plural ? `<span class="cat-chip">Pl: ${escapeHtml(v.plural)}</span>` : ""}
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
             </div>
-            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(trContent(v.ejemplo_es || ""))}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
+            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(displayEjemploEs)}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
           </div>
         </div>
       `;
@@ -6647,26 +7188,41 @@ function setupEventListeners() {
     populateVoiceSelector();
     syncOfflineButtonInSettings();
     if (el.uiLangSelect) el.uiLangSelect.value = state.uiLang;
+    if (el.supportLangSelect) el.supportLangSelect.value = state.supportLang;
     if (el.uiThemeSelect) el.uiThemeSelect.value = state.uiTheme;
     const sfxEl = document.getElementById("toggle-sfx");
     if (sfxEl) sfxEl.checked = isSfxEnabled();
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
-    el.aiStatusMsg.textContent = hasAI() ? "IA" : "Offline";
+    el.aiStatusMsg.textContent = hasAI() ? "IA" : t("local_mode");
     el.aiModal.classList.remove("hidden");
   });
 
-  el.uiLangSelect?.addEventListener("change", async (e) => {
-    state.uiLang = e.target.value;
-    localStorage.setItem("lc_ui_lang", state.uiLang);
+  async function onLanguagePreferenceChanged() {
     applyTranslations();
     updateCourseIdentityUI();
     populateVoiceSelector();
-    if (state.uiLang !== "es" && hasAI()) showToast(t("translating_content"), "info", 2200);
+    await refreshActiveCourseLocalization();
+    if (getEffectiveContentLang() !== "es" && hasAI() && !state.overlayCache[`${state.activeCourseBase}:${getEffectiveContentLang()}:index.json`]) {
+      showToast(t("translating_content"), "info", 2200);
+    }
     await syncAllVisibleTranslations(true);
     renderRoadmap();
     renderNotebook();
     renderSRSView(false);
+    renderStreakCalendar();
+  }
+
+  el.uiLangSelect?.addEventListener("change", async (e) => {
+    state.uiLang = e.target.value;
+    localStorage.setItem("lc_ui_lang", state.uiLang);
+    await onLanguagePreferenceChanged();
+  });
+
+  el.supportLangSelect?.addEventListener("change", async (e) => {
+    state.supportLang = e.target.value;
+    localStorage.setItem("lc_support_lang", state.supportLang);
+    await onLanguagePreferenceChanged();
   });
 
   el.uiThemeSelect?.addEventListener("change", (e) => {
