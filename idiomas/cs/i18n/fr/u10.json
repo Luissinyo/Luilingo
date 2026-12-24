@@ -1,0 +1,445 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 10 : L'heure, les nombres et se donner rendez-vous",
+  "descripcion": "Apprenez à dire l'heure, utilisez les nombres de 1 à 20 et donnez-vous rendez-vous.",
+  "teoria": {
+    "regla_clave": "Pour dire l'heure, on utilise 'V kolik hodin ?' (À quelle heure ?) et on répond avec 'V' suivi du nombre à l'accusatif (ex. 'v jednu hodinu'). Les verbes comme začínat (commencer), končit (finir) et čekat (attendre) structurent la routine quotidienne et les rendez-vous.",
+    "reglas_bloque": [
+      {
+        "titulo": "Nombres de 1 à 10 et fréquences de base",
+        "formula": "nombre + vždy (toujours) / občas (parfois) / nikdy (jamais)",
+        "ejemplos": [
+          "Vždycky čekám tady. (J'attends toujours ici.)",
+          "Nikdy nejsem pozdě. (Je ne suis jamais en retard.)"
+        ],
+        "excepcion": "Les adverbes de fréquence se placent généralement avant le verbe principal."
+      },
+      {
+        "titulo": "Nombres de 11 à 20 et l'heure",
+        "formula": "V + [nombre] + hodin",
+        "ejemplos": [
+          "Začínáme v deset hodin. (Nous commençons à dix heures.)",
+          "Končím v patnáct hodin. (Je finis à quinze heures.)"
+        ],
+        "excepcion": "Pour une heure, on dit 've jednu hodinu'."
+      },
+      {
+        "titulo": "Se donner rendez-vous et planifier avec les verbes začínat, končit, čekat",
+        "formula": "Čekám na tebe v [heure].",
+        "ejemplos": [
+          "Čekám na tebe v pět hodin. (Je t'attends à cinq heures.)",
+          "Film začíná v osm hodin. (Le film commence à huit heures.)"
+        ],
+        "excepcion": "Le verbe 'čekat' régit le cas accusatif avec la préposition 'na' (čekat na + 4e cas)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "toujours"
+      },
+      {
+        "funcion": "parfois"
+      },
+      {
+        "funcion": "jamais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "commencer / débuter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On/Ona (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "finir / terminer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On/Ona (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "attendre",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On/Ona (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "toujours",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je t'attends toujours."
+    },
+    {
+      "traduccion": "parfois",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je finis parfois tard."
+    },
+    {
+      "traduccion": "jamais",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je ne suis jamais à la maison."
+    },
+    {
+      "traduccion": "un",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'ai un problème.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "deux",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'ai deux frères.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "trois",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Trois entrées, s'il vous plaît."
+    },
+    {
+      "traduccion": "quatre",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Quatre personnes."
+    },
+    {
+      "traduccion": "cinq",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je finis à cinq heures."
+    },
+    {
+      "traduccion": "six",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Nous commençons à six heures."
+    },
+    {
+      "traduccion": "sept",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Sept couronnes."
+    },
+    {
+      "traduccion": "huit",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le film commence à huit heures."
+    },
+    {
+      "traduccion": "neuf",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Neuf heures."
+    },
+    {
+      "traduccion": "dix",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Dix minutes."
+    },
+    {
+      "traduccion": "heure",
+      "categoria": "Nom",
+      "ejemplo_es": "Une heure a soixante minutes.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "quinze",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Quinze minutes."
+    },
+    {
+      "traduccion": "vingt",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Vingt couronnes."
+    },
+    {
+      "traduccion": "minute",
+      "categoria": "Nom",
+      "ejemplo_es": "Une minute suffit.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "en retard (adverbe)",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je suis en retard."
+    },
+    {
+      "traduccion": "tôt / de bonne heure",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Nous commençons tôt."
+    }
+  ],
+  "glosario_extra": {
+    "pozdě": {
+      "traduccion": "en retard"
+    }
+  },
+  "frases": [
+    {
+      "es": "J'attends toujours ici.",
+      "es_alt": [
+        "J'attends toujours ici."
+      ],
+      "nota": "Utilisation de l'adverbe de fréquence et du verbe čekat.",
+      "nativa_es": "J'attends ici."
+    },
+    {
+      "es": "Je n'arrive jamais en retard.",
+      "es_alt": [
+        "Je ne suis jamais en retard."
+      ],
+      "nota": "Négation avec le verbe být.",
+      "nativa_es": "Je ne suis jamais en retard."
+    },
+    {
+      "es": "J'ai un problème.",
+      "es_alt": [
+        "J'ai une difficulté."
+      ],
+      "nota": "Utilisation du nombre un avec l'accusatif."
+    },
+    {
+      "es": "Je finis parfois tôt.",
+      "es_alt": [
+        "Je termine parfois de bonne heure."
+      ],
+      "nota": "Combinaison de fréquence et du verbe končit."
+    },
+    {
+      "es": "Tu attends ici ?",
+      "es_alt": [
+        "Tu es en train d'attendre ici ?"
+      ],
+      "nota": "Question simple à la deuxième personne."
+    },
+    {
+      "es": "Quelle heure est-il ?",
+      "es_alt": [
+        "Quelle heure avez-vous ?"
+      ],
+      "nota": "Question de base pour l'heure."
+    },
+    {
+      "es": "Nous commençons à dix heures.",
+      "es_alt": [
+        "Nous débutons à dix heures."
+      ],
+      "nota": "Utilisation de la préposition 'v' pour indiquer l'heure exacte.",
+      "nativa_es": "On commence à dix heures."
+    },
+    {
+      "es": "Je finis à quinze heures.",
+      "es_alt": [
+        "Je termine à trois heures."
+      ],
+      "nota": "Utilisation de patnáct (15)."
+    },
+    {
+      "es": "J'ai vingt minutes.",
+      "es_alt": [
+        "Nous disposons de vingt minutes."
+      ],
+      "nota": "Utilisation de dvacet (20)."
+    },
+    {
+      "es": "Le film commence à huit heures.",
+      "es_alt": [
+        "Le long-métrage débute à huit heures."
+      ],
+      "nota": "Combinaison de sujet et d'heure.",
+      "nativa_es": "Le film commence à huit heures."
+    },
+    {
+      "es": "À quelle heure commençons-nous à travailler ?",
+      "es_alt": [
+        "À quel moment commence-t-on à bosser ?"
+      ],
+      "nota": "Question avec 'kdy' et verbe modal/infinitif."
+    },
+    {
+      "es": "Je t'attends à cinq heures.",
+      "es_alt": [
+        "Je t'attends pour cinq heures."
+      ],
+      "nota": "Structure de rendez-vous : čekat na + accusatif.",
+      "nativa_es": "Je t'attends à cinq heures."
+    },
+    {
+      "es": "Le cours se termine à six heures.",
+      "es_alt": [
+        "La classe prend fin à six heures."
+      ],
+      "nota": "Utilisation de končit avec l'heure."
+    },
+    {
+      "es": "Je ne peux pas attendre vingt minutes.",
+      "es_alt": [
+        "Je n'ai pas vingt minutes à attendre."
+      ],
+      "nota": "Négation du verbe modal moci et des nombres."
+    },
+    {
+      "es": "Nous commençons parfois à sept heures.",
+      "es_alt": [
+        "Nous débutons parfois à sept heures."
+      ],
+      "nota": "Fréquence combinée avec l'heure."
+    },
+    {
+      "es": "Je t'attends toujours ici.",
+      "es_alt": [
+        "Je t'attends toujours là."
+      ],
+      "nota": "Phrase complète de rencontre.",
+      "nativa_es": "Je t'attends ici."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'ja' (je)",
+      "solucion_es": "Je finis à cinq heures.",
+      "nota_gramatical": "Première personne du singulier de končit."
+    },
+    {
+      "prompt": "Conjuguez pour 'ty' (tu)",
+      "solucion_es": "Quand est-ce que tu commences ?",
+      "nota_gramatical": "Deuxième personne du singulier de začínat."
+    },
+    {
+      "prompt": "Conjuguez pour 'my' (nous)",
+      "solucion_es": "Nous t'attendons.",
+      "nota_gramatical": "Première personne du pluriel de čekat."
+    },
+    {
+      "prompt": "Conjuguez pour 'vy' (vous)",
+      "solucion_es": "Vous commencez à dix heures ?",
+      "nota_gramatical": "Deuxième personne du pluriel de začínat."
+    },
+    {
+      "prompt": "Conjuguez pour 'oni' (ils)",
+      "solucion_es": "Ils finissent en retard.",
+      "nota_gramatical": "Troisième personne du pluriel de končit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "1e personne → 2e personne",
+      "orden": "Changez à la deuxième personne (ty)",
+      "solucion_es": "Tu commences à dix heures.",
+      "nota_gramatical": "Changement de sujet de ja à ty.",
+      "version_nativa_es": "À quelle heure est-ce que tu commences ?"
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Ajoutez la négation",
+      "solucion_es": "Je n'attends pas ici.",
+      "nota_gramatical": "Préfixe ne- collé au verbe.",
+      "version_nativa_es": "Je n'attends pas ici."
+    },
+    {
+      "etiqueta": "Tôt → Tard",
+      "orden": "Remplacez l'adverbe par tard (pozdě)",
+      "solucion_es": "Je finis tard.",
+      "nota_gramatical": "Substitution de l'adverbe de temps."
+    },
+    {
+      "etiqueta": "Affirmatif → Question",
+      "orden": "Formulez la question correspondante avec 'kdy'",
+      "solucion_es": "Quand est-ce que le film commence ?",
+      "nota_gramatical": "Inversion pour la question directe.",
+      "version_nativa_es": "Quand est-ce que ça commence ?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la personne et l'heure :",
+      "pasos": [
+        {
+          "prompt_es": "Je commence à cinq heures",
+          "pista_es": "začínat (ja)"
+        },
+        {
+          "prompt_es": "Quand est-ce que tu commences ?",
+          "pista_es": "kdy + začínat (ty)"
+        },
+        {
+          "prompt_es": "Nous commençons à dix heures",
+          "pista_es": "začínat (my)"
+        },
+        {
+          "prompt_es": "Ils finissent à huit heures",
+          "pista_es": "končit (oni)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous donnez rendez-vous à un ami pour voir un film et vous vous mettez d'accord sur l'heure exacte.",
+    "ejemplo_nativo_es": "Salut, le film commence à huit heures. Je t'attends ici !",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez l'heure."
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez à quelle heure le film commence."
+      },
+      {
+        "id": "m3",
+        "texto": "Confirmez que vous l'attendez là-bas."
+      }
+    ]
+  }
+}

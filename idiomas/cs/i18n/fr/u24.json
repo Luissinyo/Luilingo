@@ -1,0 +1,368 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et monde réel",
+  "titulo": "Unité 24 : La météo, les saisons et les vêtements",
+  "descripcion": "Parler du temps (je zima, je teplo, prší), des saisons de l'année et des vêtements à porter avec pršet/sněžit/nosit.",
+  "teoria": {
+    "regla_clave": "En tchèque, la météo utilise des structures impersonnelles : Je zima (Il fait froid), Je teplo (Il fait chaud), Prší (Il pleut), Sněží (Il neige).",
+    "reglas_bloque": [
+      {
+        "titulo": "Expressions météorologiques",
+        "formula": "Je + zima / teplo / hezky / ošklivo · Prší · Sněží",
+        "ejemplos": [
+          "Dnes prší a je zima. (Aujourd'hui il pleut et il fait froid.)",
+          "Venku je hezky a teplo. (Dehors il fait beau et chaud.)"
+        ],
+        "excepcion": "'Zima' signifie à la fois 'hiver' et 'froid' (V zimě je zima)."
+      },
+      {
+        "titulo": "Les 4 saisons avec préposition",
+        "formula": "na jaře (au printemps) · v létě · na podzim · v zimě",
+        "ejemplos": [
+          "V létě nosím tričko. (En été, je porte un t-shirt.)",
+          "V zimě nosím teplý kabát. (En hiver, je porte un manteau chaud.)"
+        ],
+        "excepcion": "Faites attention à la préposition : na jaře / na podzim, mais v létě / v zimě."
+      },
+      {
+        "titulo": "Porter des vêtements : nosit",
+        "formula": "nosím, nosíš, nosí, nosíme + accusatif",
+        "ejemplos": [
+          "Nosím teplou bundu. (Je porte une veste chaude.)",
+          "Potřebuju deštník. (J'ai besoin d'un parapluie.)"
+        ],
+        "excepcion": "Les mots féminins en -a changent en -u à l'accusatif : bunda → bundu, košile reste košili."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "lieu extérieur"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "pleuvoir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "ono (impersonnel)"
+        }
+      ]
+    },
+    {
+      "traduccion": "neiger",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "ono (impersonnel)"
+        }
+      ]
+    },
+    {
+      "traduccion": "porter (habituellement)",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "já (je)"
+        },
+        {
+          "persona": "ty (tu)"
+        },
+        {
+          "persona": "on/ona (il/elle)"
+        },
+        {
+          "persona": "my (nous)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "temps (météo)",
+      "categoria": "Nom",
+      "ejemplo_es": "Quel temps fait-il aujourd'hui ?",
+      "genero": "n"
+    },
+    {
+      "traduccion": "soleil",
+      "categoria": "Nom",
+      "ejemplo_es": "Un soleil radieux brille aujourd'hui.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "pluie",
+      "categoria": "Nom",
+      "ejemplo_es": "Je n'aime pas la pluie froide.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "neige",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a de la neige blanche dans les montagnes.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "vent",
+      "categoria": "Nom",
+      "ejemplo_es": "Un vent fort souffle dehors.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "printemps",
+      "categoria": "Nom",
+      "ejemplo_es": "Le printemps est ma saison préférée.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "été",
+      "categoria": "Nom",
+      "ejemplo_es": "L'été ici est très chaud.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "automne",
+      "categoria": "Nom",
+      "ejemplo_es": "Il pleut souvent en automne.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "hiver / froid",
+      "categoria": "Nom",
+      "ejemplo_es": "Il fait très froid dehors aujourd'hui.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "chaleur",
+      "categoria": "Nom",
+      "ejemplo_es": "Il fait très chaud ici en été.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "veste / blouson",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma veste est noire.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "manteau",
+      "categoria": "Nom",
+      "ejemplo_es": "Je porte un manteau chaud en hiver.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "pull / chandail",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce pull est très confortable.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "bonnet",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce bonnet est chaud et en laine.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "gants",
+      "categoria": "Nom",
+      "ejemplo_es": "Il fait froid sans gants, les gants sont nécessaires.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "écharpe",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette écharpe tient bien chaud.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "dehors",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Il fait soleil dehors."
+    },
+    {
+      "traduccion": "pleuvoir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Il pleuvra peut-être demain."
+    },
+    {
+      "traduccion": "neiger",
+      "categoria": "Verbe",
+      "ejemplo_es": "Il peut neiger en décembre."
+    },
+    {
+      "traduccion": "porter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois porter un manteau en hiver."
+    }
+  ],
+  "glosario_extra": {
+    "svítí": {
+      "traduccion": "brille"
+    },
+    "fouká": {
+      "traduccion": "souffle"
+    }
+  },
+  "frases": [
+    {
+      "es": "Quel temps fait-il aujourd'hui ?",
+      "es_alt": [
+        "Quel est le temps aujourd'hui ?"
+      ]
+    },
+    {
+      "es": "Il pleut et le vent souffle dehors.",
+      "es_alt": [
+        "Il pleut et il y du vent dehors."
+      ]
+    },
+    {
+      "es": "Il fait vraiment très froid aujourd'hui.",
+      "es_alt": [
+        "Il fait un froid de loup aujourd'hui."
+      ]
+    },
+    {
+      "es": "Il fait bien chaud ici en été.",
+      "es_alt": [
+        "L'été est chaud et agréable ici."
+      ]
+    },
+    {
+      "es": "Il pleut souvent en automne.",
+      "es_alt": [
+        "Il a coutume de pleuvoir en automne."
+      ]
+    },
+    {
+      "es": "Il neige parfois à Prague en hiver.",
+      "es_alt": [
+        "Il tombe parfois de la neige à Prague en hiver."
+      ]
+    },
+    {
+      "es": "Le soleil brille aujourd'hui, il fait magnifique.",
+      "es_alt": [
+        "Il y a du soleil et un temps splendide."
+      ]
+    },
+    {
+      "es": "Je porte un manteau chaud en hiver.",
+      "es_alt": [
+        "J'ai l'habitude de porter un manteau en hiver."
+      ]
+    },
+    {
+      "es": "Je ne porte qu'un t-shirt léger aujourd'hui.",
+      "es_alt": [
+        "Je porte seulement un t-shirt aujourd'hui."
+      ]
+    },
+    {
+      "es": "Où est mon parapluie ? Il pleut dehors.",
+      "es_alt": [
+        "Il pleut, où est mon parapluie ?"
+      ]
+    },
+    {
+      "es": "Elle porte une veste bleue et des chaussures blanches.",
+      "es_alt": [
+        "Elle est habillée d'une veste bleue et de baskets blanches."
+      ]
+    },
+    {
+      "es": "Le temps est très agréable au printemps.",
+      "es_alt": [
+        "Le printemps bénéficie d'un climat très agréable."
+      ]
+    },
+    {
+      "es": "J'aime la neige dans les montagnes.",
+      "es_alt": [
+        "J'apprécie la neige en montagne."
+      ]
+    },
+    {
+      "es": "Ce pull tient trop chaud.",
+      "es_alt": [
+        "Ce chandail est très chaud."
+      ]
+    },
+    {
+      "es": "Je n'aime pas la pluie froide.",
+      "es_alt": [
+        "Je déteste la pluie glacée."
+      ]
+    },
+    {
+      "es": "Quelle est ta saison préférée ?",
+      "es_alt": [
+        "Quelle saison aimes-tu le plus ?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Il se met à pleuvoir de nouveau dehors."
+    },
+    {
+      "solucion_es": "Il neige souvent en hiver."
+    },
+    {
+      "solucion_es": "Je porte un manteau chaud en hiver."
+    },
+    {
+      "solucion_es": "Elle porte une veste bleue."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Négation",
+      "orden": "Passer à la négative (neprší)",
+      "solucion_es": "Il ne pleut pas dehors."
+    },
+    {
+      "etiqueta": "À nous",
+      "orden": "Changer pour nous (my)",
+      "solucion_es": "En été, nous portons un t-shirt."
+    },
+    {
+      "etiqueta": "À la 3e personne",
+      "orden": "Changer le sujet en on",
+      "solucion_es": "Il porte un pull chaud."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Le temps aujourd'hui",
+      "pasos": [
+        {
+          "prompt_es": "Il fait froid dehors.",
+          "pista_es": "venku je zima"
+        },
+        {
+          "prompt_es": "Il pleut dehors.",
+          "pista_es": "prší"
+        },
+        {
+          "prompt_es": "Je porte un manteau.",
+          "pista_es": "nosím"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous commentez le temps qu'il fait aujourd'hui à Prague et les vêtements que vous mettez.",
+    "ejemplo_nativo_es": "Il fait assez froid aujourd'hui et il pleut dehors. C'est pourquoi je porte un manteau chaud et j'ai un parapluie.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Décrivez le temps ('je zima/teplo', 'prší', 'sněží', 'svítí slunce')"
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez les vêtements que vous portez ('nosím' + bunda, kabát, svetr, tričko, deštník)"
+      }
+    ]
+  }
+}

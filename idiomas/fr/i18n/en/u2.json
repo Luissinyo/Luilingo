@@ -1,0 +1,392 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 2: Introductions, elisions, and negation (ne...pas)",
+  "descripcion": "Mandatory elision (c'est, je m'appelle), two-part negation (ne...pas), and questions with est-ce que.",
+  "teoria": {
+    "regla_clave": "French negation surrounds the verb: ne + verb + pas (or n' before a vowel: je ne suis pas / ce n'est pas).",
+    "reglas_bloque": [
+      {
+        "titulo": "Elision before a vowel or mute h",
+        "formula": "ce + est → c'est · je me + appelle → je m'appelle",
+        "ejemplos": [
+          "Je m'appelle Luis. (My name is Luis.)",
+          "C'est mon ami. (He is my friend.)"
+        ],
+        "excepcion": "Never write 'ce est' or 'je me appelle': elision with an apostrophe is mandatory."
+      },
+      {
+        "titulo": "Sandwich negation (ne ... pas)",
+        "formula": "subject + ne/n' + verb + pas",
+        "ejemplos": [
+          "Je ne suis pas fatigué. (I am not tired.)",
+          "Ce n'est pas loin. (It is not far.)"
+        ],
+        "excepcion": "Before a vowel (es, est, êtes), ne becomes n' (tu n'es pas, il n'est pas)."
+      },
+      {
+        "titulo": "Asking questions with est-ce que",
+        "formula": "Est-ce que + subject + verb...?",
+        "ejemplos": [
+          "Est-ce que tu es espagnol ? (Are you Spanish?)",
+          "Comment tu t'appelles ? (What is your name?)"
+        ],
+        "excepcion": "Est-ce que is pronounced as a single word: /ɛs.kə/."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "contrast"
+      },
+      {
+        "funcion": "option"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to be called",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)"
+        },
+        {
+          "persona": "tu (you)"
+        },
+        {
+          "persona": "il/elle (he/she)"
+        },
+        {
+          "persona": "nous (we)"
+        },
+        {
+          "persona": "vous (you/formal)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "it is / this is",
+      "categoria": "Expression",
+      "ejemplo_es": "This is very good here."
+    },
+    {
+      "traduccion": "it is not",
+      "categoria": "Expression",
+      "ejemplo_es": "It is not true."
+    },
+    {
+      "traduccion": "not (part 1)",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am not tired."
+    },
+    {
+      "traduccion": "not (part 2)",
+      "categoria": "Adverb",
+      "ejemplo_es": "You are not alone."
+    },
+    {
+      "traduccion": "do / does / is...? (question marker)",
+      "categoria": "Expression",
+      "ejemplo_es": "Are you ready?"
+    },
+    {
+      "traduccion": "how",
+      "categoria": "Interrogative",
+      "ejemplo_es": "What is your name?"
+    },
+    {
+      "traduccion": "who",
+      "categoria": "Interrogative",
+      "ejemplo_es": "Who is there?"
+    },
+    {
+      "traduccion": "friend",
+      "categoria": "Noun",
+      "ejemplo_es": "He is a good friend.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "friend",
+      "categoria": "Noun",
+      "ejemplo_es": "She is a good friend.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "Spanish",
+      "categoria": "Adjective",
+      "ejemplo_es": "I am Spanish.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "French",
+      "categoria": "Adjective",
+      "ejemplo_es": "He is French.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "student",
+      "categoria": "Noun",
+      "ejemplo_es": "I am a student in Lyon.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "nice to meet you",
+      "categoria": "Adjective",
+      "ejemplo_es": "Nice to meet you, my name is Marc.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "true / real",
+      "categoria": "Adjective",
+      "ejemplo_es": "It is true!",
+      "genero": "m"
+    },
+    {
+      "traduccion": "false",
+      "categoria": "Adjective",
+      "ejemplo_es": "No, it is false.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "far",
+      "categoria": "Adverb",
+      "ejemplo_es": "It is not far."
+    },
+    {
+      "traduccion": "near",
+      "categoria": "Adverb",
+      "ejemplo_es": "It is very close to here."
+    },
+    {
+      "traduccion": "alone",
+      "categoria": "Adjective",
+      "ejemplo_es": "I am not alone.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "but",
+      "categoria": "Connector",
+      "ejemplo_es": "I am tired, but happy."
+    },
+    {
+      "traduccion": "or",
+      "categoria": "Connector",
+      "ejemplo_es": "Are you French or Spanish?"
+    }
+  ],
+  "glosario_extra": {
+    "bon": {
+      "traduccion": "good"
+    },
+    "bonne": {
+      "traduccion": "good"
+    },
+    "à": {
+      "traduccion": "in / at / to"
+    },
+    "un": {
+      "traduccion": "a / an"
+    },
+    "une": {
+      "traduccion": "a / an"
+    },
+    "d'ici": {
+      "traduccion": "from here"
+    },
+    "nom": {
+      "traduccion": "name / last name"
+    },
+    "excusez-moi": {
+      "traduccion": "excuse me"
+    }
+  },
+  "frases": [
+    {
+      "es": "My name is Luis.",
+      "es_alt": [
+        "I am called Luis."
+      ]
+    },
+    {
+      "es": "What is your name?",
+      "es_alt": [
+        "What are you called?"
+      ]
+    },
+    {
+      "es": "Nice to meet you, I am Spanish.",
+      "es_alt": [
+        "Pleased to meet you, I am Spanish."
+      ]
+    },
+    {
+      "es": "I am not French.",
+      "es_alt": [
+        "I am not a French person."
+      ]
+    },
+    {
+      "es": "Aren't you tired?",
+      "es_alt": [
+        "Are you not tired?"
+      ]
+    },
+    {
+      "es": "His name is Paul.",
+      "es_alt": [
+        "He is called Paul."
+      ]
+    },
+    {
+      "es": "He is a good friend.",
+      "es_alt": [
+        "This is a good friend."
+      ]
+    },
+    {
+      "es": "It is not far from here.",
+      "es_alt": [
+        "It doesn't stay far from here."
+      ]
+    },
+    {
+      "es": "Are you a student?",
+      "es_alt": [
+        "Do you study?"
+      ]
+    },
+    {
+      "es": "Yes, I am a student here.",
+      "es_alt": [
+        "Yes, I study here."
+      ]
+    },
+    {
+      "es": "Who is there?",
+      "es_alt": [
+        "Who is around?"
+      ]
+    },
+    {
+      "es": "She is my friend Clara.",
+      "es_alt": [
+        "This is my friend Clara."
+      ]
+    },
+    {
+      "es": "It is not false, it is true.",
+      "es_alt": [
+        "It is not a lie, it is correct."
+      ]
+    },
+    {
+      "es": "I am not alone, there are two of us.",
+      "es_alt": [
+        "I am not alone, we are two."
+      ]
+    },
+    {
+      "es": "He is tired, but he is happy.",
+      "es_alt": [
+        "He is tired, yet happy."
+      ]
+    },
+    {
+      "es": "Are you French or Spanish?",
+      "es_alt": [
+        "Are you Spanish or French?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "My name is Luis."
+    },
+    {
+      "solucion_es": "What is your name?"
+    },
+    {
+      "solucion_es": "His name is Paul."
+    },
+    {
+      "solucion_es": "I am not alone."
+    },
+    {
+      "solucion_es": "It is not far."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negation",
+      "orden": "Change the sentence to negative using ne...pas",
+      "solucion_es": "I am not French."
+    },
+    {
+      "etiqueta": "Negation",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "It is not far."
+    },
+    {
+      "etiqueta": "Question",
+      "orden": "Turn into a question using Est-ce que",
+      "solucion_es": "Are you a student?"
+    },
+    {
+      "etiqueta": "Negation",
+      "orden": "Change to negative using n'...pas",
+      "solucion_es": "He is not alone."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Negating with ne...pas",
+      "pasos": [
+        {
+          "prompt_es": "I am not tired.",
+          "pista_es": "je ne suis pas"
+        },
+        {
+          "prompt_es": "It is not true.",
+          "pista_es": "ce n'est pas"
+        },
+        {
+          "prompt_es": "It is not far.",
+          "pista_es": "ce n'est pas loin"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Introducing yourself",
+      "pasos": [
+        {
+          "prompt_es": "My name is Ana.",
+          "pista_es": "je m'appelle"
+        },
+        {
+          "prompt_es": "What is your name?",
+          "pista_es": "comment tu t'appelles"
+        },
+        {
+          "prompt_es": "Nice to meet you, I am Spanish.",
+          "pista_es": "enchanté + je suis"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You meet a French student at a language exchange in Lyon.",
+    "ejemplo_nativo_es": "Hello Lucas! My name is Luis, nice to meet you. I am not French, I am Spanish.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Say your name using 'Je m'appelle...'"
+      },
+      {
+        "id": "m2",
+        "texto": "Say where you are from or if you are a student/Spanish"
+      }
+    ]
+  }
+}

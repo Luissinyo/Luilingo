@@ -1,0 +1,420 @@
+{
+  "etapa_titulo": "Phase 2 : Extension du vocabulaire et monde réel",
+  "titulo": "Unité 17 : Achats, argent et prix",
+  "descripcion": "Demandez les prix avec How much does it cost?, gérez les nombres jusqu'à 1000, les vêtements, les tailles et les modes de paiement.",
+  "teoria": {
+    "regla_clave": "Pour demander le prix de quelque chose au singulier, utilisez 'How much does it cost?' et au pluriel 'How much do they cost?'. Pour indiquer comment vous payez, utilisez 'by card' (par carte) ou 'in cash' (en espèces).",
+    "reglas_bloque": [
+      {
+        "titulo": "Poser des questions sur les prix avec to cost",
+        "formula": "How much does [singulier] cost? / How much do [pluriel] cost?",
+        "ejemplos": [
+          "How much does this shirt cost? (Combien coûte cette chemise ?)",
+          "How much do these shoes cost? (Combien coûtent ces chaussures ?)"
+        ],
+        "excepcion": "Dans les affirmations, rappelez-vous le -s de la 3e personne : 'It costs twenty pounds.'"
+      },
+      {
+        "titulo": "Vêtements, tailles et prix",
+        "formula": "cheap (bon marché) ↔ expensive (cher) | size small / medium / large",
+        "ejemplos": [
+          "This jacket is expensive. (Cette veste est chère.)",
+          "I need a medium shirt. (J'ai besoin d'une chemise de taille moyenne.)"
+        ],
+        "excepcion": "shoes (chaussures) et pants (pantalon) sont toujours au pluriel."
+      },
+      {
+        "titulo": "Acheter et payer",
+        "formula": "to buy + [objet] | to pay by card / in cash",
+        "ejemplos": [
+          "I buy a new coat today. (J'achète un nouveau manteau aujourd'hui.)",
+          "Can I pay by card? (Puis-je payer par carte ?)"
+        ],
+        "excepcion": "Avec une carte, c'est 'by card', et avec des espèces, c'est 'in cash' (ou simplement 'cash')."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "trop (avant un adjectif)"
+      },
+      {
+        "funcion": "suffisant"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "acheter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "I (je)"
+        },
+        {
+          "persona": "you (tu)"
+        },
+        {
+          "persona": "he / she (il / elle)"
+        },
+        {
+          "persona": "we (nous)"
+        },
+        {
+          "persona": "they (ils / elles)"
+        }
+      ]
+    },
+    {
+      "traduccion": "payer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "I (je)"
+        },
+        {
+          "persona": "you (tu)"
+        },
+        {
+          "persona": "he / she (il / elle)"
+        },
+        {
+          "persona": "we (nous)"
+        },
+        {
+          "persona": "they (ils / elles)"
+        }
+      ]
+    },
+    {
+      "traduccion": "coûter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "it (il/elle - singulier)"
+        },
+        {
+          "persona": "they (ils/elles - pluriel)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "prix",
+      "categoria": "Nom",
+      "ejemplo_es": "Le prix est très bon."
+    },
+    {
+      "traduccion": "bon marché / peu coûteux",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cette chemise est très bon marché."
+    },
+    {
+      "traduccion": "cher / chère",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cette veste est trop chère."
+    },
+    {
+      "traduccion": "chemise",
+      "categoria": "Nom",
+      "ejemplo_es": "J'achète une nouvelle chemise aujourd'hui."
+    },
+    {
+      "traduccion": "veste",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette veste coûte cinquante livres."
+    },
+    {
+      "traduccion": "chaussures",
+      "categoria": "Nom",
+      "ejemplo_es": "Ces chaussures sont très confortables."
+    },
+    {
+      "traduccion": "taille",
+      "categoria": "Nom",
+      "ejemplo_es": "Quelle taille vous faut-il ?"
+    },
+    {
+      "traduccion": "moyen / moyenne",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'ai besoin d'une veste de taille moyenne."
+    },
+    {
+      "traduccion": "grand (taille)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Avez-vous une grande taille ?"
+    },
+    {
+      "traduccion": "magasin / boutique",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce magasin est près de chez moi."
+    },
+    {
+      "traduccion": "solde / promotion",
+      "categoria": "Nom",
+      "ejemplo_es": "Les chaussures sont en solde aujourd'hui."
+    },
+    {
+      "traduccion": "reçu / ticket de caisse",
+      "categoria": "Nom",
+      "ejemplo_es": "Pouvez-vous me donner le ticket de caisse, s'il vous plaît ?"
+    },
+    {
+      "traduccion": "livre (monnaie)",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette carte postale coûte une livre."
+    },
+    {
+      "traduccion": "vingt",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La chemise coûte vingt livres."
+    },
+    {
+      "traduccion": "cinquante",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Il paie cinquante livres en espèces."
+    },
+    {
+      "traduccion": "cent",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La veste coûte cent livres."
+    },
+    {
+      "traduccion": "mille",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cette voiture coûte dix mille livres."
+    },
+    {
+      "traduccion": "suffisant",
+      "categoria": "Déterminant",
+      "ejemplo_es": "J'ai assez d'argent maintenant."
+    },
+    {
+      "traduccion": "coûter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Cela semble coûter dix livres."
+    },
+    {
+      "traduccion": "confortable",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ces chaussures sont très confortables."
+    }
+  ],
+  "glosario_extra": {
+    "how much": {
+      "traduccion": "combien"
+    },
+    "by": {
+      "traduccion": "par / avec (moyen)"
+    },
+    "warm": {
+      "traduccion": "chaud / doublé"
+    }
+  },
+  "frases": [
+    {
+      "es": "Combien coûte cette chemise ?",
+      "es_alt": [
+        "Quel est le prix de cette chemise ?"
+      ],
+      "nota": "How much does... cost ? pour le singulier."
+    },
+    {
+      "es": "Cette chemise coûte vingt livres.",
+      "es_alt": [
+        "La chemise vaut vingt livres."
+      ],
+      "nota": "3e personne du singulier : costs."
+    },
+    {
+      "es": "Le prix est très bon marché aujourd'hui.",
+      "es_alt": [
+        "Aujourd'hui, le prix est très bas."
+      ],
+      "nota": "cheap = bon marché."
+    },
+    {
+      "es": "Cette veste est trop chère.",
+      "es_alt": [
+        "Cette veste est excessivement chère."
+      ],
+      "nota": "too + adjectif = trop."
+    },
+    {
+      "es": "J'achète une nouvelle chemise dans ce magasin.",
+      "es_alt": [
+        "Dans ce magasin, j'achète une nouvelle chemise."
+      ],
+      "nota": "Utilisation de to buy."
+    },
+    {
+      "es": "Quelle taille vous faut-il ?",
+      "es_alt": [
+        "Quelle est votre taille ?"
+      ],
+      "nota": "What size...? demande la taille."
+    },
+    {
+      "es": "J'ai besoin d'une veste de taille moyenne, s'il vous plaît.",
+      "es_alt": [
+        "Je voudrais une veste en taille moyenne."
+      ],
+      "nota": "medium = moyen/ne."
+    },
+    {
+      "es": "Avez-vous une grande taille ?",
+      "es_alt": [
+        "Avez-vous du L ?"
+      ],
+      "nota": "large = grande taille."
+    },
+    {
+      "es": "Ces chaussures sont très confortables.",
+      "es_alt": [
+        "Ces chaussures s'avèrent très confortables."
+      ],
+      "nota": "shoes s'accorde avec are."
+    },
+    {
+      "es": "Combien coûtent ces chaussures ?",
+      "es_alt": [
+        "Quel est le prix de ces chaussures ?"
+      ],
+      "nota": "Au pluriel, nous utilisons do... cost ?"
+    },
+    {
+      "es": "Ces chaussures coûtent cinquante livres.",
+      "es_alt": [
+        "Elles valent cinquante livres."
+      ],
+      "nota": "Au pluriel, le verbe cost ne prend pas de -s."
+    },
+    {
+      "es": "Cette veste coûte cent livres.",
+      "es_alt": [
+        "La veste vaut cent livres."
+      ],
+      "nota": "one hundred = cent."
+    },
+    {
+      "es": "Les chemises sont en solde aujourd'hui.",
+      "es_alt": [
+        "Aujourd'hui, les chemises sont soldées."
+      ],
+      "nota": "on sale = en solde / en promotion."
+    },
+    {
+      "es": "Puis-je payer par carte ici ?",
+      "es_alt": [
+        "Est-il possible de payer par carte ici ?"
+      ],
+      "nota": "by card = par carte."
+    },
+    {
+      "es": "Je n'ai pas assez d'espèces aujourd'hui.",
+      "es_alt": [
+        "Je n'ai pas suffisamment d'argent liquide aujourd'hui."
+      ],
+      "nota": "enough se place avant le nom.",
+      "nativa_es": "Aujourd'hui, je n'ai pas assez d'espèces."
+    },
+    {
+      "es": "Puis-je avoir le ticket de caisse, s'il vous plaît ?",
+      "es_alt": [
+        "Pourrais-je avoir le reçu, s'il vous plaît ?"
+      ],
+      "nota": "receipt se prononce sans le p : /rɪˈsiːt/."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez to cost pour cette chemise",
+      "solucion_es": "Cette chemise coûte vingt livres.",
+      "nota_gramatical": "Singulier (it) : costs."
+    },
+    {
+      "prompt": "Conjuguez to cost pour ces chaussures",
+      "solucion_es": "Ces chaussures coûtent cinquante livres.",
+      "nota_gramatical": "Pluriel (they) : cost."
+    },
+    {
+      "prompt": "Conjuguez to buy pour elle",
+      "solucion_es": "Elle achète une veste de taille moyenne.",
+      "nota_gramatical": "3e personne du singulier : buys."
+    },
+    {
+      "prompt": "Conjuguez to pay pour lui",
+      "solucion_es": "Il paie par carte au magasin.",
+      "nota_gramatical": "3e personne du singulier : pays."
+    },
+    {
+      "prompt": "Conjuguez to pay pour nous",
+      "solucion_es": "Nous payons en espèces aujourd'hui.",
+      "nota_gramatical": "Avec we, on utilise pay."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmation → Question",
+      "orden": "Transformez l'affirmation en question avec 'How much'",
+      "solucion_es": "Combien coûte cette chemise ?",
+      "nota_gramatical": "Avec does, cost perd son -s."
+    },
+    {
+      "etiqueta": "Changement de complément",
+      "orden": "Changez le mode de paiement pour la carte",
+      "solucion_es": "Je paie par carte.",
+      "nota_gramatical": "in cash ↔ by card."
+    },
+    {
+      "etiqueta": "Contraste",
+      "orden": "Remplacez 'cheap' par 'too expensive'",
+      "solucion_es": "Cette veste est trop chère.",
+      "nota_gramatical": "too + expensive."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative",
+      "solucion_es": "Elle n'achète pas de nouvelles chaussures.",
+      "nota_gramatical": "Utilisez does not + la base verbale buy.",
+      "version_nativa_es": "Elle n'achète pas de nouvelles chaussures."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale shopping — prix et paiements :",
+      "pasos": [
+        {
+          "prompt_es": "J'achète une chemise.",
+          "pista_es": "je + buy"
+        },
+        {
+          "prompt_es": "Elle achète une veste.",
+          "pista_es": "elle + buys"
+        },
+        {
+          "prompt_es": "Ça coûte cinquante livres.",
+          "pista_es": "il/elle + costs"
+        },
+        {
+          "prompt_es": "Je paie par carte.",
+          "pista_es": "je + pay by card"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un magasin de vêtements pour demander le prix d'une veste, votre taille et comment payer.",
+    "ejemplo_nativo_es": "Combien coûte cette veste ? J'ai besoin d'une taille moyenne et je paie par carte.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez combien coûte la veste ou la chemise."
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez votre taille ou si vous préférez payer par carte ou en espèces."
+      }
+    ]
+  }
+}

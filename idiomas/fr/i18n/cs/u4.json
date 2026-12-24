@@ -1,0 +1,419 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační kit",
+  "titulo": "Lekce 4: Objednávání jídla a partitivní členy",
+  "descripcion": "Partitivní členy (du, de la, de l', des), zdvořilost pomocí je voudrais a slovesa vouloir/prendre/boire.",
+  "teoria": {
+    "regla_clave": "Pro nespočitatelná množství jídla nebo pití vyžaduje francouzština partitivní člen: du (muž. rod), de la (žen. rod), de l' (samohláska).",
+    "reglas_bloque": [
+      {
+        "titulo": "Partitivní členy (trochu / nějaké...)",
+        "formula": "du café (m) · de la soupe (f) · de l'eau (samohláska) · des croissants (mn. č.)",
+        "ejemplos": [
+          "Je bois du café. (Piji kávu.)",
+          "Je voudrais de l'eau. (Chtěl/a bych vodu.)"
+        ],
+        "excepcion": "V španělštině říkáme 'quiero pan', ale ve francouzštině partitivní člen NIKDY nevynechávejte: 'Je veux du pain'."
+      },
+      {
+        "titulo": "Slušné vyjadřování: je voudrais vs. je veux",
+        "formula": "Je voudrais + člen + jídlo, s'il vous plaît",
+        "ejemplos": [
+          "Je voudrais un croissant, s'il vous plaît. (Chtěl/a bych croissant, prosím.)",
+          "L'addition, s'il vous plaît. (Účet, prosím.)"
+        ],
+        "excepcion": "'Je veux' zní na číšníky příliš stroze; používejte vždy 'Je voudrais' nebo 'Je prends'."
+      },
+      {
+        "titulo": "Slovesa prendre (vzít / dát si) a boire (pít)",
+        "formula": "je prends / tu prends / il prend · je bois / tu bois / il boit",
+        "ejemplos": [
+          "Je prends un thé chaud. (Dávám si horký čaj.)",
+          "Nous buvons de l'eau. ( Pijeme vodu.)"
+        ],
+        "excepcion": "V množném čísle se kmen slovesa boire mění: nous buvons, vous buvez, ils buivent."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "zdvořilá žádost"
+      },
+      {
+        "funcion": "vyloučit"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "chtít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il/elle (on/ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy/vykání)"
+        }
+      ]
+    },
+    {
+      "traduccion": "vzít / dát si",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il/elle (on/ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy/vykání)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "káva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chtěl/a bych kávu, prosím.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "čaj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dáš si horký čaj?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "voda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Piji čerstvou vodu.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "chléb",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceme chléb.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "sýr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám rád francouzský sýr.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "croissant",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dávám si croissant.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "salát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona si dává zelený salát.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "polévka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Polévka je velmi horká.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "víno",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Oni si dávají červené víno.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "pivo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chtěl/a bych pivo.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "cukr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kávu bez cukru, díky.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "mléko",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceš mléko?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "účet (v restauraci)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Účet, prosím.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "od / nějaký (muž. rod)",
+      "categoria": "Člen",
+      "ejemplo_es": "Dávám si chléb."
+    },
+    {
+      "traduccion": "chtěl/a bych",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chtěl/a bych vodu."
+    },
+    {
+      "traduccion": "pít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci pít čaj."
+    },
+    {
+      "traduccion": "jíst",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chceme jíst tady."
+    },
+    {
+      "traduccion": "horký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Káva je horká.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "studený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Čaj je studený.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "bez",
+      "categoria": "Předložka",
+      "ejemplo_es": "Piji kávu bez cukru."
+    }
+  ],
+  "glosario_extra": {
+    "bois": {
+      "traduccion": "piji / piješ"
+    },
+    "fraîche": {
+      "traduccion": "čerstvá / studená"
+    },
+    "verte": {
+      "traduccion": "zelená"
+    },
+    "chaude": {
+      "traduccion": "horká (ž. rod)"
+    },
+    "s'il vous plaît": {
+      "traduccion": "prosím"
+    },
+    "menu": {
+      "traduccion": "menu"
+    },
+    "délicieux": {
+      "traduccion": "lahodný"
+    }
+  },
+  "frases": [
+    {
+      "es": "Chtěl/a bych kávu, prosím.",
+      "es_alt": [
+        "Měl/a bych rád/a kávu, prosím."
+      ]
+    },
+    {
+      "es": "Dávám si croissant a čaj.",
+      "es_alt": [
+        "Objednávám si croissant a čaj."
+      ]
+    },
+    {
+      "es": "Chceš vodu?",
+      "es_alt": [
+        "Chceš trochu vody?"
+      ]
+    },
+    {
+      "es": "Ano, čerstvou vodu, díky.",
+      "es_alt": [
+        "Ano, studenou vodu, děkuji."
+      ]
+    },
+    {
+      "es": "Piji kávu bez cukru.",
+      "es_alt": [
+        "Dávám si kávu bez cukru."
+      ]
+    },
+    {
+      "es": "Ona si dává salát a chléb.",
+      "es_alt": [
+        "Objednává si salát a chléb."
+      ]
+    },
+    {
+      "es": "Chceme sýr.",
+      "es_alt": [
+        "My chceme sýr."
+      ]
+    },
+    {
+      "es": "Dáte si červené víno?",
+      "es_alt": [
+        "Chcete červené víno?"
+      ]
+    },
+    {
+      "es": "Ne, raději si dám pivo.",
+      "es_alt": [
+        "Ne, preferuji pivo."
+      ]
+    },
+    {
+      "es": "Polévka je velmi horká.",
+      "es_alt": [
+        "Polévka je pořádně horká."
+      ]
+    },
+    {
+      "es": "Káva je teď studená.",
+      "es_alt": [
+        "Teď už je káva studená."
+      ]
+    },
+    {
+      "es": "Dáváš si do čaje mléko?",
+      "es_alt": [
+        "Dáváš si mléko k čaji?"
+      ]
+    },
+    {
+      "es": "Chceme se najíst tady.",
+      "es_alt": [
+        "Přejeme si jíst zde."
+      ]
+    },
+    {
+      "es": "Chtěl/a bych se napít vody.",
+      "es_alt": [
+        "Měl/a bych chuť se napít vody."
+      ]
+    },
+    {
+      "es": "Je to výborné, děkuji!",
+      "es_alt": [
+        "Je to lahodné, díky!"
+      ]
+    },
+    {
+      "es": "Účet, prosím.",
+      "es_alt": [
+        "Mohl/a byste mi přinést účet, prosím?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Chci chléb."
+    },
+    {
+      "solucion_es": "Chceme jíst tady."
+    },
+    {
+      "solucion_es": "Chcete vodu?"
+    },
+    {
+      "solucion_es": "Dávám si croissant."
+    },
+    {
+      "solucion_es": "Ona si dává salát."
+    },
+    {
+      "solucion_es": "My si dáváme víno."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Zdvořilost",
+      "orden": "Vytvořte zdvořilejší žádost pomocí Je voudrais",
+      "solucion_es": "Chtěl/a bych kávu."
+    },
+    {
+      "etiqueta": "Změnit na 'nous'",
+      "orden": "Změňte podmět na nous",
+      "solucion_es": "Dáváme si chléb."
+    },
+    {
+      "etiqueta": "Zápor",
+      "orden": "Převeďte do záporu",
+      "solucion_es": "Nechci cukr."
+    },
+    {
+      "etiqueta": "Změnit na 'vous'",
+      "orden": "Změňte na vy (vous)",
+      "solucion_es": "Chcete čaj?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "V kavárně",
+      "pasos": [
+        {
+          "prompt_es": "Chtěl/a bych kávu.",
+          "pista_es": "je voudrais"
+        },
+        {
+          "prompt_es": "Dávám si croissant.",
+          "pista_es": "je prends"
+        },
+        {
+          "prompt_es": "Účet, prosím.",
+          "pista_es": "l'addition"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Rychlé partitivní členy",
+      "pasos": [
+        {
+          "prompt_es": "Chci chléb.",
+          "pista_es": "du pain"
+        },
+        {
+          "prompt_es": "Chtěl/a bych vodu.",
+          "pista_es": "de l'eau"
+        },
+        {
+          "prompt_es": "Kávu bez cukru.",
+          "pista_es": "sans sucre"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Jste v bistru v Paříži a chystáte se objednat si u číšníka snídani nebo jídlo.",
+    "ejemplo_nativo_es": "Dobrý den! Chtěl/a bych kávu bez cukru a croissant, prosím.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Objednejte si pití nebo jídlo pomocí 'Je voudrais' nebo 'Je prends'"
+      },
+      {
+        "id": "m2",
+        "texto": "Použijte zdvořilost ('s'il vous plaît' nebo 'merci') nebo požádejte o účet"
+      }
+    ]
+  }
+}

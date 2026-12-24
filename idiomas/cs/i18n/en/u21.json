@@ -1,0 +1,456 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "titulo": "Unit 21: Possessives and Belonging",
+  "descripcion": "Master possessives (můj/moje, tvůj/tvoje, jeho, její, náš/naše, váš/vaše) with patřit, půjčit, and hledat.",
+  "teoria": {
+    "regla_clave": "In Czech, possessives agree with the gender of the possessed object: masculine (můj byt, tvůj batoh, náš dům), feminine (moje taška, tvoje kniha, naše práce), and neuter (moje auto, tvoje kolo, naše město). 'jeho' (his) and 'její' (her) never change according to the gender of the object in the nominative case.",
+    "reglas_bloque": [
+      {
+        "titulo": "můj / moje and tvůj / tvoje",
+        "formula": "můj / tvůj (masc.) | moje / tvoje (fem. and neuter)",
+        "ejemplos": [
+          "To je můj batoh. (That is my backpack.)",
+          "To je moje taška. (That is my bag.)"
+        ],
+        "excepcion": "In formal style, 'má' (fem.) and 'mé' (neuter) exist, but 'moje' is used for both in everyday Czech."
+      },
+      {
+        "titulo": "jeho, její, náš/naše, váš/vaše",
+        "formula": "jeho (his) | její (her) | náš/naše (our) | váš/vaše (your)",
+        "ejemplos": [
+          "Jeho telefon je nový. (His phone is new.)",
+          "Naše kancelář je blízko. (Our office is close.)"
+        ],
+        "excepcion": "jeho and její do not change based on the gender of the noun (jeho byt, jeho kniha, jeho auto)."
+      },
+      {
+        "titulo": "Belonging and borrowing: patřit and půjčit",
+        "formula": "Komu to patří? (Whose is this? / Who does this belong to?) | Můžeš mi půjčit...? (Can you lend me...?)",
+        "ejemplos": [
+          "Ten deštník patří kolegovi. (That umbrella belongs to the colleague.)",
+          "Půjčím ti svůj deštník. (I will lend you my umbrella.)"
+        ],
+        "excepcion": "půjčit means 'to lend' (to give a loan); půjčit si means 'to borrow' (to take a loan)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "own"
+      },
+      {
+        "funcion": "someone else's / foreign"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to belong",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "On / Ona / Ono (he / she / it)",
+          "ejemplo_es": "This backpack belongs to my brother."
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "Those glasses belong to my sister."
+        }
+      ]
+    },
+    {
+      "traduccion": "to lend",
+      "tiempo": "Present / Perfective Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I will lend you my umbrella."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Can you lend me the charger?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She will lend us the car."
+        }
+      ]
+    },
+    {
+      "traduccion": "to look for",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I am looking for my glasses."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Are you looking for your passport?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He is looking for the wallet."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We are looking for our keys."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "my (masculine)",
+      "categoria": "Determiner",
+      "ejemplo_es": "This is my new phone.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "my (feminine/neuter)",
+      "categoria": "Determiner",
+      "ejemplo_es": "This is my favorite book."
+    },
+    {
+      "traduccion": "your (masculine)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Where is your backpack?",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "your (feminine/neuter)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Your bag is on the chair."
+    },
+    {
+      "traduccion": "his",
+      "categoria": "Determiner",
+      "ejemplo_es": "His apartment is near the center."
+    },
+    {
+      "traduccion": "her",
+      "categoria": "Determiner",
+      "ejemplo_es": "Her sister lives in Prague."
+    },
+    {
+      "traduccion": "our (masculine)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Our house is very quiet.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "our (fem./neut.)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Our office is modern."
+    },
+    {
+      "traduccion": "your (formal/plural masc.)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Is this your umbrella?",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "your (formal/plural fem./neut.)",
+      "categoria": "Determiner",
+      "ejemplo_es": "Your car is in front of the house."
+    },
+    {
+      "traduccion": "backpack",
+      "categoria": "Noun",
+      "ejemplo_es": "My backpack is heavy today.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "umbrella",
+      "categoria": "Noun",
+      "ejemplo_es": "I need an umbrella because it is raining.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "glasses",
+      "categoria": "Noun",
+      "ejemplo_es": "Where are my glasses?",
+      "genero": "feminine plural"
+    },
+    {
+      "traduccion": "wallet / purse",
+      "categoria": "Noun",
+      "ejemplo_es": "The wallet is in the bag.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "passport",
+      "categoria": "Noun",
+      "ejemplo_es": "My passport is on the table.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "charger",
+      "categoria": "Noun",
+      "ejemplo_es": "My charger is in the room.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "to belong",
+      "categoria": "Verb",
+      "ejemplo_es": "Who might this belong to?"
+    },
+    {
+      "traduccion": "to lend",
+      "categoria": "Verb",
+      "ejemplo_es": "Can you lend me a pen?"
+    },
+    {
+      "traduccion": "own",
+      "categoria": "Adjective",
+      "ejemplo_es": "We have our own car."
+    },
+    {
+      "traduccion": "heavy / difficult",
+      "categoria": "Adjective",
+      "ejemplo_es": "Your backpack is very heavy.",
+      "genero": "masculine"
+    }
+  ],
+  "glosario_extra": {
+    "komu": {
+      "traduccion": "whom / to whom (dative)"
+    },
+    "svůj": {
+      "traduccion": "one's own (masc.)"
+    },
+    "svoje": {
+      "traduccion": "one's own (fem./neut./plural)"
+    },
+    "bratrovi": {
+      "traduccion": "to the brother (dative)"
+    },
+    "sestře": {
+      "traduccion": "to the sister (dative)"
+    },
+    "nabíječku": {
+      "traduccion": "charger (accusative)"
+    },
+    "peněženku": {
+      "traduccion": "wallet (accusative)"
+    },
+    "tašce": {
+      "traduccion": "bag (locative)"
+    },
+    "oblíbená": {
+      "traduccion": "favorite"
+    },
+    "prší": {
+      "traduccion": "it is raining"
+    },
+    "před": {
+      "traduccion": "in front of"
+    },
+    "domem": {
+      "traduccion": "house (instrumental)"
+    }
+  },
+  "frases": [
+    {
+      "es": "That is my backpack.",
+      "es_alt": [
+        "This is my backpack."
+      ],
+      "nota": "batoh is masculine → můj."
+    },
+    {
+      "es": "That is my charger.",
+      "es_alt": [
+        "This is my charger."
+      ],
+      "nota": "nabíječka is feminine → moje."
+    },
+    {
+      "es": "Where is your passport?",
+      "es_alt": [
+        "Where did you leave your passport?"
+      ],
+      "nota": "pas is masculine → tvůj."
+    },
+    {
+      "es": "Your bag is on the chair.",
+      "es_alt": [
+        "On the chair is your bag."
+      ],
+      "nota": "taška is feminine → tvoje."
+    },
+    {
+      "es": "My car is in front of the house.",
+      "es_alt": [
+        "My car is parked in front of the house."
+      ],
+      "nota": "auto is neuter → moje."
+    },
+    {
+      "es": "His apartment is large and bright.",
+      "es_alt": [
+        "His flat is large and bright."
+      ],
+      "nota": "jeho = his."
+    },
+    {
+      "es": "Her sister lives in Prague.",
+      "es_alt": [
+        "Her sister lives in Prague."
+      ],
+      "nota": "její = her."
+    },
+    {
+      "es": "Our house is very quiet.",
+      "es_alt": [
+        "We live in a very quiet house."
+      ],
+      "nota": "dům is masculine → náš."
+    },
+    {
+      "es": "Our office is close to the metro.",
+      "es_alt": [
+        "The office is close to the metro."
+      ],
+      "nota": "kancelář is feminine → naše."
+    },
+    {
+      "es": "Is this your umbrella?",
+      "es_alt": [
+        "Is this umbrella yours?"
+      ],
+      "nota": "váš is used for formal or plural."
+    },
+    {
+      "es": "Whose backpack is this?",
+      "es_alt": [
+        "Who does this backpack belong to?"
+      ],
+      "nota": "Komu patří...? = Whose is...?"
+    },
+    {
+      "es": "Those glasses belong to my sister.",
+      "es_alt": [
+        "Those glasses are my sister's."
+      ],
+      "nota": "patří + dative."
+    },
+    {
+      "es": "Can you lend me the charger?",
+      "es_alt": [
+        "Can you lend me a charger?"
+      ],
+      "nota": "půjčit + dative (mi) + accusative."
+    },
+    {
+      "es": "I will lend you my umbrella.",
+      "es_alt": [
+        "I'll let you borrow my umbrella."
+      ],
+      "nota": "půjčím ti = I will lend you."
+    },
+    {
+      "es": "I am looking for my glasses and wallet.",
+      "es_alt": [
+        "I'm looking for my glasses and purse."
+      ],
+      "nota": "hledám + accusative."
+    },
+    {
+      "es": "We have our own apartment in the center.",
+      "es_alt": [
+        "We have our own flat in the center."
+      ],
+      "nota": "vlastní = own."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate patřit for batoh",
+      "solucion_es": "This backpack belongs to my brother.",
+      "nota_gramatical": "3rd person singular: patří."
+    },
+    {
+      "prompt": "Conjugate půjčit for I",
+      "solucion_es": "I will lend you my umbrella.",
+      "nota_gramatical": "1st person singular: půjčím."
+    },
+    {
+      "prompt": "Conjugate půjčit for you",
+      "solucion_es": "Can you lend me a pen, please?",
+      "nota_gramatical": "2nd person singular: půjčíš."
+    },
+    {
+      "prompt": "Conjugate hledat for I",
+      "solucion_es": "I am looking for my glasses.",
+      "nota_gramatical": "1st person singular: hledám."
+    },
+    {
+      "prompt": "Conjugate hledat for we",
+      "solucion_es": "We are looking for our keys.",
+      "nota_gramatical": "1st person plural: hledáme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Change of possessive",
+      "orden": "Change 'můj' to 'tvůj'",
+      "solucion_es": "That is your backpack.",
+      "nota_gramatical": "můj (my) → tvůj (your)."
+    },
+    {
+      "etiqueta": "Change of possessive",
+      "orden": "Change 'moje' to 'její'",
+      "solucion_es": "That is her bag.",
+      "nota_gramatical": "moje → její."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative form",
+      "solucion_es": "I will not lend you the pen.",
+      "nota_gramatical": "Prefix ne- attached to the verb."
+    },
+    {
+      "etiqueta": "Change of possessive",
+      "orden": "Change 'Náš' to 'Váš'",
+      "solucion_es": "Your house is quiet.",
+      "nota_gramatical": "náš → váš."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Possessives burst — match the gender:",
+      "pasos": [
+        {
+          "prompt_es": "It is my backpack.",
+          "pista_es": "masculine: můj"
+        },
+        {
+          "prompt_es": "It is my bag.",
+          "pista_es": "feminine: moje"
+        },
+        {
+          "prompt_es": "It is our house.",
+          "pista_es": "masculine: náš"
+        },
+        {
+          "prompt_es": "I am looking for my glasses.",
+          "pista_es": "I + hledat"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Some forgotten items (glasses, a backpack, and an umbrella) have appeared in the office, and you are talking with your colleague about whose they are.",
+    "ejemplo_nativo_es": "Yes, that's my backpack, but that umbrella is his. I'd be happy to lend you my pen.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Say that an item is yours or someone else's using a possessive (můj, moje, tvůj, jeho, její, or náš)."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask who something belongs to or ask to borrow an item using patřit or půjčit."
+      }
+    ]
+  }
+}

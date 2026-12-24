@@ -1,0 +1,419 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 4: Ordering Food and Partitive Articles",
+  "descripcion": "Partitive articles (du, de la, de l', des), politeness with je voudrais, and the verbs vouloir/prendre/boire.",
+  "teoria": {
+    "regla_clave": "For uncountable quantities of food or drink, French requires a partitive article: du (masc.), de la (fem.), de l' (vowel).",
+    "reglas_bloque": [
+      {
+        "titulo": "Partitive articles (some...)",
+        "formula": "du café (m) · de la soupe (f) · de l'eau (vowel) · des croissants (pl)",
+        "ejemplos": [
+          "Je bois du café. (I drink coffee.)",
+          "Je voudrais de l'eau. (I would like water.)"
+        ],
+        "excepcion": "In Spanish we say 'quiero pan', but in French NEVER omit the partitive: 'Je veux du pain'."
+      },
+      {
+        "titulo": "Ordering politely: je voudrais vs. je veux",
+        "formula": "Je voudrais + article + food, s'il vous plaît",
+        "ejemplos": [
+          "Je voudrais un croissant, s'il vous plaît. (I would like a croissant, please.)",
+          "L'addition, s'il vous plaît. (The check, please.)"
+        ],
+        "excepcion": "'Je veux' sounds too abrupt with waiters; always use 'Je voudrais' or 'Je prends'."
+      },
+      {
+        "titulo": "Verbs prendre (to take) and boire (to drink)",
+        "formula": "je prends / tu prends / il prend · je bois / tu bois / il boit",
+        "ejemplos": [
+          "Je prends un thé chaud. (I am having a hot tea.)",
+          "Nous buvons de l'eau. (We drink water.)"
+        ],
+        "excepcion": "In the plural, the stem of boire changes: nous buvons, vous buvez, ils buivent."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "asking politely"
+      },
+      {
+        "funcion": "excluding"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)"
+        },
+        {
+          "persona": "tu (you)"
+        },
+        {
+          "persona": "il/elle (he/she)"
+        },
+        {
+          "persona": "nous (we)"
+        },
+        {
+          "persona": "vous (you/you all)"
+        }
+      ]
+    },
+    {
+      "traduccion": "to take / to order",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)"
+        },
+        {
+          "persona": "tu (you)"
+        },
+        {
+          "persona": "il/elle (he/she)"
+        },
+        {
+          "persona": "nous (we)"
+        },
+        {
+          "persona": "vous (you/you all)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "coffee",
+      "categoria": "Noun",
+      "ejemplo_es": "I would like a coffee, please.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "tea",
+      "categoria": "Noun",
+      "ejemplo_es": "Do you take hot tea?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "water",
+      "categoria": "Noun",
+      "ejemplo_es": "I drink fresh water.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "bread",
+      "categoria": "Noun",
+      "ejemplo_es": "We want bread.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "cheese",
+      "categoria": "Noun",
+      "ejemplo_es": "I like French cheese.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "croissant",
+      "categoria": "Noun",
+      "ejemplo_es": "I'm having a croissant.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "salad",
+      "categoria": "Noun",
+      "ejemplo_es": "She is having a green salad.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "soup",
+      "categoria": "Noun",
+      "ejemplo_es": "The soup is very hot.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "wine",
+      "categoria": "Noun",
+      "ejemplo_es": "They are having red wine.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "beer",
+      "categoria": "Noun",
+      "ejemplo_es": "I would like a beer.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "sugar",
+      "categoria": "Noun",
+      "ejemplo_es": "A coffee without sugar, please.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "milk",
+      "categoria": "Noun",
+      "ejemplo_es": "Do you want milk?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "check (restaurant)",
+      "categoria": "Noun",
+      "ejemplo_es": "The check, please.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "some / of the (masc.)",
+      "categoria": "Article",
+      "ejemplo_es": "I am having bread."
+    },
+    {
+      "traduccion": "would like",
+      "categoria": "Verb",
+      "ejemplo_es": "I would like water."
+    },
+    {
+      "traduccion": "to drink",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to drink tea."
+    },
+    {
+      "traduccion": "to eat",
+      "categoria": "Verb",
+      "ejemplo_es": "We want to eat here."
+    },
+    {
+      "traduccion": "hot",
+      "categoria": "Adjective",
+      "ejemplo_es": "The coffee is hot.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "cold",
+      "categoria": "Adjective",
+      "ejemplo_es": "The tea is cold.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "without",
+      "categoria": "Preposition",
+      "ejemplo_es": "I drink coffee without sugar."
+    }
+  ],
+  "glosario_extra": {
+    "bois": {
+      "traduccion": "I drink / you drink"
+    },
+    "fraîche": {
+      "traduccion": "fresh"
+    },
+    "verte": {
+      "traduccion": "green"
+    },
+    "chaude": {
+      "traduccion": "hot (f.)"
+    },
+    "s'il vous plaît": {
+      "traduccion": "please"
+    },
+    "menu": {
+      "traduccion": "menu"
+    },
+    "délicieux": {
+      "traduccion": "delicious"
+    }
+  },
+  "frases": [
+    {
+      "es": "I would like a coffee, please.",
+      "es_alt": [
+        "I'd like a coffee, please."
+      ]
+    },
+    {
+      "es": "I'll have a croissant and tea.",
+      "es_alt": [
+        "I'm having a croissant and tea."
+      ]
+    },
+    {
+      "es": "Do you want water?",
+      "es_alt": [
+        "Do you want some water?"
+      ]
+    },
+    {
+      "es": "Yes, fresh water, thanks.",
+      "es_alt": [
+        "Yes, cold water, thank you."
+      ]
+    },
+    {
+      "es": "I drink coffee without sugar.",
+      "es_alt": [
+        "I have coffee without sugar."
+      ]
+    },
+    {
+      "es": "She is having a salad and bread.",
+      "es_alt": [
+        "She's ordering a salad and bread."
+      ]
+    },
+    {
+      "es": "We want cheese.",
+      "es_alt": [
+        "We would like some cheese."
+      ]
+    },
+    {
+      "es": "Do you want red wine?",
+      "es_alt": [
+        "Would you like some red wine?"
+      ]
+    },
+    {
+      "es": "No, I prefer a beer.",
+      "es_alt": [
+        "No, I prefer beer."
+      ]
+    },
+    {
+      "es": "The soup is very hot.",
+      "es_alt": [
+        "The soup is really hot."
+      ]
+    },
+    {
+      "es": "The coffee is cold now.",
+      "es_alt": [
+        "Now the coffee is cold."
+      ]
+    },
+    {
+      "es": "Do you take milk with your tea?",
+      "es_alt": [
+        "Do you put milk in your tea?"
+      ]
+    },
+    {
+      "es": "We want to eat here.",
+      "es_alt": [
+        "We'd like to eat here."
+      ]
+    },
+    {
+      "es": "I would like to drink water.",
+      "es_alt": [
+        "I'd like to drink some water."
+      ]
+    },
+    {
+      "es": "It's delicious, thank you!",
+      "es_alt": [
+        "That's delicious, thanks!"
+      ]
+    },
+    {
+      "es": "The check, please.",
+      "es_alt": [
+        "Could you bring the check, please?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "I want bread."
+    },
+    {
+      "solucion_es": "We want to eat here."
+    },
+    {
+      "solucion_es": "Would you like water?"
+    },
+    {
+      "solucion_es": "I'm having a croissant."
+    },
+    {
+      "solucion_es": "She is having a salad."
+    },
+    {
+      "solucion_es": "We are having wine."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Politeness",
+      "orden": "Make the request more polite using Je voudrais",
+      "solucion_es": "I would like a coffee."
+    },
+    {
+      "etiqueta": "Change to 'nous'",
+      "orden": "Change the subject to nous",
+      "solucion_es": "We are having bread."
+    },
+    {
+      "etiqueta": "Negation",
+      "orden": "Make it negative",
+      "solucion_es": "I don't want sugar."
+    },
+    {
+      "etiqueta": "Change to 'vous'",
+      "orden": "Change to formal you (vous)",
+      "solucion_es": "Would you like tea?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "At the café",
+      "pasos": [
+        {
+          "prompt_es": "I would like a coffee.",
+          "pista_es": "je voudrais"
+        },
+        {
+          "prompt_es": "I'll have a croissant.",
+          "pista_es": "je prends"
+        },
+        {
+          "prompt_es": "The check, please.",
+          "pista_es": "l'addition"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Quick partitives",
+      "pasos": [
+        {
+          "prompt_es": "I want bread.",
+          "pista_es": "du pain"
+        },
+        {
+          "prompt_es": "I would like water.",
+          "pista_es": "de l'eau"
+        },
+        {
+          "prompt_es": "A coffee without sugar.",
+          "pista_es": "sans sucre"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a bistro in Paris and are going to order breakfast or food from the waiter.",
+    "ejemplo_nativo_es": "Good morning! I would like a coffee without sugar and a croissant, please.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Order a drink or food with 'Je voudrais' or 'Je prends'"
+      },
+      {
+        "id": "m2",
+        "texto": "Use politeness ('s'il vous plaît' or 'merci') or ask for the check"
+      }
+    ]
+  }
+}

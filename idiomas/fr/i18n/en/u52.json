@@ -1,0 +1,419 @@
+{
+  "etapa_titulo": "Phase 4: Cohesion and Native Register",
+  "titulo": "Unit 52: Double pronouns (je te le donne, il m'en parle)",
+  "descripcion": "Master the advanced word order of two combined pronouns before the verb in French.",
+  "teoria": {
+    "regla_clave": "When we use two complement pronouns (direct and indirect object or particles like y/en) before the verb, they follow a strict order: me/te/se/nous/vous come before le/la/les, and the latter come before lui/leur, with y and en always remaining at the end.",
+    "reglas_bloque": [
+      {
+        "titulo": "DO + IO Combination (me, te, nous, vous + le, la, les)",
+        "formula": "me/te/nous/vous + le/la/les + verb",
+        "ejemplos": [
+          "Je te le donne. (I give it to you.)",
+          "Il me la prête. (He lends it to me.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Combination with lui and leur",
+        "formula": "le/la/les + lui/leur + verb",
+        "ejemplos": [
+          "Je le lui explique. (I explain it to him/her.)",
+          "Il les leur vend. (He sells them to them.)"
+        ],
+        "excepcion": "Lui and leur always come after the direct object pronouns le, la, les."
+      },
+      {
+        "titulo": "Use of y and en at the end",
+        "formula": "pronoun + y / en + verb",
+        "ejemplos": [
+          "Tu m'en donnes. (You give me some of it.)",
+          "Il y en a. (There is some there.)"
+        ],
+        "excepcion": "Y and en always occupy the position closest to the verb, behind any other pronoun."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "previously"
+      },
+      {
+        "funcion": "from now on"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to entrust / to assign",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I entrust it to you."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "You entrust it to me."
+        },
+        {
+          "persona": "Il/Elle (he/she)",
+          "ejemplo_es": "He/She entrusts it to him/her."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We entrust it to you."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "You entrust it to them."
+        },
+        {
+          "persona": "Ils/Elles (they)",
+          "ejemplo_es": "They entrust them to us."
+        }
+      ]
+    },
+    {
+      "traduccion": "to lend",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I lend it to you."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "You lend it to me."
+        },
+        {
+          "persona": "Il/Elle (he/she)",
+          "ejemplo_es": "He lends it to him/her."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We lend it to you."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "You lend it to them."
+        },
+        {
+          "persona": "Ils/Elles (they)",
+          "ejemplo_es": "They lend them to us."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "evidence / proof",
+      "categoria": "Noun",
+      "ejemplo_es": "We are looking for solid proof.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "lawyer",
+      "categoria": "Noun",
+      "ejemplo_es": "The lawyer analyzes the document.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "manager",
+      "categoria": "Noun",
+      "ejemplo_es": "The manager signs the agreement.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to share",
+      "categoria": "Verb",
+      "ejemplo_es": "I must share my idea."
+    },
+    {
+      "traduccion": "material / equipment",
+      "categoria": "Noun",
+      "ejemplo_es": "He prepares the necessary material.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "draft",
+      "categoria": "Noun",
+      "ejemplo_es": "Can you lend me your draft to check the figures?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "subtitle",
+      "categoria": "Noun",
+      "ejemplo_es": "I translate this subtitle for the corporate video.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "to allocate / to award",
+      "categoria": "Verb",
+      "ejemplo_es": "We must allocate this bonus to the best employees."
+    },
+    {
+      "traduccion": "provisionally",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am installing it provisionally on your computer."
+    },
+    {
+      "traduccion": "furthermore / besides",
+      "categoria": "Expression",
+      "ejemplo_es": "Furthermore, he proposes it to you to solve the problem."
+    },
+    {
+      "traduccion": "vigilant / attentive",
+      "categoria": "Adjective",
+      "ejemplo_es": "I find you very attentive when they give it to you.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to benefit",
+      "categoria": "Verb",
+      "ejemplo_es": "You are going to benefit from it and he offers you the opportunity."
+    },
+    {
+      "traduccion": "fair",
+      "categoria": "Adjective",
+      "ejemplo_es": "It is a fair agreement that I am proposing to you.",
+      "genero": "masculine and feminine"
+    }
+  ],
+  "glosario_extra": {
+    "maintenant": {
+      "traduccion": "now"
+    }
+  },
+  "frases": [
+    {
+      "es": "I give it to you.",
+      "es_alt": [
+        "I am giving it to you."
+      ],
+      "nota": "Basic double pronoun DO + IO.",
+      "nativa_es": "I'll pass it to you."
+    },
+    {
+      "es": "He lends it to me.",
+      "es_alt": [
+        "He lends it to me directly."
+      ],
+      "nota": "Order: me + it + verb.",
+      "nativa_es": "He lets me borrow it."
+    },
+    {
+      "es": "You show them to me.",
+      "es_alt": [
+        "You show them to me."
+      ],
+      "nota": "Plural direct object.",
+      "nativa_es": "You show me those."
+    },
+    {
+      "es": "We entrust it to you.",
+      "es_alt": [
+        "We confide it to you."
+      ],
+      "nota": "Formal plural usage.",
+      "nativa_es": "We're leaving this in your hands."
+    },
+    {
+      "es": "She sells it to me.",
+      "es_alt": [
+        "She sells it to me."
+      ],
+      "nota": "Verb to sell in the present tense.",
+      "nativa_es": "She sells me that."
+    },
+    {
+      "es": "I explain it to him.",
+      "es_alt": [
+        "I explain it to her."
+      ],
+      "nota": "The pronoun lui comes after le.",
+      "nativa_es": "I'll explain that to him."
+    },
+    {
+      "es": "You bring it to them.",
+      "es_alt": [
+        "You bring it to them (feminine)."
+      ],
+      "nota": "leur represents a group indirectly.",
+      "nativa_es": "You take that to them."
+    },
+    {
+      "es": "He passes it on to him.",
+      "es_alt": [
+        "He passes it on to her."
+      ],
+      "nota": "Combination le + lui.",
+      "nativa_es": "He forwards that to her."
+    },
+    {
+      "es": "We show them to them.",
+      "es_alt": [
+        "We show them to them."
+      ],
+      "nota": "Plural direct + lui/leur.",
+      "nativa_es": "We show those to them."
+    },
+    {
+      "es": "You sell it to him.",
+      "es_alt": [
+        "You sell it (formal)."
+      ],
+      "nota": "Formal address.",
+      "nativa_es": "You sell that to him."
+    },
+    {
+      "es": "You give me some of it.",
+      "es_alt": [
+        "You give me a little."
+      ],
+      "nota": "Use of partitive with pronoun en.",
+      "nativa_es": "You share some of that with me."
+    },
+    {
+      "es": "There is some.",
+      "es_alt": [
+        "There are some."
+      ],
+      "nota": "Mandatory y + en combination.",
+      "nativa_es": "There you go."
+    },
+    {
+      "es": "I speak to him about it.",
+      "es_alt": [
+        "I talk to him about that."
+      ],
+      "nota": "lui before en.",
+      "nativa_es": "I'll mention that to him."
+    },
+    {
+      "es": "We give them some.",
+      "es_alt": [
+        "We give them a little."
+      ],
+      "nota": "leur followed by en.",
+      "nativa_es": "We give them some of that."
+    },
+    {
+      "es": "You lead me there.",
+      "es_alt": [
+        "You take me there."
+      ],
+      "nota": "me + y before the verb.",
+      "nativa_es": "You're taking me there."
+    },
+    {
+      "es": "He invites us there.",
+      "es_alt": [
+        "He invites us to that place."
+      ],
+      "nota": "us + y.",
+      "nativa_es": "He invites us over there."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'je' ('to entrust')",
+      "solucion_es": "I entrust it to you.",
+      "nota_gramatical": "Present indicative with -e."
+    },
+    {
+      "prompt": "Conjugate for 'tu' ('to lend')",
+      "solucion_es": "You lend it to me.",
+      "nota_gramatical": "Second person singular with -es."
+    },
+    {
+      "prompt": "Conjugate for 'il' ('to explain')",
+      "solucion_es": "He explains it to him.",
+      "nota_gramatical": "Third person singular."
+    },
+    {
+      "prompt": "Conjugate for 'nous' ('to lend')",
+      "solucion_es": "We lend it to you.",
+      "nota_gramatical": "First person plural with -ons."
+    },
+    {
+      "prompt": "Conjugate for 'vous' ('to entrust')",
+      "solucion_es": "You entrust it to them.",
+      "nota_gramatical": "Second person plural with -ez."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "I do not give it to you.",
+      "nota_gramatical": "The negation ne ... pas surrounds the entire verbal and pronominal block.",
+      "version_nativa_es": "I'm not giving it to you."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "He does not explain it to him.",
+      "nota_gramatical": "Pronouns remain attached to the verb inside the negation.",
+      "version_nativa_es": "He doesn't explain that to him."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "You do not give me any of it.",
+      "nota_gramatical": "The pronoun 'en' also goes inside the negative block.",
+      "version_nativa_es": "You aren't giving me any."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "I do not speak to him about it.",
+      "nota_gramatical": "Maintain the strict pronoun order in the negation.",
+      "version_nativa_es": "I won't mention that to him."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I give it to you.",
+          "pista_es": "je / donner",
+          "version_nativa_es": "I give it to you."
+        },
+        {
+          "prompt_es": "I give it to him.",
+          "pista_es": "il / lui",
+          "version_nativa_es": "I'll give that to him."
+        },
+        {
+          "prompt_es": "I don't give it to him.",
+          "pista_es": "negative",
+          "version_nativa_es": "I'm not giving that to him."
+        },
+        {
+          "prompt_es": "I give you some of it.",
+          "pista_es": "con en",
+          "version_nativa_es": "I'll give you some of that."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are talking to a colleague about delivering an important report and using the files.",
+    "ejemplo_nativo_es": "Yes, I'll give it to you and pass it on to him.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirm that you are giving the file to your colleague"
+      },
+      {
+        "id": "m2",
+        "texto": "Explain that you are forwarding it to the manager"
+      },
+      {
+        "id": "m3",
+        "texto": "Conclude by saying there is a solution"
+      }
+    ]
+  }
+}

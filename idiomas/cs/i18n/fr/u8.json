@@ -1,0 +1,426 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 8 : Travail, études et routine quotidienne",
+  "descripcion": "Apprenez à parler de votre routine, de votre travail et de vos études en tchèque quotidien.",
+  "teoria": {
+    "regla_clave": "En tchèque, le sujet (comme 'já' ou 'ty') est souvent omis car la terminaison du verbe indique déjà clairement qui réalise l'action. Pour les activités quotidiennes, les verbes comme dělat (faire), pracovat (travailler) et studovat (étudier) suivent des schémas réguliers au présent.",
+    "reglas_bloque": [
+      {
+        "titulo": "Verbes de la routine et parties de la journée",
+        "formula": "dělat / pracovat / studovat + ráno / večer",
+        "ejemplos": [
+          "Já pracuji ráno. (Je travaille le matin.)",
+          "Studuješ večer? (Étudies-tu le soir ?)"
+        ],
+        "excepcion": "Les parties de la journée sont à l'accusatif ou au locatif selon la préposition, mais ráno et večer s'utilisent directement comme adverbes de temps."
+      },
+      {
+        "titulo": "Jours de la semaine et fréquence",
+        "formula": "v pondělí / v úterý + verbes habituels",
+        "ejemplos": [
+          "Pracuji dnes. (Je travaille aujourd'hui.)",
+          "Děláte to zítra? (Faites-vous cela demain ?)"
+        ],
+        "excepcion": "La préposition 'v' ou 've' s'utilise avec les jours de la semaine pour indiquer 'le lundi', 'le mardi'."
+      },
+      {
+        "titulo": "Négation et questions temporelles",
+        "formula": "ne- + verbe conjugué + kdy / kde",
+        "ejemplos": [
+          "Nepracuji dnes. (Je ne travaille pas aujourd'hui.)",
+          "Kdy studuješ? (Quand étudies-tu ?)"
+        ],
+        "excepcion": "Le préfixe négatif 'ne-' se joint directement au verbe sans espaces."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "ensuite / après"
+      },
+      {
+        "funcion": "chaque"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "travailler",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On / Ona (il / elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous / vous [polite])"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "étudier",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On / Ona (il / elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous / vous [polite])"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "le matin",
+      "categoria": "Nom",
+      "ejemplo_es": "Je travaille le matin.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "le soir",
+      "categoria": "Nom",
+      "ejemplo_es": "J'étudie le soir.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "l'après-midi",
+      "categoria": "Nom",
+      "ejemplo_es": "Je rentre à la maison l'après-midi.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "jour",
+      "categoria": "Nom",
+      "ejemplo_es": "Bonjour.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "semaine",
+      "categoria": "Nom",
+      "ejemplo_es": "Je travaille chaque semaine.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "lundi",
+      "categoria": "Nom",
+      "ejemplo_es": "Je travaille lundi.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "mardi",
+      "categoria": "Nom",
+      "ejemplo_es": "J'étudie mardi.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "mercredi",
+      "categoria": "Nom",
+      "ejemplo_es": "Mercredi est le troisième jour de la semaine.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "jeudi",
+      "categoria": "Nom",
+      "ejemplo_es": "J'étudie jeudi.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "vendredi",
+      "categoria": "Nom",
+      "ejemplo_es": "Je travaille vendredi.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "samedi",
+      "categoria": "Nom",
+      "ejemplo_es": "Le samedi est un jour de repos.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "dimanche",
+      "categoria": "Nom",
+      "ejemplo_es": "Le dimanche est un jour calme.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "week-end",
+      "categoria": "Nom",
+      "ejemplo_es": "Le week-end est là.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "routine",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma routine est bonne.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "bureau",
+      "categoria": "Nom",
+      "ejemplo_es": "Le bureau est grand et moderne.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "tâche / devoir",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai une tâche à faire.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "chaque",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je travaille chaque jour.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "se reposer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux me reposer toute la journée aujourd'hui."
+    }
+  ],
+  "glosario_extra": {
+    "kanceláři": {
+      "traduccion": "au bureau"
+    },
+    "odpočívám": {
+      "traduccion": "je me repose"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je travaille le matin.",
+      "es_alt": [
+        "Je travaille le matin."
+      ],
+      "nota": "Utilisation basique du verbe pracovat avec ráno.",
+      "nativa_es": "Je travaille dès le début de la matinée."
+    },
+    {
+      "es": "Étudies-tu le soir ?",
+      "es_alt": [
+        "Étudies-tu la nuit ?"
+      ],
+      "nota": "Question directe en utilisant la forme de tu."
+    },
+    {
+      "es": "Je fais cela l'après-midi.",
+      "es_alt": [
+        "Je le fais l'après-midi."
+      ],
+      "nota": "Emploi du verbe dělat avec odpoledne."
+    },
+    {
+      "es": "Je travaille et ensuite j'étudie.",
+      "es_alt": [
+        "Je travaille et après j'étudie."
+      ],
+      "nota": "Connexion de deux actions quotidiennes."
+    },
+    {
+      "es": "Je travaille chaque jour.",
+      "es_alt": [
+        "Je travaille tous les jours."
+      ],
+      "nota": "Expression de fréquence de base."
+    },
+    {
+      "es": "Lundi, je travaille au bureau.",
+      "es_alt": [
+        "Je travaille au bureau lundi."
+      ],
+      "nota": "Utilisation de la préposition v avec les jours de la semaine.",
+      "nativa_es": "Lundi, je suis au bureau."
+    },
+    {
+      "es": "Étudies-tu mardi ?",
+      "es_alt": [
+        "Vas-tu étudier mardi ?"
+      ],
+      "nota": "Question sur le jour de mardi."
+    },
+    {
+      "es": "Samedi, je me repose à la maison.",
+      "es_alt": [
+        "Je me repose à la maison samedi."
+      ],
+      "nota": "Combinaison de week-end et de repos."
+    },
+    {
+      "es": "J'ai une nouvelle tâche aujourd'hui.",
+      "es_alt": [
+        "Aujourd'hui, j'ai une nouvelle tâche."
+      ],
+      "nota": "Utilisation de úkol avec le verbe avoir (mít)."
+    },
+    {
+      "es": "La semaine est longue, mais je peux y arriver.",
+      "es_alt": [
+        "La semaine est longue, mais je le ferai."
+      ],
+      "nota": "Utilisation du mot týden avec contraste."
+    },
+    {
+      "es": "Je ne travaille pas dimanche.",
+      "es_alt": [
+        "Dimanche, je ne travaille pas."
+      ],
+      "nota": "Négation avec ne- avant le verbe.",
+      "nativa_es": "Dimanche, je ne travaille absolument pas."
+    },
+    {
+      "es": "Quand étudies-tu le tchèque ?",
+      "es_alt": [
+        "À quelle heure étudies-tu le tchèque ?"
+      ],
+      "nota": "Question avec la particule interrogative kdy."
+    },
+    {
+      "es": "Je ne le fais pas aujourd'hui, je le fais demain.",
+      "es_alt": [
+        "Je ne le fais pas aujourd'hui, je le ferai demain."
+      ],
+      "nota": "Contraste temporel entre aujourd'hui et demain.",
+      "nativa_es": "Aujourd'hui je ne fais rien, demain rebelote."
+    },
+    {
+      "es": "Ma routine va bien.",
+      "es_alt": [
+        "Ma routine est en ordre."
+      ],
+      "nota": "Évaluation positive de la routine quotidienne."
+    },
+    {
+      "es": "Pourquoi étudies-tu chaque jour ?",
+      "es_alt": [
+        "Pourquoi étudies-tu tous les jours ?"
+      ],
+      "nota": "Utilisation de proč avec la fréquence."
+    },
+    {
+      "es": "Dimanche soir je me repose et lundi je retravaille.",
+      "es_alt": [
+        "Dimanche soir je me repose et lundi je travaille à nouveau."
+      ],
+      "nota": "Phrase complexe qui relie une routine hebdomadaire complète.",
+      "nativa_es": "Dimanche soir je me détends et lundi je retourne bosser."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'já' ('je') avec pracovat",
+      "solucion_es": "Je travaille le matin au bureau.",
+      "nota_gramatical": "La première personne du singulier pour les verbes en -ovat se termine par -uji ou -uju."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' ('tu') avec studovat",
+      "solucion_es": "Quand étudies-tu à l'école ?",
+      "nota_gramatical": "La deuxième personne du singulier ajoute -eš."
+    },
+    {
+      "prompt": "Conjugue pour 'my' ('nous') avec dělat",
+      "solucion_es": "Nous faisons cela l'après-midi.",
+      "nota_gramatical": "La première personne du pluriel se termine par -me."
+    },
+    {
+      "prompt": "Forme la négation avec 'já' ('je') pour pracovat",
+      "solucion_es": "Je ne travaille pas lundi.",
+      "nota_gramatical": "On préfixe ne- au verbe conjugué."
+    },
+    {
+      "prompt": "Conjugue pour 'vy' ('vous') avec studovat",
+      "solucion_es": "Étudiez-vous le tchèque ?",
+      "nota_gramatical": "La deuxième personne du pluriel se termine par -te."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Transforme la phrase en négative.",
+      "solucion_es": "Je ne travaille pas le matin.",
+      "nota_gramatical": "Ajouter ne- au début du verbe.",
+      "version_nativa_es": "Le matin, je ne travaille pas du tout."
+    },
+    {
+      "etiqueta": "Tu → Nous",
+      "orden": "Change le sujet à la première personne du pluriel (nous).",
+      "solucion_es": "Étudions-nous lundi ?",
+      "nota_gramatical": "Changer la terminaison de -eš à -eme."
+    },
+    {
+      "etiqueta": "Je → Tu",
+      "orden": "Change la phrase à la deuxième personne du singulier (tu).",
+      "solucion_es": "Fais-tu cela le soir ?",
+      "nota_gramatical": "Remplacer dělám par děláš."
+    },
+    {
+      "etiqueta": "Négatif → Affirmatif",
+      "orden": "Transforme la phrase en affirmative.",
+      "solucion_es": "Je travaille dimanche.",
+      "nota_gramatical": "Supprimer le préfixe ne-."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — conjugaison rapide de pracovat :",
+      "pasos": [
+        {
+          "prompt_es": "Je travaille",
+          "pista_es": "já"
+        },
+        {
+          "prompt_es": "Tu travailles",
+          "pista_es": "ty"
+        },
+        {
+          "prompt_es": "Nous travaillons",
+          "pista_es": "my"
+        },
+        {
+          "prompt_es": "Vous travaillez",
+          "pista_es": "vy"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu parles avec un collègue de ta routine de travail et d'études pendant la semaine.",
+    "ejemplo_nativo_es": "Je travaille le matin et lundi j'étudie le tchèque. Le week-end, je me repose à la maison.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionne que tu travailles le matin."
+      },
+      {
+        "id": "m2",
+        "texto": "Demande s'il/elle étudie lundi."
+      },
+      {
+        "id": "m3",
+        "texto": "Réponds que tu te reposes le week-end."
+      }
+    ]
+  }
+}

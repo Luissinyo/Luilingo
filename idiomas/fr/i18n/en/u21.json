@@ -1,0 +1,427 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion and Real World",
+  "titulo": "Unit 21: Work, Studies, and Office",
+  "descripcion": "Master work vocabulary, emails, and professions without articles.",
+  "teoria": {
+    "regla_clave": "In French, professions with the verb to be (être) are used without an article (e.g., je suis ingénieur). Additionally, verbs like étudier, écrire, envoyer, and organiser structure the professional and academic environment.",
+    "reglas_bloque": [
+      {
+        "titulo": "Professions and studies without articles",
+        "formula": "subject + être + profession (without le/un)",
+        "ejemplos": [
+          "Je suis étudiant. (I am a student.)",
+          "Elle est ingénieur. (She is an engineer.)"
+        ],
+        "excepcion": "An article is used if there is a qualifying adjective before it (ex: je suis un bon étudiant)."
+      },
+      {
+        "titulo": "Emails and technology in the office",
+        "formula": "subject + écrire / envoyer + object",
+        "ejemplos": [
+          "J'écris un e-mail. (I am writing an email.)",
+          "Tu envoyes le dossier. (You are sending the file.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Organization and work meetings",
+        "formula": "subject + organiser + meeting",
+        "ejemplos": [
+          "Nous organisons une réunion. (We are organizing a meeting.)",
+          "Vous préparez le bureau. (You are preparing the office.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "finally / at last"
+      },
+      {
+        "funcion": "therefore / so"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to study",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "ejemplo_es": "I study here."
+        },
+        {
+          "persona": "you (tú)",
+          "ejemplo_es": "You study French."
+        },
+        {
+          "persona": "he / she (él / ella)",
+          "ejemplo_es": "He studies Spanish."
+        },
+        {
+          "persona": "we (nosotros)",
+          "ejemplo_es": "We study together."
+        },
+        {
+          "persona": "you (vosotros)",
+          "ejemplo_es": "You study well."
+        },
+        {
+          "persona": "they (ellos / ellas)",
+          "ejemplo_es": "They study economics."
+        }
+      ]
+    },
+    {
+      "traduccion": "to write",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "ejemplo_es": "I am writing an email."
+        },
+        {
+          "persona": "you (tú)",
+          "ejemplo_es": "You are writing a letter."
+        },
+        {
+          "persona": "he / she (él / ella)",
+          "ejemplo_es": "She is writing a message."
+        },
+        {
+          "persona": "we (nosotros)",
+          "ejemplo_es": "We are writing the report."
+        },
+        {
+          "persona": "you (vosotros)",
+          "ejemplo_es": "You write fast."
+        },
+        {
+          "persona": "they (ellos / ellas)",
+          "ejemplo_es": "They write articles."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "engineer",
+      "categoria": "Noun",
+      "ejemplo_es": "I am an engineer.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "teacher",
+      "categoria": "Noun",
+      "ejemplo_es": "He is a teacher here.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "university",
+      "categoria": "Noun",
+      "ejemplo_es": "She goes to university.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "colleague / coworker",
+      "categoria": "Noun",
+      "ejemplo_es": "My colleague is very nice.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "computer",
+      "categoria": "Noun",
+      "ejemplo_es": "I use a computer.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "screen",
+      "categoria": "Noun",
+      "ejemplo_es": "Look at the screen.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "keyboard",
+      "categoria": "Noun",
+      "ejemplo_es": "The keyboard is black.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to write",
+      "categoria": "Verb",
+      "ejemplo_es": "I must write a message."
+    },
+    {
+      "traduccion": "to send",
+      "categoria": "Verb",
+      "ejemplo_es": "You can send the document."
+    },
+    {
+      "traduccion": "message",
+      "categoria": "Noun",
+      "ejemplo_es": "I have a message for you.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "email",
+      "categoria": "Noun",
+      "ejemplo_es": "To send an email.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "meeting",
+      "categoria": "Noun",
+      "ejemplo_es": "The meeting starts now.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "project",
+      "categoria": "Noun",
+      "ejemplo_es": "We have a big project.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "file / folder",
+      "categoria": "Noun",
+      "ejemplo_es": "The file is on the table.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to organize",
+      "categoria": "Verb",
+      "ejemplo_es": "We need to organize the meeting."
+    },
+    {
+      "traduccion": "company",
+      "categoria": "Noun",
+      "ejemplo_es": "It is a big company.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "boss",
+      "categoria": "Noun",
+      "ejemplo_es": "The boss is arriving here.",
+      "genero": "masculine"
+    }
+  ],
+  "glosario_extra": {
+    "rapport": {
+      "traduccion": "report"
+    }
+  },
+  "frases": [
+    {
+      "es": "I am an engineer in an office.",
+      "es_alt": [
+        "I work as an engineer in an office."
+      ],
+      "nota": "Profession without an article (ingénieur) and place with a preposition.",
+      "nativa_es": "I hustle in an office as an engineer."
+    },
+    {
+      "es": "You study at university.",
+      "es_alt": [
+        "You study at the university."
+      ],
+      "nota": "Mandatory elision in l'université."
+    },
+    {
+      "es": "He is a teacher and he works here.",
+      "es_alt": [
+        "He is a teacher and works here."
+      ],
+      "nota": "Use of the conjunction et and the profession without an article."
+    },
+    {
+      "es": "My colleague is very happy.",
+      "es_alt": [
+        "My coworker is very cheerful."
+      ],
+      "nota": "Known vocabulary mixed with the new term collègue."
+    },
+    {
+      "es": "We like to study French.",
+      "es_alt": [
+        "We love to study French."
+      ],
+      "nota": "Verb to study in the infinitive after aimer."
+    },
+    {
+      "es": "I am writing an email on the computer.",
+      "es_alt": [
+        "I write an email on the computer."
+      ],
+      "nota": "Use of elision in l'ordinateur.",
+      "nativa_es": "I type an email on the computer."
+    },
+    {
+      "es": "You are sending a message to the boss.",
+      "es_alt": [
+        "You send a message to the boss."
+      ],
+      "nota": "Contracted article au (à + le)."
+    },
+    {
+      "es": "She is looking at the office screen.",
+      "es_alt": [
+        "She observes the office screen."
+      ],
+      "nota": "Contracted article du (de + le)."
+    },
+    {
+      "es": "We are writing the report with the keyboard.",
+      "es_alt": [
+        "We draft the report with the keyboard."
+      ],
+      "nota": "Use of the verb to write and the extra glossary rapport."
+    },
+    {
+      "es": "You are sending the file now.",
+      "es_alt": [
+        "You are sending the file right now."
+      ],
+      "nota": "Conjugation of envoyer with vous."
+    },
+    {
+      "es": "We are organizing a big meeting.",
+      "es_alt": [
+        "We are planning a big meeting."
+      ],
+      "nota": "Use of the verb organiser and the feminine grande.",
+      "nativa_es": "We are setting up a huge meeting."
+    },
+    {
+      "es": "They work in this company.",
+      "es_alt": [
+        "They work in this corporation."
+      ],
+      "nota": "Demonstrative cette with a feminine noun."
+    },
+    {
+      "es": "The boss is organizing an important project.",
+      "es_alt": [
+        "The director is planning an important project."
+      ],
+      "nota": "Agreement of the adjective importante."
+    },
+    {
+      "es": "Finally, you are writing the message for the colleague.",
+      "es_alt": [
+        "Ultimately, you draft the message for the coworker."
+      ],
+      "nota": "Use of the connector enfin."
+    },
+    {
+      "es": "I am organizing my work in the office.",
+      "es_alt": [
+        "I organize my work in the study."
+      ],
+      "nota": "Possessive mon with the masculine noun travail."
+    },
+    {
+      "es": "They study at university and therefore work.",
+      "es_alt": [
+        "They study at university and that's why they work."
+      ],
+      "nota": "Use of the connector donc."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for I ('to study')",
+      "solucion_es": "I study French.",
+      "nota_gramatical": "The verb to study drops the final e before a vowel (j'étudie)."
+    },
+    {
+      "prompt": "Conjugate for you ('to write')",
+      "solucion_es": "You write an email.",
+      "nota_gramatical": "The second person singular in third-group verbs usually ends in -s."
+    },
+    {
+      "prompt": "Conjugate for he/she ('to send')",
+      "solucion_es": "She sends the file.",
+      "nota_gramatical": "Orthographic change from y to i in the present tense of envoyer."
+    },
+    {
+      "prompt": "Conjugate for we ('to organize')",
+      "solucion_es": "We organize a meeting.",
+      "nota_gramatical": "Regular first-group verb ending in -er."
+    },
+    {
+      "prompt": "Conjugate for they ('to study')",
+      "solucion_es": "They study at university.",
+      "nota_gramatical": "The plural ending for the third person is -ent (silent)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative.",
+      "solucion_es": "I am not an engineer.",
+      "nota_gramatical": "Use of the negation ne... pas around the verb être.",
+      "version_nativa_es": "I am not an engineer (colloquial without ne)."
+    },
+    {
+      "etiqueta": "Singular Subject → Plural Subject",
+      "orden": "Change the subject to nous.",
+      "solucion_es": "We are writing an email.",
+      "nota_gramatical": "Change of pronoun and corresponding conjugation."
+    },
+    {
+      "etiqueta": "Affirmative → Interrogative",
+      "orden": "Change the sentence to interrogative using 'Est-ce que'.",
+      "solucion_es": "Is he organizing a meeting?",
+      "nota_gramatical": "Standard structure with Est-ce que and elision in qu'.",
+      "version_nativa_es": "Is he organizing a meeting? (with intonation)"
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative.",
+      "solucion_es": "She does not study French.",
+      "nota_gramatical": "Elision of ne into n' before a vowel."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the person and polarity of the verb to write:",
+      "pasos": [
+        {
+          "prompt_es": "I write a message.",
+          "pista_es": "Affirmative (je)"
+        },
+        {
+          "prompt_es": "We do not write a message.",
+          "pista_es": "Negative (nous)"
+        },
+        {
+          "prompt_es": "Do you write a message?",
+          "pista_es": "Question with Est-ce que (tu)",
+          "version_nativa_es": "Are you writing a message?"
+        },
+        {
+          "prompt_es": "They write a message.",
+          "pista_es": "Plural affirmative (ils)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at the office talking with a colleague about work, emails, and the upcoming meeting.",
+    "ejemplo_nativo_es": "Hello! Yes, I am an engineer and I am writing an email on the computer to organize the meeting with the boss.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet your colleague and mention your profession."
+      },
+      {
+        "id": "m2",
+        "texto": "State that you are writing a message on the computer."
+      },
+      {
+        "id": "m3",
+        "texto": "Organize a meeting with the boss."
+      }
+    ]
+  }
+}

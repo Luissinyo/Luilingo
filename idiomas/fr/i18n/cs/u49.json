@@ -1,0 +1,406 @@
+{
+  "etapa_titulo": "Fáze 4: Koheze a přirozený registr",
+  "titulo": "Jednotka 49: Logické spojky příčiny a důsledku",
+  "descripcion": "Zvládněte příčinné a důsledkové spojky pro přesné vysvětlení důvodů a výsledků.",
+  "teoria": {
+    "regla_clave": "Použijte 'parce que' k vysvětlení obecných příčin a 'puisque', když je příčina očividná nebo známá mluvčímu. Pro přímé důsledky použijte 'donc' nebo 'alors'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Běžné příčiny s parce que a puisque",
+        "formula": "Podmět + sloveso + parce que / puisque + příčina",
+        "ejemplos": [
+          "Je reste ici parce que je suis fatigué. (Zůstávám tady, protože jsem unavený.)",
+          "Puisque tu es là, tu peux m'aider. (Jelikož tu jsi, můžeš mi pomoci.)"
+        ],
+        "excepcion": "Nelze použít 'parce que' na úplném začátku věty jako odpověď."
+      },
+      {
+        "titulo": "Hodnotící příčiny s grâce à a à cause de",
+        "formula": "grâce à (+ pozitivní) / à cause de (+ negativní)",
+        "ejemplos": [
+          "Grâce à ton aide, j'ai réussi. (Díky tvé pomoci se mi to podařilo.)",
+          "À cause de la pluie, nous restons. (Kvůli dešti zůstáváme.)"
+        ],
+        "excepcion": "Oba výrazy jsou povinně následovány podstatným jménem nebo zájmenem, nikdy časovaným slovesem."
+      },
+      {
+        "titulo": "Logické důsledky s donc a alors",
+        "formula": "Událost + donc / alors + důsledek",
+        "ejemplos": [
+          "Il pleut, donc je prends mon parapluie. (Prší, takže si beru deštník.)",
+          "Tu es prêt ? Alors, allons-y ! (Jsi připraven? Tak teda pojďme!)"
+        ],
+        "excepcion": "'Alors' je hovorovější a dynamičtější pro dialog než 'donc'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "protože (obecná příčina)"
+      },
+      {
+        "funcion": "jelikož / proto, že"
+      },
+      {
+        "funcion": "díky (pozitivní)"
+      },
+      {
+        "funcion": "kvůli (negativní)"
+      },
+      {
+        "funcion": "tudíž / proto"
+      },
+      {
+        "funcion": "takže / tehdy"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vysvětlit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il / elle (on / ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy)"
+        },
+        {
+          "persona": "ils / elles (oni / ony)"
+        }
+      ]
+    },
+    {
+      "traduccion": "vyvolat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il / elle (on / ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy)"
+        },
+        {
+          "persona": "ils / elles (oni / ony)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "jelikož",
+      "categoria": "Spojka",
+      "ejemplo_es": "Jelikož máš volno, pojď."
+    },
+    {
+      "traduccion": "příčina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je třeba najít přesnou příčinu.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "důvod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jaký je důvod tvého odmítnutí?",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "odůvodnit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Je nutné odůvodnit tvé zpoždění."
+    },
+    {
+      "traduccion": "argument",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zdá se mi, že ten argument je velmi pádný.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "díky",
+      "categoria": "Předložka",
+      "ejemplo_es": "Uspět díky svému úsilí."
+    },
+    {
+      "traduccion": "kvůli",
+      "categoria": "Předložka",
+      "ejemplo_es": "Zpoždění kvůli provozu."
+    },
+    {
+      "traduccion": "vyvolat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Nesmíme vyvolávat konflikty."
+    },
+    {
+      "traduccion": "způsobit / přinést",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tato chyba způsobí problémy."
+    },
+    {
+      "traduccion": "důsledek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je třeba nést následky.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "efekt",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Všiml jsem si, že efekt je okamžitý.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "vyplývat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Z únavy mohou vyplynout chyby."
+    },
+    {
+      "traduccion": "takže / tudíž",
+      "categoria": "Spojka",
+      "ejemplo_es": "Skončil brzy, tudíž odpočívá."
+    },
+    {
+      "traduccion": "vyústit / dospět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pojednání brzy vyústí."
+    }
+  ],
+  "glosario_extra": {
+    "fatigue": {
+      "traduccion": "únava"
+    },
+    "refus": {
+      "traduccion": "odmítnutí"
+    }
+  },
+  "frases": [
+    {
+      "es": "Zůstávám doma, protože jsem unavený.",
+      "es_alt": [
+        "Zůstávám doma, protože pociťuji únavu."
+      ],
+      "nota": "Klasické použití 'parce que' pro uvedení příčiny.",
+      "nativa_es": "Zůstávám doma, protože jsem úplně vyřízený."
+    },
+    {
+      "es": "Jelikož jsi tady, můžeš mi pomoci s argumentem.",
+      "es_alt": [
+        "Protože jsi tady, můžeš mi pomoci s argumentem."
+      ],
+      "nota": "'Puisque' předpokládá, že příčina je oběma stranám známá."
+    },
+    {
+      "es": "Vysvětluji přesnou příčinu toho důvodu.",
+      "es_alt": [
+        "Vysvětluji přesnou příčinu té pohnutky."
+      ],
+      "nota": "Kombinuje sloveso 'expliquer' s přesnou slovní zásobou."
+    },
+    {
+      "es": "Je nutné odůvodnit tvé odmítnutí pádným argumentem.",
+      "es_alt": [
+        "Je třeba odůvodnit tvé zamítnutí dobrým argumentem."
+      ],
+      "nota": "Neosobní struktura 'il faut' následovaná infinitivem.",
+      "nativa_es": "Svůj odmítavý postoj je třeba něčím podložit."
+    },
+    {
+      "es": "Dobře vysvětluješ, proč si vybíráš tuto možnost.",
+      "es_alt": [
+        "Jasně vysvětluješ, proč volíš tuto variantu."
+      ],
+      "nota": "Použití časovaného slovesa ve 2. osobě jednotného čísla."
+    },
+    {
+      "es": "Uspěli jsme díky tvé cenné pomoci.",
+      "es_alt": [
+        "Dokázali jsme to díky tvé cenné pomoci."
+      ],
+      "nota": "'Grâce à' se používá výhradně pro pozitivní příčiny.",
+      "nativa_es": "Zvítězili jsme díky tvé pomoci."
+    },
+    {
+      "es": "Let je zrušen kvůli špatnému počasí.",
+      "es_alt": [
+        "Let se ruší kvůli nepříznivému počasí."
+      ],
+      "nota": "'À cause de' uvádí negativní okolnosti."
+    },
+    {
+      "es": "Tato chyba způsobí vážné problémy.",
+      "es_alt": [
+        "Tato chyba přinese vážné potíže."
+      ],
+      "nota": "Sloveso 'entraîner' spojuje akci s jejím následkem.",
+      "nativa_es": "Tento průser nám přinese problémy."
+    },
+    {
+      "es": "Vyvolávám zajímavou diskuzi.",
+      "es_alt": [
+        "Rozproudím zajímavou debatu."
+      ],
+      "nota": "Časování v 1. osobě slovesa 'provoquer'."
+    },
+    {
+      "es": "Je třeba rozebrat každý důsledek a každý efekt.",
+      "es_alt": [
+        "Je nutné analyzovat veškeré následky a účinky."
+      ],
+      "nota": "Použití abstraktních podstatných jmen pokročilé úrovně."
+    },
+    {
+      "es": "Hodně prší, takže si beru deštník.",
+      "es_alt": [
+        "Prší hodně, tudíž si beru deštník."
+      ],
+      "nota": "'Donc' vyjadřuje přímý a logický důsledek.",
+      "nativa_es": "Lije jako z konve, takže beru deštník."
+    },
+    {
+      "es": "Jsi unavený? Tak si trochu odpočiň!",
+      "es_alt": [
+        "Cítíš se unavený? Tak si na chvíli lehni!"
+      ],
+      "nota": "'Alors' dynamizuje přechod k důsledku v dialogu."
+    },
+    {
+      "es": "Práce je hotová, tudíž můžeme odejít.",
+      "es_alt": [
+        "Práce skončila, takže můžeme vyrazit."
+      ],
+      "nota": "'Ainsi' dodává formálnější a psanější registr."
+    },
+    {
+      "es": "Vlak je zrušen, proto bereme autobus.",
+      "es_alt": [
+        "Vlak byl zrušen, načež jedeme autobusem."
+      ],
+      "nota": "Dlouhá formální spojka pro složité situace.",
+      "nativa_es": "Vlak nejede, tak bereme bus."
+    },
+    {
+      "es": "Toto úsilí vyústí v excelentní výsledek.",
+      "es_alt": [
+        "Tato snaha přinese skvělý výsledek."
+      ],
+      "nota": "Sloveso 'aboutir' spojené s podstatným jménem 'résultat'."
+    },
+    {
+      "es": "Z nedostatku pozornosti mohou vyplynout chyby.",
+      "es_alt": [
+        "Následkem nepozornosti mohou vzniknout chyby."
+      ],
+      "nota": "Sloveso 'résulter' vyjadřuje původ odvozený z procesu."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro 'je' ('vysvětlit')",
+      "solucion_es": "Vysvětluji situaci všem.",
+      "nota_gramatical": "Sloveso expliquer vypouští 'e' před samohláskou, píše se tak J'explique."
+    },
+    {
+      "prompt": "Časuj pro 'tu' ('vyvolat')",
+      "solucion_es": " Svými slovy vyvoláváš velkou debatu.",
+      "nota_gramatical": "Koncovka '-es' pro 2. osobu jednotného čísla u pravidelných sloves 1. třídy."
+    },
+    {
+      "prompt": "Časuj pro 'nous' ('vysvětlit')",
+      "solucion_es": "Vysvětlujeme důvod našeho rozhodnutí.",
+      "nota_gramatical": "1. osoba množného čísla přebírá koncovku '-ons'."
+    },
+    {
+      "prompt": "Časuj pro 'vous' ('vyvolat')",
+      "solucion_es": "Vyvoláváte radikální změnu.",
+      "nota_gramatical": "2. osoba množného čísla používá koncovku '-ez'."
+    },
+    {
+      "prompt": "Časuj pro 'ils' ('vysvětlit')",
+      "solucion_es": "Oni vysvětlují důsledky tohoto činu.",
+      "nota_gramatical": "3. osoba množného čísla používá '-ent' (koncové 'ent' je němé)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Spojka → Spojka",
+      "orden": "Nahraďte 'parce que' slovem 'puisque'.",
+      "solucion_es": "Zůstávám doma, jelikož jsem unavený.",
+      "nota_gramatical": "Změna kauzálního odstínu bez úpravy základní struktury.",
+      "version_nativa_es": "Zůstávám doma, jelikož jsem úplně vyřízený."
+    },
+    {
+      "etiqueta": "Příčina → Důsledek",
+      "orden": "Převeďte větu tak, abyste vyjádřili důsledek pomocí 'donc'.",
+      "solucion_es": "Počasí je špatné, tudíž je let zrušen.",
+      "nota_gramatical": "Logická inverze mezi příčinou a následkem za použití 'donc'.",
+      "version_nativa_es": "Je špatně, tak je let zrušen."
+    },
+    {
+      "etiqueta": "Pozitivní → Negativní",
+      "orden": "Převeďte větu do záporu pomocí 'à cause de' (přizpůsobením kontextu).",
+      "solucion_es": "Selháváš kvůli nedostatku úsilí.",
+      "nota_gramatical": "Nahrazení 'grâce à' výrazem 'à cause de' a lexikální úprava.",
+      "version_nativa_es": "Neuspěješ kvůli svému lajdáctví."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte podmět na 1. osobu množného čísla (nous).",
+      "solucion_es": "Vysvětlujeme důvod jasně.",
+      "nota_gramatical": "Množné číslo slovesa a shoda.",
+      "version_nativa_es": "Jasně vysvětlujeme důvod."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná smršť – pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Vysvětluji problém.",
+          "pista_es": "je / expliquer"
+        },
+        {
+          "prompt_es": "Vysvětluješ problém.",
+          "pista_es": "tu / expliquer"
+        },
+        {
+          "prompt_es": "Vysvětlujeme problém.",
+          "pista_es": "nous / expliquer"
+        },
+        {
+          "prompt_es": "Vysvětlují problém.",
+          "pista_es": "ils / expliquer"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Diskutujete o logistickém problému v práci a musíte kolegovi vysvětlit příčiny a důsledky.",
+    "ejemplo_nativo_es": "Projekt má zpoždění, protože máme technický problém, takže musíme jednat rychle.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Vysvětlete příčinu zpoždění pomocí spojky."
+      },
+      {
+        "id": "m2",
+        "texto": "Uveďte přímý důsledek za použití spojky."
+      }
+    ]
+  }
+}

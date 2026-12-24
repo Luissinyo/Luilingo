@@ -1,0 +1,390 @@
+{
+  "etapa_titulo": "Phase 4 : Cohésion et Registre Natif",
+  "titulo": "Unité 56 : Santé avancée et urgences",
+  "descripcion": "Maîtrisez le vocabulaire médical avancé et la gestion des urgences en tchèque.",
+  "teoria": {
+    "regla_clave": "Dans les situations médicales et d'urgence, l'utilisation de verbes pronominaux et modaux structurés est essentielle pour donner des explications précises. Les sujets au nominatif et les infinitifs en début de phrase évitent des erreurs complexes avec les clitiques.",
+    "reglas_bloque": [
+      {
+        "titulo": "Symptômes et évaluation médicale",
+        "formula": "Sujet (Nominatif) + Verbe + Symptôme",
+        "ejemplos": [
+          "Bolest je velká. (La douleur est grande.)",
+          "Teplota je vysoká. (La température est élevée.)"
+        ],
+        "excepcion": "Les noms doivent être au nominatif strict."
+      },
+      {
+        "titulo": "Ordonnances et pharmacie",
+        "formula": "Pharmacie + Ordonnance + Médicament",
+        "ejemplos": [
+          "Lékárna je blízko. (La pharmacie est proche.)",
+          "Recept je platný. (L'ordonnance est valide.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Urgences et récupération",
+        "formula": "Infinitif au début + Verbe auxiliaire",
+        "ejemplos": [
+          "Zotavit se je nutné. (Se rétablir est nécessaire.)",
+          "Poradit je možné. (Conseiller est possible.)"
+        ],
+        "excepcion": "Conservez l'infinitif pur au début pour éviter les sauts de clitiques."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "immédiatement"
+      },
+      {
+        "funcion": "malgré cela"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "examiner",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "J'examine le patient."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu examines la main."
+        },
+        {
+          "persona": "On/Ona (il/elle)",
+          "ejemplo_es": "Le médecin examine le cou."
+        }
+      ]
+    },
+    {
+      "traduccion": "prescrire",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je prescris le médicament."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu prescris des gouttes."
+        },
+        {
+          "persona": "On/Ona (il/elle)",
+          "ejemplo_es": "Le docteur prescrit du sirop."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "fièvre / température",
+      "categoria": "Nom",
+      "ejemplo_es": "La température est élevée.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "malaise / évanouissement",
+      "categoria": "Nom",
+      "ejemplo_es": "L'évanouissement est dangereux.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "allergie",
+      "categoria": "Nom",
+      "ejemplo_es": "L'allergie est forte.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "examiner",
+      "categoria": "Verbe",
+      "ejemplo_es": "Examiner est nécessaire."
+    },
+    {
+      "traduccion": "patient",
+      "categoria": "Nom",
+      "ejemplo_es": "Le patient est calme.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "ordonnance médicale",
+      "categoria": "Nom",
+      "ejemplo_es": "L'ordonnance est valide.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "prescrire",
+      "categoria": "Verbe",
+      "ejemplo_es": "Prescrire est possible."
+    },
+    {
+      "traduccion": "compagnie d'assurance",
+      "categoria": "Nom",
+      "ejemplo_es": "L'assureur est fiable.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "police d'assurance",
+      "categoria": "Nom",
+      "ejemplo_es": "La police est importante.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "dose",
+      "categoria": "Nom",
+      "ejemplo_es": "La dose est correcte.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "se rétablir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Se rétablir est facile."
+    },
+    {
+      "traduccion": "conseiller / orienter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Conseiller est nécessaire."
+    },
+    {
+      "traduccion": "ambulance",
+      "categoria": "Nom",
+      "ejemplo_es": "L'ambulance est rapide.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "urgences",
+      "categoria": "Nom",
+      "ejemplo_es": "Les urgences sont proches.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "sauvetage",
+      "categoria": "Nom",
+      "ejemplo_es": "Le sauvetage est réussi.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "velká": {
+      "traduccion": "grand(e)"
+    },
+    "vysoká": {
+      "traduccion": "élevé(e)"
+    }
+  },
+  "frases": [
+    {
+      "es": "La douleur est grande.",
+      "es_alt": [
+        "Ça fait très mal."
+      ],
+      "nota": "Utilisation du nominatif avec un nom abstrait.",
+      "nativa_es": "Douleur terrible."
+    },
+    {
+      "es": "La température est élevée.",
+      "es_alt": [
+        "J'ai une forte fièvre."
+      ],
+      "nota": "Description classique de la fièvre."
+    },
+    {
+      "es": "La toux est désagréable.",
+      "es_alt": [
+        "La toux dérange."
+      ],
+      "nota": "Adjectif qualificatif standard."
+    },
+    {
+      "es": "L'allergie est forte.",
+      "es_alt": [
+        "L'allergie est intense."
+      ],
+      "nota": "Groupe nominal simple."
+    },
+    {
+      "es": "Le patient est calme.",
+      "es_alt": [
+        "Le patient a l'air calme."
+      ],
+      "nota": "État d'esprit du patient."
+    },
+    {
+      "es": "La pharmacie est ouverte.",
+      "es_alt": [
+        "La pharmacie se trouve ouverte."
+      ],
+      "nota": "Féminin avec adjectif au nominatif."
+    },
+    {
+      "es": "L'ordonnance est valide.",
+      "es_alt": [
+        "L'ordonnance est valable."
+      ],
+      "nota": "Vérification d'une ordonnance médicale."
+    },
+    {
+      "es": "La compagnie d'assurance est fiable.",
+      "es_alt": [
+        "La société d'assurances est fiable."
+      ],
+      "nota": "Contexte des assurances médicales."
+    },
+    {
+      "es": "Le médicament est cher.",
+      "es_alt": [
+        "Le médicament coûte cher."
+      ],
+      "nota": "Masculin inanimé."
+    },
+    {
+      "es": "La dose est correcte.",
+      "es_alt": [
+        "La quantité prescrite est correcte."
+      ],
+      "nota": "Indication pharmaceutique."
+    },
+    {
+      "es": "Se rétablir est facile.",
+      "es_alt": [
+        "Il est facile de se rétablir."
+      ],
+      "nota": "Infinitif pronominal au début.",
+      "nativa_es": "Ça va vite."
+    },
+    {
+      "es": "Conseiller est nécessaire.",
+      "es_alt": [
+        "Il est nécessaire de donner des conseils."
+      ],
+      "nota": "Utilisation du verbe poradit."
+    },
+    {
+      "es": "L'ambulance est rapide.",
+      "es_alt": [
+        "L'ambulance roule vite."
+      ],
+      "nota": "Véhicule d'urgence."
+    },
+    {
+      "es": "Les urgences sont proches.",
+      "es_alt": [
+        "Le service des urgences est tout près."
+      ],
+      "nota": "Adverbe de lieu."
+    },
+    {
+      "es": "Le sauvetage est réussi.",
+      "es_alt": [
+        "L'opération de sauvetage est un succès."
+      ],
+      "nota": "Résultat d'une urgence."
+    },
+    {
+      "es": "Le risque est grand.",
+      "es_alt": [
+        "Le danger est élevé."
+      ],
+      "nota": "Nom neutre."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'ja' (je)",
+      "solucion_es": "J'examine le patient.",
+      "nota_gramatical": "Présent de l'indicatif."
+    },
+    {
+      "prompt": "Conjuguez pour 'ty' (tu)",
+      "solucion_es": "Tu prescris le médicament.",
+      "nota_gramatical": "Deuxième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour 'ona' (elle)",
+      "solucion_es": "Elle examine la main.",
+      "nota_gramatical": "Troisième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour 'já' (je)",
+      "solucion_es": "Je prescris des gouttes.",
+      "nota_gramatical": "Première personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez à l'infinitif pronominal",
+      "solucion_es": "Se rétablir est facile.",
+      "nota_gramatical": "Infinitif au début de la phrase."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Grand → Petit",
+      "orden": "Changez l'adjectif par 'malá' (petite)",
+      "solucion_es": "La douleur est petite.",
+      "nota_gramatical": "Accord au féminin.",
+      "version_nativa_es": "Petit bobo."
+    },
+    {
+      "etiqueta": "Élevée → Basse",
+      "orden": "Changez l'adjectif par 'nízká' (basse)",
+      "solucion_es": "La température est basse.",
+      "nota_gramatical": "Accord de la température."
+    },
+    {
+      "etiqueta": "Ouverte → Fermée",
+      "orden": "Changez l'adjectif par 'zavřená' (fermée)",
+      "solucion_es": "La pharmacie est fermée.",
+      "nota_gramatical": "Changement d'état."
+    },
+    {
+      "etiqueta": "Rapide → Lente",
+      "orden": "Changez l'adjectif par 'pomalá' (lente)",
+      "solucion_es": "L'ambulance est lente.",
+      "nota_gramatical": "Modification des attributs."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "J'examine le patient.",
+          "pista_es": "vyšetřit (já)"
+        },
+        {
+          "prompt_es": "Tu examines le patient.",
+          "pista_es": "vyšetřit (ty)"
+        },
+        {
+          "prompt_es": "Je prescris le médicament.",
+          "pista_es": "předepsat (já)"
+        },
+        {
+          "prompt_es": "Tu prescris le médicament.",
+          "pista_es": "předepsat (ty)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes aux urgences pour expliquer vos symptômes et vous renseigner sur l'ordonnance et l'assurance.",
+    "ejemplo_nativo_es": "La douleur est vive, mais la pharmacie est proche et l'ordonnance est valide.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expliquez que vous avez mal et de la fièvre élevée."
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez si la pharmacie est proche et si l'ordonnance est valide."
+      },
+      {
+        "id": "m3",
+        "texto": "Confirmez que l'ambulance et les urgences sont prêtes."
+      }
+    ]
+  }
+}

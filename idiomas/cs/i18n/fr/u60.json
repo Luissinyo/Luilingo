@@ -1,0 +1,382 @@
+{
+  "etapa_titulo": "Phase 4 : Cohésion et Registre Natif",
+  "titulo": "Unité 60 : Voyages complexes et imprévus",
+  "descripcion": "Maîtrisez la gestion des vols annulés et des réclamations de bagages.",
+  "teoria": {
+    "regla_clave": "Gérez les imprévus en combinant des verbes d'action directe et des connecteurs temporels. En tchèque, le sujet est omis si la terminaison verbale indique la personne.",
+    "reglas_bloque": [
+      {
+        "titulo": "Utilisation des verbes modaux avec l'infinitif dans les imprévus",
+        "formula": "budu / chci + infinitif (ex. zrušit, přeložit)",
+        "ejemplos": [
+          "Budu chtít zrušit let. (Je veux annuler le vol.)",
+          "Chci přeložit let. (Je veux reporter le vol.)"
+        ],
+        "excepcion": "Les verbes pronominaux avec 'se' placent l'infinitif au début."
+      },
+      {
+        "titulo": "Exprimer la perte et la réclamation",
+        "formula": "ztratit / reklamovat + substantif",
+        "ejemplos": [
+          "Mohu ztratit kufr. (Je peux perdre la valise.)",
+          "Budu reklamovat kufr. (Je vais réclamer la valise.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Temps et urgence dans les aéroports",
+        "formula": "stihnout + substantif / ne- + verbe",
+        "ejemplos": [
+          "Můžu stihnout letadlo. (Je peux attraper l'avion.)",
+          "Nemůžu stihnout vlak. (Je ne peux pas attraper le train.)"
+        ],
+        "excepcion": "La négation utilise toujours le préfixe 'ne-' attaché au verbe principal."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "malheureusement"
+      },
+      {
+        "funcion": "immédiatement"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "annuler",
+      "tiempo": "Futur",
+      "formas": [
+        {
+          "persona": "je (moi)",
+          "ejemplo_es": "Je veux annuler le vol."
+        },
+        {
+          "persona": "tu (toi)",
+          "ejemplo_es": "Tu veux annuler le vol ?"
+        }
+      ]
+    },
+    {
+      "traduccion": "réclamer",
+      "tiempo": "Présent / Futur",
+      "formas": [
+        {
+          "persona": "je (moi)",
+          "ejemplo_es": "Je vais réclamer la valise."
+        },
+        {
+          "persona": "tu (toi)",
+          "ejemplo_es": "Tu vas réclamer la valise ?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "vol",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce vol est annulé.",
+      "genero": "inouï"
+    },
+    {
+      "traduccion": "annuler",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux annuler le vol."
+    },
+    {
+      "traduccion": "reporter / changer de date",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux reporter le vol."
+    },
+    {
+      "traduccion": "comptoir / guichet",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce comptoir est ouvert.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "carte d'embarquement",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma carte d'embarquement est ici.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "réclamation",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette réclamation est nécessaire.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "compensation / remboursement",
+      "categoria": "Nom",
+      "ejemplo_es": "La compensation financière est certaine.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "aéroportuaire",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le personnel de l'aéroport est serviable."
+    },
+    {
+      "traduccion": "compliqué",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Chaque problème est compliqué."
+    },
+    {
+      "traduccion": "valise égarée",
+      "categoria": "Nom",
+      "ejemplo_es": "La valise égarée a été signalée au comptoir des réclamations.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "de remplacement / substitut",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le bus de remplacement arrivera dans deux heures."
+    },
+    {
+      "traduccion": "indemnisation",
+      "categoria": "Nom",
+      "ejemplo_es": "L'indemnisation pour le vol annulé sera payée en ligne.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "surbooké / plein",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ils ont refusé de nous changer la chambre d'hôtel surbookée."
+    },
+    {
+      "traduccion": "urgenter / réclamer avec insistance",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je vais réclamer d'urgence la livraison des bagages perdus au comptoir."
+    },
+    {
+      "traduccion": "imprévu / non prévu",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La dépense imprévue a ruiné tout notre plan de voyage."
+    }
+  ],
+  "glosario_extra": {
+    "tento": {
+      "traduccion": "ce"
+    },
+    "můj": {
+      "traduccion": "mon"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je veux annuler le vol.",
+      "es_alt": [
+        "Je vais vouloir annuler le vol."
+      ],
+      "nota": "Utilisation d'un verbe modal avec l'infinitif.",
+      "nativa_es": "Je veux annuler le vol."
+    },
+    {
+      "es": "Tu veux reporter le vol ?",
+      "es_alt": [
+        "Tu vas vouloir reporter le vol ?"
+      ],
+      "nota": "Question avec un verbe modal au futur.",
+      "nativa_es": "Tu veux changer le vol ?"
+    },
+    {
+      "es": "Ce vol est annulé.",
+      "es_alt": [
+        "Le vol est annulé."
+      ],
+      "nota": "Passif d'état."
+    },
+    {
+      "es": "Je veux reporter le vol.",
+      "es_alt": [
+        "Je vais reporter le vol."
+      ],
+      "nota": "Affirmation avec l'infinitif."
+    },
+    {
+      "es": "Tu veux annuler le vol ?",
+      "es_alt": [
+        "Tu vas vouloir annuler le vol ?"
+      ],
+      "nota": "Question directe."
+    },
+    {
+      "es": "Je peux perdre la valise.",
+      "es_alt": [
+        "Il est possible que je perde la valise."
+      ],
+      "nota": "Utilisation de la possibilité.",
+      "nativa_es": "Je vais sûrement perdre la valise."
+    },
+    {
+      "es": "Je vais réclamer la valise.",
+      "es_alt": [
+        "Je réclamerai la valise."
+      ],
+      "nota": "Action future directe."
+    },
+    {
+      "es": "Ma valise est perdue.",
+      "es_alt": [
+        "Les bagages sont perdus."
+      ],
+      "nota": "État des bagages."
+    },
+    {
+      "es": "Cette réclamation est nécessaire.",
+      "es_alt": [
+        "Cette réclamation est indispensable."
+      ],
+      "nota": "Nom avec adjectif."
+    },
+    {
+      "es": "La valise perdue est un grand problème.",
+      "es_alt": [
+        "Un bagage perdu est un gros problème."
+      ],
+      "nota": "Phrase nominale complète."
+    },
+    {
+      "es": "Je veux attraper l'avion.",
+      "es_alt": [
+        "Je veux arriver à l'heure pour l'avion."
+      ],
+      "nota": "Utilisation du verbe stihnout.",
+      "nativa_es": "Je dois attraper l'avion."
+    },
+    {
+      "es": "Ce cas est urgent.",
+      "es_alt": [
+        "Le cas est urgent."
+      ],
+      "nota": "Adjectif de niveau supérieur."
+    },
+    {
+      "es": "Je veux aider immédiatement.",
+      "es_alt": [
+        "Je veux une assistance immédiate."
+      ],
+      "nota": "Avec un adverbe de temps."
+    },
+    {
+      "es": "La compensation financière est certaine.",
+      "es_alt": [
+        "Le remboursement est certain."
+      ],
+      "nota": "Vocabulaire avancé."
+    },
+    {
+      "es": "Chaque frais est élevé.",
+      "es_alt": [
+        "Tous les tarifs sont élevés."
+      ],
+      "nota": "Structure distributive."
+    },
+    {
+      "es": "Le personnel de l'aéroport est serviable.",
+      "es_alt": [
+        "Le personnel est très aimable."
+      ],
+      "nota": "Adjectif composé."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour Já ('Je veux annuler')",
+      "solucion_es": "Je veux annuler le vol.",
+      "nota_gramatical": "Futur du verbe modal."
+    },
+    {
+      "prompt": "Conjugue pour Ty ('Tu veux reporter')",
+      "solucion_es": "Tu veux reporter le vol ?",
+      "nota_gramatical": "Deuxième personne du futur."
+    },
+    {
+      "prompt": "Conjugue pour Já ('Je vais réclamer')",
+      "solucion_es": "Je vais réclamer la valise.",
+      "nota_gramatical": "Futur simple."
+    },
+    {
+      "prompt": "Conjugue pour Ty ('Tu vas réclamer')",
+      "solucion_es": "Tu vas réclamer la valise ?",
+      "nota_gramatical": "Question au futur."
+    },
+    {
+      "prompt": "Conjugue pour Já ('Je veux attraper')",
+      "solucion_es": "Je veux attraper l'avion.",
+      "nota_gramatical": "Infinitif après le modal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Afirmativo → Interrogativo",
+      "orden": "Changer en question",
+      "solucion_es": "Tu veux annuler le vol ?",
+      "nota_gramatical": "Inversion de la personne dans la question.",
+      "version_nativa_es": "Tu veux annuler le vol ?"
+    },
+    {
+      "etiqueta": "Afirmativo → Interrogativo",
+      "orden": "Changer en question avec tu",
+      "solucion_es": "Tu vas réclamer la valise ?",
+      "nota_gramatical": "Passage de la 1ère à la 2ème personne."
+    },
+    {
+      "etiqueta": "Presente → Futuro",
+      "orden": "Changer le verbe au futur",
+      "solucion_es": "Je vais perdre la valise.",
+      "nota_gramatical": "Utilisation de l'auxiliaire de futur."
+    },
+    {
+      "etiqueta": "Afirmativo → Negativo",
+      "orden": "Changer en négatif",
+      "solucion_es": "Je ne veux pas attraper l'avion.",
+      "nota_gramatical": "Préfixe ne- sur le verbe modal."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je veux annuler le vol.",
+          "pista_es": "zrušit",
+          "version_nativa_es": "Je veux annuler le vol."
+        },
+        {
+          "prompt_es": "Tu veux annuler le vol ?",
+          "pista_es": "ty",
+          "version_nativa_es": "Tu veux annuler le vol ?"
+        },
+        {
+          "prompt_es": "Je vais réclamer la valise.",
+          "pista_es": "reklamovat"
+        },
+        {
+          "prompt_es": "Tu vas réclamer la valise ?",
+          "pista_es": "ty"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes au comptoir de l'aéroport pour gérer un vol annulé et une valise perdue.",
+    "ejemplo_nativo_es": "Je veux annuler le vol et réclamer immédiatement la valise perdue.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indiquez que vous voulez annuler le vol."
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez que vous allez réclamer les bagages perdus."
+      },
+      {
+        "id": "m3",
+        "texto": "Demandez de l'aide d'urgence pour attraper l'avion."
+      }
+    ]
+  }
+}

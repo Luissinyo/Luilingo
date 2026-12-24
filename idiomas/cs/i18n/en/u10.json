@@ -1,0 +1,463 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 10: Time, Numbers, and Meeting Someone",
+  "descripcion": "Learn how to tell time, use numbers 1 through 20, and make plans to meet someone.",
+  "teoria": {
+    "regla_clave": "To tell time, use 'V kolik hodin?' (What time?) and answer with 'V' plus the number in the accusative case (e.g., 'v jednu hodinu'). Verbs like začínat (to start), končit (to finish), and čekat (to wait) structure daily routines and appointments.",
+    "reglas_bloque": [
+      {
+        "titulo": "Numbers 1 to 10 and Basic Frequencies",
+        "formula": "number + vždy (always) / občas (sometimes) / nikdy (never)",
+        "ejemplos": [
+          "Vždycky čekám tady. (I always wait here.)",
+          "Nikdy nejsem pozdě. (I am never late.)"
+        ],
+        "excepcion": "Frequency adverbs are usually placed before the main verb."
+      },
+      {
+        "titulo": "Numbers 11 to 20 and Time",
+        "formula": "V + [number] + hodin",
+        "ejemplos": [
+          "Začínáme v deset hodin. (We start at ten.)",
+          "Končím v patnáct hodin. (I finish at fifteen hours.)"
+        ],
+        "excepcion": "For one o'clock, you say 've jednu hodinu'."
+      },
+      {
+        "titulo": "Meeting and Planning with the Verbs začínat, končit, čekat",
+        "formula": "Čekám na tebe v [time].",
+        "ejemplos": [
+          "Čekám na tebe v pět hodin. (I wait for you at five.)",
+          "Film začíná v osm hodin. (The movie starts at eight.)"
+        ],
+        "excepcion": "The verb 'čekat' governs the accusative case with the preposition 'na' (čekat na + 4th case)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "always"
+      },
+      {
+        "funcion": "sometimes"
+      },
+      {
+        "funcion": "never"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to start / to begin",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I start working."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "When do you start?"
+        },
+        {
+          "persona": "On/Ona (he/she)",
+          "ejemplo_es": "The movie starts."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We start now."
+        },
+        {
+          "persona": "Vy (you all)",
+          "ejemplo_es": "Do you start soon?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "The courses start."
+        }
+      ]
+    },
+    {
+      "traduccion": "to finish / to end",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I finish at five."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "When do you finish?"
+        },
+        {
+          "persona": "On/Ona (he/she)",
+          "ejemplo_es": "Work finishes."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We finish soon."
+        },
+        {
+          "persona": "Vy (you all)",
+          "ejemplo_es": "Do you finish already?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "The stores close."
+        }
+      ]
+    },
+    {
+      "traduccion": "to wait",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I wait here."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Who are you waiting for?"
+        },
+        {
+          "persona": "On/Ona (he/she)",
+          "ejemplo_es": "She waits."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We wait for the bus."
+        },
+        {
+          "persona": "Vy (you all)",
+          "ejemplo_es": "Are you waiting long?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They wait."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "always",
+      "categoria": "Adverb",
+      "ejemplo_es": "I always wait for you."
+    },
+    {
+      "traduccion": "sometimes",
+      "categoria": "Adverb",
+      "ejemplo_es": "Sometimes I finish late."
+    },
+    {
+      "traduccion": "never",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am never at home."
+    },
+    {
+      "traduccion": "one",
+      "categoria": "Adjective",
+      "ejemplo_es": "I have a problem.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "two",
+      "categoria": "Adjective",
+      "ejemplo_es": "I have two brothers.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "three",
+      "categoria": "Adjective",
+      "ejemplo_es": "Three tickets, please."
+    },
+    {
+      "traduccion": "four",
+      "categoria": "Adjective",
+      "ejemplo_es": "Four people."
+    },
+    {
+      "traduccion": "five",
+      "categoria": "Adjective",
+      "ejemplo_es": "I finish at five."
+    },
+    {
+      "traduccion": "six",
+      "categoria": "Adjective",
+      "ejemplo_es": "We start at six."
+    },
+    {
+      "traduccion": "seven",
+      "categoria": "Adjective",
+      "ejemplo_es": "Seven crowns."
+    },
+    {
+      "traduccion": "eight",
+      "categoria": "Adjective",
+      "ejemplo_es": "The movie starts at eight."
+    },
+    {
+      "traduccion": "nine",
+      "categoria": "Adjective",
+      "ejemplo_es": "Nine hours."
+    },
+    {
+      "traduccion": "ten",
+      "categoria": "Adjective",
+      "ejemplo_es": "Ten minutes."
+    },
+    {
+      "traduccion": "hour",
+      "categoria": "Noun",
+      "ejemplo_es": "An hour has sixty minutes.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "fifteen",
+      "categoria": "Adjective",
+      "ejemplo_es": "Fifteen minutes."
+    },
+    {
+      "traduccion": "twenty",
+      "categoria": "Adjective",
+      "ejemplo_es": "Twenty crowns."
+    },
+    {
+      "traduccion": "minute",
+      "categoria": "Noun",
+      "ejemplo_es": "A minute is enough.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "late (adverb)",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am running late."
+    },
+    {
+      "traduccion": "soon / early",
+      "categoria": "Adverb",
+      "ejemplo_es": "We start soon."
+    }
+  ],
+  "glosario_extra": {
+    "pozdě": {
+      "traduccion": "late"
+    }
+  },
+  "frases": [
+    {
+      "es": "I always wait here.",
+      "es_alt": [
+        "I always wait right here."
+      ],
+      "nota": "Use of frequency adverb and the verb čekat.",
+      "nativa_es": "I always wait here."
+    },
+    {
+      "es": "I never arrive late.",
+      "es_alt": [
+        "I am never late."
+      ],
+      "nota": "Negation with the verb být.",
+      "nativa_es": "I'm never late."
+    },
+    {
+      "es": "I have a problem.",
+      "es_alt": [
+        "I have a difficulty."
+      ],
+      "nota": "Use of the number one with the accusative."
+    },
+    {
+      "es": "Sometimes I finish early.",
+      "es_alt": [
+        "Sometimes I finish soon."
+      ],
+      "nota": "Combination of frequency and the verb končit."
+    },
+    {
+      "es": "Are you waiting here?",
+      "es_alt": [
+        "Are you waiting right here?"
+      ],
+      "nota": "Simple question with the second person."
+    },
+    {
+      "es": "What time is it?",
+      "es_alt": [
+        "Do you have the time?"
+      ],
+      "nota": "Basic question for time."
+    },
+    {
+      "es": "We start at ten.",
+      "es_alt": [
+        "We begin at ten o'clock."
+      ],
+      "nota": "Use of the preposition 'v' to indicate exact time.",
+      "nativa_es": "We start at ten."
+    },
+    {
+      "es": "I finish at fifteen hours.",
+      "es_alt": [
+        "I finish at three."
+      ],
+      "nota": "Use of patnáct (15)."
+    },
+    {
+      "es": "I have twenty minutes.",
+      "es_alt": [
+        "We have twenty minutes available."
+      ],
+      "nota": "Use of dvacet (20)."
+    },
+    {
+      "es": "The movie starts at eight.",
+      "es_alt": [
+        "The film begins at eight o'clock."
+      ],
+      "nota": "Combination of subject and time.",
+      "nativa_es": "The flick starts at eight."
+    },
+    {
+      "es": "When do we start working?",
+      "es_alt": [
+        "What time do we begin working?"
+      ],
+      "nota": "Question with 'kdy' and modal verb/infinitive."
+    },
+    {
+      "es": "I'll wait for you at five.",
+      "es_alt": [
+        "I am waiting for you at five."
+      ],
+      "nota": "Meeting structure: čekat na + accusative.",
+      "nativa_es": "I'm waiting for you at five."
+    },
+    {
+      "es": "The course ends at six.",
+      "es_alt": [
+        "The class finishes at six."
+      ],
+      "nota": "Use of končit with time."
+    },
+    {
+      "es": "I can't wait twenty minutes.",
+      "es_alt": [
+        "I don't have twenty minutes to wait."
+      ],
+      "nota": "Negation of the modal verb moci and numbers."
+    },
+    {
+      "es": "Sometimes we start at seven.",
+      "es_alt": [
+        "Sometimes we begin at seven."
+      ],
+      "nota": "Frequency combined with time."
+    },
+    {
+      "es": "I always wait for you here.",
+      "es_alt": [
+        "I'm always waiting here for you."
+      ],
+      "nota": "Complete meeting phrase.",
+      "nativa_es": "I wait for you here."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'já' (I)",
+      "solucion_es": "I finish at five o'clock.",
+      "nota_gramatical": "First person singular of končit."
+    },
+    {
+      "prompt": "Conjugate for 'ty' (you)",
+      "solucion_es": "When do you start?",
+      "nota_gramatical": "Second person singular of začínat."
+    },
+    {
+      "prompt": "Conjugate for 'my' (we)",
+      "solucion_es": "We wait for you.",
+      "nota_gramatical": "First person plural of čekat."
+    },
+    {
+      "prompt": "Conjugate for 'vy' (you all)",
+      "solucion_es": "Do you start at ten?",
+      "nota_gramatical": "Second person plural of začínat."
+    },
+    {
+      "prompt": "Conjugate for 'oni' (they)",
+      "solucion_es": "They finish late.",
+      "nota_gramatical": "Third person plural of končit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "1st person → 2nd person",
+      "orden": "Change to the second person (ty)",
+      "solucion_es": "You start at ten o'clock.",
+      "nota_gramatical": "Change of subject from ja to ty.",
+      "version_nativa_es": "What time do you start?"
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Add negation",
+      "solucion_es": "I am not waiting here.",
+      "nota_gramatical": "Prefix ne- attached to the verb.",
+      "version_nativa_es": "I'm not waiting here."
+    },
+    {
+      "etiqueta": "Early → Late",
+      "orden": "Change the adverb to late (pozdě)",
+      "solucion_es": "I finish late.",
+      "nota_gramatical": "Substitution of time adverb."
+    },
+    {
+      "etiqueta": "Affirmative → Question",
+      "orden": "Form the corresponding question with 'kdy'",
+      "solucion_es": "When does the movie start?",
+      "nota_gramatical": "Inversion for direct question.",
+      "version_nativa_es": "When does that start?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change person and time:",
+      "pasos": [
+        {
+          "prompt_es": "I start at five",
+          "pista_es": "začínat (ja)"
+        },
+        {
+          "prompt_es": "When do you start?",
+          "pista_es": "kdy + začínat (ty)"
+        },
+        {
+          "prompt_es": "We start at ten",
+          "pista_es": "začínat (my)"
+        },
+        {
+          "prompt_es": "They finish at eight",
+          "pista_es": "končit (oni)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You arrange to meet a friend to watch a movie and agree on the exact time.",
+    "ejemplo_nativo_es": "Hi, the movie starts at eight. I'll wait for you here!",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask for the time."
+      },
+      {
+        "id": "m2",
+        "texto": "State what time the movie starts."
+      },
+      {
+        "id": "m3",
+        "texto": "Confirm that you are waiting for him/her there."
+      }
+    ]
+  }
+}

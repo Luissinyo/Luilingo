@@ -1,0 +1,412 @@
+{
+  "etapa_titulo": "Phase 3 : Temps verbaux et récits",
+  "titulo": "Unité 45 : Le datif en profondeur (à qui)",
+  "descripcion": "Maîtrisez le datif avec les verbes de communication et de transmission en utilisant des pronoms et des noms.",
+  "teoria": {
+    "regla_clave": "Le cas datif (3. pád) répond aux questions 'komu ?' (à qui ?) et 'čemu ?' (à quoi ?). Il est obligatoire après des verbes qui impliquent d'offrir, d'envoyer, de dire ou d'aider quelqu'un.",
+    "reglas_bloque": [
+      {
+        "titulo": "Pronoms au datif (formes courtes)",
+        "formula": "Verbe + pronom au datif (mi, ti, mu, jí, nám, vám, jim)",
+        "ejemplos": [
+          "Dávám ti knihu. (Je te donne un livre.)",
+          "Odpovídá mu. (Il lui répond.)"
+        ],
+        "excepcion": "Les pronoms courts se placent en deuxième position dans la phrase s'il y a d'autres éléments."
+      },
+      {
+        "titulo": "Noms au datif singulier",
+        "formula": "Nom + terminaison du datif (-ovi, -u, -ě, -i)",
+        "ejemplos": [
+          "Píšu příteli. (J'écris à un ami.)",
+          "Kupuji mamince dárek. (J'achète un cadeau à maman.)"
+        ],
+        "excepcion": "Les noms masculins animés ajoutent -ovi ou -u selon la terminaison."
+      },
+      {
+        "titulo": "Verbes complexes avec le datif",
+        "formula": "Verbe de transmission/communication + Datif + Accusatif",
+        "ejemplos": [
+          "Řekl jsem to učiteli. (Je l'ai dit au professeur.)",
+          "Pomáhám svému bratrovi. (J'aide mon frère.)"
+        ],
+        "excepcion": "Le verbe 'pomoct' régit toujours le datif pour la personne aidée."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "parce que"
+      },
+      {
+        "funcion": "chaque"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "donner",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je te donne cette lettre."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu lui donnes de l'argent."
+        },
+        {
+          "persona": "On/Ona (il/elle)",
+          "ejemplo_es": "Il/Elle lui offre un cadeau."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous vous donnons une réponse."
+        }
+      ]
+    },
+    {
+      "traduccion": "dire",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je l'ai dit à l'ami."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu lui as dit la vérité."
+        },
+        {
+          "persona": "On (il)",
+          "ejemplo_es": "Il nous a raconté la nouvelle."
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils leur ont confié un secret."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "colis",
+      "categoria": "Nom",
+      "ejemplo_es": "Le colis est lourd.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "joie",
+      "categoria": "Nom",
+      "ejemplo_es": "La joie est grande.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "envoyer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux envoyer un colis.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "aider",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois aider un ami.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "maman",
+      "categoria": "Nom",
+      "ejemplo_es": "Maman est à la maison.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "professeur",
+      "categoria": "Nom",
+      "ejemplo_es": "Le professeur est strict.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "frère (au datif)",
+      "categoria": "Nom",
+      "ejemplo_es": "Le message pour le frère est resté sans réponse.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "fleur",
+      "categoria": "Nom",
+      "ejemplo_es": "La fleur sent bon.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "présenter, soumettre",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je vais présenter le plan détaillé à toute l'équipe.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "remarque, rappel, commentaire critique",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai une remarque à faire sur ce projet.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "céder, reculer (laisser passer quelqu'un)",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois céder le passage à une personne âgée.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "défiance",
+      "categoria": "Nom",
+      "ejemplo_es": "La défiance nuit à notre relation.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "favoriser, être utile à quelqu'un",
+      "categoria": "Verbe",
+      "ejemplo_es": "Ce médicament peut faire du bien au malade.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "priorité, préférence",
+      "categoria": "Nom",
+      "ejemplo_es": "Je donnerai la priorité à cette proposition.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "contredire, s'opposer à quelqu'un",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu ne peux pas contredire ton supérieur.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "céder, léguer quelque chose à quelqu'un",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux céder ma place à mon collègue.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "féliciter quelqu'un",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je féliciterai le vainqueur du concours.",
+      "genero": "verbe"
+    },
+    {
+      "traduccion": "adjuger, attribuer à quelqu'un",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le tribunal peut accorder des dommages et intérêts à la victime.",
+      "genero": "verbe"
+    }
+  ],
+  "glosario_extra": {
+    "stůl": {
+      "traduccion": "table"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je te donne cette lettre.",
+      "es_alt": [
+        "Je te remets cette lettre."
+      ],
+      "nota": "Utilisation du pronom court au datif 'ti'.",
+      "nativa_es": "Je te donne cette lettre."
+    },
+    {
+      "es": "Il m'envoie un message.",
+      "es_alt": [
+        "Il m'adresse une nouvelle."
+      ],
+      "nota": "Pronom 'mi' au datif (à moi)."
+    },
+    {
+      "es": "Je lui achète un beau cadeau.",
+      "es_alt": [
+        "Je suis en train de lui acheter un joli cadeau."
+      ],
+      "nota": "Pronom 'jí' pour le datif féminin."
+    },
+    {
+      "es": "Je leur ai dit la vérité.",
+      "es_alt": [
+        "Je leur ai raconté la vérité."
+      ],
+      "nota": "Pronom 'jim' pour le pluriel."
+    },
+    {
+      "es": "Nous vous aidons avec le colis.",
+      "es_alt": [
+        "Nous vous aidons avec le colis (formel/pluriel)."
+      ],
+      "nota": "Utilisation de 'vám' (à vous)."
+    },
+    {
+      "es": "J'écris une lettre à mon ami.",
+      "es_alt": [
+        "J'écris une lettre à un ami."
+      ],
+      "nota": "Nom masculin animé au datif ('příteli')."
+    },
+    {
+      "es": "J'achète une fleur à maman.",
+      "es_alt": [
+        "J'achète une fleur pour maman."
+      ],
+      "nota": "Nom féminin au datif ('mamince')."
+    },
+    {
+      "es": "Je donne une réponse importante au professeur.",
+      "es_alt": [
+        "Je remets la réponse importante au maître."
+      ],
+      "nota": "Datif avec le nom 'učitel'."
+    },
+    {
+      "es": "J'envoie de l'argent au frère.",
+      "es_alt": [
+        "J'envoie de l'argent à mon frère."
+      ],
+      "nota": "Terminaison au datif pour bratr."
+    },
+    {
+      "es": "Nous disons le secret à l'ami.",
+      "es_alt": [
+        "Nous racontons le secret à l'ami."
+      ],
+      "nota": "Verbe de communication avec le datif."
+    },
+    {
+      "es": "Je veux aider mon frère avec le colis.",
+      "es_alt": [
+        "Je veux donner un coup de main à mon frère avec le colis."
+      ],
+      "nota": "L'infinitif 'pomoct' régit le datif."
+    },
+    {
+      "es": "Je dois envoyer un message important au professeur.",
+      "es_alt": [
+        "Je dois envoyer une communication importante au maître."
+      ],
+      "nota": "Association de verbe modal, accusatif et datif."
+    },
+    {
+      "es": "Voudras-tu acheter un cadeau à maman ?",
+      "es_alt": [
+        "Vas-tu vouloir acheter un cadeau pour maman ?"
+      ],
+      "nota": "Futur du verbe modal avec le datif."
+    },
+    {
+      "es": "J'ai dit toute la vérité au professeur.",
+      "es_alt": [
+        "J'ai raconté toute la vérité au maître."
+      ],
+      "nota": "Structure narrative au passé."
+    },
+    {
+      "es": "Je donne la clé de la maison à l'ami.",
+      "es_alt": [
+        "Je remets la clé de la maison à l'ami."
+      ],
+      "nota": "Transmission physique d'un objet."
+    },
+    {
+      "es": "Nous envoyons de la joie et de l'argent à la famille.",
+      "es_alt": [
+        "Nous envoyons de la joie et de l'argent à la famille."
+      ],
+      "nota": "Objets multiples à l'accusatif et un datif."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'je' (donner)",
+      "solucion_es": "Je te donne cette lettre.",
+      "nota_gramatical": "Présent de dávat à la 1re personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour 'tu' (dire - passé)",
+      "solucion_es": "Tu lui as dit toute la vérité.",
+      "nota_gramatical": "Passé masculin de říct avec le pronom auxiliaire 'jsi'."
+    },
+    {
+      "prompt": "Conjuguez pour 'il' (acheter)",
+      "solucion_es": "Il achète un cadeau à maman.",
+      "nota_gramatical": "Présent de kupovat/koupit à la 3e personne."
+    },
+    {
+      "prompt": "Conjuguez pour 'nous' (envoyer)",
+      "solucion_es": "Nous envoyons un colis à l'ami.",
+      "nota_gramatical": "Présent de posílat à la 1re personne du pluriel."
+    },
+    {
+      "prompt": "Conjuguez pour 'ils' (aider)",
+      "solucion_es": "Ils aident le frère.",
+      "nota_gramatical": "Présent de pomáhat à la 3e personne du pluriel."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Pronom : 2e personne → 3e personne",
+      "orden": "Remplacez le pronom 'ti' par 'mu' (à lui).",
+      "solucion_es": "Je lui donne une lettre.",
+      "nota_gramatical": "Le datif passe de ti à mu.",
+      "version_nativa_es": "Je lui donne cette lettre."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative.",
+      "solucion_es": "Il ne m'envoie pas de message.",
+      "nota_gramatical": "La négation se place devant le verbe principal avec 'ne-'."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Mettez le sujet au pluriel (nous).",
+      "solucion_es": "Nous l'avons dit au professeur.",
+      "nota_gramatical": "Le participe se met au pluriel masculin 'řekli'."
+    },
+    {
+      "etiqueta": "Présent → Futur",
+      "orden": "Transformez au futur en utilisant le verbe modal.",
+      "solucion_es": "Je voudrai acheter un cadeau à maman.",
+      "nota_gramatical": "Utilisation du futur auxiliaire 'budu' avec l'infinitif."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la personne et le pronom :",
+      "pasos": [
+        {
+          "prompt_es": "Je te donne un cadeau.",
+          "pista_es": "dávat"
+        },
+        {
+          "prompt_es": "Il te donne un cadeau.",
+          "pista_es": "passez à la 3e personne"
+        },
+        {
+          "prompt_es": "Il nous donne un cadeau.",
+          "pista_es": "changez le datif en 'nous'"
+        },
+        {
+          "prompt_es": "Ils nous donnent un cadeau.",
+          "pista_es": "mettez le verbe au pluriel"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous discutez avec un ami des cadeaux et des messages que vous envoyez à votre famille.",
+    "ejemplo_nativo_es": "J'envoie un colis à mon frère et j'achète une fleur à maman.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dites à votre ami que vous envoyez un colis à votre frère."
+      },
+      {
+        "id": "m2",
+        "texto": "Expliquez que vous avez acheté un cadeau à maman."
+      }
+    ]
+  }
+}

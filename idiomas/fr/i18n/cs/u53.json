@@ -1,0 +1,448 @@
+{
+  "etapa_titulo": "Fáze 4: Soudržnost a rodilý mluvčí",
+  "titulo": "Lekce 53: Conditionnel passé a výčitky / lítost",
+  "descripcion": "Vyjádřete minulou lítost a výčitky pomocí minulého podmiňovacího způsobu (conditionnel passé).",
+  "teoria": {
+    "regla_clave": "Conditionnel passé se tvoří pomocí pomocného slovesa 'avoir' nebo 'être' v přítomném podmiňovacím způsobu (j'aurais, je serais) a minulého příčestí. Používá se pro výčitky a lítost nad minulými událostmi.",
+    "reglas_bloque": [
+      {
+        "titulo": "Základní struktura s j'aurais dû",
+        "formula": "j'aurais / tu aurais + dû + infinitiv",
+        "ejemplos": [
+          "J'aurais dû écouter tes conseils. (Měl/a bych si poslechnout tvé rady.)",
+          "Tu aurais dû vérifier avant. (Měl/a sis to ověřit dříve.)"
+        ],
+        "excepcion": "Sloveso 'devoir' vždy předchází hlavnímu slovesu v infinitivu."
+      },
+      {
+        "titulo": "Hypotézy a výčitky s tu aurais pu",
+        "formula": "tu aurais pu + infinitiv",
+        "ejemplos": [
+          "Tu aurais pu prévenir plus tôt. (Mohl/a jsi varovat dříve.)",
+          "Elle aurait pu refuser cette offre. (Ona mohla tuto nabídku odmítnout.)"
+        ],
+        "excepcion": "Sloveso 'pouvoir' označuje nevyužitou minulou schopnost."
+      },
+      {
+        "titulo": "Nereálné hypotézy se si j'avais su",
+        "formula": "si + plus-que-parfait + conditionnel passé",
+        "ejemplos": [
+          "Si j'avais su, je serais resté chez moi. (Kdybych to býval věděl, zůstal bych doma.)",
+          "S'il était venu, nous aurions gagné. (Kdyby byl býval přišel, vyhráli bychom.)"
+        ],
+        "excepcion": "Podmínková věta vyžaduje plus-que-parfait po 'si'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Označuje kontrast nebo neočekávaný odpor"
+      },
+      {
+        "funcion": "Označuje větší množství nebo míru"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "mít povinnost / muset",
+      "tiempo": "Conditionnel passé",
+      "formas": [
+        {
+          "persona": "je (já)",
+          "ejemplo_es": "Měl/a bych odejít dříve."
+        },
+        {
+          "persona": "tu (ty)",
+          "ejemplo_es": "Měl/a jsi mi zavolat."
+        },
+        {
+          "persona": "il / elle (on / ona)",
+          "ejemplo_es": "On měl podepsat smlouvu."
+        },
+        {
+          "persona": "nous (my)",
+          "ejemplo_es": "Měli jsme si to rezervovat."
+        },
+        {
+          "persona": "vous (vy)",
+          "ejemplo_es": "Měli jste počkat."
+        },
+        {
+          "persona": "ils / elles (oni / ony)",
+          "ejemplo_es": "Oni měli dorazit včas."
+        }
+      ]
+    },
+    {
+      "traduccion": "moci",
+      "tiempo": "Conditionnel passé",
+      "formas": [
+        {
+          "persona": "je (já)",
+          "ejemplo_es": "Mohl/a jsem vynaložit úsilí."
+        },
+        {
+          "persona": "tu (ty)",
+          "ejemplo_es": "Mohl/a jsi mi trochu pomoci."
+        },
+        {
+          "persona": "il / elle (on / ona)",
+          "ejemplo_es": "Ona mohla říct pravdu."
+        },
+        {
+          "persona": "nous (my)",
+          "ejemplo_es": "Byli bychom mohli vyhrát tento zápas."
+        },
+        {
+          "persona": "vous (vy)",
+          "ejemplo_es": "Byli byste mohli dát vědět den předem."
+        },
+        {
+          "persona": "ils / elles (oni / ony)",
+          "ejemplo_es": "Oni se mohli více zapojit."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "lítost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lítost přichází v životě často příliš pozdě.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "chyba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nechci udělat chybu a podepsat to bez přečtení.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "příležitost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Příležitost se naskytla v nevhodnou chvíli.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "nedorozumění",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nedorozumění mezi námi zkazilo večer.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "upřímnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Upřímnost je pro pokrok nepostradatelná.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "zuřit (být vzteky bez sebe)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Je třeba se vyhnout zuření kvůli takové maličkosti."
+    },
+    {
+      "traduccion": "výčitky svědomí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Výčitky svědomí hlodají v mysli viníků.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "neúspěch / selhání",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Neúspěch nás často naučí víc než úspěch.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "výčitka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Neustálé výčitky nejsou absolutně k ničemu.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "kompromis (dohoda)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musí najít kompromis, než skončí schůzka.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "nedbalost / zanedbání",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "U tohoto druhu práce je nutné se vyvarovat nedbalosti.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "podezření",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podezření zničilo jejich dlouholeté přátelství.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "zatajit / skrýt",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pravdu není radno nikdy tajit."
+    },
+    {
+      "traduccion": "prozřetelnost / jasnost úsudku",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V této záležitosti krutě chyběla prozřetelnost.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "rozvaha / úsudek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Rozvaha umožňuje zvolit správnou cestu.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "přiznání / doznání",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podepsal přiznání před soudcem.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "více / ještě více",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Bylo bývalo potřeba se před činem více zamyslet."
+    }
+  ],
+  "glosario_extra": {
+    "tard": {
+      "traduccion": "pozdě"
+    },
+    "hier": {
+      "traduccion": "včera"
+    }
+  },
+  "frases": [
+    {
+      "es": "Měl/a bych vyslechnout tvé cenné rady.",
+      "es_alt": [
+        "Asi jsem měl/a dát na tvé cenné rady."
+      ],
+      "nota": "Typické použití j'aurais dû k vyjádření osobní lítosti.",
+      "nativa_es": "Upřímně, měl/a jsem tě poslechnout."
+    },
+    {
+      "es": "Měl/a ses vyhnout této monumentální chybě.",
+      "es_alt": [
+        "Tohle obrovské pochybení sis měl/a odpustit."
+      ],
+      "nota": "Přímá výčitka pomocí tu aurais dû a slovní zásoby lekce.",
+      "nativa_es": "Na tuhle chybu sis měl/a dát pozor."
+    },
+    {
+      "es": "Přesto jsme měli tuto příležitost využít.",
+      "es_alt": [
+        "Nicméně jsme si tuhle šanci měli vzít."
+      ],
+      "nota": "Kombinace spojky a conditionnel passé.",
+      "nativa_es": "Upřímně, tu příležitost jsme si neměli nechat ujít."
+    },
+    {
+      "es": "Měl toto nedorozumění okamžitě objasnit.",
+      "es_alt": [
+        "To nedorozumění měl uvést na pravou míru hned."
+      ],
+      "nota": "Třetí osoba jednotného čísla v minulém podmiňovacím způsobu.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Měli jste projevit více upřímnosti.",
+      "es_alt": [
+        "Od vás se čekalo víc upřímnosti."
+      ],
+      "nota": "vykání nebo množné číslo s vous.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Mohl/a ses mi vyhnout těmto strašným výčitkám svědomí.",
+      "es_alt": [
+        "Tohle hrozné trápení jsi mi mohl/a ušetřit."
+      ],
+      "nota": "Použití tu aurais pu k vytknutí nedostatečné podpory.",
+      "nativa_es": "Tohle sis mohl/a odpustit."
+    },
+    {
+      "es": "Ona mohla varovat před tímto naprostým krachem.",
+      "es_alt": [
+        "Ona mohla dát vědět před touto totální porážkou."
+      ],
+      "nota": "Struktura se slovesem pouvoir v minulém podmiňovacím způsobu.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Byli bychom mohli najít spravedlivý kompromis.",
+      "es_alt": [
+        "Sami jsme mohli dojít k férové dohodě."
+      ],
+      "nota": "První osoba množného čísla s nous aurions pu.",
+      "nativa_es": "Byli bychom bývali schopni dohodnout se na něčem rozumném."
+    },
+    {
+      "es": "Byli byste mohli předejít tomuto vážnému zanedbání.",
+      "es_alt": [
+        "Tohle vážné pochybení jste mohli odvrátit."
+      ],
+      "nota": "Formální výčitka ohledně nedbalosti.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Oni mohli skrýt svá nemístná podezření.",
+      "es_alt": [
+        "Svá nevhodná podezření si mohli nechat pro sebe."
+      ],
+      "nota": "Použití dissimuler a soupçon ve složité větě.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Kdybych to býval věděl, projevil bych větší prozřetelnost.",
+      "es_alt": [
+        "Kdybych věděl, jak se věci mají, zachoval bych se prozíravěji."
+      ],
+      "nota": "Klasická podmínková struktura s plus-que-parfait a conditionnel passé.",
+      "nativa_es": "Kdybych to býval věděl, choval bych se prozíravěji."
+    },
+    {
+      "es": "Kdybys býval měl víc rozvahy, nebyl bys zuřil.",
+      "es_alt": [
+        "Kdybys jednal uvážlivěji, nerozčiloval by ses tolik."
+      ],
+      "nota": "Minulá hypotéza se záporem v důsledku.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Kdyby byl učinil toto přiznání, byli bychom se vyhnuli neúspěchu.",
+      "es_alt": [
+        "Být to přiznání na světě dřív, krachu bychom unikli."
+      ],
+      "nota": "Propojení mezi přiznáním (aveu) a úspěchem či neúspěchem.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Kdybyste byli poslechli moji radu, nebyli byste měli lítost.",
+      "es_alt": [
+        "Kdybyste dali na mé doporučení, nemuseli ničeho litovat."
+      ],
+      "nota": "Přímý důsledek ignorování minulých varování.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Kdyby ony byly bývaly znaly pravdu, byly by jednaly jinak.",
+      "es_alt": [
+        "Znát pravdu dřív, postupovaly by jinak."
+      ],
+      "nota": "Ženský rod množného čísla v hypotetické podmínce.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Kdybych dal na svou intuici, vyhnul bych se tomuto nedorozumění.",
+      "es_alt": [
+        "Kdybych poslechl svůj vnitřní hlas, to nedorozumění by mě minulo."
+      ],
+      "nota": "Dokonalá syntéza hypotézy a slovní zásoby lekce.",
+      "nativa_es": "Kdybych dal na svůj šestý smysl, tohle nedorozumění by nenastalo."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro je (já) sloveso devoir v conditionnel passé",
+      "solucion_es": "Měl/a bych odejít dříve.",
+      "nota_gramatical": "Použití pomocného slovesa avoir v podmiňovacím způsobu s příčestím dû."
+    },
+    {
+      "prompt": "Časujte pro tu (ty) sloveso pouvoir v conditionnel passé",
+      "solucion_es": "Mohl/a jsi mi trochu pomoci.",
+      "nota_gramatical": "Sloveso pouvoir tvoří svůj conditionnel passé pomocí aurais."
+    },
+    {
+      "prompt": "Časujte pro nous (my) sloveso devoir v conditionnel passé",
+      "solucion_es": "Měli jsme tuto situaci předvídat.",
+      "nota_gramatical": "První osoba množného čísla podmiňovacího způsobu slovesa avoir."
+    },
+    {
+      "prompt": "Časujte pro vous (vy) sloveso pouvoir v conditionnel passé",
+      "solucion_es": "Byli byste mohli dorazit včas.",
+      "nota_gramatical": "Druhá osoba množného čísla s auriez."
+    },
+    {
+      "prompt": "Časujte pro il (on) sloveso devoir v conditionnel passé",
+      "solucion_es": "On měl podepsat dokument.",
+      "nota_gramatical": "Třetí osoba jednotného čísla s aurait."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etapa": "Kladná → Záporná",
+      "orden": "Převeďte větu do záporu",
+      "solucion_es": "Neměl/a jsi poslouchat mé rady.",
+      "nota_gramatical": "Zápor ne ... pas obklopuje pomocné sloveso (n'aurais pas).",
+      "version_nativa_es": "Neměl/a ses řídit mými radami."
+    },
+    {
+      "etapa": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte podmět z je na nous",
+      "solucion_es": "Byli bychom mohli této chybě předejít.",
+      "nota_gramatical": "Pomocné sloveso se mění z aurais na aurions podle podmětu.",
+      "version_nativa_es": "Byli bychom mohli této chybě předejít."
+    },
+    {
+      "etapa": "Kladná → Tázací",
+      "orden": "Převeďte větu na otázku pomocí inverze",
+      "solucion_es": "Měl říct pravdu?",
+      "nota_gramatical": "Inverze pomocného slovesa a zájmena v conditionnel passé.",
+      "version_nativa_es": "On měl říct pravdu, že?"
+    },
+    {
+      "etapa": "Kladná → Záporná",
+      "orden": "Převeďte větu do záporu",
+      "solucion_es": "Nemohl/a jsi varovat dříve.",
+      "nota_gramatical": "Umístění ne ... pas kolem aurais.",
+      "version_nativa_es": "Cos to nemohl/a dát vědět dříve?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná smršť — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Měl/a jsem mluvit",
+          "pista_es": "devoir (je)",
+          "version_nativa_es": "Měl/a jsem mluvit"
+        },
+        {
+          "prompt_es": "Měl/a jsi mluvit",
+          "pista_es": "devoir (tu)",
+          "version_nativa_es": "Měl/a ses vyjádřit"
+        },
+        {
+          "prompt_es": "Byli bychom mohli mluvit",
+          "pista_es": "pouvoir (nous)",
+          "version_nativa_es": "Byli bychom bývali mohli mluvit"
+        },
+        {
+          "prompt_es": "Vy jste nemohli mluvit",
+          "pista_es": "pouvoir (vous, zápor)",
+          "version_nativa_es": "To jste nemohli mluvit"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Diskutujte s kolegou o minulé chybě a následné lítosti.",
+    "ejemplo_nativo_es": "Kdybych býval věděl celou pravdu, učinil bych jiné rozhodnutí.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Projevte lítost pomocí j'aurais dû."
+      },
+      {
+        "id": "m2",
+        "texto": "Vynesete výčitku s použitím tu aurais pu."
+      },
+      {
+        "id": "m3",
+        "texto": "Nastíňte hypotézu se si j'avais su."
+      }
+    ]
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační kit",
+  "titulo": "Lekce 6: Cesty na místa (aller) a stažené členy",
+  "descripcion": "Nepravidelné sloveso aller (jít/jet), povinné stažené členy (au, à la, à l', aux) a klíčová místa ve městě.",
+  "teoria": {
+    "regla_clave": "Když předložka „à“ předchází členu „le“ nebo „les“, VŽDY se stáhne: à + le → au, à + les → aux. U ženského rodu a samohlásek zůstává à la / à l'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Nepravidelné sloveso aller (jít/jet)",
+        "formula": "je vais / tu vas / il va / nous allons / vous allez / ils vont",
+        "ejemplos": [
+          "Je vais au bureau. (Jdu do kanceláře.)",
+          "Nous allons à la gare. (Jdeme na nádraží.)"
+        ],
+        "excepcion": "Sloveso aller se používá také k otázce, jak se máš/máte: „Comment allez-vous ?“ / „Ça va ?“."
+      },
+      {
+        "titulo": "Stažené členy s předložkou à",
+        "formula": "à + le → au · à + la → à la · à + l' → à l' · à + les → aux",
+        "ejemplos": [
+          "Je vais au parc. (Jdu do parku.)",
+          "Il va à l'hôtel. (On jde do hotelu.)"
+        ],
+        "excepcion": "Nikdy neříkejte „à le parc“ ani „à les toilettes“: vždy „au parc“ a „aux toilettes“."
+      },
+      {
+        "titulo": "Chez pro domovy a osoby",
+        "formula": "chez + osoba / zájmeno (chez moi, chez Paul)",
+        "ejemplos": [
+          "Je vais chez moi. (Jdu domů / k sobě domů.)",
+          "Nous allons chez un ami. (Jdeme k příteli.)"
+        ],
+        "excepcion": "Pro návštěvu u někoho použijte chez, nikoliv „à la maison de“."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "sekvence"
+      },
+      {
+        "funcion": "místo"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "jít / jet",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il/elle (on/ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy/vykání)"
+        },
+        {
+          "persona": "ils/elles (oni/ony)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "jít / jet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci jít do parku."
+    },
+    {
+      "traduccion": "do (à + le)",
+      "categoria": "Člen",
+      "ejemplo_es": "Jdu do restaurace."
+    },
+    {
+      "traduccion": "k / do (à + les)",
+      "categoria": "Člen",
+      "ejemplo_es": "Jdu na toaletu."
+    },
+    {
+      "traduccion": "u / doma / k",
+      "categoria": "Předložka",
+      "ejemplo_es": "Jdu teď domů."
+    },
+    {
+      "traduccion": "kde / kam",
+      "categoria": "Tázací zájmeno",
+      "ejemplo_es": "Kde je nádraží?"
+    },
+    {
+      "traduccion": "vlakové nádraží",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nádraží je blízko odsud.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "park",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jdeme do parku.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "kancelář / stůl",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ráno jde do kanceláře.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "restaurace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Restaurace je velmi dobrá.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "hotel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jdeme do hotelu.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "trh / tržiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes jdu na trh.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "kino",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jdeš dnes večer do kina?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "pláž",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona jde na pláž.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "škola",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Škola je blízko domu.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "ulice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to klidná ulice.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "metro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jedu metrem.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "vlak",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vlak je na nádraží.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "pěšky",
+      "categoria": "Výraz",
+      "ejemplo_es": "Jdu do kanceláře pěšky."
+    },
+    {
+      "traduccion": "poté / pak",
+      "categoria": "Spojka",
+      "ejemplo_es": "Jdu do kavárny, potom domů."
+    },
+    {
+      "traduccion": "dnes",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Dnes jdeme do parku."
+    }
+  ],
+  "glosario_extra": {
+    "moi": {
+      "traduccion": "já / mně"
+    },
+    "calme": {
+      "traduccion": "klidný / klidná"
+    },
+    "toilettes": {
+      "traduccion": "toaleta / záchod"
+    },
+    "ce soir": {
+      "traduccion": "dnes večer"
+    },
+    "rentre": {
+      "traduccion": "vracím se (domů)"
+    }
+  },
+  "frases": [
+    {
+      "es": "Jdu do kanceláře pěšky.",
+      "es_alt": [
+        "Jdu do kanceláře pěšky."
+      ]
+    },
+    {
+      "es": "Kam jdeš dnes?",
+      "es_alt": [
+        "Kde jsi dnes?"
+      ]
+    },
+    {
+      "es": "Jdu na trh a pak domů.",
+      "es_alt": [
+        "Jdu na trh a potom domů."
+      ]
+    },
+    {
+      "es": "Ona jede na nádraží metrem.",
+      "es_alt": [
+        "Jede na nádraží metrem."
+      ]
+    },
+    {
+      "es": "Dnes večer jdeme do restaurace.",
+      "es_alt": [
+        "Dnes večer jdeme do restaurace."
+      ]
+    },
+    {
+      "es": "Jdete nyní do hotelu?",
+      "es_alt": [
+        "Jdete nyní do hotelu?"
+      ]
+    },
+    {
+      "es": "Oni jdou do kina společně.",
+      "es_alt": [
+        "Jdou společně do kina."
+      ]
+    },
+    {
+      "es": "Jdeš zítra na pláž?",
+      "es_alt": [
+        "Jdeš zítra na pláž?"
+      ]
+    },
+    {
+      "es": "Beru si vlak na nádraží.",
+      "es_alt": [
+        "Nastupuji na vlak na nádraží."
+      ]
+    },
+    {
+      "es": "Škola není daleko odsud.",
+      "es_alt": [
+        "Škola není daleko odsud."
+      ]
+    },
+    {
+      "es": "Kde je metro, prosím?",
+      "es_alt": [
+        "Kudy je metro, prosím?"
+      ]
+    },
+    {
+      "es": "Jdeme k příteli.",
+      "es_alt": [
+        "My jdeme k příteli."
+      ]
+    },
+    {
+      "es": "Jdu na toaletu.",
+      "es_alt": [
+        "Jdu na záchod."
+      ]
+    },
+    {
+      "es": "Ulice je večer klidná.",
+      "es_alt": [
+        "Večer je v ulici klid."
+      ]
+    },
+    {
+      "es": "Dnes do kanceláře nejdu.",
+      "es_alt": [
+        "Nejdu dnes do kanceláře."
+      ]
+    },
+    {
+      "es": "Jak se máte?",
+      "es_alt": [
+        "Jak se máte?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Jdu do parku."
+    },
+    {
+      "solucion_es": "Jdeš do kina?"
+    },
+    {
+      "solucion_es": "Ona jde na nádraží."
+    },
+    {
+      "solucion_es": "Jdeme do restaurace."
+    },
+    {
+      "solucion_es": "Jdete do hotelu?"
+    },
+    {
+      "solucion_es": "Oni jdou k Paulovi."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Změna na 'nous'",
+      "orden": "Změňte podmět na nous",
+      "solucion_es": "My jdeme do parku."
+    },
+    {
+      "etiqueta": "Zápor",
+      "orden": "Převeďte do záporu",
+      "solucion_es": "Nejdu do kanceláře."
+    },
+    {
+      "etiqueta": "Změna na 'ils'",
+      "orden": "Změňte podmět na ils",
+      "solucion_es": "Oni jdou do kina."
+    },
+    {
+      "etiqueta": "Změna na 'vous'",
+      "orden": "Změňte na vykání (vous)",
+      "solucion_es": "Jdete na nádraží?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Stažené členy se slovesem aller",
+      "pasos": [
+        {
+          "prompt_es": "Jdu do parku.",
+          "pista_es": "je vais au"
+        },
+        {
+          "prompt_es": "Ona jde na nádraží.",
+          "pista_es": "va à la"
+        },
+        {
+          "prompt_es": "Jdeme do hotelu.",
+          "pista_es": "allons à l'"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Pohyb po městě",
+      "pasos": [
+        {
+          "prompt_es": "Kde je metro?",
+          "pista_es": "où est"
+        },
+        {
+          "prompt_es": "Jdu domů.",
+          "pista_es": "chez moi"
+        },
+        {
+          "prompt_es": "Beru si vlak.",
+          "pista_es": "je prends"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Scházíte se s přítelem v Paříži a bavíte se o tom, kam dnes jdete a jak se tam dostanete.",
+    "ejemplo_nativo_es": "Ahoj! Jdu do parku metrem a potom jdu do restaurace pěšky.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Řekněte, kam jdete, pomocí 'Je vais' + au / à la / chez"
+      },
+      {
+        "id": "m2",
+        "texto": "Zmínit způsob dopravy (métro, train, à pied)"
+      }
+    ]
+  }
+}

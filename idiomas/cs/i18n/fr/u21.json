@@ -1,0 +1,456 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et du monde réel",
+  "titulo": "Unité 21 : Possessifs et appartenance",
+  "descripcion": "Maîtrisez les possessifs (můj/moje, tvůj/tvoje, jeho, její, náš/naše, váš/vaše) avec patřit, půjčit et hledat.",
+  "teoria": {
+    "regla_clave": "En tchèque, les possessifs s'accordent en genre avec l'objet possédé : masculin (můj byt, tvůj batoh, náš dům), féminin (moje taška, tvoje kniha, naše práce) et neutre (moje auto, tvoje kolo, naše město). 'jeho' (son/sa de lui) et 'její' (son/sa de elle) ne changent jamais selon le genre de l'objet au nominatif.",
+    "reglas_bloque": [
+      {
+        "titulo": "můj / moje et tvůj / tvoje",
+        "formula": "můj / tvůj (masc.) | moje / tvoje (fém. et neutre)",
+        "ejemplos": [
+          "To je můj batoh. (C'est mon sac à dos.)",
+          "To je moje taška. (C'est mon sac.)"
+        ],
+        "excepcion": "Dans un style formel, il existe 'má' (fém.) et 'mé' (neutre), mais 'moje' s'utilise pour les deux en tchèque courant."
+      },
+      {
+        "titulo": "jeho, její, náš/naše, váš/vaše",
+        "formula": "jeho (son/sa de lui) | její (son/sa de elle) | náš/naše (notre) | váš/vaše (votre/votre de politesse)",
+        "ejemplos": [
+          "Jeho telefon je nový.",
+          "Naše kancelář je blízko."
+        ],
+        "excepcion": "jeho et její ne changent pas selon le genre du nom (jeho byt, jeho kniha, jeho auto)."
+      },
+      {
+        "titulo": "Appartenance et prêts : patřit et půjčit",
+        "formula": "Komu to patří? (À qui est-ce ?) | Můžeš mi půjčit...? (Tu peux me prêter... ?)",
+        "ejemplos": [
+          "Ten deštník patří kolegovi.",
+          "Půjčím ti svůj deštník."
+        ],
+        "excepcion": "půjčit signifie 'prêter' (donner en prêt) ; půjčit si signifie 'emprunter'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "propre / propre (féminin)"
+      },
+      {
+        "funcion": "d'autrui / d'une autre personne"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "appartenir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "on / ona / ono (il / elle / on)",
+          "ejemplo_es": "Ce sac à dos appartient à mon frère."
+        },
+        {
+          "persona": "oni (ils)",
+          "ejemplo_es": "Ces lunettes appartiennent à ma sœur."
+        }
+      ]
+    },
+    {
+      "traduccion": "prêter",
+      "tiempo": "Présent / Futur perfectif",
+      "formas": [
+        {
+          "persona": "já (je)",
+          "ejemplo_es": "Je te prêterai mon parapluie."
+        },
+        {
+          "persona": "ty (tu)",
+          "ejemplo_es": "Tu me prêtes le chargeur ?"
+        },
+        {
+          "persona": "on / ona (il / elle)",
+          "ejemplo_es": "Elle nous prêtera la voiture."
+        }
+      ]
+    },
+    {
+      "traduccion": "chercher",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "já (je)",
+          "ejemplo_es": "Je cherche mes lunettes."
+        },
+        {
+          "persona": "ty (tu)",
+          "ejemplo_es": "Tu cherches ton passeport ?"
+        },
+        {
+          "persona": "on / ona (il / elle)",
+          "ejemplo_es": "Il cherche le portefeuille."
+        },
+        {
+          "persona": "my (nous)",
+          "ejemplo_es": "Nous cherchons nos clés."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "mon (masculin)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "C'est mon nouveau téléphone.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "mon / ma (féminin/neutre)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "C'est mon livre préféré."
+    },
+    {
+      "traduccion": "ton (masculin)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Où est ton sac à dos ?",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "ton / ta (féminin/neutre)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Ton sac est sur la chaise."
+    },
+    {
+      "traduccion": "son / sa (de lui)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Son appartement (à lui) est près du centre."
+    },
+    {
+      "traduccion": "son / sa (de elle)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Sa sœur (à elle) habite à Prague."
+    },
+    {
+      "traduccion": "notre (masculin)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Notre maison est très calme.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "notre (fém./neut.)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Notre bureau est moderne."
+    },
+    {
+      "traduccion": "votre / votre de politesse (masc.)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Est-ce votre parapluie ?",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "votre / votre de politesse (fém./neut.)",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Votre voiture est devant la maison."
+    },
+    {
+      "traduccion": "sac à dos",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon sac à dos est lourd aujourd'hui.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "parapluie",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin d'un parapluie parce qu'il pleut.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "lunettes",
+      "categoria": "Nom",
+      "ejemplo_es": "Où sont mes lunettes ?",
+      "genero": "féminin pluriel"
+    },
+    {
+      "traduccion": "portefeuille",
+      "categoria": "Nom",
+      "ejemplo_es": "Le portefeuille est dans le sac.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "passeport",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon passeport est sur la table.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "chargeur",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon chargeur est dans la chambre.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "appartenir",
+      "categoria": "Verbe",
+      "ejemplo_es": "À qui cela peut-il appartenir ?"
+    },
+    {
+      "traduccion": "prêter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Peux-tu me prêter un stylo ?"
+    },
+    {
+      "traduccion": "propre",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Nous avons notre propre voiture."
+    },
+    {
+      "traduccion": "lourd / difficile",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ton sac à dos est très lourd.",
+      "genero": "masculin"
+    }
+  ],
+  "glosario_extra": {
+    "komu": {
+      "traduccion": "à qui (datif)"
+    },
+    "svůj": {
+      "traduccion": "son propre (masc.)"
+    },
+    "svoje": {
+      "traduccion": "ses propres"
+    },
+    "bratrovi": {
+      "traduccion": "au frère (datif)"
+    },
+    "sestře": {
+      "traduccion": "à la sœur (datif)"
+    },
+    "nabíječku": {
+      "traduccion": "chargeur (accusatif)"
+    },
+    "peněženku": {
+      "traduccion": "portefeuille (accusatif)"
+    },
+    "tašce": {
+      "traduccion": "sac (locatif)"
+    },
+    "oblíbená": {
+      "traduccion": "préférée"
+    },
+    "prší": {
+      "traduccion": "il pleut"
+    },
+    "před": {
+      "traduccion": "devant"
+    },
+    "domem": {
+      "traduccion": "maison (instrumental)"
+    }
+  },
+  "frases": [
+    {
+      "es": "C'est mon sac à dos.",
+      "es_alt": [
+        "C'est mon sac à dos."
+      ],
+      "nota": "batoh est masculin → můj."
+    },
+    {
+      "es": "C'est mon chargeur.",
+      "es_alt": [
+        "C'est mon chargeur."
+      ],
+      "nota": "nabíječka est féminin → moje."
+    },
+    {
+      "es": "Où est ton passeport ?",
+      "es_alt": [
+        "Où as-tu laissé ton passeport ?"
+      ],
+      "nota": "pas est masculin → tvůj."
+    },
+    {
+      "es": "Ton sac est sur la chaise.",
+      "es_alt": [
+        "Sur la chaise se trouve ton sac."
+      ],
+      "nota": "taška est féminin → tvoje."
+    },
+    {
+      "es": "Ma voiture est garée devant la maison.",
+      "es_alt": [
+        "Ma voiture est garée devant la maison."
+      ],
+      "nota": "auto est neutre → moje."
+    },
+    {
+      "es": "Son appartement (à lui) est grand et lumineux.",
+      "es_alt": [
+        "L'appartement de ce dernier est grand et lumineux."
+      ],
+      "nota": "jeho = son (de lui)."
+    },
+    {
+      "es": "Sa sœur (à elle) habite à Prague.",
+      "es_alt": [
+        "La sœur de cette dernière habite à Prague."
+      ],
+      "nota": "její = sa (de elle)."
+    },
+    {
+      "es": "Notre maison est très calme.",
+      "es_alt": [
+        "Nous vivons dans une maison très calme."
+      ],
+      "nota": "dům est masculin → náš."
+    },
+    {
+      "es": "Notre bureau est près du métro.",
+      "es_alt": [
+        "Le bureau est près du métro."
+      ],
+      "nota": "kancelář est féminin → naše."
+    },
+    {
+      "es": "Est-ce votre parapluie ?",
+      "es_alt": [
+        "Est-ce votre parapluie à vous ?"
+      ],
+      "nota": "váš pour le formel ou le pluriel."
+    },
+    {
+      "es": "À qui appartient ce sac à dos ?",
+      "es_alt": [
+        "À qui est ce sac à dos ?"
+      ],
+      "nota": "Komu patří...? = À qui est...?"
+    },
+    {
+      "es": "Ces lunettes appartiennent à ma sœur.",
+      "es_alt": [
+        "Ces lunettes sont à ma sœur."
+      ],
+      "nota": "patří + datif."
+    },
+    {
+      "es": "Peux-tu me prêter le chargeur ?",
+      "es_alt": [
+        "Peux-tu me prêter un chargeur ?"
+      ],
+      "nota": "půjčit + datif (mi) + accusatif."
+    },
+    {
+      "es": "Je te prêterai mon parapluie.",
+      "es_alt": [
+        "Je te prête mon parapluie."
+      ],
+      "nota": "půjčím ti = je te prêterai."
+    },
+    {
+      "es": "Je cherche mes lunettes et mon portefeuille.",
+      "es_alt": [
+        "Je suis en train de chercher mes lunettes et le portefeuille."
+      ],
+      "nota": "hledám + accusatif."
+    },
+    {
+      "es": "Nous avons un appartement propre au centre.",
+      "es_alt": [
+        "Nous avons notre propre appartement dans le centre."
+      ],
+      "nota": "vlastní = propre."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue patřit pour batoh",
+      "solucion_es": "Ce sac à dos appartient à mon frère.",
+      "nota_gramatical": "3e personne du singulier : patří."
+    },
+    {
+      "prompt": "Conjugue půjčit pour je",
+      "solucion_es": "Je te prêterai mon parapluie.",
+      "nota_gramatical": "1re personne du singulier : půjčím."
+    },
+    {
+      "prompt": "Conjugue půjčit pour tu",
+      "solucion_es": "Tu me prêtes un stylo, s'il te plaît ?",
+      "nota_gramatical": "2e personne du singulier : půjčíš."
+    },
+    {
+      "prompt": "Conjugue hledat pour je",
+      "solucion_es": "Je cherche mes lunettes.",
+      "nota_gramatical": "1re personne du singulier : hledám."
+    },
+    {
+      "prompt": "Conjugue hledat pour nous",
+      "solucion_es": "Nous cherchons nos clés.",
+      "nota_gramatical": "1re personne du pluriel : hledáme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Changement de possessif",
+      "orden": "Remplace 'můj' par 'tvůj'",
+      "solucion_es": "C'est ton sac à dos.",
+      "nota_gramatical": "můj (mon) → tvůj (ton)."
+    },
+    {
+      "etiqueta": "Changement de possessif",
+      "orden": "Remplace 'moje' par 'její'",
+      "solucion_es": "C'est son sac (à elle).",
+      "nota_gramatical": "moje → její."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets la phrase à la forme négative",
+      "solucion_es": "Je ne te prêterai pas le stylo.",
+      "nota_gramatical": "Préfixe ne- soudé au verbe."
+    },
+    {
+      "etiqueta": "Changement de possessif",
+      "orden": "Remplace 'Náš' par 'Váš'",
+      "solucion_es": "Votre maison est calme.",
+      "nota_gramatical": "náš → váš."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale de possessifs — accordez le genre :",
+      "pasos": [
+        {
+          "prompt_es": "C'est mon sac à dos.",
+          "pista_es": "masculin : můj"
+        },
+        {
+          "prompt_es": "C'est mon sac.",
+          "pista_es": "féminin : moje"
+        },
+        {
+          "prompt_es": "C'est notre maison.",
+          "pista_es": "masculin : náš"
+        },
+        {
+          "prompt_es": "Je cherche mes lunettes.",
+          "pista_es": "je + hledat"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Au bureau, des objets oubliés sont apparus (des lunettes, un sac à dos et un parapluie) et tu parles avec ton collègue pour savoir à qui ils sont.",
+    "ejemplo_nativo_es": "Oui, c'est mon sac à dos, mais ce parapluie est à lui. Je te prête mon stylo avec grand plaisir.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dis qu'un objet est à toi ou à quelqu'un d'autre en utilisant un possessif (můj, moje, tvůj, jeho, její ou náš)."
+      },
+      {
+        "id": "m2",
+        "texto": "Demande à qui appartient quelque chose ou emprunte un objet avec patřit ou půjčit."
+      }
+    ]
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 11 : Famille, amis et description de personnes",
+  "descripcion": "Parlez de votre famille, de vos amis et décrivez à quoi ils ressemblent en utilisant des adjectifs de base.",
+  "teoria": {
+    "regla_clave": "Pour décrire des personnes, on utilise des adjectifs qui s'accordent en genre (masculin/féminin). Les verbes 'bydlet' (habiter) et 'znát' (connaître) sont essentiels à la 3e personne.",
+    "reglas_bloque": [
+      {
+        "titulo": "Famille et verbe habiter",
+        "formula": "Bydlím (j'habite) / Bydlí (il/elle habite) + kde / kde žijí",
+        "ejemplos": [
+          "Otec bydlí tady. (Le père habite ici.)",
+          "Matka bydlí tam. (La mère habite là-bas.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Faire des connaissances et adjectifs de base",
+        "formula": "Znám (je connais) / Zná (il/elle connaît) + adjectif (dobrý / dobrá)",
+        "ejemplos": [
+          "Bratr je dobrý. (Le frère est bon.)",
+          "Sestra je dobrá. (La sœur est bonne.)"
+        ],
+        "excepcion": "Les adjectifs changent de terminaison selon le genre du sujet."
+      },
+      {
+        "titulo": "Pluriel et descriptions complexes",
+        "formula": "Oni bydlí / oni znají + adjectifs au pluriel",
+        "ejemplos": [
+          "Rodiče bydlí tady. (Les parents habitent ici.)",
+          "Přátelé jsou unavení. (Les amis sont fatigués.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "habiter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On / Ona (il / elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "connaître",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "On / Ona (il / elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "père",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon père habite ici.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "mère",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma mère est à la maison.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "frère",
+      "categoria": "Nom",
+      "ejemplo_es": "Le frère va bien.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "sœur",
+      "categoria": "Nom",
+      "ejemplo_es": "La sœur connaît monsieur.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "famille",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma famille habite ici.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "fils",
+      "categoria": "Nom",
+      "ejemplo_es": "Le fils est à la maison.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "fille",
+      "categoria": "Nom",
+      "ejemplo_es": "La fille habite là-bas.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "bon (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le père est bon.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "bonne (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La mère est bonne.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "fatigué (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le frère est fatigué.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "fatiguée (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La sœur est fatiguée.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "jeune (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le fils est jeune.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "jeune (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La fille est jeune.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "vieux (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le monsieur est vieux.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "vieille (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La dame est vieille.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "grand (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La maison est grande.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "grande (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La famille est grande.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "petit (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'ai un petit chien.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "petite (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le livre est petit.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "connaissance",
+      "categoria": "Nom",
+      "ejemplo_es": "C'est une de mes connaissances.",
+      "genero": "masculin animé"
+    }
+  ],
+  "glosario_extra": {
+    "můj": {
+      "traduccion": "mon"
+    },
+    "moje": {
+      "traduccion": "ma / mes"
+    }
+  },
+  "frases": [
+    {
+      "es": "Le père habite ici.",
+      "es_alt": [
+        "Papa habite ici."
+      ],
+      "nota": "Utilisation du verbe bydlet à la 3e personne."
+    },
+    {
+      "es": "La mère habite à la maison.",
+      "es_alt": [
+        "Maman est à la maison."
+      ],
+      "nota": "Combinaison avec 'doma'."
+    },
+    {
+      "es": "Le frère habite là-bas.",
+      "es_alt": [
+        "Mon frère habite là-bas."
+      ],
+      "nota": "Utilisation de l'adverbe 'tam'."
+    },
+    {
+      "es": "La sœur habite aussi ici.",
+      "es_alt": [
+        "La sœur habite ici aussi."
+      ],
+      "nota": "Incorporation du connecteur 'také'."
+    },
+    {
+      "es": "La famille va bien.",
+      "es_alt": [
+        "La famille est en ordre."
+      ],
+      "nota": "Phrase de base avec rodina."
+    },
+    {
+      "es": "Le père est bon.",
+      "es_alt": [
+        "Papa est bon."
+      ],
+      "nota": "Accord de l'adjectif masculin."
+    },
+    {
+      "es": "La mère est bonne.",
+      "es_alt": [
+        "Maman est bonne."
+      ],
+      "nota": "Accord de l'adjectif féminin."
+    },
+    {
+      "es": "Le frère est fatigué.",
+      "es_alt": [
+        "Mon frère est fatigué."
+      ],
+      "nota": "Adjectif d'état masculin."
+    },
+    {
+      "es": "La sœur est fatiguée.",
+      "es_alt": [
+        "Ma sœur est fatiguée."
+      ],
+      "nota": "Adjectif d'état féminin."
+    },
+    {
+      "es": "Le connais-tu ?",
+      "es_alt": [
+        "Le connais-tu ?"
+      ],
+      "nota": "Utilisation du verbe znát avec un pronom."
+    },
+    {
+      "es": "Le fils est jeune.",
+      "es_alt": [
+        "Le garçon est jeune."
+      ],
+      "nota": "Adjectif pour décrire l'âge."
+    },
+    {
+      "es": "La fille est jeune.",
+      "es_alt": [
+        "La jeune fille est jeune."
+      ],
+      "nota": "Féminin de mladý."
+    },
+    {
+      "es": "La maison est grande.",
+      "es_alt": [
+        "Le bâtiment est grand."
+      ],
+      "nota": "Description d'objets."
+    },
+    {
+      "es": "La famille est grande.",
+      "es_alt": [
+        "C'est une grande famille."
+      ],
+      "nota": "Féminin de velký."
+    },
+    {
+      "es": "Le père connaît le monsieur.",
+      "es_alt": [
+        "Papa connaît le monsieur."
+      ],
+      "nota": "Sujet, verbe et objet."
+    },
+    {
+      "es": "La mère connaît la dame.",
+      "es_alt": [
+        "Maman connaît la dame."
+      ],
+      "nota": "Connaître au féminin."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour otec ('le père')",
+      "solucion_es": "Le père habite ici.",
+      "nota_gramatical": "Troisième personne du singulier pour le père."
+    },
+    {
+      "prompt": "Conjuguez pour matka ('la mère')",
+      "solucion_es": "La mère habite là-bas.",
+      "nota_gramatical": "Troisième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour ty ('tu')",
+      "solucion_es": "Le connais-tu ?",
+      "nota_gramatical": "Deuxième personne du singulier de znát."
+    },
+    {
+      "prompt": "Conjuguez pour já ('je')",
+      "solucion_es": "Je le connais.",
+      "nota_gramatical": "Première personne du singulier de znát."
+    },
+    {
+      "prompt": "Conjuguez pour bratr ('le frère')",
+      "solucion_es": "Le frère connaît le monsieur.",
+      "nota_gramatical": "Troisième personne du singulier."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Changez au négatif",
+      "solucion_es": "Le père n'habite pas ici.",
+      "nota_gramatical": "On ajoute le préfixe ne- au verbe.",
+      "version_nativa_es": "Le père n'habite pas ici."
+    },
+    {
+      "etiqueta": "Masculin → Féminin",
+      "orden": "Changez au féminin (sestra)",
+      "solucion_es": "La sœur est fatiguée.",
+      "nota_gramatical": "Passage de unavený à unavená."
+    },
+    {
+      "etiqueta": "Masculin → Féminin",
+      "orden": "Changez au féminin (dcera)",
+      "solucion_es": "La fille est jeune.",
+      "nota_gramatical": "Passage de mladý à mladá."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Changez au négatif",
+      "solucion_es": "La maison n'est pas grande.",
+      "nota_gramatical": "Utilisation de není pour la négation avec le verbe être."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "J'habite ici.",
+          "pista_es": "bydlet (je)"
+        },
+        {
+          "prompt_es": "Tu habites ici.",
+          "pista_es": "bydlet (tu)"
+        },
+        {
+          "prompt_es": "Il habite ici.",
+          "pista_es": "bydlet (il)"
+        },
+        {
+          "prompt_es": "Il n'habite pas ici.",
+          "pista_es": "bydlet (négatif)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous parlez avec une connaissance de l'endroit où habitent les membres de votre famille.",
+    "ejemplo_nativo_es": "Le père habite ici et le frère est fatigué.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionnez que votre père habite ici."
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez que votre mère habite là-bas."
+      },
+      {
+        "id": "m3",
+        "texto": "Indiquez que votre frère est fatigué."
+      }
+    ]
+  }
+}

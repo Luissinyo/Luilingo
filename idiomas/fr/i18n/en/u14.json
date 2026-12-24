@@ -1,0 +1,439 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion and Real World",
+  "titulo": "Unit 14: Transport, Directions, and the City",
+  "descripcion": "Learn how to get around using public transport and ask for directions in the city.",
+  "teoria": {
+    "regla_clave": "Use movement verbs like prendre or tourner accompanied by the imperative to give clear instructions in the city. Remember that the subject is always mandatory when you conjugate in other tenses.",
+    "reglas_bloque": [
+      {
+        "titulo": "Using the verb prendre for transport",
+        "formula": "subject + prend / prenez + means of transport",
+        "ejemplos": [
+          "Je prends le métro. (I take the subway.)",
+          "Vous prenez le train. (You take the train.)"
+        ],
+        "excepcion": "The verb prendre changes its root in the plural (nous prenons, vous prenez, ils prennent)."
+      },
+      {
+        "titulo": "Instructions with the direct imperative",
+        "formula": "Verb (tourne / tournez) + complement",
+        "ejemplos": [
+          "Tournez à gauche. (Turn left.)",
+          "Traversez la rue. (Cross the street.)"
+        ],
+        "excepcion": "In the second-person singular (tu) of first-group verbs, the final 's' disappears (tourne)."
+      },
+      {
+        "titulo": "Location and getting off in the city",
+        "formula": "subject + descends / descendez + de + place",
+        "ejemplos": [
+          "Je descends à la station. (I get off at the station.)",
+          "Où est l'arrêt de bus ? (Where is the bus stop?)"
+        ],
+        "excepcion": "The contraction of à + le gives au, and à + les gives aux."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "indicate subsequent sequence"
+      },
+      {
+        "funcion": "indicate direction"
+      },
+      {
+        "funcion": "indicate direction"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to take / to catch",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)",
+          "ejemplo_es": "I take the bus every day."
+        },
+        {
+          "persona": "tu (You)",
+          "ejemplo_es": "You take the subway now."
+        },
+        {
+          "persona": "il / elle / on (He / She / One)",
+          "ejemplo_es": "He takes the train to travel."
+        },
+        {
+          "persona": "nous (We)",
+          "ejemplo_es": "We take a taxi together."
+        },
+        {
+          "persona": "vous (You)",
+          "ejemplo_es": "You take the second street."
+        },
+        {
+          "persona": "ils / elles (They)",
+          "ejemplo_es": "They take the bicycle to go to work."
+        }
+      ]
+    },
+    {
+      "traduccion": "to get off / to descend",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)",
+          "ejemplo_es": "I get off at this station."
+        },
+        {
+          "persona": "tu (You)",
+          "ejemplo_es": "You get off the train."
+        },
+        {
+          "persona": "il / elle / on (He / She / One)",
+          "ejemplo_es": "She gets off the car."
+        },
+        {
+          "persona": "nous (We)",
+          "ejemplo_es": "We get off here."
+        },
+        {
+          "persona": "vous (You)",
+          "ejemplo_es": "You get off at the next stop."
+        },
+        {
+          "persona": "ils / elles (They)",
+          "ejemplo_es": "They get off now."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "to take",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to take the subway."
+    },
+    {
+      "traduccion": "to turn",
+      "categoria": "Verb",
+      "ejemplo_es": "You have to turn right."
+    },
+    {
+      "traduccion": "to cross",
+      "categoria": "Verb",
+      "ejemplo_es": "I must cross the street."
+    },
+    {
+      "traduccion": "to get off",
+      "categoria": "Verb",
+      "ejemplo_es": "I can get off here."
+    },
+    {
+      "traduccion": "left",
+      "categoria": "Adjective",
+      "ejemplo_es": "The pharmacy is on the left.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "right",
+      "categoria": "Adjective",
+      "ejemplo_es": "The museum is on the right.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "avenue",
+      "categoria": "Noun",
+      "ejemplo_es": "I live on this avenue.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "station",
+      "categoria": "Noun",
+      "ejemplo_es": "The station is nearby.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "stop",
+      "categoria": "Noun",
+      "ejemplo_es": "The bus arrives at the stop.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "map / plan",
+      "categoria": "Noun",
+      "ejemplo_es": "Look at the city map.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "map / card",
+      "categoria": "Noun",
+      "ejemplo_es": "I have a transit card.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "ticket",
+      "categoria": "Noun",
+      "ejemplo_es": "I must buy a ticket.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "taxi",
+      "categoria": "Noun",
+      "ejemplo_es": "He takes a taxi.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "traffic light / fire",
+      "categoria": "Noun",
+      "ejemplo_es": "Turn after the red traffic light.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "bridge",
+      "categoria": "Noun",
+      "ejemplo_es": "The bridge is very big.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "intersection / roundabout",
+      "categoria": "Noun",
+      "ejemplo_es": "The restaurant is at the intersection.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "lost",
+      "categoria": "Adjective",
+      "ejemplo_es": "I am a little lost.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "fast",
+      "categoria": "Adjective",
+      "ejemplo_es": "The train is very fast.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "slow",
+      "categoria": "Adjective",
+      "ejemplo_es": "Traffic is slow.",
+      "genero": "masculine"
+    }
+  ],
+  "glosario_extra": {
+    "pharmacie": {
+      "traduccion": "pharmacy"
+    }
+  },
+  "frases": [
+    {
+      "es": "I take the subway.",
+      "es_alt": [
+        "I catch the subway."
+      ],
+      "nota": "Basic use of the verb prendre."
+    },
+    {
+      "es": "You take the bus.",
+      "es_alt": [
+        "You catch the bus."
+      ],
+      "nota": "Second person with prendre."
+    },
+    {
+      "es": "He takes the train.",
+      "es_alt": [
+        "He catches the train."
+      ],
+      "nota": "Third person singular."
+    },
+    {
+      "es": "We take a taxi.",
+      "es_alt": [
+        "We catch a taxi."
+      ],
+      "nota": "First person plural."
+    },
+    {
+      "es": "You take the bicycle.",
+      "es_alt": [
+        "You take the bike."
+      ],
+      "nota": "Formal or plural form with vous."
+    },
+    {
+      "es": "Turn left.",
+      "es_alt": [
+        "Turn to the left.",
+        "Turn left."
+      ],
+      "nota": "Imperative with the verb tourner."
+    },
+    {
+      "es": "Turn right.",
+      "es_alt": [
+        "Turn to the right."
+      ],
+      "nota": "Direction indication."
+    },
+    {
+      "es": "Cross the street.",
+      "es_alt": [
+        "Cross the road."
+      ],
+      "nota": "Use of the verb traverser."
+    },
+    {
+      "es": "Take the second street on the left.",
+      "es_alt": [
+        "Catch the second street on the left."
+      ],
+      "nota": "Combined indication."
+    },
+    {
+      "es": "Look at the city map.",
+      "es_alt": [
+        "Look at the city plan."
+      ],
+      "nota": "Use of the already known verb regarder."
+    },
+    {
+      "es": "I get off at this station.",
+      "es_alt": [
+        "I get down at this station."
+      ],
+      "nota": "Use of the verb descendre."
+    },
+    {
+      "es": "Where is the bus stop?",
+      "es_alt": [
+        "Where is the bus stop located?"
+      ],
+      "nota": "Frequent question about transport."
+    },
+    {
+      "es": "I am a little lost.",
+      "es_alt": [
+        "I got a bit lost."
+      ],
+      "nota": "Useful expression when asking for help.",
+      "nativa_es": "I am completely lost!"
+    },
+    {
+      "es": "The train is very fast.",
+      "es_alt": [
+        "The train goes very fast."
+      ],
+      "nota": "Description of means of transport."
+    },
+    {
+      "es": "Turn after the red traffic light.",
+      "es_alt": [
+        "Turn after the red light."
+      ],
+      "nota": "Detailed indication with references."
+    },
+    {
+      "es": "The restaurant is at the intersection.",
+      "es_alt": [
+        "The restaurant is at the roundabout."
+      ],
+      "nota": "Use of the contracted article au."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'je' ('I')",
+      "solucion_es": "I take the subway.",
+      "nota_gramatical": "First person singular of prendre."
+    },
+    {
+      "prompt": "Conjugate for 'vous' ('you')",
+      "solucion_es": "You turn left.",
+      "nota_gramatical": "Second person plural (or formal) of the first group."
+    },
+    {
+      "prompt": "Conjugate for 'nous' ('we')",
+      "solucion_es": "We cross the street.",
+      "nota_gramatical": "First person plural of the first group."
+    },
+    {
+      "prompt": "Conjugate for 'je' ('I')",
+      "solucion_es": "I get off at this station.",
+      "nota_gramatical": "First person singular of descendre."
+    },
+    {
+      "prompt": "Conjugate for 'ils' ('they')",
+      "solucion_es": "They take the train.",
+      "nota_gramatical": "Third person plural of prendre with double n."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to the negative form.",
+      "solucion_es": "I do not take the subway.",
+      "nota_gramatical": "Negation structure ne ... pas around the verb.",
+      "version_nativa_es": "I don't take the subway (colloquial)."
+    },
+    {
+      "etiqueta": "Affirmative → Interrogative",
+      "orden": "Turn the sentence into a question using est-ce que.",
+      "solucion_es": "Do you take the bus?",
+      "nota_gramatical": "Use of est-ce que at the beginning to form questions.",
+      "version_nativa_es": "You taking the bus? (intonation)"
+    },
+    {
+      "etiqueta": "Singular → Plural",
+      "orden": "Change the subject to 'nous'.",
+      "solucion_es": "We get off the train.",
+      "nota_gramatical": "Change of pronoun and corresponding conjugation."
+    },
+    {
+      "etiqueta": "Formal → Informal",
+      "orden": "Change the order for the 'tu' person (informal singular).",
+      "solucion_es": "Turn right.",
+      "nota_gramatical": "Removal of the final 's' in the tu form for -er verbs."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I take the subway",
+          "pista_es": "je / prendre"
+        },
+        {
+          "prompt_es": "We take the subway",
+          "pista_es": "nous / prendre"
+        },
+        {
+          "prompt_es": "You take the subway",
+          "pista_es": "vous / prendre"
+        },
+        {
+          "prompt_es": "They take the subway",
+          "pista_es": "ils / prendre"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are in the city center, you are lost, and you ask a passerby for directions to get to the station.",
+    "ejemplo_nativo_es": "Good morning, I am looking for the subway station, please.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet them and tell them you are lost."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask where the subway station is."
+      },
+      {
+        "id": "m3",
+        "texto": "Thank them for the directions."
+      }
+    ]
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 4 : Vouloir, avoir besoin et demander des choses",
+  "descripcion": "Apprenez à exprimer des souhaits, des besoins et à commander des boissons ou demander de l'aide.",
+  "teoria": {
+    "regla_clave": "En tchèque, les noms féminins se terminant par -a changent leur finale en -u lorsqu'ils sont l'objet direct d'un verbe comme 'vouloir' ou 'avoir besoin'. De plus, le pronom personnel est souvent omis.",
+    "reglas_bloque": [
+      {
+        "titulo": "Le verbe vouloir (chtít)",
+        "formula": "chci, chceš, chce + objet (-u)",
+        "ejemplos": [
+          "Chci kávu (Je veux du café)",
+          "Chceš vodu? (Tu veux de l'eau ?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Le verbe avoir besoin (potřebovat)",
+        "formula": "potřebuju / potřebuji + objet",
+        "ejemplos": [
+          "Potřebuju čas (J'ai besoin de temps)",
+          "Potřebuju peníze (J'ai besoin d'argent)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "La négation et la politesse",
+        "formula": "ne- + verbe + prosím",
+        "ejemplos": [
+          "Nechci kávu, prosím (Je ne veux pas de café, s'il vous plaît)",
+          "Neznám to (Je ne connais pas ça)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vouloir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je veux du café."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu veux de l'eau ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle veut du temps."
+        }
+      ]
+    },
+    {
+      "traduccion": "avoir besoin",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "J'ai besoin d'argent."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu as besoin d'une voiture ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle a besoin d'une maison."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "je veux",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux du café."
+    },
+    {
+      "traduccion": "tu veux",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu veux de l'eau ?"
+    },
+    {
+      "traduccion": "il/elle veut",
+      "categoria": "Verbe",
+      "ejemplo_es": "Monsieur veut un billet."
+    },
+    {
+      "traduccion": "j'ai besoin",
+      "categoria": "Verbe",
+      "ejemplo_es": "J'ai besoin de temps."
+    },
+    {
+      "traduccion": "tu as besoin",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu as besoin d'aide ?"
+    },
+    {
+      "traduccion": "aide",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin d'aide.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "bière",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux une bière.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "thé",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux du thé.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "nourriture",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin de nourriture.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "cantine",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici la cantine.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "comptoir",
+      "categoria": "Nom",
+      "ejemplo_es": "Le comptoir est tout neuf.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "l'addition",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux l'addition, s'il vous plaît.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "couronne (monnaie)",
+      "categoria": "Nom",
+      "ejemplo_es": "Ça coûte cent couronnes.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "médecin",
+      "categoria": "Nom",
+      "ejemplo_es": "Je dois aller chez le médecin.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "je ne veux pas",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je ne veux pas de bière."
+    },
+    {
+      "traduccion": "je n'ai pas besoin",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je n'ai pas besoin d'aide."
+    },
+    {
+      "traduccion": "beaucoup",
+      "categoria": "Adverbe",
+      "ejemplo_es": "J'ai besoin de beaucoup de temps."
+    },
+    {
+      "traduccion": "peu",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Il y a peu d'argent ici."
+    },
+    {
+      "traduccion": "encore / plus",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je veux plus de café."
+    },
+    {
+      "traduccion": "prêt / terminé",
+      "categoria": "Adjectif",
+      "ejemplo_es": "C'est prêt."
+    }
+  ],
+  "glosario_extra": {
+    "doktora": {
+      "traduccion": "médecin (accusatif)"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je veux du café.",
+      "es_alt": [
+        "Je veux un café."
+      ],
+      "nota": "Le féminin voda ou káva devient vodu / kávu après le verbe vouloir."
+    },
+    {
+      "es": "Tu veux de l'eau ?",
+      "es_alt": [
+        "Tu désires de l'eau ?"
+      ],
+      "nota": "Question directe avec le verbe chtít."
+    },
+    {
+      "es": "Je veux une bière.",
+      "es_alt": [
+        "Je veux une bière."
+      ],
+      "nota": "Pivo est neutre et ne change pas à l'accusatif singulier."
+    },
+    {
+      "es": "Le monsieur veut du thé.",
+      "es_alt": [
+        "Le gentleman veut du thé."
+      ],
+      "nota": "Čaj est un nom masculin inanimé."
+    },
+    {
+      "es": "Je veux un billet.",
+      "es_alt": [
+        "Je veux un ticket."
+      ],
+      "nota": "Lístek signifie billet ou ticket."
+    },
+    {
+      "es": "J'ai besoin de temps.",
+      "es_alt": [
+        "Il me faut du temps."
+      ],
+      "nota": "Utilisation du verbe avoir besoin à la première personne."
+    },
+    {
+      "es": "Tu as besoin d'aide ?",
+      "es_alt": [
+        "Il te faut de l'aide ?"
+      ],
+      "nota": "Pomoc est un nom féminin."
+    },
+    {
+      "es": "J'ai besoin d'argent.",
+      "es_alt": [
+        "Il me faut de l'argent."
+      ],
+      "nota": "Peníze s'utilise au pluriel en tchèque."
+    },
+    {
+      "es": "Elle a besoin de nourriture.",
+      "es_alt": [
+        "Elle a besoin de manger."
+      ],
+      "nota": "Jídlo est neutre."
+    },
+    {
+      "es": "J'ai besoin d'un médecin.",
+      "es_alt": [
+        "Il me faut un docteur."
+      ],
+      "nota": "Doktor est un nom masculin animé et ajoute -a à l'accusatif."
+    },
+    {
+      "es": "Je ne veux pas de café, s'il vous plaît.",
+      "es_alt": [
+        "Je ne désire pas de café, s'il vous plaît."
+      ],
+      "nota": "Négation avec le préfixe ne- collé au verbe."
+    },
+    {
+      "es": "Je n'ai pas besoin d'aide.",
+      "es_alt": [
+        "Il ne me faut pas d'aide."
+      ],
+      "nota": "Négation du verbe avoir besoin."
+    },
+    {
+      "es": "Je veux encore du thé.",
+      "es_alt": [
+        "Je veux un autre thé."
+      ],
+      "nota": "Ještě signifie encore ou plus dans ce contexte."
+    },
+    {
+      "es": "C'est prêt.",
+      "es_alt": [
+        "C'est déjà terminé."
+      ],
+      "nota": "Hotovo indique que quelque chose est achevé."
+    },
+    {
+      "es": "Je veux l'addition, s'il vous plaît.",
+      "es_alt": [
+        "L'addition, s'il vous plaît."
+      ],
+      "nota": "Phrase très utile dans les restaurants et cafés."
+    },
+    {
+      "es": "Je ne veux pas de bière, je veux de l'eau.",
+      "es_alt": [
+        "Je ne désire pas de bière, je préfère de l'eau."
+      ],
+      "nota": "Contraste direct utilisant la négation et l'affirmation."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez le verbe vouloir pour 'je'",
+      "solucion_es": "Je veux du café.",
+      "nota_gramatical": "Première personne de chtít."
+    },
+    {
+      "prompt": "Conjuguez le verbe vouloir pour 'tu'",
+      "solucion_es": "Tu veux de l'eau ?",
+      "nota_gramatical": "Seconde personne de chtít."
+    },
+    {
+      "prompt": "Conjuguez le verbe vouloir pour 'il'",
+      "solucion_es": "Le monsieur veut un billet.",
+      "nota_gramatical": "Troisième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez le verbe avoir besoin pour 'je'",
+      "solucion_es": "J'ai besoin de temps.",
+      "nota_gramatical": "Première personne de potřebovat."
+    },
+    {
+      "prompt": "Conjuguez le verbe avoir besoin pour 'tu'",
+      "solucion_es": "Tu as besoin d'aide ?",
+      "nota_gramatical": "Seconde personne de potřebovat."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative",
+      "solucion_es": "Je ne veux pas de café.",
+      "nota_gramatical": "On ajoute ne- au verbe.",
+      "version_nativa_es": "Je ne veux pas."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative",
+      "solucion_es": "Je n'ai pas besoin d'aide.",
+      "nota_gramatical": "Négation avec nepotřebuju.",
+      "version_nativa_es": "Je n'ai pas besoin d'aide."
+    },
+    {
+      "etiqueta": "Question → Négation",
+      "orden": "Répondez négativement avec 'je ne veux pas'",
+      "solucion_es": "Non, je ne veux pas de thé.",
+      "nota_gramatical": "Utilisation combinée de ne et nechci.",
+      "version_nativa_es": "Non, je ne veux pas."
+    },
+    {
+      "etiqueta": "Substitution",
+      "orden": "Changez l'objet pour de l'eau",
+      "solucion_es": "Je veux de l'eau.",
+      "nota_gramatical": "Voda devient vodu à l'accusatif."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je veux du café",
+          "pista_es": "je + vouloir + káva"
+        },
+        {
+          "prompt_es": "Tu veux du café ?",
+          "pista_es": "tu + vouloir + káva"
+        },
+        {
+          "prompt_es": "Je ne veux pas de café",
+          "pista_es": "négation"
+        },
+        {
+          "prompt_es": "Je veux de l'eau",
+          "pista_es": "je + vouloir + voda"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un café pour commander une boisson puis l'addition.",
+    "ejemplo_nativo_es": "Bonjour, je voudrais un café, s'il vous plaît.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Commandez un café et de l'eau"
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez l'addition s'il vous plaît"
+      }
+    ]
+  }
+}

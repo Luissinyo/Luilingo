@@ -1,0 +1,397 @@
+{
+  "etapa_titulo": "Fáze 4: Koheze a přirozený rejstřík",
+  "titulo": "Lekce 52: Dvojité zájmeno (je te le donne, il m'en parle)",
+  "descripcion": "Zvládněte pokročilý slovosled dvou spojených zájmen před slovesem ve francouzštině.",
+  "teoria": {
+    "regla_clave": "Když používáme dvě zájmenná doplnění (přímý a nepřímý předmět nebo částice jako y/en) před slovesem, dodržují přísný pořádek: me/te/se/nous/vous jsou před le/la/les a ty druhé jsou před lui/leur, přičemž y a en jsou vždy na konci.",
+    "reglas_bloque": [
+      {
+        "titulo": "Kombinace OP + OIP (me, te, nous, vous + le, la, les)",
+        "formula": "me/te/nous/vous + le/la/les + sloveso",
+        "ejemplos": [
+          "Je te le donne. (Dávám ti to.)",
+          "Il me la prête. (On mi ji půjčuje.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Kombinace s lui a leur",
+        "formula": "le/la/les + lui/leur + sloveso",
+        "ejemplos": [
+          "Je le lui explique. (Vysvětluji mu/jí to.)",
+          "Il les leur vend. (On jim je prodává.)"
+        ],
+        "excepcion": "Lui a leur jdou vždy za zájmena přímého předmětu le, la, les."
+      },
+      {
+        "titulo": "Použití zájmen y a en na konci",
+        "formula": "zájmeno + y / en + sloveso",
+        "ejemplos": [
+          "Tu m'en donnes. (Dáváš mi z toho.)",
+          "Il y en a. (Tamtoho je.)"
+        ],
+        "excepcion": "Y a en zaujímají vždy pozici nejbližší slovesu, za jakýmkoliv jiným zájmenem."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "dříve"
+      },
+      {
+        "funcion": "odteď"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "svěřit / pověřit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)"
+        },
+        {
+          "persona": "Tu (ty)"
+        },
+        {
+          "persona": "Il/Elle (on/ona)"
+        },
+        {
+          "persona": "Nous (my)"
+        },
+        {
+          "persona": "Vous (vy)"
+        },
+        {
+          "persona": "Ils/Elles (oni/ony)"
+        }
+      ]
+    },
+    {
+      "traduccion": "půjčit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)"
+        },
+        {
+          "persona": "Tu (ty)"
+        },
+        {
+          "persona": "Il/Elle (on/ona)"
+        },
+        {
+          "persona": "Nous (my)"
+        },
+        {
+          "persona": "Vous (vy)"
+        },
+        {
+          "persona": "Ils/Elles (oni/ony)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "důkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledáme pádný důkaz.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "advokát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Advokát analyzuje dokument.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "manažer",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Manažer podepisuje dohodu.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sdílet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím sdílet svůj nápad."
+    },
+    {
+      "traduccion": "materiál",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On připravuje potřebný materiál.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "koncept",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Půjčíš mi svůj koncept k ověření čísel?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "titulek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Překládám tento titulek pro firemní video.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "přisoudit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tuto prémii je třeba přisoudit nejlepším zaměstnancům."
+    },
+    {
+      "traduccion": "prozatímně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Nainstaluji ti to prozatímně do počítače."
+    },
+    {
+      "traduccion": "navíc",
+      "categoria": "Výraz",
+      "ejemplo_es": "Navíc ti to nabízí k vyřešení problému."
+    },
+    {
+      "traduccion": "ostražitý / pozorný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Shledávám tě velmi pozorným, když ti to dávají.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "mít prospěch",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budeš z toho mít prospěch a on ti nabízí příležitost."
+    },
+    {
+      "traduccion": "spravedlivý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je to spravedlivá dohoda, kterou ti navrhuji.",
+      "genero": "mužský a ženský"
+    }
+  ],
+  "glosario_extra": {
+    "maintenant": {
+      "traduccion": "teď"
+    }
+  },
+  "frases": [
+    {
+      "es": "Dávám ti to.",
+      "es_alt": [
+        "Právě ti to dávám."
+      ],
+      "nota": "Základní dvojité zájmeno OP + OIP.",
+      "nativa_es": "Předávám ti to."
+    },
+    {
+      "es": "On mi ji půjčuje.",
+      "es_alt": [
+        "Půjčuje mi ji."
+      ],
+      "nota": "Pořadí: me + la + sloveso."
+    },
+    {
+      "es": "Ukazuješ mi je.",
+      "es_alt": [
+        "Ty mi je ukazuješ."
+      ],
+      "nota": "Množné číslo přímého předmětu."
+    },
+    {
+      "es": "Svěřujeme vám to.",
+      "es_alt": [
+        "Svěřujeme vám to."
+      ],
+      "nota": "Formální použití množného čísla."
+    },
+    {
+      "es": "Ona mi to prodává.",
+      "es_alt": [
+        "Ona mi to prodává."
+      ],
+      "nota": "Sloveso prodávat v přítomném čase."
+    },
+    {
+      "es": "Vysvětluji mu to.",
+      "es_alt": [
+        "Já jí to vysvětluji."
+      ],
+      "nota": "Zájmeno lui jde za le.",
+      "nativa_es": "Vysvětluju mu to."
+    },
+    {
+      "es": "Přinášíš jim to.",
+      "es_alt": [
+        "Ty jim to přinášíš."
+      ],
+      "nota": "leur představuje skupinu v nepřímém předmětu."
+    },
+    {
+      "es": "On jí to předává.",
+      "es_alt": [
+        "On jí to předává."
+      ],
+      "nota": "Kombinace le + lui."
+    },
+    {
+      "es": "Ukazujeme jim to.",
+      "es_alt": [
+        "My jim to ukazujeme."
+      ],
+      "nota": "množné číslo přímé + lui/leur."
+    },
+    {
+      "es": "Prodáváte mu to.",
+      "es_alt": [
+        "Vy mu to prodáváte."
+      ],
+      "nota": "Vykání."
+    },
+    {
+      "es": "Dáváš mi z toho.",
+      "es_alt": [
+        "Ty mi dáváš trochu."
+      ],
+      "nota": "Použití partitivu se zájmenem en.",
+      "nativa_es": "Dáváš mi z toho."
+    },
+    {
+      "es": "Je z toho.",
+      "es_alt": [
+        "Je."
+      ],
+      "nota": "Povinná kombinace y + en.",
+      "nativa_es": "Je."
+    },
+    {
+      "es": "Mluvím s ním o tom.",
+      "es_alt": [
+        "Já o tom s ním mluvím."
+      ],
+      "nota": "lui před en.",
+      "nativa_es": "Kecám s ním o tom."
+    },
+    {
+      "es": "Dáváme jim z toho.",
+      "es_alt": [
+        "Dáváme jim trochu."
+      ],
+      "nota": "leur následované en."
+    },
+    {
+      "es": "Zavádíš mě tam.",
+      "es_alt": [
+        "Bereš mě tam."
+      ],
+      "nota": "me + y před slovesem.",
+      "nativa_es": "Bereš mě tam."
+    },
+    {
+      "es": "Zve nás tam.",
+      "es_alt": [
+        "On nás pozval na to místo."
+      ],
+      "nota": "nos + y."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro 'je' ('svěřit')",
+      "solucion_es": "Svěřuji ti to.",
+      "nota_gramatical": "Přítomný čas indikativu s -e."
+    },
+    {
+      "prompt": "Časuj pro 'tu' ('půjčit')",
+      "solucion_es": "Půjčuješ mi ji.",
+      "nota_gramatical": "Druhá osoba jednotného čísla s -es."
+    },
+    {
+      "prompt": "Časuj pro 'il' ('vysvětlit')",
+      "solucion_es": "Vysvětluje mu to.",
+      "nota_gramatical": "Třetí osoba jednotného čísla."
+    },
+    {
+      "prompt": "Časuj pro 'nous' ('půjčit')",
+      "solucion_es": "Půjčujeme vám to.",
+      "nota_gramatical": "První osoba množného čísla s -ons."
+    },
+    {
+      "prompt": "Časuj pro 'vous' ('svěřit')",
+      "solucion_es": "Svěřujete jim to.",
+      "nota_gramatical": "Druhá osoba množného čísla s -ez."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu",
+      "solucion_es": "Nedávám ti to.",
+      "nota_gramatical": "Zápor ne ... pas obklopuje celou slovesnou a zájmennou frázi.",
+      "version_nativa_es": "Nedávám ti to."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu",
+      "solucion_es": "On mu to nevysvětluje.",
+      "nota_gramatical": "Zájmena zůstávají přilepená ke slovesu uvnitř záporu.",
+      "version_nativa_es": "Nevysvětluje mu to."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu",
+      "solucion_es": "Nedáváš mi z toho.",
+      "nota_gramatical": "Zájmeno 'en' jde také dovnitř záporného bloku.",
+      "version_nativa_es": "Nedáváš mi z toho."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu",
+      "solucion_es": "Nemluvím s ním o tom.",
+      "nota_gramatical": "Zachovej přísný slovosled zájmen v záporu.",
+      "version_nativa_es": "Nemluvím s ním o tom."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná rychlovka — pokaždé změň tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Dávám ti to.",
+          "pista_es": "je / donner",
+          "version_nativa_es": "Dávám ti to."
+        },
+        {
+          "prompt_es": "Dávám mu to.",
+          "pista_es": "il / lui",
+          "version_nativa_es": "Dávám mu to."
+        },
+        {
+          "prompt_es": "Nedávám mu to.",
+          "pista_es": "zápor",
+          "version_nativa_es": "Nedávám mu to."
+        },
+        {
+          "prompt_es": "Dávám ti z toho.",
+          "pista_es": "s en",
+          "version_nativa_es": "Dávám ti z toho."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Mluvíš s kolegou o předání důležité zprávy a použití složek.",
+    "ejemplo_nativo_es": "Ano, dávám ti to a předávám mu to.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Potvrď, že dáváš složku svému kolegovi"
+      },
+      {
+        "id": "m2",
+        "texto": "Vysvětli, že to předáváš manažerovi"
+      },
+      {
+        "id": "m3",
+        "texto": "Zakonči tvrzením, že existuje řešení"
+      }
+    ]
+  }
+}

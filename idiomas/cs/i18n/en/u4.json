@@ -1,0 +1,404 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 4: Wanting, needing and asking for things",
+  "descripcion": "Learn how to express desires, needs and order drinks, food or help.",
+  "teoria": {
+    "regla_clave": "In Czech, feminine nouns ending in -a change their ending to -u when they are the direct object of a verb like 'want' or 'need'. Also, personal pronouns are usually omitted.",
+    "reglas_bloque": [
+      {
+        "titulo": "The verb to want (chtít)",
+        "formula": "chci, chceš, chce + object (-u)",
+        "ejemplos": [
+          "Chci kávu (I want coffee)",
+          "Chceš vodu? (Do you want water?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "The verb to need (potřebovat)",
+        "formula": "potřebuju / potřebuji + object",
+        "ejemplos": [
+          "Potřebuju čas (I need time)",
+          "Potřebuju peníze (I need money)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Negation and politeness",
+        "formula": "ne- + verb + prosím",
+        "ejemplos": [
+          "Nechci kávu, prosím (I don't want coffee, please)",
+          "Neznám to (I don't know it)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "also"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I want coffee."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you want water?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She wants time."
+        }
+      ]
+    },
+    {
+      "traduccion": "to need",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I need money."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you need a car?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She needs a house."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "I want",
+      "categoria": "Verb",
+      "ejemplo_es": "I want coffee."
+    },
+    {
+      "traduccion": "you want",
+      "categoria": "Verb",
+      "ejemplo_es": "Do you want water?"
+    },
+    {
+      "traduccion": "he/she wants",
+      "categoria": "Verb",
+      "ejemplo_es": "The gentleman wants a ticket."
+    },
+    {
+      "traduccion": "I need",
+      "categoria": "Verb",
+      "ejemplo_es": "I need time."
+    },
+    {
+      "traduccion": "you need",
+      "categoria": "Verb",
+      "ejemplo_es": "Do you need help?"
+    },
+    {
+      "traduccion": "help",
+      "categoria": "Noun",
+      "ejemplo_es": "I need help.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "beer",
+      "categoria": "Noun",
+      "ejemplo_es": "I want a beer.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "tea",
+      "categoria": "Noun",
+      "ejemplo_es": "I want tea.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "food",
+      "categoria": "Noun",
+      "ejemplo_es": "I need food.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "dining room",
+      "categoria": "Noun",
+      "ejemplo_es": "Here is the dining room.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "counter",
+      "categoria": "Noun",
+      "ejemplo_es": "The counter is brand new.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "bill",
+      "categoria": "Noun",
+      "ejemplo_es": "I want the bill, please.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "crown (currency)",
+      "categoria": "Noun",
+      "ejemplo_es": "It costs one hundred crowns.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "doctor",
+      "categoria": "Noun",
+      "ejemplo_es": "I have to go to the doctor.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "I don't want",
+      "categoria": "Verb",
+      "ejemplo_es": "I don't want beer."
+    },
+    {
+      "traduccion": "I don't need",
+      "categoria": "Verb",
+      "ejemplo_es": "I don't need help."
+    },
+    {
+      "traduccion": "a lot",
+      "categoria": "Adverb",
+      "ejemplo_es": "I need a lot of time."
+    },
+    {
+      "traduccion": "little",
+      "categoria": "Adverb",
+      "ejemplo_es": "There is little money here."
+    },
+    {
+      "traduccion": "still / more",
+      "categoria": "Adverb",
+      "ejemplo_es": "I want more coffee."
+    },
+    {
+      "traduccion": "ready / finished",
+      "categoria": "Adjective",
+      "ejemplo_es": "It's ready."
+    }
+  ],
+  "glosario_extra": {
+    "doktora": {
+      "traduccion": "doctor (accusative)"
+    }
+  },
+  "frases": [
+    {
+      "es": "I want coffee.",
+      "es_alt": [
+        "I want a coffee."
+      ],
+      "nota": "The feminine voda or káva changes to vodu / kávu after the verb want."
+    },
+    {
+      "es": "Do you want water?",
+      "es_alt": [
+        "Would you like water?"
+      ],
+      "nota": "Direct question with the verb chtít."
+    },
+    {
+      "es": "I want beer.",
+      "es_alt": [
+        "I want a beer."
+      ],
+      "nota": "Pivo is neuter and does not change in the singular accusative."
+    },
+    {
+      "es": "The gentleman wants tea.",
+      "es_alt": [
+        "The gentleman would like tea."
+      ],
+      "nota": "Čaj is an inanimate masculine noun."
+    },
+    {
+      "es": "I want a ticket.",
+      "es_alt": [
+        "I want a pass."
+      ],
+      "nota": "Lístek means ticket or pass."
+    },
+    {
+      "es": "I need time.",
+      "es_alt": [
+        "I am in need of time."
+      ],
+      "nota": "Use of the verb to need in the first person."
+    },
+    {
+      "es": "Do you need help?",
+      "es_alt": [
+        "Do you need any help?"
+      ],
+      "nota": "Pomoc is a feminine noun."
+    },
+    {
+      "es": "I need money.",
+      "es_alt": [
+        "I am in need of money."
+      ],
+      "nota": "Peníze is used in the plural in Czech."
+    },
+    {
+      "es": "She needs food.",
+      "es_alt": [
+        "She requires food."
+      ],
+      "nota": "Jídlo is neuter."
+    },
+    {
+      "es": "I need a doctor.",
+      "es_alt": [
+        "I need a physician."
+      ],
+      "nota": "Doktor is an animate masculine noun and adds -a in the accusative."
+    },
+    {
+      "es": "I don't want coffee, please.",
+      "es_alt": [
+        "I don't want any coffee, please."
+      ],
+      "nota": "Negation with the prefix ne- attached to the verb."
+    },
+    {
+      "es": "I don't need help.",
+      "es_alt": [
+        "I don't need any help."
+      ],
+      "nota": "Negation of to need."
+    },
+    {
+      "es": "I want more tea.",
+      "es_alt": [
+        "I want another tea."
+      ],
+      "nota": "Ještě means still or more in this context."
+    },
+    {
+      "es": "It's ready.",
+      "es_alt": [
+        "It is already finished."
+      ],
+      "nota": "Hotovo indicates that something has been completed."
+    },
+    {
+      "es": "I want the bill, please.",
+      "es_alt": [
+        "The check, please."
+      ],
+      "nota": "Very useful phrase in restaurants and cafes."
+    },
+    {
+      "es": "I don't want beer, I want water.",
+      "es_alt": [
+        "I don't want beer, I prefer water."
+      ],
+      "nota": "Direct contrast using negation and affirmation."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate the verb to want for 'I'",
+      "solucion_es": "I want coffee.",
+      "nota_gramatical": "First person of chtít."
+    },
+    {
+      "prompt": "Conjugate the verb to want for 'you'",
+      "solucion_es": "Do you want water?",
+      "nota_gramatical": "Second person of chtít."
+    },
+    {
+      "prompt": "Conjugate the verb to want for 'he'",
+      "solucion_es": "The gentleman wants a ticket.",
+      "nota_gramatical": "Third person singular."
+    },
+    {
+      "prompt": "Conjugate the verb to need for 'I'",
+      "solucion_es": "I need time.",
+      "nota_gramatical": "First person of potřebovat."
+    },
+    {
+      "prompt": "Conjugate the verb to need for 'you'",
+      "solucion_es": "Do you need help?",
+      "nota_gramatical": "Second person of potřebovat."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "I don't want coffee.",
+      "nota_gramatical": "Ne- is added to the verb.",
+      "version_nativa_es": "I don't want to."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative",
+      "solucion_es": "I don't need help.",
+      "nota_gramatical": "Negation with nepotřebuju.",
+      "version_nativa_es": ""
+    },
+    {
+      "etiqueta": "Question → Negation",
+      "orden": "Answer negatively with 'I don't want'",
+      "solucion_es": "No, I don't want tea.",
+      "nota_gramatical": "Combined use of ne and nechci.",
+      "version_nativa_es": "No, I don't want any."
+    },
+    {
+      "etiqueta": "Substitution",
+      "orden": "Change the object to water",
+      "solucion_es": "I want water.",
+      "nota_gramatical": "Voda changes to vodu in the accusative.",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I want coffee",
+          "pista_es": "I + want + káva"
+        },
+        {
+          "prompt_es": "Do you want coffee?",
+          "pista_es": "you + want + káva"
+        },
+        {
+          "prompt_es": "I don't want coffee",
+          "pista_es": "negative"
+        },
+        {
+          "prompt_es": "I want water",
+          "pista_es": "I + want + voda"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a cafe ordering a drink and then the bill.",
+    "ejemplo_nativo_es": "Good morning, I want a coffee, please.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Order a coffee and water"
+      },
+      {
+        "id": "m2",
+        "texto": "Ask for the bill please"
+      }
+    ]
+  }
+}

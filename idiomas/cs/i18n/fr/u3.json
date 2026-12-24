@@ -1,0 +1,435 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 3 : Pluriels, vouvoiement et avoir",
+  "descripcion": "Maîtrisez le pluriel, le vouvoiement avec 'vy' et exprimez la possession de base avec 'mít'.",
+  "teoria": {
+    "regla_clave": "Le tchèque utilise des formes plurielles pour les groupes et pour le traitement de courtoisie formel ('vy' avec 'jste'). Le verbe 'mít' (avoir) se conjugue avec des terminaisons spécifiques (-m, -š, -me, -te, -jí).",
+    "reglas_bloque": [
+      {
+        "titulo": "Le verbe být au pluriel et formel",
+        "formula": "jsme (sommes) | jste (êtes / êtes formel) | jsou (sont)",
+        "ejemplos": [
+          "My jsme doma. (Nous sommes à la maison.)",
+          "Vy jste tady. (Vous êtes ici / Vous êtes ici [formel].)"
+        ],
+        "excepcion": "Le pronom personnel (my, vy) est souvent omis car le verbe indique déjà qui parle."
+      },
+      {
+        "titulo": "Noms du quotidien essentiels",
+        "formula": "voda, káva, čas, práce",
+        "ejemplos": [
+          "Já mám čas. (J'ai le temps.)",
+          "Vy máte vodu. (Vous avez de l'eau.)"
+        ],
+        "excepcion": "Les noms changent légèrement selon le cas, mais nous utiliserons ici le nominatif et l'accusatif direct."
+      },
+      {
+        "titulo": "Le verbe mít (avoir)",
+        "formula": "mám (ai) | máš (as) | má (a)",
+        "ejemplos": [
+          "Mám kávu. (J'ai du café.)",
+          "Co máš? (Qu'est-ce que tu as ?)"
+        ],
+        "excepcion": "La négation se forme en ajoutant 'ne-' au verbe : nemám (je n'ai pas), nemá (il/elle n'a pas)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      },
+      {
+        "funcion": "mais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "être",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je suis à la maison."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu es ici."
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle va bien."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous sommes prêts."
+        },
+        {
+          "persona": "Vy (vous / vous [formel])",
+          "ejemplo_es": "Vous êtes ici."
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils sont là-bas."
+        }
+      ]
+    },
+    {
+      "traduccion": "avoir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "J'ai le temps."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu as de l'eau."
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle a du café."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous avons du travail."
+        },
+        {
+          "persona": "Vy (vous / vous [formel])",
+          "ejemplo_es": "Vous avez le temps."
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils ont tout."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "nous",
+      "categoria": "Pronom",
+      "ejemplo_es": "Nous sommes à la maison."
+    },
+    {
+      "traduccion": "vous",
+      "categoria": "Pronom",
+      "ejemplo_es": "Vous êtes ici."
+    },
+    {
+      "traduccion": "ils",
+      "categoria": "Pronom",
+      "ejemplo_es": "Ils sont là-bas.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "eau",
+      "categoria": "Nom",
+      "ejemplo_es": "Je bois de l'eau fraîche.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "café",
+      "categoria": "Nom",
+      "ejemplo_es": "Ça sent le café chaud.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "temps",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai le temps.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "travail",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a du travail ici.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "argent",
+      "categoria": "Nom",
+      "ejemplo_es": "Je n'ai pas d'argent.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "voiture",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a une voiture ici.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "maison",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a une maison là-bas.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "téléphone",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai un téléphone.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "livre",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a un livre sur la table.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "billet / ticket",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai un billet.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "problème",
+      "categoria": "Nom",
+      "ejemplo_es": "Pas de problème.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "moment / instant",
+      "categoria": "Nom",
+      "ejemplo_es": "Attends-moi un petit moment.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "parler",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux te parler."
+    },
+    {
+      "traduccion": "faire",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois faire mes devoirs."
+    },
+    {
+      "traduccion": "savoir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux savoir la vérité."
+    },
+    {
+      "traduccion": "vouloir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu vas vouloir du café ?"
+    },
+    {
+      "traduccion": "avoir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux avoir une voiture."
+    }
+  ],
+  "glosario_extra": {
+    "chvíli": {
+      "traduccion": "un moment"
+    }
+  },
+  "frases": [
+    {
+      "es": "Nous sommes à la maison.",
+      "es_alt": [
+        "Nous sommes chez nous."
+      ],
+      "nota": "Utilisation du pluriel avec le verbe být."
+    },
+    {
+      "es": "Vous êtes ici.",
+      "es_alt": [
+        "Vous êtes ici."
+      ],
+      "nota": "Traitement formel avec vy et jste."
+    },
+    {
+      "es": "Ils sont là-bas.",
+      "es_alt": [
+        "Ils y sont."
+      ],
+      "nota": "Pluriel masculin animé."
+    },
+    {
+      "es": "Allez-vous bien ?",
+      "es_alt": [
+        "Tu vas bien ?"
+      ],
+      "nota": "Question formelle avec vy."
+    },
+    {
+      "es": "Nous sommes prêts.",
+      "es_alt": [
+        "Nous sommes préparés."
+      ],
+      "nota": "Adjectif au pluriel masculin."
+    },
+    {
+      "es": "J'ai le temps.",
+      "es_alt": [
+        "J'ai du temps."
+      ],
+      "nota": "Utilisation du verbe mít avec un nom."
+    },
+    {
+      "es": "Vous avez de l'eau.",
+      "es_alt": [
+        "Vous avez de l'eau."
+      ],
+      "nota": "Traitement formel avec le verbe mít."
+    },
+    {
+      "es": "Elle a du café.",
+      "es_alt": [
+        "Elle a du café."
+      ],
+      "nota": "Forme má pour la troisième personne."
+    },
+    {
+      "es": "Il y a du travail ici.",
+      "es_alt": [
+        "Le travail est ici."
+      ],
+      "nota": "Utilisation combinée de tady et d'un nom."
+    },
+    {
+      "es": "Je n'ai pas le temps.",
+      "es_alt": [
+        "Je ne dispose pas de temps."
+      ],
+      "nota": "Négation avec nemám."
+    },
+    {
+      "es": "J'ai de l'argent.",
+      "es_alt": [
+        "Je dispose d'argent."
+      ],
+      "nota": "Nom pluriel (pluralia tantum)."
+    },
+    {
+      "es": "Vous avez une voiture.",
+      "es_alt": [
+        "Vous avez une voiture."
+      ],
+      "nota": "Nom neutre avec mít."
+    },
+    {
+      "es": "Il y a une maison là-bas.",
+      "es_alt": [
+        "La maison est là-bas."
+      ],
+      "nota": "Utilisation de tam avec un nom."
+    },
+    {
+      "es": "J'ai un téléphone.",
+      "es_alt": [
+        "Je dispose d'un téléphone."
+      ],
+      "nota": "Objet direct masculin inanimé."
+    },
+    {
+      "es": "Pas de problème.",
+      "es_alt": [
+        "Aucun problème."
+      ],
+      "nota": "Expression courante avec není."
+    },
+    {
+      "es": "J'ai un moment.",
+      "es_alt": [
+        "J'ai un instant."
+      ],
+      "nota": "Expression utile pour indiquer sa disponibilité."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'my' (nous) avec le verbe být",
+      "solucion_es": "Nous sommes à la maison.",
+      "nota_gramatical": "Le pronom my est optionnel."
+    },
+    {
+      "prompt": "Conjuguez pour 'vy' (vous) avec le verbe být",
+      "solucion_es": "Vous êtes ici.",
+      "nota_gramatical": "Forme formelle et plurielle."
+    },
+    {
+      "prompt": "Conjuguez pour 'já' (je) avec le verbe mít",
+      "solucion_es": "J'ai le temps.",
+      "nota_gramatical": "Première personne du verbe mít."
+    },
+    {
+      "prompt": "Conjuguez pour 'ty' (tu) avec le verbe mít",
+      "solucion_es": "Tu as de l'eau.",
+      "nota_gramatical": "Deuxième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour 'vy' (vous) avec le verbe mít",
+      "solucion_es": "Vous avez de l'argent.",
+      "nota_gramatical": "Traitement formel avec mít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative.",
+      "solucion_es": "Je n'ai pas le temps.",
+      "nota_gramatical": "On ajoute le préfixe ne- au verbe.",
+      "version_nativa_es": "Je n'ai pas le temps."
+    },
+    {
+      "etiqueta": "Vy → My",
+      "orden": "Changez le sujet pour 'my'.",
+      "solucion_es": "Nous sommes ici.",
+      "nota_gramatical": "Remplacement de jste par jsme.",
+      "version_nativa_es": "Nous sommes ici."
+    },
+    {
+      "etiqueta": "Já → Ona",
+      "orden": "Changez le sujet pour 'ona'.",
+      "solucion_es": "Elle a de l'eau.",
+      "nota_gramatical": "Le verbe passe de mám à má.",
+      "version_nativa_es": "Elle a de l'eau."
+    },
+    {
+      "etiqueta": "Négatif → Affirmatif",
+      "orden": "Mettez la phrase à la forme affirmative.",
+      "solucion_es": "Il y a un problème.",
+      "nota_gramatical": "On retire le préfixe ne-.",
+      "version_nativa_es": "Il y a un problème."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "J'ai le temps.",
+          "pista_es": "já mít"
+        },
+        {
+          "prompt_es": "Tu as le temps.",
+          "pista_es": "ty mít"
+        },
+        {
+          "prompt_es": "Vous avez le temps.",
+          "pista_es": "vy mít"
+        },
+        {
+          "prompt_es": "Nous n'avons pas le temps.",
+          "pista_es": "my nemít"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous croisez un collègue et vous discutez brièvement pour savoir si vous avez du temps et du café.",
+    "ejemplo_nativo_es": "Bonjour, oui, j'ai le temps et le café est là.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluez formellement et demandez si vous avez du temps."
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez que vous avez du café et qu'il n'y a pas de problème."
+      }
+    ]
+  }
+}

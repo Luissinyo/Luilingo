@@ -1,0 +1,413 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et monde réel",
+  "titulo": "Unité 15 : Achats, prix et nombres jusqu'à 1000",
+  "descripcion": "Apprenez à demander les prix, à utiliser les grands nombres et à acheter des vêtements et de la nourriture.",
+  "teoria": {
+    "regla_clave": "Pour demander les prix, nous utilisons la structure 'Kolik to stojí ?' (Combien cela coûte-t-il ?). Les grands prix se composent en additionnant les centaines, les dizaines et les unités exactement de la même manière qu'en espagnol.",
+    "reglas_bloque": [
+      {
+        "titulo": "Demander les prix et les quantités",
+        "formula": "Kolik + stojí + [nom] ?",
+        "ejemplos": [
+          "Kolik to stojí ? (Combien cela coûte-t-il ?)",
+          "Kolik stojí chléb ? (Combien coûte le pain ?)"
+        ],
+        "excepcion": "Le verbe stát change selon que l'objet est au singulier ou au pluriel (stojí / stojí)."
+      },
+      {
+        "titulo": "Chercher et choisir des articles",
+        "formula": "hledat / vybrat + [accusatif]",
+        "ejemplos": [
+          "Hledám novou košili. (Je cherche une nouvelle chemise.)",
+          "Chci vybrat tričko. (Je veux choisir un t-shirt.)"
+        ],
+        "excepcion": "Certains noms de vêtements changent légèrement de terminaison à l'accusatif."
+      },
+      {
+        "titulo": "Modes de paiement",
+        "formula": "Platit + hotově / kartou",
+        "ejemplos": [
+          "Platím hotově. (Je paie en espèces.)",
+          "Platím kartou. (Je paie par carte.)"
+        ],
+        "excepcion": "hotově et kartou contiennent déjà la déclinaison appropriée pour indiquer le moyen de paiement."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      },
+      {
+        "funcion": "mais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "coûter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "ono (il/elle - singulier)",
+          "ejemplo_es": "Combien cela coûte-t-il ?"
+        },
+        {
+          "persona": "ony (ils/elles - pluriel)",
+          "ejemplo_es": "Combien coûtent ces chaussures ?"
+        }
+      ]
+    },
+    {
+      "traduccion": "chercher",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je cherche une nouvelle veste."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Que cherches-tu dans le magasin ?"
+        }
+      ]
+    },
+    {
+      "traduccion": "choisir",
+      "tiempo": "Présent / Futur parfait",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je choisirai cette chemise."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Qu allez-vous choisir ?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "coûter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Combien ce pull peut-il coûter ?"
+    },
+    {
+      "traduccion": "cent",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai cent couronnes.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "mille",
+      "categoria": "Nom",
+      "ejemplo_es": "Cela coûte mille couronnes.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "cher",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ce pull est cher.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "bon marché",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cet hôtel est très bon marché.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "combien",
+      "categoria": "Pronom",
+      "ejemplo_es": "Combien cela coûte-t-il ?"
+    },
+    {
+      "traduccion": "chercher",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux chercher un nouveau travail."
+    },
+    {
+      "traduccion": "t-shirt",
+      "categoria": "Nom",
+      "ejemplo_es": "Je vais m'acheter ce t-shirt.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "chemise",
+      "categoria": "Nom",
+      "ejemplo_es": "La chemise blanche est élégante.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "pantalon",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce pantalon est confortable.",
+      "genero": "féminin pluriel"
+    },
+    {
+      "traduccion": "chaussures",
+      "categoria": "Nom",
+      "ejemplo_es": "Je cherche des chaussures d'hiver.",
+      "genero": "féminin pluriel"
+    },
+    {
+      "traduccion": "taille / pointure",
+      "categoria": "Nom",
+      "ejemplo_es": "Quelle taille faites-vous ?",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "payer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux payer."
+    },
+    {
+      "traduccion": "caisse",
+      "categoria": "Nom",
+      "ejemplo_es": "La caisse est là-bas.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "ticket / reçu",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici votre ticket.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "réduction / solde",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a une grande réduction ici.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "svetr": {
+      "traduccion": "pull"
+    },
+    "bunda": {
+      "traduccion": "veste"
+    }
+  },
+  "frases": [
+    {
+      "es": "Combien cela coûte-t-il ?",
+      "es_alt": [
+        "Combien cela vaut-il ?"
+      ],
+      "nota": "Question essentielle pour tout achat.",
+      "nativa_es": "Combien est-ce au final ?"
+    },
+    {
+      "es": "Cela coûte cent couronnes.",
+      "es_alt": [
+        "Cela vaut cent couronnes."
+      ],
+      "nota": "Utilisation du nombre sto."
+    },
+    {
+      "es": "Est-ce cher ou bon marché ?",
+      "es_alt": [
+        "Est-ce cher ou pas cher ?"
+      ],
+      "nota": "Utilisation d'adjectifs opposés."
+    },
+    {
+      "es": "Ce pull est très cher.",
+      "es_alt": [
+        "Ce pull coûte très cher."
+      ],
+      "nota": "Combinaison avec le vocabulaire supplémentaire.",
+      "nativa_es": "Ce pull est assez cher."
+    },
+    {
+      "es": "Mille couronnes, c'est beaucoup d'argent.",
+      "es_alt": [
+        "Mille couronnes, c'est une petite fortune."
+      ],
+      "nota": "Utilisation combinée de tisíc et peníze."
+    },
+    {
+      "es": "Je cherche un nouveau t-shirt.",
+      "es_alt": [
+        "Je suis en train de chercher un nouveau t-shirt."
+      ],
+      "nota": "Utilisation du verbe hledat.",
+      "nativa_es": "Je cherche un t-shirt."
+    },
+    {
+      "es": "Je veux choisir une jolie chemise.",
+      "es_alt": [
+        "Je veux choisir une belle chemise."
+      ],
+      "nota": "Utilisation du verbe vybrat."
+    },
+    {
+      "es": "Quelle taille faites-vous ?",
+      "es_alt": [
+        "Quelle taille portez-vous ?"
+      ],
+      "nota": "Question standard dans les magasins de vêtements."
+    },
+    {
+      "es": "Ce pantalon est très bon marché.",
+      "es_alt": [
+        "Ce pantalon coûte très peu."
+      ],
+      "nota": "Utilisation de kalhoty avec un adjectif."
+    },
+    {
+      "es": "Je cherche des chaussures d'hiver et une veste.",
+      "es_alt": [
+        "Je cherche des chaussures d'hiver et un manteau."
+      ],
+      "nota": "Utilisation de boty et bunda."
+    },
+    {
+      "es": "Je veux payer en espèces.",
+      "es_alt": [
+        "Je préfère payer en liquide."
+      ],
+      "nota": "Indiquant un paiement en espèces.",
+      "nativa_es": "Je paierai en espèces."
+    },
+    {
+      "es": "Puis-je payer par carte ?",
+      "es_alt": [
+        "Est-ce possible par carte ?"
+      ],
+      "nota": "Question très courante lors du paiement.",
+      "nativa_es": "Acceptez-vous les cartes ?"
+    },
+    {
+      "es": "Voici votre ticket.",
+      "es_alt": [
+        "Voici le reçu."
+      ],
+      "nota": "Phrase typique du vendeur.",
+      "nativa_es": "Voici le ticket."
+    },
+    {
+      "es": "Y a-t-il une réduction sur ceci ?",
+      "es_alt": [
+        "Est-ce soldé ?"
+      ],
+      "nota": "Demander des offres."
+    },
+    {
+      "es": "Je paie à la caisse.",
+      "es_alt": [
+        "Je règle à la caisse."
+      ],
+      "nota": "Indiquant le lieu de paiement."
+    },
+    {
+      "es": "Tout compris, cela coûte mille couronnes.",
+      "es_alt": [
+        "Le total est de mille couronnes."
+      ],
+      "nota": "Calcul total de l'achat.",
+      "nativa_es": "Au total, cela fait mille couronnes."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour coûter ('stát')",
+      "solucion_es": "Combien cela coûte-t-il ?",
+      "nota_gramatical": "Le verbe stát utilise 'stojí' pour la troisième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour chercher ('hledat')",
+      "solucion_es": "Je cherche un nouveau t-shirt.",
+      "nota_gramatical": "Première personne du singulier de hledat."
+    },
+    {
+      "prompt": "Conjuguez pour chercher ('hledat')",
+      "solucion_es": "Que cherches-tu dans le magasin ?",
+      "nota_gramatical": "Deuxième personne du singulier (tu)."
+    },
+    {
+      "prompt": "Conjuguez pour choisir ('vybrat')",
+      "solucion_es": "Je choisirai cette chemise.",
+      "nota_gramatical": "Forme de futur parfait pour la première personne."
+    },
+    {
+      "prompt": "Conjuguez pour payer ('platit')",
+      "solucion_es": "Je paie en espèces.",
+      "nota_gramatical": "Première personne du présent de platit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Changez la phrase à la forme négative.",
+      "solucion_es": "Cela ne coûte pas cent couronnes.",
+      "nota_gramatical": "On ajoute le préfixe 'ne-' au verbe stát.",
+      "version_nativa_es": "Cela ne coûte pas cent couronnes."
+    },
+    {
+      "etiqueta": "1ère personne → 2ème personne",
+      "orden": "Changez le sujet à la deuxième personne (tu).",
+      "solucion_es": "Tu cherches un nouveau t-shirt.",
+      "nota_gramatical": "Le verbe passe de hledám à hledáš.",
+      "version_nativa_es": "Tu cherches un nouveau t-shirt ?"
+    },
+    {
+      "etiqueta": "Espèces → Carte",
+      "orden": "Changez le mode de paiement pour la carte.",
+      "solucion_es": "Je veux payer par carte.",
+      "nota_gramatical": "On remplace hotově par kartou.",
+      "version_nativa_es": "Je paierai par carte."
+    },
+    {
+      "etiqueta": "Cher → Bon marché",
+      "orden": "Changez l'adjectif par son opposé (bon marché).",
+      "solucion_es": "Ce pull est bon marché.",
+      "nota_gramatical": "Remplacement de drahý par levný.",
+      "version_nativa_es": "Ce pull n'est pas cher."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — conjugaison de chercher (hledat) :",
+      "pasos": [
+        {
+          "prompt_es": "Je cherche",
+          "pista_es": "já",
+          "version_nativa_es": "Je cherche"
+        },
+        {
+          "prompt_es": "Tu cherches",
+          "pista_es": "ty",
+          "version_nativa_es": "Tu cherches"
+        },
+        {
+          "prompt_es": "Nous cherchons",
+          "pista_es": "my",
+          "version_nativa_es": "Nous cherchons"
+        },
+        {
+          "prompt_es": "Vous cherchez",
+          "pista_es": "vy",
+          "version_nativa_es": "Vous cherchez"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un magasin de vêtements à Prague pour chercher un t-shirt et demander le prix.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez combien coûte le t-shirt."
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez que vous voulez payer par carte."
+      },
+      {
+        "id": "m3",
+        "texto": "Dites au revoir poliment."
+      }
+    ]
+  }
+}

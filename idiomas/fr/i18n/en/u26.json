@@ -1,0 +1,404 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion and Real World",
+  "titulo": "Unit 26: The magical pronouns Y and EN",
+  "descripcion": "Master the pronouns y (places) and en (quantities and partitives).",
+  "teoria": {
+    "regla_clave": "The pronoun 'y' replaces a place preceded by 'à', 'en' or 'sur' (voy y vais). The pronoun 'en' replaces a noun introduced by a partitive or quantity article (j'en veux).",
+    "reglas_bloque": [
+      {
+        "titulo": "The pronoun Y for places",
+        "formula": "subject + y + verb (e.g., j'y vais)",
+        "ejemplos": [
+          "Je vais à Paris. -> J'y vais. (I'm going to Paris. -> I'm going there.)",
+          "Tu penses à ton projet ? Oui, j'y pense. (Are you thinking about your project? Yes, I'm thinking about it.)"
+        ],
+        "excepcion": "The pronoun 'y' is not usually used for people; for people we use tonic pronouns (à lui, à elle)."
+      },
+      {
+        "titulo": "The pronoun EN for quantities",
+        "formula": "subject + en + verb (e.g., j'en veux)",
+        "ejemplos": [
+          "Je veux du pain. -> J'en veux. (I want bread. -> I want some.)",
+          "Tu as des pommes ? Oui, j'en ai trois. (Do you have apples? Yes, I have three.)"
+        ],
+        "excepcion": "Cardinal numbers (un, deux, trois) are repeated at the end of the sentence along with 'en'."
+      },
+      {
+        "titulo": "Combination and complex verbs",
+        "formula": "subject + y + en + verb (or infinitive)",
+        "ejemplos": [
+          "Il y en a. (There is / There are.)",
+          "Je n'y vais pas. (I'm not going there.)"
+        ],
+        "excepcion": "The exact order before the verb is always: me/te/se/nous/vous + le/la/les + lui/leur + y + en + verb."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "there / to that"
+      },
+      {
+        "funcion": "of it / of that / quantity"
+      },
+      {
+        "funcion": "elsewhere"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to go",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)",
+          "ejemplo_es": "I'm going there right now."
+        },
+        {
+          "persona": "tu (you)",
+          "ejemplo_es": "Do you go there often?"
+        },
+        {
+          "persona": "il / elle (he / she)",
+          "ejemplo_es": "He is going there this afternoon."
+        },
+        {
+          "persona": "nous (we)",
+          "ejemplo_es": "We are going there together."
+        }
+      ]
+    },
+    {
+      "traduccion": "to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)",
+          "ejemplo_es": "I want some of that."
+        },
+        {
+          "persona": "tu (you)",
+          "ejemplo_es": "Do you want more?"
+        },
+        {
+          "persona": "il / elle (he / she)",
+          "ejemplo_es": "She always wants more."
+        },
+        {
+          "persona": "nous (we)",
+          "ejemplo_es": "We want some for tomorrow."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "supermarket",
+      "categoria": "Noun",
+      "ejemplo_es": "I'm going to the supermarket.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "trip",
+      "categoria": "Noun",
+      "ejemplo_es": "I'm thinking about this trip.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "neighborhood",
+      "categoria": "Noun",
+      "ejemplo_es": "I live in this neighborhood.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "swimming pool",
+      "categoria": "Noun",
+      "ejemplo_es": "I swim in the pool.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "chocolate",
+      "categoria": "Noun",
+      "ejemplo_es": "I eat chocolate.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "result",
+      "categoria": "Noun",
+      "ejemplo_es": "I expect a result.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "decision",
+      "categoria": "Noun",
+      "ejemplo_es": "I am making a decision.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "library",
+      "categoria": "Noun",
+      "ejemplo_es": "I often go to the library to study quietly there.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "/before, previously/",
+      "categoria": "Adverb",
+      "ejemplo_es": "Before, there wasn't so much traffic on this street."
+    },
+    {
+      "traduccion": "to take advantage of / to enjoy",
+      "categoria": "Verb",
+      "ejemplo_es": "We want to take advantage of this occasion to talk about it openly."
+    },
+    {
+      "traduccion": "immediately",
+      "categoria": "Adverb",
+      "ejemplo_es": "You must reply immediately if you want to know more about it."
+    },
+    {
+      "traduccion": "garage",
+      "categoria": "Noun",
+      "ejemplo_es": "The car is parked in the garage and I'm going there to pick it up.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to discuss / to chat",
+      "categoria": "Verb",
+      "ejemplo_es": "You can discuss this problem and draw conclusions from it."
+    },
+    {
+      "traduccion": "simultaneously",
+      "categoria": "Adverb",
+      "ejemplo_es": "Both tasks must be executed simultaneously to achieve it."
+    },
+    {
+      "traduccion": "bottle",
+      "categoria": "Noun",
+      "ejemplo_es": "There is a bottle of red wine and I just poured myself a glass.",
+      "genero": "feminine"
+    }
+  ],
+  "glosario_extra": {
+    "prends": {
+      "traduccion": "take"
+    },
+    "bois": {
+      "traduccion": "drink"
+    }
+  },
+  "frases": [
+    {
+      "es": "I'm going there right now.",
+      "es_alt": [
+        "I'm heading over now."
+      ],
+      "nota": "Use of the pronoun y to indicate movement to a place.",
+      "nativa_es": "I'm heading over."
+    },
+    {
+      "es": "Are you going there tonight?",
+      "es_alt": [
+        "Are you heading over tonight?"
+      ],
+      "nota": "Informal question with the pronoun y."
+    },
+    {
+      "es": "He is going there by taxi.",
+      "es_alt": [
+        "He's heading over by taxi."
+      ],
+      "nota": "Replacement of place with y."
+    },
+    {
+      "es": "We are going there together.",
+      "es_alt": [
+        "We're heading over together."
+      ],
+      "nota": "First person plural with y.",
+      "nativa_es": "We're heading over together."
+    },
+    {
+      "es": "They are staying there for a long time.",
+      "es_alt": [
+        "They're staying there for a good while."
+      ],
+      "nota": "The pronoun y also works with verbs of staying."
+    },
+    {
+      "es": "I want a little bit of that.",
+      "es_alt": [
+        "I want a little."
+      ],
+      "nota": "Use of the pronoun en to replace partitives.",
+      "nativa_es": "I want some of that."
+    },
+    {
+      "es": "You take two of those.",
+      "es_alt": [
+        "You grab two."
+      ],
+      "nota": "The pronoun en keeps the numerical quantity at the end."
+    },
+    {
+      "es": "He drinks some of that every day.",
+      "es_alt": [
+        "He drinks that every day."
+      ],
+      "nota": "Use of en with drinks and frequency."
+    },
+    {
+      "es": "We buy a lot of that.",
+      "es_alt": [
+        "We buy a ton."
+      ],
+      "nota": "Quantity with the pronoun en.",
+      "nativa_es": "We buy a ton."
+    },
+    {
+      "es": "Do you want some more of that?",
+      "es_alt": [
+        "Would you like a bit more?"
+      ],
+      "nota": "Polite or habitual question with en."
+    },
+    {
+      "es": "I'm heading there right away.",
+      "es_alt": [
+        "I'm going over immediately."
+      ],
+      "nota": "Reflexive verb with y."
+    },
+    {
+      "es": "Are you talking about that with your boss?",
+      "es_alt": [
+        "Did you mention that to your boss?"
+      ],
+      "nota": "Verb with de + pronoun en.",
+      "nativa_es": "Are you talking about that with the boss?"
+    },
+    {
+      "es": "There is a problem here.",
+      "es_alt": [
+        "There exists a problem here."
+      ],
+      "nota": "The fixed expression il y a contains the pronoun y."
+    },
+    {
+      "es": "We are not going there.",
+      "es_alt": [
+        "We're not heading over."
+      ],
+      "nota": "Negation surrounding the pronoun y and the verb.",
+      "nativa_es": "We're not heading over."
+    },
+    {
+      "es": "Aren't you having any of that?",
+      "es_alt": [
+        "Aren't you grabbing any?"
+      ],
+      "nota": "Negation with the pronoun en."
+    },
+    {
+      "es": "They are fed up with that.",
+      "es_alt": [
+        "They've had enough of that."
+      ],
+      "nota": "Idiomatic expression with avoir assez.",
+      "nativa_es": "They're sick of that."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'je' ('I')",
+      "solucion_es": "I'm going there right now.",
+      "nota_gramatical": "The pronoun y is placed before the verb."
+    },
+    {
+      "prompt": "Conjugate for 'tu' ('you')",
+      "solucion_es": "Do you want a little bit of that?",
+      "nota_gramatical": "The pronoun en replaces the partitive."
+    },
+    {
+      "prompt": "Conjugate for 'il' ('he')",
+      "solucion_es": "He is going there by taxi.",
+      "nota_gramatical": "Replacement of place with y."
+    },
+    {
+      "prompt": "Conjugate for 'nous' ('we')",
+      "solucion_es": "We buy a lot of that.",
+      "nota_gramatical": "Use of en with quantities."
+    },
+    {
+      "prompt": "Conjugate for 'vous' ('you')",
+      "solucion_es": "Do you talk about that often?",
+      "nota_gramatical": "Verbs with de use en."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Place → Pronoun Y",
+      "orden": "Replace the place with the pronoun y.",
+      "solucion_es": "I'm going there.",
+      "nota_gramatical": "The place introduced by au becomes y.",
+      "version_nativa_es": "I'm heading over."
+    },
+    {
+      "etiqueta": "Partitive → Pronoun EN",
+      "orden": "Replace the partitive with the pronoun en.",
+      "solucion_es": "I want some of that.",
+      "nota_gramatical": "The partitive article du becomes en.",
+      "version_nativa_es": "I want some."
+    },
+    {
+      "etiqueta": "Place → Pronoun Y",
+      "orden": "Replace the destination with the pronoun y.",
+      "solucion_es": "We are going there.",
+      "nota_gramatical": "Placement of y before the conjugated verb.",
+      "version_nativa_es": "We're heading over."
+    },
+    {
+      "etiqueta": "Partitive → Pronoun EN",
+      "orden": "Replace the partitive with the pronoun en.",
+      "solucion_es": "You drink some of that.",
+      "nota_gramatical": "Elision of en before a vowel.",
+      "version_nativa_es": "You drink some."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I'm going there.",
+          "pista_es": "je + y + aller"
+        },
+        {
+          "prompt_es": "Are you going there?",
+          "pista_es": "tu + y + aller"
+        },
+        {
+          "prompt_es": "We are not going there.",
+          "pista_es": "nous + ne y allons pas"
+        },
+        {
+          "prompt_es": "They are going there.",
+          "pista_es": "ils + y + aller"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Organizing a trip to the supermarket and buying supplies.",
+    "ejemplo_nativo_es": "Yes, I'm going there and I want some of that for tonight.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indicate that you are going to the supermarket using the pronoun y"
+      },
+      {
+        "id": "m2",
+        "texto": "Ask for chocolate using the pronoun en"
+      }
+    ]
+  }
+}

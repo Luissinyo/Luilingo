@@ -1,0 +1,464 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 5 : Goûts, préférences et connecteurs",
+  "descripcion": "Exprimez vos goûts et reliez des phrases avec des connecteurs essentiels en tchèque.",
+  "teoria": {
+    "regla_clave": "Pour dire que l'on aime quelque chose en tchèque, on utilise le verbe 'mít' (avoir) associé à l'adjectif 'rád' (si le locuteur ou le sujet est un homme) ou 'ráda' (si c'est une femme). Les connecteurs unissent les idées et sont presque toujours précédés d'une virgule à l'écrit.",
+    "reglas_bloque": [
+      {
+        "titulo": "Goûts de base : mít rád / ráda",
+        "formula": "[mít conjugué] + rád (homme) / ráda (femme) + [objet]",
+        "ejemplos": [
+          "Mám rád čaj. (J'aime le thé. [par un homme])",
+          "Mám ráda kávu. (J'aime le café. [par une femme])"
+        ],
+        "excepcion": "Pour la négation, le préfixe ne- se joint toujours au verbe mít : 'nemám rád' / 'nemám ráda'."
+      },
+      {
+        "titulo": "Expliquer des raisons avec 'protože' (parce que)",
+        "formula": "[Phrase 1] + , protože + [Phrase 2]",
+        "ejemplos": [
+          "Nejím maso, protože nechci. (Je ne mange pas de viande parce que je ne veux pas.)",
+          "Mám rád sport, protože je fajn. (J'aime le sport parce que c'est bien.)"
+        ],
+        "excepcion": "En tchèque, il est obligatoire de placer une virgule avant 'protože' et 'ale'."
+      },
+      {
+        "titulo": "Poser une question avec 'proč' et exprimer une préférence avec 'raději'",
+        "formula": "Proč + [verbe]...? / [mít] + raději + [objet]",
+        "ejemplos": [
+          "Proč nepiješ víno? (Pourquoi ne bois-tu pas de vin ?)",
+          "Mám raději kávu. (Je préfère le café.)"
+        ],
+        "excepcion": "'Raději' ne change pas selon le genre de la personne, il s'utilise de la même façon pour les hommes et les femmes."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Joint des éléments apparentés (et)"
+      },
+      {
+        "funcion": "Introduit un contraste (mais)"
+      },
+      {
+        "funcion": "Présente des alternatives (ou)"
+      },
+      {
+        "funcion": "Indique une cause ou une justification (parce que)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "aimer / vouloir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je masc.)",
+          "ejemplo_es": "J'aime le bon thé."
+        },
+        {
+          "persona": "Já (je fém.)",
+          "ejemplo_es": "J'aime le café."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Aimes-tu le sport ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Il/Elle aime les films."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous aimons la pizza."
+        },
+        {
+          "persona": "Vy (vous / vous [polite])",
+          "ejemplo_es": "Aimez-vous la musique ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils aiment les chiens."
+        }
+      ]
+    },
+    {
+      "traduccion": "manger",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Aujourd'hui, je mange à la maison."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Qu'est-ce que tu manges en ce moment ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle mange à la cantine."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Aujourd'hui, nous mangeons de la pizza."
+        },
+        {
+          "persona": "Vy (vous / vous [polite])",
+          "ejemplo_es": "Mangez-vous souvent de la viande ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils mangent peu."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "avec plaisir / volontiers (masculin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je suis content ici.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "avec plaisir / volontiers (féminin)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je suis contente à la maison.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "ou",
+      "categoria": "Conjonction",
+      "ejemplo_es": "Café ou thé ?"
+    },
+    {
+      "traduccion": "musique",
+      "categoria": "Nom",
+      "ejemplo_es": "La musique est bonne.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "vin",
+      "categoria": "Nom",
+      "ejemplo_es": "J'aime le vin blanc.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "film",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce film est bon.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "lire",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux lire un livre."
+    },
+    {
+      "traduccion": "parce que",
+      "categoria": "Conjonction",
+      "ejemplo_es": "Je ne suis pas là parce que je travaille."
+    },
+    {
+      "traduccion": "manger",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux manger maintenant."
+    },
+    {
+      "traduccion": "viande",
+      "categoria": "Nom",
+      "ejemplo_es": "La viande est prête.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "pizza",
+      "categoria": "Nom",
+      "ejemplo_es": "La pizza est ici.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "sport",
+      "categoria": "Nom",
+      "ejemplo_es": "Le sport, c'est du travail.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "avec plaisir / volontiers (pluriel)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Nous aimons Prague.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "chien",
+      "categoria": "Nom",
+      "ejemplo_es": "Le chien est à la maison.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "chat",
+      "categoria": "Nom",
+      "ejemplo_es": "Le chat est par là.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "écouter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux écouter."
+    },
+    {
+      "traduccion": "pourquoi",
+      "categoria": "Pronom",
+      "ejemplo_es": "Pourquoi es-tu ici ?"
+    },
+    {
+      "traduccion": "de préférence / mieux",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je préfère le thé."
+    },
+    {
+      "traduccion": "classique",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le film classique est bon.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "moderne",
+      "categoria": "Adjectif",
+      "ejemplo_es": "C'est une voiture moderne.",
+      "genero": "m"
+    }
+  ],
+  "glosario_extra": {
+    "hudbu": {
+      "traduccion": "musique (à l'accusatif)"
+    },
+    "kávu": {
+      "traduccion": "café (à l'accusatif)"
+    },
+    "knihu": {
+      "traduccion": "livre (à l'accusatif)"
+    },
+    "pizzu": {
+      "traduccion": "pizza (à l'accusatif)"
+    },
+    "kočku": {
+      "traduccion": "chat (à l'accusatif)"
+    },
+    "psa": {
+      "traduccion": "chien (à l'accusatif)"
+    },
+    "klasickou": {
+      "traduccion": "classique (féminin accusatif)"
+    }
+  },
+  "frases": [
+    {
+      "es": "J'aime le thé et le café.",
+      "es_alt": [
+        "Moi, j'aime le thé et le café."
+      ],
+      "nota": "Le locuteur est un homme ('rád'). Pour une femme, ce serait 'mám ráda'."
+    },
+    {
+      "es": "Aimes-tu le vin ou la bière ?",
+      "es_alt": [
+        "Préfères-tu le vin ou la bière ?"
+      ],
+      "nota": "S'adresse à une femme ('ráda')."
+    },
+    {
+      "es": "Je n'aime pas le café, mais je veux du thé.",
+      "es_alt": [
+        "Le café ne me plaît pas, mais je veux du thé."
+      ],
+      "nota": "Comporte une virgule avant le connecteur 'ale'."
+    },
+    {
+      "es": "J'aime ce film.",
+      "es_alt": [
+        "Moi, j'aime ce film."
+      ],
+      "nota": "Forme féminine de la première personne."
+    },
+    {
+      "es": "Aujourd'hui, je veux lire à la maison.",
+      "es_alt": [
+        "Aujourd'hui, j'ai envie de lire à la maison."
+      ],
+      "nota": "Association du verbe modal chtít avec un infinitif."
+    },
+    {
+      "es": "J'aime le sport, mais je n'ai pas le temps.",
+      "es_alt": [
+        "J'aime le sport, mais le temps me manque."
+      ],
+      "nota": "Contraste clair avec le connecteur 'ale'."
+    },
+    {
+      "es": "Nous aimons la pizza.",
+      "nota": "Au pluriel masculin/mixte, on utilise 'rádi'."
+    },
+    {
+      "es": "Je ne mange pas de viande parce que je ne veux pas.",
+      "es_alt": [
+        "Je ne consomme pas de viande parce que je n'en ai pas envie."
+      ],
+      "nota": "Virgule obligatoire avant 'protože'."
+    },
+    {
+      "es": "Veux-tu manger de la viande ou de la pizza aujourd'hui ?",
+      "es_alt": [
+        "Veux-tu manger de la pizza ou de la viande aujourd'hui ?"
+      ],
+      "nota": "Question de choix avec 'nebo'."
+    },
+    {
+      "es": "Le chien est à la maison parce qu'il y a de la nourriture.",
+      "es_alt": [
+        "Le chien reste à la maison parce qu'il a sa nourriture là-bas."
+      ],
+      "nota": "Phrase coordonnée de cause."
+    },
+    {
+      "es": "Pourquoi ne veux-tu pas écouter de musique ?",
+      "es_alt": [
+        "Pourquoi ne désires-tu pas écouter de la musique ?"
+      ],
+      "nota": "'Proč' introduit la question causale."
+    },
+    {
+      "es": "J'aime le chien, mais je n'aime pas le chat.",
+      "es_alt": [
+        "J'aime les chiens, mais je n'aime pas les chats."
+      ],
+      "nota": "À la fois 'pes' et 'kočka' passent à l'accusatif car ce sont des objets directs."
+    },
+    {
+      "es": "Je préfère la musique moderne.",
+      "es_alt": [
+        "J'aime mieux la musique moderne."
+      ],
+      "nota": "'Mít raději' exprime une préférence comparative."
+    },
+    {
+      "es": "J'écoute de la musique classique parce que j'ai le temps.",
+      "es_alt": [
+        "J'écoute de la musique classique parce que je dispose de temps."
+      ],
+      "nota": "Cause expliquée de manière naturelle."
+    },
+    {
+      "es": "Pourquoi préfères-tu le thé ?",
+      "es_alt": [
+        "Pourquoi aimes-tu mieux le thé ?"
+      ],
+      "nota": "Question directe sur les préférences."
+    },
+    {
+      "es": "Aujourd'hui je ne veux pas écouter de musique, je veux lire un livre.",
+      "es_alt": [
+        "Aujourd'hui je n'ai pas envie d'écouter de musique, je préfère lire un livre."
+      ],
+      "nota": "Alternative de projets dans un style naturel."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez 'mít rád' pour Já (homme) ('J'aime le café')",
+      "solucion_es": "J'aime le café.",
+      "nota_gramatical": "Pour un homme, on utilise 'mám rád'."
+    },
+    {
+      "prompt": "Conjuguez 'mít rád' pour Ty (femme) ('Aimes-tu le thé ?')",
+      "solucion_es": "Aimes-tu le thé ?",
+      "nota_gramatical": "Avec une femme, on utilise la forme 'ráda'."
+    },
+    {
+      "prompt": "Conjuguez 'jíst' pour Já ('Je mange à la maison aujourd'hui')",
+      "solucion_es": "Je mange à la maison aujourd'hui.",
+      "nota_gramatical": "La première personne du singulier de jíst est irrégulière : jím."
+    },
+    {
+      "prompt": "Conjuguez 'jíst' pour My ('Nous mangeons de la pizza')",
+      "solucion_es": "Nous mangeons de la pizza.",
+      "nota_gramatical": "Première personne du pluriel : jíme."
+    },
+    {
+      "prompt": "Conjuguez 'poslouchat' pour Já ('J'écoute de la musique')",
+      "solucion_es": "J'écoute de la musique.",
+      "nota_gramatical": "Verbe régulier du premier groupe : poslouchám."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passe à la négation (par un homme)",
+      "solucion_es": "Je n'aime pas la bière.",
+      "nota_gramatical": "On ajoute le préfixe ne- devant le verbe mít.",
+      "version_nativa_es": "La bière ne m'emballe pas trop."
+    },
+    {
+      "etiqueta": "Goût → Préférence",
+      "orden": "Change pour exprimer une préférence avec raději",
+      "solucion_es": "Je préfère le vin.",
+      "nota_gramatical": "'Raději' remplace 'rád/ráda' pour exprimer un goût supérieur.",
+      "version_nativa_es": "Je préfère plutôt le vin."
+    },
+    {
+      "etiqueta": "Déclarative → Question",
+      "orden": "Transforme en question pour Ty",
+      "solucion_es": "Manges-tu de la viande ?",
+      "nota_gramatical": "On change la terminaison verbale de -m à -š.",
+      "version_nativa_es": "Tu as envie de viande ?"
+    },
+    {
+      "etiqueta": "Union → Alternative",
+      "orden": "Remplace le connecteur 'a' par 'nebo'",
+      "solucion_es": "Est-ce que j'aime le film ou la musique ?",
+      "nota_gramatical": "'Nebo' marque un choix exclusif ou une alternative.",
+      "version_nativa_es": "J'aime autant le cinéma que la musique."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "J'aime (par un homme)",
+          "pista_es": "Première personne masc."
+        },
+        {
+          "prompt_es": "Je n'aime pas (par un homme)",
+          "pista_es": "Négation avec le préfixe ne-"
+        },
+        {
+          "prompt_es": "J'aime (par une femme)",
+          "pista_es": "Terminaison féminine en -a"
+        },
+        {
+          "prompt_es": "Nous aimons (pluriel)",
+          "pista_es": "Forme pluriel en -i"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous discutez avec un collègue tchèque dans un café de ce que vous aimez manger et faire pendant votre temps libre.",
+    "ejemplo_nativo_es": "Je préfère le café, car je ne bois pas beaucoup de thé. Aujourd'hui, je préfère manger de la pizza parce que je ne veux pas de viande, et le soir j'aime écouter de la musique moderne.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dites si vous préférez le café ou le thé et demandez ce qu'il/elle préfère"
+      },
+      {
+        "id": "m2",
+        "texto": "Expliquez si vous mangez de la viande ou de la pizza et pourquoi"
+      },
+      {
+        "id": "m3",
+        "texto": "Mentionnez quel type de musique vous aimez écouter"
+      }
+    ]
+  }
+}

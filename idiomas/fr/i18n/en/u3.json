@@ -1,0 +1,406 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 3: To have (avoir), articles, and gender",
+  "descripcion": "Verb avoir (to have), definite/indefinite articles (le/la/l'/les, un/une/des), and basic possessions.",
+  "teoria": {
+    "regla_clave": "In French, every noun takes an article according to gender and number: un/une/des (indefinite) and le/la/l'/les (definite).",
+    "reglas_bloque": [
+      {
+        "titulo": "The verb avoir and elision j'ai",
+        "formula": "j'ai / tu as / il a / nous avons / vous avez / ils ont",
+        "ejemplos": [
+          "J'ai un livre. (I have a book.)",
+          "Tu as le temps ? (Do you have time?)"
+        ],
+        "excepcion": "In nous avons, vous avez, and ils ont, there is a liaison with a /z/ sound: nuzavón, vuzavé, ilzón."
+      },
+      {
+        "titulo": "Articles and gender (le / la / l' / les)",
+        "formula": "m: le / un · f: la / une · vowel: l' · plural: les / des",
+        "ejemplos": [
+          "La maison est grande. (The house is big.)",
+          "L'hôtel est près. (The hotel is nearby.)"
+        ],
+        "excepcion": "Before a vowel or silent h, le and la always become l' (l'eau, l'hôtel, l'ami)."
+      },
+      {
+        "titulo": "Expressions with avoir (age and needs)",
+        "formula": "avoir + ans (age) · avoir besoin de (to need)",
+        "ejemplos": [
+          "J'ai vingt ans. (I am twenty years old.)",
+          "J'ai besoin d'un café. (I need a coffee.)"
+        ],
+        "excepcion": "After a negation with pas, un/une/des changes to de/d': Je n'ai pas de temps."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "company"
+      },
+      {
+        "funcion": "purpose"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to have",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "je (I)"
+        },
+        {
+          "persona": "tu (you)"
+        },
+        {
+          "persona": "il/elle (he/she)"
+        },
+        {
+          "persona": "nous (we)"
+        },
+        {
+          "persona": "vous (you)"
+        },
+        {
+          "persona": "ils/elles (they)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "the (masc.)",
+      "categoria": "Article",
+      "ejemplo_es": "The book is on the table."
+    },
+    {
+      "traduccion": "the (fem.)",
+      "categoria": "Article",
+      "ejemplo_es": "The house is very pretty."
+    },
+    {
+      "traduccion": "the (plural)",
+      "categoria": "Article",
+      "ejemplo_es": "The friends are here."
+    },
+    {
+      "traduccion": "some (indefinite plural)",
+      "categoria": "Article",
+      "ejemplo_es": "I have some friends in Paris."
+    },
+    {
+      "traduccion": "book",
+      "categoria": "Noun",
+      "ejemplo_es": "I have a good book.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "house",
+      "categoria": "Noun",
+      "ejemplo_es": "The house is big.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "car",
+      "categoria": "Noun",
+      "ejemplo_es": "She has a red car.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "phone",
+      "categoria": "Noun",
+      "ejemplo_es": "Do you have your phone?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "key",
+      "categoria": "Noun",
+      "ejemplo_es": "I have the house key.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "time",
+      "categoria": "Noun",
+      "ejemplo_es": "We have time.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "money",
+      "categoria": "Noun",
+      "ejemplo_es": "I don't have money.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "question",
+      "categoria": "Noun",
+      "ejemplo_es": "Do you have a question?",
+      "genero": "f"
+    },
+    {
+      "traduccion": "idea",
+      "categoria": "Noun",
+      "ejemplo_es": "It's a good idea!",
+      "genero": "f"
+    },
+    {
+      "traduccion": "cat",
+      "categoria": "Noun",
+      "ejemplo_es": "I have a small cat.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "dog",
+      "categoria": "Noun",
+      "ejemplo_es": "They have a big dog.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "big",
+      "categoria": "Adjective",
+      "ejemplo_es": "The dog is big.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "small",
+      "categoria": "Adjective",
+      "ejemplo_es": "It's a small book.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "new",
+      "categoria": "Adjective",
+      "ejemplo_es": "I have a new phone.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "with",
+      "categoria": "Preposition",
+      "ejemplo_es": "I am with a friend."
+    },
+    {
+      "traduccion": "for",
+      "categoria": "Preposition",
+      "ejemplo_es": "It's for you."
+    }
+  ],
+  "glosario_extra": {
+    "j'ai": {
+      "traduccion": "I have"
+    },
+    "n'ai": {
+      "traduccion": "I don't have"
+    },
+    "sur": {
+      "traduccion": "on / in"
+    },
+    "table": {
+      "traduccion": "table"
+    },
+    "belle": {
+      "traduccion": "pretty"
+    },
+    "rouge": {
+      "traduccion": "red"
+    },
+    "toi": {
+      "traduccion": "you"
+    },
+    "besoin": {
+      "traduccion": "need"
+    },
+    "ans": {
+      "traduccion": "years"
+    }
+  },
+  "frases": [
+    {
+      "es": "I have a new phone.",
+      "es_alt": [
+        "I have a new phone."
+      ]
+    },
+    {
+      "es": "Do you have the key?",
+      "es_alt": [
+        "Do you have the key?"
+      ]
+    },
+    {
+      "es": "She has a big house.",
+      "es_alt": [
+        "She has a big house."
+      ]
+    },
+    {
+      "es": "He has a small cat.",
+      "es_alt": [
+        "He has a small cat."
+      ]
+    },
+    {
+      "es": "We have time.",
+      "es_alt": [
+        "We have time."
+      ]
+    },
+    {
+      "es": "Do you have a question?",
+      "es_alt": [
+        "Do you have a question?"
+      ]
+    },
+    {
+      "es": "They have a big dog.",
+      "es_alt": [
+        "They have a big dog."
+      ]
+    },
+    {
+      "es": "It's a good idea.",
+      "es_alt": [
+        "That's a good idea."
+      ]
+    },
+    {
+      "es": "I don't have time.",
+      "es_alt": [
+        "I don't have time."
+      ]
+    },
+    {
+      "es": "I don't have money.",
+      "es_alt": [
+        "I don't have money."
+      ]
+    },
+    {
+      "es": "I have friends in France.",
+      "es_alt": [
+        "I have some friends in France."
+      ]
+    },
+    {
+      "es": "The book is for you.",
+      "es_alt": [
+        "This book is for you."
+      ]
+    },
+    {
+      "es": "The car is near the house.",
+      "es_alt": [
+        "The car is near the house."
+      ]
+    },
+    {
+      "es": "The keys are here.",
+      "es_alt": [
+        "The keys are here."
+      ]
+    },
+    {
+      "es": "Do you have a car?",
+      "es_alt": [
+        "Do you have a car?"
+      ]
+    },
+    {
+      "es": "I am with a friend.",
+      "es_alt": [
+        "I am accompanied by a friend."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "I have a book."
+    },
+    {
+      "solucion_es": "Do you have the key?"
+    },
+    {
+      "solucion_es": "She has a car."
+    },
+    {
+      "solucion_es": "We have time."
+    },
+    {
+      "solucion_es": "Do you have a question?"
+    },
+    {
+      "solucion_es": "They have a dog."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Negation",
+      "orden": "Change to negative (remember pas de)",
+      "solucion_es": "I don't have time."
+    },
+    {
+      "etiqueta": "Change to 'nous'",
+      "orden": "Change the subject to nous",
+      "solucion_es": "We have time."
+    },
+    {
+      "etiqueta": "Change to 'ils'",
+      "orden": "Change the subject to ils",
+      "solucion_es": "They have a dog."
+    },
+    {
+      "etiqueta": "Question",
+      "orden": "Turn into a question with Est-ce que",
+      "solucion_es": "Do you have a question?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Conjugating avoir",
+      "pasos": [
+        {
+          "prompt_es": "I have a cat.",
+          "pista_es": "j'ai"
+        },
+        {
+          "prompt_es": "She has a house.",
+          "pista_es": "elle a"
+        },
+        {
+          "prompt_es": "We have time.",
+          "pista_es": "nous avons"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Possessions and negation",
+      "pasos": [
+        {
+          "prompt_es": "Do you have the key?",
+          "pista_es": "tu as"
+        },
+        {
+          "prompt_es": "I don't have money.",
+          "pista_es": "je n'ai pas d'"
+        },
+        {
+          "prompt_es": "It's a good idea.",
+          "pista_es": "c'est une"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are talking to a French friend about your things, pets, and plans.",
+    "ejemplo_nativo_es": "Hello! I have a small cat. Yes, I have time today, it's a good idea!",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Say something you have using 'J'ai...'"
+      },
+      {
+        "id": "m2",
+        "texto": "Mention an object, pet, or if you have time"
+      }
+    ]
+  }
+}

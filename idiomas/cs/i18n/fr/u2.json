@@ -1,0 +1,434 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 2 : Se présenter, nier et poser des questions",
+  "descripcion": "Apprenez à vous présenter, à nier des actions et à poser des questions de base en tchèque.",
+  "teoria": {
+    "regla_clave": "En tchèque, la négation se forme en ajoutant le préfixe ne- directement au verbe. Pour nous présenter, nous utilisons le verbe jmenovat se, où le pronom personnel est généralement omis.",
+    "reglas_bloque": [
+      {
+        "titulo": "Négation de base avec ne-",
+        "formula": "ne- + verbe (ex. nejsem, není)",
+        "ejemplos": [
+          "Nejsem doma (Je ne suis pas à la maison)",
+          "Není tady (Il n'est pas ici)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Comment se présenter",
+        "formula": "jmenuju se + prénom",
+        "ejemplos": [
+          "Jmenuju se Petr (Je m'appelle Petr)",
+          "Jmenuješ se tak? (Tu t'appelles comme ça ?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Questions directes",
+        "formula": "pronom interrogatif + verbe",
+        "ejemplos": [
+          "Kdo jsi? (Qui es-tu ?)",
+          "Odkud jsi? (D'où viens-tu ?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "mais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "être",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je suis prêt."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu es ici."
+        },
+        {
+          "persona": "On/ona/ono (il/elle/on)",
+          "ejemplo_es": "Il est à la maison."
+        },
+        {
+          "persona": "Négatif : Já",
+          "ejemplo_es": "Je ne suis pas là."
+        },
+        {
+          "persona": "Négatif : Ty",
+          "ejemplo_es": "Tu n'es pas ici."
+        },
+        {
+          "persona": "Négatif : On/ona/ono",
+          "ejemplo_es": "Il n'est pas à la maison."
+        }
+      ]
+    },
+    {
+      "traduccion": "s'appeler",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je m'appelle Anna."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu t'appelles Petr ?"
+        },
+        {
+          "persona": "On/ona (il/elle)",
+          "ejemplo_es": "Elle s'appelle Pavel."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "monsieur",
+      "categoria": "Nom",
+      "ejemplo_es": "Cet homme est très aimable.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "madame",
+      "categoria": "Nom",
+      "ejemplo_es": "Bonjour, madame.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "comment",
+      "categoria": "Pronom",
+      "ejemplo_es": "Comment vas-tu ?"
+    },
+    {
+      "traduccion": "aussi",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Moi aussi."
+    },
+    {
+      "traduccion": "bien",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je vais bien."
+    },
+    {
+      "traduccion": "mal",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je ne vais pas mal."
+    },
+    {
+      "traduccion": "excusez-moi",
+      "categoria": "Expression",
+      "ejemplo_es": "Excusez-moi, qui es-tu ?"
+    },
+    {
+      "traduccion": "prénom",
+      "categoria": "Nom",
+      "ejemplo_es": "Quel est votre prénom ?",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "nom de famille",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon nom de famille.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "personne",
+      "categoria": "Nom",
+      "ejemplo_es": "Tu es une bonne personne.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "ami",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici l'ami.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "collègue",
+      "categoria": "Nom",
+      "ejemplo_es": "Il est collègue.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "d'où",
+      "categoria": "Pronom",
+      "ejemplo_es": "D'où viens-tu ?"
+    },
+    {
+      "traduccion": "par ici / ici même",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je suis ici même."
+    },
+    {
+      "traduccion": "demain",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Demain à la maison."
+    },
+    {
+      "traduccion": "aujourd'hui",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Aujourd'hui je suis ici."
+    },
+    {
+      "traduccion": "maintenant",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Maintenant je ne suis pas à la maison."
+    },
+    {
+      "traduccion": "peut-être",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Peut-être bien que oui."
+    },
+    {
+      "traduccion": "rien",
+      "categoria": "Pronom",
+      "ejemplo_es": "Ce n'est rien."
+    },
+    {
+      "traduccion": "tout",
+      "categoria": "Pronom",
+      "ejemplo_es": "Tout est en ordre."
+    }
+  ],
+  "glosario_extra": {
+    "mám": {
+      "traduccion": "j'ai"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je ne suis pas à la maison.",
+      "es_alt": [
+        "Je ne me trouve pas à la maison."
+      ],
+      "nota": "Négation de base avec le verbe být.",
+      "nativa_es": "Je ne suis pas à la maison."
+    },
+    {
+      "es": "Il n'est pas ici.",
+      "es_alt": [
+        "Il ne se trouve pas ici."
+      ],
+      "nota": "Utilisation de není pour la troisième personne.",
+      "nativa_es": "Il n'est pas par ici."
+    },
+    {
+      "es": "Tu n'es pas à la maison ?",
+      "es_alt": [
+        "Tu ne te trouves pas à la maison ?"
+      ],
+      "nota": "Question avec négation à la deuxième personne.",
+      "nativa_es": "Tu n'es pas à la maison ?"
+    },
+    {
+      "es": "Bonjour, monsieur.",
+      "es_alt": [
+        "Salut, monsieur."
+      ],
+      "nota": "Vocatif formel avec pan.",
+      "nativa_es": "Bonjour, monsieur."
+    },
+    {
+      "es": "Je vais bien.",
+      "es_alt": [
+        "Ça va bien pour moi."
+      ],
+      "nota": "Réponse courante à comment ça va.",
+      "nativa_es": "Je vais bien."
+    },
+    {
+      "es": "Je m'appelle Petr.",
+      "es_alt": [
+        "Mon nom est Petr."
+      ],
+      "nota": "Présentation personnelle de base.",
+      "nativa_es": "Je m'appelle Petr."
+    },
+    {
+      "es": "Tu t'appelles Anna ?",
+      "es_alt": [
+        "Ton prénom est Anna ?"
+      ],
+      "nota": "Question sur le prénom à la deuxième personne.",
+      "nativa_es": "Tu t'appelles Anna ?"
+    },
+    {
+      "es": "Je m'appelle Pavel.",
+      "es_alt": [
+        "Mon nom est Pavel."
+      ],
+      "nota": "Variante un peu plus formelle.",
+      "nativa_es": "Je m'appelle Pavel."
+    },
+    {
+      "es": "Tu es mon ami.",
+      "es_alt": [
+        "Tu es mon ami."
+      ],
+      "nota": "Combinaison avec le vocabulaire de personne.",
+      "nativa_es": "Tu es mon ami."
+    },
+    {
+      "es": "Il est mon collègue.",
+      "es_alt": [
+        "Il est un de mes collègues."
+      ],
+      "nota": "Utilisation de la troisième personne avec je.",
+      "nativa_es": "Il est mon collègue."
+    },
+    {
+      "es": "Qui es-tu ?",
+      "es_alt": [
+        "Toi, qui es-tu ?"
+      ],
+      "nota": "Question d'identité directe.",
+      "nativa_es": "Qui es-tu ?"
+    },
+    {
+      "es": "D'où viens-tu ?",
+      "es_alt": [
+        "De quel endroit viens-tu ?"
+      ],
+      "nota": "Question d'origine.",
+      "nativa_es": "D'où viens-tu ?"
+    },
+    {
+      "es": "Maintenant je ne suis pas à la maison.",
+      "es_alt": [
+        "Je ne suis pas chez moi pour l'instant."
+      ],
+      "nota": "Combinaison de temps et de négation.",
+      "nativa_es": "Maintenant je ne suis pas à la maison."
+    },
+    {
+      "es": "Tout est en ordre.",
+      "es_alt": [
+        "Tout va bien."
+      ],
+      "nota": "Expression toute faite très utile.",
+      "nativa_es": "Tout est en ordre."
+    },
+    {
+      "es": "Peut-être oui, peut-être non.",
+      "es_alt": [
+        "Peut-être bien que oui, peut-être bien que non."
+      ],
+      "nota": "Utilisation d'adverbes de doute.",
+      "nativa_es": "Peut-être oui, peut-être non."
+    },
+    {
+      "es": "Ce n'est rien.",
+      "es_alt": [
+        "Il n'y a rien."
+      ],
+      "nota": "Réponse rapide pour minimiser.",
+      "nativa_es": "Ce n'est rien."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour nier à la première personne (« je ne suis pas »)",
+      "solucion_es": "Je ne suis pas à la maison.",
+      "nota_gramatical": "On utilise nejsem pour la première personne du singulier au négatif."
+    },
+    {
+      "prompt": "Conjugue pour la deuxième personne négative (« tu n'es pas »)",
+      "solucion_es": "Tu n'es pas ici.",
+      "nota_gramatical": "Nejsi est la forme négative pour ty."
+    },
+    {
+      "prompt": "Conjugue pour la troisième personne négative (« il n'est pas »)",
+      "solucion_es": "Il n'est pas là-bas.",
+      "nota_gramatical": "Není s'emploie pour il, elle ou on au négatif."
+    },
+    {
+      "prompt": "Conjugue pour te présenter à la première personne (« je m'appelle »)",
+      "solucion_es": "Je m'appelle Anna.",
+      "nota_gramatical": "jmenuju se est la forme familière standard pour dire son nom."
+    },
+    {
+      "prompt": "Conjugue pour demander le nom à la deuxième personne (« tu t'appelles »)",
+      "solucion_es": "Tu t'appelles Petr ?",
+      "nota_gramatical": "jmenuješ se correspond au pronom ty."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets-le au négatif",
+      "solucion_es": "Je ne suis pas à la maison.",
+      "nota_gramatical": "On ajoute le préfixe ne- au verbe jsem pour obtenir nejsem.",
+      "version_nativa_es": "Je ne suis pas à la maison."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets-le au négatif",
+      "solucion_es": "Il n'est pas ici.",
+      "nota_gramatical": "La troisième personne je devient není au négatif.",
+      "version_nativa_es": "Il n'est pas par ici."
+    },
+    {
+      "etiqueta": "Affirmatif 1ère personne → Question 2e personne",
+      "orden": "Transforme-le en question pour la deuxième personne",
+      "solucion_es": "Tu t'appelles Petr ?",
+      "nota_gramatical": "On change la terminaison du verbe en -ješ se.",
+      "version_nativa_es": "Tu t'appelles Petr ?"
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets-le au négatif",
+      "solucion_es": "Tu n'es pas à la maison.",
+      "nota_gramatical": "Le verbe jsi devient nejsi.",
+      "version_nativa_es": "Tu n'es pas à la maison ?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je suis ici",
+          "pista_es": "Affirmatif 1ère personne",
+          "version_nativa_es": "Je suis ici"
+        },
+        {
+          "prompt_es": "Je ne suis pas ici",
+          "pista_es": "Négatif 1ère personne",
+          "version_nativa_es": "Je ne suis pas ici"
+        },
+        {
+          "prompt_es": "Tu n'es pas ici",
+          "pista_es": "Négatif 2e personne",
+          "version_nativa_es": "Tu n'es pas ici"
+        },
+        {
+          "prompt_es": "Il n'est pas ici",
+          "pista_es": "Négatif 3e personne",
+          "version_nativa_es": "Il n'est pas ici"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu croises une connaisance dans la rue et vous vous saluez brièvement.",
+    "ejemplo_nativo_es": "Bonjour, je m'appelle Petr. Je vais bien, tout est en ordre.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Salue et dis comment tu t'appelles"
+      },
+      {
+        "id": "m2",
+        "texto": "Demande comment il/elle va et affirme que tout va bien"
+      }
+    ]
+  }
+}

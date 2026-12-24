@@ -1,0 +1,395 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Lekce 24: Zájmena COD (me, te, le, la, les)",
+  "descripcion": "Vyhněte se opakování umístěním přímého předmětového zájmena před sloveso.",
+  "teoria": {
+    "regla_clave": "Přímá předmětová zájmena (COD) me, te, le, la, les se vždy kladejí před časované sloveso, aby nahradila již zmíněné podstatné jméno a zamezila zbytečnému opakování.",
+    "reglas_bloque": [
+      {
+        "titulo": "První a druhá osoba (me, te)",
+        "formula": "Podmět + me/te + sloveso",
+        "ejemplos": [
+          "Tu m'écoutes. (Posloucháš mě.)",
+          "Je t'appelle. (Volám ti.)"
+        ],
+        "excepcion": "Před samohláskou nebo němým h se me a te zkracují na m' a t'."
+      },
+      {
+        "titulo": "Třetí osoba jednotného čísla (le, la)",
+        "formula": "Podmět + le/la + sloveso",
+        "ejemplos": [
+          "Il la voit. (On ji vidí.)",
+          "Elle l'invite. (Ona ho/ji pozývá.)"
+        ],
+        "excepcion": "le a la se před samohláskou nebo němým h mění v l'."
+      },
+      {
+        "titulo": "Třetí osoba množného čísla (les)",
+        "formula": "Podmět + les + sloveso",
+        "ejemplos": [
+          "Nous les écoutons. (Posloucháme je.)",
+          "Vous les voyez. (Vidíte je.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "takže"
+      },
+      {
+        "funcion": "proto"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vidět",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)",
+          "ejemplo_es": "Vidím ho."
+        },
+        {
+          "persona": "Tu (ty)",
+          "ejemplo_es": "Vidíš ji."
+        },
+        {
+          "persona": "Il/Elle (on/ona)",
+          "ejemplo_es": "Vidí je."
+        },
+        {
+          "persona": "Nous (my)",
+          "ejemplo_es": "Vidíme ho."
+        },
+        {
+          "persona": "Vous (vy)",
+          "ejemplo_es": "Vidíte ji."
+        },
+        {
+          "persona": "Ils/Elles (oni/ony)",
+          "ejemplo_es": "Vidí je."
+        }
+      ]
+    },
+    {
+      "traduccion": "volat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)",
+          "ejemplo_es": "Volám ti."
+        },
+        {
+          "persona": "Tu (ty)",
+          "ejemplo_es": "Voláš mi."
+        },
+        {
+          "persona": "Il/Elle (on/ona)",
+          "ejemplo_es": "On mu/jí volá."
+        },
+        {
+          "persona": "Nous (my)",
+          "ejemplo_es": "Voláme vám."
+        },
+        {
+          "persona": "Vous (vy)",
+          "ejemplo_es": "Voláte mi."
+        },
+        {
+          "persona": "Ils/Elles (oni/ony)",
+          "ejemplo_es": "Ony jim volají."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "mě",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Vidíš mě tady."
+    },
+    {
+      "traduccion": "tě",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Vidím tě velmi dobře."
+    },
+    {
+      "traduccion": "vidět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci vidět ten dům."
+    },
+    {
+      "traduccion": "volat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím zavolat kamarádovi."
+    },
+    {
+      "traduccion": "pozvat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci pozvat kamaráda."
+    },
+    {
+      "traduccion": "kluk / chlápek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to sympatický kluk.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "skupina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tady je skupina.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "večírek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to večírek.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "dárek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to pěkný dárek.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "květina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to červená květina.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "fotka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tady je fotka.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "dopis",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to dopis pro tebe.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "tajemství",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to tajemství.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "beau": {
+      "traduccion": "pěkný"
+    }
+  },
+  "frases": [
+    {
+      "es": "Vidíš mě tady.",
+      "es_alt": [
+        "Ty mě vidíš tady."
+      ],
+      "nota": "Použití zájmena me před slovesem.",
+      "nativa_es": "Vidíš mě tady (hovorově)."
+    },
+    {
+      "es": "Vidím tě velmi dobře.",
+      "es_alt": [
+        "Já tě vidím velmi dobře."
+      ],
+      "nota": "Použití zájmena te.",
+      "nativa_es": "Vidím tě velmi dobře (hovorově)."
+    },
+    {
+      "es": "Pak mi zavoláš.",
+      "nota": "Elize me před samohláskou (m')."
+    },
+    {
+      "es": "Volám ti tady.",
+      "es_alt": [
+        "Já ti tady volám."
+      ],
+      "nota": "Elize te před samohláskou (t')."
+    },
+    {
+      "es": "Vidíš mě v domě.",
+      "es_alt": [
+        "Ty mě vidíš v domě."
+      ],
+      "nota": "Kombinace se známou slovní zásobou."
+    },
+    {
+      "es": "Vidím ho v obývacím pokoji.",
+      "es_alt": [
+        "Já ho vidím v obývacím pokoji."
+      ],
+      "nota": "Použití zájmena le pro mužský rod jednotného čísla."
+    },
+    {
+      "es": "Vidíš ji tady.",
+      "es_alt": [
+        "Ty ji vidíš tady."
+      ],
+      "nota": "Použití zájmena la pro ženský rod jednotného čísla."
+    },
+    {
+      "es": "On ho pozývá do domu.",
+      "es_alt": [
+        "On ji pozývá do domu."
+      ],
+      "nota": "Elize le/la před samohláskou (l')."
+    },
+    {
+      "es": "Ona ho poslouchá velmi dobře.",
+      "es_alt": [
+        "Ona ji poslouchá velmi dobře."
+      ],
+      "nota": "Použití écouter se zájmenem a elizí."
+    },
+    {
+      "es": "Proto ho zavoláš.",
+      "es_alt": [
+        "Zavoláš ho tedy."
+      ],
+      "nota": "Kombinace zájmena a spojky."
+    },
+    {
+      "es": "Vidíme je tady.",
+      "es_alt": [
+        "My je vidíme tady."
+      ],
+      "nota": "Použití zájmena les pro množné číslo."
+    },
+    {
+      "es": "Posloucháte je velmi dobře.",
+      "es_alt": [
+        "Vy je posloucháte velmi dobře."
+      ],
+      "nota": "Množné číslo s écouter."
+    },
+    {
+      "es": "Oni ho pozývají na večírek.",
+      "es_alt": [
+        "Oni ji pozývají na večírek."
+      ],
+      "nota": "Pozvat na událost."
+    },
+    {
+      "es": "Pak je ony zavolají.",
+      "es_alt": [
+        "Ony je pak zavolají."
+      ],
+      "nota": "Zavolat více lidí."
+    },
+    {
+      "es": "Vidím je ve skupině.",
+      "es_alt": [
+        "Já je vidím ve skupině."
+      ],
+      "nota": "Použití les se skupinou."
+    },
+    {
+      "es": "Zavoláš ho na večírek.",
+      "es_alt": [
+        "Zavoláš ji na večírek."
+      ],
+      "nota": "Celá věta integrující prvky."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj sloveso voir ('vidět')",
+      "solucion_es": "Vidím knihu.",
+      "nota_gramatical": "První osoba jednotného čísla slovesa voir."
+    },
+    {
+      "prompt": "Časuj sloveso appeler ('volat')",
+      "solucion_es": "Voláš kamaráda.",
+      "nota_gramatical": "Druhá osoba jednotného čísla slovesa appeler."
+    },
+    {
+      "prompt": "Časuj sloveso inviter ('pozvat')",
+      "solucion_es": "On pozývá kamarádku.",
+      "nota_gramatical": "Třetí osoba jednotného čísla slovesa inviter."
+    },
+    {
+      "prompt": "Časuj sloveso écouter ('poslouchat')",
+      "solucion_es": "Posloucháme rádio.",
+      "nota_gramatical": "První osoba množného čísla slovesa écouter."
+    },
+    {
+      "prompt": "Časuj sloveso voir ('vidět')",
+      "solucion_es": "Vidíte auta.",
+      "nota_gramatical": "Druhá osoba množného čísla slovesa voir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Náhrada COD",
+      "orden": "Nahraďte 'le livre' vhodným zájmenem COD.",
+      "solucion_es": "Vidíš ho.",
+      "nota_gramatical": "Přímý předmět mužského rodu jednotného čísla se přesune před sloveso jako 'le'.",
+      "version_nativa_es": "Vidíš ho (hovorově)."
+    },
+    {
+      "etiqueta": "Náhrada COD",
+      "orden": "Nahraďte 'la maison' vhodným zájmenem COD.",
+      "solucion_es": "Vidím ji.",
+      "nota_gramatical": "Přímý předmět ženského rodu jednotného čísla se přesune před sloveso jako 'la'."
+    },
+    {
+      "etiqueta": "Náhrada COD",
+      "orden": "Nahraďte 'les amis' vhodným zájmenem COD.",
+      "solucion_es": "On je volá.",
+      "nota_gramatical": "Přímý předmět v množném čísle se přesune před sloveso jako 'les'."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Změňte větu na záporný tvar.",
+      "solucion_es": "Nevoláš mi.",
+      "nota_gramatical": "Zápor ne...pas obklopuje zájmeno a sloveso.",
+      "version_nativa_es": "Nevoláš mi (hovorově)."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná rychlovka — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Vidím tě tady.",
+          "pista_es": "je + voir + te",
+          "version_nativa_es": "Vidím tě tady (hovorově)."
+        },
+        {
+          "prompt_es": "Vidíš mě tady.",
+          "pista_es": "tu + voir + me",
+          "version_nativa_es": "Vidíš mě tady (hovorově)."
+        },
+        {
+          "prompt_es": "Vidíš ho tady.",
+          "pista_es": "tu + voir + le",
+          "version_nativa_es": "Vidíš ho tady (hovorově)."
+        },
+        {
+          "prompt_es": "Vidíš je tady.",
+          "pista_es": "tu + voir + les"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Pořádáte malý večírek a mluvíte s kamarádem o tom, koho pozvat a vidět.",
+    "ejemplo_nativo_es": "Ano, vidím tě tady a volám ti kvůli večírku!",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Potvrďte, že vidíte svého kamaráda."
+      },
+      {
+        "id": "m2",
+        "texto": "Řekněte mu, že mu zavoláte kvůli večírku."
+      }
+    ]
+  }
+}

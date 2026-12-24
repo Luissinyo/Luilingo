@@ -1,0 +1,443 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 11: Family, friends and describing people",
+  "descripcion": "Talk about your family, friends and describe what they are like using basic adjectives.",
+  "teoria": {
+    "regla_clave": "To describe people, adjectives that agree in gender (masculine/feminine) are used. The verbs 'bydlet' (to live) and 'znát' (to know) are essential in the 3rd person.",
+    "reglas_bloque": [
+      {
+        "titulo": "Family and the verb to live",
+        "formula": "Bydlím (I live) / Bydlí (he/she lives) + kde / kde žijí",
+        "ejemplos": [
+          "Otec bydlí tady. (The father lives here.)",
+          "Matka bydlí tam. (The mother lives there.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Meeting people and basic adjectives",
+        "formula": "Znám (I know) / Zná (he/she knows) + adjective (dobrý / dobrá)",
+        "ejemplos": [
+          "Bratr je dobrý. (The brother is good.)",
+          "Sestra je dobrá. (The sister is good.)"
+        ],
+        "excepcion": "Adjectives change their ending according to the gender of the subject."
+      },
+      {
+        "titulo": "Plural and complex descriptions",
+        "formula": "Oni bydlí / oni znají + plural adjectives",
+        "ejemplos": [
+          "Rodiče bydlí tady. (The parents live here.)",
+          "Přátelé jsou unavení. (The friends are tired.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "also"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to live",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I live at home."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you live here?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "The father lives there."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We live at home."
+        },
+        {
+          "persona": "Vy (you)",
+          "ejemplo_es": "Do you live here?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "The family lives there."
+        }
+      ]
+    },
+    {
+      "traduccion": "to know",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I know him."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you know him?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He knows him."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We know him."
+        },
+        {
+          "persona": "Vy (you)",
+          "ejemplo_es": "Do you know him?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They know and are acquainted."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "father",
+      "categoria": "Noun",
+      "ejemplo_es": "My father lives here.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "mother",
+      "categoria": "Noun",
+      "ejemplo_es": "My mother is at home.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "brother",
+      "categoria": "Noun",
+      "ejemplo_es": "The brother is fine.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "sister",
+      "categoria": "Noun",
+      "ejemplo_es": "The sister knows the gentleman.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "family",
+      "categoria": "Noun",
+      "ejemplo_es": "My family lives here.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "son",
+      "categoria": "Noun",
+      "ejemplo_es": "The son is at home.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "daughter",
+      "categoria": "Noun",
+      "ejemplo_es": "The daughter lives there.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "good (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The father is good.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "good (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The mother is good.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "tired (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The brother is tired.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "tired (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The sister is tired.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "young (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The son is young.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "young (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The daughter is young.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "old (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The gentleman is old.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "old (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The lady is old.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "big (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The house is big.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "big (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The family is big.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "small (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "I have a small dog.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "small (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "The book is small.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "acquaintance",
+      "categoria": "Noun",
+      "ejemplo_es": "He is an acquaintance of mine.",
+      "genero": "animate masculine"
+    }
+  ],
+  "glosario_extra": {
+    "můj": {
+      "traduccion": "my"
+    },
+    "moje": {
+      "traduccion": "my"
+    }
+  },
+  "frases": [
+    {
+      "es": "The father lives here.",
+      "es_alt": [
+        "Dad lives here."
+      ],
+      "nota": "Use of the verb bydlet in the 3rd person."
+    },
+    {
+      "es": "The mother lives at home.",
+      "es_alt": [
+        "Mom is at home."
+      ],
+      "nota": "Combination with 'doma'."
+    },
+    {
+      "es": "The brother lives there.",
+      "es_alt": [
+        "My brother lives over there."
+      ],
+      "nota": "Use of the adverb 'tam'."
+    },
+    {
+      "es": "The sister also lives here.",
+      "es_alt": [
+        "The sister lives here too."
+      ],
+      "nota": "Incorporation of the connector 'také'."
+    },
+    {
+      "es": "The family lives well.",
+      "es_alt": [
+        "The family is doing fine."
+      ],
+      "nota": "Basic phrase with rodina."
+    },
+    {
+      "es": "The father is good.",
+      "es_alt": [
+        "Dad is good."
+      ],
+      "nota": "Masculine adjective agreement."
+    },
+    {
+      "es": "The mother is good.",
+      "es_alt": [
+        "Mom is good."
+      ],
+      "nota": "Feminine adjective agreement."
+    },
+    {
+      "es": "The brother is tired.",
+      "es_alt": [
+        "My brother is tired."
+      ],
+      "nota": "Masculine state adjective."
+    },
+    {
+      "es": "The sister is tired.",
+      "es_alt": [
+        "My sister is tired."
+      ],
+      "nota": "Feminine state adjective."
+    },
+    {
+      "es": "Do you know him?",
+      "es_alt": [
+        "Do you know him?"
+      ],
+      "nota": "Use of the verb znát with a pronoun."
+    },
+    {
+      "es": "The son is young.",
+      "es_alt": [
+        "The boy is young."
+      ],
+      "nota": "Adjective to describe age."
+    },
+    {
+      "es": "The daughter is young.",
+      "es_alt": [
+        "The girl is young."
+      ],
+      "nota": "Feminine of mladý."
+    },
+    {
+      "es": "The house is big.",
+      "es_alt": [
+        "The building is big."
+      ],
+      "nota": "Description of objects."
+    },
+    {
+      "es": "The family is big.",
+      "es_alt": [
+        "It's a big family."
+      ],
+      "nota": "Feminine of velký."
+    },
+    {
+      "es": "The father knows the gentleman.",
+      "es_alt": [
+        "Dad knows the gentleman."
+      ],
+      "nota": "Subject, verb, and object."
+    },
+    {
+      "es": "The mother knows the lady.",
+      "es_alt": [
+        "Mom knows the lady."
+      ],
+      "nota": "Knowing in the feminine."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for otec ('the father')",
+      "solucion_es": "The father lives here.",
+      "nota_gramatical": "Third person singular for the father."
+    },
+    {
+      "prompt": "Conjugate for matka ('the mother')",
+      "solucion_es": "The mother lives there.",
+      "nota_gramatical": "Third person singular."
+    },
+    {
+      "prompt": "Conjugate for ty ('you')",
+      "solucion_es": "Do you know him?",
+      "nota_gramatical": "Second person singular of znát."
+    },
+    {
+      "prompt": "Conjugate for já ('I')",
+      "solucion_es": "I know him.",
+      "nota_gramatical": "First person singular of znát."
+    },
+    {
+      "prompt": "Conjugate for bratr ('the brother')",
+      "solucion_es": "The brother knows the gentleman.",
+      "nota_gramatical": "Third person singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negative",
+      "solucion_es": "The father does not live here.",
+      "nota_gramatical": "The prefix ne- is added to the verb.",
+      "version_nativa_es": "The father doesn't live here."
+    },
+    {
+      "etiqueta": "Masculine → Feminine",
+      "orden": "Change to feminine (sestra)",
+      "solucion_es": "The sister is tired.",
+      "nota_gramatical": "Change from unavený to unavená."
+    },
+    {
+      "etiqueta": "Masculine → Feminine",
+      "orden": "Change to feminine (dcera)",
+      "solucion_es": "The daughter is young.",
+      "nota_gramatical": "Change from mladý to mladá."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negative",
+      "solucion_es": "The house is not big.",
+      "nota_gramatical": "Use of není for negation with the verb to be."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I live here.",
+          "pista_es": "bydlet (I)"
+        },
+        {
+          "prompt_es": "You live here.",
+          "pista_es": "bydlet (you)"
+        },
+        {
+          "prompt_es": "He lives here.",
+          "pista_es": "bydlet (he)"
+        },
+        {
+          "prompt_es": "He doesn't live here.",
+          "pista_es": "bydlet (negative)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You talk with an acquaintance about where your family members live.",
+    "ejemplo_nativo_es": "The father lives here and the brother is tired.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mention that your father lives here."
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that your mother lives there."
+      },
+      {
+        "id": "m3",
+        "texto": "Indicate that your brother is tired."
+      }
+    ]
+  }
+}

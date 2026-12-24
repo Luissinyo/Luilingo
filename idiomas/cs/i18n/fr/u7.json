@@ -1,0 +1,399 @@
+{
+  "etapa_titulo": "Étape 1 : Kit de conversation de base",
+  "titulo": "Unité 7 : Aller à pied, en transport et lieux",
+  "descripcion": "Apprenez à différencier le mouvement à pied (jít) ou en transport (jet) et les destinations.",
+  "teoria": {
+    "regla_clave": "Le tchèque distingue si vous vous déplacez à pied (jít) ou en véhicule (jet). De plus, les lieux nécessitent souvent la préposition 'do' avec le génitif (pour entrer) ou 'na' (pour les surfaces ou événements).",
+    "reglas_bloque": [
+      {
+        "titulo": "Mouvement à pied (jít)",
+        "formula": "jít + destination (do + génitif)",
+        "ejemplos": [
+          "Jdu do obchodu. (Je vais au magasin à pied.)",
+          "Jdu domů. (Je rentre à la maison.)"
+        ],
+        "excepcion": "domů (à la maison) ne prend pas de préposition."
+      },
+      {
+        "titulo": "Mouvement en transport (jet)",
+        "formula": "jet + véhicule ou destination (do / na)",
+        "ejemplos": [
+          "Jedu autem do práce. (Je vais au travail en voiture.)",
+          "Jedu na nádraží. (Je vais à la gare en transport.)"
+        ],
+        "excepcion": "jet s'utilise pour n'importe quel véhicule (voiture, train, bus)."
+      },
+      {
+        "titulo": "Destinations urbaines et quotidiennes",
+        "formula": "do / na + lieu au cas approprié",
+        "ejemplos": [
+          "Jdu do školy. (Je vais à l'école.)",
+          "Jedu na letiště. (Je vais à l'aéroport.)"
+        ],
+        "excepcion": "Certains endroits utilisent 'na' au lieu de 'do' par tradition idiomatique."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "où"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "aller à pied",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "Ono (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "aller en transport",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "Ono (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "aller à pied",
+      "categoria": "Verbe"
+    },
+    {
+      "traduccion": "aller en transport",
+      "categoria": "Verbe"
+    },
+    {
+      "traduccion": "où",
+      "categoria": "Pronom"
+    },
+    {
+      "traduccion": "à la maison",
+      "categoria": "Adverbe"
+    },
+    {
+      "traduccion": "magasin",
+      "categoria": "Nom",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "gare",
+      "categoria": "Nom",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "bus",
+      "categoria": "Nom",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "train",
+      "categoria": "Nom",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "ville",
+      "categoria": "Nom",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "école",
+      "categoria": "Nom",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "hôpital",
+      "categoria": "Nom",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "restaurant",
+      "categoria": "Nom",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "café",
+      "categoria": "Nom",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "hôtel",
+      "categoria": "Nom",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "rue",
+      "categoria": "Nom",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "parc",
+      "categoria": "Nom",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "aéroport",
+      "categoria": "Nom",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "centre",
+      "categoria": "Nom",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "loin",
+      "categoria": "Adverbe"
+    },
+    {
+      "traduccion": "près",
+      "categoria": "Adverbe"
+    }
+  ],
+  "glosario_extra": {
+    "tramvaj": {
+      "traduccion": "tramway"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je rentre à la maison à pied.",
+      "es_alt": [
+        "Je rentre chez moi à pied."
+      ],
+      "nota": "Utilisation de base de jít pour y aller à pied."
+    },
+    {
+      "es": "Où vas-tu à pied ?",
+      "es_alt": [
+        "Où vas-tu en marchant ?"
+      ],
+      "nota": "Question fréquente dans la rue."
+    },
+    {
+      "es": "Je vais au magasin.",
+      "es_alt": [
+        "Je vais au magasin à pied."
+      ],
+      "nota": "do + génitif pour entrer dans un lieu."
+    },
+    {
+      "es": "Je vais à la gare en transport.",
+      "es_alt": [
+        "Je vais à la gare."
+      ],
+      "nota": "na + accusatif/locatif pour les gares ou surfaces."
+    },
+    {
+      "es": "Le bus roule.",
+      "es_alt": [
+        "Le bus est en mouvement."
+      ],
+      "nota": "Utilisation du verbe jet pour les véhicules."
+    },
+    {
+      "es": "Je vais en bus en ville.",
+      "es_alt": [
+        "Je vais en ville en bus."
+      ],
+      "nota": "Moyen de transport à l'instrumental (-em)."
+    },
+    {
+      "es": "Je vais à l'école à pied.",
+      "es_alt": [
+        "Je vais au collège."
+      ],
+      "nota": "Destination scolaire."
+    },
+    {
+      "es": "Je vais au travail.",
+      "nota": "práce était déjà connu."
+    },
+    {
+      "es": "Le train va à Prague.",
+      "es_alt": [
+        "Le train se dirige vers Prague."
+      ],
+      "nota": "Destinations longue distance."
+    },
+    {
+      "es": "J'y vais en voiture.",
+      "es_alt": [
+        "Je conduis."
+      ],
+      "nota": "auto connu préalablement."
+    },
+    {
+      "es": "Est-ce loin ?",
+      "es_alt": [
+        "C'est loin ?"
+      ],
+      "nota": "Demander la distance."
+    },
+    {
+      "es": "Ce n'est pas loin, c'est près.",
+      "es_alt": [
+        "Ce n'est pas très loin, c'est tout près."
+      ],
+      "nota": "Combinaison de daleko et blízko."
+    },
+    {
+      "es": "Je vais à l'hôpital.",
+      "es_alt": [
+        "Je me dirige vers l'hôpital à pied."
+      ],
+      "nota": "Destination médicale."
+    },
+    {
+      "es": "Je vais à l'aéroport.",
+      "es_alt": [
+        "Je vais vers l'aéroport en transport."
+      ],
+      "nota": "letistě utilise la préposition na."
+    },
+    {
+      "es": "Je vais au parc.",
+      "es_alt": [
+        "Je vais me promener au parc."
+      ],
+      "nota": "Loisir en plein air."
+    },
+    {
+      "es": "Où allons-nous en transport ?",
+      "es_alt": [
+        "Où nous dirigeons-nous en voiture/bus ?"
+      ],
+      "nota": "Question au pluriel avec jet."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'je' avec jít ('aller à pied')",
+      "solucion_es": "Je vais au magasin à pied.",
+      "nota_gramatical": "Première personne du singulier de jít."
+    },
+    {
+      "prompt": "Conjugue pour 'tu' avec jet ('aller en transport')",
+      "solucion_es": "Où vas-tu en transport ?",
+      "nota_gramatical": "Deuxième personne du singulier de jet."
+    },
+    {
+      "prompt": "Conjugue pour 'nous' avec jít ('aller à pied')",
+      "solucion_es": "Nous rentrons à la maison à pied.",
+      "nota_gramatical": "Première personne du pluriel de jít."
+    },
+    {
+      "prompt": "Conjugue pour 'il' avec jet ('aller en transport')",
+      "solucion_es": "Le train va à Prague.",
+      "nota_gramatical": "Troisième personne du singulier de jet."
+    },
+    {
+      "prompt": "Conjugue pour 'ils' avec jít ('aller à pied')",
+      "solucion_es": "Ils vont à l'école à pied.",
+      "nota_gramatical": "Troisième personne du pluriel de jít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer à la forme négative",
+      "solucion_es": "Je ne vais pas au magasin à pied.",
+      "nota_gramatical": "Ajout du préfixe ne- au verbe jdu.",
+      "version_nativa_es": "Je ne vais nulle part."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Passer à la première personne du pluriel",
+      "solucion_es": "Nous y allons en bus.",
+      "nota_gramatical": "Passage de jedu à jedeme."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer à la forme négative",
+      "solucion_es": "Ce n'est pas loin.",
+      "nota_gramatical": "Utilisation de není pour la négation de je."
+    },
+    {
+      "etiqueta": "Tu → Vous",
+      "orden": "Changer le sujet à vous",
+      "solucion_es": "Où allez-vous à pied ?",
+      "nota_gramatical": "Passage de jdeš à jdete."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je rentre à la maison à pied",
+          "pista_es": "je / jít"
+        },
+        {
+          "prompt_es": "Où vas-tu à pied ?",
+          "pista_es": "tu / jít"
+        },
+        {
+          "prompt_es": "Nous rentrons à la maison à pied",
+          "pista_es": "nous / jít"
+        },
+        {
+          "prompt_es": "Je ne rentre pas à la maison à pied",
+          "pista_es": "négatif"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans la rue et demandez votre chemin vers un lieu ainsi que le moyen de transport approprié.",
+    "ejemplo_nativo_es": "Je vais au centre en bus, ce n'est pas loin.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez où va votre interlocuteur."
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez que vous allez au centre en bus."
+      },
+      {
+        "id": "m3",
+        "texto": "Demandez si c'est loin."
+      }
+    ]
+  }
+}

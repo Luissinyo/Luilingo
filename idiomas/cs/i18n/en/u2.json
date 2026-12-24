@@ -1,0 +1,434 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 2: Introducing yourself, negation and asking questions",
+  "descripcion": "Learn how to introduce yourself, negate actions, and ask basic questions in Czech.",
+  "teoria": {
+    "regla_clave": "In Czech, negation is formed by adding the prefix ne- directly to the verb. To introduce ourselves we use the verb jmenovat se, where the personal pronoun is usually omitted.",
+    "reglas_bloque": [
+      {
+        "titulo": "Basic negation with ne-",
+        "formula": "ne- + verb (e.g. nejsem, není)",
+        "ejemplos": [
+          "Nejsem doma (I am not at home)",
+          "Není tady (He/she is not here)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "How to introduce yourself",
+        "formula": "jmenuju se + name",
+        "ejemplos": [
+          "Jmenuju se Petr (My name is Petr)",
+          "Jmenuješ se tak? (Is that your name?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Direct questions",
+        "formula": "interrogative pronoun + verb",
+        "ejemplos": [
+          "Kdo jsi? (Who are you?)",
+          "Odkud jsi? (Where are you from?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "but"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to be",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I am ready."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "You are here."
+        },
+        {
+          "persona": "On/ona/ono (he/she/it)",
+          "ejemplo_es": "He/she is at home."
+        },
+        {
+          "persona": "Negative: Já",
+          "ejemplo_es": "I am not there."
+        },
+        {
+          "persona": "Negative: Ty",
+          "ejemplo_es": "You are not here."
+        },
+        {
+          "persona": "Negative: On/ona/ono",
+          "ejemplo_es": "He/she is not at home."
+        }
+      ]
+    },
+    {
+      "traduccion": "to be named",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "My name is Anna."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Is your name Petr?"
+        },
+        {
+          "persona": "On/ona (he/she)",
+          "ejemplo_es": "His/her name is Pavel."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "sir / gentleman",
+      "categoria": "Noun",
+      "ejemplo_es": "This gentleman is very kind.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "madam / lady",
+      "categoria": "Noun",
+      "ejemplo_es": "Good morning, madam.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "how",
+      "categoria": "Pronoun",
+      "ejemplo_es": "How are you?"
+    },
+    {
+      "traduccion": "also",
+      "categoria": "Adverb",
+      "ejemplo_es": "Me too."
+    },
+    {
+      "traduccion": "well",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am doing well."
+    },
+    {
+      "traduccion": "badly",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am not doing badly."
+    },
+    {
+      "traduccion": "excuse me",
+      "categoria": "Expression",
+      "ejemplo_es": "Excuse me, who are you?"
+    },
+    {
+      "traduccion": "name",
+      "categoria": "Noun",
+      "ejemplo_es": "What is his/her name?",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "last name / surname",
+      "categoria": "Noun",
+      "ejemplo_es": "My last name.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "person",
+      "categoria": "Noun",
+      "ejemplo_es": "You are a good person.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "friend",
+      "categoria": "Noun",
+      "ejemplo_es": "Here is the friend.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "colleague",
+      "categoria": "Noun",
+      "ejemplo_es": "He is a colleague.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "where from",
+      "categoria": "Pronoun",
+      "ejemplo_es": "Where are you from?"
+    },
+    {
+      "traduccion": "right here",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am right here."
+    },
+    {
+      "traduccion": "tomorrow",
+      "categoria": "Adverb",
+      "ejemplo_es": "Tomorrow at home."
+    },
+    {
+      "traduccion": "today",
+      "categoria": "Adverb",
+      "ejemplo_es": "Today I am here."
+    },
+    {
+      "traduccion": "now",
+      "categoria": "Adverb",
+      "ejemplo_es": "Now I am not at home."
+    },
+    {
+      "traduccion": "maybe",
+      "categoria": "Adverb",
+      "ejemplo_es": "Maybe yes."
+    },
+    {
+      "traduccion": "nothing",
+      "categoria": "Pronoun",
+      "ejemplo_es": "It's nothing / Never mind."
+    },
+    {
+      "traduccion": "everything",
+      "categoria": "Pronoun",
+      "ejemplo_es": "Everything is in order."
+    }
+  ],
+  "glosario_extra": {
+    "mám": {
+      "traduccion": "I have"
+    }
+  },
+  "frases": [
+    {
+      "es": "I am not at home.",
+      "es_alt": [
+        "I am not currently at home."
+      ],
+      "nota": "Basic negation with the verb být.",
+      "nativa_es": "I am not at home."
+    },
+    {
+      "es": "He/she is not here.",
+      "es_alt": [
+        "He/she is not to be found here."
+      ],
+      "nota": "Use of není for the third person.",
+      "nativa_es": "He/she is not around here."
+    },
+    {
+      "es": "Aren't you at home?",
+      "es_alt": [
+        "Are you not at home?"
+      ],
+      "nota": "Question with negation in the second person.",
+      "nativa_es": "Aren't you at home?"
+    },
+    {
+      "es": "Good morning, sir.",
+      "es_alt": [
+        "Hello, sir."
+      ],
+      "nota": "Formal vocative with pan.",
+      "nativa_es": "Good morning, sir."
+    },
+    {
+      "es": "I am doing well.",
+      "es_alt": [
+        "Things are going well for me."
+      ],
+      "nota": "Common response to how are you.",
+      "nativa_es": "I am doing well."
+    },
+    {
+      "es": "My name is Petr.",
+      "es_alt": [
+        "My name is Petr."
+      ],
+      "nota": "Basic personal introduction.",
+      "nativa_es": "My name is Petr."
+    },
+    {
+      "es": "Is your name Anna?",
+      "es_alt": [
+        "Is Anna your name?"
+      ],
+      "nota": "Name question in the second person.",
+      "nativa_es": "Is your name Anna?"
+    },
+    {
+      "es": "My name is Pavel.",
+      "es_alt": [
+        "My name is Pavel."
+      ],
+      "nota": "A slightly more formal variant.",
+      "nativa_es": "My name is Pavel."
+    },
+    {
+      "es": "You are my friend.",
+      "es_alt": [
+        "You are my friend."
+      ],
+      "nota": "Combination with person vocabulary.",
+      "nativa_es": "You are my friend."
+    },
+    {
+      "es": "He is my colleague.",
+      "es_alt": [
+        "He is a colleague of mine."
+      ],
+      "nota": "Use of the third person with je.",
+      "nativa_es": "He is my colleague."
+    },
+    {
+      "es": "Who are you?",
+      "es_alt": [
+        "Who might you be?"
+      ],
+      "nota": "Direct identity question.",
+      "nativa_es": "Who are you?"
+    },
+    {
+      "es": "Where are you from?",
+      "es_alt": [
+        "Where do you come from?"
+      ],
+      "nota": "Origin question.",
+      "nativa_es": "Where are you from?"
+    },
+    {
+      "es": "I am not at home now.",
+      "es_alt": [
+        "I am not at home right now."
+      ],
+      "nota": "Combination of time and negation.",
+      "nativa_es": "I am not at home now."
+    },
+    {
+      "es": "Everything is in order.",
+      "es_alt": [
+        "Everything is going well."
+      ],
+      "nota": "Very useful set phrase.",
+      "nativa_es": "Everything is in order."
+    },
+    {
+      "es": "Maybe yes, maybe no.",
+      "es_alt": [
+        "Perhaps yes, perhaps no."
+      ],
+      "nota": "Use of adverbs of doubt.",
+      "nativa_es": "Perhaps yes, perhaps no."
+    },
+    {
+      "es": "It's nothing.",
+      "es_alt": [
+        "There is nothing."
+      ],
+      "nota": "Quick response to brush something off.",
+      "nativa_es": "It's nothing."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate to negate in the first person ('I am not')",
+      "solucion_es": "I am not at home.",
+      "nota_gramatical": "Nejsem is used for the first person singular in the negative."
+    },
+    {
+      "prompt": "Conjugate for the second person negative ('you are not')",
+      "solucion_es": "You are not here.",
+      "nota_gramatical": "Nejsi is the negative form for ty."
+    },
+    {
+      "prompt": "Conjugate for the third person negative ('he/she/it is not')",
+      "solucion_es": "He/she is not there.",
+      "nota_gramatical": "Není is used for he, she, or it in the negative."
+    },
+    {
+      "prompt": "Conjugate to introduce yourself in the first person ('my name is')",
+      "solucion_es": "My name is Anna.",
+      "nota_gramatical": "Jmenuju se is the standard colloquial form to state one's name."
+    },
+    {
+      "prompt": "Conjugate to ask for a name in the second person ('your name is')",
+      "solucion_es": "Is your name Petr?",
+      "nota_gramatical": "Jmenuješ se corresponds to the pronoun ty."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change it to negative",
+      "solucion_es": "I am not at home.",
+      "nota_gramatical": "The prefix ne- is added to the verb jsem to get nejsem.",
+      "version_nativa_es": "I am not at home."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change it to negative",
+      "solucion_es": "He/she is not here.",
+      "nota_gramatical": "The third person je changes to není in the negative.",
+      "version_nativa_es": "He/she is not around here."
+    },
+    {
+      "etiqueta": "Affirmative 1st person → Question 2nd person",
+      "orden": "Change it to a question for the second person",
+      "solucion_es": "Is your name Petr?",
+      "nota_gramatical": "The verb ending changes to -ješ se.",
+      "version_nativa_es": "Is your name Petr?"
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change it to negative",
+      "solucion_es": "You are not at home.",
+      "nota_gramatical": "The verb jsi turns into nejsi.",
+      "version_nativa_es": "Aren't you at home?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I am here",
+          "pista_es": "Affirmative 1st person",
+          "version_nativa_es": "I am here"
+        },
+        {
+          "prompt_es": "I am not here",
+          "pista_es": "Negative 1st person",
+          "version_nativa_es": "I am not here"
+        },
+        {
+          "prompt_es": "You are not here",
+          "pista_es": "Negative 2nd person",
+          "version_nativa_es": "You are not here"
+        },
+        {
+          "prompt_es": "He/she is not here",
+          "pista_es": "Negative 3rd person",
+          "version_nativa_es": "He/she is not here"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You run into someone you know on the street and briefly greet each other.",
+    "ejemplo_nativo_es": "Good morning, my name is Petr. I am doing well, everything is in order.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet and say what your name is"
+      },
+      {
+        "id": "m2",
+        "texto": "Ask how they are and state that everything is fine"
+      }
+    ]
+  }
+}

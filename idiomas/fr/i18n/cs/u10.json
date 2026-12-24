@@ -1,0 +1,449 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační kit",
+  "titulo": "Lekce 10: Přivlastňovací zájmena a rodina",
+  "descripcion": "Zvládni přivlastňovací přídavná jména a přirozeně popisuj členy své rodiny.",
+  "teoria": {
+    "regla_clave": "Přivlastňovací přídavná jména ve francouzštině se shodují v rodě a čísle s vlastněnou věcí, nikoli s vlastníkem. Před podstatnými jmény ženského rodu začínajícími samohláskou nebo nemým h se používají mon, ton, son, aby se předešlo hiátu.",
+    "reglas_bloque": [
+      {
+        "titulo": "Přivlastňovací zájmena 1. osoby (mon, ma, mes)",
+        "formula": "mon (masc.) / ma (fem.) / mes (množné číslo) + podstatné jméno",
+        "ejemplos": [
+          "C'est mon père. (Je to můj otec.)",
+          "C'est ma mère. (Je to má matka.)"
+        ],
+        "excepcion": "Před samohláskou v ženském rodě použij mon: mon amie."
+      },
+      {
+        "titulo": "Přivlastňovací zájmena 2. a 3. osoby",
+        "formula": "ton/ta/tes (tvůj) a son/sa/ses (jeho/její)",
+        "ejemplos": [
+          "Où est ton frère? (Kde je tvůj bratr?)",
+          "C'est sa sœur. (Je to jeho/její sestra.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Přivlastňovací zájmena v množném čísle a slovesa žití",
+        "formula": "notre/nos, votre/vos, leur/leurs + vivre",
+        "ejemplos": [
+          "Notre famille habite ici. (Naše rodina žije tady.)",
+          "Ils vivent avec nous. (Oni žijí s námi.)"
+        ],
+        "excepcion": "notre a votre se nemění podle rodu, pouze podle čísla (nos, vos)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "také"
+      },
+      {
+        "funcion": "s"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "mít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)",
+          "ejemplo_es": "Mám velkou rodinu."
+        },
+        {
+          "persona": "Tu (ty)",
+          "ejemplo_es": "Máš bratra."
+        },
+        {
+          "persona": "Il / Elle (on / ona)",
+          "ejemplo_es": "On má sestru."
+        },
+        {
+          "persona": "Nous (my)",
+          "ejemplo_es": "Máme děti."
+        },
+        {
+          "persona": "Vous (vy)",
+          "ejemplo_es": "Máte hezký dům."
+        },
+        {
+          "persona": "Ils / Elles (oni / ony)",
+          "ejemplo_es": "Oni mají rodiče."
+        }
+      ]
+    },
+    {
+      "traduccion": "žít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "Je (já)",
+          "ejemplo_es": "Žiji v Paříži."
+        },
+        {
+          "persona": "Tu (ty)",
+          "ejemplo_es": "Žiješ tady."
+        },
+        {
+          "persona": "Il / Elle (on / ona)",
+          "ejemplo_es": "On žije se svou rodinou."
+        },
+        {
+          "persona": "Nous (my)",
+          "ejemplo_es": "Žijeme spolu."
+        },
+        {
+          "persona": "Vous (vy)",
+          "ejemplo_es": "Žijete dobře."
+        },
+        {
+          "persona": "Ils / Elles (oni / ony)",
+          "ejemplo_es": "Oni žijí daleko."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "otec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj otec je tady.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "matka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje matka je velmi laskavá.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "bratr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám bratra.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "sestra",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to moje sestra.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "rodina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje rodina je tady.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "dítě / syn",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to můj syn.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "představit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci představit svého otce."
+    },
+    {
+      "traduccion": "rodič / příbuzný",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj příbuzný mi dal radu.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "syn",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to můj syn.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "dcera / slečna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to moje dcera.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "dědeček",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj dědeček je starý.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "babička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje babička je laskavá.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "strýc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to můj strýc.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "teta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to moje teta.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "bratranec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj bratranec žije tady.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "sestřenice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje sestřenice je Francouzka.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "manžel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to její manžel.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "žena / manželka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to jeho manželka.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "žít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci žít tady."
+    },
+    {
+      "traduccion": "lidé",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tady jsou lidé.",
+      "genero": "mužský rod"
+    }
+  ],
+  "glosario_extra": {
+    "gentille": {
+      "traduccion": "laskavá"
+    },
+    "vieux": {
+      "traduccion": "starý"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je to můj otec.",
+      "es_alt": [
+        "Tohle je můj otec."
+      ],
+      "nota": "Použití mon s podstatným jménem mužského rodu."
+    },
+    {
+      "es": "Je to má matka.",
+      "es_alt": [
+        "Tohle je má matka."
+      ],
+      "nota": "Použití ma s podstatným jménem ženského rodu."
+    },
+    {
+      "es": "Mám bratra a sestru.",
+      "es_alt": [
+        "Mám bratra a sestru."
+      ],
+      "nota": "Kombinace slovesa avoir s rodinnou slovní zásobou."
+    },
+    {
+      "es": "Moje rodina je tady.",
+      "es_alt": [
+        "Moje rodina se nachází tady."
+      ],
+      "nota": "Podstatné jméno ženského rodu jednotného čísla."
+    },
+    {
+      "es": "Chci představit svého syna.",
+      "es_alt": [
+        "Chci představit své dítě."
+      ],
+      "nota": "Sloveso představit s přivlastňovacím zájmenem."
+    },
+    {
+      "es": "Kde je tvůj bratr?",
+      "es_alt": [
+        "Kde pak je tvůj bratr?"
+      ],
+      "nota": "Použití přivlastňovacího zájmena ton.",
+      "nativa_es": "Kde je tvůj bratr?"
+    },
+    {
+      "es": "Je to její sestra.",
+      "es_alt": [
+        "Tohle je její sestra."
+      ],
+      "nota": "Použití přivlastňovacího zájmena sa."
+    },
+    {
+      "es": "Moji rodiče jsou tady.",
+      "es_alt": [
+        "Moji rodiče jsou zde."
+      ],
+      "nota": "Množné číslo mes s parents."
+    },
+    {
+      "es": "Můj dědeček je velmi starý.",
+      "es_alt": [
+        "Můj dědeček je moc starý."
+      ],
+      "nota": "Přídavné jméno grand-père s mon."
+    },
+    {
+      "es": "Je to můj strýc a moje teta.",
+      "es_alt": [
+        "Tohle je můj strýc a moje teta."
+      ],
+      "nota": "Kombinované použití mon a ma."
+    },
+    {
+      "es": "Žiji se svou rodinou.",
+      "es_alt": [
+        "Bydlím se svou rodinou."
+      ],
+      "nota": "Sloveso vivre s předložkou avec.",
+      "nativa_es": "Žiji s rodinou."
+    },
+    {
+      "es": "Můj bratranec žije v Paříži.",
+      "es_alt": [
+        "Můj bratranec bydlí v Paříži."
+      ],
+      "nota": "Propojení rodinné slovní zásoby s habiter."
+    },
+    {
+      "es": "Je to její manžel.",
+      "es_alt": [
+        "Tohle je její manžel."
+      ],
+      "nota": "Přivlastňovací zájmeno son s mari."
+    },
+    {
+      "es": "Jeho žena je Francouzka.",
+      "es_alt": [
+        "Jeho manželka je Francouzka."
+      ],
+      "nota": "Použití sa s femme."
+    },
+    {
+      "es": "Žijeme spolu.",
+      "es_alt": [
+        "Bydlíme spolu."
+      ],
+      "nota": "Časování nous vivons."
+    },
+    {
+      "es": "Mám také sestřenici.",
+      "es_alt": [
+        "Též mám sestřenici."
+      ],
+      "nota": "Použití konektoru aussi."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro 'je' ('mít')",
+      "solucion_es": "Mám velkou rodinu.",
+      "nota_gramatical": "Povinná elize: Je + ai = J'ai."
+    },
+    {
+      "prompt": "Časuj pro 'tu' ('mít')",
+      "solucion_es": "Máš bratra.",
+      "nota_gramatical": "Druhá osoba jednotného čísla slovesa avoir."
+    },
+    {
+      "prompt": "Časuj pro 'il' ('mít')",
+      "solucion_es": "On má sestru.",
+      "nota_gramatical": "Třetí osoba jednotného čísla bez s."
+    },
+    {
+      "prompt": "Časuj pro 'je' ('žít')",
+      "solucion_es": "Žiji s rodinou.",
+      "nota_gramatical": "První osoba jednotného čísla slovesa vivre."
+    },
+    {
+      "prompt": "Časuj pro 'nous' ('žít')",
+      "solucion_es": "Žijeme spolu.",
+      "nota_gramatical": "První osoba množného čísla s koncovkou -ons."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Změna přivlastňovacího zájmena",
+      "orden": "Změň přivlastňovací zájmeno na 'tu' (tvůj otec)",
+      "solucion_es": "Je to tvůj otec.",
+      "nota_gramatical": "Nahrazení mon za ton.",
+      "version_nativa_es": "Je to tvůj otec."
+    },
+    {
+      "etiqueta": "Změna přivlastňovacího zájmena",
+      "orden": "Změň přivlastňovací zájmeno na jeho 'su' (jeho matka)",
+      "solucion_es": "Je to jeho matka.",
+      "nota_gramatical": "Nahrazení ma za sa.",
+      "version_nativa_es": "Je to jeho matka."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Převeď větu do množného čísla (Moji bratré jsou tady)",
+      "solucion_es": "Moji bratré jsou tady.",
+      "nota_gramatical": "Mon se mění na mes a k frère se přidá s.",
+      "version_nativa_es": "Moji bratré jsou tady."
+    },
+    {
+      "etiqueta": "Kladná věta → Záporná věta",
+      "orden": "Udělej větu zápornou (Nemám bratra)",
+      "solucion_es": "Nemám bratra.",
+      "nota_gramatical": "Použití ne... pas s elizou.",
+      "version_nativa_es": "Nemám bratra."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná smršť – pokaždé změň tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Mám otce.",
+          "pista_es": "je / avoir"
+        },
+        {
+          "prompt_es": "Máš otce.",
+          "pista_es": "tu / avoir"
+        },
+        {
+          "prompt_es": "On má otce.",
+          "pista_es": "il / avoir"
+        },
+        {
+          "prompt_es": "Máme otce.",
+          "pista_es": "nous / avoir"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Mluvíš s novým kamarádem o členech své rodiny a o tom, kde žijí.",
+    "ejemplo_nativo_es": "Ahoj! Mám velkou rodinu. Můj otec a moje matka tady žijí se mnou.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pozdrav a zmiň se, že máš velkou rodinu."
+      },
+      {
+        "id": "m2",
+        "texto": "Představ svého otce a svou matku pomocí přivlastňovacích zájmen."
+      },
+      {
+        "id": "m3",
+        "texto": "Naznač, že s nimi žiješ."
+      }
+    ]
+  }
+}

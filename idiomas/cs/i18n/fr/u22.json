@@ -1,0 +1,376 @@
+{
+  "etapa_titulo": "Phase 2 : Extension du vocabulaire et monde réel",
+  "titulo": "Unité 22 : Santé, corps et pharmacie",
+  "descripcion": "Parties du corps, exprimer la douleur (bolí mě hlava), symptômes fréquents et demander de l'aide à la pharmacie.",
+  "teoria": {
+    "regla_clave": "Pour dire que vous avez mal à quelque chose en tchèque, utilisez : Bolí + pronom à l'accusatif (mě/tě/ho/ji) + partie du corps (Bolí mě hlava).",
+    "reglas_bloque": [
+      {
+        "titulo": "Exprimer la douleur avec bolet",
+        "formula": "Bolí mě + partie du corps (sing. ou pl.)",
+        "ejemplos": [
+          "Bolí mě hlava. (J'ai mal à la tête.)",
+          "Bolí mě záda. (J'ai mal au dos.)"
+        ],
+        "excepcion": "Bolet utilise 'bolí' aussi bien pour le singulier que pour le pluriel (hlava / záda / zuby)."
+      },
+      {
+        "titulo": "Comment vous vous sentez : cítit se",
+        "formula": "cítím se + adverbe (dobře / špatně / slabě)",
+        "ejemplos": [
+          "Cítím se špatně. (Je me sens mal.)",
+          "Už se cítím lépe. (Je me sens déjà mieux.)"
+        ],
+        "excepcion": "Rappelez-vous que 'se' se place toujours en 2e position : 'Dnes se cítím lépe'."
+      },
+      {
+        "titulo": "À la pharmacie (lékárna)",
+        "formula": "Potřebuju lék na + accusatif (kašel / teplotu)",
+        "ejemplos": [
+          "Máte něco na bolest hlavy? (Avez-vous quelque chose pour le mal de tête ?)",
+          "Musím odpočívat. (Je dois me reposer.)"
+        ],
+        "excepcion": "'Lék' (médicament) et 'lékař' (médecin) partagent la même racine."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "conséquence"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "avoir mal",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "on/ona/ono (3e sg.)"
+        },
+        {
+          "persona": "oni (3e pl.)"
+        }
+      ]
+    },
+    {
+      "traduccion": "se sentir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "já (je)"
+        },
+        {
+          "persona": "ty (tu)"
+        },
+        {
+          "persona": "on/ona (il/elle)"
+        },
+        {
+          "persona": "my (nous)"
+        }
+      ]
+    },
+    {
+      "traduccion": "se reposer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "já (je)"
+        },
+        {
+          "persona": "ty (tu)"
+        },
+        {
+          "persona": "on/ona (il/elle)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "tête",
+      "categoria": "Nom",
+      "ejemplo_es": "Aujourd'hui, j'ai mal à la tête.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "gorge / cou",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai mal à la gorge.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "dos",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai mal au dos après le travail.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "estomac / ventre",
+      "categoria": "Nom",
+      "ejemplo_es": "Le petit garçon a mal au ventre.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "main / bras",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma main est froide.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "jambe / pied",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai mal à la jambe droite.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "dent / molaire",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai mal à une dent.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "fièvre",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai une forte fièvre — la fièvre est forte.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "rhume / nez qui coule",
+      "categoria": "Nom",
+      "ejemplo_es": "C'est juste un léger rhume.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "toux",
+      "categoria": "Nom",
+      "ejemplo_es": "Je tousse beaucoup.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "médicament / médecine",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin d'un bon médicament.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "thermomètre",
+      "categoria": "Nom",
+      "ejemplo_es": "Tu as un thermomètre à la maison ?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "médecin",
+      "categoria": "Nom",
+      "ejemplo_es": "Le médecin dit que je dois rester au lit.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "cabinet médical",
+      "categoria": "Nom",
+      "ejemplo_es": "Le cabinet ouvre à partir de huit heures.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "santé",
+      "categoria": "Nom",
+      "ejemplo_es": "La santé est la chose la plus importante.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "malade",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Aujourd'hui, je suis un peu malade.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "sain",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je suis déjà complètement guéri.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "tousser",
+      "categoria": "Verbe",
+      "ejemplo_es": "La nuit, je dois tousser tout le temps."
+    },
+    {
+      "traduccion": "douleur",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai une forte douleur au dos.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "c'est pourquoi",
+      "categoria": "Connecteur",
+      "ejemplo_es": "Je suis malade, c'est pourquoi je me repose à la maison."
+    }
+  ],
+  "glosario_extra": {
+    "lépe": {
+      "traduccion": "mieux (adv.)"
+    },
+    "silný": {
+      "traduccion": "fort"
+    }
+  },
+  "frases": [
+    {
+      "es": "J'ai mal à la tête.",
+      "es_alt": [
+        "J'ai un mal de tête."
+      ]
+    },
+    {
+      "es": "J'ai mal à la gorge et je tousse.",
+      "es_alt": [
+        "J'ai mal à la gorge et la toux."
+      ]
+    },
+    {
+      "es": "Comment te sens-tu aujourd'hui ?",
+      "es_alt": [
+        "Comment vas-tu aujourd'hui ?"
+      ]
+    },
+    {
+      "es": "Je me sens un peu malade.",
+      "es_alt": [
+        "Je ne me sens pas très bien."
+      ]
+    },
+    {
+      "es": "Je me sens déjà mieux."
+    },
+    {
+      "es": "Où y a-t-il une pharmacie par ici ?",
+      "es_alt": [
+        "Où est la pharmacie ?"
+      ]
+    },
+    {
+      "es": "J'ai besoin d'un médicament pour la toux.",
+      "es_alt": [
+        "J'ai besoin d'un médicament contre la toux."
+      ]
+    },
+    {
+      "es": "Je suis enrhumé, c'est pourquoi je reste à la maison.",
+      "es_alt": [
+        "Je suis enrhumé et c'est pourquoi je reste chez moi."
+      ]
+    },
+    {
+      "es": "J'ai mal au dos après un long travail.",
+      "es_alt": [
+        "J'ai mal au dos après avoir travaillé longtemps."
+      ]
+    },
+    {
+      "es": "Je dois beaucoup me reposer aujourd'hui.",
+      "es_alt": [
+        "Il faut que je me repose pas mal aujourd'hui."
+      ]
+    },
+    {
+      "es": "Le médecin est à l'hôpital.",
+      "es_alt": [
+        "Le docteur est à l'hôpital."
+      ]
+    },
+    {
+      "es": "J'ai mal à une dent, je dois aller chez le médecin.",
+      "es_alt": [
+        "J'ai mal aux dents, je dois aller chez le docteur."
+      ]
+    },
+    {
+      "es": "La santé est vraiment importante.",
+      "es_alt": [
+        "La santé compte beaucoup."
+      ]
+    },
+    {
+      "es": "Elle est déjà complètement guérie.",
+      "es_alt": [
+        "Elle est déjà totalement rétablie."
+      ]
+    },
+    {
+      "es": "Je bois du thé chaud pour le mal de gorge.",
+      "es_alt": [
+        "Je prends du thé chaud pour la gorge."
+      ]
+    },
+    {
+      "es": "Tu as mal au ventre ?",
+      "es_alt": [
+        "As-tu mal à l'estomac ?"
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "J'ai mal à la tête."
+    },
+    {
+      "solucion_es": "Aujourd'hui, je me sens bien."
+    },
+    {
+      "solucion_es": "Comment te sens-tu ?"
+    },
+    {
+      "solucion_es": "Aujourd'hui, je me repose à la maison."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Négation",
+      "orden": "Passer à la forme négative (nebolí)",
+      "solucion_es": "Je n'ai pas mal à la tête."
+    },
+    {
+      "etiqueta": "À la 3e personne",
+      "orden": "Changer le sujet en on",
+      "solucion_es": "Aujourd'hui, il se repose à la maison."
+    },
+    {
+      "etiqueta": "Question",
+      "orden": "Poser la question avec Jak se cítíš ?",
+      "solucion_es": "Comment te sens-tu ?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "À la pharmacie",
+      "pasos": [
+        {
+          "prompt_es": "J'ai mal à la tête.",
+          "pista_es": "bolí mě"
+        },
+        {
+          "prompt_es": "Je me sens mal.",
+          "pista_es": "cítím se"
+        },
+        {
+          "prompt_es": "J'ai besoin d'un médicament.",
+          "pista_es": "potřebuju lék"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous entrez dans une pharmacie à Prague parce que vous avez mal à la tête ou un rhume.",
+    "ejemplo_nativo_es": "Bonjour, j'ai mal à la tête et je tousse. J'ai besoin d'un bon médicament, s'il vous plaît.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expliquez ce qui vous fait mal ou quel symptôme vous avez ('Bolí mě...', 'Mám kašel/rýmu')"
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez un médicament ou dites que vous avez besoin de vous reposer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 1: First greetings and to be (singular)",
+  "descripcion": "Learn essential greetings and how to use the verb to be in the singular.",
+  "teoria": {
+    "regla_clave": "In Czech, the subject pronoun is almost always omitted because the verb ending indicates the person. To negate a verb, the prefix 'ne-' is attached directly to the word.",
+    "reglas_bloque": [
+      {
+        "titulo": "Omission of the subject pronoun",
+        "formula": "conjugated verb (without mandatory já/ty)",
+        "ejemplos": [
+          "Jsem tady (I am here)",
+          "Jsi tam? (Are you there?)"
+        ],
+        "excepcion": "The pronoun is only used to place very strong emphasis on the person."
+      },
+      {
+        "titulo": "Direct questions with interrogatives",
+        "formula": "Kde / Kdo + conjugated verb?",
+        "ejemplos": [
+          "Kde jsi? (Where are you?)",
+          "Kdo je tam? (Who is there?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Verb negation with the prefix ne-",
+        "formula": "ne + conjugated verb (all together)",
+        "ejemplos": [
+          "nejsem (I am not)",
+          "nejsi (you are not)"
+        ],
+        "excepcion": "The third person of být is not 'neje', but rather the irregular form 'není'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "links two related ideas or elements"
+      },
+      {
+        "funcion": "introduces a contrast or objection"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to be",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)"
+        },
+        {
+          "persona": "Ty (you)"
+        },
+        {
+          "persona": "On / Ona / Ono (he / she / it)"
+        }
+      ]
+    },
+    {
+      "traduccion": "not to be",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)"
+        },
+        {
+          "persona": "Ty (you)"
+        },
+        {
+          "persona": "On / Ona / Ono (he / she / it)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hello / goodbye",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "yes",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "no",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "am",
+      "categoria": "Verb"
+    },
+    {
+      "traduccion": "are",
+      "categoria": "Verb"
+    },
+    {
+      "traduccion": "here",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "there",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "good day / formal hello",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "is",
+      "categoria": "Verb"
+    },
+    {
+      "traduccion": "thank you",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "please / you're welcome",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "at home",
+      "categoria": "Expression"
+    },
+    {
+      "traduccion": "who",
+      "categoria": "Pronoun"
+    },
+    {
+      "traduccion": "where",
+      "categoria": "Pronoun"
+    },
+    {
+      "traduccion": "and",
+      "categoria": "Connector"
+    },
+    {
+      "traduccion": "but",
+      "categoria": "Connector"
+    },
+    {
+      "traduccion": "is not",
+      "categoria": "Verb"
+    },
+    {
+      "traduccion": "am not",
+      "categoria": "Verb"
+    },
+    {
+      "traduccion": "ready",
+      "categoria": "Adjective",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "fine / in order",
+      "categoria": "Expression"
+    }
+  ],
+  "glosario_extra": {
+    "dnes": {
+      "traduccion": "today"
+    }
+  },
+  "frases": [
+    {
+      "es": "Hello, I am here.",
+      "es_alt": [
+        "Hello, here I am."
+      ],
+      "nota": "The pronoun is already implied in the verb form jsem.",
+      "nativa_es": "Hello, I am here."
+    },
+    {
+      "es": "Are you here?",
+      "es_alt": [
+        "Are you here?"
+      ],
+      "nota": "To make a simple question, only the rising intonation changes."
+    },
+    {
+      "es": "Yes, I am here.",
+      "es_alt": [
+        "Yes, here I am."
+      ],
+      "nota": "Ano is the standard affirmative response.",
+      "nativa_es": "Yes, I am here."
+    },
+    {
+      "es": "No, I am there.",
+      "es_alt": [
+        "No, I am over there."
+      ],
+      "nota": "Tam indicates distance with respect to the speaker."
+    },
+    {
+      "es": "Are you there?",
+      "es_alt": [
+        "Are you over there?"
+      ],
+      "nota": "Direct question without the need for auxiliary verbs."
+    },
+    {
+      "es": "Good day, please.",
+      "es_alt": [
+        "Hello, please."
+      ],
+      "nota": "Dobrý den is the universal polite greeting at any time of day."
+    },
+    {
+      "es": "Thank you, I am at home.",
+      "es_alt": [
+        "Thank you very much, I am at home."
+      ],
+      "nota": "Doma functions directly as a state adverb meaning at home.",
+      "nativa_es": "Thank you, I am at home."
+    },
+    {
+      "es": "Where are you?",
+      "es_alt": [
+        "Where at are you?"
+      ],
+      "nota": "Kde is pronounced with an initial soft g."
+    },
+    {
+      "es": "Who is there?",
+      "es_alt": [
+        "Who is over there?"
+      ],
+      "nota": "Je serves for both is and are."
+    },
+    {
+      "es": "He is at home.",
+      "es_alt": [
+        "He is at home.",
+        "She is at home."
+      ],
+      "nota": "Context clarifies whether it refers to he, she, or it."
+    },
+    {
+      "es": "I am not at home.",
+      "es_alt": [
+        "I am not at home."
+      ],
+      "nota": "Negation is integrated directly as a prefix into the verb."
+    },
+    {
+      "es": "He is not here.",
+      "es_alt": [
+        "He is not here."
+      ],
+      "nota": "Není is the irregular negative form of the third-person singular."
+    },
+    {
+      "es": "I am here and I am ready.",
+      "es_alt": [
+        "Here I am and I am prepared."
+      ],
+      "nota": "Připraven is the masculine form of the predicative adjective."
+    },
+    {
+      "es": "Are you okay?",
+      "es_alt": [
+        "Are you feeling well?"
+      ],
+      "nota": "Fixed expression to inquire about someone's well-being."
+    },
+    {
+      "es": "Yes, I am okay, thank you.",
+      "es_alt": [
+        "Yes, I am feeling well, thank you."
+      ],
+      "nota": "Polite and natural response formula.",
+      "nativa_es": "Yes, I am okay, thank you."
+    },
+    {
+      "es": "I am at home, but I am not ready.",
+      "es_alt": [
+        "I am at home, but I am not prepared."
+      ],
+      "nota": "A comma is always written before the connector ale."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for Já ('I')",
+      "solucion_es": "Hello, I am here.",
+      "nota_gramatical": "The first-person singular of být in the present tense is jsem."
+    },
+    {
+      "prompt": "Conjugate for Ty ('you')",
+      "solucion_es": "Where are you?",
+      "nota_gramatical": "The second-person singular of být in the present tense is jsi."
+    },
+    {
+      "prompt": "Conjugate for On ('he')",
+      "solucion_es": "Who is there?",
+      "nota_gramatical": "The third-person singular of být in the present tense is je."
+    },
+    {
+      "prompt": "Conjugate in negative for Já ('I')",
+      "solucion_es": "I am not at home.",
+      "nota_gramatical": "The prefix ne- is added to the verb: nejsem."
+    },
+    {
+      "prompt": "Conjugate in negative for On / Ona ('he / she')",
+      "solucion_es": "He is not here.",
+      "nota_gramatical": "The negative form of je is irregular: není."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to the negative form",
+      "solucion_es": "I am not here.",
+      "nota_gramatical": "To negate, add the prefix ne- before jsem."
+    },
+    {
+      "etiqueta": "Affirmation → Question",
+      "orden": "Turn the statement into a question",
+      "solucion_es": "Are you at home?",
+      "nota_gramatical": "In Czech, word order does not change, only the final intonation."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to the negative form",
+      "solucion_es": "He is not here.",
+      "nota_gramatical": "Remember that je changes irregularly to není."
+    },
+    {
+      "etiqueta": "Negative → Affirmative",
+      "orden": "Change the sentence to the affirmative form",
+      "solucion_es": "You are ready.",
+      "nota_gramatical": "The prefix ne- is removed to return to the affirmative form jsi."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I am here.",
+          "pista_es": "first-person affirmative"
+        },
+        {
+          "prompt_es": "Are you here?",
+          "pista_es": "second-person interrogative"
+        },
+        {
+          "prompt_es": "He is here.",
+          "pista_es": "third-person affirmative"
+        },
+        {
+          "prompt_es": "He is not here.",
+          "pista_es": "third-person irregular negative"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You arranged to meet a Czech friend in Prague and are messaging them to let them know you have arrived at the meeting point.",
+    "ejemplo_nativo_es": "Hello! I am here and I am fine.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet your friend and tell them you are there."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask them if they are okay and tell them you are ready."
+      }
+    ]
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et monde réel",
+  "titulo": "Unité 13 : L'accusatif en action : commander et choisir",
+  "descripcion": "Maîtrisez l'accusatif singulier en commandants des plats, des boissons et en faisant des choix dans les restaurants.",
+  "teoria": {
+    "regla_clave": "L'accusatif singulier en tchèque modifie le genre féminin (-a devient -u), tandis que le masculin inanimé et le neutre ne changent pas. Il est principalement utilisé pour l'objet direct de la phrase, comme lors d'une commande.",
+    "reglas_bloque": [
+      {
+        "titulo": "Commander quelque chose avec dát si",
+        "formula": "dát si + accusatif",
+        "ejemplos": [
+          "Dám si kávu (Je veux un café)",
+          "Dáš si pivo? (Tu prends une bière ?)"
+        ],
+        "excepcion": "Les noms masculins inanimés ne changent pas de forme à l'accusatif."
+      },
+      {
+        "titulo": "Acheter et payer",
+        "formula": "koupit / platit + accusatif",
+        "ejemplos": [
+          "Koupím pizzę (Je vais acheter une pizza)",
+          "Platím účet (Je paie l'addition)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Choisir et décider au restaurant",
+        "formula": "vybrat si + objet",
+        "ejemplos": [
+          "Vyberu si jídlo (Je choisirai le repas)",
+          "Co si dáte? (Qu'allez-vous prendre ?)"
+        ],
+        "excepcion": "Le verbe dát si avec un pronom réfléchi s'accorde avec la personne."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      },
+      {
+        "funcion": "mais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "commander / prendre (à manger ou à boire)",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "Ono/On/Ona (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    },
+    {
+      "traduccion": "payer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)"
+        },
+        {
+          "persona": "Ty (tu)"
+        },
+        {
+          "persona": "Ono/On/Ona (il/elle)"
+        },
+        {
+          "persona": "My (nous)"
+        },
+        {
+          "persona": "Vy (vous)"
+        },
+        {
+          "persona": "Oni (ils)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "soupe",
+      "categoria": "Nom",
+      "ejemplo_es": "La soupe est chaude.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "salade",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux une salade fraîche.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "poulet",
+      "categoria": "Nom",
+      "ejemplo_es": "Nous allons commander du poulet.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "menu",
+      "categoria": "Nom",
+      "ejemplo_es": "Le menu s'il vous plaît.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "serveur",
+      "categoria": "Nom",
+      "ejemplo_es": "Le serveur va apporter l'addition.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "table",
+      "categoria": "Nom",
+      "ejemplo_es": "Il y a une table libre ici.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "acheter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux acheter un café."
+    },
+    {
+      "traduccion": "verre / coupe",
+      "categoria": "Nom",
+      "ejemplo_es": "Je vais commander un verre de vin.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "entrée / apéritif",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux une bonne entrée.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "sucré",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'aime le gâteau sucré.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "choisir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Choisir n'est pas facile."
+    },
+    {
+      "traduccion": "goûter (de la nourriture)",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux goûter le vin."
+    },
+    {
+      "traduccion": "pourboire",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici le pourboire.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "plein",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La table est pleine.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "réservation",
+      "categoria": "Nom",
+      "ejemplo_es": "Nous avons une réservation valide.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "espèces",
+      "categoria": "Nom",
+      "ejemplo_es": "Je paie en espèces.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "horký": {
+      "traduccion": "chaud"
+    },
+    "čerstvý": {
+      "traduccion": "frais"
+    },
+    "volný": {
+      "traduccion": "libre"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je commanderai une soupe.",
+      "es_alt": [
+        "Je prendrai une soupe."
+      ],
+      "nota": "Utilisation du verbe dát si avec l'accusatif féminin (-a devient -u).",
+      "nativa_es": "Je me prends une petite soupe."
+    },
+    {
+      "es": "Je veux une salade.",
+      "es_alt": [
+        "Je veux de la salade."
+      ],
+      "nota": "Salát est un masculin inanimé, il ne change pas à l'accusatif."
+    },
+    {
+      "es": "Tu prends du poulet ?",
+      "es_alt": [
+        "Tu vas commander du poulet ?"
+      ],
+      "nota": "Kuře est neutre, pas de changement à l'accusatif."
+    },
+    {
+      "es": "Le menu s'il vous plaît.",
+      "es_alt": [
+        "Apportez-moi le menu s'il vous plaît."
+      ],
+      "nota": "Phrase essentielle pour demander la carte."
+    },
+    {
+      "es": "Le serveur apporte la table.",
+      "es_alt": [
+        "Le serveur apporte une table."
+      ],
+      "nota": "Combinaison basique de sujet, verbe et objet."
+    },
+    {
+      "es": "Je veux acheter un café.",
+      "es_alt": [
+        "Je veux acheter du café."
+      ],
+      "nota": "Káva devient kávu à l'accusatif.",
+      "nativa_es": "Je m'achète un café."
+    },
+    {
+      "es": "Je commanderai une grande bière.",
+      "es_alt": [
+        "Je prendrai une grande bière."
+      ],
+      "nota": "Adjectif et nom à l'accusatif.",
+      "nativa_es": "Je me prends une bière."
+    },
+    {
+      "es": "De l'eau pure s'il vous plaît.",
+      "es_alt": [
+        "Je veux de l'eau propre s'il vous plaît."
+      ],
+      "nota": "Voda devient vodu."
+    },
+    {
+      "es": "Où est la carte du menu ?",
+      "es_alt": [
+        "Où est le menu ?"
+      ],
+      "nota": "Question très courante en s'asseyant.",
+      "nativa_es": "La carte, s'il vous plaît."
+    },
+    {
+      "es": "Je commanderai un verre de vin.",
+      "es_alt": [
+        "Je prendrai un verre de vin."
+      ],
+      "nota": "Utilisation de pohár à l'accusatif."
+    },
+    {
+      "es": "Je dois choisir le repas.",
+      "es_alt": [
+        "Je dois choisir le plat."
+      ],
+      "nota": "Verbe modal musím avec vybrat si.",
+      "nativa_es": "Je sais déjà ce que je vais commander."
+    },
+    {
+      "es": "Je veux goûter le gâteau sucré.",
+      "es_alt": [
+        "Je veux goûter un gâteau sucré."
+      ],
+      "nota": "Adjectif sladký qualifiant koláč."
+    },
+    {
+      "es": "Voici le pourboire pour vous.",
+      "es_alt": [
+        "Voici le pourboire."
+      ],
+      "nota": "Utilisation de spropitné avec la préposition pro.",
+      "nativa_es": "Voici le pourboire."
+    },
+    {
+      "es": "La table est pleine.",
+      "es_alt": [
+        "L'endroit est complet."
+      ],
+      "nota": "Description de l'état du restaurant.",
+      "nativa_es": "Nous sommes complets."
+    },
+    {
+      "es": "Nous avons une réservation pour le soir.",
+      "es_alt": [
+        "Nous avons une réservation pour la nuit."
+      ],
+      "nota": "Utilisation de rezervace avec la préposition na."
+    },
+    {
+      "es": "Je paie en espèces en couronnes.",
+      "es_alt": [
+        "Je paie en espèces."
+      ],
+      "nota": "Mode de paiement habituel en République tchèque.",
+      "nativa_es": "Je paie en espèces."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'ja' (je) avec dát si",
+      "solucion_es": "Je commanderai une soupe.",
+      "nota_gramatical": "Première personne du singulier de dát si."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' (tu) avec dát si",
+      "solucion_es": "Tu prends une bière ?",
+      "nota_gramatical": "Deuxième personne du singulier."
+    },
+    {
+      "prompt": "Conjugue pour 'ja' (je) avec platit",
+      "solucion_es": "Je paie l'addition.",
+      "nota_gramatical": "Première personne du singulier de platit."
+    },
+    {
+      "prompt": "Conjugue pour 'vy' (vous) avec platit",
+      "solucion_es": "Vous payez en espèces ?",
+      "nota_gramatical": "Deuxième personne du pluriel ou vouvoiement."
+    },
+    {
+      "prompt": "Conjugue pour 'my' (nous) avec dát si",
+      "solucion_es": "Nous commanderons une pizza.",
+      "nota_gramatical": "Première personne du pluriel."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passe à la forme négative",
+      "solucion_es": "Je ne commanderai pas de café.",
+      "nota_gramatical": "Ajout du préfixe ne- au verbe.",
+      "version_nativa_es": "Je ne veux pas de café."
+    },
+    {
+      "etiqueta": "1ère personne → 2ème personne",
+      "orden": "Passe à la deuxième personne (tu)",
+      "solucion_es": "Tu veux une salade ?",
+      "nota_gramatical": "Changement du verbe chci à chceš.",
+      "version_nativa_es": "Tu te commandes une salade ?"
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Passe au pluriel (nous)",
+      "solucion_es": "Nous payons l'addition.",
+      "nota_gramatical": "Changement de platím à platíme."
+    },
+    {
+      "etiqueta": "Affirmatif → Interrogatif",
+      "orden": "Formule la question correspondante",
+      "solucion_es": "Tu prends une bière ?",
+      "nota_gramatical": "Changement de sujet et d'intonation."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je commande un café",
+          "pista_es": "dát si (ja)"
+        },
+        {
+          "prompt_es": "Tu commandes un café",
+          "pista_es": "dát si (ty)"
+        },
+        {
+          "prompt_es": "Nous commandons un café",
+          "pista_es": "dát si (my)"
+        },
+        {
+          "prompt_es": "Qu'est-ce que vous commandez ?",
+          "pista_es": "dát si (vy)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un restaurant tchèque en train de commander de la nourriture et des boissons au serveur.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Commandez le menu et une soupe"
+      },
+      {
+        "id": "m2",
+        "texto": "Choisissez une bière ou de l'eau"
+      },
+      {
+        "id": "m3",
+        "texto": "Demandez l'addition pour payer"
+      }
+    ]
+  }
+}

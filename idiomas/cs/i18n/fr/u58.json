@@ -1,0 +1,403 @@
+{
+  "etapa_titulo": "Étape 4 : Cohésion et Registre Natif",
+  "titulo": "Unité 58 : Actualités, société et faits de société",
+  "descripcion": "Comprenez les titres de presse, les débats sociaux et les sujets d'actualité.",
+  "teoria": {
+    "regla_clave": "Dans les médias tchèques, on emploie des verbes précis pour rendre compte de décisions officielles, d'annonces publiques et de changements sociaux. L'ordre des mots met généralement en valeur le sujet principal au début de la phrase.",
+    "reglas_bloque": [
+      {
+        "titulo": "Titres et annonces officielles",
+        "formula": "Nom (Nominatif) + Oznámit + Objet",
+        "ejemplos": [
+          "Vláda oznámit novinku. (Le gouvernement annonce la nouveauté.)",
+          "Zpráva přinést důležitý fakt. (L'actualité apporte un fait important.)"
+        ],
+        "excepcion": "Les verbes à l'infinitif après des modaux conservent leur forme intacte à la fin."
+      },
+      {
+        "titulo": "Économie de base et décisions",
+        "formula": "Rozhodnout + o + Cas 6 (Locatif)",
+        "ejemplos": [
+          "Ekonomika může ovlivnit trh. (L'économie peut influencer le marché.)",
+          "Cena ukázat nový směr. (Le prix montre une nouvelle direction.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Environnement et société",
+        "formula": "Změnit se + v + Cas 4 (Accusatif)",
+        "ejemplos": [
+          "Klima se může změnit. (Le climat peut changer.)",
+          "Společnost chce chránit přírodu. (La société veut protéger la nature.)"
+        ],
+        "excepcion": "Les verbes pronominaux avec 'se' placent le pronom dans la position clitique standard."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "par exemple"
+      },
+      {
+        "funcion": "parce que"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "annoncer",
+      "tiempo": "Présent | Passé | Futur",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je veux annoncer la nouvelle."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu peux annoncer le fait."
+        },
+        {
+          "persona": "On/Ona (il/elle)",
+          "ejemplo_es": "Le gouvernement veut annoncer la décision."
+        }
+      ]
+    },
+    {
+      "traduccion": "décider",
+      "tiempo": "Présent | Passé | Futur",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je veux trancher le litige."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu peux décider de l'affaire."
+        },
+        {
+          "persona": "On/Ona (il/elle)",
+          "ejemplo_es": "Le tribunal veut juger l'affaire."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "gouvernement",
+      "categoria": "Nom",
+      "ejemplo_es": "Le gouvernement veut annoncer la nouvelle.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "société",
+      "categoria": "Nom",
+      "ejemplo_es": "La société veut protéger la nature.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "crise",
+      "categoria": "Nom",
+      "ejemplo_es": "La crise peut influencer le marché.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "économie",
+      "categoria": "Nom",
+      "ejemplo_es": "L'économie montre une nouvelle direction.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "marché",
+      "categoria": "Nom",
+      "ejemplo_es": "Le marché est très instable aujourd'hui.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "prix",
+      "categoria": "Nom",
+      "ejemplo_es": "Le prix peut influencer l'achat.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "inflation",
+      "categoria": "Nom",
+      "ejemplo_es": "L'inflation peut influencer la vie.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "salaire",
+      "categoria": "Nom",
+      "ejemplo_es": "Le salaire est le sujet du jour.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "impôt",
+      "categoria": "Nom",
+      "ejemplo_es": "L'impôt peut influencer l'entreprise.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "entreprise",
+      "categoria": "Nom",
+      "ejemplo_es": "L'entreprise veut annoncer le plan.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "débat",
+      "categoria": "Nom",
+      "ejemplo_es": "Le débat peut trancher le litige.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "nature",
+      "categoria": "Nom",
+      "ejemplo_es": "La nature est en danger aujourd'hui.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "climat",
+      "categoria": "Nom",
+      "ejemplo_es": "Le climat peut changer.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "énergie",
+      "categoria": "Nom",
+      "ejemplo_es": "L'énergie peut influencer la maison.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "déchets / ordures",
+      "categoria": "Nom",
+      "ejemplo_es": "Les ordures constituent un grand problème.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "annoncer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le gouvernement veut annoncer la nouvelle."
+    },
+    {
+      "traduccion": "changer",
+      "categoria": "Verbe",
+      "ejemplo_es": "On peut changer rapidement."
+    }
+  ],
+  "glosario_extra": {
+    "velmi": {
+      "traduccion": "très"
+    }
+  },
+  "frases": [
+    {
+      "es": "L'actualité est très intéressante aujourd'hui.",
+      "es_alt": [
+        "Aujourd'hui, l'actualité s'avère très intéressante."
+      ],
+      "nota": "Utilisation du sujet au nominatif avec un adjectif.",
+      "nativa_es": "L'actualité est plutôt intéressante aujourd'hui."
+    },
+    {
+      "es": "Le gouvernement veut annoncer la nouveauté.",
+      "es_alt": [
+        "Le gouvernement souhaite faire cette annonce."
+      ],
+      "nota": "Verbe modal chtít + infinitif oznámit.",
+      "nativa_es": "Le gouvernement veut annoncer la nouvelle."
+    },
+    {
+      "es": "La société veut protéger la nature.",
+      "es_alt": [
+        "La société souhaite préserver la nature."
+      ],
+      "nota": "Structure avec sujet et verbe modal."
+    },
+    {
+      "es": "La crise peut influencer le marché.",
+      "es_alt": [
+        "La crise peut affecter le marché."
+      ],
+      "nota": "Verbe modal moci + infinitif ovlivnit."
+    },
+    {
+      "es": "L'économie montre une nouvelle direction.",
+      "es_alt": [
+        "L'économie indique un nouveau cap."
+      ],
+      "nota": "Utilisation de l'infinitif descriptif dans un titre."
+    },
+    {
+      "es": "Le prix peut influencer l'achat.",
+      "es_alt": [
+        "Le prix peut impacter l'acquisition."
+      ],
+      "nota": "Combinaison de vocabulaire économique."
+    },
+    {
+      "es": "L'inflation peut influencer la vie.",
+      "es_alt": [
+        "L'inflation peut affecter la vie quotidienne."
+      ],
+      "nota": "Phrase simple avec modal."
+    },
+    {
+      "es": "Le salaire est le sujet du jour.",
+      "es_alt": [
+        "La paie est le sujet principal du jour."
+      ],
+      "nota": "Noms au nominatif direct."
+    },
+    {
+      "es": "L'impôt peut influencer l'entreprise.",
+      "es_alt": [
+        "Les taxes peuvent impacter la compagnie."
+      ],
+      "nota": "Sujet et objet direct clairement identifiés."
+    },
+    {
+      "es": "Le débat peut trancher le litige.",
+      "es_alt": [
+        "Le débat peut résoudre le conflit."
+      ],
+      "nota": "Utilisation du verbe décider."
+    },
+    {
+      "es": "La décision est très difficile.",
+      "es_alt": [
+        "Le choix s'avère très dur."
+      ],
+      "nota": "Adjectif neutre attributif."
+    },
+    {
+      "es": "Le climat peut changer.",
+      "es_alt": [
+        "Le climat a la possibilité de changer."
+      ],
+      "nota": "Verbe pronominal avec se.",
+      "nativa_es": "Le climat va probablement changer."
+    },
+    {
+      "es": "L'énergie peut influencer la maison.",
+      "es_alt": [
+        "L'énergie peut impacter le foyer."
+      ],
+      "nota": "Sujet, modal et objet."
+    },
+    {
+      "es": "Les ordures constituent un grand problème.",
+      "es_alt": [
+        "Les déchets représentent un problème majeur."
+      ],
+      "nota": "Nom masculin inanimé.",
+      "nativa_es": "Les ordures, c'est un problème sacrément important."
+    },
+    {
+      "es": "L'entreprise veut annoncer le plan.",
+      "es_alt": [
+        "La compagnie souhaite dévoiler le plan."
+      ],
+      "nota": "Verbe oznámit avec complément direct."
+    },
+    {
+      "es": "Le problème est très grave.",
+      "es_alt": [
+        "La question s'avère très sérieuse."
+      ],
+      "nota": "Attribut avec un nom masculin inanimé."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'vláda' (le gouvernement - elle)",
+      "solucion_es": "Le gouvernement veut annoncer la nouvelle.",
+      "nota_gramatical": "Le verbe modal régit l'infinitif."
+    },
+    {
+      "prompt": "Conjuguez pour 'klima' (le climat)",
+      "solucion_es": "Le climat peut changer.",
+      "nota_gramatical": "Verbe pronominal avec 'se'."
+    },
+    {
+      "prompt": "Conjuguez pour 'debata' (le débat)",
+      "solucion_es": "Le débat peut trancher le litige.",
+      "nota_gramatical": "Infinitif après un verbe modal."
+    },
+    {
+      "prompt": "Conjuguez pour 'ekonomika' (l'économie)",
+      "solucion_es": "L'économie peut influencer le marché.",
+      "nota_gramatical": "Infinitif standard."
+    },
+    {
+      "prompt": "Conjuguez pour 'firma' (l'entreprise)",
+      "solucion_es": "L'entreprise veut annoncer le plan.",
+      "nota_gramatical": "Structure modale."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer de l'affirmatif au négatif",
+      "solucion_es": "Le gouvernement ne veut pas annoncer la nouvelle.",
+      "nota_gramatical": "Préfixe 'ne-' sur le verbe modal.",
+      "version_nativa_es": "Le gouvernement ne veut pas annoncer cette nouvelle."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer de l'affirmatif au négatif",
+      "solucion_es": "Le climat ne peut pas changer.",
+      "nota_gramatical": "Négation sur le modal 'moci'."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer de l'affirmatif au négatif",
+      "solucion_es": "Le débat ne peut pas trancher le litige.",
+      "nota_gramatical": "Négation avec 'nemůže'."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer de l'affirmatif au négatif",
+      "solucion_es": "L'économie ne peut pas influencer le marché.",
+      "nota_gramatical": "Négation correcte du modal."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Le gouvernement veut annoncer la nouvelle.",
+          "pista_es": "Utilisez 'vláda' et 'oznámit'"
+        },
+        {
+          "prompt_es": "Le gouvernement ne veut pas annoncer la nouvelle.",
+          "pista_es": "Ajoutez la négation ne-"
+        },
+        {
+          "prompt_es": "Le climat peut changer.",
+          "pista_es": "Utilisez 'klima' et 'změnit se'"
+        },
+        {
+          "prompt_es": "Le climat ne peut pas changer.",
+          "pista_es": "Ajoutez la négation au modal"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous lisez les actualités du jour et discutez avec un collégue d'économie, de climat et de décisions gouvernementales.",
+    "ejemplo_nativo_es": "L'actualité d'aujourd'hui est intéressante parce que le gouvernement veut annoncer une décision et que la crise peut influencer le marché.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dites que l'actualité est très intéressante."
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez que le gouvernement veut annoncer un changement."
+      },
+      {
+        "id": "m3",
+        "texto": "Ajoutez que la crise peut influencer le marché."
+      }
+    ]
+  }
+}

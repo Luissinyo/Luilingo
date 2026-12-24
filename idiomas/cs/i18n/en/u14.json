@@ -1,0 +1,417 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion and Real World",
+  "titulo": "Unit 14: Restaurant, flavors, and the bill",
+  "descripcion": "Learn how to order dishes, express flavors, and pay the bill in a Czech restaurant.",
+  "teoria": {
+    "regla_clave": "In Czech, verbs change their endings according to the person, and negation is prefixed with 'ne-'. To ask for the bill or food, verbs like jíst, pít, and objednávat are used combined with 'prosím' (please).",
+    "reglas_bloque": [
+      {
+        "titulo": "Ordering basic food and drinks",
+        "formula": "chci + [food or drink name] + prosím",
+        "ejemplos": [
+          "Chci vodu, prosím (I want water, please)",
+          "Jím maso, prosím (I eat meat, please)"
+        ],
+        "excepcion": "The subject pronoun (ja, ty) is usually omitted."
+      },
+      {
+        "titulo": "Describing flavors and ordering dishes",
+        "formula": "objednávám + [dish] / [flavor]",
+        "ejemplos": [
+          "Objednávám polévku (I am ordering a soup)",
+          "To je sladké (That is sweet)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "The bill and final expressions",
+        "formula": "Zaplatím, prosím / Dohromady, nebo zvlášť?",
+        "ejemplos": [
+          "Zaplatím hotově (I will pay in cash)",
+          "Dohromady, prosím (Together, please)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "or / and"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to eat",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I eat a good pizza."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "What do you eat?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She eats soup."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We eat at the restaurant."
+        },
+        {
+          "persona": "Vy (you / you formal)",
+          "ejemplo_es": "What do you eat?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They eat meat."
+        }
+      ]
+    },
+    {
+      "traduccion": "to drink",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I drink cold water."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you drink tea?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He/She drinks wine."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We drink coffee."
+        },
+        {
+          "persona": "Vy (you / you formal)",
+          "ejemplo_es": "What do you drink?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They drink beer."
+        }
+      ]
+    },
+    {
+      "traduccion": "to order",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I am ordering lunch."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you order dessert?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He/She orders pizza."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We order drinks."
+        },
+        {
+          "persona": "Vy (you / you formal)",
+          "ejemplo_es": "What do you order?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They order food."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "to taste",
+      "categoria": "Verb",
+      "ejemplo_es": "It will taste great."
+    },
+    {
+      "traduccion": "sour",
+      "categoria": "Adjective",
+      "ejemplo_es": "The lemon is sour.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "salty",
+      "categoria": "Adjective",
+      "ejemplo_es": "This bread is salty.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "bitter",
+      "categoria": "Adjective",
+      "ejemplo_es": "This drink is bitter.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "spicy",
+      "categoria": "Adjective",
+      "ejemplo_es": "This cheese is spicy.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "in cash",
+      "categoria": "Expression",
+      "ejemplo_es": "I will pay in cash."
+    },
+    {
+      "traduccion": "by card",
+      "categoria": "Expression",
+      "ejemplo_es": "I pay by card."
+    },
+    {
+      "traduccion": "together (the bill)",
+      "categoria": "Expression",
+      "ejemplo_es": "We pay together."
+    },
+    {
+      "traduccion": "separate / separately",
+      "categoria": "Expression",
+      "ejemplo_es": "We will pay separately."
+    },
+    {
+      "traduccion": "dessert",
+      "categoria": "Noun",
+      "ejemplo_es": "I want a sweet dessert.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "napkin",
+      "categoria": "Noun",
+      "ejemplo_es": "I need a clean napkin.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "crispy",
+      "categoria": "Adjective",
+      "ejemplo_es": "Fresh bread is crispy."
+    }
+  ],
+  "glosario_extra": {
+    "volný": {
+      "traduccion": "free"
+    }
+  },
+  "frases": [
+    {
+      "es": "I eat soup, please.",
+      "es_alt": [
+        "I want soup, please"
+      ],
+      "nota": "Use of the verb jíst in the first person."
+    },
+    {
+      "es": "I drink cold water.",
+      "es_alt": [
+        "I am drinking cold water"
+      ],
+      "nota": "Use of the verb pít with an adjective."
+    },
+    {
+      "es": "I want a good beer.",
+      "es_alt": [
+        "I would like a good beer"
+      ],
+      "nota": "Modal verb chci with a noun."
+    },
+    {
+      "es": "I order meat.",
+      "es_alt": [
+        "I am ordering meat"
+      ],
+      "nota": "Basic use of the verb objednávat."
+    },
+    {
+      "es": "It tastes good.",
+      "nota": "Expression to rate food."
+    },
+    {
+      "es": "The soup is very salty.",
+      "es_alt": [
+        "The soup is very salty"
+      ],
+      "nota": "Use of a flavor adjective."
+    },
+    {
+      "es": "The dessert is sweet and good.",
+      "es_alt": [
+        "The dessert is sweet and delicious"
+      ],
+      "nota": "Combining flavors with the conjunction a."
+    },
+    {
+      "es": "Can I have the menu?",
+      "es_alt": [
+        "Can you give me the menu, please?"
+      ],
+      "nota": "Very useful phrase when arriving at the restaurant."
+    },
+    {
+      "es": "The waiter brings the drinks.",
+      "es_alt": [
+        "The waiter is bringing drinks"
+      ],
+      "nota": "Use of service vocabulary."
+    },
+    {
+      "es": "This table is free.",
+      "es_alt": [
+        "This seat is free"
+      ],
+      "nota": "To look for a table in the venue."
+    },
+    {
+      "es": "The bill, please.",
+      "es_alt": [
+        "Bring me the bill, please"
+      ],
+      "nota": "The essential phrase to finish.",
+      "nativa_es": "Let's pay!"
+    },
+    {
+      "es": "I will pay by card.",
+      "es_alt": [
+        "I pay by card"
+      ],
+      "nota": "Digital payment method."
+    },
+    {
+      "es": "We will pay in cash.",
+      "es_alt": [
+        "We pay in cash"
+      ],
+      "nota": "Cash payment method."
+    },
+    {
+      "es": "Together or separately?",
+      "es_alt": [
+        "Together or separate bills?"
+      ],
+      "nota": "Typical question from the waiter when collecting payment."
+    },
+    {
+      "es": "Here is your tip.",
+      "es_alt": [
+        "This is a tip"
+      ],
+      "nota": "Final courtesy at the restaurant."
+    },
+    {
+      "es": "The restaurant is full today.",
+      "es_alt": [
+        "There are a lot of people in the restaurant today"
+      ],
+      "nota": "Description of the atmosphere."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'já' (to eat)",
+      "solucion_es": "I eat a good soup.",
+      "nota_gramatical": "First person singular of jíst."
+    },
+    {
+      "prompt": "Conjugate for 'ty' (to drink)",
+      "solucion_es": "What do you drink?",
+      "nota_gramatical": "Second person singular of pít."
+    },
+    {
+      "prompt": "Conjugate for 'my' (to order)",
+      "solucion_es": "We order lunch.",
+      "nota_gramatical": "First person plural of objednávat."
+    },
+    {
+      "prompt": "Conjugate for 'vy' (to eat)",
+      "solucion_es": "What do you eat at the restaurant?",
+      "nota_gramatical": "Second person plural of jíst."
+    },
+    {
+      "prompt": "Conjugate for 'oni' (to drink)",
+      "solucion_es": "They drink cold beer.",
+      "nota_gramatical": "Third person plural of pít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "You → You",
+      "orden": "Change to the second person (ty)",
+      "solucion_es": "You eat soup.",
+      "nota_gramatical": "Change from jím to jíš.",
+      "version_nativa_es": "What do you eat?"
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Make the sentence negative",
+      "solucion_es": "I don't drink coffee.",
+      "nota_gramatical": "Use of the ne- prefix for negation.",
+      "version_nativa_es": "I don't drink."
+    },
+    {
+      "etiqueta": "Singular → Plural",
+      "orden": "Change to plural (we)",
+      "solucion_es": "We order meat.",
+      "nota_gramatical": "Change of person to my.",
+      "version_nativa_es": "We order meat."
+    },
+    {
+      "etiqueta": "Card → Cash",
+      "orden": "Change the payment method to cash",
+      "solucion_es": "I will pay in cash.",
+      "nota_gramatical": "Substitution of kartou with hotově.",
+      "version_nativa_es": "I will pay in cash."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the form of the verb jíst:",
+      "pasos": [
+        {
+          "prompt_es": "I eat",
+          "pista_es": "first person"
+        },
+        {
+          "prompt_es": "You eat",
+          "pista_es": "second person"
+        },
+        {
+          "prompt_es": "We eat",
+          "pista_es": "first plural"
+        },
+        {
+          "prompt_es": "They eat",
+          "pista_es": "third plural"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a restaurant in Prague, you order food and finally ask for the bill.",
+    "ejemplo_nativo_es": "The bill, please. I will pay by card.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask for the menu politely"
+      },
+      {
+        "id": "m2",
+        "texto": "Order a soup and a beer"
+      },
+      {
+        "id": "m3",
+        "texto": "Ask for the bill to pay by card"
+      }
+    ]
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 1 : Premiers salutations et être (singulier)",
+  "descripcion": "Apprenez les salutations essentielles et à utiliser le verbe être au singulier.",
+  "teoria": {
+    "regla_clave": "En tchèque, le pronom sujet est presque toujours omis car la terminaison du verbe indique la personne. Pour nier un verbe, on ajoute le préfixe 'ne-' directement collé au mot.",
+    "reglas_bloque": [
+      {
+        "titulo": "Omission du pronom sujet",
+        "formula": "verbe conjugué (sans já/ty obligatoire)",
+        "ejemplos": [
+          "Jsem tady (Je suis ici)",
+          "Jsi tam? (Tu es là ?)"
+        ],
+        "excepcion": "On n'utilise le pronom que pour insister fortement sur la personne."
+      },
+      {
+        "titulo": "Questions directes avec des interrogatifs",
+        "formula": "Kde / Kdo + verbe conjugué ?",
+        "ejemplos": [
+          "Kde jsi? (Où es-tu ?)",
+          "Kdo je tam? (Qui est là ?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Négation verbale avec le préfixe ne-",
+        "formula": "ne + verbe conjugué (tout attaché)",
+        "ejemplos": [
+          "nejsem (je ne suis pas)",
+          "nejsi (tu n'es pas)"
+        ],
+        "excepcion": "La troisième personne de být n'est pas 'neje', mais la forme irrégulière 'není'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "unit deux idées ou éléments similaires"
+      },
+      {
+        "funcion": "introduit un contraste ou une objection"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "être",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (je)"
+        },
+        {
+          "persona": "tu (tu)"
+        },
+        {
+          "persona": "On / Ona / Ono (il / elle / on)"
+        }
+      ]
+    },
+    {
+      "traduccion": "ne pas être",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (je)"
+        },
+        {
+          "persona": "tu (tu)"
+        },
+        {
+          "persona": "On / Ona / Ono (il / elle / on)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "bonjour / au revoir",
+      "categoria": "Expression",
+      "ejemplo_es": "Bonjour, je suis ici."
+    },
+    {
+      "traduccion": "oui",
+      "categoria": "Expression",
+      "ejemplo_es": "Oui, je suis ici."
+    },
+    {
+      "traduccion": "non",
+      "categoria": "Expression",
+      "ejemplo_es": "Non, je suis là."
+    },
+    {
+      "traduccion": "je suis",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je suis ici."
+    },
+    {
+      "traduccion": "tu es",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu es ici ?"
+    },
+    {
+      "traduccion": "ici",
+      "categoria": "Expression",
+      "ejemplo_es": "Je suis ici."
+    },
+    {
+      "traduccion": "là / y",
+      "categoria": "Expression",
+      "ejemplo_es": "Tu es là ?"
+    },
+    {
+      "traduccion": "bonjour / salut formel",
+      "categoria": "Expression",
+      "ejemplo_es": "Bonjour, s'il vous plaît."
+    },
+    {
+      "traduccion": "il/elle est",
+      "categoria": "Verbe",
+      "ejemplo_es": "Il est à la maison."
+    },
+    {
+      "traduccion": "merci",
+      "categoria": "Expression",
+      "ejemplo_es": "Merci, je suis à la maison."
+    },
+    {
+      "traduccion": "s'il vous plaît / de rien",
+      "categoria": "Expression",
+      "ejemplo_es": "Bonjour, s'il vous plaît."
+    },
+    {
+      "traduccion": "à la maison",
+      "categoria": "Expression",
+      "ejemplo_es": "Il est à la maison."
+    },
+    {
+      "traduccion": "qui",
+      "categoria": "Pronom",
+      "ejemplo_es": "Qui est là ?"
+    },
+    {
+      "traduccion": "où",
+      "categoria": "Pronom",
+      "ejemplo_es": "Où es-tu ?"
+    },
+    {
+      "traduccion": "et",
+      "categoria": "Connecteur",
+      "ejemplo_es": "Je suis ici et je suis prêt."
+    },
+    {
+      "traduccion": "mais",
+      "categoria": "Connecteur",
+      "ejemplo_es": "Je suis à la maison, mais je ne suis pas prêt."
+    },
+    {
+      "traduccion": "il/elle n'est pas",
+      "categoria": "Verbe",
+      "ejemplo_es": "Il n'est pas ici."
+    },
+    {
+      "traduccion": "je ne suis pas",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je ne suis pas à la maison."
+    },
+    {
+      "traduccion": "prêt",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je suis prêt.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "bien / en ordre",
+      "categoria": "Expression",
+      "ejemplo_es": "Je vais bien."
+    }
+  ],
+  "glosario_extra": {
+    "dnes": {
+      "traduccion": "aujourd'hui"
+    }
+  },
+  "frases": [
+    {
+      "es": "Bonjour, je suis ici.",
+      "es_alt": [
+        "Bonjour, je suis ici."
+      ],
+      "nota": "Le pronom est déjà implicite dans la forme verbale jsem.",
+      "nativa_es": "Bonjour, je suis ici."
+    },
+    {
+      "es": "Tu es ici ?",
+      "es_alt": [
+        "Tu es ici ?"
+      ],
+      "nota": "Pour poser une question simple, seule l'intonation montante change."
+    },
+    {
+      "es": "Oui, je suis ici.",
+      "es_alt": [
+        "Oui, je suis ici."
+      ],
+      "nota": "Ano est la réponse affirmative standard.",
+      "nativa_es": "Oui, je suis ici."
+    },
+    {
+      "es": "Non, je suis là.",
+      "es_alt": [
+        "Non, je suis là-bas."
+      ],
+      "nota": "Tam indique l'éloignement par rapport à la personne qui parle."
+    },
+    {
+      "es": "Tu es là ?",
+      "es_alt": [
+        "Tu es là-bas ?"
+      ],
+      "nota": "Question directe sans besoin d'auxiliaires."
+    },
+    {
+      "es": "Bonjour, s'il vous plaît.",
+      "es_alt": [
+        "Bonjour, s'il vous plaît."
+      ],
+      "nota": "Dobrý den est la salutation polie universelle à tout moment de la journée."
+    },
+    {
+      "es": "Merci, je suis à la maison.",
+      "es_alt": [
+        "Merci beaucoup, je suis à la maison."
+      ],
+      "nota": "Doma fonctionne directement comme un adverbe d'état à la maison.",
+      "nativa_es": "Merci, je suis à la maison."
+    },
+    {
+      "es": "Où es-tu ?",
+      "es_alt": [
+        "Où es-tu ?"
+      ],
+      "nota": "Kde se prononce avec un g doux initial."
+    },
+    {
+      "es": "Qui est là ?",
+      "es_alt": [
+        "Qui est là-bas ?"
+      ],
+      "nota": "Je sert à la fois pour est et pour se trouve."
+    },
+    {
+      "es": "Il est à la maison.",
+      "es_alt": [
+        "Il est à la maison.",
+        "Elle est à la maison."
+      ],
+      "nota": "Le contexte précise s'il s'agit de lui, d'elle ou de cela."
+    },
+    {
+      "es": "Je ne suis pas à la maison.",
+      "es_alt": [
+        "Je ne suis pas chez moi."
+      ],
+      "nota": "La négation s'intègre directement comme un préfixe dans le verbe."
+    },
+    {
+      "es": "Il n'est pas ici.",
+      "es_alt": [
+        "Il ne se trouve pas ici."
+      ],
+      "nota": "Není est la forme négative irrégulière de la troisième personne du singulier."
+    },
+    {
+      "es": "Je suis ici et je suis prêt.",
+      "es_alt": [
+        "Je suis ici et je suis prêt."
+      ],
+      "nota": "Připraven est la forme masculine de l'adjectif attribut."
+    },
+    {
+      "es": "Tu vas bien ?",
+      "es_alt": [
+        "Est-ce que tu vas bien ?"
+      ],
+      "nota": "Expression figée pour prendre des nouvelles de quelqu'un."
+    },
+    {
+      "es": "Oui, je vais bien, merci.",
+      "es_alt": [
+        "Oui, je vais bien, merci."
+      ],
+      "nota": "Formule polie et naturelle de réponse.",
+      "nativa_es": "Oui, je vais bien, merci."
+    },
+    {
+      "es": "Je suis à la maison, mais je ne suis pas prêt.",
+      "es_alt": [
+        "Je suis à la maison, mais je ne suis pas prêt."
+      ],
+      "nota": "Une virgule est toujours placée avant le connecteur ale."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour Já ('je')",
+      "solucion_es": "Je suis ici.",
+      "nota_gramatical": "La première personne du singulier de být au présent est jsem."
+    },
+    {
+      "prompt": "Conjugue pour Ty ('tu')",
+      "solucion_es": "Tu es ici ?",
+      "nota_gramatical": "La deuxième personne du singulier de být au présent est jsi."
+    },
+    {
+      "prompt": "Conjugue pour On ('il')",
+      "solucion_es": "Qui est là ?",
+      "nota_gramatical": "La troisième personne du singulier de být au présent est je."
+    },
+    {
+      "prompt": "Conjugue à la forme négative pour Já ('je')",
+      "solucion_es": "Je ne suis pas à la maison.",
+      "nota_gramatical": "On ajoute le préfixe ne- au verbe : nejsem."
+    },
+    {
+      "prompt": "Conjugue à la forme négative pour On / Ona ('il / elle')",
+      "solucion_es": "Il n'est pas ici.",
+      "nota_gramatical": "La forme négative de je est irrégulière : není."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets la phrase à la forme négative",
+      "solucion_es": "Je ne suis pas ici.",
+      "nota_gramatical": "Pour nier, ajoute le préfixe ne- devant jsem."
+    },
+    {
+      "etiqueta": "Affirmation → Question",
+      "orden": "Transforme l'affirmation en question",
+      "solucion_es": "Tu es à la maison ?",
+      "nota_gramatical": "En tchèque, l'ordre des mots ne change pas, seule l'intonation finale change."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets la phrase à la forme négative",
+      "solucion_es": "Il n'est pas ici.",
+      "nota_gramatical": "Rappelle-toi que je change de manière irrégulière en není."
+    },
+    {
+      "etiqueta": "Négatif → Affirmatif",
+      "orden": "Mets la phrase à la forme affirmative",
+      "solucion_es": "Tu es prêt.",
+      "nota_gramatical": "On retire le préfixe ne- pour revenir à la forme affirmative jsi."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je suis ici.",
+          "pista_es": "première personne affirmative"
+        },
+        {
+          "prompt_es": "Tu es ici ?",
+          "pista_es": "deuxième personne interrogative"
+        },
+        {
+          "prompt_es": "Il est ici.",
+          "pista_es": "troisième personne affirmative"
+        },
+        {
+          "prompt_es": "Il n'est pas ici.",
+          "pista_es": "troisième personne négative irrégulière"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu as rendez-vous avec un ami tchèque à Prague et tu lui envoies un message pour lui dire que tu es arrivé au point de rendez-vous.",
+    "ejemplo_nativo_es": "Salut ! Je suis ici et je vais bien.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Salue ton ami et dis-lui que tu es là."
+      },
+      {
+        "id": "m2",
+        "texto": "Demande-lui s'il va bien et dis-lui que tu es prêt."
+      }
+    ]
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "titulo": "Unit 17: The City, Transport, and Directions",
+  "descripcion": "Get around by tram and metro, give directions (rovně, doleva, doprava) and use nastoupit, vystoupit, and zahnout.",
+  "teoria": {
+    "regla_clave": "To get around a Czech city, you just need to combine clear directions (rovně = straight, doleva = to the left, doprava = to the right) with transport verbs: nastoupit (to get on), vystoupit (to get off), and přestoupit (to transfer).",
+    "reglas_bloque": [
+      {
+        "titulo": "Basic directions",
+        "formula": "rovně (straight) | doleva (to the left) | doprava (to the right)",
+        "ejemplos": [
+          "Jdu rovně a pak doprava. (I am going straight and then to the right.)",
+          "Musíme zahnout doleva. (We have to turn to the left.)"
+        ],
+        "excepcion": "doleva/doprava indicate movement (toward); vlevo/vpravo indicate a fixed position."
+      },
+      {
+        "titulo": "Getting on and off transport",
+        "formula": "nastoupit do + [transport] | vystoupit na + [stop]",
+        "ejemplos": [
+          "Nastoupím do metra. (I will get on the metro.)",
+          "Vystoupíme na zastávce. (We will get off at the stop.)"
+        ],
+        "excepcion": "nastoupit and vystoupit are perfective: their present form expresses an immediate or future action."
+      },
+      {
+        "titulo": "Key city locations",
+        "formula": "náměstí (square) | most (bridge) | křižovatka (intersection) | zastávka (stop)",
+        "ejemplos": [
+          "Kde je zastávka tramvaje? (Where is the tram stop?)",
+          "Jdeme na náměstí. (We are going to the square.)"
+        ],
+        "excepcion": "With squares and stops, the preposition 'na' is used (na náměstí, na zastávku)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "then / afterwards"
+      },
+      {
+        "funcion": "right away / just"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to get on (transport)",
+      "tiempo": "Present / Perfective Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I will get on the tram here."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Where will you get on the metro?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She will get on at the stop."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We will get on the bus."
+        }
+      ]
+    },
+    {
+      "traduccion": "to get off (transport)",
+      "tiempo": "Present / Perfective Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I will get off at the square."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Where will you get off the tram?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He will get off next to the bridge."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We will get off at the next stop."
+        }
+      ]
+    },
+    {
+      "traduccion": "to turn",
+      "tiempo": "Present / Perfective Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I will turn to the right next to the bank."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Then you will turn to the left."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We will turn at the intersection."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "tram",
+      "categoria": "Noun",
+      "ejemplo_es": "The tram goes to the center.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "metro",
+      "categoria": "Noun",
+      "ejemplo_es": "The metro is very fast.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "stop",
+      "categoria": "Noun",
+      "ejemplo_es": "The stop is close by here.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "station (metro/train)",
+      "categoria": "Noun",
+      "ejemplo_es": "The metro station is over there.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "square",
+      "categoria": "Noun",
+      "ejemplo_es": "The square is very old.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "bridge",
+      "categoria": "Noun",
+      "ejemplo_es": "This bridge is famous.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "intersection",
+      "categoria": "Noun",
+      "ejemplo_es": "The intersection is nearby.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "corner",
+      "categoria": "Noun",
+      "ejemplo_es": "Here is the street corner.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "path / route",
+      "categoria": "Noun",
+      "ejemplo_es": "The path is short.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "map",
+      "categoria": "Noun",
+      "ejemplo_es": "Here is a good city map.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "straight",
+      "categoria": "Adverb",
+      "ejemplo_es": "You have to go straight."
+    },
+    {
+      "traduccion": "to the left (direction)",
+      "categoria": "Adverb",
+      "ejemplo_es": "Then you will turn to the left."
+    },
+    {
+      "traduccion": "to the right (direction)",
+      "categoria": "Adverb",
+      "ejemplo_es": "We will turn to the right."
+    },
+    {
+      "traduccion": "to the right (position)",
+      "categoria": "Adverb",
+      "ejemplo_es": "The bank is right here on the right."
+    },
+    {
+      "traduccion": "bank (institution)",
+      "categoria": "Noun",
+      "ejemplo_es": "The bank is in the square.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "pharmacy",
+      "categoria": "Noun",
+      "ejemplo_es": "Where is the pharmacy?",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "next / following",
+      "categoria": "Adjective",
+      "ejemplo_es": "The next stop is the center."
+    },
+    {
+      "traduccion": "then / afterwards",
+      "categoria": "Adverb",
+      "ejemplo_es": "I go straight and then to the left."
+    },
+    {
+      "traduccion": "right away / just",
+      "categoria": "Adverb",
+      "ejemplo_es": "The station is right here."
+    },
+    {
+      "traduccion": "to get on (transport)",
+      "categoria": "Verb",
+      "ejemplo_es": "We have to get on now."
+    }
+  ],
+  "glosario_extra": {
+    "tramvaje": {
+      "traduccion": "tram (genitive)"
+    },
+    "metra": {
+      "traduccion": "metro (genitive)"
+    },
+    "zastávce": {
+      "traduccion": "stop (locative)"
+    },
+    "křižovatce": {
+      "traduccion": "intersection (locative)"
+    },
+    "rohu": {
+      "traduccion": "corner (locative)"
+    },
+    "mostu": {
+      "traduccion": "bridge (genitive)"
+    },
+    "banky": {
+      "traduccion": "bank (genitive)"
+    },
+    "mapu": {
+      "traduccion": "map (accusative)"
+    },
+    "slavný": {
+      "traduccion": "famous"
+    },
+    "krátká": {
+      "traduccion": "short"
+    }
+  },
+  "frases": [
+    {
+      "es": "Where is the tram stop?",
+      "es_alt": [
+        "Where is the tram stop located?"
+      ],
+      "nota": "Essential question in the city."
+    },
+    {
+      "es": "The metro station is right here.",
+      "es_alt": [
+        "The metro station is right here."
+      ],
+      "nota": "hned tady = right here."
+    },
+    {
+      "es": "You have to go straight and then to the right.",
+      "es_alt": [
+        "You must keep straight and then to the right."
+      ],
+      "nota": "rovně + pak + doprava."
+    },
+    {
+      "es": "The bank is here on the right.",
+      "es_alt": [
+        "The bank is right here on the right."
+      ],
+      "nota": "vpravo indicates a fixed position."
+    },
+    {
+      "es": "The pharmacy is on the corner.",
+      "es_alt": [
+        "The pharmacy is on the corner."
+      ],
+      "nota": "roh → na rohu."
+    },
+    {
+      "es": "I will get on the tram here.",
+      "es_alt": [
+        "I'm getting on the tram here."
+      ],
+      "nota": "nastoupit do + genitive."
+    },
+    {
+      "es": "Where will you get on the metro?",
+      "es_alt": [
+        "Where are you getting on the metro?"
+      ],
+      "nota": "2nd person: nastoupíš."
+    },
+    {
+      "es": "I will get off at the square.",
+      "es_alt": [
+        "I'm getting off at the square."
+      ],
+      "nota": "vystoupit na + locative."
+    },
+    {
+      "es": "We will get off at the next stop.",
+      "es_alt": [
+        "We're getting off at the next stop."
+      ],
+      "nota": "další zastávce = next stop."
+    },
+    {
+      "es": "I will turn to the left next to the bridge.",
+      "es_alt": [
+        "I will turn left near the bridge."
+      ],
+      "nota": "zahnout doleva."
+    },
+    {
+      "es": "The tram goes straight towards the square.",
+      "es_alt": [
+        "The tram keeps going straight to the square."
+      ],
+      "nota": "jet + direction."
+    },
+    {
+      "es": "Then you will turn to the right at the intersection.",
+      "es_alt": [
+        "Afterwards you turn right at the intersection."
+      ],
+      "nota": "křižovatka → na křižovatce."
+    },
+    {
+      "es": "I have a city map on my phone.",
+      "es_alt": [
+        "I carry the city map on my mobile."
+      ],
+      "nota": "mapa → mapu in accusative."
+    },
+    {
+      "es": "The path to the station is short.",
+      "es_alt": [
+        "The trip to the station is short."
+      ],
+      "nota": "cesta = path / trip."
+    },
+    {
+      "es": "We will get on the bus at the next stop.",
+      "es_alt": [
+        "We're getting on the bus at the next stop."
+      ],
+      "nota": "Combines nastoupit + další zastávce."
+    },
+    {
+      "es": "Excuse me, where do I get off for the hotel?",
+      "es_alt": [
+        "Pardon me, where should I get off for the hotel?"
+      ],
+      "nota": "Polite question in public transport."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate nastoupit for I",
+      "solucion_es": "I will get on the tram here.",
+      "nota_gramatical": "1st person singular: nastoupím."
+    },
+    {
+      "prompt": "Conjugate vystoupit for we",
+      "solucion_es": "We will get off at the next stop.",
+      "nota_gramatical": "1st person plural: vystoupíme."
+    },
+    {
+      "prompt": "Conjugate zahnout for you",
+      "solucion_es": "Then you will turn to the left.",
+      "nota_gramatical": "2nd person singular: zahneš."
+    },
+    {
+      "prompt": "Conjugate vystoupit for I",
+      "solucion_es": "I will get off at the square.",
+      "nota_gramatical": "1st person singular: vystoupím."
+    },
+    {
+      "prompt": "Conjugate zahnout for we",
+      "solucion_es": "We will turn to the right at the intersection.",
+      "nota_gramatical": "1st person plural: zahneme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Opposite direction",
+      "orden": "Change direction to the left",
+      "solucion_es": "I will turn to the left.",
+      "nota_gramatical": "doprava ↔ doleva."
+    },
+    {
+      "etiqueta": "Change of person",
+      "orden": "Change the subject to 'My' (we)",
+      "solucion_es": "We will get off at the square.",
+      "nota_gramatical": "vystoupím → vystoupíme."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Make the sentence negative",
+      "solucion_es": "I will not get on the tram.",
+      "nota_gramatical": "Prefix ne- before the verb."
+    },
+    {
+      "etiqueta": "Lexical substitution",
+      "orden": "Change 'Banka' to 'Lékárna'",
+      "solucion_es": "The pharmacy is on the right.",
+      "nota_gramatical": "Use of city vocabulary."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Directions and transport burst:",
+      "pasos": [
+        {
+          "prompt_es": "I will get on the tram.",
+          "pista_es": "I + nastoupit"
+        },
+        {
+          "prompt_es": "I will get off at the square.",
+          "pista_es": "I + vystoupit"
+        },
+        {
+          "prompt_es": "I will turn to the right.",
+          "pista_es": "I + zahnout"
+        },
+        {
+          "prompt_es": "We will get off at the next stop.",
+          "pista_es": "we + vystoupit"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You ask a local in Prague how to get to the square and which tram stop to get off at.",
+    "ejemplo_nativo_es": "Excuse me, where is the tram stop? Should I go straight and turn to the right?",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask where the tram stop or the metro is."
+      },
+      {
+        "id": "m2",
+        "texto": "Confirm whether you need to go straight or turn left/right."
+      }
+    ]
+  }
+}

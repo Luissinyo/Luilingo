@@ -1,0 +1,433 @@
+{
+  "etapa_titulo": "Phase 3: Verb Tenses and Narratives",
+  "titulo": "Unit 38: Future tense of motion verbs",
+  "descripcion": "Learn the synthetic future tense of jít, jet, and letět without using budu.",
+  "teoria": {
+    "regla_clave": "Basic verbs of motion in Czech do not form the future with 'budu + infinitive'. Instead, they take special prefixes (pů- or po-) directly onto the root, expressing that a movement action will happen in the future.",
+    "reglas_bloque": [
+      {
+        "titulo": "Future of going on foot (jít)",
+        "formula": "půj- + present ending (-du, -deš, -de, -deme, -dete, -dou)",
+        "ejemplos": [
+          "Zítra půjdu do práce. (Tomorrow I will go to work.)",
+          "Půjdeme pěšky. (We will go on foot.)"
+        ],
+        "excepcion": "Never say 'budu jít'; it is a very common mistake among foreigners."
+      },
+      {
+        "titulo": "Future of going by vehicle (jet)",
+        "formula": "po- + present conjugation of jet (pojedu, pojedeš, pojede...)",
+        "ejemplos": [
+          "Pojedu vlakem. (I will go by train.)",
+          "Zítra nepojedeme autem. (Tomorrow we will not go by car.)"
+        ],
+        "excepcion": "Negation is added directly at the beginning: ne + pojedu = nepojedu."
+      },
+      {
+        "titulo": "Future of flying (letět)",
+        "formula": "po- + present conjugation of letět (poletím, poletíš, poletí...)",
+        "ejemplos": [
+          "V pátek poletím do Londýna. (On Friday I will fly to London.)",
+          "Kam poletíte? (Where will you fly?)"
+        ],
+        "excepcion": "It also does not accept 'budu letět'; the prefix po- already marks a definite future."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Indicates movement without detours or stops (directly)"
+      },
+      {
+        "funcion": "Indicates a final decision or result after considering options (in the end)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to go on foot / to walk",
+      "tiempo": "Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "Tomorrow I will go on foot."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Will you go with me?"
+        },
+        {
+          "persona": "On/Ona/Ono (he/she/it)",
+          "ejemplo_es": "Petr will go to sleep soon."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We will go to the center."
+        },
+        {
+          "persona": "Vy (you plural/formal)",
+          "ejemplo_es": "Will you also go on foot?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They will go home."
+        }
+      ]
+    },
+    {
+      "traduccion": "to go by vehicle / to travel",
+      "tiempo": "Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I will go by car."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Will you go by bus?"
+        },
+        {
+          "persona": "On/Ona/Ono (he/she/it)",
+          "ejemplo_es": "The train will run on time."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We will go on a trip."
+        },
+        {
+          "persona": "Vy (you plural/formal)",
+          "ejemplo_es": "Will you go along this path?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They will be better off taking the subway."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "pedestrian zone",
+      "categoria": "Noun",
+      "ejemplo_es": "The pedestrian zone is new here.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "sidewalk",
+      "categoria": "Noun",
+      "ejemplo_es": "The sidewalk is clean today.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "parking lot",
+      "categoria": "Noun",
+      "ejemplo_es": "The parking lot is completely full.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "tomorrow morning",
+      "categoria": "Expression",
+      "ejemplo_es": "Tomorrow morning the sun will shine.",
+      "genero": ""
+    },
+    {
+      "traduccion": "on time / punctual",
+      "categoria": "Adverb",
+      "ejemplo_es": "Arriving on time is important.",
+      "genero": ""
+    },
+    {
+      "traduccion": "shortcut",
+      "categoria": "Noun",
+      "ejemplo_es": "This shortcut is very fast.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "highway",
+      "categoria": "Noun",
+      "ejemplo_es": "The highway is clear today.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "traffic detour",
+      "categoria": "Noun",
+      "ejemplo_es": "The detour is quite long.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "gas station",
+      "categoria": "Noun",
+      "ejemplo_es": "This gas station is open.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "regional train / local train",
+      "categoria": "Noun",
+      "ejemplo_es": "The regional train is slower.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "direction / sense",
+      "categoria": "Noun",
+      "ejemplo_es": "This direction is correct.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "direct flight",
+      "categoria": "Noun",
+      "ejemplo_es": "This direct flight is comfortable.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "carry-on luggage",
+      "categoria": "Noun",
+      "ejemplo_es": "The carry-on luggage is light.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "abroad",
+      "categoria": "Noun",
+      "ejemplo_es": "Abroad is very interesting.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "layover (in a flight)",
+      "categoria": "Noun",
+      "ejemplo_es": "This layover is short.",
+      "genero": "neuter"
+    }
+  ],
+  "glosario_extra": {
+    "letadlo": {
+      "traduccion": "airplane"
+    },
+    "příští": {
+      "traduccion": "next / following"
+    },
+    "týden": {
+      "traduccion": "week"
+    },
+    "autem": {
+      "traduccion": "by car (instrumental)"
+    }
+  },
+  "frases": [
+    {
+      "es": "Tomorrow morning I will go on foot.",
+      "es_alt": [
+        "Tomorrow morning I will walk."
+      ],
+      "nota": "'půjdu' is the fixed future form for 'jít' (to go on foot).",
+      "nativa_es": "In the morning I'll walk there."
+    },
+    {
+      "es": "I will get there on time.",
+      "es_alt": [
+        "I will arrive there on time walking."
+      ],
+      "nota": "'včas' is an invariable adverb."
+    },
+    {
+      "es": "Will we go on foot tomorrow?",
+      "es_alt": [
+        "Are we going to walk tomorrow?"
+      ],
+      "nota": "For we (my), the ending is '-deme'.",
+      "nativa_es": "Shall we walk tomorrow?"
+    },
+    {
+      "es": "I will not go through the parking lot.",
+      "es_alt": [
+        "I will not cross through the parking lot."
+      ],
+      "nota": "Negation is formed by prefixing 'ne-' to 'půjdu'."
+    },
+    {
+      "es": "Tomorrow morning you will be on time.",
+      "es_alt": [
+        "Tomorrow morning you will arrive on time."
+      ],
+      "nota": "'půjdeš' is the second person singular."
+    },
+    {
+      "es": "Tomorrow morning I will go by car.",
+      "es_alt": [
+        "I will go by car tomorrow morning."
+      ],
+      "nota": "The future of 'jet' is 'pojedu' (never 'budu jet').",
+      "nativa_es": "In the morning I'll drive."
+    },
+    {
+      "es": "We will take the highway.",
+      "es_alt": [
+        "We will travel via the highway."
+      ],
+      "nota": "'přes' governs the accusative case: dálnici.",
+      "nativa_es": "We'll take the highway."
+    },
+    {
+      "es": "The regional train will run on time.",
+      "es_alt": [
+        "The commuter train will depart on time."
+      ],
+      "nota": "3rd person singular: 'pojede'."
+    },
+    {
+      "es": "Tomorrow I will not go in this direction.",
+      "es_alt": [
+        "Tomorrow I will not travel in this direction."
+      ],
+      "nota": "Negative form 'nepojedu'."
+    },
+    {
+      "es": "Will you go to the gas station tomorrow?",
+      "es_alt": [
+        "Are you going to go to the service station tomorrow?"
+      ],
+      "nota": "Second person question with 'pojedeš'.",
+      "nativa_es": "Will you stop by the gas station tomorrow?"
+    },
+    {
+      "es": "Next week I will fly abroad.",
+      "es_alt": [
+        "Next week I will travel abroad by plane."
+      ],
+      "nota": "'poletím' is the first person future of the verb 'letět'.",
+      "nativa_es": "Next week I'm heading abroad."
+    },
+    {
+      "es": "This direct flight will depart on time.",
+      "es_alt": [
+        "This direct flight will fly on time."
+      ],
+      "nota": "3rd person singular of letět: 'poletí'."
+    },
+    {
+      "es": "Tomorrow I will not fly, I will fly only on Friday.",
+      "es_alt": [
+        "I will not fly tomorrow, I will travel by plane only on Friday."
+      ],
+      "nota": "'až v pátek' emphasizes that it will not happen before Friday."
+    },
+    {
+      "es": "Where will you fly on vacation?",
+      "es_alt": [
+        "Where will you travel by plane for your vacation?"
+      ],
+      "nota": "'poletíte' expresses formal respect or plural.",
+      "nativa_es": "Where are you flying for vacation?"
+    },
+    {
+      "es": "We will fly without layovers.",
+      "es_alt": [
+        "We will travel by plane without a stopover."
+      ],
+      "nota": "'bez' governs the genitive case: mezipřistání."
+    },
+    {
+      "es": "I only have carry-on luggage.",
+      "es_alt": [
+        "I am only carrying hand luggage."
+      ],
+      "nota": "Neuter in accusative singular identical to nominative.",
+      "nativa_es": "I'm just traveling with a backpack."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for Já ('I will go on foot')",
+      "solucion_es": "Tomorrow morning I will go on foot.",
+      "nota_gramatical": "The future of 'jít' for já is always 'půjdu'."
+    },
+    {
+      "prompt": "Conjugate for My ('we will go by vehicle')",
+      "solucion_es": "Next week we will go on a trip.",
+      "nota_gramatical": "For we (my) with jet we use 'pojedeme'."
+    },
+    {
+      "prompt": "Conjugate for On ('the airplane will fly')",
+      "solucion_es": "The airplane will fly exactly on time.",
+      "nota_gramatical": "3rd person singular in synthetic future: 'poletí'."
+    },
+    {
+      "prompt": "Conjugate for Ty ('will you go on foot?')",
+      "solucion_es": "Will you go to the center on foot tomorrow?",
+      "nota_gramatical": "2nd person singular of jít: 'půjdeš'."
+    },
+    {
+      "prompt": "Conjugate for Oni in negative ('they will not go by train')",
+      "solucion_es": "They will not go by train tomorrow.",
+      "nota_gramatical": "Negation with prefix: ne + pojedou = nepojedou."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Present → Future",
+      "orden": "Change the sentence to the future tense",
+      "solucion_es": "I will go to work on foot.",
+      "nota_gramatical": "'Jdu' turns into 'půjdu', without using 'budu'.",
+      "version_nativa_es": "I'll walk to work."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Make the sentence negative",
+      "solucion_es": "I will not go by car tomorrow.",
+      "nota_gramatical": "Add the prefix 'ne-' directly: nepojedu.",
+      "version_nativa_es": "I'm not driving tomorrow."
+    },
+    {
+      "etiqueta": "Singular → Plural Future",
+      "orden": "Change the subject to 'my' (we) in the future tense",
+      "solucion_es": "We will fly abroad.",
+      "nota_gramatical": "The first-person plural form for letět is 'poletíme'.",
+      "version_nativa_es": "We're flying abroad."
+    },
+    {
+      "etiqueta": "Informal → Formal",
+      "orden": "Change to the formal courtesy formula (Vy)",
+      "solucion_es": "Will you go on time? / Will you arrive on time?",
+      "nota_gramatical": "The formal/plural second-person ending is '-ete': pojedete."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the person and polarity of 'jet':",
+      "pasos": [
+        {
+          "prompt_es": "I will go (by transport)",
+          "pista_es": "1st person singular future"
+        },
+        {
+          "prompt_es": "We will go (by transport)",
+          "pista_es": "1st person plural future",
+          "version_nativa_es": "We'll go"
+        },
+        {
+          "prompt_es": "They will not go (by transport)",
+          "pista_es": "3rd person plural negative"
+        },
+        {
+          "prompt_es": "Will you go? (by transport)",
+          "pista_es": "Question 2nd person singular"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are planning your upcoming vacation and travel arrangements with a Czech friend in Prague.",
+    "ejemplo_nativo_es": "Tomorrow morning I will go to the center on foot. Over the weekend we will go by train and in the summer I will fly abroad without layovers.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Tell him that tomorrow morning you will go to the center on foot."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask him if over the weekend they will go by train."
+      },
+      {
+        "id": "m3",
+        "texto": "Explain that abroad you will fly without layovers."
+      }
+    ]
+  }
+}

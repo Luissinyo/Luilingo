@@ -1,0 +1,431 @@
+{
+  "etapa_titulo": "Phase 3 : Temps verbaux et récits",
+  "titulo": "Unité 38 : Futur des verbes de mouvement",
+  "descripcion": "Apprenez le futur synthétique de jít, jet et letět sans utiliser budu.",
+  "teoria": {
+    "regla_clave": "Les verbes de mouvement de base en tchèque ne forment pas le futur avec 'budu + infinitif'. À la place, ils reçoivent des préfixes spéciaux (pů- ou po-) directement sur la racine, exprimant qu'une action de déplacement se produira dans le futur.",
+    "reglas_bloque": [
+      {
+        "titulo": "Futur d'aller à pied (jít)",
+        "formula": "půj- + terminaison du présent (-du, -deš, -de, -deme, -dete, -dou)",
+        "ejemplos": [
+          "Zítra půjdu do práce. (Demain, j'irai au travail.)",
+          "Půjdeme pěšky. (Nous irons à pied.)"
+        ],
+        "excepcion": "Ne dites jamais 'budu jít' ; c'est une erreur très courante chez les étrangers."
+      },
+      {
+        "titulo": "Futur d'aller en véhicule (jet)",
+        "formula": "po- + conjugaison au présent de jet (pojedu, pojedeš, pojede...)",
+        "ejemplos": [
+          "Pojedu vlakem. (J'irai en train.)",
+          "Zítra nepojedeme autem. (Demain, nous n'irons pas en voiture.)"
+        ],
+        "excepcion": "La négation s'ajoute directement au début : ne + pojedu = nepojedu."
+      },
+      {
+        "titulo": "Futur de voler (letět)",
+        "formula": "po- + conjugaison au présent de letět (poletím, poletíš, poletí...)",
+        "ejemplos": [
+          "V pátek poletím do Londýna. (Vendredi, je volerai à Londres.)",
+          "Kam poletíte? (Où volerez-vous ? / Où allez-vous voler ?)"
+        ],
+        "excepcion": "Il n'admet pas non plus 'budu letět' ; le préfixe po- indique déjà un futur certain."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Indique un déplacement sans détours ni escale (directement)"
+      },
+      {
+        "funcion": "Indique une décision ou un résultat final après avoir examiné les options (finalement)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "aller à pied / marcher",
+      "tiempo": "Futur",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Demain, j'irai à pied."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu iras avec moi ?"
+        },
+        {
+          "persona": "On/Ona/Ono (il/elle)",
+          "ejemplo_es": "Petr va aller se coucher bientôt."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous irons au centre-ville."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Vous irez aussi à pied ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils iront à la maison."
+        }
+      ]
+    },
+    {
+      "traduccion": "aller en véhicule / voyager",
+      "tiempo": "Futur",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "J'irai en voiture."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu iras en bus ?"
+        },
+        {
+          "persona": "On/Ona/Ono (il/elle)",
+          "ejemplo_es": "Le train sera à l'heure."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous irons en excursion."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Vous irez par ce chemin ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils iront mieux en métro."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "zone piétonne",
+      "categoria": "Nom",
+      "ejemplo_es": "La zone piétonne est neuve ici.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "trottoir",
+      "categoria": "Nom",
+      "ejemplo_es": "Le trottoir est propre aujourd'hui.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "parking / stationnement",
+      "categoria": "Nom",
+      "ejemplo_es": "Le parking est complètement plein.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "demain matin",
+      "categoria": "Expression",
+      "ejemplo_es": "Demain matin, le soleil brillera."
+    },
+    {
+      "traduccion": "à l'heure / ponctuel",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Arriver à l'heure est important."
+    },
+    {
+      "traduccion": "raccourci",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce raccourci est très rapide.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "autoroute",
+      "categoria": "Nom",
+      "ejemplo_es": "L'autoroute est dégagée aujourd'hui.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "déviation",
+      "categoria": "Nom",
+      "ejemplo_es": "La déviation est assez longue.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "station-service",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette station-service est ouverte.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "train omnibus / train régional",
+      "categoria": "Nom",
+      "ejemplo_es": "Le train régional est plus lent.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "direction / sens",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette direction est correcte.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "vol direct",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce vol direct est confortable.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "bagage à main",
+      "categoria": "Nom",
+      "ejemplo_es": "Le bagage à main est léger.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "l'étranger",
+      "categoria": "Nom",
+      "ejemplo_es": "L'étranger est très intéressant.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "escale (en avion)",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette escale est courte.",
+      "genero": "neutre"
+    }
+  ],
+  "glosario_extra": {
+    "letadlo": {
+      "traduccion": "avion"
+    },
+    "příští": {
+      "traduccion": "prochain / suivant"
+    },
+    "týden": {
+      "traduccion": "semaine"
+    },
+    "autem": {
+      "traduccion": "en voiture (instrumental)"
+    }
+  },
+  "frases": [
+    {
+      "es": "Demain matin, j'irai à pied.",
+      "es_alt": [
+        "Demain matin, j'irai en marchant."
+      ],
+      "nota": "'půjdu' est la forme fixe du futur pour 'jít' (aller à pied).",
+      "nativa_es": "Le matin, j'irai à pied."
+    },
+    {
+      "es": "J'irai là-bas à l'heure.",
+      "es_alt": [
+        "J'arriverai à l'heure là-bas en marchant."
+      ],
+      "nota": "'včas' est un adverbe invariable."
+    },
+    {
+      "es": "Irons-nous à pied demain ?",
+      "es_alt": [
+        "Allons-nous y aller à pied demain ?"
+      ],
+      "nota": "Pour nous (my), la terminaison est '-deme'.",
+      "nativa_es": "On y va à pied demain ?"
+    },
+    {
+      "es": "Je n'irai pas par le parking.",
+      "es_alt": [
+        "Je ne traverserai pas par le parking."
+      ],
+      "nota": "La négation se forme en préfixant 'ne-' à 'půjdu'."
+    },
+    {
+      "es": "Demain matin, tu iras à l'heure.",
+      "es_alt": [
+        "Demain matin, tu seras ponctuel."
+      ],
+      "nota": "'půjdeš' est la deuxième personne du singulier."
+    },
+    {
+      "es": "Demain matin, j'irai en voiture.",
+      "es_alt": [
+        "J'irai en voiture demain matin."
+      ],
+      "nota": "Le futur de 'jet' est 'pojedu' (jamais 'budu jet').",
+      "nativa_es": "Le matin, j'irai en voiture."
+    },
+    {
+      "es": "Nous irons par l'autoroute.",
+      "es_alt": [
+        "Nous voyagerons par l'autoroute."
+      ],
+      "nota": "'přes' régit le cas accusatif : dálnici.",
+      "nativa_es": "Nous irons par l'autoroute."
+    },
+    {
+      "es": "Le train régional sera à l'heure.",
+      "es_alt": [
+        "Le train de banlieue partira à l'heure."
+      ],
+      "nota": "3e personne du singulier : 'pojede'."
+    },
+    {
+      "es": "Demain, je n'irai pas dans cette direction.",
+      "es_alt": [
+        "Demain, je ne voyagerai pas dans ce sens."
+      ],
+      "nota": "Forme négative 'nepojedu'."
+    },
+    {
+      "es": "Iras-tu à la station-service demain ?",
+      "es_alt": [
+        "Vas-tu aller à la station-service demain ?"
+      ],
+      "nota": "Question à la deuxième personne avec 'pojedeš'.",
+      "nativa_es": "Tu passes à la station-service demain ?"
+    },
+    {
+      "es": "La semaine prochaine, je m'envolerai pour l'étranger.",
+      "es_alt": [
+        "La semaine prochaine, je voyagerai en avion à l'étranger."
+      ],
+      "nota": "'poletím' est le futur de la première personne du verbe 'letět'.",
+      "nativa_es": "La semaine prochaine, je pars à l'étranger."
+    },
+    {
+      "es": "Ce vol direct partira à l'heure.",
+      "es_alt": [
+        "Ce vol direct volera à l'heure."
+      ],
+      "nota": "3e personne du singulier de letět : 'poletí'."
+    },
+    {
+      "es": "Demain je ne volerai pas, je m'envolerai seulement vendredi.",
+      "es_alt": [
+        "Je ne prendrai pas l'avion demain, je voyagerai en avion seulement vendredi."
+      ],
+      "nota": "'až v pátek' insiste sur le fait que cela n'arrivera pas avant vendredi."
+    },
+    {
+      "es": "Où volerez-vous pour vos vacances ?",
+      "es_alt": [
+        "Où irez-vous en vacances en avion ?"
+      ],
+      "nota": "'poletíte' exprime le respect formel ou le pluriel.",
+      "nativa_es": "Où vous envolez-vous en vacances ?"
+    },
+    {
+      "es": "Nous volerons sans escale.",
+      "es_alt": [
+        "Nous voyagerons en avion sans escale."
+      ],
+      "nota": "'bez' régit le cas génitif : mezipřistání."
+    },
+    {
+      "es": "Je n'ai que mon bagage à main.",
+      "es_alt": [
+        "Je porte seulement un bagage à main."
+      ],
+      "nota": "Neutre à l'accusatif singulier identique au nominatif.",
+      "nativa_es": "Je n'ai qu'un sac à main."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour Já (« j'irai à pied »)",
+      "solucion_es": "Demain matin, j'irai à pied.",
+      "nota_gramatical": "Le futur de 'jít' pour já est toujours 'půjdu'."
+    },
+    {
+      "prompt": "Conjugue pour My (« nous irons en véhicule »)",
+      "solucion_es": "La semaine prochaine, nous irons en excursion.",
+      "nota_gramatical": "Pour nous (my) avec jet, nous utilisons 'pojedeme'."
+    },
+    {
+      "prompt": "Conjugue pour On (« l'avion volera »)",
+      "solucion_es": "L'avion volera exactement à l'heure.",
+      "nota_gramatical": "3e personne du singulier au futur synthétique : 'poletí'."
+    },
+    {
+      "prompt": "Conjugue pour Ty (« iras-tu à pied ? »)",
+      "solucion_es": "Iras-tu au centre-ville à pied demain ?",
+      "nota_gramatical": "2e personne du singulier de jít : 'půjdeš'."
+    },
+    {
+      "prompt": "Conjugue pour Oni à la forme négative (« ils n'iront pas en train »)",
+      "solucion_es": "Ils n'iront pas en train demain.",
+      "nota_gramatical": "Négation avec le préfixe : ne + pojedou = nepojedou."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Présent → Futur",
+      "orden": "Mets la phrase au futur",
+      "solucion_es": "J'irai au travail à pied.",
+      "nota_gramatical": "'Jdu' se transforme en 'půjdu', sans utiliser 'budu'.",
+      "version_nativa_es": "J'irai au boulot à pattes."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Rends la phrase négative",
+      "solucion_es": "Je n'irai pas en voiture demain.",
+      "nota_gramatical": "Ajoute le préfixe 'ne-' directement : nepojedu.",
+      "version_nativa_es": "Demain, je n'y vais pas en bagnole."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel Futur",
+      "orden": "Change le sujet en 'my' (nous) au futur",
+      "solucion_es": "Nous volerons à l'étranger.",
+      "nota_gramatical": "La forme de la première personne du pluriel pour letět est 'poletíme'.",
+      "version_nativa_es": "On s'envole à l'étranger."
+    },
+    {
+      "etiqueta": "Informel → Formel",
+      "orden": "Passe à la formule de politesse formelle (Vy)",
+      "solucion_es": "Irez-vous à l'heure ? /irez-vous à temps ?",
+      "nota_gramatical": "La terminaison formelle/plurielle de la deuxième personne est '-ete' : pojedete."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change la personne et la polarité de 'jet' :",
+      "pasos": [
+        {
+          "prompt_es": "J'irai (en transport)",
+          "pista_es": "1ère personne du singulier futur"
+        },
+        {
+          "prompt_es": "Nous irons (en transport)",
+          "pista_es": "1ère personne du pluriel futur",
+          "version_nativa_es": "On y va"
+        },
+        {
+          "prompt_es": "Ils n'iront pas (en transport)",
+          "pista_es": "3e personne du pluriel négative"
+        },
+        {
+          "prompt_es": "Iras-tu ? (en transport)",
+          "pista_es": "Question 2e personne du singulier"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous organisez vos prochaines vacances et vos déplacements avec un ami tchèque à Prague.",
+    "ejemplo_nativo_es": "Demain matin, j'irai au centre-ville à pied. Le week-end, nous irons en train et en été, je m'envolerai pour l'étranger sans escale.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dis-lui que demain matin, tu iras au centre-ville à pied."
+      },
+      {
+        "id": "m2",
+        "texto": "Demande-lui si ce week-end, ils iront en train."
+      },
+      {
+        "id": "m3",
+        "texto": "Explique que tu t'envoleras pour l'étranger sans escale."
+      }
+    ]
+  }
+}

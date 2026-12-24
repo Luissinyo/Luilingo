@@ -1,0 +1,415 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et monde réel",
+  "titulo": "Unité 14 : Restaurant, saveurs et l'addition",
+  "descripcion": "Apprenez à commander des plats, à exprimer les saveurs et à payer l'addition dans un restaurant tchèque.",
+  "teoria": {
+    "regla_clave": "En tchèque, les verbes changent de terminaison selon la personne et la négation se préfixe par 'ne-'. Pour demander l'addition ou de la nourriture, on utilise des verbes comme jíst, pít et objednávat combinés avec 'prosím' (s'il vous plaît).",
+    "reglas_bloque": [
+      {
+        "titulo": "Commander des aliments et des boissons de base",
+        "formula": "chci + [nom de plat ou boisson] + prosím",
+        "ejemplos": [
+          "Chci vodu, prosím (Je veux de l'eau, s'il vous plaît)",
+          "Jím maso, prosím (Je mange de la viande, s'il vous plaît)"
+        ],
+        "excepcion": "Le pronom sujet (ja, ty) est généralement omis."
+      },
+      {
+        "titulo": "Décrire les saveurs et commander des plats",
+        "formula": "objednávám + [plat] / [saveur]",
+        "ejemplos": [
+          "Objednávám polévku (Je commande une soupe)",
+          "To je sladké (C'est sucré)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "L'addition et expressions finales",
+        "formula": "Zaplatím, prosím / Dohromady, nebo zvlášť?",
+        "ejemplos": [
+          "Zaplatím hotově (Je paierai en espèces)",
+          "Dohromady, prosím (Ensemble, s'il vous plaît)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "ou / ou bien"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "manger",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je mange une bonne pizza."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Qu'est-ce que tu manges ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle mange de la soupe."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous mangeons au restaurant."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Qu'est-ce que vous mangez ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils mangent de la viande."
+        }
+      ]
+    },
+    {
+      "traduccion": "boire",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je bois de l'eau fraîche."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu bois du thé ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Il/Elle boit du vin."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous buvons du café."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Qu'est-ce que vous buvez ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils boivent de la bière."
+        }
+      ]
+    },
+    {
+      "traduccion": "commander",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je commande le déjeuner."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Tu commandes un dessert ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Il/Elle commande une pizza."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous commandons des boissons."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Qu'est-ce que vous commandez ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils commandent à manger."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "avoir bon goût",
+      "categoria": "Verbe",
+      "ejemplo_es": "Ce sera délicieux."
+    },
+    {
+      "traduccion": "acide",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le citron est acide.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "salé",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ce pain est salé.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "amer",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cette boisson est amère.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "épicé",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ce fromage est épicé.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "en espèces",
+      "categoria": "Expression",
+      "ejemplo_es": "Je paierai en espèces."
+    },
+    {
+      "traduccion": "par carte",
+      "categoria": "Expression",
+      "ejemplo_es": "Je paie par carte."
+    },
+    {
+      "traduccion": "ensemble (l'addition)",
+      "categoria": "Expression",
+      "ejemplo_es": "Nous payons ensemble."
+    },
+    {
+      "traduccion": "séparément",
+      "categoria": "Expression",
+      "ejemplo_es": "Nous paierons séparément."
+    },
+    {
+      "traduccion": "dessert",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux un dessert sucré.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "serviette",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin d'une serviette propre.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "croustillant",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le pain frais est croustillant."
+    }
+  ],
+  "glosario_extra": {
+    "volný": {
+      "traduccion": "libre"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je mange de la soupe, s'il vous plaît.",
+      "es_alt": [
+        "Je veux de la soupe, s'il vous plaît"
+      ],
+      "nota": "Utilisation du verbe jíst à la première personne."
+    },
+    {
+      "es": "Je bois de l'eau fraîche.",
+      "es_alt": [
+        "Je suis en train de boire de l'eau fraîche"
+      ],
+      "nota": "Utilisation du verbe pít avec un adjectif."
+    },
+    {
+      "es": "Je veux une bonne bière.",
+      "es_alt": [
+        "J'aimerais une bonne bière"
+      ],
+      "nota": "Verbe modal chci avec un nom."
+    },
+    {
+      "es": "Je commande de la viande.",
+      "es_alt": [
+        "Je suis en train de commander de la viande"
+      ],
+      "nota": "Utilisation de base du verbe objednávat."
+    },
+    {
+      "es": "C'est bon.",
+      "nota": "Expression pour qualifier la nourriture."
+    },
+    {
+      "es": "La soupe est très salée.",
+      "es_alt": [
+        "La soupe est trop salée"
+      ],
+      "nota": "Utilisation d'un adjectif de saveur."
+    },
+    {
+      "es": "Le dessert est sucré et bon.",
+      "es_alt": [
+        "Le dessert est sucré et délicieux"
+      ],
+      "nota": "Association de saveurs avec la conjonction a."
+    },
+    {
+      "es": "Puis-je avoir le menu ?",
+      "es_alt": [
+        "Pourriez-vous me donner le menu, s'il vous plaît ?"
+      ],
+      "nota": "Phrase très utile à l'arrivée au restaurant."
+    },
+    {
+      "es": "Le serveur apporte les boissons.",
+      "es_alt": [
+        "Le serveur apporte à boire"
+      ],
+      "nota": "Utilisation du vocabulaire du service."
+    },
+    {
+      "es": "Cette table est libre.",
+      "es_alt": [
+        "Cette place est libre"
+      ],
+      "nota": "Pour chercher une table dans l'établissement."
+    },
+    {
+      "es": "L'addition, s'il vous plaît.",
+      "es_alt": [
+        "Pourriez-vous m'apporter l'addition, s'il vous plaît ?"
+      ],
+      "nota": "La phrase essentielle pour terminer.",
+      "nativa_es": "On règle !"
+    },
+    {
+      "es": "Je paierai par carte.",
+      "es_alt": [
+        "Je paye par carte"
+      ],
+      "nota": "Mode de paiement numérique."
+    },
+    {
+      "es": "Nous paierons en espèces.",
+      "es_alt": [
+        "Nous payons en espèces"
+      ],
+      "nota": "Mode de paiement en liquide."
+    },
+    {
+      "es": "Ensemble ou séparément ?",
+      "es_alt": [
+        "L'addition est commune ou séparée ?"
+      ],
+      "nota": "Question typique du serveur au moment de payer."
+    },
+    {
+      "es": "Voici votre pourboire.",
+      "es_alt": [
+        "C'est pour vous"
+      ],
+      "nota": "Politesse finale au restaurant."
+    },
+    {
+      "es": "Le restaurant est plein aujourd'hui.",
+      "es_alt": [
+        "Il y a beaucoup de monde au restaurant aujourd'hui"
+      ],
+      "nota": "Description de l'ambiance."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'já' (manger)",
+      "solucion_es": "Je mange une bonne soupe.",
+      "nota_gramatical": "Première personne du singulier de jíst."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' (boire)",
+      "solucion_es": "Qu'est-ce que tu bois ?",
+      "nota_gramatical": "Deuxième personne du singulier de pít."
+    },
+    {
+      "prompt": "Conjugue pour 'my' (commander)",
+      "solucion_es": "Nous commandons le déjeuner.",
+      "nota_gramatical": "Première personne du pluriel de objednávat."
+    },
+    {
+      "prompt": "Conjugue pour 'vy' (manger)",
+      "solucion_es": "Qu'est-ce que vous mangez au restaurant ?",
+      "nota_gramatical": "Deuxième personne du pluriel de jíst."
+    },
+    {
+      "prompt": "Conjugue pour 'oni' (boire)",
+      "solucion_es": "Ils boivent de la bière fraîche.",
+      "nota_gramatical": "Troisième personne du pluriel de pít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Je → Tu",
+      "orden": "Change à la deuxième personne (ty)",
+      "solucion_es": " Tu manges de la soupe.",
+      "nota_gramatical": "Passage de jím à jíš.",
+      "version_nativa_es": "Qu'est-ce que tu manges ?"
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Rends la phrase négative",
+      "solucion_es": "Je ne bois pas de café.",
+      "nota_gramatical": "Utilisation du préfixe ne- pour la négation.",
+      "version_nativa_es": "Je ne bois pas."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change au pluriel (nous)",
+      "solucion_es": "Nous commandons de la viande.",
+      "nota_gramatical": "Changement de personne à my."
+    },
+    {
+      "etiqueta": "Carte → Espèces",
+      "orden": "Change le mode de paiement en espèces",
+      "solucion_es": "Je paierai en espèces.",
+      "nota_gramatical": "Remplacement de kartou par hotově."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change la forme du verbe jíst :",
+      "pasos": [
+        {
+          "prompt_es": "Je mange",
+          "pista_es": "première personne"
+        },
+        {
+          "prompt_es": "Tu manges",
+          "pista_es": "deuxième personne"
+        },
+        {
+          "prompt_es": "Nous mangeons",
+          "pista_es": "première du pluriel"
+        },
+        {
+          "prompt_es": "Ils mangent",
+          "pista_es": "troisième du pluriel"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un restaurant à Prague, vous commandez à manger et enfin l'addition.",
+    "ejemplo_nativo_es": "L'addition, s'il vous plaît. Je paierai par carte.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez le menu poliment"
+      },
+      {
+        "id": "m2",
+        "texto": "Commandez une soupe et une bière"
+      },
+      {
+        "id": "m3",
+        "texto": "Demandez l'addition pour payer par carte"
+      }
+    ]
+  }
+}

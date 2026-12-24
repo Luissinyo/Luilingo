@@ -1,0 +1,493 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 11: Numbers, Time, and Schedules",
+  "descripcion": "Learn how to tell time, the days of the week, and business hours.",
+  "teoria": {
+    "regla_clave": "To tell time in French, use the formula 'Il est' followed by the number and the word 'heure' (hour) or 'heures'. The days of the week are usually preceded by 'le' to indicate a routine or a specific day.",
+    "reglas_bloque": [
+      {
+        "titulo": "Telling exact time",
+        "formula": "Il est + [number] + heure(s)",
+        "ejemplos": [
+          "Il est une heure (It's one o'clock)",
+          "Il est trois heures (It's three o'clock)"
+        ],
+        "excepcion": "Use 'midi' (noon) and 'minuit' (midnight) without the word heure."
+      },
+      {
+        "titulo": "Days of the week",
+        "formula": "lundi, mardi, mercredi...",
+        "ejemplos": [
+          "Le lundi, je travaille (I work on Mondays)",
+          "Mardi, nous voyageons (We are traveling on Tuesday)"
+        ],
+        "excepcion": "Days in French are written in lowercase."
+      },
+      {
+        "titulo": "Schedules and opening verbs",
+        "formula": "Le magasin ouvre à + [time]",
+        "ejemplos": [
+          "Le magasin ouvre à neuf heures (The store opens at nine)",
+          "Il finit à vingt heures (It ends at eight o'clock)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "what time"
+      },
+      {
+        "funcion": "from ... to ..."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to start / to begin",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I start at nine."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "When do you start?"
+        },
+        {
+          "persona": "Il / Elle (he / she)",
+          "ejemplo_es": "The class starts."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We start together."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "You start early."
+        },
+        {
+          "persona": "Ils / Elles (they)",
+          "ejemplo_es": "They start now."
+        }
+      ]
+    },
+    {
+      "traduccion": "to finish / to end",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I finish at nineteen hundred hours."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "You finish late."
+        },
+        {
+          "persona": "Il / Elle (he / she)",
+          "ejemplo_es": "He/She finishes his/her work."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We finish fast."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "When do you finish?"
+        },
+        {
+          "persona": "Ils / Elles (they)",
+          "ejemplo_es": "They finish the book."
+        }
+      ]
+    },
+    {
+      "traduccion": "to open",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I open the door."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "What time do you open?"
+        },
+        {
+          "persona": "Il / Elle (he / she)",
+          "ejemplo_es": "The store opens."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We open in the morning."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "Do you open here?"
+        },
+        {
+          "persona": "Ils / Elles (they)",
+          "ejemplo_es": "They open early."
+        }
+      ]
+    },
+    {
+      "traduccion": "to close",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Je (I)",
+          "ejemplo_es": "I close the office."
+        },
+        {
+          "persona": "Tu (you)",
+          "ejemplo_es": "You close the window."
+        },
+        {
+          "persona": "Il / Elle (he / she)",
+          "ejemplo_es": "He/She closes late."
+        },
+        {
+          "persona": "Nous (we)",
+          "ejemplo_es": "We close in the late afternoon/evening."
+        },
+        {
+          "persona": "Vous (you)",
+          "ejemplo_es": "You close at midnight."
+        },
+        {
+          "persona": "Ils / Elles (they)",
+          "ejemplo_es": "They close the store."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hour / o'clock",
+      "categoria": "Noun",
+      "ejemplo_es": "What time is it?",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "Monday",
+      "categoria": "Noun",
+      "ejemplo_es": "I work on Mondays.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Tuesday",
+      "categoria": "Noun",
+      "ejemplo_es": "We travel on Tuesday.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Wednesday",
+      "categoria": "Noun",
+      "ejemplo_es": "I am free on Wednesday.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Thursday",
+      "categoria": "Noun",
+      "ejemplo_es": "I stay here on Thursdays.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Friday",
+      "categoria": "Noun",
+      "ejemplo_es": "Friday is the weekend.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Saturday",
+      "categoria": "Noun",
+      "ejemplo_es": "I go shopping on Saturday.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "Sunday",
+      "categoria": "Noun",
+      "ejemplo_es": "I rest on Sunday.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "noon",
+      "categoria": "Noun",
+      "ejemplo_es": "It's noon.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "midnight",
+      "categoria": "Noun",
+      "ejemplo_es": "It's midnight.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to start",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to start now."
+    },
+    {
+      "traduccion": "to finish",
+      "categoria": "Verb",
+      "ejemplo_es": "I can finish late."
+    },
+    {
+      "traduccion": "to open",
+      "categoria": "Verb",
+      "ejemplo_es": "I must open the door."
+    },
+    {
+      "traduccion": "to close",
+      "categoria": "Verb",
+      "ejemplo_es": "We have to close the store."
+    },
+    {
+      "traduccion": "appointment / meeting",
+      "categoria": "Noun",
+      "ejemplo_es": "I have an appointment.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "schedule / timetable",
+      "categoria": "Noun",
+      "ejemplo_es": "What is the schedule?",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "daily",
+      "categoria": "Adjective",
+      "ejemplo_es": "It is my everyday life.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "planner / agenda",
+      "categoria": "Noun",
+      "ejemplo_es": "Where is my planner?",
+      "genero": "masculine"
+    }
+  ],
+  "glosario_extra": {
+    "porte": {
+      "traduccion": "door"
+    }
+  },
+  "frases": [
+    {
+      "es": "What time is it?",
+      "es_alt": [
+        "What time do you have?"
+      ],
+      "nota": "Basic question for telling time",
+      "nativa_es": "What time is it?"
+    },
+    {
+      "es": "It's one o'clock.",
+      "es_alt": [
+        "It's sharp one o'clock."
+      ],
+      "nota": "Use of 'heure' in singular"
+    },
+    {
+      "es": "It's noon.",
+      "es_alt": [
+        "It is noon."
+      ],
+      "nota": "Exception without the word heure"
+    },
+    {
+      "es": "It's midnight.",
+      "es_alt": [
+        "It is midnight."
+      ],
+      "nota": "Exception without the word heure"
+    },
+    {
+      "es": "It's late.",
+      "es_alt": [
+        "It's getting late."
+      ],
+      "nota": "Adverb tard"
+    },
+    {
+      "es": "I work on Mondays.",
+      "es_alt": [
+        "I work on Monday."
+      ],
+      "nota": "Days of the week with article",
+      "nativa_es": "I work on Monday."
+    },
+    {
+      "es": "We are traveling on Tuesday.",
+      "es_alt": [
+        "We travel on Tuesdays."
+      ],
+      "nota": "Recurring or specific action"
+    },
+    {
+      "es": "I am free on Wednesday.",
+      "es_alt": [
+        "I am free on Wednesdays."
+      ],
+      "nota": "Use of libre"
+    },
+    {
+      "es": "I come here on Thursday.",
+      "es_alt": [
+        "I come here on Thursdays."
+      ],
+      "nota": "Combination with venir"
+    },
+    {
+      "es": "Friday is the weekend.",
+      "es_alt": [
+        "Friday is weekend."
+      ],
+      "nota": "End of the work week",
+      "nativa_es": "Friday is the weekend."
+    },
+    {
+      "es": "I want to start at nine o'clock.",
+      "es_alt": [
+        "I want to begin at nine o'clock."
+      ],
+      "nota": "Verb commencer + time"
+    },
+    {
+      "es": "You finish at nineteen hundred hours.",
+      "es_alt": [
+        "You end at seven in the evening."
+      ],
+      "nota": "Use of the verb finir"
+    },
+    {
+      "es": "The store opens in the morning.",
+      "es_alt": [
+        "The establishment opens in the morning."
+      ],
+      "nota": "Verb ouvrir"
+    },
+    {
+      "es": "We have to close in the evening.",
+      "es_alt": [
+        "You must close at night."
+      ],
+      "nota": "Verb fermer"
+    },
+    {
+      "es": "I have an important appointment.",
+      "es_alt": [
+        "I have a relevant appointment."
+      ],
+      "nota": "Use of rendez-vous",
+      "nativa_es": "I have an important appointment."
+    },
+    {
+      "es": "What is the schedule today?",
+      "es_alt": [
+        "What schedule is there today?"
+      ],
+      "nota": "Business hours question",
+      "nativa_es": "What is the schedule today?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'je' (to start)",
+      "solucion_es": "I start at nine.",
+      "nota_gramatical": "-e ending for the first-person singular."
+    },
+    {
+      "prompt": "Conjugate for 'tu' (to finish)",
+      "solucion_es": "You finish late at night.",
+      "nota_gramatical": "Second group verb, second person with -s."
+    },
+    {
+      "prompt": "Conjugate for 'il' (to open)",
+      "solucion_es": "The store opens at eight.",
+      "nota_gramatical": "Irregular -rir type verb that conjugates like an -er verb in the singular."
+    },
+    {
+      "prompt": "Conjugate for 'nous' (to close)",
+      "solucion_es": "We close the office at noon.",
+      "nota_gramatical": "First-person plural with the -ons ending."
+    },
+    {
+      "prompt": "Conjugate for 'vous' (to start)",
+      "solucion_es": "You start work early.",
+      "nota_gramatical": "Second-person plural with the -ez ending."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change it to the negative form",
+      "solucion_es": "I do not start at nine.",
+      "nota_gramatical": "Negation surrounds the conjugated verb with ne ... pas.",
+      "version_nativa_es": "I don't start at nine."
+    },
+    {
+      "etiqueta": "Affirmative → Interrogative",
+      "orden": "Change it to a question using inversion or est-ce que",
+      "solucion_es": "Do you finish late?",
+      "nota_gramatical": "Est-ce que is added at the beginning to form the question.",
+      "version_nativa_es": "Do you finish late?"
+    },
+    {
+      "etiqueta": "Singular → Plural",
+      "orden": "Change it to the first-person plural (nous)",
+      "solucion_es": "We open the store.",
+      "nota_gramatical": "Change of subject and corresponding conjugation."
+    },
+    {
+      "etiqueta": "Substitution",
+      "orden": "Change the day to Tuesday (mardi)",
+      "solucion_es": "I work on Tuesdays.",
+      "nota_gramatical": "Replacement of one time adjunct with another."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the person and the verb:",
+      "pasos": [
+        {
+          "prompt_es": "I start at eight.",
+          "pista_es": "commencer (je)"
+        },
+        {
+          "prompt_es": "You open the store.",
+          "pista_es": "ouvrir (tu)"
+        },
+        {
+          "prompt_es": "We finish late.",
+          "pista_es": "finir (nous)"
+        },
+        {
+          "prompt_es": "They close at midnight.",
+          "pista_es": "fermer (ils)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are in a store or asking about business hours with an acquaintance.",
+    "ejemplo_nativo_es": "It's nine o'clock and the store opens on Monday at nine.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask what time it is"
+      },
+      {
+        "id": "m2",
+        "texto": "Indicate what time you open or start"
+      },
+      {
+        "id": "m3",
+        "texto": "Mention a day of the week for an appointment"
+      }
+    ]
+  }
+}

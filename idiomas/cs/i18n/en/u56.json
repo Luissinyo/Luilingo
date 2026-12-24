@@ -1,0 +1,390 @@
+{
+  "etapa_titulo": "Phase 4: Cohesion and Native Register",
+  "titulo": "Unit 56: Advanced Health and Emergencies",
+  "descripcion": "Master advanced medical vocabulary and emergency management in Czech.",
+  "teoria": {
+    "regla_clave": "In medical and emergency situations, the use of reflexive verbs and structured modal verbs is key to giving precise explanations. Nominative subjects and initial infinitives avoid complex errors with clitics.",
+    "reglas_bloque": [
+      {
+        "titulo": "Symptoms and medical evaluation",
+        "formula": "Subject (Nominative) + Verb + Symptom",
+        "ejemplos": [
+          "Bolest je velká. (The pain is great.)",
+          "Teplota je vysoká. (The temperature is high.)"
+        ],
+        "excepcion": "Nouns must be in the strict nominative case."
+      },
+      {
+        "titulo": "Prescriptions and pharmacy",
+        "formula": "Pharmacy + Prescription + Medicine",
+        "ejemplos": [
+          "Lékárna je blízko. (The pharmacy is nearby.)",
+          "Recept je platný. (The prescription is valid.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Emergencies and recovery",
+        "formula": "Infinitive at the beginning + Auxiliary verb",
+        "ejemplos": [
+          "Zotavit se je nutné. (Recovering is necessary.)",
+          "Poradit je možné. (Advising is possible.)"
+        ],
+        "excepcion": "Keep the pure infinitive at the beginning to avoid clitic shifts."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "immediately"
+      },
+      {
+        "funcion": "despite this"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to examine",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I examine the patient."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "You examine the hand."
+        },
+        {
+          "persona": "On/Ona (he/she)",
+          "ejemplo_es": "The doctor examines the neck."
+        }
+      ]
+    },
+    {
+      "traduccion": "to prescribe",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I prescribe the medication."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "You prescribe drops."
+        },
+        {
+          "persona": "On/Ona (he/she)",
+          "ejemplo_es": "The doctor prescribes syrup."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "fever / temperature",
+      "categoria": "Noun",
+      "ejemplo_es": "The temperature is high.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "fainting spell",
+      "categoria": "Noun",
+      "ejemplo_es": "The fainting spell is dangerous.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "allergy",
+      "categoria": "Noun",
+      "ejemplo_es": "The allergy is strong.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "to examine",
+      "categoria": "Verb",
+      "ejemplo_es": "Examining is necessary."
+    },
+    {
+      "traduccion": "patient",
+      "categoria": "Noun",
+      "ejemplo_es": "The patient is calm.",
+      "genero": "animate masculine"
+    },
+    {
+      "traduccion": "medical prescription",
+      "categoria": "Noun",
+      "ejemplo_es": "The prescription is valid.",
+      "genero": "inanimate masculine"
+    },
+    {
+      "traduccion": "to prescribe",
+      "categoria": "Verb",
+      "ejemplo_es": "Prescribing is possible."
+    },
+    {
+      "traduccion": "insurance company",
+      "categoria": "Noun",
+      "ejemplo_es": "The insurance company is reliable.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "insurance policy",
+      "categoria": "Noun",
+      "ejemplo_es": "The policy is important.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "dose",
+      "categoria": "Noun",
+      "ejemplo_es": "The dose is correct.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "to recover",
+      "categoria": "Verb",
+      "ejemplo_es": "Recovering is easy."
+    },
+    {
+      "traduccion": "to advise / to counsel",
+      "categoria": "Verb",
+      "ejemplo_es": "Advising is necessary."
+    },
+    {
+      "traduccion": "ambulance",
+      "categoria": "Noun",
+      "ejemplo_es": "The ambulance is fast.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "emergency room",
+      "categoria": "Noun",
+      "ejemplo_es": "The emergency room is nearby.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "rescue",
+      "categoria": "Noun",
+      "ejemplo_es": "The rescue is successful.",
+      "genero": "feminine"
+    }
+  ],
+  "glosario_extra": {
+    "velká": {
+      "traduccion": "big"
+    },
+    "vysoká": {
+      "traduccion": "high"
+    }
+  },
+  "frases": [
+    {
+      "es": "The pain is great.",
+      "es_alt": [
+        "It hurts a lot."
+      ],
+      "nota": "Use of nominative with an abstract noun.",
+      "nativa_es": "Terrible pain."
+    },
+    {
+      "es": "The temperature is high.",
+      "es_alt": [
+        "I have a high fever."
+      ],
+      "nota": "Classic fever description."
+    },
+    {
+      "es": "The cough is unpleasant.",
+      "es_alt": [
+        "The cough is annoying."
+      ],
+      "nota": "Standard qualifying adjective."
+    },
+    {
+      "es": "The allergy is strong.",
+      "es_alt": [
+        "The allergy is intense."
+      ],
+      "nota": "Simple noun phrase."
+    },
+    {
+      "es": "The patient is calm.",
+      "es_alt": [
+        "The patient appears calm."
+      ],
+      "nota": "Patient's state of mind."
+    },
+    {
+      "es": "The pharmacy is open.",
+      "es_alt": [
+        "The pharmacy is found to be open."
+      ],
+      "nota": "Feminine with adjective in nominative."
+    },
+    {
+      "es": "The prescription is valid.",
+      "es_alt": [
+        "The prescription is valid."
+      ],
+      "nota": "Medical prescription verification."
+    },
+    {
+      "es": "The insurance company is reliable.",
+      "es_alt": [
+        "The insurance company is dependable."
+      ],
+      "nota": "Medical insurance context."
+    },
+    {
+      "es": "The medication is expensive.",
+      "es_alt": [
+        "The medicine costs a lot."
+      ],
+      "nota": "Inanimate masculine."
+    },
+    {
+      "es": "The dose is correct.",
+      "es_alt": [
+        "The prescribed amount is correct."
+      ],
+      "nota": "Pharmaceutical instruction."
+    },
+    {
+      "es": "Recovering is easy.",
+      "es_alt": [
+        "It is easy to recover."
+      ],
+      "nota": "Reflexive infinitive at the beginning.",
+      "nativa_es": "Goes fast."
+    },
+    {
+      "es": "Advising is necessary.",
+      "es_alt": [
+        "It is necessary to give advice."
+      ],
+      "nota": "Use of the verb poradit."
+    },
+    {
+      "es": "The ambulance is fast.",
+      "es_alt": [
+        "The ambulance runs fast."
+      ],
+      "nota": "Emergency vehicle."
+    },
+    {
+      "es": "Urgent care is nearby.",
+      "es_alt": [
+        "The emergency department is close by."
+      ],
+      "nota": "Adverb of place."
+    },
+    {
+      "es": "The rescue is successful.",
+      "es_alt": [
+        "The rescue operation is successful."
+      ],
+      "nota": "Emergency outcome."
+    },
+    {
+      "es": "The risk is great.",
+      "es_alt": [
+        "The danger is high."
+      ],
+      "nota": "Neuter noun."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'já' (I)",
+      "solucion_es": "I examine the patient.",
+      "nota_gramatical": "Present indicative."
+    },
+    {
+      "prompt": "Conjugate for 'ty' (you)",
+      "solucion_es": "You prescribe the medication.",
+      "nota_gramatical": "Second person singular."
+    },
+    {
+      "prompt": "Conjugate for 'ona' (she)",
+      "solucion_es": "She examines the hand.",
+      "nota_gramatical": "Third person singular."
+    },
+    {
+      "prompt": "Conjugate for 'já' (I)",
+      "solucion_es": "I prescribe drops.",
+      "nota_gramatical": "First person singular."
+    },
+    {
+      "prompt": "Conjugate in reflexive infinitive",
+      "solucion_es": "Recovering is easy.",
+      "nota_gramatical": "Infinitive at the beginning of the sentence."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Big → Small",
+      "orden": "Change the adjective to 'malá' (small)",
+      "solucion_es": "The pain is small.",
+      "nota_gramatical": "Feminine gender agreement.",
+      "version_nativa_es": "Small pain."
+    },
+    {
+      "etiqueta": "High → Low",
+      "orden": "Change the adjective to 'nízká' (low)",
+      "solucion_es": "The temperature is low.",
+      "nota_gramatical": "Temperature agreement."
+    },
+    {
+      "etiqueta": "Open → Closed",
+      "orden": "Change the adjective to 'zavřená' (closed)",
+      "solucion_es": "The pharmacy is closed.",
+      "nota_gramatical": "State change."
+    },
+    {
+      "etiqueta": "Fast → Slow",
+      "orden": "Change the adjective to 'pomalá' (slow)",
+      "solucion_es": "The ambulance is slow.",
+      "nota_gramatical": "Attribute modification."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I examine the patient.",
+          "pista_es": "vyšetřit (já)"
+        },
+        {
+          "prompt_es": "You examine the patient.",
+          "pista_es": "vyšetřit (ty)"
+        },
+        {
+          "prompt_es": "I prescribe the medication.",
+          "pista_es": "předepsat (já)"
+        },
+        {
+          "prompt_es": "You prescribe the medication.",
+          "pista_es": "předepsat (ty)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at the emergency center explaining your symptoms and inquiring about the prescription and insurance.",
+    "ejemplo_nativo_es": "The pain is great, but the pharmacy is nearby and the prescription is valid.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explain that you have pain and a high fever."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask if the pharmacy is nearby and if the prescription is valid."
+      },
+      {
+        "id": "m3",
+        "texto": "Confirm that the ambulance and emergency room are ready."
+      }
+    ]
+  }
+}

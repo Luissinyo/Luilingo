@@ -1,0 +1,451 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 5: Tastes, Preferences, and Connectors",
+  "descripcion": "Express your tastes and link sentences with essential connectors in Czech.",
+  "teoria": {
+    "regla_clave": "To say that you like something in Czech, use the verb 'mít' (to have) along with the adjective 'rád' (if the speaker or subject is male) or 'ráda' (if female). Connectors link ideas and are almost always preceded by a comma in writing.",
+    "reglas_bloque": [
+      {
+        "titulo": "Basic Tastes: mít rád / ráda",
+        "formula": "[conjugated mít] + rád (male) / ráda (female) + [object]",
+        "ejemplos": [
+          "Mám rád čaj. (I like tea. [male speaker])",
+          "Mám ráda kávu. (I like coffee. [female speaker])"
+        ],
+        "excepcion": "To make it negative, the prefix ne- is always attached to the verb mít: 'nemám rád' / 'nemám ráda'."
+      },
+      {
+        "titulo": "Explaining Reasons with 'protože' (because)",
+        "formula": "[Sentence 1] + , protože + [Sentence 2]",
+        "ejemplos": [
+          "Nejím maso, protože nechci. (I don't eat meat because I don't want to.)",
+          "Mám rád sport, protože je fajn. (I like sports because it's great.)"
+        ],
+        "excepcion": "In Czech, it is mandatory to put a comma before 'protože' and 'ale'."
+      },
+      {
+        "titulo": "Asking 'proč' and Expressing Preference with 'raději'",
+        "formula": "Proč + [verb]...? / [mít] + raději + [object]",
+        "ejemplos": [
+          "Proč nepiješ víno? (Why aren't you drinking wine?)",
+          "Mám raději kávu. (I prefer coffee.)"
+        ],
+        "excepcion": "'Raději' does not change according to the person's gender; it works the same for both men and women."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Links related elements (and)"
+      },
+      {
+        "funcion": "Introduces a contrast (but)"
+      },
+      {
+        "funcion": "Presents alternatives (or)"
+      },
+      {
+        "funcion": "Indicates cause or justification (because)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to like / to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I masc.)"
+        },
+        {
+          "persona": "Já (I fem.)"
+        },
+        {
+          "persona": "Ty (you)"
+        },
+        {
+          "persona": "On / Ona (he / she)"
+        },
+        {
+          "persona": "My (we)"
+        },
+        {
+          "persona": "Vy (you / you formal)"
+        },
+        {
+          "persona": "Oni (they)"
+        }
+      ]
+    },
+    {
+      "traduccion": "to eat",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)"
+        },
+        {
+          "persona": "Ty (you)"
+        },
+        {
+          "persona": "On / Ona (he / she)"
+        },
+        {
+          "persona": "My (we)"
+        },
+        {
+          "persona": "Vy (you / you formal)"
+        },
+        {
+          "persona": "Oni (they)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "gladly / with pleasure (masculine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "I am happy here.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "gladly / with pleasure (feminine)",
+      "categoria": "Adjective",
+      "ejemplo_es": "I am happy at home.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "or",
+      "categoria": "Connector",
+      "ejemplo_es": "Coffee or tea?"
+    },
+    {
+      "traduccion": "music",
+      "categoria": "Noun",
+      "ejemplo_es": "The music is good.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "wine",
+      "categoria": "Noun",
+      "ejemplo_es": "I like white wine.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "movie",
+      "categoria": "Noun",
+      "ejemplo_es": "This movie is good.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "to read",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to read a book."
+    },
+    {
+      "traduccion": "because",
+      "categoria": "Connector",
+      "ejemplo_es": "I am not there because I am working."
+    },
+    {
+      "traduccion": "to eat",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to eat now."
+    },
+    {
+      "traduccion": "meat",
+      "categoria": "Noun",
+      "ejemplo_es": "The meat is ready.",
+      "genero": "n"
+    },
+    {
+      "traduccion": "pizza",
+      "categoria": "Noun",
+      "ejemplo_es": "The pizza is here.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "sport",
+      "categoria": "Noun",
+      "ejemplo_es": "Sport is work.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "gladly / with pleasure (plural)",
+      "categoria": "Adjective",
+      "ejemplo_es": "We like Prague.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "dog",
+      "categoria": "Noun",
+      "ejemplo_es": "The dog is at home.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "cat",
+      "categoria": "Noun",
+      "ejemplo_es": "The cat is over there.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "to listen",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to listen."
+    },
+    {
+      "traduccion": "why",
+      "categoria": "Pronoun",
+      "ejemplo_es": "Why are you here?"
+    },
+    {
+      "traduccion": "preferrably / better",
+      "categoria": "Adverb",
+      "ejemplo_es": "I prefer tea."
+    },
+    {
+      "traduccion": "classic",
+      "categoria": "Adjective",
+      "ejemplo_es": "The classic movie is good.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "modern",
+      "categoria": "Adjective",
+      "ejemplo_es": "That is a modern car.",
+      "genero": "m"
+    }
+  ],
+  "glosario_extra": {
+    "hudbu": {
+      "traduccion": "music (in accusative)"
+    },
+    "kávu": {
+      "traduccion": "coffee (in accusative)"
+    },
+    "knihu": {
+      "traduccion": "book (in accusative)"
+    },
+    "pizzu": {
+      "traduccion": "pizza (in accusative)"
+    },
+    "kočku": {
+      "traduccion": "cat (in accusative)"
+    },
+    "psa": {
+      "traduccion": "dog (in accusative)"
+    },
+    "klasickou": {
+      "traduccion": "classic (feminine accusative)"
+    }
+  },
+  "frases": [
+    {
+      "es": "I like tea and coffee.",
+      "es_alt": [
+        "I like tea and coffee."
+      ],
+      "nota": "The speaker is male ('rád'). For a female it would be 'mám ráda'."
+    },
+    {
+      "es": "Do you like wine or beer?",
+      "es_alt": [
+        "Do you prefer wine or beer?"
+      ],
+      "nota": "Addressing a female ('ráda')."
+    },
+    {
+      "es": "I don't like coffee, but I want tea.",
+      "es_alt": [
+        "I don't like coffee, but I want tea."
+      ],
+      "nota": "Requires a comma before the connector 'ale'."
+    },
+    {
+      "es": "I like this movie.",
+      "es_alt": [
+        "I like this movie."
+      ],
+      "nota": "First-person feminine form."
+    },
+    {
+      "es": "Today I want to read at home.",
+      "es_alt": [
+        "Today I feel like reading at home."
+      ],
+      "nota": "Combination of the modal verb chtít with an infinitive."
+    },
+    {
+      "es": "I like sports, but I don't have time.",
+      "es_alt": [
+        "I like sports, but I lack time."
+      ],
+      "nota": "Clear contrast with the connector 'ale'."
+    },
+    {
+      "es": "We like pizza.",
+      "nota": "In masculine/mixed plural, 'rádi' is used."
+    },
+    {
+      "es": "I don't eat meat because I don't want to.",
+      "es_alt": [
+        "I don't consume meat because I don't feel like it."
+      ],
+      "nota": "Mandatory comma before 'protože'."
+    },
+    {
+      "es": "Do you want to eat meat or pizza today?",
+      "es_alt": [
+        "Do you want to eat meat or pizza today?"
+      ],
+      "nota": "Choice question with 'nebo'."
+    },
+    {
+      "es": "The dog is at home because it has food there.",
+      "es_alt": [
+        "The dog stays at home because it has food there."
+      ],
+      "nota": "Coordinated clause of cause."
+    },
+    {
+      "es": "Why don't you want to listen to music?",
+      "es_alt": [
+        "Why don't you want to hear music?"
+      ],
+      "nota": "'Proč' starts the causal question."
+    },
+    {
+      "es": "I like the dog, but I don't like the cat.",
+      "es_alt": [
+        "I like dogs, but I don't like cats."
+      ],
+      "nota": "Both 'pes' and 'kočka' change to the accusative case because they are direct objects."
+    },
+    {
+      "es": "I prefer modern music.",
+      "es_alt": [
+        "I like modern music more."
+      ],
+      "nota": "'Mít raději' expresses comparative preference."
+    },
+    {
+      "es": "I listen to classical music because I have time.",
+      "es_alt": [
+        "I listen to classical music because I have time available."
+      ],
+      "nota": "Cause explained naturally."
+    },
+    {
+      "es": "Why do you prefer tea?",
+      "es_alt": [
+        "Why do you like tea more?"
+      ],
+      "nota": "Direct question about preferences."
+    },
+    {
+      "es": "Today I don't want to listen to music, I want to read a book.",
+      "es_alt": [
+        "Today I don't feel like listening to music, I prefer to read a book."
+      ],
+      "nota": "Alternative plans in a natural style."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate 'mít rád' for Já (male) ('I like coffee')",
+      "solucion_es": "I like coffee.",
+      "nota_gramatical": "For a male, 'mám rád' is used."
+    },
+    {
+      "prompt": "Conjugate 'mít rád' for Ty (female) ('Do you like tea?')",
+      "solucion_es": "Do you like tea?",
+      "nota_gramatical": "With a female, the form 'ráda' is used."
+    },
+    {
+      "prompt": "Conjugate 'jíst' for Já ('I eat at home today')",
+      "solucion_es": "I eat at home today.",
+      "nota_gramatical": "The first-person singular of jíst is irregular: jím."
+    },
+    {
+      "prompt": "Conjugate 'jíst' for My ('We eat pizza')",
+      "solucion_es": "We eat pizza.",
+      "nota_gramatical": "First-person plural: jíme."
+    },
+    {
+      "prompt": "Conjugate 'poslouchat' for Já ('I listen to music')",
+      "solucion_es": "I listen to music.",
+      "nota_gramatical": "Regular first-conjugation verb: poslouchám."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negation (male speaker)",
+      "solucion_es": "I don't like beer.",
+      "nota_gramatical": "The prefix ne- is placed before the verb mít.",
+      "version_nativa_es": "Beer isn't really my thing."
+    },
+    {
+      "etiqueta": "Taste → Preference",
+      "orden": "Change to preference using raději",
+      "solucion_es": "I prefer wine.",
+      "nota_gramatical": "'Raději' replaces 'rád/ráda' to express greater liking.",
+      "version_nativa_es": "I rather prefer wine."
+    },
+    {
+      "etiqueta": "Declarative → Question",
+      "orden": "Turn into a question for Ty",
+      "solucion_es": "Do you eat meat?",
+      "nota_gramatical": "The verb ending changes from -m to -š.",
+      "version_nativa_es": "Do you feel like meat?"
+    },
+    {
+      "etiqueta": "Union → Alternative",
+      "orden": "Change the connector 'a' to 'nebo'",
+      "solucion_es": "Do I like the movie or the music?",
+      "nota_gramatical": "'Nebo' marks an exclusive choice or alternative.",
+      "version_nativa_es": "I like both movies and music."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb Burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I like (male speaker)",
+          "pista_es": "First person masc."
+        },
+        {
+          "prompt_es": "I don't like (male speaker)",
+          "pista_es": "Negation with prefix ne-"
+        },
+        {
+          "prompt_es": "I like (female speaker)",
+          "pista_es": "Feminine ending in -a"
+        },
+        {
+          "prompt_es": "We like (plural)",
+          "pista_es": "Plural form in -i"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are chatting with a Czech colleague in a cafe about what you like to eat and do in your free time.",
+    "ejemplo_nativo_es": "I prefer coffee because I don't drink much tea. Today I prefer to eat pizza because I don't want meat, and in the evening I like to listen to modern music.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Say whether you like coffee or tea more and ask what he/she prefers"
+      },
+      {
+        "id": "m2",
+        "texto": "Explain whether you eat meat or pizza and why"
+      },
+      {
+        "id": "m3",
+        "texto": "Mention what type of music you like to listen to"
+      }
+    ]
+  }
+}

@@ -1,0 +1,390 @@
+{
+  "etapa_titulo": "Phase 3 : Temps verbaux et récits",
+  "titulo": "Unité 31 : Passé de base (participe en -l)",
+  "descripcion": "Apprenez à exprimer des actions passées en combinant le participe en -l avec les auxiliaires.",
+  "teoria": {
+    "regla_clave": "Le passé en tchèque se forme avec le participe en -l (selon le genre du sujet : -l pour le masculin, -la pour le féminin, -lo pour le neutre) suivi des auxiliaires de 'být' à la 1re et 2e personne (jsem, jsi, jsme, jste). À la 3e personne, l'auxiliaire est omis.",
+    "reglas_bloque": [
+      {
+        "titulo": "Passé à la 1re et 2e personne du singulier",
+        "formula": "Participe (-l/-la) + jsem / jsi",
+        "ejemplos": [
+          "Já jsem dělal. (J'ai fait / j'ai travaillé - masc.)",
+          "Ty jsi dělala. (Tu as fait / tu as travaillé - fém.)"
+        ],
+        "excepcion": "Le pronom personnel est généralement omis si l'auxiliaire indique déjà la personne."
+      },
+      {
+        "titulo": "Passé à la 3e personne (sans auxiliaire)",
+        "formula": "Participe pur (-l / -la / -lo / -li)",
+        "ejemplos": [
+          "On pracoval. (Il a travaillé)",
+          "Ona pracovala. (Elle a travaillé)"
+        ],
+        "excepcion": "Il ne prend pas l'auxiliaire 'je' à la troisième personne du singulier ni du pluriel."
+      },
+      {
+        "titulo": "Passé au pluriel",
+        "formula": "Participe pluriel (-li / -ly) + jsme / jste",
+        "ejemplos": [
+          "My jsme pracovali. (Nous avons travaillé)",
+          "Vy jste pracovali. (Vous avez travaillé)"
+        ],
+        "excepcion": "Le genre affecte la terminaison du participe pluriel (-li pour les animés, -ly pour les inanimés/féminins)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "hier"
+      },
+      {
+        "funcion": "déjà"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "travailler",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "Já (je - masc.)",
+          "ejemplo_es": "J'ai travaillé à la maison hier."
+        },
+        {
+          "persona": "Ty (tu - fém.)",
+          "ejemplo_es": "As-tu travaillé au bureau ?"
+        },
+        {
+          "persona": "On (il)",
+          "ejemplo_es": "Il a travaillé jusqu'au soir."
+        }
+      ]
+    },
+    {
+      "traduccion": "faire / réaliser",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "Já (je - masc.)",
+          "ejemplo_es": "J'ai fait les devoirs."
+        },
+        {
+          "persona": "Ona (elle)",
+          "ejemplo_es": "Elle a fait du café."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous avons fait un projet."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hier",
+      "categoria": "Connecteur",
+      "ejemplo_es": "J'ai travaillé tard hier."
+    },
+    {
+      "traduccion": "succès",
+      "categoria": "Nom",
+      "ejemplo_es": "Le succès a été grand.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "client",
+      "categoria": "Nom",
+      "ejemplo_es": "Le client a appelé tôt.",
+      "genero": "masculin animé"
+    },
+    {
+      "traduccion": "document",
+      "categoria": "Nom",
+      "ejemplo_es": "Le document était posé sur la table.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "passé (adj.)",
+      "categoria": "Adjectif",
+      "ejemplo_es": "La semaine dernière a été calme.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "entretien",
+      "categoria": "Nom",
+      "ejemplo_es": "L'entretien a été une réussite.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "résultat",
+      "categoria": "Nom",
+      "ejemplo_es": "Le résultat était super.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "pause / repos",
+      "categoria": "Nom",
+      "ejemplo_es": "La pause a été courte.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "enfin",
+      "categoria": "Connecteur",
+      "ejemplo_es": "J'ai enfin terminé."
+    },
+    {
+      "traduccion": "avant-hier",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Avant-hier, j'ai terminé ce projet complexe."
+    },
+    {
+      "traduccion": "de l'année d'avant",
+      "categoria": "Adjectif",
+      "ejemplo_es": "L'année d'avant, j'ai visité Prague."
+    },
+    {
+      "traduccion": "préparer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je serai en train de préparer la présentation pour demain."
+    },
+    {
+      "traduccion": "ranger / nettoyer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Ranger tout l'appartement a pris une heure."
+    },
+    {
+      "traduccion": "percer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le voisin a commencé à percer le mur tôt le matin."
+    },
+    {
+      "traduccion": "oublier",
+      "categoria": "Verbe",
+      "ejemplo_es": "Oublier les clés sur la table a été une erreur."
+    },
+    {
+      "traduccion": "éteindre",
+      "categoria": "Verbe",
+      "ejemplo_es": "J'ai oublié d'éteindre l'ordinateur le soir."
+    },
+    {
+      "traduccion": "lire (en entier)",
+      "categoria": "Verbe",
+      "ejemplo_es": "J'ai pu lire le livre entier pendant le week-end."
+    }
+  ],
+  "glosario_extra": {
+    "skončil": {
+      "traduccion": "a terminé"
+    }
+  },
+  "frases": [
+    {
+      "es": "J'ai travaillé tard hier.",
+      "es_alt": [
+        "J'ai longtemps travaillé hier."
+      ],
+      "nota": "Utilisation de 'včera' avec le passé à la 1re personne.",
+      "nativa_es": "J'ai bossé jusqu'à pas d'heure hier soir."
+    },
+    {
+      "es": "La soirée a été calme.",
+      "es_alt": [
+        "Le crépuscule était calme."
+      ],
+      "nota": "Passé du verbe 'být' à la 3e personne (byl)."
+    },
+    {
+      "es": "Le bureau était vide.",
+      "es_alt": [
+        "Le bureau se trouvait vide."
+      ],
+      "nota": "Participe au féminin 'byla'."
+    },
+    {
+      "es": "Le projet a été une réussite.",
+      "es_alt": [
+        "Le projet a eu du succès."
+      ],
+      "nota": "Nom masculin inanimé + 'byl'."
+    },
+    {
+      "es": "Le message était long.",
+      "es_alt": [
+        "La nouvelle était longue."
+      ],
+      "nota": "Concordance avec un nom féminin."
+    },
+    {
+      "es": "La réunion a été courte.",
+      "es_alt": [
+        "La réunion a été brève."
+      ],
+      "nota": "Élargissement avec le lexique de bureau."
+    },
+    {
+      "es": "La tâche était difficile.",
+      "es_alt": [
+        "Le devoir était lourd."
+      ],
+      "nota": "Utilisation d'un adjectif qualificatif au passé."
+    },
+    {
+      "es": "Le collègue a travaillé rapidement.",
+      "es_alt": [
+        "Le camarade a travaillé avec rapidité."
+      ],
+      "nota": "Sujet à la 3e personne du masculin animé."
+    },
+    {
+      "es": "Le client a appelé tôt.",
+      "es_alt": [
+        "Le client a appelé tôt."
+      ],
+      "nota": "Verbe 'volat' au passé sans auxiliaire."
+    },
+    {
+      "es": "L'ordinateur fonctionnait super bien.",
+      "es_alt": [
+        "L'équipe a fonctionné à merveille."
+      ],
+      "nota": "Verbe 'fungovat' au passé."
+    },
+    {
+      "es": "La semaine dernière a été calme.",
+      "es_alt": [
+        "La semaine dernière s'est déroulée calmement."
+      ],
+      "nota": "Utilisation du marqueur temporel 'minulý týden'."
+    },
+    {
+      "es": "L'entretien a été une réussite.",
+      "es_alt": [
+        "L'entretien d'embauche s'est bien passé."
+      ],
+      "nota": "Vocabulaire professionnel avancé."
+    },
+    {
+      "es": "Le résultat était super.",
+      "es_alt": [
+        "Le résultat s'est avéré magnifique."
+      ],
+      "nota": "Structure d'évaluation."
+    },
+    {
+      "es": "La pause a été courte.",
+      "es_alt": [
+        "La pause a duré peu de temps."
+      ],
+      "nota": "Féminin avec 'byla'."
+    },
+    {
+      "es": "J'ai enfin terminé.",
+      "es_alt": [
+        "J'ai fini par achever."
+      ],
+      "nota": "Combinaison de connecteur et de passé à la 1re personne.",
+      "nativa_es": "Ça y est, j'ai fini par passer à autre chose."
+    },
+    {
+      "es": "Aujourd'hui, j'ai fait de l'ordre.",
+      "es_alt": [
+        "Aujourd'hui, j'ai fait le ménage/rangement."
+      ],
+      "nota": "Utilisation de 'dnes' avec le verbe 'dělat'."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'ja' (je - masc.) avec le verbe 'pracovat'",
+      "solucion_es": "J'ai travaillé au bureau hier.",
+      "nota_gramatical": "Auxiliaire 'jsem' en deuxième position."
+    },
+    {
+      "prompt": "Conjugue pour 'ona' (elle) avec le verbe 'dělat'",
+      "solucion_es": "Elle a fait du café.",
+      "nota_gramatical": "Participe féminin sans auxiliaire à la 3e personne."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' (tu - fém.) avec le verbe 'pracovat'",
+      "solucion_es": "La réunion a été courte.",
+      "nota_gramatical": "Passé du verbe 'být' au féminin singulier."
+    },
+    {
+      "prompt": "Conjugue pour la 3e personne masculine avec 'volat'",
+      "solucion_es": "Le client a appelé tôt.",
+      "nota_gramatical": "Participe masculin animé sans auxiliaire."
+    },
+    {
+      "prompt": "Conjugue pour 'ja' (je - masc.) avec 'skončit'",
+      "solucion_es": "J'ai enfin terminé.",
+      "nota_gramatical": "L'auxiliaire 'jsem' accompagne le participe 'skončil'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "1re personne → 3e personne",
+      "orden": "Mets la phrase à la 3e personne du masculin (il)",
+      "solucion_es": "Il a travaillé au bureau.",
+      "nota_gramatical": "L'auxiliaire 'jsem' est supprimé.",
+      "version_nativa_es": "Il a bossé là-bas."
+    },
+    {
+      "etiqueta": "Substitution d'adjectif",
+      "orden": "Remplace l'adjectif par 'dlouhá' (longue)",
+      "solucion_es": "La réunion a été longue.",
+      "nota_gramatical": "Concordance du genre féminin."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets la phrase au passé négatif",
+      "solucion_es": "Le projet n'a pas été une réussite.",
+      "nota_gramatical": "Préfixe 'ne-' attaché au verbe 'byl' -> 'nebyl'."
+    },
+    {
+      "etiqueta": "Changement temporel",
+      "orden": "Remplace le marqueur temporel par 'včera'",
+      "solucion_es": "J'ai fait les devoirs hier.",
+      "nota_gramatical": "Substitution de 'dnes' par 'včera'."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change la forme du passé :",
+      "pasos": [
+        {
+          "prompt_es": "J'ai travaillé hier.",
+          "pista_es": "pracovat (ja)"
+        },
+        {
+          "prompt_es": "Il a travaillé hier.",
+          "pista_es": "pracovat (on)"
+        },
+        {
+          "prompt_es": "La réunion a été courte.",
+          "pista_es": "být (schůzka)"
+        },
+        {
+          "prompt_es": "J'ai enfin terminé.",
+          "pista_es": "skončit (ja)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu parles avec un collègue de la façon s'est déroulé le travail hier et des résultats du projet.",
+    "ejemplo_nativo_es": "J'ai beaucoup travaillé au bureau hier. La réunion a été courte, le projet a été une réussite et j'ai enfin terminé.",
+    "misiones": [
+      {
+        "texto": "Mentionne que tu as travaillé au bureau hier."
+      },
+      {
+        "texto": "Dis que la réunion a été courte mais que le projet a été une réussite."
+      },
+      {
+        "texto": "Indique que tu as enfin terminé."
+      }
+    ]
+  }
+}

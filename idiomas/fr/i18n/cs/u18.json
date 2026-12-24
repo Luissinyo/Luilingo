@@ -1,0 +1,446 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Lekce 18: Tělo, zdraví a lékárna",
+  "descripcion": "Vyjadřujte bolesti těla a žádejte o lékařskou radu nebo léky v lékárně.",
+  "teoria": {
+    "regla_clave": "Používáme strukturu avoir mal à + stažený člen k vyjádření specifických fyzických bolestí. Pro celkové zdraví a odpočinek kombinujeme klíčová slovesa jako se sentir, dormir a respirer.",
+    "reglas_bloque": [
+      {
+        "titulo": "Tělo a základní bolest",
+        "formula": "avoir mal + à + člen (au / à la / aux) + část těla",
+        "ejemplos": [
+          "J'ai mal à la tête. (Bolí mě hlava.)",
+          "Tu as mal au dos. (Bolí tě záda.)"
+        ],
+        "excepcion": "Před samohláskou se používá à l' (např. à l'œil)."
+      },
+      {
+        "titulo": "Pocity a odpočinek",
+        "formula": "se sentir / dormir + příslovce nebo doplněk",
+        "ejemplos": [
+          "Je ne me sens pas bien. (Necítím se dobře.)",
+          "Je veux dormir un peu. (Chci si trochu spát / odpočinout.)"
+        ],
+        "excepcion": "Zvratná slovesa jako se sentir mění zájmeno podle osoby."
+      },
+      {
+        "titulo": "Lékárna a léky",
+        "formula": "respirer / demander + lék / recept",
+        "ejemplos": [
+          "Il faut respirer lentement. (Je třeba dýchat pomalu.)",
+          "Je cherche une pharmacie ici. (Hledám tady lékárnu.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "proto / tedy"
+      },
+      {
+        "funcion": "avšak / nicméně"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "spát",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)",
+          "ejemplo_es": "Spím osm hodin za noc."
+        },
+        {
+          "persona": "tu (ty)",
+          "ejemplo_es": "Tady dobře spíš."
+        },
+        {
+          "persona": "il (on)",
+          "ejemplo_es": "On spí v pokoji."
+        },
+        {
+          "persona": "nous (my)",
+          "ejemplo_es": "V neděli spíme dlouho."
+        },
+        {
+          "persona": "vous (vy)",
+          "ejemplo_es": "Spíte hodně."
+        },
+        {
+          "persona": "ils (oni)",
+          "ejemplo_es": "Oni už spí."
+        }
+      ]
+    },
+    {
+      "traduccion": "dýchat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)",
+          "ejemplo_es": "Dýchám zhluboka."
+        },
+        {
+          "persona": "tu (ty)",
+          "ejemplo_es": "Dýcháš pomalu."
+        },
+        {
+          "persona": "il (on)",
+          "ejemplo_es": "On dýchá nosem."
+        },
+        {
+          "persona": "nous (my)",
+          "ejemplo_es": "Dýcháme čerstvý vzduch."
+        },
+        {
+          "persona": "vous (vy)",
+          "ejemplo_es": "Dýcháte příliš rychle."
+        },
+        {
+          "persona": "ils (oni)",
+          "ejemplo_es": "Oni dýchají klidně."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hlava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bolí mě hlava.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "záda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bolí tě záda.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "břicho / žaludek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bolí ho břicho.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "krk",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bolí mě v krku.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "tělo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Celé moje tělo je unavené.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "mít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Můžu mít trochu pomoci.",
+      "genero": null
+    },
+    {
+      "traduccion": "špatně / bolest",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to přechodné zlo.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "cítit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Je důležité cítit se doma dobře.",
+      "genero": null
+    },
+    {
+      "traduccion": "spát",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci si tady trochu spát.",
+      "genero": null
+    },
+    {
+      "traduccion": "únava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "To je únava.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "zdraví",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zdraví je velmi důležité.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "lékař",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lékař je tady.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "nemocný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj přítel je nemocný.",
+      "genero": "mužský/ženský"
+    },
+    {
+      "traduccion": "horečka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám trošku horečku.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "dýchat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím dýchat pomalu.",
+      "genero": null
+    },
+    {
+      "traduccion": "lékárna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lékárna je blízko odsud.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "lék",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je to dobrý lék.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "lékařský předpis",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tady je lékařský předpis.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "rada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Děkuji za radu.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "lékárník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lékárník pomáhá příteli.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "air": {
+      "traduccion": "vzduch"
+    }
+  },
+  "frases": [
+    {
+      "es": "Bolí mě hlava.",
+      "es_alt": [
+        "Mám bolest hlavy."
+      ],
+      "nota": "Použití avoir mal à pro bolesti.",
+      "nativa_es": "Tleská mi v hlavě."
+    },
+    {
+      "es": "Bolí tě záda.",
+      "es_alt": [
+        "Máš bolesti zad."
+      ],
+      "nota": "au se používá s mužskými podstatnými jmény v jednotném čísle."
+    },
+    {
+      "es": "Bolí ho břicho.",
+      "es_alt": [
+        "Má bolesti žaludku."
+      ],
+      "nota": "Třetí osoba jednotného čísla."
+    },
+    {
+      "es": "Bolí mě v krku.",
+      "es_alt": [
+        "Mám bolest v krku."
+      ],
+      "nota": "à la pro ženský rod jednotného čísla."
+    },
+    {
+      "es": "Moje tělo je unavené.",
+      "es_alt": [
+        "Celé moje tělo je unavené."
+      ],
+      "nota": "Kombinace se známým přídavným jménem."
+    },
+    {
+      "es": "Necítím se dobře.",
+      "es_alt": [
+        "Nezdá se mi dobře."
+      ],
+      "nota": "Zápor se slovesem se sentir.",
+      "nativa_es": "Je mi nevolno."
+    },
+    {
+      "es": "Chci trochu spát.",
+      "es_alt": [
+        "Chci si chvíli odpočinout."
+      ],
+      "nota": "Použití slovesa dormir."
+    },
+    {
+      "es": "Můj přítel je nemocný.",
+      "es_alt": [
+        "Přítel je nemocný."
+      ],
+      "nota": "Přídavné jméno zdraví."
+    },
+    {
+      "es": "Mám trochu horečku.",
+      "es_alt": [
+        "Mám něco jako horečku."
+      ],
+      "nota": "Částkový člen."
+    },
+    {
+      "es": "Lékař je tady.",
+      "es_alt": [
+        "Tady je doktor."
+      ],
+      "nota": "Podstatné jméno lékařské profese."
+    },
+    {
+      "es": "Musím dýchat pomalu.",
+      "es_alt": [
+        "Mám dýchat pomalu."
+      ],
+      "nota": "Sloveso respirer s příslovcem."
+    },
+    {
+      "es": "Lékárna je blízko odsud.",
+      "es_alt": [
+        "Blízko odsud je lékárna."
+      ],
+      "nota": "Umístění v reálném světě."
+    },
+    {
+      "es": "Je to dobrý lék.",
+      "es_alt": [
+        "Tohle je dobrý lék."
+      ],
+      "nota": "Představení produktu."
+    },
+    {
+      "es": "Tady je recept.",
+      "es_alt": [
+        "Toto je recept."
+      ],
+      "nota": "Ukazovací voici s receptem."
+    },
+    {
+      "es": "Děkuji za radu.",
+      "es_alt": [
+        "Děkuji ti za radu."
+      ],
+      "nota": "Závěrečné poděkování."
+    },
+    {
+      "es": "Lékárník pomáhá příteli.",
+      "es_alt": [
+        "Lékárník pomáhá svému příteli."
+      ],
+      "nota": "Úplná integrace rolí a sloves."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro 'je' ('dormir')",
+      "solucion_es": "Spím osm hodin za noc.",
+      "nota_gramatical": "První osoba jednotného čísla slovesa dormir."
+    },
+    {
+      "prompt": "Časuj pro 'tu' ('dormir')",
+      "solucion_es": "Tady dobře spíš.",
+      "nota_gramatical": "Druhá osoba jednotného čísla."
+    },
+    {
+      "prompt": "Časuj pro 'je' ('respirer')",
+      "solucion_es": "Dýchám zhluboka.",
+      "nota_gramatical": "Pravidelné sloveso první skupiny v první osobě."
+    },
+    {
+      "prompt": "Časuj pro 'nous' ('respirer')",
+      "solucion_es": "Dýcháme čerstvý vzduch.",
+      "nota_gramatical": "První osoba množného čísla."
+    },
+    {
+      "prompt": "Časuj pro 'il' ('dormir')",
+      "solucion_es": "On spí v pokoji.",
+      "nota_gramatical": "Třetí osoba jednotného čísla slovesa dormir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu.",
+      "solucion_es": "Nabolí mě hlava.",
+      "nota_gramatical": "Umístění ne ... pas kolem slovesa avoir.",
+      "version_nativa_es": "Hlava mě už bolět přestala."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu.",
+      "solucion_es": "Necítím se dobře.",
+      "nota_gramatical": "Zvratné zájmeno se nachází hned u slovesa uvnitř záporu."
+    },
+    {
+      "etiqueta": "Kladná → Tázací",
+      "orden": "Převeď větu na otázku pomocí est-ce que.",
+      "solucion_es": "Bolí tě záda?",
+      "nota_gramatical": "Použití est-ce que na začátku.",
+      "version_nativa_es": "Bolí tě záda?"
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporu.",
+      "solucion_es": "To není dobrý lék.",
+      "nota_gramatical": "Zápor s c'est."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná rychlovka — pokaždé změň tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Mám bolesti hlavy.",
+          "pista_es": "je / tête"
+        },
+        {
+          "prompt_es": "Bolí tě hlava.",
+          "pista_es": "tu"
+        },
+        {
+          "prompt_es": "Nebolí tě hlava.",
+          "pista_es": "zápor"
+        },
+        {
+          "prompt_es": "Bolí tě hlava?",
+          "pista_es": "est-ce que"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Přicházíš do lékárny, je ti špatně a žádáš lékárníka o pomoc.",
+    "ejemplo_nativo_es": "Dobrý den! Bolí mě hlava a necítím se dobře. Hledám nějaký dobrý lék.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pozdrav a vyjádři, že se necítíš dobře."
+      },
+      {
+        "id": "m2",
+        "texto": "Zmiň, že tě bolí hlava a máš horečku."
+      },
+      {
+        "id": "m3",
+        "texto": "Požádej o dobrý lék a poděkuj."
+      }
+    ]
+  }
+}

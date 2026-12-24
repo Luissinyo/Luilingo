@@ -1,0 +1,459 @@
+{
+  "etapa_titulo": "Phase 2 : Expansion du vocabulaire et monde réel",
+  "titulo": "Unité 17 : La ville, les transports et les directions",
+  "descripcion": "Déplacez-vous en tramway et en métro, donnez des indications (rovně, doleva, doprava) et utilisez nastoupit, vystoupit et zahnout.",
+  "teoria": {
+    "regla_clave": "Pour vous déplacer dans une ville tchèque, il suffit de combiner des directions claires (rovně = tout droit, doleva = à gauche, doprava = à droite) avec des verbes de transport : nastoupit (monter), vystoupit (descendre) et přestoupit (faire une correspondance).",
+    "reglas_bloque": [
+      {
+        "titulo": "Directions de base",
+        "formula": "rovně (tout droit) | doleva (à gauche) | doprava (à droite)",
+        "ejemplos": [
+          "Jdu rovně a pak doprava. (Je vais tout droit puis à droite.)",
+          "Musíme zahnout doleva. (Nous devons tourner à gauche.)"
+        ],
+        "excepcion": "doleva/doprava indiquent un mouvement (vers) ; vlevo/vpravo indiquent une position fixe."
+      },
+      {
+        "titulo": "Monter et descendre des transports",
+        "formula": "nastoupit do + [transport] | vystoupit na + [arrêt]",
+        "ejemplos": [
+          "Nastoupím do metra. (Je monterai dans le métro.)",
+          "Vystoupíme na zastávce. (Nous descendrons à l'arrêt.)"
+        ],
+        "excepcion": "nastoupit et vystoupit sont perfectifs : leur forme au présent exprime une action immédiate ou future."
+      },
+      {
+        "titulo": "Lieux clés de la ville",
+        "formula": "náměstí (place) | most (pont) | křižovatka (carrefour) | zastávka (arrêt)",
+        "ejemplos": [
+          "Kde je zastávka tramvaje? (Où est l'arrêt de tramway ?)",
+          "Jdeme na náměstí. (Nous allons sur la place.)"
+        ],
+        "excepcion": "Avec les places et les arrêts, on utilise la préposition 'na' (na náměstí, na zastávku)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "ensuite / puis"
+      },
+      {
+        "funcion": "tout de suite / juste"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "monter (dans un transport)",
+      "tiempo": "Présent / Futur perfectif",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je monterai dans le tramway ici."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Où monteras-tu dans le métro ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle montera à l'arrêt."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous monterons dans le bus."
+        }
+      ]
+    },
+    {
+      "traduccion": "descendre (d'un transport)",
+      "tiempo": "Présent / Futur perfectif",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je descendrai sur la place."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Où descendras-tu du tramway ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Il descendra près du pont."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous descendrons au prochain arrêt."
+        }
+      ]
+    },
+    {
+      "traduccion": "tourner",
+      "tiempo": "Présent / Futur perfectif",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je tournerai à droite près de la banque."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "Ensuite, tu tourneras à gauche."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous tournerons au carrefour."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "tramway",
+      "categoria": "Nom",
+      "ejemplo_es": "Le tramway va au centre.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "métro",
+      "categoria": "Nom",
+      "ejemplo_es": "Le métro est très rapide.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "arrêt",
+      "categoria": "Nom",
+      "ejemplo_es": "L'arrêt est tout près d'ici.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "station (métro/train)",
+      "categoria": "Nom",
+      "ejemplo_es": "La station de métro est là-bas.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "place",
+      "categoria": "Nom",
+      "ejemplo_es": "La place est très ancienne.",
+      "genero": "neutre"
+    },
+    {
+      "traduccion": "pont",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce pont est célèbre.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "carrefour",
+      "categoria": "Nom",
+      "ejemplo_es": "Le carrefour est proche.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "coin",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici le coin de la rue.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "chemin / route",
+      "categoria": "Nom",
+      "ejemplo_es": "Le chemin est court.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "carte",
+      "categoria": "Nom",
+      "ejemplo_es": "Voici une bonne carte de la ville.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "tout droit",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Tu dois aller tout droit."
+    },
+    {
+      "traduccion": "à gauche (direction)",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Ensuite, tu tourneras à gauche."
+    },
+    {
+      "traduccion": "à droite (direction)",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Nous tournerons à droite."
+    },
+    {
+      "traduccion": "à droite (position)",
+      "categoria": "Adverbe",
+      "ejemplo_es": "La banque est ici à droite."
+    },
+    {
+      "traduccion": "banque",
+      "categoria": "Nom",
+      "ejemplo_es": "La banque est sur la place.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "pharmacie",
+      "categoria": "Nom",
+      "ejemplo_es": "Où est la pharmacie ?",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "suivant / prochain",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le prochain arrêt est le centre."
+    },
+    {
+      "traduccion": "ensuite / puis",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je vais tout droit puis à gauche."
+    },
+    {
+      "traduccion": "tout de suite / juste",
+      "categoria": "Adverbe",
+      "ejemplo_es": "La station est juste ici."
+    },
+    {
+      "traduccion": "monter (dans les transports)",
+      "categoria": "Verbe",
+      "ejemplo_es": "Nous devons monter maintenant."
+    }
+  ],
+  "glosario_extra": {
+    "tramvaje": {
+      "traduccion": "tramway (génitif)"
+    },
+    "metra": {
+      "traduccion": "métro (génitif)"
+    },
+    "zastávce": {
+      "traduccion": "arrêt (locatif)"
+    },
+    "křižovatce": {
+      "traduccion": "carrefour (locatif)"
+    },
+    "rohu": {
+      "traduccion": "coin (locatif)"
+    },
+    "mostu": {
+      "traduccion": "pont (génitif)"
+    },
+    "banky": {
+      "traduccion": "banque (génitif)"
+    },
+    "mapu": {
+      "traduccion": "carte (accusatif)"
+    },
+    "slavný": {
+      "traduccion": "célèbre"
+    },
+    "krátká": {
+      "traduccion": "courte"
+    }
+  },
+  "frases": [
+    {
+      "es": "Où est l'arrêt de tramway ?",
+      "es_alt": [
+        "Où se trouve l'arrêt de tram ?"
+      ],
+      "nota": "Question essentielle en ville."
+    },
+    {
+      "es": "La station de métro est juste ici.",
+      "es_alt": [
+        "La station de métro est ici même."
+      ],
+      "nota": "hned tady = juste ici."
+    },
+    {
+      "es": "Tu dois aller tout droit puis à droite.",
+      "es_alt": [
+        "Vous devez continuer tout droit et ensuite à droite."
+      ],
+      "nota": "rovně + pak + doprava."
+    },
+    {
+      "es": "La banque est ici à droite.",
+      "es_alt": [
+        "La banque se trouve ici à droite."
+      ],
+      "nota": "vpravo indique une position fixe."
+    },
+    {
+      "es": "La pharmacie est au coin.",
+      "es_alt": [
+        "La pharmacie se trouve à l'angle."
+      ],
+      "nota": "roh → na rohu."
+    },
+    {
+      "es": "Je monterai dans le tramway ici.",
+      "es_alt": [
+        "Je monte dans le tramway ici."
+      ],
+      "nota": "nastoupit do + génitif."
+    },
+    {
+      "es": "Où monteras-tu dans le métro ?",
+      "es_alt": [
+        "Où est-ce que tu montes dans le métro ?"
+      ],
+      "nota": "2e personne : nastoupíš."
+    },
+    {
+      "es": "Je descendrai sur la place.",
+      "es_alt": [
+        "Je descends sur la place."
+      ],
+      "nota": "vystoupit na + locatif."
+    },
+    {
+      "es": "Nous descendrons au prochain arrêt.",
+      "es_alt": [
+        "On descend au prochain arrêt."
+      ],
+      "nota": "další zastávce = arrêt suivant."
+    },
+    {
+      "es": "Je tournerai à gauche près du pont.",
+      "es_alt": [
+        "Je vais tourner à gauche à côté du pont."
+      ],
+      "nota": "zahnout doleva."
+    },
+    {
+      "es": "Le tramway va tout droit vers la place.",
+      "es_alt": [
+        "Le tramway continue tout droit jusqu'à la place."
+      ],
+      "nota": "jet + direction."
+    },
+    {
+      "es": "Ensuite, tu tourneras à droite au carrefour.",
+      "es_alt": [
+        "Puis tu tournes à droite au carrefour."
+      ],
+      "nota": "křižovatka → na křižovatce."
+    },
+    {
+      "es": "J'ai un plan de la ville dans mon téléphone.",
+      "es_alt": [
+        "J'ai la carte de la ville sur mon portable."
+      ],
+      "nota": "mapa → mapu à l'accusatif."
+    },
+    {
+      "es": "Le chemin vers la gare est court.",
+      "es_alt": [
+        "Le trajet jusqu'à la gare est court."
+      ],
+      "nota": "cesta = chemin / trajet."
+    },
+    {
+      "es": "Nous monterons dans le bus au prochain arrêt.",
+      "es_alt": [
+        "On monte dans le bus au prochain arrêt."
+      ],
+      "nota": "Combine nastoupit + další zastávce."
+    },
+    {
+      "es": "Excusez-moi, où est-ce que je descends pour l'hôtel ?",
+      "es_alt": [
+        "Pardon, où dois-je descendre pour l'hôtel ?"
+      ],
+      "nota": "Question polie dans les transports en commun."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue nastoupit pour 'je'",
+      "solucion_es": "Je monterai dans le tramway ici.",
+      "nota_gramatical": "1re personne du singulier : nastoupím."
+    },
+    {
+      "prompt": "Conjugue vystoupit pour 'nous'",
+      "solucion_es": "Nous descendrons au prochain arrêt.",
+      "nota_gramatical": "1re personne du pluriel : vystoupíme."
+    },
+    {
+      "prompt": "Conjugue zahnout pour 'tu'",
+      "solucion_es": "Ensuite, tu tourneras à gauche.",
+      "nota_gramatical": "2e personne du singulier : zahneš."
+    },
+    {
+      "prompt": "Conjugue vystoupit pour 'je'",
+      "solucion_es": "Je descendrai sur la place.",
+      "nota_gramatical": "1re personne du singulier : vystoupím."
+    },
+    {
+      "prompt": "Conjugue zahnout pour 'nous'",
+      "solucion_es": "Nous tournerons à droite au carrefour.",
+      "nota_gramatical": "1re personne du pluriel : zahneme."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Direction opposée",
+      "orden": "Change la direction à gauche",
+      "solucion_es": "Je tournerai à gauche.",
+      "nota_gramatical": "doprava ↔ doleva."
+    },
+    {
+      "etiqueta": "Changement de personne",
+      "orden": "Change le sujet en 'My' (nous)",
+      "solucion_es": "Nous descendrons sur la place.",
+      "nota_gramatical": "vystoupím → vystoupíme."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mets la phrase à la forme négative",
+      "solucion_es": "Je ne monterai pas dans le tramway.",
+      "nota_gramatical": "Préfixe ne- devant le verbe."
+    },
+    {
+      "etiqueta": "Substitution lexicale",
+      "orden": "Remplace 'Banka' par 'Lékárna'",
+      "solucion_es": "La pharmacie est à droite.",
+      "nota_gramatical": "Utilisation du vocabulaire urbain."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale de directions et transports :",
+      "pasos": [
+        {
+          "prompt_es": "Je monterai dans le tramway.",
+          "pista_es": "je + nastoupit"
+        },
+        {
+          "prompt_es": "Je descendrai sur la place.",
+          "pista_es": "je + vystoupit"
+        },
+        {
+          "prompt_es": "Je tournerai à droite.",
+          "pista_es": "je + zahnout"
+        },
+        {
+          "prompt_es": "Nous descendrons au prochain arrêt.",
+          "pista_es": "nous + vystoupit"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu demandes à un habitant de Prague comment aller à la place et à quel arrêt de tramway descendre.",
+    "ejemplo_nativo_es": "Excusez-moi, où est l'arrêt de tramway ? Dois-je aller tout droit et tourner à droite ?",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demande où se trouve l'arrêt de tramway ou le métro."
+      },
+      {
+        "id": "m2",
+        "texto": "Confirme s'il faut aller tout droit ou tourner à gauche/droite."
+      }
+    ]
+  }
+}

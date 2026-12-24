@@ -1,0 +1,417 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Jednotka 15: Nakupování, oblečení a ceny",
+  "descripcion": "Zvládni slovní zásobu týkající se oblečení, velikostí, barev a toho, jak platit v obchodech.",
+  "teoria": {
+    "regla_clave": "Pro mluvení o nakupování používáme klíčová slovesa jako acheter (kupovat), payer (platit) a coûter stát. Přídavná jména vyjadřující barvu se mění podle rodu a čísla podstatného jména.",
+    "reglas_bloque": [
+      {
+        "titulo": "Nákupní slovesa a členy",
+        "formula": "podmět + acheter / payer + předmět",
+        "ejemplos": [
+          "J'achète une chemise. (Kupuji košili)",
+          "Tu payes par carte. (Platíš kartou)"
+        ],
+        "excepcion": "Sloveso payer připouští v pravopise dvě formy (paie nebo paye)."
+      },
+      {
+        "titulo": "Ceny a sloveso coûter",
+        "formula": "kolik to stojí -> combien coûte / combien coûtent",
+        "ejemplos": [
+          "Combien coûte ce pantalon ? (Kolik stojí tyto kalhoty?)",
+          "Ça coûte vingt euros. (To stojí dvacet eur)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Zkoušení a shoda barev",
+        "formula": "podmět + essayer + kousek oblečení (např. essayer la veste)",
+        "ejemplos": [
+          "Je veux essayer cette robe rouge. (Chci si vyzkoušet tyto červené šaty)",
+          "La chemise bleue est belle. (Modrá košile je krásná)"
+        ],
+        "excepcion": "Některé barvy jako 'orange' (oranžová) nebo 'marron' (hnědá) se v ženském rodě nemění."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "zeptat se na množství nebo cenu"
+      },
+      {
+        "funcion": "přidat informaci (také)"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "kupovat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "ejemplo_es": "Kupuji pěknou košili."
+        },
+        {
+          "persona": "ty (tú)",
+          "ejemplo_es": "Kupuješ černé kalhoty."
+        },
+        {
+          "persona": "on / ona / ono (él / ella / uno)",
+          "ejemplo_es": "Ona kupuje červené šaty."
+        },
+        {
+          "persona": "my (nosotros)",
+          "ejemplo_es": "Kupujeme nějaké boty."
+        },
+        {
+          "persona": "vy / vy jste (vosotros / usted)",
+          "ejemplo_es": "Kupujete sako."
+        },
+        {
+          "persona": "oni / ony (ellos / ellas)",
+          "ejemplo_es": "Kupují nějaké dárky."
+        }
+      ]
+    },
+    {
+      "traduccion": "platit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "já (yo)",
+          "ejemplo_es": "Platím svou kartou."
+        },
+        {
+          "persona": "ty (tú)",
+          "ejemplo_es": "Platíš v hotovosti."
+        },
+        {
+          "persona": "on / ona / ono (él / ella / uno)",
+          "ejemplo_es": "On platí účet."
+        },
+        {
+          "persona": "my (nosotros)",
+          "ejemplo_es": "Platíme společně."
+        },
+        {
+          "persona": "vy / vy jste (vosotros / usted)",
+          "ejemplo_es": "Platíte kartou."
+        },
+        {
+          "persona": "oni / ony (ellos / ellas)",
+          "ejemplo_es": "Platí teď."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "košile",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Líbí se mi tato modrá košile.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "kalhoty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Černé kalhoty jsou elegantní.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "šaty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona hledá hezké šaty.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "hotovost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On platí v hotovosti.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "stát (o ceně)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Kolik může stát tato kniha?"
+    },
+    {
+      "traduccion": "cena",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cena je velmi dobrá.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "euro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato kniha stojí jedno euro.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "velikost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jaká je vaše velikost?",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "drahý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tento telefon je příliš drahý.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "vyzkoušet si / pokusit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Můžu si vyzkoušet tyto šaty."
+    },
+    {
+      "traduccion": "sako / bunda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji si teplou bundu.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "červený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Červené auto je rychlé.",
+      "genero": "střední"
+    },
+    {
+      "traduccion": "modrý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "On má rád modrou oblohu.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "černý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Černá kočka je tamhle.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "bílý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Papír je bílý.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "combien": {
+      "traduccion": "kolik"
+    }
+  },
+  "frases": [
+    {
+      "es": "Compro una camisa.",
+      "es_alt": [
+        "Yo compro una camisa"
+      ],
+      "nota": "Použití slovesa acheter s určitým členem ženského rodu.",
+      "nativa_es": "Kupuji si košili."
+    },
+    {
+      "es": "Pagas con tarjeta.",
+      "es_alt": [
+        "Tú pagas con tarjeta"
+      ],
+      "nota": "Standardní způsob elektronické platby."
+    },
+    {
+      "es": "Ella compra un pantalón.",
+      "es_alt": [
+        "Ella compra un pantalón largo"
+      ],
+      "nota": "Použití členu mužského rodu un."
+    },
+    {
+      "es": "Pago en efectivo.",
+      "es_alt": [
+        "Yo pago en efectivo"
+      ],
+      "nota": "Běžné vyjádření pro platbu mincemi nebo bankovkami."
+    },
+    {
+      "es": "Compramos un vestido.",
+      "es_alt": [
+        "Nosotros compramos un vestido"
+      ],
+      "nota": "Členění slovesa acheter v množném čísle."
+    },
+    {
+      "es": "¿Cuánto cuesta este pantalón?",
+      "es_alt": [
+        "¿Cuánto vale este pantalón?"
+      ],
+      "nota": "Základní otázka pro zjištění ceny.",
+      "nativa_es": "Kolik stojí tyto kalhoty?"
+    },
+    {
+      "es": "Esta camisa cuesta veinte euros.",
+      "es_alt": [
+        "Esta camisa vale 20 euros"
+      ],
+      "nota": "Odpověď udávající přesnou cenu."
+    },
+    {
+      "es": "El precio es muy caro.",
+      "es_alt": [
+        "Es muy caro"
+      ],
+      "nota": "Kombinace ceny a přídavného jména cher.",
+      "nativa_es": "Je to super drahé."
+    },
+    {
+      "es": "Este libro cuesta diez euros.",
+      "es_alt": [
+        "Este libro vale 10 euros"
+      ],
+      "nota": "Použití slovesa coûter s každodenními předměty."
+    },
+    {
+      "es": "¿Cuánto cuestan estos zapatos?",
+      "es_alt": [
+        "¿Cuánto valen estos zapatos?"
+      ],
+      "nota": "Tvar slovesa coûter v množném čísle."
+    },
+    {
+      "es": "¿Puedo probarme esta chaqueta?",
+      "es_alt": [
+        "¿Me puedo probar esta chaqueta?"
+      ],
+      "nota": "Použití modálního slovesa pouvoir a slovesa essayer.",
+      "nativa_es": "Můžu si ji vyzkoušet?"
+    },
+    {
+      "es": "Este pantalón es demasiado grande.",
+      "es_alt": [
+        "Este pantalón me queda muy grande"
+      ],
+      "nota": "Vyjadřování problémů s velikostí.",
+      "nativa_es": "Padnou mi moc velká."
+    },
+    {
+      "es": "Busco un vestido rojo.",
+      "es_alt": [
+        "Estoy buscando un vestido rojo"
+      ],
+      "nota": "Kombinace oblečení a barvy."
+    },
+    {
+      "es": "La chemise bleue est jolie.",
+      "es_alt": [
+        "La camisa azul es hermosa"
+      ],
+      "nota": "Shoda rodu s přídavným jménem barvy."
+    },
+    {
+      "es": "¿Tienes esta chaqueta en negro?",
+      "es_alt": [
+        "¿Tienen esta chaqueta negra?"
+      ],
+      "nota": "Dotaz na alternativní barvy.",
+      "nativa_es": "Máte to v černé?"
+    },
+    {
+      "es": "Quiero comprar una camisa blanca.",
+      "es_alt": [
+        "Quiero comprar una camisa de color blanco"
+      ],
+      "nota": "Celá věta integrující nákup, kus oblečení a barvu."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro 'já' ('kupovat')",
+      "solucion_es": "Compro una camisa.",
+      "nota_gramatical": "Časování slovesa acheter v 1. osobě jednotného čísla."
+    },
+    {
+      "prompt": "Časuj pro 'ty' ('platit')",
+      "solucion_es": "Pagas con tarjeta.",
+      "nota_gramatical": "Časování slovesa payer pro 2. osobu jednotného čísla."
+    },
+    {
+      "prompt": "Časuj pro 'my' ('kupovat')",
+      "solucion_es": "Compramos un vestido.",
+      "nota_gramatical": "1. osoba množného čísla slovesa acheter."
+    },
+    {
+      "prompt": "Časuj pro 'on' ('stát')",
+      "solucion_es": "Este pantalón cuesta veinte euros.",
+      "nota_gramatical": "3. osoba jednotného čísla k vyjádření ceny."
+    },
+    {
+      "prompt": "Časuj pro 'já' ('vyzkoušet si')",
+      "solucion_es": "Quiero probarme esta chaqueta.",
+      "nota_gramatical": "Sloveso v infinitivu po modálním slovesu vouloir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporného tvaru.",
+      "solucion_es": "No compro ninguna camisa.",
+      "nota_gramatical": "Neurčitý člen se v záporu mění na 'de'.",
+      "version_nativa_es": "Nekupuji košili."
+    },
+    {
+      "etiqueta": "Oznamovací → Tázací",
+      "orden": "Převeď větu na otázku pomocí 'Combien'.",
+      "solucion_es": "¿Cuánto cuesta este pantalón?",
+      "nota_gramatical": "Inverze slovesa a podmětu pro dotaz na cenu.",
+      "version_nativa_es": "Kolik stojí tyto kalhoty?"
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změň podmět na množné číslo.",
+      "solucion_es": "Las camisas son rojas.",
+      "nota_gramatical": "Shoda v množném čísle u podstatného jména, slovesa a přídavného jména."
+    },
+    {
+      "etiqueta": "Náhrada podmětu",
+      "orden": "Změň zájmeno podmětu na 'nous'.",
+      "solucion_es": "Pagamos con tarjeta.",
+      "nota_gramatical": "Změna slovesného tvaru payer pro nous."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesná bleskovka — pokaždé změň tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Compro una chaqueta.",
+          "pista_es": "acheter (yo)"
+        },
+        {
+          "prompt_es": "Compras una chaqueta.",
+          "pista_es": "acheter (tú)"
+        },
+        {
+          "prompt_es": "Compramos una chaqueta.",
+          "pista_es": "acheter (nosotros)"
+        },
+        {
+          "prompt_es": "Compran una chaqueta.",
+          "pista_es": "acheter (ellos)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Nacházíš se v obchodě s oblečením v Paříži, hledáš košili a chceš znát její cenu a způsob platby.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Zeptej se na cenu košile."
+      },
+      {
+        "id": "m2",
+        "texto": "Uveď, že si chceš koupit červenou košili."
+      },
+      {
+        "id": "m3",
+        "texto": "Odpověz, že budeš platit kartou."
+      }
+    ]
+  }
+}

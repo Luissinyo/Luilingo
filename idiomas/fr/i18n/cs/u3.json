@@ -1,0 +1,406 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační kit",
+  "titulo": "Lekce 3: Mít (avoir), členy a rod",
+  "descripcion": "Sloveso avoir (mít), určité/neurčité členy (le/la/l'/les, un/une/des) a základní vlastnictví.",
+  "teoria": {
+    "regla_clave": "Ve francouzštině má každé podstatné jméno člen podle rodu a čísla: un/une/des (neurčité) a le/la/l'/les (určité).",
+    "reglas_bloque": [
+      {
+        "titulo": "Sloveso avoir a elize j'ai",
+        "formula": "j'ai / tu as / il a / nous avons / vous avez / ils ont",
+        "ejemplos": [
+          "J'ai un livre. (Mám knihu.)",
+          "Tu as le temps ? (Máš čas?)"
+        ],
+        "excepcion": "V nous avons, vous avez a ils ont dochází k vazbě (liaison) se zvukem /z/: nuzavón, vuzavé, ilzón."
+      },
+      {
+        "titulo": "Členy a rod (le / la / l' / les)",
+        "formula": "m: le / un · f: la / une · samohláska: l' · množné číslo: les / des",
+        "ejemplos": [
+          "La maison est grande. (Dům je velký.)",
+          "L'hôtel est près. (Hotel je blízko.)"
+        ],
+        "excepcion": "Před samohláskou nebo němým h se le a la vždy mění na l' (l'eau, l'hôtel, l'ami)."
+      },
+      {
+        "titulo": "Výrazy se slovesem avoir (věk a potřeby)",
+        "formula": "avoir + ans (věk) · avoir besoin de (potřebovat)",
+        "ejemplos": [
+          "J'ai vingt ans. (Je mi dvacet let.)",
+          "J'ai besoin d'un café. (Potřebuji kávu.)"
+        ],
+        "excepcion": "Po záporu s pas se un/une/des mění na de/d': Je n'ai pas de temps."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "společnost"
+      },
+      {
+        "funcion": "účel"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "mít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "je (já)"
+        },
+        {
+          "persona": "tu (ty)"
+        },
+        {
+          "persona": "il/elle (on/ona)"
+        },
+        {
+          "persona": "nous (my)"
+        },
+        {
+          "persona": "vous (vy/vykání)"
+        },
+        {
+          "persona": "ils/elles (oni/ony)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "den (m.) / člen určitý",
+      "categoria": "Člen",
+      "ejemplo_es": "Kniha je na stole."
+    },
+    {
+      "traduccion": "la (ž.)",
+      "categoria": "Člen",
+      "ejemplo_es": "Dům je velmi pěkný."
+    },
+    {
+      "traduccion": "los / las",
+      "categoria": "Člen",
+      "ejemplo_es": "Přátelé jsou tady."
+    },
+    {
+      "traduccion": "nějaký / nějaké",
+      "categoria": "Člen",
+      "ejemplo_es": "Mám v Paříži nějaké přátele."
+    },
+    {
+      "traduccion": "kniha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám dobrou knihu.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "dům",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dům je velký.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "auto",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona má červené auto.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "telefon",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Máš svůj telefon?",
+      "genero": "m"
+    },
+    {
+      "traduccion": "klíč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám klíč od domu.",
+      "genero": "f"
+    },
+    {
+      "traduccion": "čas",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Máme čas.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "peníze",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nemám peníze.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "otázka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Máte otázku?",
+      "genero": "f"
+    },
+    {
+      "traduccion": "nápad",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "To je dobrý nápad!",
+      "genero": "f"
+    },
+    {
+      "traduccion": "kočka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám malou kočku.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "pes",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Oni mají velkého psa.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "velký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Pes je velký.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "malý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je to malá kniha.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "nový",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Mám nový telefon.",
+      "genero": "m"
+    },
+    {
+      "traduccion": "s",
+      "categoria": "Předložka",
+      "ejemplo_es": "Jsem s přítelem."
+    },
+    {
+      "traduccion": "pro",
+      "categoria": "Předložka",
+      "ejemplo_es": "Je to pro tebe."
+    }
+  ],
+  "glosario_extra": {
+    "j'ai": {
+      "traduccion": "já mám"
+    },
+    "n'ai": {
+      "traduccion": "nemám"
+    },
+    "sur": {
+      "traduccion": "na"
+    },
+    "table": {
+      "traduccion": "stůl"
+    },
+    "belle": {
+      "traduccion": "pěkná"
+    },
+    "rouge": {
+      "traduccion": "červená"
+    },
+    "toi": {
+      "traduccion": "tebe / ty"
+    },
+    "besoin": {
+      "traduccion": "potřeba"
+    },
+    "ans": {
+      "traduccion": "let"
+    }
+  },
+  "frases": [
+    {
+      "es": "Mám nový telefon.",
+      "es_alt": [
+        "Já mám nový telefon."
+      ]
+    },
+    {
+      "es": "Máš klíč?",
+      "es_alt": [
+        "Ty máš klíč?"
+      ]
+    },
+    {
+      "es": "Ona má velký dům.",
+      "es_alt": [
+        "Má velký dům."
+      ]
+    },
+    {
+      "es": "On má malou kočku.",
+      "es_alt": [
+        "Má malou kočku."
+      ]
+    },
+    {
+      "es": "Máme čas.",
+      "es_alt": [
+        "My máme čas."
+      ]
+    },
+    {
+      "es": "Máte otázku?",
+      "es_alt": [
+        "Máte vy nějakou otázku?"
+      ]
+    },
+    {
+      "es": "Oni mají velkého psa.",
+      "es_alt": [
+        "Mají velkého psa."
+      ]
+    },
+    {
+      "es": "To je dobrý nápad.",
+      "es_alt": [
+        "Toto je dobrý nápad."
+      ]
+    },
+    {
+      "es": "Nemám čas.",
+      "es_alt": [
+        "Já nemám čas."
+      ]
+    },
+    {
+      "es": "Nemám peníze.",
+      "es_alt": [
+        "Já nemám peníze."
+      ]
+    },
+    {
+      "es": "Mám přátele ve Francii.",
+      "es_alt": [
+        "Mám nějaké přátele ve Francii."
+      ]
+    },
+    {
+      "es": "Kniha je pro tebe.",
+      "es_alt": [
+        "Tato kniha je pro tebe."
+      ]
+    },
+    {
+      "es": "Auto je blízko domu.",
+      "es_alt": [
+        "Vozidlo je blízko domu."
+      ]
+    },
+    {
+      "es": "Klíče jsou tady.",
+      "es_alt": [
+        "Tady jsou klíče."
+      ]
+    },
+    {
+      "es": "Máš auto?",
+      "es_alt": [
+        "Máš nějaké auto?"
+      ]
+    },
+    {
+      "es": "Jsem s přítelem.",
+      "es_alt": [
+        "Jsem v doprovodu přítele."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Mám knihu."
+    },
+    {
+      "solucion_es": "Máš klíč?"
+    },
+    {
+      "solucion_es": "Ona má auto."
+    },
+    {
+      "solucion_es": "My máme čas."
+    },
+    {
+      "solucion_es": "Máte otázku?"
+    },
+    {
+      "solucion_es": "Oni mají psa."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Zápor",
+      "orden": "Převeď do záporu (nezapomeň na pas de)",
+      "solucion_es": "Nemám čas."
+    },
+    {
+      "etiqueta": "Změnit na 'nous'",
+      "orden": "Změň podmět na nous",
+      "solucion_es": "Máme čas."
+    },
+    {
+      "etiqueta": "Změnit na 'ils'",
+      "orden": "Změň podmět na ils",
+      "solucion_es": "Oni mají psa."
+    },
+    {
+      "etiqueta": "Otázka",
+      "orden": "Převeď v otázku pomocí Est-ce que",
+      "solucion_es": "Máte otázku?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Časování slovesa avoir",
+      "pasos": [
+        {
+          "prompt_es": "Mám kočku.",
+          "pista_es": "j'ai"
+        },
+        {
+          "prompt_es": "Ona má dům.",
+          "pista_es": "elle a"
+        },
+        {
+          "prompt_es": "Máme čas.",
+          "pista_es": "nous avons"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Vlastnictví a zápor",
+      "pasos": [
+        {
+          "prompt_es": "Máš klíč?",
+          "pista_es": "tu as"
+        },
+        {
+          "prompt_es": "Nemám peníze.",
+          "pista_es": "je n'ai pas d'"
+        },
+        {
+          "prompt_es": "To je dobrý nápad.",
+          "pista_es": "c'est une"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Bavíš se s francouzskou kamarádkou o svých věcech, mazlíčcích a plánech.",
+    "ejemplo_nativo_es": "Ahoj! Mám malou kočku. Ano, dnes mám čas, to je dobrý nápad!",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Řekni, co máš, pomocí 'J'ai...'"
+      },
+      {
+        "id": "m2",
+        "texto": "Zmiň nějaký předmět, mazlíčka nebo jestli máš čas"
+      }
+    ]
+  }
+}

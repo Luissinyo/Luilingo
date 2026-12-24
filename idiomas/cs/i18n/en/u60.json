@@ -1,0 +1,382 @@
+{
+  "etapa_titulo": "Phase 4: Cohesion and Native Register",
+  "titulo": "Unit 60: Complex Travel and Unexpected Events",
+  "descripcion": "Master handling canceled flights and baggage claims.",
+  "teoria": {
+    "regla_clave": "Manage unexpected events by combining direct action verbs and time connectors. In Czech, the subject is omitted if the verb ending indicates the person.",
+    "reglas_bloque": [
+      {
+        "titulo": "Use of modal verbs with infinitive in unexpected situations",
+        "formula": "budu / chci + infinitive (e.g., zrušit, přeložit)",
+        "ejemplos": [
+          "Budu chtít zrušit let. (I want to cancel the flight.)",
+          "Chci přeložit let. (I want to reschedule the flight.)"
+        ],
+        "excepcion": "Reflexive verbs with 'se' place the infinitive at the beginning."
+      },
+      {
+        "titulo": "Expressing loss and claims",
+        "formula": "ztratit / reklamovat + noun",
+        "ejemplos": [
+          "Mohu ztratit kufr. (I can lose the suitcase.)",
+          "Budu reklamovat kufr. (I am going to claim the suitcase.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Tenses and urgency at airports",
+        "formula": "stihnout + noun / ne- + verb",
+        "ejemplos": [
+          "Můžu stihnout letadlo. (I can catch the plane.)",
+          "Nemůžu stihnout vlak. (I cannot catch the train.)"
+        ],
+        "excepcion": "Negation always uses the prefix 'ne-' attached to the main verb."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "unfortunately"
+      },
+      {
+        "funcion": "immediately"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to cancel",
+      "tiempo": "Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I want to cancel the flight."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you want to cancel the flight?"
+        }
+      ]
+    },
+    {
+      "traduccion": "to claim / to file a complaint",
+      "tiempo": "Present / Future",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I am going to claim the suitcase."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Are you going to claim the suitcase?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "flight",
+      "categoria": "Noun",
+      "ejemplo_es": "This flight is canceled.",
+      "genero": "inanimate"
+    },
+    {
+      "traduccion": "to cancel",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to cancel the flight."
+    },
+    {
+      "traduccion": "to postpone / to reschedule",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to reschedule the flight."
+    },
+    {
+      "traduccion": "counter / desk",
+      "categoria": "Noun",
+      "ejemplo_es": "This counter is open.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "boarding pass",
+      "categoria": "Noun",
+      "ejemplo_es": "My boarding pass is here.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "claim / complaint",
+      "categoria": "Noun",
+      "ejemplo_es": "This claim is necessary.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "compensation / refund",
+      "categoria": "Noun",
+      "ejemplo_es": "Financial compensation is certain.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "airport",
+      "categoria": "Adjective",
+      "ejemplo_es": "The airport staff is helpful."
+    },
+    {
+      "traduccion": "complicated",
+      "categoria": "Adjective",
+      "ejemplo_es": "Every problem is complicated."
+    },
+    {
+      "traduccion": "lost luggage",
+      "categoria": "Noun",
+      "ejemplo_es": "The lost luggage was reported at the claims desk.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "replacement / substitute",
+      "categoria": "Adjective",
+      "ejemplo_es": "The replacement bus will arrive in two hours."
+    },
+    {
+      "traduccion": "indemnification / compensation",
+      "categoria": "Noun",
+      "ejemplo_es": "The compensation for the canceled flight will be paid online.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "overbooked / full",
+      "categoria": "Adjective",
+      "ejemplo_es": "They refused to change our overbooked hotel room."
+    },
+    {
+      "traduccion": "to urge / to insistently claim",
+      "categoria": "Verb",
+      "ejemplo_es": "I am going to urge the delivery of the lost luggage at the counter."
+    },
+    {
+      "traduccion": "unexpected / unforeseen",
+      "categoria": "Adjective",
+      "ejemplo_es": "The unexpected expense ruined our whole travel plan."
+    }
+  ],
+  "glosario_extra": {
+    "tento": {
+      "traduccion": "this"
+    },
+    "můj": {
+      "traduccion": "my"
+    }
+  },
+  "frases": [
+    {
+      "es": "I want to cancel the flight.",
+      "es_alt": [
+        "I am going to want to cancel the flight."
+      ],
+      "nota": "Use of modal verb with infinitive.",
+      "nativa_es": "I want to cancel the flight."
+    },
+    {
+      "es": "Do you want to reschedule the flight?",
+      "es_alt": [
+        "Are you going to want to postpone the flight?"
+      ],
+      "nota": "Question with modal verb in the future.",
+      "nativa_es": "Do you want to change the flight?"
+    },
+    {
+      "es": "This flight is canceled.",
+      "es_alt": [
+        "The flight is canceled."
+      ],
+      "nota": "State passive."
+    },
+    {
+      "es": "I want to reschedule the flight.",
+      "es_alt": [
+        "I am going to postpone the flight."
+      ],
+      "nota": "Affirmation with infinitive."
+    },
+    {
+      "es": "Do you want to cancel the flight?",
+      "es_alt": [
+        "Are you going to want to cancel the flight?"
+      ],
+      "nota": "Direct question."
+    },
+    {
+      "es": "I can lose the suitcase.",
+      "es_alt": [
+        "It is possible that I will lose the suitcase."
+      ],
+      "nota": "Use of possibility.",
+      "nativa_es": "I will surely lose the suitcase."
+    },
+    {
+      "es": "I am going to claim the suitcase.",
+      "es_alt": [
+        "I will claim the suitcase."
+      ],
+      "nota": "Direct future action."
+    },
+    {
+      "es": "My suitcase is lost.",
+      "es_alt": [
+        "The luggage is lost."
+      ],
+      "nota": "Luggage status."
+    },
+    {
+      "es": "This claim is necessary.",
+      "es_alt": [
+        "This claim is necessary."
+      ],
+      "nota": "Noun with adjective."
+    },
+    {
+      "es": "The lost suitcase is a big problem.",
+      "es_alt": [
+        "Lost luggage is a big problem."
+      ],
+      "nota": "Complete noun phrase."
+    },
+    {
+      "es": "I want to catch the plane.",
+      "es_alt": [
+        "I want to make it to the plane on time."
+      ],
+      "nota": "Use of the verb stihnout.",
+      "nativa_es": "I have to catch the plane."
+    },
+    {
+      "es": "This case is urgent.",
+      "es_alt": [
+        "The case is urgent."
+      ],
+      "nota": "Higher level adjective."
+    },
+    {
+      "es": "I want to help immediately.",
+      "es_alt": [
+        "I want immediate assistance."
+      ],
+      "nota": "With time adverb."
+    },
+    {
+      "es": "Financial compensation is certain.",
+      "es_alt": [
+        "The refund is certain."
+      ],
+      "nota": "Advanced vocabulary."
+    },
+    {
+      "es": "Each fee is high.",
+      "es_alt": [
+        "All fees are high."
+      ],
+      "nota": "Distributive structure."
+    },
+    {
+      "es": "The airport staff is helpful.",
+      "es_alt": [
+        "The staff is very kind."
+      ],
+      "nota": "Compound adjective."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for Já ('I want to cancel')",
+      "solucion_es": "I want to cancel the flight.",
+      "nota_gramatical": "Future of the modal verb."
+    },
+    {
+      "prompt": "Conjugate for Ty ('Do you want to reschedule')",
+      "solucion_es": "Do you want to reschedule the flight?",
+      "nota_gramatical": "Second person future."
+    },
+    {
+      "prompt": "Conjugate for Já ('I am going to claim')",
+      "solucion_es": "I am going to claim the suitcase.",
+      "nota_gramatical": "Simple future."
+    },
+    {
+      "prompt": "Conjugate for Ty ('Are you going to claim')",
+      "solucion_es": "Are you going to claim the suitcase?",
+      "nota_gramatical": "Future question."
+    },
+    {
+      "prompt": "Conjugate for Já ('I want to catch')",
+      "solucion_es": "I want to catch the plane.",
+      "nota_gramatical": "Infinitive after modal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Interrogative",
+      "orden": "Change to a question",
+      "solucion_es": "Do you want to cancel the flight?",
+      "nota_gramatical": "Person inversion in question.",
+      "version_nativa_es": "Do you want to cancel the flight?"
+    },
+    {
+      "etiqueta": "Affirmative → Interrogative",
+      "orden": "Change to a question with you",
+      "solucion_es": "Are you going to claim the suitcase?",
+      "nota_gramatical": "Change from 1st to 2nd person."
+    },
+    {
+      "etiqueta": "Present → Future",
+      "orden": "Change the verb to future",
+      "solucion_es": "I am going to lose the suitcase.",
+      "nota_gramatical": "Future auxiliary use."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negative",
+      "solucion_es": "I don't want to catch the plane.",
+      "nota_gramatical": "Ne- prefix on the modal verb."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verbal burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I want to cancel the flight.",
+          "pista_es": "zrušit",
+          "version_nativa_es": "I want to cancel the flight."
+        },
+        {
+          "prompt_es": "Do you want to cancel the flight?",
+          "pista_es": "ty",
+          "version_nativa_es": "Do you want to cancel the flight?"
+        },
+        {
+          "prompt_es": "I am going to claim the suitcase.",
+          "pista_es": "reklamovat"
+        },
+        {
+          "prompt_es": "Are you going to claim the suitcase?",
+          "pista_es": "ty"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at the airport counter handling a canceled flight and lost luggage.",
+    "ejemplo_nativo_es": "I want to cancel the flight and immediately claim the lost luggage.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indicate that you want to cancel the flight."
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that you are going to claim the lost luggage."
+      },
+      {
+        "id": "m3",
+        "texto": "Ask for urgent help to catch the plane."
+      }
+    ]
+  }
+}

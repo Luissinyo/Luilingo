@@ -1,0 +1,435 @@
+{
+  "etapa_titulo": "Phase 2 : Extension du vocabulaire et monde réel",
+  "titulo": "Unité 29 : Pluriels du quotidien",
+  "descripcion": "Maîtrisez les pluriels fréquents au nominatif et à l'accusatif avec mít, vidět et koupit.",
+  "teoria": {
+    "regla_clave": "Le tchèque modifie les terminaisons des noms et des adjectifs au pluriel selon leur genre (masculin animé/inoubliable/inanimé, féminin et neutre). Les verbes s'accordent en personne et en nombre, et nous omettons fréquemment le pronom sujet.",
+    "reglas_bloque": [
+      {
+        "titulo": "Noms féminins et neutres au pluriel (Bloc 1)",
+        "formula": "-a/-e -> -y/-e | -o -> -a",
+        "ejemplos": [
+          "Ta ulice je dlouhá. (La rue est longue.)",
+          "Ty ulice jsou dlouhé. (Les rues sont longues.)"
+        ],
+        "excepcion": "Les noms neutres se terminant par -o changent en -a au pluriel."
+      },
+      {
+        "titulo": "Utilisation de vidět et l'accusatif pluriel (Bloc 2)",
+        "formula": "Vidím + [objet au pluriel]",
+        "ejemplos": [
+          "Vidím ty nové knihy. (Je vois les nouveaux livres.)",
+          "Vidím ty velké domy. (Je vois les grandes maisons.)"
+        ],
+        "excepcion": "Les masculins inanimés au pluriel accusatif coïncident avec le nominatif."
+      },
+      {
+        "titulo": "Le verbe koupit et les pluriels complexes (Bloc 3)",
+        "formula": "Koupím + [objet pluriel]",
+        "ejemplos": [
+          "Koupím ty modré tužky. (J'achèterai ces crayons bleus.)",
+          "Mám staré hodinky. (J'ai une montre ancienne.)"
+        ],
+        "excepcion": "Certains objets abstraits ou singularia tantum ne suivent pas cette règle stricte."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      },
+      {
+        "funcion": "mais"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "avoir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "J'ai deux nouveaux livres."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": "As-tu les clés ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Elle a une belle robe."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous avons de grands projets."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Avez-vous des moments libres ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils ont de bons résultats."
+        }
+      ]
+    },
+    {
+      "traduccion": "voir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "Já (je)",
+          "ejemplo_es": "Je vois les grands arbres."
+        },
+        {
+          "persona": "Ty (tu)",
+          "ejemplo_es": " Vois-tu ces gens là-bas ?"
+        },
+        {
+          "persona": "On / Ona (il / elle)",
+          "ejemplo_es": "Il voit les vieilles maisons."
+        },
+        {
+          "persona": "My (nous)",
+          "ejemplo_es": "Nous voyons la mer bleue."
+        },
+        {
+          "persona": "Vy (vous)",
+          "ejemplo_es": "Voyez-vous les choses intéressantes ?"
+        },
+        {
+          "persona": "Oni (ils)",
+          "ejemplo_es": "Ils voient les petits enfants."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "montre",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette montre est chère.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "arbre",
+      "categoria": "Nom",
+      "ejemplo_es": "Cet arbre est vert.",
+      "genero": "masculin inanimé"
+    },
+    {
+      "traduccion": "nouveau",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ce manteau est neuf.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "poubelle / conteneur",
+      "categoria": "Nom",
+      "ejemplo_es": "Dehors, il y a des poubelles que nous devons sortir.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "ventiler",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je ventilerai tous les matins après m'être réveillé."
+    },
+    {
+      "traduccion": "essuyer / nettoyer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu essuieras la vaisselle après le dîner."
+    },
+    {
+      "traduccion": "ranger / aligner",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je rangerai les livres sur l'étagère."
+    },
+    {
+      "traduccion": "repasser",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu repasseras toutes les chemises pour demain."
+    },
+    {
+      "traduccion": "pendant ce temps",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Pendant ce temps, le lave-linge s'est allumé automatiquement."
+    },
+    {
+      "traduccion": "brièvement / peu de temps",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Nous passerons brièvement à la maison chercher les clés."
+    },
+    {
+      "traduccion": "ciseaux",
+      "categoria": "Nom",
+      "ejemplo_es": "Ces ciseaux coupent très bien.",
+      "genero": "Féminin"
+    },
+    {
+      "traduccion": "pantalon de survêtement",
+      "categoria": "Nom",
+      "ejemplo_es": "Ce pantalon de survêtement est très confortable pour rester à la maison.",
+      "genero": "Masculin inanimé"
+    },
+    {
+      "traduccion": "en réalité",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Aujourd'hui, je n'ai vraiment aucune autre obligation."
+    },
+    {
+      "traduccion": "en tout cas",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Ces choses, nous devons les régler en tout cas aujourd'hui."
+    },
+    {
+      "traduccion": "trier",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois trier tous les vieux documents."
+    },
+    {
+      "traduccion": "plier",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux plier les serviettes propres dans l'armoire."
+    },
+    {
+      "traduccion": "supplémentaire",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Nous pouvons jeter ce papier superflu.",
+      "genero": "Masculin inanimé"
+    },
+    {
+      "traduccion": "en règle générale",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Ces réunions se déroulent en règle générale sans problèmes."
+    },
+    {
+      "traduccion": "varié",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Cette sélection variée offre de nombreuses possibilités.",
+      "genero": "Masculin inanimé"
+    }
+  ],
+  "glosario_extra": {
+    "kabát": {
+      "traduccion": "manteau"
+    },
+    "den": {
+      "traduccion": "jour"
+    }
+  },
+  "frases": [
+    {
+      "es": "Ces rues sont longues.",
+      "es_alt": [
+        "Les rues sont longues."
+      ],
+      "nota": "Pluriel féminin de ulice.",
+      "nativa_es": "Ces rues sont drôlement longues."
+    },
+    {
+      "es": "Ces fenêtres sont grandes.",
+      "es_alt": [
+        "Les fenêtres sont grandes."
+      ],
+      "nota": "Pluriel neutre de okno."
+    },
+    {
+      "es": "J'ai deux livres.",
+      "es_alt": [
+        "J'ai une paire de livres."
+      ],
+      "nota": "Le nombre deux régit le pluriel.",
+      "nativa_es": "J'ai deux petits bouquins."
+    },
+    {
+      "es": "Ces crayons sont bons.",
+      "es_alt": [
+        "Les crayons sont bons."
+      ],
+      "nota": "Pluriel féminin."
+    },
+    {
+      "es": "Cette montre est chère.",
+      "es_alt": [
+        "Ces montres sont chères."
+      ],
+      "nota": "Hodinky est un pluriel plurale tantum."
+    },
+    {
+      "es": "Je vois ces nouvelles maisons.",
+      "es_alt": [
+        "Je vois les maisons neuves."
+      ],
+      "nota": "Accusatif pluriel masculin inanimé.",
+      "nativa_es": "Je vois les maisons neuves."
+    },
+    {
+      "es": "Vois-tu ces grands arbres ?",
+      "es_alt": [
+        "Vois-tu les grands arbres ?"
+      ],
+      "nota": "Question avec vidíš."
+    },
+    {
+      "es": "Nous aimons ces villes.",
+      "es_alt": [
+        "Nous voulons ces villes."
+      ],
+      "nota": "Structure de goût avec rádi."
+    },
+    {
+      "es": "Je vois les clés.",
+      "es_alt": [
+        "Je vois ces trousseaux."
+      ],
+      "nota": "Klíč à l'accusatif pluriel."
+    },
+    {
+      "es": "Je vois les chaussures bleues.",
+      "es_alt": [
+        "Je vois cette chaussure bleue."
+      ],
+      "nota": "Accusatif pluriel féminin."
+    },
+    {
+      "es": "Je veux acheter une nouvelle voiture.",
+      "es_alt": [
+        "Je veux acquérir une nouvelle auto."
+      ],
+      "nota": "Utilisation de l'infinitif koupit.",
+      "nativa_es": "Je veux m'acheter une bagnole neuve (familier)."
+    },
+    {
+      "es": "Demain, j'achèterai ces lampes.",
+      "es_alt": [
+        "Demain, j'achèterai les lampes."
+      ],
+      "nota": "Action future avec koupit."
+    },
+    {
+      "es": "Nous avons beaucoup de travail aujourd'hui.",
+      "es_alt": [
+        "Nous avons un tas de travail aujourd'hui."
+      ],
+      "nota": "Hodně régit le génitif (práce).",
+      "nativa_es": "On a un paquet de boulot aujourd'hui."
+    },
+    {
+      "es": "Achèteras-tu ces sacs ?",
+      "es_alt": [
+        "Vas-tu acheter ces sacs ?"
+      ],
+      "nota": "Question avec koupit au futur/présent."
+    },
+    {
+      "es": "Nous avons peu de temps.",
+      "es_alt": [
+        "Le temps nous manque."
+      ],
+      "nota": "Málo régit le génitif."
+    },
+    {
+      "es": "Aujourd'hui, j'achèterai de nouveaux livres.",
+      "es_alt": [
+        "Aujourd'hui, j'achèterai les nouveaux livres."
+      ],
+      "nota": "Syntaxe complète avec koupit."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'je' ('avoir')",
+      "solucion_es": "J'ai deux livres.",
+      "nota_gramatical": "Première personne du singulier de mít."
+    },
+    {
+      "prompt": "Conjugue pour 'tu' ('voir')",
+      "solucion_es": " Vois-tu ces maisons ?",
+      "nota_gramatical": "Deuxième personne du singulier de vidět."
+    },
+    {
+      "prompt": "Conjugue pour 'nous' ('acheter')",
+      "solucion_es": "Nous achèterons une nouvelle voiture.",
+      "nota_gramatical": "Première personne du pluriel de koupit."
+    },
+    {
+      "prompt": "Conjugue pour 'il' ('avoir')",
+      "solucion_es": "Elle a une jolie robe.",
+      "nota_gramatical": "Troisième personne du singulier de mít."
+    },
+    {
+      "prompt": "Conjugue pour 'vous' ('voir')",
+      "solucion_es": "Vous voyez les arbres.",
+      "nota_gramatical": "Deuxième personne du pluriel de vidět."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change au pluriel (Je vois la voiture -> Je vois les voitures)",
+      "solucion_es": "Je vois ces voitures.",
+      "nota_gramatical": "Le neutre auto change en auta.",
+      "version_nativa_es": "Je vois ces voitures."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change au pluriel (J'ai un livre -> J'ai deux livres)",
+      "solucion_es": "J'ai deux livres.",
+      "nota_gramatical": "Jednu devient dvě et knihu devient knihy."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change au pluriel (La rue est longue -> Les rues sont longues)",
+      "solucion_es": "Les rues sont longues.",
+      "nota_gramatical": "Le nom féminin ulice reste inchangé au nominatif pluriel.",
+      "version_nativa_es": "Les rues sont longues."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change l'objet au pluriel (J'achèterai une nouvelle fenêtre -> J'achèterai de nouvelles fenêtres)",
+      "solucion_es": "J'achèterai de nouvelles fenêtres.",
+      "nota_gramatical": "okno passe à okna et nový à nová."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — change la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "J'ai une voiture.",
+          "pista_es": "mít (je)"
+        },
+        {
+          "prompt_es": "Nous avons une voiture.",
+          "pista_es": "mít (nous)"
+        },
+        {
+          "prompt_es": "Nous avons des voitures.",
+          "pista_es": "mít (pluriel)"
+        },
+        {
+          "prompt_es": "Nous achetons des voitures.",
+          "pista_es": "koupit (nous)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Tu es dans un magasin ou en ville en train de commenter ce que tu vois et veux acheter.",
+    "ejemplo_nativo_es": "Je vois ces nouvelles maisons et je veux acheter deux livres.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionne ce que tu vois dans la rue."
+      },
+      {
+        "id": "m2",
+        "texto": "Dis que tu veux acheter quelques nouveaux livres."
+      },
+      {
+        "id": "m3",
+        "texto": "Demande s'ils ont des clés."
+      }
+    ]
+  }
+}

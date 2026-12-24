@@ -1,0 +1,431 @@
+{
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "titulo": "Unit 7: Going on foot, taking transport, and places",
+  "descripcion": "Learn to differentiate between movement on foot (jít) or by transport (jet) and destinations.",
+  "teoria": {
+    "regla_clave": "Czech distinguishes whether you are traveling on foot (jít) or using a vehicle (jet). In addition, places usually require the preposition 'do' with the genitive case (for entering) or 'na' (for surfaces or events).",
+    "reglas_bloque": [
+      {
+        "titulo": "Movement on foot (jít)",
+        "formula": "jít + destination (do + genitive)",
+        "ejemplos": [
+          "Jdu do obchodu. (I'm going to the store on foot.)",
+          "Jdu domů. (I'm going home.)"
+        ],
+        "excepcion": "domů (home) does not take a preposition."
+      },
+      {
+        "titulo": "Movement by transport (jet)",
+        "formula": "jet + vehicle or destination (do / na)",
+        "ejemplos": [
+          "Jedu autem do práce. (I'm going to work by car.)",
+          "Jedu na nádraží. (I'm going to the station by transport.)"
+        ],
+        "excepcion": "jet is used for any vehicle (car, train, bus)."
+      },
+      {
+        "titulo": "Urban and daily destinations",
+        "formula": "do / na + place in the appropriate case",
+        "ejemplos": [
+          "Jdu do školy. (I'm going to school.)",
+          "Jedu na letiště. (I'm going to the airport.)"
+        ],
+        "excepcion": "Some places use 'na' instead of 'do' due to idiomatic tradition."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "where to"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to go on foot",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I'm walking home."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Where are you walking to?"
+        },
+        {
+          "persona": "Ono (he/she/it)",
+          "ejemplo_es": "Pavel is walking to the store."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We are walking there."
+        },
+        {
+          "persona": "Vy (you plural)",
+          "ejemplo_es": "You are arriving late on foot."
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They are walking to work."
+        }
+      ]
+    },
+    {
+      "traduccion": "to go by transport",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I am going by car."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Are you going by bus?"
+        },
+        {
+          "persona": "Ono (he/she/it)",
+          "ejemplo_es": "The train is moving."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We are going home by vehicle."
+        },
+        {
+          "persona": "Vy (you plural)",
+          "ejemplo_es": "Are you going to the station by transport?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They are going to Prague by transport."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "to go on foot",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to walk home."
+    },
+    {
+      "traduccion": "to go by transport",
+      "categoria": "Verb",
+      "ejemplo_es": "I have to go by car."
+    },
+    {
+      "traduccion": "where to",
+      "categoria": "Pronoun",
+      "ejemplo_es": "Where are you going?"
+    },
+    {
+      "traduccion": "home",
+      "categoria": "Adverb",
+      "ejemplo_es": "I am going home."
+    },
+    {
+      "traduccion": "store",
+      "categoria": "Noun",
+      "ejemplo_es": "The store is open.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "train station",
+      "categoria": "Noun",
+      "ejemplo_es": "I am going to the station.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "bus",
+      "categoria": "Noun",
+      "ejemplo_es": "The bus is fast.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "train",
+      "categoria": "Noun",
+      "ejemplo_es": "The train is long.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "city",
+      "categoria": "Noun",
+      "ejemplo_es": "The city is big.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "school",
+      "categoria": "Noun",
+      "ejemplo_es": "The school is big.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "hospital",
+      "categoria": "Noun",
+      "ejemplo_es": "I am going to the hospital.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "restaurant",
+      "categoria": "Noun",
+      "ejemplo_es": "I am going to the restaurant.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "cafe",
+      "categoria": "Noun",
+      "ejemplo_es": "The cafe is cozy.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "hotel",
+      "categoria": "Noun",
+      "ejemplo_es": "The hotel is big.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "street",
+      "categoria": "Noun",
+      "ejemplo_es": "Here is the street.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "park",
+      "categoria": "Noun",
+      "ejemplo_es": "The park is green.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "airport",
+      "categoria": "Noun",
+      "ejemplo_es": "I am going to the airport.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "center",
+      "categoria": "Noun",
+      "ejemplo_es": "I will avoid the center today.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "far",
+      "categoria": "Adverb",
+      "ejemplo_es": "It's not far."
+    },
+    {
+      "traduccion": "near",
+      "categoria": "Adverb",
+      "ejemplo_es": "It is close."
+    }
+  ],
+  "glosario_extra": {
+    "tramvaj": {
+      "traduccion": "tram"
+    }
+  },
+  "frases": [
+    {
+      "es": "I'm going home on foot.",
+      "es_alt": [
+        "I'm walking home."
+      ],
+      "nota": "Basic use of jít for walking."
+    },
+    {
+      "es": "Where are you walking to?",
+      "es_alt": [
+        "Where are you walking?"
+      ],
+      "nota": "Frequent question on the street."
+    },
+    {
+      "es": "I am going to the store.",
+      "es_alt": [
+        "I am walking to the store."
+      ],
+      "nota": "do + genitive to enter a place."
+    },
+    {
+      "es": "I am going to the station by transport.",
+      "es_alt": [
+        "I am going to the station."
+      ],
+      "nota": "na + accusative/locative for stations or surfaces."
+    },
+    {
+      "es": "The bus is moving.",
+      "es_alt": [
+        "The bus is on the move."
+      ],
+      "nota": "Use of the verb jet for vehicles."
+    },
+    {
+      "es": "I am going to the city by bus.",
+      "es_alt": [
+        "I am going to the city by bus."
+      ],
+      "nota": "Means of transport in instrumental (-em)."
+    },
+    {
+      "es": "I am walking to school.",
+      "es_alt": [
+        "I am going to school."
+      ],
+      "nota": "School destination."
+    },
+    {
+      "es": "I am going to work.",
+      "nota": "práce was already known."
+    },
+    {
+      "es": "The train is going to Prague.",
+      "es_alt": [
+        "The train is heading to Prague."
+      ],
+      "nota": "Long-distance destinations."
+    },
+    {
+      "es": "I am going by car.",
+      "es_alt": [
+        "I am driving."
+      ],
+      "nota": "auto known previously."
+    },
+    {
+      "es": "Is it far?",
+      "es_alt": [
+        "Is it a long way?"
+      ],
+      "nota": "Asking about distance."
+    },
+    {
+      "es": "It's not far, it's close.",
+      "es_alt": [
+        "It's not far, it's nearby."
+      ],
+      "nota": "Combination of daleko and blízko."
+    },
+    {
+      "es": "I am going to the hospital.",
+      "es_alt": [
+        "I am walking to the hospital."
+      ],
+      "nota": "Medical destination."
+    },
+    {
+      "es": "I am going to the airport.",
+      "es_alt": [
+        "I am heading to the airport by transport."
+      ],
+      "nota": "letiště uses the preposition na."
+    },
+    {
+      "es": "I am going to the park.",
+      "es_alt": [
+        "I am going for a walk in the park."
+      ],
+      "nota": "Outdoor recreation."
+    },
+    {
+      "es": "Where are we going by transport?",
+      "es_alt": [
+        "Where are we heading by car/bus?"
+      ],
+      "nota": "Plural question with jet."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'I' with jít ('to go on foot')",
+      "solucion_es": "I am walking to the store.",
+      "nota_gramatical": "First person singular of jít."
+    },
+    {
+      "prompt": "Conjugate for 'you' with jet ('to go by transport')",
+      "solucion_es": "Where are you going by transport?",
+      "nota_gramatical": "Second person singular of jet."
+    },
+    {
+      "prompt": "Conjugate for 'we' with jít ('to go on foot')",
+      "solucion_es": "We are walking home.",
+      "nota_gramatical": "First person plural of jít."
+    },
+    {
+      "prompt": "Conjugate for 'he' with jet ('to go by transport')",
+      "solucion_es": "The train is going to Prague.",
+      "nota_gramatical": "Third person singular of jet."
+    },
+    {
+      "prompt": "Conjugate for 'they' with jít ('to go on foot')",
+      "solucion_es": "They are walking to school.",
+      "nota_gramatical": "Third person plural of jít."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negative",
+      "solucion_es": "I am not walking to the store.",
+      "nota_gramatical": "The prefix ne- is added to the verb jdu.",
+      "version_nativa_es": "I am not going anywhere."
+    },
+    {
+      "etiqueta": "Singular → Plural",
+      "orden": "Change to first person plural",
+      "solucion_es": "We are going by bus.",
+      "nota_gramatical": "Change from jedu to jedeme."
+    },
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change to negative",
+      "solucion_es": "It is not far.",
+      "nota_gramatical": "Use of není for the negation of je."
+    },
+    {
+      "etiqueta": "You → You plural",
+      "orden": "Change the subject to you plural",
+      "solucion_es": "Where are you walking to?",
+      "nota_gramatical": "Change from jdeš to jdete."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I'm walking home",
+          "pista_es": "I / jít"
+        },
+        {
+          "prompt_es": "Where are you walking to?",
+          "pista_es": "you / jít"
+        },
+        {
+          "prompt_es": "We are walking home",
+          "pista_es": "we / jít"
+        },
+        {
+          "prompt_es": "I'm not walking home",
+          "pista_es": "negative"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are on the street asking for directions to a place and the appropriate means of transport.",
+    "ejemplo_nativo_es": "I'm taking the bus to the center, it's not far.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask where your interlocutor is going."
+      },
+      {
+        "id": "m2",
+        "texto": "Indicate that you are going to the center by bus."
+      },
+      {
+        "id": "m3",
+        "texto": "Ask if it is far."
+      }
+    ]
+  }
+}

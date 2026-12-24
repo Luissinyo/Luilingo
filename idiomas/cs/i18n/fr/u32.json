@@ -1,0 +1,381 @@
+{
+  "etapa_titulo": "Phase 3 : Temps verbaux et récits",
+  "titulo": "Unité 32 : La règle de la 2e position au passé",
+  "descripcion": "Maîtrisez la deuxième position avec 'jsem', 'jsi' et 'se' au passé.",
+  "teoria": {
+    "regla_clave": "Les auxiliaires du passé (jsem, jsi) et les pronoms réfléchis (se, si) ne se trouvent jamais au début de la phrase. Ils doivent être placés strictement à la deuxième position logique de la phrase.",
+    "reglas_bloque": [
+      {
+        "titulo": "L'auxiliaire 'jsem' en 2e position",
+        "formula": "[Sujet/Temps] + [jsem/jsi] + [verbe principal en -l]",
+        "ejemplos": [
+          "Včera jsem byl doma. (J'étais à la maison hier.)",
+          "Kdy jsi přišel? (Quand es-tu venu ?)"
+        ],
+        "excepcion": "Si la phrase commence par un marqueur temporel, celui-ci compte comme la première position."
+      },
+      {
+        "titulo": "Le réfléchi 'se' / 'si' au passé",
+        "formula": "[Sujet/Adverbe] + [se/si] + [jsem/jsi] + [verbe]",
+        "ejemplos": [
+          "Ráno se mi chtělo spát. (J'avais envie de dormir le matin.)",
+          "Koupil jsem si knihu. (Je me suis acheté un livre.)"
+        ],
+        "excepcion": "Le pronom réfléchi se place toujours avant l'auxiliaire 'jsem'."
+      },
+      {
+        "titulo": "Phrases complexes et négation au passé",
+        "formula": "ne- + [verbe au passé] (l'auxiliaire conserve sa 2e position)",
+        "ejemplos": [
+          "Neviděl jsem tě včera. (Je ne t'ai pas vu hier.)",
+          "Už jsem nic nechtěl. (Je ne voulais plus rien.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "hier"
+      },
+      {
+        "funcion": "ensuite / après"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vouloir",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "je (moi)"
+        },
+        {
+          "persona": "tu (toi)"
+        }
+      ]
+    },
+    {
+      "traduccion": "voir",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "je (moi)"
+        },
+        {
+          "persona": "tu (toi)"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "penser",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux penser à l'avenir."
+    },
+    {
+      "traduccion": "acheter",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je dois acheter de la nouvelle nourriture."
+    },
+    {
+      "traduccion": "dire",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je peux dire la vérité."
+    },
+    {
+      "traduccion": "arriver / venir",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux arriver à l'heure."
+    },
+    {
+      "traduccion": "important",
+      "categoria": "Adjectif",
+      "ejemplo_es": "J'avais une tâche importante.",
+      "genero": "masculin animé/inanimé"
+    },
+    {
+      "traduccion": "rapide",
+      "categoria": "Adjectif",
+      "ejemplo_es": "C'était un déjeuner rapide.",
+      "genero": "masculin animé/inanimé"
+    },
+    {
+      "traduccion": "finalement",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Je l'ai trouvé à la fin."
+    },
+    {
+      "traduccion": "projecteur",
+      "categoria": "Nom",
+      "ejemplo_es": "Le projecteur cher a soudainement arrêté de fonctionner hier au bureau.",
+      "genero": "m. inan."
+    },
+    {
+      "traduccion": "vérifier",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le technicien a dû vérifier tous les câbles électriques hier."
+    },
+    {
+      "traduccion": "changer / remplacer",
+      "categoria": "Verbe",
+      "ejemplo_es": "L'artisan a dû changer la vieille fenêtre cassée hier."
+    },
+    {
+      "traduccion": "prise / tiroir",
+      "categoria": "Nom",
+      "ejemplo_es": "La nouvelle prise dans la cuisine a fait un court-circuit la nuit dernière.",
+      "genero": "f."
+    },
+    {
+      "traduccion": "signer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le directeur a personnellement signé le contrat hier après-midi."
+    },
+    {
+      "traduccion": "photocopieuse",
+      "categoria": "Nom",
+      "ejemplo_es": "La photocopieuse bruyante a bourré le papier à nouveau hier matin.",
+      "genero": "f."
+    },
+    {
+      "traduccion": "programmer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Le programmateur a programmé avec succès le nouveau système hier."
+    }
+  ],
+  "glosario_extra": {
+    "pršelo": {
+      "traduccion": "il pleuvait"
+    }
+  },
+  "frases": [
+    {
+      "es": "J'étais à la maison hier.",
+      "es_alt": [
+        "Je suis resté à la maison hier"
+      ],
+      "nota": "Utilisation classique de l'auxiliaire en deuxième position.",
+      "nativa_es": "Je suis resté à la maison hier."
+    },
+    {
+      "es": "J'ai bu du café le matin.",
+      "es_alt": [
+        "J'ai pris du café le matin"
+      ],
+      "nota": "Marqueur temporel au début.",
+      "nativa_es": "Je me suis pris un café le matin."
+    },
+    {
+      "es": "Je n'ai pas eu le temps.",
+      "es_alt": [
+        "Je ne disposais pas de temps"
+      ],
+      "nota": "Négation avec 'ne-' collée au verbe.",
+      "nativa_es": "Je n'ai pas eu de temps du tout."
+    },
+    {
+      "es": "C'était un gros problème.",
+      "es_alt": [
+        "Cela a constitué un gros problème"
+      ],
+      "nota": "Structure du passé avec le verbe être ('být').",
+      "nativa_es": "C'était un problème énorme."
+    },
+    {
+      "es": "J'ai attendu une réponse.",
+      "es_alt": [
+        "J'étais en train d'attendre la réponse"
+      ],
+      "nota": "Verbe 'čekat' avec la préposition 'na' + accusatif.",
+      "nativa_es": "J'ai attendu la réponse tout le temps."
+    },
+    {
+      "es": "J'ai pensé à toi.",
+      "es_alt": [
+        "Je pensais à toi"
+      ],
+      "nota": "Verbe avec la préposition 'na'.",
+      "nativa_es": "Je n'arrêtais pas de penser à toi."
+    },
+    {
+      "es": "J'ai trouvé les clés.",
+      "es_alt": [
+        "J'avais trouvé les clés"
+      ],
+      "nota": "Verbe perfectif 'najít'.",
+      "nativa_es": "J'ai fini par trouver les clés."
+    },
+    {
+      "es": "J'ai perdu mon portefeuille.",
+      "es_alt": [
+        "J'avais perdu mon portefeuille"
+      ],
+      "nota": "Utilisation de 'ztratit' au passé.",
+      "nativa_es": "J'ai perdu mon portefeuille quelque part."
+    },
+    {
+      "es": "Je suis arrivé en retard.",
+      "es_alt": [
+        "Je suis venu en retard"
+      ],
+      "nota": "Mouvement avec 'přijít'.",
+      "nativa_es": "Malheureusement, je suis arrivé en retard."
+    },
+    {
+      "es": "Je l'avais déjà dit.",
+      "es_alt": [
+        "Je le disais déjà avant"
+      ],
+      "nota": "Aspect imperfectif au passé.",
+      "nativa_es": "Je le disais bien !"
+    },
+    {
+      "es": "C'était une journée intéressante.",
+      "es_alt": [
+        "Cette journée-là était intéressante"
+      ],
+      "nota": "Adjectif qualificatif avec 'být'.",
+      "nativa_es": "C'était une journée plutôt intéressante."
+    },
+    {
+      "es": "J'avais une tâche importante.",
+      "es_alt": [
+        "J'avais une mission importante"
+      ],
+      "nota": "Passé passif ou possessif de 'mít'.",
+      "nativa_es": "J'ai dû résoudre une tâche importante."
+    },
+    {
+      "es": "Ce test était difficile.",
+      "es_alt": [
+        "Cet examen s'est avéré difficile"
+      ],
+      "nota": "Nom masculin inanimé.",
+      "nativa_es": "L'examen était vraiment difficile."
+    },
+    {
+      "es": "Je ne suis pas sorti parce qu'il pleuvait.",
+      "es_alt": [
+        "Je ne suis pas allé dehors à cause de la pluie"
+      ],
+      "nota": "Connecteur causal 'protože'.",
+      "nativa_es": "Je suis resté à la maison parce qu'il pleuvait."
+    },
+    {
+      "es": "Finalement, je l'ai trouvé.",
+      "es_alt": [
+        "Enfin je l'ai déniché"
+      ],
+      "nota": "Connecteur 'nakonec' en première position.",
+      "nativa_es": "J'ai fini par tout trouver."
+    },
+    {
+      "es": "Je l'ai su tout de suite.",
+      "es_alt": [
+        "Je le savais déjà immédiatement"
+      ],
+      "nota": "Verbe 'vědět' au passé.",
+      "nativa_es": "Je l'ai su instantanément."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugue pour 'já' (je) le verbe 'chtít' au passé",
+      "solucion_es": "Je voulais le savoir hier.",
+      "nota_gramatical": "L'auxiliaire 'jsem' se place en deuxième position."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' (tu) le verbe 'vidět' au passé",
+      "solucion_es": "As-tu vu ce film ?",
+      "nota_gramatical": "L'auxiliaire 'jsi' suit le premier élément."
+    },
+    {
+      "prompt": "Conjugue pour 'já' (je) le verbe 'mít' au passé négatif",
+      "solucion_es": "Je n'ai pas eu le temps.",
+      "nota_gramatical": "La négation se lie au verbe et l'auxiliaire conserve sa place."
+    },
+    {
+      "prompt": "Conjugue pour 'já' (je) le verbe 'myslet' au passé",
+      "solucion_es": "J'ai pensé à toi ce matin.",
+      "nota_gramatical": "'Ráno' occupe la 1re position."
+    },
+    {
+      "prompt": "Conjugue pour 'ty' (tu) le verbe 'přijít' au passé",
+      "solucion_es": "Pourquoi es-tu arrivé en retard ?",
+      "nota_gramatical": "L'auxiliaire vient après la particule interrogative 'proč'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative",
+      "solucion_es": "Je n'étais pas à la maison hier.",
+      "nota_gramatical": "Le préfixe 'ne-' est ajouté au verbe principal.",
+      "version_nativa_es": "Je n'étais pas à la maison hier (insistance)."
+    },
+    {
+      "etiqueta": "Já → Ty",
+      "orden": "Changez la phrase pour la personne 'ty' (tu)",
+      "solucion_es": "As-tu vu ce film ?",
+      "nota_gramatical": "Remplacez 'jsem' par 'jsi'.",
+      "version_nativa_es": "Est-ce que tu as vu ce film ?"
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Mettez la phrase à la forme négative",
+      "solucion_es": "Je n'ai pas eu le temps.",
+      "nota_gramatical": "On utilise 'neměl jsem'.",
+      "version_nativa_es": "Je n'ai pas du tout eu le temps."
+    },
+    {
+      "etiqueta": "Changement de sujet",
+      "orden": "Modifiez l'ordre en plaçant l'objet au début",
+      "solucion_es": "Quant aux clés, je les ai trouvées.",
+      "nota_gramatical": "'Klíče' passe en première position et 'jsem' reste en deuxième.",
+      "version_nativa_es": "Ces clés-là, c'est moi qui les ai trouvées."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la personne et la polarité :",
+      "pasos": [
+        {
+          "prompt_es": "J'étais à la maison.",
+          "pista_es": "já - affirmer"
+        },
+        {
+          "prompt_es": "Je n'étais pas à la maison.",
+          "pista_es": "négatif"
+        },
+        {
+          "prompt_es": "Étais-tu à la maison ?",
+          "pista_es": "ty - question"
+        },
+        {
+          "prompt_es": "Tu n'étais pas à la maison.",
+          "pista_es": "ty - négatif"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous discutez avec un ami de ce que vous avez fait hier et des petits problèmes que vous avez eus.",
+    "ejemplo_nativo_es": "Je suis resté toute la journée à la maison hier parce que je n'avais pas le temps, mais j'ai fini par retrouver les clés perdues.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expliquez que vous étiez à la maison hier."
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez que vous n'avez pas eu le temps."
+      },
+      {
+        "id": "m3",
+        "texto": "Ajoutez qu'en fin de compte, vous avez trouvé les clés."
+      }
+    ]
+  }
+}

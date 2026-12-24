@@ -1,0 +1,438 @@
+{
+  "etapa_titulo": "Phase 1: Base Conversation Kit",
+  "titulo": "Unit 8: Work, studies, and daily routine",
+  "descripcion": "Learn to talk about your routine, your work, and your studies in everyday Czech.",
+  "teoria": {
+    "regla_clave": "In Czech, the subject (like 'já' or 'ty') is usually omitted because the verb ending already clearly indicates who is performing the action. For daily activities, verbs like dělat (to do/make), pracovat (to work), and studovat (to study) follow regular patterns in the present tense.",
+    "reglas_bloque": [
+      {
+        "titulo": "Routine verbs and parts of the day",
+        "formula": "dělat / pracovat / studovat + ráno / večer",
+        "ejemplos": [
+          "Já pracuji ráno. (I work in the morning.)",
+          "Studuješ večer? (Do you study in the evening?)"
+        ],
+        "excepcion": "Parts of the day take the accusative case or locative depending on the preposition, but ráno and večer are used directly as time adverbs."
+      },
+      {
+        "titulo": "Days of the week and frequency",
+        "formula": "v pondělí / v úterý + habitual verbs",
+        "ejemplos": [
+          "Pracuji dnes. (I work today.)",
+          "Děláte to zítra? (Do you do that tomorrow?)"
+        ],
+        "excepcion": "The preposition 'v' or 've' is used with the days of the week to indicate 'on Monday', 'on Tuesday'."
+      },
+      {
+        "titulo": "Negation and temporal questions",
+        "formula": "ne- + conjugated verb + kdy / kde",
+        "ejemplos": [
+          "Nepracuji dnes. (I don't work today.)",
+          "Kdy studuješ? (When do you study?)"
+        ],
+        "excepcion": "The negative prefix 'ne-' attaches directly to the verb without spaces."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "then / afterwards"
+      },
+      {
+        "funcion": "each / every"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "to work",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I work at the office."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you work today?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "She works in the morning."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We work here."
+        },
+        {
+          "persona": "Vy (you plural / formal)",
+          "ejemplo_es": "Do you work downtown?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They work a lot."
+        }
+      ]
+    },
+    {
+      "traduccion": "to study",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "Já (I)",
+          "ejemplo_es": "I study Czech."
+        },
+        {
+          "persona": "Ty (you)",
+          "ejemplo_es": "Do you study at school?"
+        },
+        {
+          "persona": "On / Ona (he / she)",
+          "ejemplo_es": "He/She studies in English."
+        },
+        {
+          "persona": "My (we)",
+          "ejemplo_es": "We study together."
+        },
+        {
+          "persona": "Vy (you plural / formal)",
+          "ejemplo_es": "Do you study here?"
+        },
+        {
+          "persona": "Oni (they)",
+          "ejemplo_es": "They study in the library."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "in the morning",
+      "categoria": "Noun",
+      "ejemplo_es": "In the morning I work.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "in the evening",
+      "categoria": "Noun",
+      "ejemplo_es": "In the evening I study.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "in the afternoon",
+      "categoria": "Noun",
+      "ejemplo_es": "In the afternoon I go home.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "day",
+      "categoria": "Noun",
+      "ejemplo_es": "Good morning.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "week",
+      "categoria": "Noun",
+      "ejemplo_es": "Every week I work.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "Monday",
+      "categoria": "Noun",
+      "ejemplo_es": "On Monday I work.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "Tuesday",
+      "categoria": "Noun",
+      "ejemplo_es": "On Tuesday I study.",
+      "genero": "neuter"
+    },
+    {
+      "traduccion": "Wednesday",
+      "categoria": "Noun",
+      "ejemplo_es": "Wednesday is the third day of the week.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "Thursday",
+      "categoria": "Noun",
+      "ejemplo_es": "On Thursday I study.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "Friday",
+      "categoria": "Noun",
+      "ejemplo_es": "On Friday I work.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "Saturday",
+      "categoria": "Noun",
+      "ejemplo_es": "Saturday is a free day.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "Sunday",
+      "categoria": "Noun",
+      "ejemplo_es": "Sunday is a quiet day.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "weekend",
+      "categoria": "Noun",
+      "ejemplo_es": "The weekend is here.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "routine",
+      "categoria": "Noun",
+      "ejemplo_es": "My routine is good.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "office",
+      "categoria": "Noun",
+      "ejemplo_es": "The office is large and modern.",
+      "genero": "feminine"
+    },
+    {
+      "traduccion": "task / assignment",
+      "categoria": "Noun",
+      "ejemplo_es": "I have a task.",
+      "genero": "masculine inanimate"
+    },
+    {
+      "traduccion": "each / every",
+      "categoria": "Adjective",
+      "ejemplo_es": "Every day I work.",
+      "genero": "masculine"
+    },
+    {
+      "traduccion": "to rest",
+      "categoria": "Verb",
+      "ejemplo_es": "I want to rest all day today."
+    }
+  ],
+  "glosario_extra": {
+    "kanceláři": {
+      "traduccion": "at the office"
+    },
+    "odpočívám": {
+      "traduccion": "I rest"
+    }
+  },
+  "frases": [
+    {
+      "es": "I work in the morning.",
+      "es_alt": [
+        "I work mornings."
+      ],
+      "nota": "Basic use of the verb pracovat with ráno.",
+      "nativa_es": "I work right at the start of the morning."
+    },
+    {
+      "es": "Do you study in the evening?",
+      "es_alt": [
+        "Do you study at night?"
+      ],
+      "nota": "Direct question using the informal 'you' form."
+    },
+    {
+      "es": "I do that in the afternoon.",
+      "es_alt": [
+        "I'm doing that in the afternoon."
+      ],
+      "nota": "Use of the verb dělat with odpoledne."
+    },
+    {
+      "es": "I work and then I study.",
+      "es_alt": [
+        "I work and afterwards I study."
+      ],
+      "nota": "Connecting two daily activities."
+    },
+    {
+      "es": "I work every day.",
+      "es_alt": [
+        "I work all days."
+      ],
+      "nota": "Basic expression of frequency."
+    },
+    {
+      "es": "On Monday I work at the office.",
+      "es_alt": [
+        "I work at the office on Monday."
+      ],
+      "nota": "Use of the preposition v with days of the week.",
+      "nativa_es": "On Monday I am at the office."
+    },
+    {
+      "es": "Do you study on Tuesday?",
+      "es_alt": [
+        "Are you going to study on Tuesday?"
+      ],
+      "nota": "Question about Tuesday."
+    },
+    {
+      "es": "On Saturday I rest at home.",
+      "es_alt": [
+        "I rest at home on Saturday."
+      ],
+      "nota": "Combination of weekend and rest."
+    },
+    {
+      "es": "I have a new task today.",
+      "es_alt": [
+        "Today I have a new task."
+      ],
+      "nota": "Use of úkol with the verb to have (mít)."
+    },
+    {
+      "es": "The week is long, but I can handle it.",
+      "es_alt": [
+        "The week is long, but I'll do it."
+      ],
+      "nota": "Use of the word týden with contrast."
+    },
+    {
+      "es": "I don't work on Sunday.",
+      "es_alt": [
+        "On Sunday I don't work."
+      ],
+      "nota": "Negation with ne- before the verb.",
+      "nativa_es": "I don't work at all on Sunday."
+    },
+    {
+      "es": "When do you study Czech?",
+      "es_alt": [
+        "At what time do you study Czech?"
+      ],
+      "nota": "Question with the interrogative particle kdy."
+    },
+    {
+      "es": "I don't do it today, I do it tomorrow.",
+      "es_alt": [
+        "I'm not doing it today, I'll do it tomorrow."
+      ],
+      "nota": "Temporal contrast between today and tomorrow.",
+      "nativa_es": "Today I'm not doing anything, tomorrow once again."
+    },
+    {
+      "es": "My routine is fine.",
+      "es_alt": [
+        "My routine is in order."
+      ],
+      "nota": "Positive evaluation of the daily routine."
+    },
+    {
+      "es": "Why do you study every day?",
+      "es_alt": [
+        "Why do you study all days?"
+      ],
+      "nota": "Use of proč with frequency."
+    },
+    {
+      "es": "On Sunday evening I rest and on Monday I work again.",
+      "es_alt": [
+        "On Sunday evening I rest and on Monday I work once more."
+      ],
+      "nota": "Complex sentence uniting a complete weekly routine.",
+      "nativa_es": "On Sunday night I relax and on Monday I go back to grinding."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate for 'já' ('I') with pracovat",
+      "solucion_es": "I work in the morning at the office.",
+      "nota_gramatical": "The first-person singular for verbs in -ovat ends in -uji or -uju."
+    },
+    {
+      "prompt": "Conjugate for 'ty' ('you') with studovat",
+      "solucion_es": "When do you study at school?",
+      "nota_gramatical": "The second-person singular adds -eš."
+    },
+    {
+      "prompt": "Conjugate for 'my' ('we') with dělat",
+      "solucion_es": "We do that in the afternoon.",
+      "nota_gramatical": "The first-person plural ends in -me."
+    },
+    {
+      "prompt": "Form the negation with 'já' ('I') for pracovat",
+      "solucion_es": "I don't work on Monday.",
+      "nota_gramatical": "The prefix ne- is placed before the conjugated verb."
+    },
+    {
+      "prompt": "Conjugate for 'vy' ('you plural') with studovat",
+      "solucion_es": "Do you study Czech?",
+      "nota_gramatical": "The second-person plural ends in -te."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmative → Negative",
+      "orden": "Change the sentence to negative.",
+      "solucion_es": "I don't work in the morning.",
+      "nota_gramatical": "Add ne- to the beginning of the verb.",
+      "version_nativa_es": "In the morning I don't work at all."
+    },
+    {
+      "etiqueta": "You → We",
+      "orden": "Change the subject to the first person plural (we).",
+      "solucion_es": "Do we study on Monday?",
+      "nota_gramatical": "Change the ending from -eš to -eme."
+    },
+    {
+      "etiqueta": "I → You",
+      "orden": "Change the sentence to the second person singular (you).",
+      "solucion_es": "Do you do that in the evening?",
+      "nota_gramatical": "Change dělám to děláš."
+    },
+    {
+      "etiqueta": "Negative → Affirmative",
+      "orden": "Change the sentence to affirmative.",
+      "solucion_es": "I work on Sunday.",
+      "nota_gramatical": "Remove the prefix ne-."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb burst — quick conjugation of pracovat:",
+      "pasos": [
+        {
+          "prompt_es": "I work",
+          "pista_es": "já"
+        },
+        {
+          "prompt_es": "You work",
+          "pista_es": "ty"
+        },
+        {
+          "prompt_es": "We work",
+          "pista_es": "my"
+        },
+        {
+          "prompt_es": "You work (plural)",
+          "pista_es": "vy"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You talk with a colleague about your work and study routine during the week.",
+    "ejemplo_nativo_es": "I work in the morning and on Monday I study Czech. On the weekend I rest at home.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mention that you work in the morning."
+      },
+      {
+        "id": "m2",
+        "texto": "Ask if he/she studies on Monday."
+      },
+      {
+        "id": "m3",
+        "texto": "Answer that on the weekend you rest."
+      }
+    ]
+  }
+}
