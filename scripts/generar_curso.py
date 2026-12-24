@@ -481,7 +481,7 @@ def contiene_termino_unicode(oracion: str, termino: str) -> bool:
     return bool(re.search(pat, norm_s, flags=re.IGNORECASE | re.UNICODE))
 
 
-def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
+def llamar_gemini(api_key: str, modelo: str, prompt: str, temperature: float = 0.35) -> dict:
     candidatos = [modelo] + [m for m in MODELOS_RESPALDO if m != modelo]
     ultimo_error = None
 
@@ -489,7 +489,7 @@ def llamar_gemini(api_key: str, modelo: str, prompt: str) -> dict:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{mod}:generateContent?key={api_key}"
         gen_cfg = {
             "responseMimeType": "application/json",
-            "temperature": 0.35,
+            "temperature": temperature,
             "maxOutputTokens": 16384,
         }
 
@@ -623,16 +623,8 @@ def construir_prompt_unidad(
 ) -> str:
     fase_titulo, color = FASES_META[fase]
     fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"})
-    # Glosario previo deduplicado completo (sin truncar) en formato compacto para evitar repeticiones de Fase 1
-    vistos_ctx: set[str] = set()
-    vocab_ctx: list[str] = []
-    for w in prev_vocab:
-        w_clean = (w or "").strip()
-        w_low = w_clean.lower()
-        if w_low and w_low not in vistos_ctx:
-            vistos_ctx.add(w_low)
-            vocab_ctx.append(w_clean)
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
+    total_prev = len(prev_vocab)
 
     texto_meta = f"{titulo} {verbos_clave} {foco}".lower()
     es_sintesis_o_gramatica = any(
@@ -649,19 +641,18 @@ def construir_prompt_unidad(
     bloque_sintesis = ""
     if es_sintesis_o_gramatica:
         bloque_sintesis = (
-            "\n⚠️ REGLA ESPECIAL DE UNIDAD GRAMATICAL / SÍNTESIS (OBLIGATORIA):\n"
-            "- Las \"frases\", \"ejercicios_verbo\" (huecos), \"transformaciones\", \"rafagas\" y \"conversacion\" SÍ pueden reciclar verbos y palabras conocidas para practicar la estructura gramatical protagonista.\n"
-            "- Sin embargo, el array \"vocabulario\" DEBE introducir entre 20 y 22 palabras o expresiones 100 % NUEVAS que NO aparezcan en la lista de palabras ya conocidas.\n"
-            "- Elige vocabulario nuevo de un campo léxico útil para esta estructura (marcadores temporales precisos, verbos menos básicos, sustantivos concretos, adverbios, reacciones cotidianas y expresiones puente).\n"
-        )
+            "\n⚠️ ENFOQUE LÉXICO PARA UNIDAD GRAMATICAL / SÍNTESIS:\n"
+            "- Las \"frases\", \"ejercicios_verbo\", \"transformaciones\", \"rafagas\" y \"conversacion\" practican libremente la estructura protagonista con vocabulario de uso diario.\n"
+            "- Para \"vocabulario\", elige 18-20 palabras y expresiones CONCRETAS, ESPECÍFICAS y de nivel propio de la Unidad {num} (Fase {fase}): marcadores temporales precisos, verbos específicos menos básicos, sustantivos concretos de situaciones reales, adjetivos matizados y expresiones puente.\n"
+        ).format(num=num, fase=fase)
 
     bloque_reintento = ""
     if feedback_reintento:
         bloque_reintento = (
-            "\n🚨 CORRECCIÓN OBLIGATORIA RESPECTO A INTENTOS ANTERIORES (NO REPETIR ESTOS ERRORES):\n"
+            "\n🚨 AJUSTE PARA ESTE REINTENTO:\n"
             f"{feedback_reintento}\n"
-            "- Verifica cada palabra de \"vocabulario\" contra la lista de palabras ya conocidas y las palabras rechazadas arriba antes de emitir el JSON.\n"
-        )
+            "- Propón un campo léxico completamente distinto, más concreto y específico para la Unidad {num}.\n"
+        ).format(num=num)
 
     guia_cs = ""
     if cfg["id"] == "cs":
@@ -672,6 +663,16 @@ def construir_prompt_unidad(
             "\n    - Verbos modales (\"chtít\", \"muset\", \"moci\"): usa el futuro con \"budu/budeš\" + infinitivo (ej. \"Budeš chtít kávu?\")."
         )
 
+    guia_nivel_positivo = (
+        "Unidad 1 desde cero absoluto: introduce saludos y vocabulario de supervivencia inicial."
+        if num == 1 or total_prev == 0
+        else (
+            f"El alumno ya domina ~{total_prev} palabras básicas de unidades 1–{num - 1}. "
+            f"Elige en \"vocabulario\" 18-20 palabras/expresiones CONCRETAS, ESPECÍFICAS y de nivel creciente para la Unidad {num} (Fase {fase}): "
+            "evita sustantivos/verbos elementales de supervivencia (familia, comida/bebida básica, saludos, verbos auxiliares o adverbios ultra-comunes) y apuesta por léxico preciso y expresivo del tema."
+        )
+    )
+
     return f"""Eres un diseñador curricular experto en adquisición de idiomas para hispanohablantes.
 Diseña la Unidad {num} del curso de {cfg['nombre']} ({cfg['codigo']}) optimizada para conectar vocabulario, verbos/conjugaciones y FRASES COMPLETAS naturales en 3 bloques progresivos.
 
@@ -681,13 +682,12 @@ CONTEXTO:
 - Verbos / tiempo protagonista: {verbos_clave}
 - Foco pedagógico: {foco}
 - Notas del idioma: {cfg['notas_idioma']}
-- Palabras YA conocidas ({len(vocab_ctx)} — PROHIBIDO repetir cualquiera de estas en "vocabulario" como nueva, pero SÍ úsalas activamente dentro de "frases" y ejercicios):
-  {', '.join(vocab_ctx) if vocab_ctx else 'NINGUNA (Unidad 1 desde cero absoluto).'}{bloque_sintesis}{bloque_reintento}
+- Progresión léxica: {guia_nivel_positivo}{bloque_sintesis}{bloque_reintento}
 
 REGLAS CRÍTICAS DE CALIDAD:
 1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
 2. IDIOMA ESTRICTO POR CAMPO: NUNCA escribas {cfg['nombre']} dentro de los campos "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" o "ejemplo_nativo_es": esos campos van SIEMPRE en español natural sin notas entre paréntesis como "(primitivo)" o "(literal)".
-3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera entre 20 y 22 palabras/expresiones 100 % NUEVAS en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-22 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo o conector para poder formar frases desde el inicio.
+3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera 18-20 palabras/expresiones NUEVAS y específicas en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo específico o conector para poder formar frases naturales.
 4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
 5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español).
 6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN ESPAÑOL), "es_alt" (1-2 variantes EN ESPAÑOL), "nota" (EN ESPAÑOL), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL ESPAÑOL de "nativa", o "" si "nativa" está vacía).
@@ -1451,15 +1451,78 @@ Entradas a corregir:
 
         exito = False
         feedback_historial: list[str] = []
+        temperaturas = {1: 0.7, 2: 0.9, 3: 1.05}
         for intento in range(1, 4):
+            temp_actual = temperaturas.get(intento, 0.9)
             try:
-                feedback_reintento = "\n".join(feedback_historial)
+                feedback_reintento = "\n".join(feedback_historial[-2:])
                 prompt = construir_prompt_unidad(
                     cfg, num, fase, titulo, verbos_clave, foco, prev_vocab,
                     feedback_reintento=feedback_reintento,
                 )
-                print(f"⚙️  U{num:02d} (Fase {fase}): {titulo} [intento {intento}]...", end=" ", flush=True)
-                raw = llamar_gemini(api_key, args.modelo, prompt)
+                print(f"⚙️  U{num:02d} (Fase {fase}): {titulo} [intento {intento}, T={temp_actual}]...", end=" ", flush=True)
+                raw = llamar_gemini(api_key, args.modelo, prompt, temperature=temp_actual)
+
+                # Relleno incremental de vocabulario: si tras deduplicar quedan <12 palabras nuevas,
+                # añade entradas nuevas en hasta 2 micro-rondas en vez de descartar toda la unidad.
+                raw_vocab = raw.get("vocabulario") if isinstance(raw.get("vocabulario"), list) else []
+                aceptadas: list[dict] = []
+                seen_local: set[str] = set()
+                for v in raw_vocab:
+                    w_clean = (v.get("palabra") or "").strip()
+                    w_low = w_clean.lower()
+                    if not w_low or w_low in seen_local or w_low in prev_vocab_set:
+                        continue
+                    seen_local.add(w_low)
+                    v["palabra"] = w_clean
+                    aceptadas.append(v)
+
+                if len(aceptadas) < 12:
+                    subtemas_relleno = [
+                        f"objetos concretos, acciones específicas y marcadores temporales precisos de '{titulo}'",
+                        f"expresiones cotidianas, conectores de discurso, adjetivos matizados y verbos de nivel intermedio útiles para '{titulo}'",
+                    ]
+                    guia_cs_extra = (
+                        "\n- En checo: sustantivos en NOMINATIVO como sujeto; verbos reflexivos ('... se'/'... si') al inicio de la frase; modales con futuro 'budu/budeš'."
+                        if cfg["id"] == "cs"
+                        else ""
+                    )
+                    for ronda_fill in range(2):
+                        if len(aceptadas) >= 12:
+                            break
+                        pedir_n = max(10, 14 - len(aceptadas))
+                        ya_en_unidad = [v["palabra"] for v in aceptadas[:12]]
+                        prompt_fill = f"""Genera EXACTAMENTE {pedir_n} entradas NUEVAS de vocabulario en {cfg['nombre']} ({cfg['codigo']}) para la Unidad {num} (Fase {fase}: {titulo}).
+Subtema léxico concreto: {subtemas_relleno[ronda_fill]}.
+REGLAS ESTRICTAS:
+1. Elige palabras y expresiones CONCRETAS, ESPECÍFICAS y de nivel creciente (evita vocabulario elemental de supervivencia como familia, comida/bebida básica, saludos o verbos auxiliares).
+2. NO repitas ninguna de estas palabras ya incluidas en esta unidad: {', '.join(ya_en_unidad) if ya_en_unidad else '(ninguna)'}.
+3. La cadena EXACTA de "palabra" DEBE aparecer LITERALMENTE dentro de "ejemplo" sin conjugarla ni declinarla (para verbos en infinitivo usa modal/auxiliar como 'aller + infinitif', 'venir de + infinitif', 'il faut + infinitif', 'Chci...', 'I want to...').{guia_cs_extra}
+4. Devuelve ÚNICAMENTE un JSON válido con formato:
+{{"vocabulario": [{{"palabra": "...", "traduccion": "en español", "ipa": "/.../", "aprox": "...", "categoria": "Sustantivo | Verbo | Adjetivo | Adverbio | Expresión", "genero": "", "plural": "", "ejemplo": "frase en {cfg['nombre']}", "ejemplo_es": "traducción en español"}}]}}"""
+
+                        print(f"\n   ➕ Relleno incremental [{ronda_fill + 1}/2] (actuales: {len(aceptadas)}, pidiendo {pedir_n})...", end=" ", flush=True)
+                        resp_fill = llamar_gemini(api_key, args.modelo, prompt_fill, temperature=min(1.05, temp_actual + 0.15))
+                        extra_list = resp_fill.get("vocabulario") if isinstance(resp_fill, dict) and isinstance(resp_fill.get("vocabulario"), list) else []
+                        anadidas = 0
+                        for v_new in extra_list:
+                            if not isinstance(v_new, dict):
+                                continue
+                            w_clean = (v_new.get("palabra") or "").strip()
+                            w_low = w_clean.lower()
+                            ej_new = (v_new.get("ejemplo") or "").strip()
+                            if not w_low or w_low in seen_local or w_low in prev_vocab_set:
+                                continue
+                            if ej_new and not contiene_termino_unicode(ej_new, w_clean):
+                                continue
+                            seen_local.add(w_low)
+                            v_new["palabra"] = w_clean
+                            aceptadas.append(v_new)
+                            anadidas += 1
+                        print(f"+{anadidas} válidas (total: {len(aceptadas)}).", end=" ", flush=True)
+
+                    raw["vocabulario"] = aceptadas
+
                 unidad, rep = validar_y_sanear_unidad(raw, cfg, num, fase, titulo, vocab_previo=prev_vocab_set)
                 ufile.write_text(json.dumps(unidad, ensure_ascii=False, indent=2), encoding="utf-8")
                 nota = f" [auto-corregidos: {rep}]" if rep else ""
@@ -1473,13 +1536,18 @@ Entradas a corregir:
             except (urllib.error.URLError, json.JSONDecodeError, ValueError, KeyError, RuntimeError) as err:
                 if isinstance(err, ValueError):
                     msg_err = str(err)
-                    nota_fb = f"- Intento {intento} rechazado: {msg_err}"
-                    if "sin la palabra literal para cloze" in msg_err:
-                        nota_fb += (
-                            "\n  Recordatorio anti-conjugación: si una entrada de \"vocabulario\" es un verbo en infinitivo, "
+                    # Evita listas largas de palabras prohibidas en el feedback (efecto elefante rosa)
+                    if "repetidas de unidades previas:" in msg_err:
+                        nota_fb = f"- Intento {intento} rechazado: demasiadas palabras básicas ya vistas en unidades previas. Usa vocabulario más específico y avanzado."
+                    elif "sin la palabra literal para cloze" in msg_err:
+                        nota_fb = (
+                            f"- Intento {intento} rechazado: {msg_err[:180]}\n"
+                            "  Recordatorio anti-conjugación: si una entrada de \"vocabulario\" es un verbo en infinitivo, "
                             "su \"ejemplo\" DEBE contener ese INFINITIVO LITERAL sin conjugar "
                             "(ej. tras verbo modal, 'aller + infinitif', 'venir de + infinitif' o 'il faut + infinitif')."
                         )
+                    else:
+                        nota_fb = f"- Intento {intento} rechazado: {msg_err[:180]}"
                     feedback_historial.append(nota_fb)
                 es_rate_limit = "429" in str(err) or "503" in str(err)
                 espera = min(50.0, (14.0 * (2 ** (intento - 1)) if es_rate_limit else 6.0) + random.uniform(0.3, 1.5))
