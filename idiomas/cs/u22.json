@@ -389,9 +389,7 @@
     {
       "objetivo": "Už se cítím lépe.",
       "es": "Ya me siento mejor.",
-      "es_alt": [
-        "Ya me encuentro mejor."
-      ],
+      "es_alt": [],
       "ipa": "/uʃ sɛ ˈtsiːciːm ˈlɛːpɛ/",
       "aprox": "ush se tsíitiim léepe"
     },
@@ -604,43 +602,43 @@
   "nodos": [
     {
       "id": "cs-u22-n1",
-      "rol": "bloque_1",
       "titulo": "Bloque 1 · Base",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🌱"
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
     },
     {
       "id": "cs-u22-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
       "rol": "bloque_2",
-      "titulo": "Bloque 2 · Expansión",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🧩"
+      "rondas": 3
     },
     {
       "id": "cs-u22-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
       "rol": "bloque_3",
-      "titulo": "Bloque 3 · Dominio",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "⚡"
+      "rondas": 3
     },
     {
       "id": "cs-u22-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
       "rol": "contexto",
-      "titulo": "Fluidez en contexto",
-      "tipo": "practica",
-      "rondas": 2,
-      "icono": "🎯"
+      "rondas": 3
     },
     {
       "id": "cs-u22-n5",
-      "rol": "conversacion",
-      "titulo": "Charla real",
-      "tipo": "conversacion",
-      "rondas": 1,
+      "titulo": "Charla práctica",
       "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
       "conversacion": {
         "contexto_es": "Entras en una farmacia en Praga porque tienes dolor de cabeza o resfriado.",
         "misiones": [
@@ -677,5 +675,20 @@
         "ejemplo_nativo_es": "Buenos días, me duele la cabeza y tengo tos. Necesito algún buen medicamento, por favor."
       }
     }
-  ]
+  ],
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo_i18n": {
+    "es": "Unidad 22: Salud, cuerpo y farmacia",
+    "en": "Unit 22: Health, body and pharmacy",
+    "cs": "Jednotka 22: Zdraví, tělo a lékárna"
+  },
+  "descripcion_i18n": {
+    "es": "Partes del cuerpo, expresar dolor (bolí mě hlava), síntomas frecuentes y pedir ayuda en la farmacia.",
+    "en": "Body parts, expressing pain (bolí mě hlava), frequent symptoms and asking for help at the pharmacy.",
+    "cs": "Části těla, vyjadřování bolesti (bolí mě hlava), časté příznaky a žádost o pomoc v lékárně."
+  }
 }

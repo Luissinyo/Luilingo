@@ -1,0 +1,793 @@
+{
+  "id": "fr-u7",
+  "etapa_num": 1,
+  "etapa_titulo": "Fase 1: Kit de Conversación Base",
+  "titulo": "Unidad 7: Hacer (faire), actividades y el tiempo",
+  "descripcion": "Domina el verbo faire, expresa actividades cotidianas y describe el tiempo meteorológico.",
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "El verbo faire es irregular y clave para expresar acciones cotidianas y el clima. Recuerda usar los artículos partitivos (du, de la) tras faire para actividades.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El verbo faire (hacer / realizar)",
+        "formula": "je fais, tu fais, il/elle fait",
+        "ejemplos": [
+          "Je fais du sport tous les jours. (Hago deporte todos los días.)",
+          "Qu'est-ce que tu fais ici ? (¿Qué haces aquí?)"
+        ],
+        "excepcion": "Las formas del plural cambian su raíz: nous faisons, vous faites, ils font."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Actividades con faire y partitivos",
+        "formula": "faire + du / de la / des + actividad",
+        "ejemplos": [
+          "Je fais de la musique. (Hago música / toco música.)",
+          "Tu fais du vélo au parc. (Haces bicicleta en el parque.)"
+        ],
+        "excepcion": "Con deportes o instrumentos se usa du (masculino), de la (femenino) o des (plural)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expresiones del tiempo atmosférico",
+        "formula": "il fait + adjetivo (beau, mauvais, chaud, froid)",
+        "ejemplos": [
+          "Il fait beau aujourd'hui. (Hace buen tiempo hoy.)",
+          "Il fait très froid à la montagne. (Hace mucho frío en la montaña.)"
+        ],
+        "excepcion": "Siempre se usa el pronombre impersonal 'il' para hablar del clima."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "qu'est-ce que",
+        "funcion": "qué (para iniciar preguntas)",
+        "uso": "Qu'est-ce que tu fais ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "faire",
+      "traduccion": "hacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "fais",
+          "ejemplo": "Je fais du sport.",
+          "ejemplo_es": "Hago deporte."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "fais",
+          "ejemplo": "Tu fais du vélo.",
+          "ejemplo_es": "Haces bicicleta."
+        },
+        {
+          "persona": "Il / Elle / On (él / ella / uno)",
+          "forma": "fait",
+          "ejemplo": "Il fait beau.",
+          "ejemplo_es": "Hace buen tiempo."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "faisons",
+          "ejemplo": "Nous faisons la cuisine.",
+          "ejemplo_es": "Hacemos la cocina / cocinamos."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "faites",
+          "ejemplo": "Vous faites attention.",
+          "ejemplo_es": "Prestáis atención."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "font",
+          "ejemplo": "Ils font du yoga.",
+          "ejemplo_es": "Hacen yoga."
+        }
+      ]
+    },
+    {
+      "infinitivo": "jouer",
+      "traduccion": "jugar / tocar (instrumentos)",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "joue",
+          "ejemplo": "Je joue du piano.",
+          "ejemplo_es": "Toco el piano."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "joues",
+          "ejemplo": "Tu joues au parc.",
+          "ejemplo_es": "Juegas en el parque."
+        },
+        {
+          "persona": "Il / Elle / On (él / ella / uno)",
+          "forma": "joue",
+          "ejemplo": "Elle joue bien.",
+          "ejemplo_es": "Ella juega bien."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "jouons",
+          "ejemplo": "Nous jouons ensemble.",
+          "ejemplo_es": "Jugamos juntos."
+        },
+        {
+          "persona": "Vous (usted / vosotros)",
+          "forma": "jouez",
+          "ejemplo": "Vous jouez au tennis.",
+          "ejemplo_es": "Jugáis al tenis."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "jouent",
+          "ejemplo": "Ils jouent souvent.",
+          "ejemplo_es": "Ellos juegan a menudo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "sport",
+      "traduccion": "deporte",
+      "ipa": "/spɔʁ/",
+      "aprox": "esport",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "sports",
+      "ejemplo": "Je fais du sport.",
+      "ejemplo_es": "Hago deporte."
+    },
+    {
+      "palabra": "vélo",
+      "traduccion": "bicicleta",
+      "ipa": "/velo/",
+      "aprox": "velo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "vélos",
+      "ejemplo": "Tu fais du vélo.",
+      "ejemplo_es": "Haces bicicleta."
+    },
+    {
+      "palabra": "cuisine",
+      "traduccion": "cocina",
+      "ipa": "/kɥizin/",
+      "aprox": "kuizin",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cuisines",
+      "ejemplo": "Elle fait la cuisine.",
+      "ejemplo_es": "Ella hace la cocina."
+    },
+    {
+      "palabra": "yoga",
+      "traduccion": "yoga",
+      "ipa": "/jɔ.ɡa/",
+      "aprox": "yoga",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "yogas",
+      "ejemplo": "Nous faisons du yoga.",
+      "ejemplo_es": "Hacemos yoga."
+    },
+    {
+      "palabra": "shopping",
+      "traduccion": "compras",
+      "ipa": "/ʃɔ.piŋ/",
+      "aprox": "shoping",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "shoppings",
+      "ejemplo": "Vous faites du shopping.",
+      "ejemplo_es": "Hacéis compras."
+    },
+    {
+      "palabra": "devoir",
+      "traduccion": "deber / tarea",
+      "ipa": "/də.vwaʁ/",
+      "aprox": "devuá",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "devoirs",
+      "ejemplo": "Je dois faire mon devoir de français.",
+      "ejemplo_es": "Tengo que hacer mi tarea de francés."
+    },
+    {
+      "palabra": "beau",
+      "traduccion": "bello / hermoso",
+      "ipa": "/bo/",
+      "aprox": "bo",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "beaux",
+      "ejemplo": "Il fait beau.",
+      "ejemplo_es": "Hace buen tiempo."
+    },
+    {
+      "palabra": "mauvais",
+      "traduccion": "malo",
+      "ipa": "/mɔ.vɛ/",
+      "aprox": "mové",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "mauvais",
+      "ejemplo": "Il fait mauvais.",
+      "ejemplo_es": "Hace mal tiempo."
+    },
+    {
+      "palabra": "soleil",
+      "traduccion": "sol",
+      "ipa": "/sɔ.lɛj/",
+      "aprox": "solei",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "soleils",
+      "ejemplo": "Il fait du soleil.",
+      "ejemplo_es": "Hace sol."
+    },
+    {
+      "palabra": "vent",
+      "traduccion": "viento",
+      "ipa": "/vɑ̃/",
+      "aprox": "van",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "vents",
+      "ejemplo": "Il fait du vent.",
+      "ejemplo_es": "Hace viento."
+    },
+    {
+      "palabra": "pluie",
+      "traduccion": "lluvia",
+      "ipa": "/plɥi/",
+      "aprox": "pluí",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pluies",
+      "ejemplo": "C'est la pluie.",
+      "ejemplo_es": "Es la lluvia."
+    },
+    {
+      "palabra": "semaine",
+      "traduccion": "semana",
+      "ipa": "/sə.mɛn/",
+      "aprox": "semen",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "semaines",
+      "ejemplo": "Cette semaine.",
+      "ejemplo_es": "Esta semana."
+    },
+    {
+      "palabra": "weekend",
+      "traduccion": "fin de semana",
+      "ipa": "/wi.kɛnd/",
+      "aprox": "uikend",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "weekends",
+      "ejemplo": "Bon weekend.",
+      "ejemplo_es": "Buen fin de semana."
+    },
+    {
+      "palabra": "sortir",
+      "traduccion": "salir",
+      "ipa": "/sɔʁ.tiʁ/",
+      "aprox": "sortir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux sortir.",
+      "ejemplo_es": "Quiero salir."
+    },
+    {
+      "palabra": "partir",
+      "traduccion": "partir / irse",
+      "ipa": "/paʁ.tiʁ/",
+      "aprox": "partir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois partir tôt demain matin.",
+      "ejemplo_es": "Tengo que partir temprano mañana por la mañana."
+    },
+    {
+      "palabra": "occupé",
+      "traduccion": "ocupado",
+      "ipa": "/ɔ.ky.pe/",
+      "aprox": "okupé",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "occupés",
+      "ejemplo": "Il est occupé.",
+      "ejemplo_es": "Él está ocupado."
+    },
+    {
+      "palabra": "libre",
+      "traduccion": "libre",
+      "ipa": "/libʁ/",
+      "aprox": "libr",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "libres",
+      "ejemplo": "Je suis libre ce soir.",
+      "ejemplo_es": "Estoy libre esta tarde."
+    },
+    {
+      "palabra": "ensemble",
+      "traduccion": "juntos",
+      "ipa": "/ɑ̃.sɑ̃bl/",
+      "aprox": "ansanbl",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous faisons du sport ensemble.",
+      "ejemplo_es": "Hacemos deporte juntos."
+    }
+  ],
+  "glosario_extra": {
+    "quel": {
+      "traduccion": "qué / cuál",
+      "ipa": "/kɛl/",
+      "aprox": "kel"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je fais du sport ici.",
+      "es": "Hago deporte aquí.",
+      "es_alt": [
+        "Yo hago deporte aquí."
+      ],
+      "nota": "Uso de faire con partitivo du.",
+      "nativa": "Je fais du sport par ici.",
+      "nativa_es": "Hago deporte por aquí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu fais du vélo au parc.",
+      "es": "Haces bicicleta en el parque.",
+      "es_alt": [
+        "Tú montas en bici en el parque."
+      ],
+      "nota": "Uso de tu fais con du vélo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle fait la cuisine avec son amie.",
+      "es": "Ella cocina con su amiga.",
+      "es_alt": [
+        "Ella hace la comida con su amiga."
+      ],
+      "nota": "Faire la cuisine significa cocinar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous faisons du yoga ensemble.",
+      "es": "Hacemos yoga juntos.",
+      "es_alt": [
+        "Nosotros hacemos yoga juntos."
+      ],
+      "nota": "Forma nous faisons.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous faites du shopping au marché.",
+      "es": "Hacéis compras en el mercado.",
+      "es_alt": [
+        "Ustedes hacen compras en el mercado."
+      ],
+      "nota": "Forma vous faites.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ils font leurs devoirs au bureau.",
+      "es": "Ellos hacen sus deberes en la oficina.",
+      "es_alt": [
+        "Ellos hacen las tareas en la oficina."
+      ],
+      "nota": "Forma ils font con plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je fais de la musique le soir.",
+      "es": "Hago música por la tarde.",
+      "es_alt": [
+        "Toco música por las tardes."
+      ],
+      "nota": "Uso de de la con sustantivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu fais du thé pour ton ami.",
+      "es": "Haces té para tu amigo.",
+      "es_alt": [
+        "Preparas té para tu amigo."
+      ],
+      "nota": "Faire también puede implicar preparar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle est libre ce weekend.",
+      "es": "Ella está libre este fin de semana.",
+      "es_alt": [
+        "Ella tiene libre este fin de semana."
+      ],
+      "nota": "Adjetivo libre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous sommes fatigués mais contents.",
+      "es": "Estamos cansados pero contentos.",
+      "es_alt": [
+        "Nosotros estamos cansados pero felices."
+      ],
+      "nota": "Plural con fatigués.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il fait beau aujourd'hui.",
+      "es": "Hace buen tiempo hoy.",
+      "es_alt": [
+        "Hoy hace un día precioso."
+      ],
+      "nota": "Expresión impersonal del clima il fait beau.",
+      "nativa": "Il fait super beau aujourd'hui.",
+      "nativa_es": "Hace súper buen tiempo hoy."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il fait très froid à la montagne.",
+      "es": "Hace mucho frío en la montaña.",
+      "es_alt": [
+        "Hace muchísimo frío en la montaña."
+      ],
+      "nota": "Il fait + adjetivo de clima.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quel temps fait-il ce matin ?",
+      "es": "¿Qué tiempo hace esta mañana?",
+      "es_alt": [
+        "¿Qué tal está el tiempo esta mañana?"
+      ],
+      "nota": "Pregunta estándar sobre el clima.",
+      "nativa": "Il fait quel temps ?",
+      "nativa_es": "¿Qué tiempo hace?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il fait du vent et du soleil.",
+      "es": "Hace viento y sol.",
+      "es_alt": [
+        "Hay viento y sol."
+      ],
+      "nota": "Uso de du vent y du soleil.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je veux sortir parce qu'il fait beau.",
+      "es": "Quiero salir porque hace buen tiempo.",
+      "es_alt": [
+        "Tengo ganas de salir porque hace sol."
+      ],
+      "nota": "Conector parce qu' con elisión.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous partons en voyage cette semaine.",
+      "es": "Nos vamos de viaje esta semana.",
+      "es_alt": [
+        "Partimos de viaje esta semana."
+      ],
+      "nota": "Verbo partir con nous.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' ('hacer')",
+      "frase_con_hueco": "Je ___ du sport.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "fais",
+      "solucion": "Je fais du sport.",
+      "solucion_es": "Hago deporte.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular de faire."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('hacer')",
+      "frase_con_hueco": "Tu ___ du vélo.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "fais",
+      "solucion": "Tu fais du vélo.",
+      "solucion_es": "Haces bicicleta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular de faire."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('hacer')",
+      "frase_con_hueco": "Nous ___ du yoga.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "faisons",
+      "solucion": "Nous faisons du yoga.",
+      "solucion_es": "Hacemos yoga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural de faire."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('hacer')",
+      "frase_con_hueco": "Vous ___ du shopping.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "faites",
+      "solucion": "Vous faites du shopping.",
+      "solucion_es": "Hacéis compras.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del plural de faire (irregular)."
+    },
+    {
+      "prompt": "Conjuga para 'ils' ('hacer')",
+      "frase_con_hueco": "Ils ___ leurs devoirs.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "font",
+      "solucion": "Ils font leurs devoirs.",
+      "solucion_es": "Ellos hacen sus deberes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del plural de faire."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je fais du sport.",
+      "orden": "Cambia la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je ne fais pas du sport.",
+      "solucion_es": "No hago deporte.",
+      "soluciones_alternativas": [
+        "Je ne fais pas de sport."
+      ],
+      "nota_gramatical": "Estructura ne... pas alrededor del verbo.",
+      "version_nativa": "Je fais pas de sport.",
+      "version_nativa_es": "No hago deporte (coloquial)."
+    },
+    {
+      "base": "Il fait beau.",
+      "orden": "Cambia la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Il ne fait pas beau.",
+      "solucion_es": "No hace buen tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con expresiones impersonales.",
+      "version_nativa": "Il fait pas beau.",
+      "version_nativa_es": "No hace buen tiempo (coloquial)."
+    },
+    {
+      "base": "Tu fais du vélo.",
+      "orden": "Convierte la frase en pregunta usando est-ce que.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Est-ce que tu fais du vélo ?",
+      "solucion_es": "¿Haces bicicleta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo est-ce que para preguntas directas.",
+      "version_nativa": "Tu fais du vélo ?",
+      "version_nativa_es": "¿Haces bici? (entonación)"
+    },
+    {
+      "base": "Nous faisons du yoga.",
+      "orden": "Cambia el sujeto a 'Je'.",
+      "etiqueta": "Plural → Singular",
+      "solucion": "Je fais du yoga.",
+      "solucion_es": "Hago yoga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de nous faisons a je fais.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo hago deporte",
+          "pista_es": "je",
+          "solucion": "Je fais du sport.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú haces deporte",
+          "pista_es": "tu",
+          "solucion": "Tu fais du sport.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros hacemos deporte",
+          "pista_es": "nous",
+          "solucion": "Nous faisons du sport.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos hacen deporte",
+          "pista_es": "ils",
+          "solucion": "Ils font du sport.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un amigo sobre el tiempo y los planes para hacer deporte o salir este fin de semana.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta qué tiempo hace hoy",
+        "keywords": [
+          "quel temps",
+          "fait-il"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que haces deporte",
+        "keywords": [
+          "fais",
+          "sport"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Propón salir juntos",
+        "keywords": [
+          "sortir",
+          "ensemble"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Quel temps fait-il chez toi aujourd'hui ?",
+    "turnos_locales": [
+      "Il fait très beau et il y a du soleil.",
+      "Super ! Tu fais du sport ce weekend ?",
+      "Parfait, on se voit au parc !"
+    ],
+    "ejemplo_nativo": "Salut ! Il fait super beau, alors je fais du sport au parc avec mon amie et après nous sommes libres.",
+    "ejemplo_nativo_es": "¡Hola! Hace súper buen tiempo, así que hago deporte en el parque con mi amiga y después estamos libres."
+  },
+  "nodos": [
+    {
+      "id": "fr-u7-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u7-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u7-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u7-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u7-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un amigo sobre el tiempo y los planes para hacer deporte o salir este fin de semana.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta qué tiempo hace hoy",
+            "keywords": [
+              "quel temps",
+              "fait-il"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que haces deporte",
+            "keywords": [
+              "fais",
+              "sport"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Propón salir juntos",
+            "keywords": [
+              "sortir",
+              "ensemble"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Quel temps fait-il chez toi aujourd'hui ?",
+        "turnos_locales": [
+          "Il fait très beau et il y a du soleil.",
+          "Super ! Tu fais du sport ce weekend ?",
+          "Parfait, on se voit au parc !"
+        ],
+        "ejemplo_nativo": "Salut ! Il fait super beau, alors je fais du sport au parc avec mon amie et après nous sommes libres.",
+        "ejemplo_nativo_es": "¡Hola! Hace súper buen tiempo, así que hago deporte en el parque con mi amiga y después estamos libres."
+      }
+    }
+  ],
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo_i18n": {
+    "es": "Unidad 7: Hacer (faire), actividades y el tiempo",
+    "en": "Unit 7: Doing (faire), Activities, and the Weather",
+    "cs": "Jednotka 7: Dělat (faire), aktivity a počasí"
+  },
+  "descripcion_i18n": {
+    "es": "Domina el verbo faire, expresa actividades cotidianas y describe el tiempo meteorológico.",
+    "en": "Master the verb faire, express daily activities, and describe the weather.",
+    "cs": "Zvládněte sloveso faire, vyjadřujte každodenní aktivity a popisujte počasí."
+  }
+}

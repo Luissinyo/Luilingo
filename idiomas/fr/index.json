@@ -1661,12 +1661,179 @@
       "plural": "",
       "ejemplo": "",
       "ejemplo_es": ""
+    },
+    "sport": {
+      "traduccion": "deporte",
+      "ipa": "/spɔʁ/",
+      "aprox": "esport",
+      "categoria": "Sustantivo",
+      "plural": "sports",
+      "ejemplo": "Je fais du sport.",
+      "ejemplo_es": "Hago deporte."
+    },
+    "vélo": {
+      "traduccion": "bicicleta",
+      "ipa": "/velo/",
+      "aprox": "velo",
+      "categoria": "Sustantivo",
+      "plural": "vélos",
+      "ejemplo": "Tu fais du vélo.",
+      "ejemplo_es": "Haces bicicleta."
+    },
+    "cuisine": {
+      "traduccion": "cocina",
+      "ipa": "/kɥizin/",
+      "aprox": "kuizin",
+      "categoria": "Sustantivo",
+      "plural": "cuisines",
+      "ejemplo": "Elle fait la cuisine.",
+      "ejemplo_es": "Ella hace la cocina."
+    },
+    "yoga": {
+      "traduccion": "yoga",
+      "ipa": "/jɔ.ɡa/",
+      "aprox": "yoga",
+      "categoria": "Sustantivo",
+      "plural": "yogas",
+      "ejemplo": "Nous faisons du yoga.",
+      "ejemplo_es": "Hacemos yoga."
+    },
+    "shopping": {
+      "traduccion": "compras",
+      "ipa": "/ʃɔ.piŋ/",
+      "aprox": "shoping",
+      "categoria": "Sustantivo",
+      "plural": "shoppings",
+      "ejemplo": "Vous faites du shopping.",
+      "ejemplo_es": "Hacéis compras."
+    },
+    "devoir": {
+      "traduccion": "deber / tarea",
+      "ipa": "/də.vwaʁ/",
+      "aprox": "devuá",
+      "categoria": "Sustantivo",
+      "plural": "devoirs",
+      "ejemplo": "Je dois faire mon devoir de français.",
+      "ejemplo_es": "Tengo que hacer mi tarea de francés."
+    },
+    "beau": {
+      "traduccion": "bello / hermoso",
+      "ipa": "/bo/",
+      "aprox": "bo",
+      "categoria": "Adjetivo",
+      "plural": "beaux",
+      "ejemplo": "Il fait beau.",
+      "ejemplo_es": "Hace buen tiempo."
+    },
+    "mauvais": {
+      "traduccion": "malo",
+      "ipa": "/mɔ.vɛ/",
+      "aprox": "mové",
+      "categoria": "Adjetivo",
+      "plural": "mauvais",
+      "ejemplo": "Il fait mauvais.",
+      "ejemplo_es": "Hace mal tiempo."
+    },
+    "soleil": {
+      "traduccion": "sol",
+      "ipa": "/sɔ.lɛj/",
+      "aprox": "solei",
+      "categoria": "Sustantivo",
+      "plural": "soleils",
+      "ejemplo": "Il fait du soleil.",
+      "ejemplo_es": "Hace sol."
+    },
+    "vent": {
+      "traduccion": "viento",
+      "ipa": "/vɑ̃/",
+      "aprox": "van",
+      "categoria": "Sustantivo",
+      "plural": "vents",
+      "ejemplo": "Il fait du vent.",
+      "ejemplo_es": "Hace viento."
+    },
+    "pluie": {
+      "traduccion": "lluvia",
+      "ipa": "/plɥi/",
+      "aprox": "pluí",
+      "categoria": "Sustantivo",
+      "plural": "pluies",
+      "ejemplo": "C'est la pluie.",
+      "ejemplo_es": "Es la lluvia."
+    },
+    "semaine": {
+      "traduccion": "semana",
+      "ipa": "/sə.mɛn/",
+      "aprox": "semen",
+      "categoria": "Sustantivo",
+      "plural": "semaines",
+      "ejemplo": "Cette semaine.",
+      "ejemplo_es": "Esta semana."
+    },
+    "weekend": {
+      "traduccion": "fin de semana",
+      "ipa": "/wi.kɛnd/",
+      "aprox": "uikend",
+      "categoria": "Sustantivo",
+      "plural": "weekends",
+      "ejemplo": "Bon weekend.",
+      "ejemplo_es": "Buen fin de semana."
+    },
+    "sortir": {
+      "traduccion": "salir",
+      "ipa": "/sɔʁ.tiʁ/",
+      "aprox": "sortir",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Je veux sortir.",
+      "ejemplo_es": "Quiero salir."
+    },
+    "partir": {
+      "traduccion": "partir / irse",
+      "ipa": "/paʁ.tiʁ/",
+      "aprox": "partir",
+      "categoria": "Verbo",
+      "plural": "",
+      "ejemplo": "Je dois partir tôt demain matin.",
+      "ejemplo_es": "Tengo que partir temprano mañana por la mañana."
+    },
+    "occupé": {
+      "traduccion": "ocupado",
+      "ipa": "/ɔ.ky.pe/",
+      "aprox": "okupé",
+      "categoria": "Adjetivo",
+      "plural": "occupés",
+      "ejemplo": "Il est occupé.",
+      "ejemplo_es": "Él está ocupado."
+    },
+    "libre": {
+      "traduccion": "libre",
+      "ipa": "/libʁ/",
+      "aprox": "libr",
+      "categoria": "Adjetivo",
+      "plural": "libres",
+      "ejemplo": "Je suis libre ce soir.",
+      "ejemplo_es": "Estoy libre esta tarde."
+    },
+    "quel": {
+      "traduccion": "qué / cuál",
+      "ipa": "/kɛl/",
+      "aprox": "kel",
+      "categoria": "Vocabulario",
+      "plural": "",
+      "ejemplo": "",
+      "ejemplo_es": ""
     }
   },
   "secciones": [
     {
       "id": "fr-fase-1",
       "titulo": "Fase 1: Kit de Conversación Base",
+      "etapa_titulo_i18n": {
+        "es": "Fase 1: Kit de Conversación Base",
+        "en": "Phase 1: Core Conversation Kit",
+        "cs": "Fáze 1: Základní konverzační sada"
+      },
       "unidades": [
         {
           "id": "fr-u1",
@@ -1715,7 +1882,17 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 1: Saludos, cortesía y ser/estar (être)",
+            "en": "Unit 1: Greetings, Politeness, and 'Ser/Estar' (être)",
+            "cs": "Jednotka 1: Pozdravy, slušnost a sloveso 'être'"
+          },
+          "descripcion_i18n": {
+            "es": "Saludos esenciales, pronombres sujeto, el verbo être y fonética de letras finales mudas.",
+            "en": "Essential greetings, subject pronouns, the verb être, and final silent letter phonetics.",
+            "cs": "Základní pozdravy, zájmena, sloveso être a výslovnost koncových tichých hlásek."
+          }
         },
         {
           "id": "fr-u2",
@@ -1764,7 +1941,17 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 2: Presentaciones, elisiones y negación (ne...pas)",
+            "en": "Unit 2: Introductions, Elisions, and Negation (ne...pas)",
+            "cs": "Jednotka 2: Představení, elize a zápor (ne...pas)"
+          },
+          "descripcion_i18n": {
+            "es": "Elisión obligatoria (c'est, je m'appelle), negación en dos partes (ne...pas) y preguntas con est-ce que.",
+            "en": "Mandatory elision (c'est, je m'appelle), two-part negation (ne...pas), and est-ce que questions.",
+            "cs": "Povinná elize (c'est, je m'appelle), dvojdílný zápor (ne...pas) a otázky s est-ce que."
+          }
         },
         {
           "id": "fr-u3",
@@ -1813,7 +2000,17 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 3: Tener (avoir), artículos y género",
+            "en": "Unit 3: Having (avoir), Articles, and Gender",
+            "cs": "Jednotka 3: Mít (avoir), členy a rod"
+          },
+          "descripcion_i18n": {
+            "es": "Verbo avoir (tener), artículos definidos/indefinidos (le/la/l'/les, un/une/des) y posesiones básicas.",
+            "en": "The verb avoir (to have), definite/indefinite articles (le/la/l'/les, un/une/des), and basic possessions.",
+            "cs": "Sloveso avoir (mít), určité/neurčité členy (le/la/l'/les, un/une/des) a základní vlastnictví."
+          }
         },
         {
           "id": "fr-u4",
@@ -1862,7 +2059,17 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 4: Pedir comida y artículos partitivos",
+            "en": "Unit 4: Ordering Food and Partitive Articles",
+            "cs": "Jednotka 4: Objednávání jídla a partitivní členy"
+          },
+          "descripcion_i18n": {
+            "es": "Artículos partitivos (du, de la, de l', des), cortesía con je voudrais y verbos vouloir/prendre/boire.",
+            "en": "Partitive articles (du, de la, de l', des), politeness with je voudrais, and verbs vouloir/prendre/boire.",
+            "cs": "Partitivní členy (du, de la, de l', des), zdvořilost s je voudrais a slovesa vouloir/prendre/boire."
+          }
         },
         {
           "id": "fr-u5",
@@ -1911,7 +2118,17 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 5: Verbos regulares en -er y rutina",
+            "en": "Unit 5: Regular -er Verbs and Routine",
+            "cs": "Jednotka 5: Pravidelná slovesa na -er a rutina"
+          },
+          "descripcion_i18n": {
+            "es": "Conjugación del 1er grupo (-er) con sus terminaciones silenciosas (-e, -es, -e, -ent) y vida diaria.",
+            "en": "Conjugation of the 1st group (-er) with silent endings (-e, -es, -e, -ent) and daily life.",
+            "cs": "Časování 1. skupiny (-er) s tichými koncovkami (-e, -es, -e, -ent) a každodenní život."
+          }
         },
         {
           "id": "fr-u6",
@@ -1960,10 +2177,79 @@
               "rol": "conversacion",
               "rondas": 1
             }
-          ]
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 6: Ir a sitios (aller) y artículos contractos",
+            "en": "Unit 6: Going Places (aller) and Contracted Articles",
+            "cs": "Jednotka 6: Cesty na místa (aller) a stažené členy"
+          },
+          "descripcion_i18n": {
+            "es": "Verbo irregular aller (ir), contracciones obligatorias (au, à la, à l', aux) y lugares clave de la ciudad.",
+            "en": "The irregular verb aller (to go), mandatory contractions (au, à la, à l', aux), and key city places.",
+            "cs": "Nepravidelné sloveso aller (jít/jet), povinné stažené tvary (au, à la, à l', aux) a klíčová místa ve městě."
+          }
+        },
+        {
+          "id": "fr-u7",
+          "titulo": "Unidad 7: Hacer (faire), actividades y el tiempo",
+          "descripcion": "Domina el verbo faire, expresa actividades cotidianas y describe el tiempo meteorológico.",
+          "color": "#8b5cf6",
+          "archivo": "u7.json",
+          "nodos": [
+            {
+              "id": "fr-u7-n1",
+              "titulo": "Bloque 1 · Base",
+              "icono": "🌱",
+              "tipo": "ejercicios",
+              "rol": "bloque_1",
+              "rondas": 3
+            },
+            {
+              "id": "fr-u7-n2",
+              "titulo": "Bloque 2 · Estructuras",
+              "icono": "🧩",
+              "tipo": "ejercicios",
+              "rol": "bloque_2",
+              "rondas": 3
+            },
+            {
+              "id": "fr-u7-n3",
+              "titulo": "Bloque 3 · Conexión",
+              "icono": "⚡",
+              "tipo": "ejercicios",
+              "rol": "bloque_3",
+              "rondas": 3
+            },
+            {
+              "id": "fr-u7-n4",
+              "titulo": "Fluidez y Voz",
+              "icono": "🎧",
+              "tipo": "ejercicios",
+              "rol": "contexto",
+              "rondas": 3
+            },
+            {
+              "id": "fr-u7-n5",
+              "titulo": "Charla práctica",
+              "icono": "💬",
+              "tipo": "conversacion",
+              "rol": "conversacion",
+              "rondas": 1
+            }
+          ],
+          "titulo_i18n": {
+            "es": "Unidad 7: Hacer (faire), actividades y el tiempo",
+            "en": "Unit 7: Doing (faire), Activities, and the Weather",
+            "cs": "Jednotka 7: Dělat (faire), aktivity a počasí"
+          },
+          "descripcion_i18n": {
+            "es": "Domina el verbo faire, expresa actividades cotidianas y describe el tiempo meteorológico.",
+            "en": "Master the verb faire, express daily activities, and describe the weather.",
+            "cs": "Zvládněte sloveso faire, vyjadřujte každodenní aktivity a popisujte počasí."
+          }
         }
       ]
     }
   ],
-  "version_curso": "d3d8ab9531"
+  "version_curso": "d04cfaa877"
 }

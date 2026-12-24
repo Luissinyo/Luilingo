@@ -489,9 +489,7 @@
     {
       "objetivo": "Hrajeme tenis každé úterý.",
       "es": "Jugamos al tenis cada martes.",
-      "es_alt": [
-        "Todos los martes jugamos tenis."
-      ],
+      "es_alt": [],
       "ipa": "/ˈɦrajɛmɛ ˈtɛnɪs ˈkaʒdɛː ˈuːtɛriː/",
       "aprox": "jráyeme ténis kázhde úuterii"
     },
@@ -615,43 +613,43 @@
   "nodos": [
     {
       "id": "cs-u23-n1",
-      "rol": "bloque_1",
       "titulo": "Bloque 1 · Base",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🌱"
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
     },
     {
       "id": "cs-u23-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
       "rol": "bloque_2",
-      "titulo": "Bloque 2 · Expansión",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🧩"
+      "rondas": 3
     },
     {
       "id": "cs-u23-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
       "rol": "bloque_3",
-      "titulo": "Bloque 3 · Dominio",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "⚡"
+      "rondas": 3
     },
     {
       "id": "cs-u23-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
       "rol": "contexto",
-      "titulo": "Fluidez en contexto",
-      "tipo": "practica",
-      "rondas": 2,
-      "icono": "🎯"
+      "rondas": 3
     },
     {
       "id": "cs-u23-n5",
-      "rol": "conversacion",
-      "titulo": "Charla real",
-      "tipo": "conversacion",
-      "rondas": 1,
+      "titulo": "Charla práctica",
       "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
       "conversacion": {
         "contexto_es": "Hablas con un amigo checo sobre qué hacéis en vuestro tiempo libre y proponéis un plan.",
         "misiones": [
@@ -689,5 +687,20 @@
         "ejemplo_nativo_es": "¡Hola! El fin de semana me gusta escuchar música y salir a correr. ¡El sábado podemos ir al cine!"
       }
     }
-  ]
+  ],
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo_i18n": {
+    "es": "Unidad 23: Tiempo libre, deporte y aficiones",
+    "en": "Unit 23: Free time, sport and hobbies",
+    "cs": "Jednotka 23: Volný čas, sport a koníčky"
+  },
+  "descripcion_i18n": {
+    "es": "Gimnasio, música, cine, paseos, leer y proponer planes de fin de semana con hrát/sledovat/poslouchat/číst.",
+    "en": "Gym, music, cinema, walks, reading and proposing weekend plans with hrát/sledovat/poslouchat/číst.",
+    "cs": "Posilovna, hudba, kino, procházky, čtení a navrhování víkendových plánů s hrát/sledovat/poslouchat/číst."
+  }
 }

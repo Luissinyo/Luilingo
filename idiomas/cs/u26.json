@@ -471,9 +471,7 @@
     {
       "objetivo": "Cestujeme spolu do Vídně.",
       "es": "Viajamos juntos a Viena.",
-      "es_alt": [
-        "Vamos juntos de viaje a Viena."
-      ],
+      "es_alt": [],
       "ipa": "/ˈtsɛstujɛmɛ ˈspolu do ˈviːdɲɛ/",
       "aprox": "tséstuyeme spólu do víidñe"
     }
@@ -584,43 +582,43 @@
   "nodos": [
     {
       "id": "cs-u26-n1",
-      "rol": "bloque_1",
       "titulo": "Bloque 1 · Base",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🌱"
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
     },
     {
       "id": "cs-u26-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
       "rol": "bloque_2",
-      "titulo": "Bloque 2 · Expansión",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "🧩"
+      "rondas": 3
     },
     {
       "id": "cs-u26-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
       "rol": "bloque_3",
-      "titulo": "Bloque 3 · Dominio",
-      "tipo": "practica",
-      "rondas": 3,
-      "icono": "⚡"
+      "rondas": 3
     },
     {
       "id": "cs-u26-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
       "rol": "contexto",
-      "titulo": "Fluidez en contexto",
-      "tipo": "practica",
-      "rondas": 2,
-      "icono": "🎯"
+      "rondas": 3
     },
     {
       "id": "cs-u26-n5",
-      "rol": "conversacion",
-      "titulo": "Charla real",
-      "tipo": "conversacion",
-      "rondas": 1,
+      "titulo": "Charla práctica",
       "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
       "conversacion": {
         "contexto_es": "Llegas a la recepción de un hotel en Praga para hacer el check-in.",
         "misiones": [
@@ -654,5 +652,20 @@
         "ejemplo_nativo_es": "¡Buenos días! Sí, tengo una reserva para dos noches. Aquí está mi pasaporte. ¿Está incluido el desayuno?"
       }
     }
-  ]
+  ],
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo_i18n": {
+    "es": "Unidad 26: Viajes, trenes y alojamiento",
+    "en": "Unit 26: Travel, trains and accommodation",
+    "cs": "Jednotka 26: Cestování, vlaky a ubytování"
+  },
+  "descripcion_i18n": {
+    "es": "Billetes, maletas, retrasos, andenes (nástupiště), reservas de hotel y horarios con cestovat/rezervovat.",
+    "en": "Tickets, suitcases, delays, platforms (nástupiště), hotel reservations and schedules with cestovat/rezervovat.",
+    "cs": "Jízdenky, kufry, zpoždění, nástupiště, hotelové rezervace a jízdní řády s cestovat/rezervovat."
+  }
 }
