@@ -1,0 +1,704 @@
+{
+  "id": "fr-u35",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 35: Passé composé vs. Imparfait en relatos",
+  "titulo_i18n": {
+    "es": "Unidad 35: Passé composé vs. Imparfait en relatos",
+    "en": "Unit 35: Passé composé vs. Imparfait in Narratives",
+    "cs": "Jednotka 35: Passé composé vs. Imparfait v příbězích"
+  },
+  "descripcion": "Combina acciones puntuales y descripciones en pasado para narrar con fluidez.",
+  "descripcion_i18n": {
+    "es": "Combina acciones puntuales y descripciones en pasado para narrar con fluidez.",
+    "en": "Combine sudden actions and past descriptions to narrate fluently.",
+    "cs": "Kombinujte náhlé akce a popisy v minulosti pro plynulé vyprávění."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El imparfait dibuja el escenario o hábito en el pasado, mientras que el passé composé interrumpe con una acción puntual y rápida.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Marcadores temporales y el telón de fondo",
+        "formula": "Imparfait para descripciones y hábitos en el pasado",
+        "ejemplos": [
+          "Il faisait beau quand je suis sorti. (Hacía buen tiempo cuando salí.)",
+          "Autrefois, nous habitions à Paris. (Antaño, vivíamos en París.)"
+        ],
+        "excepcion": "Verbos de estado (être, avoir, vouloir) van casi siempre en imparfait."
+      },
+      {
+        "bloque": 2,
+        "titulo": "La irrupción de la acción puntual",
+        "formula": "Passé composé para interrumpir la escena",
+        "ejemplos": [
+          "Soudain, le téléphone a sonné. (De repente, sonó el teléfono.)",
+          "Il pleuvait quand l'accident est arrivé. (Llovía cuando ocurrió el accidente.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Conectores narrativos complejos",
+        "formula": "Pendant que (durante) + Imparfait | Soudain (de repente) + Passé composé",
+        "ejemplos": [
+          "Pendant que je dormais, il est entré. (Mientras yo dormía, él entró.)",
+          "Finalement, nous avons pris une décision. (Finalmente, tomamos una decisión.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "soudain",
+        "funcion": "de repente",
+        "uso": "Soudain, la lumière s'est éteinte."
+      },
+      {
+        "palabra": "pendant que",
+        "funcion": "mientras que",
+        "uso": "Pendant que tu lisais, j'ai préparé le dîner."
+      },
+      {
+        "palabra": "autrefois",
+        "funcion": "antiguamente",
+        "uso": "Autrefois, cet endroit était très calme."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "survenir",
+      "traduccion": "sobrevenir / ocurrir",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "il / elle",
+          "forma": "est survenu(e)",
+          "ejemplo": "Un problème grave est survenu hier.",
+          "ejemplo_es": "Un problema grave ocurrió ayer."
+        }
+      ]
+    },
+    {
+      "infinitivo": "paraître",
+      "traduccion": "parecer / aparecer",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "il / elle",
+          "forma": "a paru / paraissait",
+          "ejemplo": "La solution a paru évidente.",
+          "ejemplo_es": "La solución pareció evidente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pendant",
+      "traduccion": "durante",
+      "ipa": "/pɑ̃.dɑ̃/",
+      "aprox": "pándán",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il a plu pendant toute la soirée.",
+      "ejemplo_es": "Llovió durante toda la velada."
+    },
+    {
+      "palabra": "silhouette",
+      "traduccion": "silueta",
+      "ipa": "/si.lu.ɛt/",
+      "aprox": "siluet",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "silhouettes",
+      "ejemplo": "Une silhouette mystérieuse est apparue.",
+      "ejemplo_es": "Una silueta misteriosa apareció."
+    },
+    {
+      "palabra": "tumulte",
+      "traduccion": "tumulto / alboroto",
+      "ipa": "/ty.mylt/",
+      "aprox": "timúlt",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "tumultes",
+      "ejemplo": "Le tumulte a réveillé toute la rue.",
+      "ejemplo_es": "El tumulto despertó toda la calle."
+    },
+    {
+      "palabra": "redoutable",
+      "traduccion": "temible / formidable",
+      "ipa": "/ʁə.du.tabl/",
+      "aprox": "rudutabl",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "redoutables",
+      "ejemplo": "Une tempête redoutable approchait.",
+      "ejemplo_es": "Una tormenta temible se acercaba."
+    },
+    {
+      "palabra": "coupure",
+      "traduccion": "corte / apagón",
+      "ipa": "/ku.pyʁ/",
+      "aprox": "kupur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "coupures",
+      "ejemplo": "La coupure de courant a surpris tout le monde.",
+      "ejemplo_es": "El corte de luz sorprendió a todo el mundo."
+    },
+    {
+      "palabra": "tranquille",
+      "traduccion": "tranquilo",
+      "ipa": "/tʁɑ̃.kil/",
+      "aprox": "tránkil",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "tranquilles",
+      "ejemplo": "L'eau du lac était très tranquille.",
+      "ejemplo_es": "El agua del lago estaba muy tranquila."
+    },
+    {
+      "palabra": "menacer",
+      "traduccion": "amenazar",
+      "ipa": "/mə.na.se/",
+      "aprox": "munasé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Le ciel commençait à menacer.",
+      "ejemplo_es": "El cielo empezaba a amenazar."
+    },
+    {
+      "palabra": "hésiter",
+      "traduccion": "dudar",
+      "ipa": "/e.zi.te/",
+      "aprox": "ezité",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je ne veux pas hésiter.",
+      "ejemplo_es": "No quiero dudar."
+    },
+    {
+      "palabra": "poursuivre",
+      "traduccion": "perseguir / continuar",
+      "ipa": "/puʁ.sɥiv/",
+      "aprox": "poursuiv",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle a décidé de poursuivre sa route.",
+      "ejemplo_es": "Ella decidió continuar su camino."
+    },
+    {
+      "palabra": "soudaineté",
+      "traduccion": "repentinidad / brusquedad",
+      "ipa": "/su.dɛn.tə.ne/",
+      "aprox": "sudentené",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "soudrainetés",
+      "ejemplo": "La soudaineté du choc l'a étourdi.",
+      "ejemplo_es": "La brusquedad del golpe lo aturdió."
+    },
+    {
+      "palabra": "ténèbres",
+      "traduccion": "tinieblas",
+      "ipa": "/te.nɛbʁ/",
+      "aprox": "tenebr",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ténèbres",
+      "ejemplo": "Les ténèbres ont envahi la vallée.",
+      "ejemplo_es": "Las tinieblas invadieron el valle."
+    },
+    {
+      "palabra": "éclairer",
+      "traduccion": "iluminar",
+      "ipa": "/e.klɛ.ʁe/",
+      "aprox": "ekleré",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut éclairer la pièce.",
+      "ejemplo_es": "Hay que iluminar la habitación."
+    },
+    {
+      "palabra": "miracle",
+      "traduccion": "milagro",
+      "ipa": "/mi.ʁakl/",
+      "aprox": "mirakl",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "miracles",
+      "ejemplo": "C'était un miracle qu'il soit sorti indemne.",
+      "ejemplo_es": "Fue un milagro que saliera ileso."
+    },
+    {
+      "palabra": "témoin",
+      "traduccion": "testigo",
+      "ipa": "/te.mwɛ̃/",
+      "aprox": "temuén",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "témoins",
+      "ejemplo": "Le seul témoin a tout raconté.",
+      "ejemplo_es": "El único testigo lo contó todo."
+    }
+  ],
+  "glosario_extra": {
+    "courant": {
+      "traduccion": "corriente / luz eléctrica",
+      "ipa": "/ku.ʁɑ̃/",
+      "aprox": "curán"
+    },
+    "boueux": {
+      "traduccion": "fangoso",
+      "ipa": "/bu.ø/",
+      "aprox": "bué"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Autrefois, il habitait près d'un chemin tranquille.",
+      "es": "Antiguamente, él vivía cerca de un camino tranquilo.",
+      "es_alt": [
+        "En el pasado, vivía cerca de un sendero tranquilo."
+      ],
+      "nota": "Uso de 'autrefois' e imparfait para describir hábitos pasados.",
+      "nativa": "Avant, il logeait sur un petit chemin tranquille.",
+      "nativa_es": "Antes, se hospedaba en un pequeño camino tranquilo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Une tempête redoutable menaçait la région.",
+      "es": "Una tormenta temible amenazaba la región.",
+      "es_alt": [
+        "Un temporal temible amenazaba la zona."
+      ],
+      "nota": "Imparfait para establecer el contexto climatológico.",
+      "nativa": "Un sale temps menaçait la région.",
+      "nativa_es": "Un tiempo feo amenazaba la región."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "L'eau du lac était très calme ce jour-là.",
+      "es": "El agua del lago estaba muy calmada ese día.",
+      "es_alt": [
+        "El agua del lago se mostraba muy tranquila aquel día."
+      ],
+      "nota": "Descripción estática en imparfait.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ce beau souvenir est resté gravé dans ma mémoire.",
+      "es": "Este hermoso recuerdo quedó grabado en mi memoria.",
+      "es_alt": [
+        "Este lindo recuerdo se quedó grabado en mi mente."
+      ],
+      "nota": "Acción puntual completada en passé composé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Le tumulte a réveillé tous les voisins.",
+      "es": "El tumulto despertó a todos los vecinos.",
+      "es_alt": [
+        "El alboroto despertó a todo el vecindario."
+      ],
+      "nota": "Acción rápida que irrumpe en passé composé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Soudain, une coupure de courant a plongé la maison dans les ténèbres.",
+      "es": "De repente, un apagón sumió la casa en las tinieblas.",
+      "es_alt": [
+        "De pronto, un corte de luz dejó la casa a oscuras."
+      ],
+      "nota": "Contraste clásico: 'soudain' + passé composé.",
+      "nativa": "D'un coup, on s'est retrouvés dans le noir à cause d'une coupure.",
+      "nativa_es": "De golpe, nos vimos a oscuras por un apagón."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il marchait sur le chemin quand il a hésité.",
+      "es": "Él caminaba por el sendero cuando dudó.",
+      "es_alt": [
+        "Iba andando por el camino cuando titubeó."
+      ],
+      "nota": "Imparfait (acción en curso) interrumpido por passé composé.",
+      "nativa": "Il gambadait sur le sentier quand il a flanché.",
+      "nativa_es": "Iba trotando por el sendero cuando titubeó."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Une silhouette mystérieuse est apparue dans le brouillard.",
+      "es": "Una silueta misteriosa apareció en la niebla.",
+      "es_alt": [
+        "Una figura misteriosa se dejó ver entre la neblina."
+      ],
+      "nota": "Aparición puntual en passé composé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le témoin a hésité avant de dire la vérité.",
+      "es": "El testigo dudó antes de decir la verdad.",
+      "es_alt": [
+        "El declarante titubeó antes de contar la verdad."
+      ],
+      "nota": "Uso del verbo 'hésiter' en passé composé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La lampe torche a éclairé la pièce sombre.",
+      "es": "La linterna iluminó la habitación oscura.",
+      "es_alt": [
+        "Una linterna alumbró el cuarto oscuro."
+      ],
+      "nota": "Acción puntual que cambia la escena.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pendant que nous dormions, le vent a soufflé soudainement.",
+      "es": "Mientras dormíamos, el viento sopló repentinamente.",
+      "es_alt": [
+        "Mientras nosotros descansábamos, sopló el viento de repente."
+      ],
+      "nota": "Simultaneidad: 'pendant que' (imparfait) + acción repentina (passé composé).",
+      "nativa": "Alors qu'on roupillait, le vent s'est levé d'un coup.",
+      "nativa_es": "Mientras echábamos una siesta, se levantó el viento de golpe."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle a décidé de poursuivre sa route malgré le danger.",
+      "es": "Ella decidió continuar su camino a pesar del peligro.",
+      "es_alt": [
+        "Optó por seguir su trayecto a pesar del riesgo."
+      ],
+      "nota": "Acción decidida y finalización en passé composé.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Une grande vague a submergé la plage alors que le soleil brillait.",
+      "es": "Una gran ola sumergió la playa mientras el sol brillaba.",
+      "es_alt": [
+        "Un gran oleaje inundó la playa cuando el sol brillaba."
+      ],
+      "nota": "Combinación perfecta de pasado con 'alors que'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'était un véritable miracle qu'il soit sorti indemne de cet accident.",
+      "es": "Fue un auténtico milagro que saliera ileso de aquel accidente.",
+      "es_alt": [
+        "Constituyó un auténtico milagro que saliera sin un rasguño de ese choque."
+      ],
+      "nota": "Cita descriptiva inicial y posterior desenlace.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le problème est survenu au moment où nous nous y attendions le moins.",
+      "es": "El problema sobrevino en el momento en que menos lo esperábamos.",
+      "es_alt": [
+        "El inconveniente surgió cuando menos lo aguardábamos."
+      ],
+      "nota": "Estructura narrativa avanzada de contraste.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Finalement, le calme est revenu après des heures de tumulte.",
+      "es": "Finalmente, la calma regresó tras horas de alboroto.",
+      "es_alt": [
+        "Al final, la tranquilidad volvió después de horas de tumulto."
+      ],
+      "nota": "Conclusión de un relato en passé composé.",
+      "nativa": "Bref, tout est rentré dans l'ordre après le bordel.",
+      "nativa_es": "En resumen, todo volvió a la normalidad tras el lío."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'il' (menacer) en imparfait",
+      "frase_con_hueco": "Le ciel ___ avant la tempête.",
+      "infinitivo": "menacer",
+      "palabra_objetivo": "menaçait",
+      "solucion": "Le ciel menaçait avant la tempête.",
+      "solucion_es": "El cielo amenazaba antes de la tormenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imparfait de menacer con ç para mantener sonido suave."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (hésiter) en passé composé",
+      "frase_con_hueco": "Nous ___ avant de partir.",
+      "infinitivo": "hésiter",
+      "palabra_objetivo": "avons hésité",
+      "solucion": "Nous avons hésité avant de partir.",
+      "solucion_es": "Dudamos antes de partir.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Passé composé con el auxiliar avoir."
+    },
+    {
+      "prompt": "Conjuga para 'elle' (paraître) en imparfait",
+      "frase_con_hueco": "La solution ___ évidente à ce moment-là.",
+      "infinitivo": "paraître",
+      "palabra_objetivo": "paraissait",
+      "solucion": "La solution paraissait évidente à ce moment-là.",
+      "solucion_es": "La solución parecía evidente en aquel momento.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imparfait de paraître."
+    },
+    {
+      "prompt": "Conjuga para 'ils' (survenir) en passé composé",
+      "frase_con_hueco": "De graves ennuis ___ hier soir.",
+      "infinitivo": "survenir",
+      "palabra_objetivo": "sont survenus",
+      "solucion": "De graves ennuis sont survenus hier soir.",
+      "solucion_es": "Graves problemas sobrevinieron anoche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo intransitivo conjugado con être."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (éclairer) en passé composé",
+      "frase_con_hueco": "Tu ___ la salle avec ta lampe.",
+      "infinitivo": "éclairer",
+      "palabra_objetivo": "as éclairé",
+      "solucion": "Tu as éclairé la salle avec ta lampe.",
+      "solucion_es": "Iluminaste la sala con tu lámpara.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Passé composé regular con avoir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Le vent soufflait quand la tempête a éclaté.",
+      "orden": "Pasa el verbo en imparfait a passé composé y viceversa (inierte los tiempos principales)",
+      "etiqueta": "Imparfait ↔ Passé composé",
+      "solucion": "Le vent a soufflé quand la tempête éclatait.",
+      "solucion_es": "El viento sopló cuando la tormenta estallaba.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión de roles narrativos entre acción y contexto.",
+      "version_nativa": "Le vent s'est levé pendant que la tempête battait son plein.",
+      "version_nativa_es": "Se levantó viento mientras la tormenta estaba en su apogeo."
+    },
+    {
+      "base": "Autrefois, il habitait dans ce village.",
+      "orden": "Transforma la frase al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Autrefois, il n'habitait pas dans ce village.",
+      "solucion_es": "Antiguamente, él no vivía en este pueblo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación estándar ne...pas con el verbo en imparfait.",
+      "version_nativa": "Avant, il ne vivait point dans ce bled.",
+      "version_nativa_es": "Antes, él no vivía para nada en este poblacho."
+    },
+    {
+      "base": "Une silhouette est apparue soudainement.",
+      "orden": "Cambia el sujeto al plural (Des silhouettes)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Des silhouettes sont apparues soudainement.",
+      "solucion_es": "Unas siluetas aparecieron repentinamente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Acuerdo de género y número en el participio con être.",
+      "version_nativa": "Des silhouettes ont déboulé direct.",
+      "version_nativa_es": "Unas siluetas aparecieron de golpe."
+    },
+    {
+      "base": "Il a hésité avant de répondre.",
+      "orden": "Cambia el sujeto a la primera persona del plural (nous)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous avons hésité avant de répondre.",
+      "solucion_es": "Dudamos antes de responder.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación plural de auxiliar avoir.",
+      "version_nativa": "On a balisé avant de causer.",
+      "version_nativa_es": "Nos pusimos nerviosos antes de hablar."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo dudaba (imparfait)",
+          "pista_es": "hésiter (je)",
+          "solucion": "J'hésitais",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros dudamos (passé composé)",
+          "pista_es": "hésiter (nous)",
+          "solucion": "Nous avons hésité",
+          "soluciones_alternativas": [
+            "On a hésité"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella amenazaba (imparfait)",
+          "pista_es": "menacer (elle)",
+          "solucion": "Elle menaçait",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos amenazaron (passé composé)",
+          "pista_es": "menacer (ils)",
+          "solucion": "Ils ont menacé",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás contando una pequeña anécdota a un amigo sobre un apagón inesperado mientras cenabais.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Describe el contexto inicial usando el imparfait.",
+        "keywords": [
+          "autrefois",
+          "paisible"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Introduce el elemento sorpresa usando 'soudain' y el passé composé.",
+        "keywords": [
+          "soudain",
+          "coupure"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Explica cómo reaccionasteis o cómo terminó la situación.",
+        "keywords": [
+          "finalement",
+          "miracle"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Raconte-moi ce qui s'est passé hier soir chez toi.",
+    "turnos_locales": [
+      "Il faisait un temps magnifique et nous dînions tranquillement sur la terrasse.",
+      "Soudain, une coupure de courant totale a plongé tout le quartier dans les ténèbres.",
+      "Finalement, tout est rentré dans l'ordre après une heure d'angoisse !"
+    ],
+    "ejemplo_nativo": "Hier, le temps était superbe et nous discutions. Soudain, le courant a sauté et tout est devenu noir.",
+    "ejemplo_nativo_es": "Ayer, el tiempo era magnífico y estábamos charlando. De repente, la luz saltó y todo se volvió negro."
+  },
+  "nodos": [
+    {
+      "id": "fr-u35-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u35-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u35-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u35-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u35-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás contando una pequeña anécdota a un amigo sobre un apagón inesperado mientras cenabais.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Describe el contexto inicial usando el imparfait.",
+            "keywords": [
+              "autrefois",
+              "paisible"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Introduce el elemento sorpresa usando 'soudain' y el passé composé.",
+            "keywords": [
+              "soudain",
+              "coupure"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Explica cómo reaccionasteis o cómo terminó la situación.",
+            "keywords": [
+              "finalement",
+              "miracle"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Raconte-moi ce qui s'est passé hier soir chez toi.",
+        "turnos_locales": [
+          "Il faisait un temps magnifique et nous dînions tranquillement sur la terrasse.",
+          "Soudain, une coupure de courant totale a plongé tout le quartier dans les ténèbres.",
+          "Finalement, tout est rentré dans l'ordre après une heure d'angoisse !"
+        ],
+        "ejemplo_nativo": "Hier, le temps était superbe et nous discutions. Soudain, le courant a sauté et tout est devenu noir.",
+        "ejemplo_nativo_es": "Ayer, el tiempo era magnífico y estábamos charlando. De repente, la luz saltó y todo se volvió negro."
+      }
+    }
+  ]
+}

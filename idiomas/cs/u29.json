@@ -1,0 +1,822 @@
+{
+  "id": "cs-u29",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 29: Plurales cotidianos",
+  "titulo_i18n": {
+    "es": "Unidad 29: Plurales cotidianos",
+    "en": "Unit 29: Everyday plurals",
+    "cs": "Jednotka 29: Každodenní množná čísla"
+  },
+  "descripcion": "Domina plurales frecuentes en nominativo y acusativo con mít, vidět y koupit.",
+  "descripcion_i18n": {
+    "es": "Domina plurales frecuentes en nominativo y acusativo con mít, vidět y koupit.",
+    "en": "Master frequent plurals in nominative and accusative with mít, vidět and koupit.",
+    "cs": "Zvládněte častá množná čísla v nominativu a akuzativu s mít, vidět a koupit."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "El checo cambia las terminaciones de los sustantivos y adjetivos en plural según su género (masculino animado/inanimado, femenino y neutro). Los verbos concuerdan en persona y número, y frecuentemente omitimos el pronombre sujeto.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Sustantivos femeninos y neutros en plural (Bloque 1)",
+        "formula": "-a/-e -> -y/-e | -o -> -a",
+        "ejemplos": [
+          "Ta ulice je dlouhá. (La calle es larga.)",
+          "Ty ulice jsou dlouhé. (Las calles son largas.)"
+        ],
+        "excepcion": "Los sustantivos neutros terminados en -o cambian a -a en plural."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Uso de vidět y acusativo plural (Bloque 2)",
+        "formula": "Vidím + [objeto en plural]",
+        "ejemplos": [
+          "Vidím ty nové knihy. (Veo los libros nuevos.)",
+          "Vidím ty velké domy. (Veo las casas grandes.)"
+        ],
+        "excepcion": "Los masculinos inanimados en plural acusativo coinciden con el nominativo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "El verbo koupit y plurales complejos (Bloque 3)",
+        "formula": "Koupím + [objeto plural]",
+        "ejemplos": [
+          "Koupím ty modré tužky. (Compraré esos lápices azules.)",
+          "Mám staré hodinky. (Tengo un reloj antiguo.)"
+        ],
+        "excepcion": "Algunos objetos abstractos o singulare tantum no siguen esta regla estricta."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Koupím také nové boty."
+      },
+      {
+        "palabra": "ale",
+        "funcion": "pero",
+        "uso": "Mám staré auto, ale je dobré."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "mít",
+      "traduccion": "tener",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já",
+          "forma": "mám",
+          "ejemplo": "Mám dvě nové knihy.",
+          "ejemplo_es": "Tengo dos libros nuevos."
+        },
+        {
+          "persona": "Ty",
+          "forma": "máš",
+          "ejemplo": "Máš ty klíče?",
+          "ejemplo_es": "¿Tienes las llaves?"
+        },
+        {
+          "persona": "On / Ona",
+          "forma": "má",
+          "ejemplo": "Ona má krásné šaty.",
+          "ejemplo_es": "Ella tiene un vestido hermoso."
+        },
+        {
+          "persona": "My",
+          "forma": "máme",
+          "ejemplo": "Máme velké plány.",
+          "ejemplo_es": "Tenemos grandes planes."
+        },
+        {
+          "persona": "Vy",
+          "forma": "máte",
+          "ejemplo": "Máte volné chvíle?",
+          "ejemplo_es": "¿Tenéis momentos libres?"
+        },
+        {
+          "persona": "Oni",
+          "forma": "mají",
+          "ejemplo": "Mají dobré výsledky.",
+          "ejemplo_es": "Tienen buenos resultados."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vidět",
+      "traduccion": "ver",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já",
+          "forma": "vidím",
+          "ejemplo": "Vidím ty vysoké stromy.",
+          "ejemplo_es": "Veo los árboles altos."
+        },
+        {
+          "persona": "Ty",
+          "forma": "vidíš",
+          "ejemplo": "Vidíš ty lidi tam?",
+          "ejemplo_es": "¿Ves a esa gente allí?"
+        },
+        {
+          "persona": "On / Ona",
+          "forma": "vidí",
+          "ejemplo": "On vidí staré domy.",
+          "ejemplo_es": "Él ve las casas viejas."
+        },
+        {
+          "persona": "My",
+          "forma": "vidíme",
+          "ejemplo": "Vidíme modré moře.",
+          "ejemplo_es": "Vemos el mar azul."
+        },
+        {
+          "persona": "Vy",
+          "forma": "vidíte",
+          "ejemplo": "Vidíte ty zajímavé věci?",
+          "ejemplo_es": "¿Veis las cosas interesantes?"
+        },
+        {
+          "persona": "Oni",
+          "forma": "vidí",
+          "ejemplo": "Vidí ty malé děti.",
+          "ejemplo_es": "Ven a los niños pequeños."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hodinky",
+      "traduccion": "reloj",
+      "ipa": "/ˈɦodɪnkɪ/",
+      "aprox": "hodinki",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hodinky",
+      "ejemplo": "Ty hodinky jsou drahé.",
+      "ejemplo_es": "Este reloj es caro."
+    },
+    {
+      "palabra": "strom",
+      "traduccion": "árbol",
+      "ipa": "/strom/",
+      "aprox": "strom",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "stromy",
+      "ejemplo": "Tento strom je zelený.",
+      "ejemplo_es": "Este árbol es verde."
+    },
+    {
+      "palabra": "nový",
+      "traduccion": "nuevo",
+      "ipa": "/ˈnoviː/",
+      "aprox": "novi",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "noví",
+      "ejemplo": "Tento kabát je nový.",
+      "ejemplo_es": "Este abrigo es nuevo."
+    },
+    {
+      "palabra": "popelnice",
+      "traduccion": "cubo de basura / contenedor",
+      "ipa": "/ˈpopɛlnɪtsɛ/",
+      "aprox": "pópelnitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "popelnice",
+      "ejemplo": "Venku stojí popelnice, které musíme vyvézt.",
+      "ejemplo_es": "Afuera hay cubos de basura que tenemos que sacar."
+    },
+    {
+      "palabra": "vyvětrat",
+      "traduccion": "ventilar",
+      "ipa": "/ˈvɪvjɛtrat/",
+      "aprox": "vívyetrat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu vyvětrat každé ráno po probuzení.",
+      "ejemplo_es": "Ventilaré todas las mañanas después de despertarme."
+    },
+    {
+      "palabra": "utřít",
+      "traduccion": "secar / limpiar",
+      "ipa": "/ˈuɟrɪːt/",
+      "aprox": "uchrít",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budeš utřít nádobí po večeři.",
+      "ejemplo_es": "Secarás los platos después de la cena."
+    },
+    {
+      "palabra": "srovnat",
+      "traduccion": "ordenar / alinear",
+      "ipa": "/ˈsrovnat/",
+      "aprox": "srovnat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu srovnat knihy do regálu.",
+      "ejemplo_es": "Ordenaré los libros en la estantería."
+    },
+    {
+      "palabra": "vyžehlit",
+      "traduccion": "planchar",
+      "ipa": "/ˈvɪʒɛhlɪt/",
+      "aprox": "vízhehlit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budeš vyžehlit všechny košile na zítra.",
+      "ejemplo_es": "Plancharás todas las camisas para mañana."
+    },
+    {
+      "palabra": "mezitím",
+      "traduccion": "mientras tanto",
+      "ipa": "/ˈmɛzciːtiːm/",
+      "aprox": "mezitím",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mezitím se pračka automaticky zapnula.",
+      "ejemplo_es": "Mientras tanto, la lavadora se encendió automáticamente."
+    },
+    {
+      "palabra": "nakrátko",
+      "traduccion": "brevemente / por poco tiempo",
+      "ipa": "/ˈnakraːtko/",
+      "aprox": "nakrátko",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nakrátko se zastavíme doma pro klíče.",
+      "ejemplo_es": "Pasaremos brevemente por casa a buscar las llaves."
+    },
+    {
+      "palabra": "nůžky",
+      "traduccion": "tijeras",
+      "ipa": "/ˈnuːʃkɪ/",
+      "aprox": "nuush-ki",
+      "categoria": "Sustantivo",
+      "genero": "Femenino",
+      "plural": "nůžky",
+      "ejemplo": "Tyto nůžky stříhají velmi dobře.",
+      "ejemplo_es": "Estas tijeras cortan muy bien."
+    },
+    {
+      "palabra": "tepláky",
+      "traduccion": "pantalones de chándal",
+      "ipa": "/ˈtɛplaːkɪ/",
+      "aprox": "te-plaa-ki",
+      "categoria": "Sustantivo",
+      "genero": "Masculino inanimado",
+      "plural": "tepláky",
+      "ejemplo": "Tyto tepláky jsou velmi pohodlné na doma.",
+      "ejemplo_es": "Estos pantalones de chándal son muy cómodos para estar en casa."
+    },
+    {
+      "palabra": "vlastně",
+      "traduccion": "en realidad",
+      "ipa": "/ˈvlastɲɛ/",
+      "aprox": "vlast-nye",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dnes vlastně nemám žádné další povinnosti.",
+      "ejemplo_es": "Hoy en realidad no tengo ninguna otra obligación."
+    },
+    {
+      "palabra": "každopádně",
+      "traduccion": "en todo caso",
+      "ipa": "/ˈkaʒdopaːdɲɛ/",
+      "aprox": "kazh-do-paad-nye",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tyto věci musíme každopádně vyřešit dnes.",
+      "ejemplo_es": "Estas cosas tenemos que resolverlas en todo caso hoy."
+    },
+    {
+      "palabra": "roztřídit",
+      "traduccion": "clasificar",
+      "ipa": "/ˈrostr̝̊iːdɪt/",
+      "aprox": "ros-trzhii-dit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím roztřídit všechny staré dokumenty.",
+      "ejemplo_es": "Tengo que clasificar todos los documentos viejos."
+    },
+    {
+      "palabra": "poskládat",
+      "traduccion": "doblar",
+      "ipa": "/ˈposklaːdat/",
+      "aprox": "pos-klaa-dat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci poskládat čisté ručníky do skříně.",
+      "ejemplo_es": "Quiero doblar las toallas limpias en el armario."
+    },
+    {
+      "palabra": "přebytečný",
+      "traduccion": "sobrante",
+      "ipa": "/ˈpr̝̊ɛbɪtɛt͡ʃniː/",
+      "aprox": "przhe-bi-tech-nii",
+      "categoria": "Adjetivo",
+      "genero": "Masculino inanimado",
+      "plural": "přebytečné",
+      "ejemplo": "Tento přebytečný papír můžeme vyhodit.",
+      "ejemplo_es": "Podemos tirar este papel sobrante."
+    },
+    {
+      "palabra": "zpravidla",
+      "traduccion": "por regla general",
+      "ipa": "/ˈspravɪdla/",
+      "aprox": "spra-vid-la",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tyto schůzky probíhají zpravidla bez problémů.",
+      "ejemplo_es": "Estas reuniones se desarrollan por regla general sin problemas."
+    },
+    {
+      "palabra": "různorodý",
+      "traduccion": "variado",
+      "ipa": "/ˈruːznorodiː/",
+      "aprox": "ruuz-no-ro-dii",
+      "categoria": "Adjetivo",
+      "genero": "Masculino inanimado",
+      "plural": "různorodé",
+      "ejemplo": "Tento různorodý výběr nabízí mnoho možností.",
+      "ejemplo_es": "Esta variada selección ofrece muchas posibilidades."
+    }
+  ],
+  "glosario_extra": {
+    "kabát": {
+      "traduccion": "abrigo",
+      "ipa": "/ˈkabaːt/",
+      "aprox": "kabat"
+    },
+    "den": {
+      "traduccion": "día",
+      "ipa": "/den/",
+      "aprox": "den"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Ty ulice jsou dlouhé.",
+      "es": "Esas calles son largas.",
+      "es_alt": [
+        "Las calles son largas."
+      ],
+      "nota": "Plural femenino de ulice.",
+      "nativa": "Ty ulice jsou fakt dlouhý.",
+      "nativa_es": "Esas calles son la mar de largas."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ta okna jsou velká.",
+      "es": "Esas ventanas son grandes.",
+      "es_alt": [
+        "Las ventanas son grandes."
+      ],
+      "nota": "Plural neutro de okno.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mám dvě knihy.",
+      "es": "Tengo dos libros.",
+      "es_alt": [
+        "Tengo un par de libros."
+      ],
+      "nota": "Numéro dos rige el plural.",
+      "nativa": "Mám dvě knížky.",
+      "nativa_es": "Tengo un par de libritos."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ty tužky jsou dobré.",
+      "es": "Esos lápices son buenos.",
+      "es_alt": [
+        "Los lápices son buenos."
+      ],
+      "nota": "Plural femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ty hodinky jsou drahé.",
+      "es": "Este reloj es caro.",
+      "es_alt": [
+        "Estos relojes son caros."
+      ],
+      "nota": "Hodinky es plural pluralia tantum.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vidím ty nové domy.",
+      "es": "Veo esas nuevas casas.",
+      "es_alt": [
+        "Veo las casas nuevas."
+      ],
+      "nota": "Acusativo plural masculino inanimado.",
+      "nativa": "Vidím ty nový domy.",
+      "nativa_es": "Veo las casas nuevas."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vidíš ty vysoké stromy?",
+      "es": "¿Ves esos árboles altos?",
+      "es_alt": [
+        "¿Ves los árboles altos?"
+      ],
+      "nota": "Pregunta con vidíš.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Máme tato města rádi.",
+      "es": "Nos gustan estas ciudades.",
+      "es_alt": [
+        "Queremos a estas ciudades."
+      ],
+      "nota": "Estructura de gusto con rádi.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vidím ty klíče.",
+      "es": "Veo las llaves.",
+      "es_alt": [
+        "Veo esos llaveros."
+      ],
+      "nota": "Klíč en acusativo plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vidím ty modré boty.",
+      "es": "Veo los zapatos azules.",
+      "es_alt": [
+        "Veo ese calzado azul."
+      ],
+      "nota": "Acusativo plural femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci koupit nové auto.",
+      "es": "Quiero comprar un coche nuevo.",
+      "es_alt": [
+        "Quiero adquirir un auto nuevo."
+      ],
+      "nota": "Uso del infinitivo koupit.",
+      "nativa": "Chci koupit nový fáro.",
+      "nativa_es": "Quiero comprar un coche nuevo (coloquial)."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zítra koupím ty lampy.",
+      "es": "Mañana compraré esas lámparas.",
+      "es_alt": [
+        "Mañana compraré las lámparas."
+      ],
+      "nota": "Acción futura con koupit.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Máme hodně práce dnes.",
+      "es": "Tenemos mucho trabajo hoy.",
+      "es_alt": [
+        "Tenemos un montón de trabajo hoy."
+      ],
+      "nota": "Hodně rige genitivo (práce).",
+      "nativa": "Máme dneska fůru práce.",
+      "nativa_es": "Tenemos un montón de curro hoy."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Koupíš ty tašky?",
+      "es": "¿Comprarás esas bolsas?",
+      "es_alt": [
+        "¿Vas a comprar esas bolsas?"
+      ],
+      "nota": "Pregunta con koupit en futuro/presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Máme málo času.",
+      "es": "Tenemos poco tiempo.",
+      "es_alt": [
+        "Nos falta tiempo."
+      ],
+      "nota": "Málo rige genitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dnes koupím nové knihy.",
+      "es": "Hoy compraré libros nuevos.",
+      "es_alt": [
+        "Hoy compraré los libros nuevos."
+      ],
+      "nota": "Sintaxis completa con koupit.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' ('tener')",
+      "frase_con_hueco": "Já ___ dvě knihy.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "mám",
+      "solucion": "Já mám dvě knihy.",
+      "solucion_es": "Yo tengo dos libros.",
+      "soluciones_alternativas": [
+        "Mám dvě knihy."
+      ],
+      "nota_gramatical": "Primera persona del singular de mít."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('ver')",
+      "frase_con_hueco": "Ty ___ ty domy?",
+      "infinitivo": "vidět",
+      "palabra_objetivo": "vidíš",
+      "solucion": "Ty vidíš ty domy?",
+      "solucion_es": "¿Ves esas casas?",
+      "soluciones_alternativas": [
+        "Vidíš ty domy?"
+      ],
+      "nota_gramatical": "Segunda persona del singular de vidět."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' ('comprar')",
+      "frase_con_hueco": "My ___ nové auto.",
+      "infinitivo": "koupit",
+      "palabra_objetivo": "koupíme",
+      "solucion": "My koupíme nové auto.",
+      "solucion_es": "Nosotros compraremos un coche nuevo.",
+      "soluciones_alternativas": [
+        "Koupíme nové auto."
+      ],
+      "nota_gramatical": "Primera persona del plural de koupit."
+    },
+    {
+      "prompt": "Conjuga para 'él' ('tener')",
+      "frase_con_hueco": "Ona ___ hezké šaty.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "má",
+      "solucion": "Ona má hezké šaty.",
+      "solucion_es": "Ella tiene un vestido bonito.",
+      "soluciones_alternativas": [
+        "Má hezké šaty."
+      ],
+      "nota_gramatical": "Tercera persona del singular de mít."
+    },
+    {
+      "prompt": "Conjuga para 'vosotros' ('ver')",
+      "frase_con_hueco": "Vy ___ ty stromy.",
+      "infinitivo": "vidět",
+      "palabra_objetivo": "vidíte",
+      "solucion": "Vy vidíte ty stromy.",
+      "solucion_es": "Vosotros veis los árboles.",
+      "soluciones_alternativas": [
+        "Vidíte ty stromy."
+      ],
+      "nota_gramatical": "Segunda persona del plural de vidět."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Vidím to auto.",
+      "orden": "Cambia a plural (Veo el coche -> Veo los coches)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Vidím ta auta.",
+      "solucion_es": "Veo esos coches.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El neutro auto cambia a auta.",
+      "version_nativa": "Vidím ty auta.",
+      "version_nativa_es": "Veo esos coches."
+    },
+    {
+      "base": "Mám jednu knihu.",
+      "orden": "Cambia a plural (Tengo un libro -> Tengo dos libros)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Mám dvě knihy.",
+      "solucion_es": "Tengo dos libros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Jednu se convierte en dvě y knihu en knihy.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Ta ulice je dlouhá.",
+      "orden": "Cambia a plural (La calle es larga -> Las calles son largas)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Ty ulice jsou dlouhé.",
+      "solucion_es": "Las calles son largas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustantivo femenino ulice permanece igual en nominativo plural.",
+      "version_nativa": "Ty ulice jsou dlouhý.",
+      "version_nativa_es": "Las calles son largas."
+    },
+    {
+      "base": "Koupím nové okno.",
+      "orden": "Cambia el objeto a plural (Compraré una ventana nueva -> Compraré ventanas nuevas)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Koupím nová okna.",
+      "solucion_es": "Compraré ventanas nuevas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "okno pasa a okna y nový a nová.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Tengo un coche.",
+          "pista_es": "mít (yo)",
+          "solucion": "Mám auto.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tenemos un coche.",
+          "pista_es": "mít (nosotros)",
+          "solucion": "Máme auto.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tenemos coches.",
+          "pista_es": "mít (plural)",
+          "solucion": "Máme auta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Compramos coches.",
+          "pista_es": "koupit (nosotros)",
+          "solucion": "Koupíme auta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una tienda o ciudad comentando sobre lo que ves y quieres comprar.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona qué ves en la calle.",
+        "keywords": [
+          "vidím",
+          "ulice"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Di que quieres comprar unos libros nuevos.",
+        "keywords": [
+          "koupit",
+          "knihy"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta si tienen llaves.",
+        "keywords": [
+          "máte",
+          "klíče"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co vidíš dnes v ulici?",
+    "turnos_locales": [
+      "Vidím tam nové domy a obchody.",
+      "Chceš koupit ty knihy?",
+      "Ano, a také chci koupit nové klíče."
+    ],
+    "ejemplo_nativo": "Vidím ty nové domy a chci koupit dvě knihy.",
+    "ejemplo_nativo_es": "Veo esas casas nuevas y quiero comprar dos libros."
+  },
+  "nodos": [
+    {
+      "id": "cs-u29-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u29-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u29-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u29-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u29-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una tienda o ciudad comentando sobre lo que ves y quieres comprar.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona qué ves en la calle.",
+            "keywords": [
+              "vidím",
+              "ulice"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Di que quieres comprar unos libros nuevos.",
+            "keywords": [
+              "koupit",
+              "knihy"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta si tienen llaves.",
+            "keywords": [
+              "máte",
+              "klíče"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co vidíš dnes v ulici?",
+        "turnos_locales": [
+          "Vidím tam nové domy a obchody.",
+          "Chceš koupit ty knihy?",
+          "Ano, a také chci koupit nové klíče."
+        ],
+        "ejemplo_nativo": "Vidím ty nové domy a chci koupit dvě knihy.",
+        "ejemplo_nativo_es": "Veo esas casas nuevas y quiero comprar dos libros."
+      }
+    }
+  ]
+}

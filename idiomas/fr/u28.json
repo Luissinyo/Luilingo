@@ -1,0 +1,739 @@
+{
+  "id": "fr-u28",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 28: Adjetivos irregulares y posición",
+  "titulo_i18n": {
+    "es": "Unidad 28: Adjetivos irregulares y posición",
+    "en": "Unit 28: Irregular adjectives and position",
+    "cs": "Jednotka 28: Nepravidelná přídavná jména a pozice"
+  },
+  "descripcion": "Domina adjetivos que van antes del sustantivo y verbos de cambio y estado.",
+  "descripcion_i18n": {
+    "es": "Domina adjetivos que van antes del sustantivo y verbos de cambio y estado.",
+    "en": "Master adjectives placed before nouns and verbs of change and state.",
+    "cs": "Zvládněte přídavná jména před podstatnými jmény a slovesa změny a stavu."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Algunos adjetivos comunes como beau, nouveau y vieux se colocan antes del sustantivo y cambian de forma en masculino singular ante vocal. Los verbos être, devenir, paraître y rester conectan el sujeto con atributos.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Adjetivos antepuestos (BANGS)",
+        "formula": "Sujeto + Verbo + Adjetivo (beau/grand/petit) + Sustantivo",
+        "ejemplos": [
+          "C'est un beau garçon. (Es un chico guapo.)",
+          "Il a une grande maison. (Él tiene una casa grande.)"
+        ],
+        "excepcion": "Delante de vocal, beau pasa a bel, nouveau a nouvel y vieux a vieil."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Verbos de estado y transformación",
+        "formula": "Sujeto + devenir / paraître / rester + Adjetivo",
+        "ejemplos": [
+          "Elle devient célèbre. (Ella se vuelve famosa.)",
+          "Tu restes calme. (Te mantienes tranquilo.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Concordancia compleja y posición avanzada",
+        "formula": "Sujeto + être / paraître + Adjetivo irregular",
+        "ejemplos": [
+          "Ce chapeau paraît vieux. (Este sombrero parece viejo.)",
+          "C'est un nouvel an. (Es un año nuevo.)"
+        ],
+        "excepcion": "El femenino y plural siguen reglas estrictas de adición de -e y -s."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pourtant",
+        "funcion": "sin embargo",
+        "uso": "Il est fatigué, pourtant il travaille."
+      },
+      {
+        "palabra": "enfin",
+        "funcion": "por fin",
+        "uso": "Enfin, elle devient heureuse."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "devenir",
+      "traduccion": "volverse, llegar a ser",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "deviens",
+          "ejemplo": "Je deviens prudent.",
+          "ejemplo_es": "Me vuelvo prudente."
+        },
+        {
+          "persona": "tu",
+          "forma": "deviens",
+          "ejemplo": "Tu deviens grand.",
+          "ejemplo_es": "Te vuelves grande."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "devient",
+          "ejemplo": "Il devient célèbre.",
+          "ejemplo_es": "Él se vuelve famoso."
+        },
+        {
+          "persona": "nous",
+          "forma": "devenons",
+          "ejemplo": "Nous devenons forts.",
+          "ejemplo_es": "Nos volvemos fuertes."
+        },
+        {
+          "persona": "vous",
+          "forma": "devenez",
+          "ejemplo": "Vous devenez sages.",
+          "ejemplo_es": "Os volvéis prudentes."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "deviennent",
+          "ejemplo": "Elles deviennent riches.",
+          "ejemplo_es": "Ellas se vuelven ricas."
+        }
+      ]
+    },
+    {
+      "infinitivo": "rester",
+      "traduccion": "quedarse, permanecer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "reste",
+          "ejemplo": "Je reste calme.",
+          "ejemplo_es": "Me quedo tranquilo."
+        },
+        {
+          "persona": "tu",
+          "forma": "restes",
+          "ejemplo": "Tu restes ici.",
+          "ejemplo_es": "Te quedas aquí."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "reste",
+          "ejemplo": "Elle reste silencieuse.",
+          "ejemplo_es": "Ella permanece silenciosa."
+        },
+        {
+          "persona": "nous",
+          "forma": "restons",
+          "ejemplo": "Nous restons prudents.",
+          "ejemplo_es": "Nos quedamos prudentes."
+        },
+        {
+          "persona": "vous",
+          "forma": "restez",
+          "ejemplo": "Vous restez polis.",
+          "ejemplo_es": "Os quedáis educados."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "restent",
+          "ejemplo": "Ils restent discrets.",
+          "ejemplo_es": "Ellos permanecen discretos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "vieux",
+      "traduccion": "viejo",
+      "ipa": "/vjø/",
+      "aprox": "vió",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "vieux",
+      "ejemplo": "C'est un vieux livre.",
+      "ejemplo_es": "Es un libro viejo."
+    },
+    {
+      "palabra": "jeune",
+      "traduccion": "joven",
+      "ipa": "/ʒœn/",
+      "aprox": "zhóun",
+      "categoria": "Adjetivo",
+      "genero": "común",
+      "plural": "jeunes",
+      "ejemplo": "C'est un jeune homme.",
+      "ejemplo_es": "Es un hombre joven."
+    },
+    {
+      "palabra": "bel",
+      "traduccion": "bello",
+      "ipa": "/bɛl/",
+      "aprox": "bel",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "bels",
+      "ejemplo": "Il achète un bel appartement.",
+      "ejemplo_es": "Él compra un hermoso apartamento."
+    },
+    {
+      "palabra": "devenir",
+      "traduccion": "volverse",
+      "ipa": "/də.və.niʁ/",
+      "aprox": "devnír",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux devenir médecin.",
+      "ejemplo_es": "Quiero hacerme médico."
+    },
+    {
+      "palabra": "rester",
+      "traduccion": "quedarse",
+      "ipa": "/ʁɛs.te/",
+      "aprox": "resté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut rester calme.",
+      "ejemplo_es": "Hay que quedarse tranquilo."
+    },
+    {
+      "palabra": "paraître",
+      "traduccion": "parecer",
+      "ipa": "/pa.ʁɛtʁ/",
+      "aprox": "parétr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu sembles paraître fatigué.",
+      "ejemplo_es": "Tú pareces estar cansado."
+    },
+    {
+      "palabra": "être",
+      "traduccion": "ser",
+      "ipa": "/ɛtʁ/",
+      "aprox": "étr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois être ponctuel.",
+      "ejemplo_es": "Debo ser puntual."
+    },
+    {
+      "palabra": "calme",
+      "traduccion": "tranquilo",
+      "ipa": "/kalm/",
+      "aprox": "kalm",
+      "categoria": "Adjetivo",
+      "genero": "común",
+      "plural": "calmes",
+      "ejemplo": "Ce quartier est calme.",
+      "ejemplo_es": "Este barrio es tranquilo."
+    },
+    {
+      "palabra": "heureux",
+      "traduccion": "feliz",
+      "ipa": "/œ.ʁø/",
+      "aprox": "órrö",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "heureux",
+      "ejemplo": "Il est heureux ici.",
+      "ejemplo_es": "Él es feliz aquí."
+    },
+    {
+      "palabra": "nouvel",
+      "traduccion": "nuevo",
+      "ipa": "/nu.vɛl/",
+      "aprox": "nuvel",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "nouveaux",
+      "ejemplo": "C'est un nouvel an.",
+      "ejemplo_es": "Es un año nuevo."
+    },
+    {
+      "palabra": "vieil",
+      "traduccion": "viejo",
+      "ipa": "/vjɛl/",
+      "aprox": "viel",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "vieux",
+      "ejemplo": "C'est un vieil ami.",
+      "ejemplo_es": "Es un viejo amigo."
+    },
+    {
+      "palabra": "grave",
+      "traduccion": "grave",
+      "ipa": "/ɡʁav/",
+      "aprox": "grav",
+      "categoria": "Adjetivo",
+      "genero": "común",
+      "plural": "graves",
+      "ejemplo": "Ce n'est pas grave.",
+      "ejemplo_es": "No es grave."
+    },
+    {
+      "palabra": "simple",
+      "traduccion": "simple",
+      "ipa": "/sɛ̃pl/",
+      "aprox": "sénpl",
+      "categoria": "Adjetivo",
+      "genero": "común",
+      "plural": "simples",
+      "ejemplo": "C'est une solution simple.",
+      "ejemplo_es": "Es una solución simple."
+    }
+  ],
+  "glosario_extra": {
+    "homme": {
+      "traduccion": "hombre",
+      "ipa": "/ɔm/",
+      "aprox": "om"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "C'est un beau paysage.",
+      "es": "Es un paisaje hermoso.",
+      "es_alt": [
+        "Es un hermoso paisaje."
+      ],
+      "nota": "Beau se coloca antes del sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il achète un nouveau projet.",
+      "es": "Él compra un proyecto nuevo.",
+      "es_alt": [
+        "Él compra un nuevo proyecto."
+      ],
+      "nota": "Nouveau precede al sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "C'est un vieux livre.",
+      "es": "Es un libro viejo.",
+      "es_alt": [
+        "Es un viejo libro."
+      ],
+      "nota": "Vieux va antes del sustantivo masculino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il habite dans un grand immeuble.",
+      "es": "Él vive en un edificio grande.",
+      "es_alt": [
+        "Él vive en un gran edificio."
+      ],
+      "nota": "Grand va antes del sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "C'est un petit chien.",
+      "es": "Es un perro pequeño.",
+      "es_alt": [
+        "Es un pequeño perro."
+      ],
+      "nota": "Petit se sitúa antes del sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux devenir médecin.",
+      "es": "Quiero hacerme médico.",
+      "es_alt": [
+        "Quiero convertirme en médico."
+      ],
+      "nota": "Devenir indica transformación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il faut rester calme.",
+      "es": "Hay que quedarse tranquilo.",
+      "es_alt": [
+        "Es necesario permanecer calmado."
+      ],
+      "nota": "Rester expresa permanencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu sembles paraître fatigué.",
+      "es": "Tú pareces estar cansado.",
+      "es_alt": [
+        "Pareces cansado."
+      ],
+      "nota": "Paraître denota apariencia.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je dois être ponctuel.",
+      "es": "Debo ser puntual.",
+      "es_alt": [
+        "Tengo que ser puntual."
+      ],
+      "nota": "Être conecta sujeto con atributo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ce quartier est calme.",
+      "es": "Este barrio es tranquilo.",
+      "es_alt": [
+        "Esta zona es tranquila."
+      ],
+      "nota": "Calme describe el sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il achète un bel appartement.",
+      "es": "Él compra un hermoso apartamento.",
+      "es_alt": [
+        "Él adquiere un piso bonito."
+      ],
+      "nota": "Bel se usa ante vocal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est un nouvel an.",
+      "es": "Es un año nuevo.",
+      "es_alt": [
+        "Se trata de un año nuevo."
+      ],
+      "nota": "Nouvel se usa ante vocal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est un vieil ami.",
+      "es": "Es un viejo amigo.",
+      "es_alt": [
+        "Se trata de un amigo antiguo."
+      ],
+      "nota": "Vieil se emplea ante vocal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est un exercice difficile.",
+      "es": "Es un ejercicio difícil.",
+      "es_alt": [
+        "Se trata de un ejercicio complejo."
+      ],
+      "nota": "Difficile va después del sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est une règle facile.",
+      "es": "Es una regla fácil.",
+      "es_alt": [
+        "Es una norma sencilla."
+      ],
+      "nota": "Facile califica al sustantivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "C'est une solution simple.",
+      "es": "Es una solución simple.",
+      "es_alt": [
+        "Es una respuesta sencilla."
+      ],
+      "nota": "Simple va pospuesto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' (devenir)",
+      "frase_con_hueco": "Je ___ prudent.",
+      "infinitivo": "devenir",
+      "palabra_objetivo": "deviens",
+      "solucion": "Je deviens prudent.",
+      "solucion_es": "Me vuelvo prudente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de devenir con je."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (rester)",
+      "frase_con_hueco": "Tu ___ ici.",
+      "infinitivo": "rester",
+      "palabra_objetivo": "restes",
+      "solucion": "Tu restes ici.",
+      "solucion_es": "Te quedas aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de rester con tu."
+    },
+    {
+      "prompt": "Conjuga para 'il' (devenir)",
+      "frase_con_hueco": "Il ___ célèbre.",
+      "infinitivo": "devenir",
+      "palabra_objetivo": "devient",
+      "solucion": "Il devient célèbre.",
+      "solucion_es": "Él se vuelve famoso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de devenir con il."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (rester)",
+      "frase_con_hueco": "Nous ___ prudents.",
+      "infinitivo": "rester",
+      "palabra_objetivo": "restons",
+      "solucion": "Nous restons prudents.",
+      "solucion_es": "Nos quedamos prudentes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de rester con nous."
+    },
+    {
+      "prompt": "Conjuga para 'vous' (devenir)",
+      "frase_con_hueco": "Vous ___ sages.",
+      "infinitivo": "devenir",
+      "palabra_objetivo": "devenez",
+      "solucion": "Vous devenez sages.",
+      "solucion_es": "Os volvéis prudentes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de devenir con vous."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "C'est un beau paysage.",
+      "orden": "Cambia a plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Ce sont de beaux paysages.",
+      "solucion_es": "Son paisajes hermosos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Beau cambia a beaux en plural.",
+      "version_nativa": "Ce sont de beaux paysages.",
+      "version_nativa_es": "Son paisajes hermosos."
+    },
+    {
+      "base": "Il achète un nouveau projet.",
+      "orden": "Cambia a plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Il achète de nouveaux projets.",
+      "solucion_es": "Él compra proyectos nuevos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Nouveau cambia a nouveaux en plural.",
+      "version_nativa": "Il achète de nouveaux projets.",
+      "version_nativa_es": "Él compra proyectos nuevos."
+    },
+    {
+      "base": "Je deviens prudent.",
+      "orden": "Cambia el sujeto a nous",
+      "etiqueta": "Persona singular → Persona plural",
+      "solucion": "Nous devenons prudents.",
+      "solucion_es": "Nos volvemos prudentes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de verbo y adjetivo.",
+      "version_nativa": "Nous devenons prudents.",
+      "version_nativa_es": "Nos volvemos prudentes."
+    },
+    {
+      "base": "Tu restes calme.",
+      "orden": "Cambia el sujeto a ils",
+      "etiqueta": "Persona singular → Persona plural",
+      "solucion": "Ils restent calmes.",
+      "solucion_es": "Ellos se quedan tranquilos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de plural en adjetivo.",
+      "version_nativa": "Ils restent calmes.",
+      "version_nativa_es": "Ellos se quedan tranquilos."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Me vuelvo prudente",
+          "pista_es": "je",
+          "solucion": "Je deviens prudent.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Te vuelves prudente",
+          "pista_es": "tu",
+          "solucion": "Tu deviens prudent.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nos quedamos tranquilos",
+          "pista_es": "nous",
+          "solucion": "Nous restons calmes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Os quedáis tranquilos",
+          "pista_es": "vous",
+          "solucion": "Vous restez calmes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas sobre tus nuevos proyectos y cómo te sientes en el nuevo entorno.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Describe tu nuevo proyecto usando un adjetivo antepuesto.",
+        "keywords": [
+          "nouveau",
+          "projet"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica que te mantienes tranquilo.",
+        "keywords": [
+          "rester",
+          "calme"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona que te estás volviendo experto.",
+        "keywords": [
+          "devenir"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Comment est ton nouveau projet ?",
+    "turnos_locales": [
+      "C'est un nouveau projet très intéressant.",
+      "Je dois rester calme face aux difficultés.",
+      "Au revoir et à bientôt !"
+    ],
+    "ejemplo_nativo": "C'est un beau projet et je reste calme.",
+    "ejemplo_nativo_es": "Es un proyecto hermoso y me mantengo tranquilo."
+  },
+  "nodos": [
+    {
+      "id": "fr-u28-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u28-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u28-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u28-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u28-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas sobre tus nuevos proyectos y cómo te sientes en el nuevo entorno.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Describe tu nuevo proyecto usando un adjetivo antepuesto.",
+            "keywords": [
+              "nouveau",
+              "projet"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica que te mantienes tranquilo.",
+            "keywords": [
+              "rester",
+              "calme"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona que te estás volviendo experto.",
+            "keywords": [
+              "devenir"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Comment est ton nouveau projet ?",
+        "turnos_locales": [
+          "C'est un nouveau projet très intéressant.",
+          "Je dois rester calme face aux difficultés.",
+          "Au revoir et à bientôt !"
+        ],
+        "ejemplo_nativo": "C'est un beau projet et je reste calme.",
+        "ejemplo_nativo_es": "Es un proyecto hermoso y me mantengo tranquilo."
+      }
+    }
+  ]
+}

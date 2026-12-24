@@ -1,0 +1,708 @@
+{
+  "id": "cs-u32",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 32: La regla de la 2ª posición en pasado",
+  "titulo_i18n": {
+    "es": "Unidad 32: La regla de la 2ª posición en pasado",
+    "en": "Unit 32: The 2nd Position Rule in Past Tense",
+    "cs": "Jednotka 32: Pravidlo 2. pozice v minulém čase"
+  },
+  "descripcion": "Domina la segunda posición con 'jsem', 'jsi' y 'se' en pasado.",
+  "descripcion_i18n": {
+    "es": "Domina la segunda posición con 'jsem', 'jsi' y 'se' en pasado.",
+    "en": "Master the second position with 'jsem', 'jsi' and 'se' in the past.",
+    "cs": "Zvládněte 2. pozici se slovesem 'být' a zvratným 'se' v minulé čase."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Los auxiliares de pasado (jsem, jsi) y los pronombres reflexivos (se, si) nunca van al inicio de la frase. Deben colocarse estrictamente en la segunda posición lógica de la oración.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El auxiliar 'jsem' en 2.ª posición",
+        "formula": "[Sujeto/Tiempo] + [jsem/jsi] + [verbo principal en -l]",
+        "ejemplos": [
+          "Včera jsem byl doma. (Ayer estuve en casa.)",
+          "Kdy jsi přišel? (¿Cuándo viniste?)"
+        ],
+        "excepcion": "Si la frase empieza con un marcador temporal, este cuenta como primera posición."
+      },
+      {
+        "bloque": 2,
+        "titulo": "El reflexivo 'se' / 'si' en el pasado",
+        "formula": "[Sujeto/Adverbio] + [se/si] + [jsem/jsi] + [verbo]",
+        "ejemplos": [
+          "Ráno se mi chtělo spát. (Por la mañana tenía ganas de dormir.)",
+          "Koupil jsem si knihu. (Me compré un libro.)"
+        ],
+        "excepcion": "El reflexivo va siempre antes del auxiliar 'jsem'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Frases complejas y negación en pasado",
+        "formula": "ne- + [verbo pasado] (el auxiliar mantiene su 2.ª posición)",
+        "ejemplos": [
+          "Neviděl jsem tě včera. (No te vi ayer.)",
+          "Už jsem nic nechtěl. (Ya no quería nada.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "včera",
+        "funcion": "ayer",
+        "uso": "Včera jsem pracoval dlouho."
+      },
+      {
+        "palabra": "potom",
+        "funcion": "luego / después",
+        "uso": "Potom jsem šel ven."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "chtít",
+      "traduccion": "querer",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "chtěl jsem",
+          "ejemplo": "Chtěl jsem to vědět.",
+          "ejemplo_es": "Quería saberlo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "chtěl jsi",
+          "ejemplo": "Chtěl jsi jít domů.",
+          "ejemplo_es": "Querías ir a casa."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vidět",
+      "traduccion": "ver",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "viděl jsem",
+          "ejemplo": "Viděl jsem dobrý film.",
+          "ejemplo_es": "Vi una buena película."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "viděl jsi",
+          "ejemplo": "Viděl jsi to auto?",
+          "ejemplo_es": "¿Viste ese coche?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "myslet",
+      "traduccion": "pensar",
+      "ipa": "/ˈmɪ.slɛt/",
+      "aprox": "mislet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci myslet na budoucnost.",
+      "ejemplo_es": "Quiero pensar en el futuro."
+    },
+    {
+      "palabra": "kupovat",
+      "traduccion": "comprar",
+      "ipa": "/ˈku.po.vat/",
+      "aprox": "kupovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím kupovat nové jídlo.",
+      "ejemplo_es": "Tengo que comprar comida nueva."
+    },
+    {
+      "palabra": "říkat",
+      "traduccion": "decir",
+      "ipa": "/ˈřiː.kat/",
+      "aprox": "rzikat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Můžu říkat pravdu.",
+      "ejemplo_es": "Puedo decir la verdad."
+    },
+    {
+      "palabra": "přijít",
+      "traduccion": "llegar / venir",
+      "ipa": "/ˈpřɪ.jiːt/",
+      "aprox": "przıyit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci přijít včas.",
+      "ejemplo_es": "Quiero llegar a tiempo."
+    },
+    {
+      "palabra": "důležitý",
+      "traduccion": "importante",
+      "ipa": "/ˈduː.lɛ.ʒɪ.tiː/",
+      "aprox": "duleziti",
+      "categoria": "Adjetivo",
+      "genero": "masculino animado/inanimado",
+      "plural": "důležití",
+      "ejemplo": "Měl jsem důležitý úkol.",
+      "ejemplo_es": "Tenía una tarea importante."
+    },
+    {
+      "palabra": "rychlý",
+      "traduccion": "rápido",
+      "ipa": "/ˈrɪx.liː/",
+      "aprox": "rijli",
+      "categoria": "Adjetivo",
+      "genero": "masculino animado/inanimado",
+      "plural": "rychlí",
+      "ejemplo": "Byl to rychlý oběd.",
+      "ejemplo_es": "Ese fue un almuerzo rápido."
+    },
+    {
+      "palabra": "nakonec",
+      "traduccion": "al final",
+      "ipa": "/ˈna.ko.net͡s/",
+      "aprox": "nakonets",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nakonec jsem to našel.",
+      "ejemplo_es": "Al final lo encontré."
+    },
+    {
+      "palabra": "projektor",
+      "traduccion": "proyektor",
+      "ipa": "/ˈprolɛktor/",
+      "aprox": "proyektor",
+      "categoria": "Sustantivo",
+      "genero": "m. inan.",
+      "plural": "projektory",
+      "ejemplo": "Drahý projektor včera v kanceláři náhle přestal fungovat.",
+      "ejemplo_es": "El proyector caro dejó de funcionar repentinamente ayer en la oficina."
+    },
+    {
+      "palabra": "zkontrolovat",
+      "traduccion": "revisar",
+      "ipa": "/ˈskontrolovat/",
+      "aprox": "skontrolovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Technik musel včera zkontrolovat všechny elektrické kabely.",
+      "ejemplo_es": "El técnico tuvo que revisar todos los cables eléctricos ayer."
+    },
+    {
+      "palabra": "vyměnit",
+      "traduccion": "cambiar / reemplazar",
+      "ipa": "/ˈvɪmɲɛnɪt/",
+      "aprox": "vimiñet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Řemeslník včera musel vyměnit staré rozbité okno.",
+      "ejemplo_es": "El artesano tuvo que cambiar la ventana vieja rota ayer."
+    },
+    {
+      "palabra": "zásuvka",
+      "traduccion": "enchufe / cajón",
+      "ipa": "/ˈzaːsuwka/",
+      "aprox": "zázufka",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "zásuvky",
+      "ejemplo": "Nová zásuvka v kuchyni včera večer zkratovala.",
+      "ejemplo_es": "El enchufe nuevo en la cocina hizo cortocircuito anoche."
+    },
+    {
+      "palabra": "podepsat",
+      "traduccion": "firmar",
+      "ipa": "/ˈpodɛpsat/",
+      "aprox": "podepsat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ředitel včera odpoledne osobně podepsat smlouvu.",
+      "ejemplo_es": "El director firmó personalmente el contrato ayer por la tarde."
+    },
+    {
+      "palabra": "kopírka",
+      "traduccion": "fotocopiadora",
+      "ipa": "/ˈkopirːka/",
+      "aprox": "kopírka",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "kopírky",
+      "ejemplo": "Hlučná kopírka včera ráno zase zasekla papír.",
+      "ejemplo_es": "La fotocopiadora ruidosa volvió a atascar el papel ayer por la mañana."
+    },
+    {
+      "palabra": "naprogramovat",
+      "traduccion": "programar",
+      "ipa": "/naprogramovat/",
+      "aprox": "naprogramovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Programátor včera úspěšně naprogramovat nový systém.",
+      "ejemplo_es": "El programador programó con éxito el nuevo sistema ayer."
+    }
+  ],
+  "glosario_extra": {
+    "pršelo": {
+      "traduccion": "llovía",
+      "ipa": "/ˈpr̩.ʃɛ.lo/",
+      "aprox": "prshelo"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera jsem byl doma.",
+      "es": "Ayer estuve en casa.",
+      "es_alt": [
+        "Ayer me quedé en casa"
+      ],
+      "nota": "Uso clásico del auxiliar en segunda posición.",
+      "nativa": "Včera jsem zůstal doma.",
+      "nativa_es": "Ayer me quedé en casa."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ráno jsem pil kávu.",
+      "es": "Por la mañana bebí café.",
+      "es_alt": [
+        "Por la mañana tomé café"
+      ],
+      "nota": "Marcador temporal al inicio.",
+      "nativa": "Ráno jsem si dal kávu.",
+      "nativa_es": "Por la mañana me tomé un café."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Neměl jsem čas.",
+      "es": "No tuve tiempo.",
+      "es_alt": [
+        "No disponía de tiempo"
+      ],
+      "nota": "Negación con 'ne-' pegada al verbo.",
+      "nativa": "Vůbec jsem neměl čas.",
+      "nativa_es": "No tuve tiempo para nada."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To byl velký problém.",
+      "es": "Ese fue un gran problema.",
+      "es_alt": [
+        "Eso constituyó un gran problema"
+      ],
+      "nota": "Estructura de pasado con verbo ser ('být').",
+      "nativa": "Byl to obrovský problém.",
+      "nativa_es": "Fue un problema enorme."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Čekal jsem na odpověď.",
+      "es": "Esperé una respuesta.",
+      "es_alt": [
+        "Estuve esperando la respuesta"
+      ],
+      "nota": "Verbo 'čekat' con preposición 'na' + acusativo.",
+      "nativa": "Pořád jsem čekal na odpověď.",
+      "nativa_es": "Estuve esperando la respuesta todo el tiempo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Myslel jsem na tebe.",
+      "es": "Pensé en ti.",
+      "es_alt": [
+        "Estaba pensando en ti"
+      ],
+      "nota": "Verbo con preposición 'na'.",
+      "nativa": "Pořád jsem myslel na tebe.",
+      "nativa_es": "No paraba de pensar en ti."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Našel jsem klíče.",
+      "es": "Encontré las llaves.",
+      "es_alt": [
+        "Hube encontrado las llaves"
+      ],
+      "nota": "Verbo perfecto 'najít'.",
+      "nativa": "Nakonec jsem našel klíče.",
+      "nativa_es": "Al final encontré las llaves."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ztratil jsem peněženku.",
+      "es": "Perdí la cartera.",
+      "es_alt": [
+        "Hube perdido la cartera"
+      ],
+      "nota": "Uso de 'ztratit' en pasado.",
+      "nativa": "Někde jsem ztratil peněženku.",
+      "nativa_es": "Perdí la cartera en alguna parte."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Přišel jsem pozdě.",
+      "es": "Llegué tarde.",
+      "es_alt": [
+        "Vine tarde"
+      ],
+      "nota": "Movimiento con 'přijít'.",
+      "nativa": "B Bohužel jsem přišel pozdě.",
+      "nativa_es": "Por desgracia llegué tarde."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Říkal jsem to už.",
+      "es": "Ya lo había dicho.",
+      "es_alt": [
+        "Ya lo decía antes"
+      ],
+      "nota": "Aspecto imperfectivo en pasado.",
+      "nativa": "Vždyť jsem to říkal.",
+      "nativa_es": "¡Si ya lo decía yo!"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "To byl zajímavý den.",
+      "es": "Ese fue un día interesante.",
+      "es_alt": [
+        "Aquel fue un día interesante"
+      ],
+      "nota": "Adjetivo calificativo con 'být'.",
+      "nativa": "Byl to docela zajímavý den.",
+      "nativa_es": "Fue un día bastante interesante."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Měl jsem důležitý úkol.",
+      "es": "Tenía una tarea importante.",
+      "es_alt": [
+        "Hube tenido una misión importante"
+      ],
+      "nota": "Pasivo o posesivo pasado de 'mít'.",
+      "nativa": "Musel jsem vyřešit důležitý úkol.",
+      "nativa_es": "Tuve que resolver una tarea importante."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ten test byl těžký.",
+      "es": "Esa prueba fue difícil.",
+      "es_alt": [
+        "Aquel examen resultó difícil"
+      ],
+      "nota": "Sustantivo masculino inanimado.",
+      "nativa": "Zkouška byla opravdu těžká.",
+      "nativa_es": "El examen fue verdaderamente difícil."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nešel jsem ven, protože pršelo.",
+      "es": "No salí porque llovía.",
+      "es_alt": [
+        "No fui afuera debido a la lluvia"
+      ],
+      "nota": "Conector causal 'protože'.",
+      "nativa": "Zůstal jsem doma, protože pršelo.",
+      "nativa_es": "Me quedé en casa porque llovía."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nakonec jsem to našel.",
+      "es": "Al final lo encontré.",
+      "es_alt": [
+        "Por fin lo hallé"
+      ],
+      "nota": "Conector 'nakonec' en primera posición.",
+      "nativa": "Všechno jsem nakonec našel.",
+      "nativa_es": "Al final lo encontré todo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Věděl jsem to hned.",
+      "es": "Lo supe enseguida.",
+      "es_alt": [
+        "Ya lo sabía de inmediato"
+      ],
+      "nota": "Verbo 'vědět' en pasado.",
+      "nativa": "Hned jsem to věděl.",
+      "nativa_es": "Lo supe al instante."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'já' (yo) el verbo 'chtít' en pasado",
+      "frase_con_hueco": "Včera ___ to vědět.",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "jsem chtěl",
+      "solucion": "Včera jsem chtěl to vědět.",
+      "solucion_es": "Ayer quería saberlo.",
+      "soluciones_alternativas": [
+        "Včera jsem to chtěl vědět."
+      ],
+      "nota_gramatical": "El auxiliar 'jsem' va en segunda posición."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú) el verbo 'vidět' en pasado",
+      "frase_con_hueco": "___ ten film?",
+      "infinitivo": "vidět",
+      "palabra_objetivo": "Viděl jsi",
+      "solucion": "Viděl jsi ten film?",
+      "solucion_es": "¿Viste esa película?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar 'jsi' sigue al primer elemento."
+    },
+    {
+      "prompt": "Conjuga para 'já' (yo) el verbo 'mít' en pasado negativo",
+      "frase_con_hueco": "___ čas.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "Neměl jsem",
+      "solucion": "Neměl jsem čas.",
+      "solucion_es": "No tuve tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación se une al verbo y el auxiliar mantiene su puesto."
+    },
+    {
+      "prompt": "Conjuga para 'já' (yo) el verbo 'myslet' en pasado",
+      "frase_con_hueco": "Ráno ___ na tebe.",
+      "infinitivo": "myslet",
+      "palabra_objetivo": "jsem myslel",
+      "solucion": "Ráno jsem myslel na tebe.",
+      "solucion_es": "Por la mañana pensé en ti.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Ráno' ocupa la 1.ª posición."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú) el verbo 'přijít' en pasado",
+      "frase_con_hueco": "Proč ___ pozdě?",
+      "infinitivo": "přijít",
+      "palabra_objetivo": "jsi přišel",
+      "solucion": "Proč jsi přišel pozdě?",
+      "solucion_es": "¿Por qué llegaste tarde?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tras la partícula interrogativa 'proč' va el auxiliar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Včera jsem byl doma.",
+      "orden": "Cambia la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Včera jsem nebyl doma.",
+      "solucion_es": "Ayer no estuve en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El prefijo 'ne-' se añade al verbo principal.",
+      "version_nativa": "Včera jsem doma nebyl.",
+      "version_nativa_es": "Ayer no estuve en casa (énfasis)."
+    },
+    {
+      "base": "Viděl jsem ten film.",
+      "orden": "Pasa la frase a la persona 'ty' (tú)",
+      "etiqueta": "Já → Ty",
+      "solucion": "Viděl jsi ten film?",
+      "solucion_es": "¿Viste esa película?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambia 'jsem' por 'jsi'.",
+      "version_nativa": "Ty jsi viděl ten film?",
+      "version_nativa_es": "¿Tú viste esa película?"
+    },
+    {
+      "base": "Měl jsem čas.",
+      "orden": "Pasa la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neměl jsem čas.",
+      "solucion_es": "No tuve tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa 'neměl jsem'.",
+      "version_nativa": "Vůbec jsem neměl čas.",
+      "version_nativa_es": "No tuve tiempo en absoluto."
+    },
+    {
+      "base": "Našel jsem klíče.",
+      "orden": "Cambia el orden poniendo el objeto al inicio",
+      "etiqueta": "Cambio de tópico",
+      "solucion": "Klíče jsem našel.",
+      "solucion_es": "Las llaves las encontré.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Klíče' pasa a la primera posición y 'jsem' sigue siendo la segunda.",
+      "version_nativa": "Ty klíče jsem našel.",
+      "version_nativa_es": "Esas llaves las encontré yo."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad:",
+      "pasos": [
+        {
+          "prompt_es": "Estuve en casa.",
+          "pista_es": "já - afirmar",
+          "solucion": "Byl jsem doma.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No estuve en casa.",
+          "pista_es": "negativo",
+          "solucion": "Nebyl jsem doma.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Estuviste en casa?",
+          "pista_es": "ty - pregunta",
+          "solucion": "Byl jsi doma?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No estuviste en casa.",
+          "pista_es": "ty - negativo",
+          "solucion": "Nebyl jsi doma.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un amigo sobre lo que hicisteis ayer y los pequeños problemas que tuvisteis.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que ayer estuviste en casa.",
+        "keywords": [
+          "včera",
+          "byl jsem",
+          "doma"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Comenta que no tuviste tiempo.",
+        "keywords": [
+          "čas",
+          "neměl jsem"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Añade que al final encontraste las llaves.",
+        "keywords": [
+          "nakonec",
+          "našel jsem"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Co jsi včera dělat?",
+    "turnos_locales": [
+      "Včera jsem byl doma.",
+      "Neměl jsem vůbec čas.",
+      "Nakonec jsem ale našel klíče!"
+    ],
+    "ejemplo_nativo": "Včera jsem byl celý den doma, protože jsem neměl čas, ale nakonec jsem našel ztracené klíče.",
+    "ejemplo_nativo_es": "Ayer estuve todo el día en casa porque no tenía tiempo, pero al final encontré las llaves perdidas."
+  },
+  "nodos": [
+    {
+      "id": "cs-u32-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u32-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u32-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u32-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u32-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un amigo sobre lo que hicisteis ayer y los pequeños problemas que tuvisteis.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que ayer estuviste en casa.",
+            "keywords": [
+              "včera",
+              "byl jsem",
+              "doma"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Comenta que no tuviste tiempo.",
+            "keywords": [
+              "čas",
+              "neměl jsem"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Añade que al final encontraste las llaves.",
+            "keywords": [
+              "nakonec",
+              "našel jsem"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Co jsi včera dělat?",
+        "turnos_locales": [
+          "Včera jsem byl doma.",
+          "Neměl jsem vůbec čas.",
+          "Nakonec jsem ale našel klíče!"
+        ],
+        "ejemplo_nativo": "Včera jsem byl celý den doma, protože jsem neměl čas, ale nakonec jsem našel ztracené klíče.",
+        "ejemplo_nativo_es": "Ayer estuve todo el día en casa porque no tenía tiempo, pero al final encontré las llaves perdidas."
+      }
+    }
+  ]
+}

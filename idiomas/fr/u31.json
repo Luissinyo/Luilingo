@@ -1,0 +1,738 @@
+{
+  "id": "fr-u31",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 31: Passé composé I: verbos con avoir",
+  "titulo_i18n": {
+    "es": "Unidad 31: Passé composé I: verbos con avoir",
+    "en": "Unit 31: Passé composé I: verbs with avoir",
+    "cs": "Jednotka 31: Passé composé I: slovesa s avoir"
+  },
+  "descripcion": "Domina el pasado compuesto francés combinando el auxiliar avoir con participios regulares.",
+  "descripcion_i18n": {
+    "es": "Domina el pasado compuesto francés combinando el auxiliar avoir con participios regulares.",
+    "en": "Master the French compound past by combining the auxiliary avoir with regular participles.",
+    "cs": "Zvládněte francouzský složený minulý čas pomocí pomocného slovesa avoir."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El passé composé se forma con el presente del auxiliar avoir seguido del participio pasado del verbo principal. Para los verbos regulares en -er, el participio cambia la terminación a -é (ej. parlé).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación básica con Avoir",
+        "formula": "Sujeto + aie/as/a/avons/avez/ont + participio (-é)",
+        "ejemplos": [
+          "J'ai parlé (Yo he hablado)",
+          "Tu as mangé (Tú has comido)"
+        ],
+        "excepcion": "La j' se elide obligatoriamente ante vocal o h muda."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Participios en -i",
+        "formula": "Sujeto + auxiliar avoir + verbo en -ir (terminado en -i)",
+        "ejemplos": [
+          "Il a fini (Él ha terminado)",
+          "Nous avons choisi (Nosotros hemos elegido)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Negación en Passé Composé",
+        "formula": "Sujeto + ne + auxiliar avoir + pas + participio",
+        "ejemplos": [
+          "Je n'ai pas parlé (No he hablado)",
+          "Elle n'a pas fini (Ella no ha terminado)"
+        ],
+        "excepcion": "El ne/n' y el pas envuelven estrictamente al verbo auxiliar, nunca al participio."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hier",
+        "funcion": "ayer",
+        "uso": "Hier, j'ai parlé avec lui."
+      },
+      {
+        "palabra": "déjà",
+        "funcion": "ya",
+        "uso": "Tu as déjà mangé ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "parler",
+      "traduccion": "hablar",
+      "tiempo": "Passé composé",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "j'ai parlé",
+          "ejemplo": "J'ai parlé toute la journée.",
+          "ejemplo_es": "He hablado todo el día."
+        },
+        {
+          "persona": "Tú",
+          "forma": "tu as parlé",
+          "ejemplo": "Tu as parlé avec le directeur.",
+          "ejemplo_es": "Has hablado con el director."
+        },
+        {
+          "persona": "Él / Ella",
+          "forma": "il / elle a parlé",
+          "ejemplo": "Elle a parlé clairement.",
+          "ejemplo_es": "Ella ha hablado claramente."
+        }
+      ]
+    },
+    {
+      "infinitivo": "finir",
+      "traduccion": "terminar",
+      "tiempo": "Passé composé",
+      "formas": [
+        {
+          "persona": "Yo",
+          "forma": "j'ai fini",
+          "ejemplo": "J'ai fini mon travail.",
+          "ejemplo_es": "He terminado mi trabajo."
+        },
+        {
+          "persona": "Nosotros",
+          "forma": "nous avons fini",
+          "ejemplo": "Nous avons fini à l'heure.",
+          "ejemplo_es": "Hemos terminado a tiempo."
+        },
+        {
+          "persona": "Ellos",
+          "forma": "ils ont fini",
+          "ejemplo": "Ils ont fini le dossier.",
+          "ejemplo_es": "Han terminado el expediente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hier",
+      "traduccion": "ayer",
+      "ipa": "/jɛʁ/",
+      "aprox": "ier",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'ai acheté du pain hier.",
+      "ejemplo_es": "Compré pan ayer."
+    },
+    {
+      "palabra": "rapport",
+      "traduccion": "informe",
+      "ipa": "/ʁa.pɔʁ/",
+      "aprox": "rapóʁ",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "rapports",
+      "ejemplo": "J'ai rédigé le rapport.",
+      "ejemplo_es": "He redactado el informe."
+    },
+    {
+      "palabra": "mandat",
+      "traduccion": "giro postal / mandato",
+      "ipa": "/mɑ̃da/",
+      "aprox": "manda",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "mandats",
+      "ejemplo": "Il a signé le mandat avant de partir.",
+      "ejemplo_es": "Él firmó el giro postal antes de irse."
+    },
+    {
+      "palabra": "valider",
+      "traduccion": "validar",
+      "ipa": "/va.li.de/",
+      "aprox": "validé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous pouvez valider ce document dès maintenant.",
+      "ejemplo_es": "Usted puede validar este documento desde ahora."
+    },
+    {
+      "palabra": "avant-hier",
+      "traduccion": "anteayer",
+      "ipa": "/a.vɑ̃.tjɛʁ/",
+      "aprox": "avant-tier",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous avons terminé ce projet avant-hier.",
+      "ejemplo_es": "Nosotros terminamos este proyecto anteayer."
+    },
+    {
+      "palabra": "tamponner",
+      "traduccion": "poner un sello / estampar",
+      "ipa": "/tɑ̃.pɔ.ne/",
+      "aprox": "taponé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "L'agent a tamponner ce formulaire officiel.",
+      "ejemplo_es": "El agente ha sellado este formulario oficial."
+    },
+    {
+      "palabra": "disque dur",
+      "traduccion": "disco duro",
+      "ipa": "/disk dyʁ/",
+      "aprox": "disk dur",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "disques durs",
+      "ejemplo": "Ils ont sauvegardé les fichiers sur le disque dur.",
+      "ejemplo_es": "Ellos han guardado los archivos en el disco duro."
+    },
+    {
+      "palabra": "trombones",
+      "traduccion": "clips (de papel)",
+      "ipa": "/tʁɔ̃.bɔn/",
+      "aprox": "trombon",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "trombones",
+      "ejemplo": "Tu as trouvé les trombones dans le tiroir.",
+      "ejemplo_es": "Tú has encontrado los clips en el cajón."
+    },
+    {
+      "palabra": "expédier",
+      "traduccion": "expedir / enviar",
+      "ipa": "/ɛks.pe.dje/",
+      "aprox": "ekspedié",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "On a décidé d'expédier le colis ce matin.",
+      "ejemplo_es": "Hemos decidido enviar el paquete esta mañana."
+    },
+    {
+      "palabra": "récemment",
+      "traduccion": "recientemente",
+      "ipa": "/ʁe.sa.mɑ̃/",
+      "aprox": "resamán",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle a publié un article récemment.",
+      "ejemplo_es": "Ella ha publicado un artículo recientemente."
+    },
+    {
+      "palabra": "bouleverser",
+      "traduccion": "conmover / trastornar",
+      "ipa": "/bul.vɛʁ.se/",
+      "aprox": "bul-ver-sé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vous allez bouleverser toute l'organisation.",
+      "ejemplo_es": "Van a trastornar toda la organización."
+    },
+    {
+      "palabra": "désormais",
+      "traduccion": "a partir de ahora / en adelante",
+      "ipa": "/de.zɔʁ.mɛ/",
+      "aprox": "de-zor-mé",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il a désormais plus de responsabilités au bureau.",
+      "ejemplo_es": "A partir de ahora tiene más responsabilidades en la oficina."
+    },
+    {
+      "palabra": "souligner",
+      "traduccion": "subrayar / destacar",
+      "ipa": "/su.li.ɲe/",
+      "aprox": "su-li-ñé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu viens de souligner un détail très important.",
+      "ejemplo_es": "Acabas de subrayar un detalle muy importante."
+    },
+    {
+      "palabra": "par conséquent",
+      "traduccion": "por consiguiente",
+      "ipa": "/paʁ kɔ̃.se.kɑ̃/",
+      "aprox": "par con-se-kán",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle a raté son train et, par conséquent, elle a manqué la réunion.",
+      "ejemplo_es": "Perdió su tren y, por consiguiente, faltó a la reunión."
+    },
+    {
+      "palabra": "approfondir",
+      "traduccion": "profundizar",
+      "ipa": "/a.pʁɔ.fɔ̃.diʁ/",
+      "aprox": "a-pro-fon-dir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous devons approfondir cette question.",
+      "ejemplo_es": "Debemos profundizar esta cuestión."
+    },
+    {
+      "palabra": "néanmoins",
+      "traduccion": "no obstante / sin embargo",
+      "ipa": "/ne.ɑ̃.mwɛ̃/",
+      "aprox": "ne-án-muán",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il a rencontré des obstacles, mais il a néanmoins réussi.",
+      "ejemplo_es": "Encontró obstáculos, pero no obstante tuvo éxito."
+    }
+  ],
+  "glosario_extra": {
+    "pain": {
+      "traduccion": "pan",
+      "ipa": "/pɛ̃/",
+      "aprox": "pá"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'ai parlé hier.",
+      "es": "Hablé ayer.",
+      "es_alt": [
+        "He hablado ayer."
+      ],
+      "nota": "Pasado compuesto con avoir y participio en -é.",
+      "nativa": "J'ai discuté hier.",
+      "nativa_es": "Estuve charlando ayer."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu as préparé le dossier.",
+      "es": "Has preparado el expediente.",
+      "es_alt": [
+        "Preparaste el expediente."
+      ],
+      "nota": "Uso de prépare con auxiliar avoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il a payé la facture.",
+      "es": "Él ha pagado la factura.",
+      "es_alt": [
+        "Pagó la factura."
+      ],
+      "nota": "Contracción de la con facture.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous avons signé le contrat.",
+      "es": "Hemos firmado el contrato.",
+      "es_alt": [
+        "Firmamos el contrato."
+      ],
+      "nota": "Enlace (liaison) opcional en nous avons.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous avez envoyé un message.",
+      "es": "Habéis enviado un mensaje.",
+      "es_alt": [
+        "Ustedes han enviado un mensaje."
+      ],
+      "nota": "Participio de envoyer.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai fini le travail.",
+      "es": "He terminado el trabajo.",
+      "es_alt": [
+        "Terminé el trabajo."
+      ],
+      "nota": "Verbo de segundo grupo terminado en -i.",
+      "nativa": "J'ai tout fini.",
+      "nativa_es": "Lo he terminado todo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu as appelé le client.",
+      "es": "Has llamado al cliente.",
+      "es_alt": [
+        "Llamaste al cliente."
+      ],
+      "nota": "Participio de appeler.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle a organisé une réunion.",
+      "es": "Ella ha organizado una reunión.",
+      "es_alt": [
+        "Organizó una reunión."
+      ],
+      "nota": "Uso del artículo indefinido une.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous avons validé le projet.",
+      "es": "Hemos validado el proyecto.",
+      "es_alt": [
+        "Validamos el proyecto."
+      ],
+      "nota": "Participio regular en -é.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ils ont rédigé le rapport.",
+      "es": "Ellos han redactado el informe.",
+      "es_alt": [
+        "Redactaron el informe."
+      ],
+      "nota": "Participio de rédiger.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je n'ai pas parlé.",
+      "es": "No he hablado.",
+      "es_alt": [
+        "No hablé."
+      ],
+      "nota": "Estructura de negación ne... pas envolviendo el auxiliar.",
+      "nativa": "J'ai rien dit.",
+      "nativa_es": "No he dicho nada."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu n'as pas fini le dossier.",
+      "es": "No has terminado el expediente.",
+      "es_alt": [
+        "No terminaste el expediente."
+      ],
+      "nota": "Negación con verbo en -ir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il n'a pas payé la facture.",
+      "es": "Él no ha pagado la factura.",
+      "es_alt": [
+        "Él no pagó la factura."
+      ],
+      "nota": "Elisión de ne ante a (n'a).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous n'avons pas signé.",
+      "es": "No hemos firmado.",
+      "es_alt": [
+        "No firmamos."
+      ],
+      "nota": "Negación plural con contracción.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous n'avez pas envoyé le message.",
+      "es": "No habéis enviado el mensaje.",
+      "es_alt": [
+        "Ustedes no han enviado el mensaje."
+      ],
+      "nota": "Negación formal plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elles n'ont pas organisé la réunion.",
+      "es": "Ellas no han organizado la reunión.",
+      "es_alt": [
+        "Ellas no organizaron la reunión."
+      ],
+      "nota": "Negación con elles ont.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'Yo' (parler)",
+      "frase_con_hueco": "J'___ parlé hier.",
+      "infinitivo": "parler",
+      "palabra_objetivo": "ai",
+      "solucion": "J'ai parlé hier.",
+      "solucion_es": "Hablé ayer.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir conjugado en primera persona."
+    },
+    {
+      "prompt": "Conjuga para 'Tú' (finir)",
+      "frase_con_hueco": "Tu ___ fini le travail.",
+      "infinitivo": "finir",
+      "palabra_objetivo": "as",
+      "solucion": "Tu as fini le travail.",
+      "solucion_es": "Has terminado el trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir en segunda persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'Él' (payer)",
+      "frase_con_hueco": "Il ___ payé la facture.",
+      "infinitivo": "payer",
+      "palabra_objetivo": "a",
+      "solucion": "Il a payé la facture.",
+      "solucion_es": "Él ha pagado la factura.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir en tercera persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'Nosotros' (signer)",
+      "frase_con_hueco": "Nous ___ signé le contrat.",
+      "infinitivo": "signer",
+      "palabra_objetivo": "avons",
+      "solucion": "Nous avons signé le contrat.",
+      "solucion_es": "Hemos firmado el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir en primera persona plural."
+    },
+    {
+      "prompt": "Conjuga para 'Vosotros' (envoyer)",
+      "frase_con_hueco": "Vous ___ envoyé un message.",
+      "infinitivo": "envoyer",
+      "palabra_objetivo": "avez",
+      "solucion": "Vous avez envoyé un message.",
+      "solucion_es": "Habéis enviado un mensaje.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir en segunda persona plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'ai parlé hier.",
+      "orden": "Pasa la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'ai pas parlé hier.",
+      "solucion_es": "No hablé ayer.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Colocación de ne... pas alrededor del auxiliar.",
+      "version_nativa": "J'ai rien dit hier.",
+      "version_nativa_es": "No dije nada ayer."
+    },
+    {
+      "base": "Tu as fini le dossier.",
+      "orden": "Pasa la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu n'as pas fini le dossier.",
+      "solucion_es": "No has terminado el expediente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elisión obligatoria en n'as.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il a payé la facture.",
+      "orden": "Pasa la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Il n'a pas payé la facture.",
+      "solucion_es": "Él no ha pagado la factura.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación estándar con auxiliar.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Nous avons signé le contrat.",
+      "orden": "Pasa la frase a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nous n'avons pas signé le contrat.",
+      "solucion_es": "No hemos firmado el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con primera persona plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "He hablado con el cliente.",
+          "pista_es": "j'ai + parler",
+          "solucion": "J'ai parlé avec le client.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No he hablado con el cliente.",
+          "pista_es": "ne... pas",
+          "solucion": "Je n'ai pas parlé avec le client.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Has terminado el trabajo.",
+          "pista_es": "tu as + finir",
+          "solucion": "Tu as fini le travail.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No has terminado el trabajo.",
+          "pista_es": "ne... pas",
+          "solucion": "Tu n'as pas fini le travail.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un colega sobre las tareas completadas en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirma que has hablado con el cliente ayer.",
+        "keywords": [
+          "j'ai parlé",
+          "hier"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que ya has terminado el expediente.",
+        "keywords": [
+          "j'ai fini",
+          "dossier"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona que no has firmado el contrato todavía.",
+        "keywords": [
+          "pas signé",
+          "contrat"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Qu'est-ce que tu as fait au bureau hier ?",
+    "turnos_locales": [
+      "J'ai parlé avec le client.",
+      "J'ai fini le dossier.",
+      "À bientôt !"
+    ],
+    "ejemplo_nativo": "J'ai parlé avec le client hier et j'ai fini le dossier ce matin.",
+    "ejemplo_nativo_es": "Hablé con el cliente ayer y terminé el expediente esta mañana."
+  },
+  "nodos": [
+    {
+      "id": "fr-u31-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u31-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u31-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u31-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u31-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un colega sobre las tareas completadas en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Confirma que has hablado con el cliente ayer.",
+            "keywords": [
+              "j'ai parlé",
+              "hier"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que ya has terminado el expediente.",
+            "keywords": [
+              "j'ai fini",
+              "dossier"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona que no has firmado el contrato todavía.",
+            "keywords": [
+              "pas signé",
+              "contrat"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Qu'est-ce que tu as fait au bureau hier ?",
+        "turnos_locales": [
+          "J'ai parlé avec le client.",
+          "J'ai fini le dossier.",
+          "À bientôt !"
+        ],
+        "ejemplo_nativo": "J'ai parlé avec le client hier et j'ai fini le dossier ce matin.",
+        "ejemplo_nativo_es": "Hablé con el cliente ayer y terminé el expediente esta mañana."
+      }
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "id": "cs-u28",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 28: Superlativos y dar tu opinión",
+  "titulo_i18n": {
+    "es": "Unidad 28: Superlativos y dar tu opinión",
+    "en": "Unit 28: Superlatives and Expressing Opinions",
+    "cs": "Jednotka 28: Superlativy a vyjadřování názoru"
+  },
+  "descripcion": "Aprende a formar superlativos con nej- y a expresar opiniones con tacto.",
+  "descripcion_i18n": {
+    "es": "Aprende a formar superlativos con nej- y a expresar opiniones con tacto.",
+    "en": "Learn to form superlatives with nej- and politely express opinions.",
+    "cs": "Naučte se tvořit superlativy s nej- a vyjadřovat názor s taktem."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "El superlativo en checo se forma añadiendo el prefijo nej- al adjetivo y manteniendo el sufijo (ej. nejlepší). Para dar opiniones, se usan verbos como věřit (creer), souhlasit (estar de acuerdo) y zdát se (parecer).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación de superlativos",
+        "formula": "nej- + adjetivo",
+        "ejemplos": [
+          "Největší dům je tady. (La casa más grande está aquí.)",
+          "Nejlepší auto stojí venku. (El mejor coche está afuera.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Verbos de opinión y creencia",
+        "formula": "věřím / souhlasím / zdá se",
+        "ejemplos": [
+          "Já tomu věřím. (Yo creo en eso.)",
+          "Souhlasím s tebou. (Estoy de acuerdo contigo.)"
+        ],
+        "excepcion": "El verbo souhlasit rige el caso instrumental (s + instrumental)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Opiniones complejas",
+        "formula": "Zdá se, že + oración",
+        "ejemplos": [
+          "Zdá se, že je to nejlepší volba. (Parece que es la mejor opción.)",
+          "Nevěřím tomu. (No creo eso.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "například",
+        "funcion": "por ejemplo",
+        "uso": "Nejlepší město je, například, Praha."
+      },
+      {
+        "palabra": "podle mě",
+        "funcion": "en mi opinión",
+        "uso": "Podle mě je to nejlepší."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "věřit",
+      "traduccion": "creer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "věřím",
+          "ejemplo": "Já tomu věřím.",
+          "ejemplo_es": "Yo creo en eso."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "věříš",
+          "ejemplo": "Věříš tomu?",
+          "ejemplo_es": "¿Crees en eso?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "věří",
+          "ejemplo": "Ona mi věří.",
+          "ejemplo_es": "Ella me cree."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "věříme",
+          "ejemplo": "Věříme v úspěch.",
+          "ejemplo_es": "Creemos en el éxito."
+        },
+        {
+          "persona": "Vy (vosotros/ustedes)",
+          "forma": "věříte",
+          "ejemplo": "Věříte tomu?",
+          "ejemplo_es": "¿Creéis en eso?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "věří",
+          "ejemplo": "Oni mi nevěří.",
+          "ejemplo_es": "Ellos no me creen."
+        }
+      ]
+    },
+    {
+      "infinitivo": "souhlasit",
+      "traduccion": "estar de acuerdo",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "souhlasím",
+          "ejemplo": "Souhlasím s tebou.",
+          "ejemplo_es": "Estoy de acuerdo contigo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "souhlasíš",
+          "ejemplo": "Souhlasíš s tím?",
+          "ejemplo_es": "¿Estás de acuerdo con eso?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "souhlasí",
+          "ejemplo": "Ona s tím nesouhlasí.",
+          "ejemplo_es": "Ella no está de acuerdo con eso."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "souhlasíme",
+          "ejemplo": "Souhlasíme s plánem.",
+          "ejemplo_es": "Estamos de acuerdo con el plan."
+        },
+        {
+          "persona": "Vy (vosotros/ustedes)",
+          "forma": "souhlasíte",
+          "ejemplo": "Souhlasíte s tím?",
+          "ejemplo_es": "¿Estáis de acuerdo con eso?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "souhlasí",
+          "ejemplo": "Oni souhlasí.",
+          "ejemplo_es": "Ellos están de acuerdo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "nejlepší",
+      "traduccion": "el mejor",
+      "ipa": "/ˈnɛjbɛrʃiː/",
+      "aprox": "néibershi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejlepší film je tento.",
+      "ejemplo_es": "La mejor película es esta."
+    },
+    {
+      "palabra": "největší",
+      "traduccion": "el más grande",
+      "ipa": "/ˈnɛjvɛtʃiː/",
+      "aprox": "néivetchi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Největší dům je starý.",
+      "ejemplo_es": "La casa más grande es vieja."
+    },
+    {
+      "palabra": "nejdražší",
+      "traduccion": "el más caro",
+      "ipa": "/ˈnɛjdraʃiː/",
+      "aprox": "néidrashi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejdražší auto je červené.",
+      "ejemplo_es": "El coche más caro es rojo."
+    },
+    {
+      "palabra": "nejlevnější",
+      "traduccion": "el más barato",
+      "ipa": "/ˈnɛjlɛvnɛrʃiː/",
+      "aprox": "néilevnershi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejlevnější telefon je malý.",
+      "ejemplo_es": "El teléfono más barato es pequeño."
+    },
+    {
+      "palabra": "nejstarší",
+      "traduccion": "el más viejo / el mayor",
+      "ipa": "/ˈnɛjstarʃiː/",
+      "aprox": "néistarshi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejstarší strom stojí v lese.",
+      "ejemplo_es": "El árbol más viejo está en el bosque."
+    },
+    {
+      "palabra": "nejmladší",
+      "traduccion": "el más joven",
+      "ipa": "/ˈnɛjmladʃiː/",
+      "aprox": "néimladshi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nejmladší syn hraje tenis.",
+      "ejemplo_es": "El hijo menor juega al tenis."
+    },
+    {
+      "palabra": "volba",
+      "traduccion": "elección / opción",
+      "ipa": "/ˈvolba/",
+      "aprox": "vólba",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "volby",
+      "ejemplo": "Volba je velmi těžká.",
+      "ejemplo_es": "La elección es muy difícil."
+    },
+    {
+      "palabra": "věřit",
+      "traduccion": "creer",
+      "ipa": "/ˈvjɛrɪt/",
+      "aprox": "viérit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Věřit tomu je snadné.",
+      "ejemplo_es": "Creer en eso es fácil."
+    },
+    {
+      "palabra": "souhlasit",
+      "traduccion": "estar de acuerdo",
+      "ipa": "/ˈsouhlasɪt/",
+      "aprox": "sóuhlasit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Souhlasit s ním je správné.",
+      "ejemplo_es": "Estar de acuerdo con él es correcto."
+    },
+    {
+      "palabra": "zdát se",
+      "traduccion": "parecer",
+      "ipa": "/ˈzdat sɛ/",
+      "aprox": "zdat se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zdát se unavený je normální.",
+      "ejemplo_es": "Parecer cansado es normal."
+    },
+    {
+      "palabra": "názor",
+      "traduccion": "opinión",
+      "ipa": "/ˈnaːzor/",
+      "aprox": "názor",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "názory",
+      "ejemplo": "Názor je velmi zajímavý.",
+      "ejemplo_es": "La opinión es muy interesante."
+    },
+    {
+      "palabra": "pravda",
+      "traduccion": "verdad",
+      "ipa": "/ˈpravda/",
+      "aprox": "pravda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pravdy",
+      "ejemplo": "Pravda je tady jasná.",
+      "ejemplo_es": "La verdad está clara aquí."
+    },
+    {
+      "palabra": "omyl",
+      "traduccion": "error / equivocación",
+      "ipa": "/ˈomɪl/",
+      "aprox": "ómil",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "omyly",
+      "ejemplo": "Omyl je velký.",
+      "ejemplo_es": "El error es grande."
+    },
+    {
+      "palabra": "jistota",
+      "traduccion": "certeza / seguridad",
+      "ipa": "/ˈjistota/",
+      "aprox": "yistota",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "jistoty",
+      "ejemplo": "Jistota je důležitá.",
+      "ejemplo_es": "La seguridad es importante."
+    },
+    {
+      "palabra": "určitě",
+      "traduccion": "seguro / ciertamente",
+      "ipa": "/ˈurtʃitɛ/",
+      "aprox": "úrchite",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Určitě je to nejlepší.",
+      "ejemplo_es": "Seguro que esto es lo mejor."
+    },
+    {
+      "palabra": "rozhodnutí",
+      "traduccion": "decisión",
+      "ipa": "/ˈrozhodnutí/",
+      "aprox": "rozhodnutí",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "rozhodnutí",
+      "ejemplo": "Rozhodnutí je správné.",
+      "ejemplo_es": "La decisión es correcta."
+    },
+    {
+      "palabra": "myšlenka",
+      "traduccion": "pensamiento / idea",
+      "ipa": "/ˈmɪʃlɛnka/",
+      "aprox": "mishlenka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "myšlenky",
+      "ejemplo": "Myšlenka je dobrá.",
+      "ejemplo_es": "La idea es buena."
+    }
+  ],
+  "glosario_extra": {
+    "auto": {
+      "traduccion": "coche",
+      "ipa": "/ˈauto/",
+      "aprox": "auto"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Nejlepší auto je červené.",
+      "es": "El mejor coche es rojo.",
+      "es_alt": [
+        "El coche mejor es rojo."
+      ],
+      "nota": "Superlativo con nej-.",
+      "nativa": "Nejlepší je to červené auto.",
+      "nativa_es": "Lo mejor es ese coche rojo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Největší dům je starý.",
+      "es": "La casa más grande es vieja.",
+      "es_alt": [
+        "El caserón más grande es viejo."
+      ],
+      "nota": "Uso de dům (masculino inanimado).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nejdražší telefon je malý.",
+      "es": "El teléfono más caro es pequeño.",
+      "es_alt": [
+        "El móvil más caro es pequeño."
+      ],
+      "nota": "Superlativo de drahý.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nejlevnější volba je dobrá.",
+      "es": "La opción más barata es buena.",
+      "es_alt": [
+        "La elección más barata es buena."
+      ],
+      "nota": "Sustantivo volba en femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nejstarší strom stojí v lese.",
+      "es": "El árbol más viejo está en el bosque.",
+      "es_alt": [
+        "El árbol más antiguo está en el bosque."
+      ],
+      "nota": "Superlativo starý.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Já tomu věřím.",
+      "es": "Yo creo en eso.",
+      "es_alt": [
+        "Me lo creo."
+      ],
+      "nota": "Uso del verbo věřit.",
+      "nativa": "Já tomu fakt věřím.",
+      "nativa_es": "Me lo creo de verdad."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Souhlasím s tebou.",
+      "es": "Estoy de acuerdo contigo.",
+      "es_alt": [
+        "Pienso igual que tú."
+      ],
+      "nota": "Verbo souhlasit rige instrumental.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zdá se, že je to pravda.",
+      "es": "Parece que es verdad.",
+      "es_alt": [
+        "Parece ser verdad."
+      ],
+      "nota": "Uso de zdát se con subordinada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Názor je velmi zajímavý.",
+      "es": "La opinión es muy interesante.",
+      "es_alt": [
+        "El punto de vista es muy interesante."
+      ],
+      "nota": "Sustantivo názor.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Omyl je velký.",
+      "es": "El error es grande.",
+      "es_alt": [
+        "La equivocación es grande."
+      ],
+      "nota": "Sustantivo omyl.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Možná je to nejlepší rozhodnutí.",
+      "es": "Quizás sea la mejor decisión.",
+      "es_alt": [
+        "Tal vez sea la mejor decisión."
+      ],
+      "nota": "Combinando adverbio y superlativo.",
+      "nativa": "Asi je to nejlepší rozhodnutí.",
+      "nativa_es": "Seguramente sea la mejor decisión."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Určitě souhlasím s touto myšlenkou.",
+      "es": "Sin duda estoy de acuerdo con esta idea.",
+      "es_alt": [
+        "Seguro que estoy de acuerdo con esta idea."
+      ],
+      "nota": "Expresando acuerdo firme.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jistota je v tomto případě dobrá.",
+      "es": "La seguridad es buena en este caso.",
+      "es_alt": [
+        "La certeza es buena en este caso."
+      ],
+      "nota": "Uso de jistota.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zdá se mi, že je to nejlevnější volba.",
+      "es": "Me parece que es la opción más barata.",
+      "es_alt": [
+        "Me da la impresión de que es la opción más barata."
+      ],
+      "nota": "Zdát se con dativo (mi).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nevěřím tomu omylu.",
+      "es": "No creo en ese error.",
+      "es_alt": [
+        "No me creo esa equivocación."
+      ],
+      "nota": "Verbo negativo nevěřím.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nejmladší syn má dobrou myšlenku.",
+      "es": "El hijo menor tiene una buena idea.",
+      "es_alt": [
+        "El hijo más joven tiene una buena idea."
+      ],
+      "nota": "Superlativo mladší.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo)",
+      "frase_con_hueco": "Já tomu ___.",
+      "infinitivo": "věřit",
+      "palabra_objetivo": "věřím",
+      "solucion": "Já tomu věřím.",
+      "solucion_es": "Yo creo en eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de věřit para la primera persona."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú)",
+      "frase_con_hueco": "Ty ___ s tím.",
+      "infinitivo": "souhlasit",
+      "palabra_objetivo": "souhlasíš",
+      "solucion": "Ty souhlasíš s tím.",
+      "solucion_es": "Tú estás de acuerdo con eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de souhlasit para la segunda persona."
+    },
+    {
+      "prompt": "Conjuga para 'ona' (ella)",
+      "frase_con_hueco": "Ona mi ___.",
+      "infinitivo": "věřit",
+      "palabra_objetivo": "věří",
+      "solucion": "Ona mi věří.",
+      "solucion_es": "Ella me cree.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de věřit para la tercera persona."
+    },
+    {
+      "prompt": "Conjuga para 'my' (nosotros)",
+      "frase_con_hueco": "My ___ s názorem.",
+      "infinitivo": "souhlasit",
+      "palabra_objetivo": "souhlasíme",
+      "solucion": "My souhlasíme s názorem.",
+      "solucion_es": "Nosotros estamos de acuerdo con la opinión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de souhlasit para la primera persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'vy' (vosotros)",
+      "frase_con_hueco": "Vy tomu ___?",
+      "infinitivo": "věřit",
+      "palabra_objetivo": "věříte",
+      "solucion": "Vy tomu věříte?",
+      "solucion_es": "¿Vosotros creéis en eso?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente interrogativo de věřit."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Já tomu věřím.",
+      "orden": "Pasa la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Já tomu nevěřím.",
+      "solucion_es": "Yo no creo en eso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al verbo věřit.",
+      "version_nativa": "Já tomu fakt nevěřím.",
+      "version_nativa_es": "No me lo creo para nada."
+    },
+    {
+      "base": "Souhlasím s tebou.",
+      "orden": "Pasa la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nesouhlasím s tebou.",
+      "solucion_es": "No estoy de acuerdo contigo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con nesouhlasím.",
+      "version_nativa": "S tím teda nesouhlasím.",
+      "version_nativa_es": "En eso sí que no estoy de acuerdo."
+    },
+    {
+      "base": "Nejlepší auto je červené.",
+      "orden": "Cambia el superlativo por el adjetivo base.",
+      "etiqueta": "Superlativo → Base",
+      "solucion": "Dobré auto je červené.",
+      "solucion_es": "Un buen coche es rojo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de nejlepší por dobrý.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Zdá se, že je to pravda.",
+      "orden": "Cambia la frase para que parezca impersonal con 'mi'.",
+      "etiqueta": "Impersonal → Con dativo",
+      "solucion": "Zdá se mi, že je to pravda.",
+      "solucion_es": "Me parece que es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añadir el pronombre dativo mi.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona de věřit:",
+      "pasos": [
+        {
+          "prompt_es": "Yo creo en eso.",
+          "pista_es": "Já",
+          "solucion": "Já tomu věřím.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú crees en eso.",
+          "pista_es": "Ty",
+          "solucion": "Ty tomu věříš.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella cree en eso.",
+          "pista_es": "Ona",
+          "solucion": "Ona tomu věří.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros creemos en eso.",
+          "pista_es": "My",
+          "solucion": "My tomu věříme.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás discutiendo sobre opciones y opiniones con un amigo en Praga.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Da tu opinión usando el verbo zdát se.",
+        "keywords": [
+          "zdá se"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Muestra acuerdo con la otra persona.",
+        "keywords": [
+          "souhlasím"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona cuál es la mejor opción.",
+        "keywords": [
+          "nejlepší"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co si myslíš o této volbě?",
+    "turnos_locales": [
+      "Zdá se mi, že je to dobrá myšlenka.",
+      "Souhlasím s touto volbou.",
+      "Určitě je to nejlepší rozhodnutí."
+    ],
+    "ejemplo_nativo": "Zdá se mi, že je to nejlepší volba, a určitě s tím souhlasím.",
+    "ejemplo_nativo_es": "Me parece que es la mejor opción y sin duda estoy de acuerdo con eso."
+  },
+  "nodos": [
+    {
+      "id": "cs-u28-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u28-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u28-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u28-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u28-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás discutiendo sobre opciones y opiniones con un amigo en Praga.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Da tu opinión usando el verbo zdát se.",
+            "keywords": [
+              "zdá se"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Muestra acuerdo con la otra persona.",
+            "keywords": [
+              "souhlasím"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona cuál es la mejor opción.",
+            "keywords": [
+              "nejlepší"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co si myslíš o této volbě?",
+        "turnos_locales": [
+          "Zdá se mi, že je to dobrá myšlenka.",
+          "Souhlasím s touto volbou.",
+          "Určitě je to nejlepší rozhodnutí."
+        ],
+        "ejemplo_nativo": "Zdá se mi, že je to nejlepší volba, a určitě s tím souhlasím.",
+        "ejemplo_nativo_es": "Me parece que es la mejor opción y sin duda estoy de acuerdo con eso."
+      }
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+{
+  "id": "en-u26",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 26: Salud, cuerpo y farmacia",
+  "titulo_i18n": {
+    "es": "Unidad 26: Salud, cuerpo y farmacia",
+    "en": "Unit 26: Health, body and pharmacy",
+    "cs": "Jednotka 26: Zdraví, tělo a lékárna"
+  },
+  "descripcion": "Domina el vocabulario médico, expresa síntomas y describe dolores corporales.",
+  "descripcion_i18n": {
+    "es": "Domina el vocabulario médico, expresa síntomas y describe dolores corporales.",
+    "en": "Master medical vocabulary, express symptoms and describe body aches.",
+    "cs": "Zvládněte lékařskou slovní zásobu, vyjadřujte příznaky a popisujte bolesti těla."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Utiliza 'to hurt' para dolores específicos y 'to feel' para estados físicos o anímicos generales. Los dolores corporales usan el verbo 'hurt' indicando la parte afectada como sujeto o complemento directo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Partes del cuerpo y dolor físico",
+        "formula": "[Parte del cuerpo] + hurts",
+        "ejemplos": [
+          "My head hurts badly. (Me duele mucho la cabeza.)",
+          "His back hurts today. (Le duele la espalda hoy.)"
+        ],
+        "excepcion": "Con plurales o múltiples dolores usamos 'hurt' sin 's'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expresar síntomas y sensaciones",
+        "formula": "I feel + [adjetivo / síntoma]",
+        "ejemplos": [
+          "I feel dizzy right now. (Me siento mareado ahora mismo.)",
+          "She feels sick this morning. (Ella se siente enferma esta mañana.)"
+        ],
+        "excepcion": "Algunos estados se expresan con 'to have a' en lugar de 'feel'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "En la farmacia y descanso",
+        "formula": "You need to + [verbo] + medicine",
+        "ejemplos": [
+          "You need to rest properly. (Necesitas descansar adecuadamente.)",
+          "I want to buy some medicine. (Quiero comprar algo de medicina.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "because",
+        "funcion": "indicar causa o motivo de un malestar",
+        "uso": "I stay home because I feel sick."
+      },
+      {
+        "palabra": "since",
+        "funcion": "explicar desde cuándo ocurre un síntoma",
+        "uso": "My throat hurts since yesterday."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to hurt",
+      "traduccion": "doler / hacer daño",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo (I)",
+          "forma": "hurt",
+          "ejemplo": "I hurt my ankle.",
+          "ejemplo_es": "Me lastimé el tobillo."
+        },
+        {
+          "persona": "Él / Ella (He / She)",
+          "forma": "hurts",
+          "ejemplo": "My leg hurts.",
+          "ejemplo_es": "Me duele la pierna."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to feel",
+      "traduccion": "sentir / sentirse",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Yo (I)",
+          "forma": "feel",
+          "ejemplo": "I feel dizzy.",
+          "ejemplo_es": "Me siento mareado."
+        },
+        {
+          "persona": "Tú / Ustedes (You)",
+          "forma": "feel",
+          "ejemplo": "Do you feel better?",
+          "ejemplo_es": "¿Te sientes mejor?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "headache",
+      "traduccion": "dolor de cabeza",
+      "ipa": "/ˈhɛdeɪk/",
+      "aprox": "jéideik",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "headaches",
+      "ejemplo": "I have a terrible headache.",
+      "ejemplo_es": "Tengo un dolor de cabeza terrible."
+    },
+    {
+      "palabra": "stomach",
+      "traduccion": "estómago",
+      "ipa": "/ˈstʌmək/",
+      "aprox": "stámak",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "stomachs",
+      "ejemplo": "My stomach hurts.",
+      "ejemplo_es": "Me duele el estómago."
+    },
+    {
+      "palabra": "throat",
+      "traduccion": "garganta",
+      "ipa": "/θroʊt/",
+      "aprox": "zróut",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "throats",
+      "ejemplo": "My throat hurts when I speak.",
+      "ejemplo_es": "Me duele la garganta cuando hablo."
+    },
+    {
+      "palabra": "fever",
+      "traduccion": "fiebre",
+      "ipa": "/ˈfiːvər/",
+      "aprox": "fíver",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "fevers",
+      "ejemplo": "He has a high fever.",
+      "ejemplo_es": "Él tiene fiebre alta."
+    },
+    {
+      "palabra": "cough",
+      "traduccion": "tos",
+      "ipa": "/kɒf/",
+      "aprox": "kof",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "coughs",
+      "ejemplo": "She has a persistent cough.",
+      "ejemplo_es": "Ella tiene una tos persistente."
+    },
+    {
+      "palabra": "pain",
+      "traduccion": "dolor",
+      "ipa": "/peɪn/",
+      "aprox": "péin",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "pains",
+      "ejemplo": "I feel sharp pain here.",
+      "ejemplo_es": "Siento un dolor agudo aquí."
+    },
+    {
+      "palabra": "dizzy",
+      "traduccion": "mareado",
+      "ipa": "/ˈdɪzi/",
+      "aprox": "dísi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I feel dizzy today.",
+      "ejemplo_es": "Me siento mareado hoy."
+    },
+    {
+      "palabra": "sick",
+      "traduccion": "enfermo",
+      "ipa": "/sɪk/",
+      "aprox": "sik",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Many people are sick.",
+      "ejemplo_es": "Mucha gente está enferma."
+    },
+    {
+      "palabra": "weak",
+      "traduccion": "débil",
+      "ipa": "/wiːk/",
+      "aprox": "wiik",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I feel weak and cold.",
+      "ejemplo_es": "Me siento débil y frío."
+    },
+    {
+      "palabra": "medicine",
+      "traduccion": "medicina",
+      "ipa": "/ˈmɛdsɪn/",
+      "aprox": "médsin",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "medicines",
+      "ejemplo": "Take this medicine daily.",
+      "ejemplo_es": "Toma esta medicina diariamente."
+    },
+    {
+      "palabra": "doctor",
+      "traduccion": "médico",
+      "ipa": "/ˈdɒktər/",
+      "aprox": "doktor",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "doctors",
+      "ejemplo": "You must see a doctor.",
+      "ejemplo_es": "Debes ver a un médico."
+    },
+    {
+      "palabra": "rest",
+      "traduccion": "descanso",
+      "ipa": "/rɛst/",
+      "aprox": "rest",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You need to rest today.",
+      "ejemplo_es": "Necesitas descansar hoy."
+    },
+    {
+      "palabra": "pill",
+      "traduccion": "pastilla",
+      "ipa": "/pɪl/",
+      "aprox": "pil",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "pills",
+      "ejemplo": "Swallow this pill slowly.",
+      "ejemplo_es": "Traga esta pastilla lentamente."
+    },
+    {
+      "palabra": "syrup",
+      "traduccion": "jarabe",
+      "ipa": "/ˈsɪrəp/",
+      "aprox": "sírap",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "syrups",
+      "ejemplo": "This sweet syrup helps.",
+      "ejemplo_es": "Este jarabe dulce ayuda."
+    },
+    {
+      "palabra": "hospital",
+      "traduccion": "hospital",
+      "ipa": "/ˈhɒspɪtəl/",
+      "aprox": "hóspital",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "hospitals",
+      "ejemplo": "The hospital is nearby.",
+      "ejemplo_es": "El hospital está cerca."
+    },
+    {
+      "palabra": "nurse",
+      "traduccion": "enfermero / enfermera",
+      "ipa": "/nɜːrs/",
+      "aprox": "nérs",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "nurses",
+      "ejemplo": "The nurse checks temperature.",
+      "ejemplo_es": "La enfermera revisa la temperatura."
+    },
+    {
+      "palabra": "health",
+      "traduccion": "salud",
+      "ipa": "/hɛlθ/",
+      "aprox": "jelz",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Good health is important.",
+      "ejemplo_es": "La buena salud es importante."
+    }
+  ],
+  "glosario_extra": {
+    "badly": {
+      "traduccion": "mal / gravemente",
+      "ipa": "/ˈbædli/",
+      "aprox": "bádli"
+    },
+    "speak": {
+      "traduccion": "hablar",
+      "ipa": "/spiːk/",
+      "aprox": "spiik"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "I have a headache.",
+      "es": "Tengo dolor de cabeza.",
+      "es_alt": [
+        "Me duele la cabeza."
+      ],
+      "nota": "Uso común para referirse a esta dolencia.",
+      "nativa": "My head is killing me.",
+      "nativa_es": "La cabeza me está matando."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "My stomach hurts.",
+      "es": "Me duele el estómago.",
+      "es_alt": [
+        "Tengo dolor de estómago."
+      ],
+      "nota": "Estructura directa con el verbo hurt.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "My throat hurts.",
+      "es": "Me duele la garganta.",
+      "es_alt": [
+        "Tengo dolor de garganta."
+      ],
+      "nota": "Útil para describir resfriados.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He has a fever.",
+      "es": "Él tiene fiebre.",
+      "es_alt": [
+        "Él presenta fiebre."
+      ],
+      "nota": "Uso del verbo have con síntomas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She has a cough.",
+      "es": "Ella tiene tos.",
+      "es_alt": [
+        "A ella le da tos."
+      ],
+      "nota": "Síntoma respiratorio frecuente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I feel dizzy today.",
+      "es": "Me siento mareado hoy.",
+      "es_alt": [
+        "Hoy tengo mareos."
+      ],
+      "nota": "Combinación de feel y adjetivo.",
+      "nativa": "I feel lightheaded.",
+      "nativa_es": "Me siento aturdido."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "You look very tired.",
+      "es": "Te ves muy cansado.",
+      "es_alt": [
+        "Pareces muy cansado."
+      ],
+      "nota": "Observación sobre el estado físico de alguien.",
+      "nativa": "You look wiped out.",
+      "nativa_es": "Te ves hecho polvo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Many people are sick.",
+      "es": "Mucha gente está enferma.",
+      "es_alt": [
+        "Muchas personas están enfermas."
+      ],
+      "nota": "Uso del verbo to be para estados.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I feel weak.",
+      "es": "Me siento débil.",
+      "es_alt": [
+        "Siento debilidad."
+      ],
+      "nota": "Sensación general de falta de energía.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I caught a bad cold.",
+      "es": "Me cogí un fuerte resfriado.",
+      "es_alt": [
+        "Contraje un resfriado fuerte."
+      ],
+      "nota": "Expresión fija con catch.",
+      "nativa": "I came down with a cold.",
+      "nativa_es": "Me encamé con un resfriado."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "You need to rest today.",
+      "es": "Necesitas descansar hoy.",
+      "es_alt": [
+        "Tienes que descansar hoy."
+      ],
+      "nota": "Consejo médico básico.",
+      "nativa": "You ought to take it easy today.",
+      "nativa_es": "Deberías tomártelo con calma hoy."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Take this medicine.",
+      "es": "Toma esta medicina.",
+      "es_alt": [
+        "Tómate este medicamento."
+      ],
+      "nota": "Imperativo directo.",
+      "nativa": "Pop this pill.",
+      "nativa_es": "Tómatela."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "The pharmacy is open.",
+      "es": "La farmacia está abierta.",
+      "es_alt": [
+        "Está abierta la farmacia."
+      ],
+      "nota": "Ubicación y servicio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "You must see a doctor.",
+      "es": "Debes ver a un médico.",
+      "es_alt": [
+        "Tienes que consultar a un doctor."
+      ],
+      "nota": "Obligación ante problemas graves.",
+      "nativa": "You should check with a doctor.",
+      "nativa_es": "Deberías consultarlo con un médico."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Swallow this pill slowly.",
+      "es": "Traga esta pastilla lentamente.",
+      "es_alt": [
+        "Tómate esta pastilla despacio."
+      ],
+      "nota": "Instrucción farmacéutica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Good health is important.",
+      "es": "La buena salud es importante.",
+      "es_alt": [
+        "La salud es muy importante."
+      ],
+      "nota": "Reflexión general.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'My head' ('Me duele la cabeza')",
+      "frase_con_hueco": "My head ___ badly.",
+      "infinitivo": "to hurt",
+      "palabra_objetivo": "hurts",
+      "solucion": "My head hurts badly.",
+      "solucion_es": "Me duele mucho la cabeza.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular en presente añade 's'."
+    },
+    {
+      "prompt": "Conjuga para 'I' ('Me siento mareado')",
+      "frase_con_hueco": "I ___ dizzy today.",
+      "infinitivo": "to feel",
+      "palabra_objetivo": "feel",
+      "solucion": "I feel dizzy today.",
+      "solucion_es": "Me siento mareado hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular usa la forma base."
+    },
+    {
+      "prompt": "Conjuga para 'You' ('Necesitas descansar')",
+      "frase_con_hueco": "You need to ___ today.",
+      "infinitivo": "to rest",
+      "palabra_objetivo": "rest",
+      "solucion": "You need to rest today.",
+      "solucion_es": "Necesitas descansar hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo tras 'to' va en infinitivo sin cambios."
+    },
+    {
+      "prompt": "Conjuga para 'My stomach' ('Me duele el estómago')",
+      "frase_con_hueco": "My stomach ___.",
+      "infinitivo": "to hurt",
+      "palabra_objetivo": "hurts",
+      "solucion": "My stomach hurts.",
+      "solucion_es": "Me duele el estómago.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sujeto singular requiere 'hurts'."
+    },
+    {
+      "prompt": "Conjuga para 'She' ('Ella se siente enferma')",
+      "frase_con_hueco": "She ___ sick.",
+      "infinitivo": "to feel",
+      "palabra_objetivo": "feels",
+      "solucion": "She feels sick.",
+      "solucion_es": "Ella se siente enferma.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular añade 's'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "I feel dizzy.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "I do not feel dizzy.",
+      "solucion_es": "No me siento mareado.",
+      "soluciones_alternativas": [
+        "I don't feel dizzy."
+      ],
+      "nota_gramatical": "Se usa el auxiliar do not / don't para negar en presente.",
+      "version_nativa": "I don't feel dizzy at all.",
+      "version_nativa_es": "No me siento mareado en absoluto."
+    },
+    {
+      "base": "My head hurts.",
+      "orden": "Hazlo pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Does your head hurt?",
+      "solucion_es": "¿Te duele la cabeza?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se emplea el auxiliar Does y el verbo vuelve a su forma base (hurt).",
+      "version_nativa": "Does your head still hurt?",
+      "version_nativa_es": "¿Te sigue doliendo la cabeza?"
+    },
+    {
+      "base": "You need to rest.",
+      "orden": "Cambia a pasado",
+      "etiqueta": "Presente → Pasado",
+      "solucion": "You needed to rest.",
+      "solucion_es": "Necesitabas descansar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo need se convierte en needed en pasado regular.",
+      "version_nativa": "You really needed to rest.",
+      "version_nativa_es": "De verdad necesitabas descansar."
+    },
+    {
+      "base": "She feels sick.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "She does not feel sick.",
+      "solucion_es": "Ella no se siente enferma.",
+      "soluciones_alternativas": [
+        "She doesn't feel sick."
+      ],
+      "nota_gramatical": "Tercera persona usa doesn't y feel pierde la 's'.",
+      "version_nativa": "She doesn't look sick.",
+      "version_nativa_es": "Ella no parece enferma."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Tengo dolor de cabeza.",
+          "pista_es": "Usa headache",
+          "solucion": "I have a headache.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Tienes dolor de cabeza?",
+          "pista_es": "Pregunta con Do",
+          "solucion": "Do you have a headache?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él tiene dolor de cabeza.",
+          "pista_es": "Cambia a He",
+          "solucion": "He has a headache.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él no tiene dolor de cabeza.",
+          "pista_es": "Niega con doesn't",
+          "solucion": "He does not have a headache.",
+          "soluciones_alternativas": [
+            "He doesn't have a headache."
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en la farmacia explicando tus síntomas al farmacéutico para conseguir medicina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que te duele la cabeza y te sientes mareado.",
+        "keywords": [
+          "headache",
+          "dizzy"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pide una medicina o pastilla adecuada.",
+        "keywords": [
+          "medicine",
+          "pill"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que vas a descansar.",
+        "keywords": [
+          "rest"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Good morning. How can I help you today?",
+    "turnos_locales": [
+      "I have a terrible headache and I feel dizzy.",
+      "I need some medicine or a pill for the pain.",
+      "Thank you. I will go home and rest."
+    ],
+    "ejemplo_nativo": "Hello! I have a bad headache and feel really dizzy. I need some medicine, please. I will rest at home.",
+    "ejemplo_es": "¡Hola! Tengo un fuerte dolor de cabeza y me siento muy mareado. Necesito algo de medicina, por favor. Descansaré en casa."
+  },
+  "nodos": [
+    {
+      "id": "en-u26-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u26-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u26-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u26-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u26-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en la farmacia explicando tus síntomas al farmacéutico para conseguir medicina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que te duele la cabeza y te sientes mareado.",
+            "keywords": [
+              "headache",
+              "dizzy"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pide una medicina o pastilla adecuada.",
+            "keywords": [
+              "medicine",
+              "pill"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que vas a descansar.",
+            "keywords": [
+              "rest"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Good morning. How can I help you today?",
+        "turnos_locales": [
+          "I have a terrible headache and I feel dizzy.",
+          "I need some medicine or a pill for the pain.",
+          "Thank you. I will go home and rest."
+        ],
+        "ejemplo_nativo": "Hello! I have a bad headache and feel really dizzy. I need some medicine, please. I will rest at home.",
+        "ejemplo_es": "¡Hola! Tengo un fuerte dolor de cabeza y me siento muy mareado. Necesito algo de medicina, por favor. Descansaré en casa."
+      }
+    }
+  ]
+}

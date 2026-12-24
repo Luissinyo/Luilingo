@@ -1,0 +1,777 @@
+{
+  "id": "en-u29",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 29: Viajes, trenes y aeropuertos",
+  "titulo_i18n": {
+    "es": "Unidad 29: Viajes, trenes y aeropuertos",
+    "en": "Unit 29: Travel, Trains and Airports",
+    "cs": "Jednotka 29: Cestování, vlaky a letiště"
+  },
+  "descripcion": "Aprende a moverte por estaciones y aeropuertos en Reino Unido con soltura.",
+  "descripcion_i18n": {
+    "es": "Aprende a moverte por estaciones y aeropuertos en Reino Unido con soltura.",
+    "en": "Learn how to navigate British stations and airports with ease and confidence.",
+    "cs": "Naučte se s jistotou pohybovat po britských nádražích a letištích."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "En inglés británico, los horarios programados de trenes o vuelos usan el Present Simple ('The train leaves at five'). Recuerda que 'luggage' es incontable y nunca lleva 's'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Horarios oficiales en Presente Simple",
+        "formula": "Sujeto (transporte) + Verbo en -s/-es + Hora",
+        "ejemplos": [
+          "The train leaves at six. (El tren sale a las seis.)",
+          "The flight arrives soon. (El vuelo llega pronto.)"
+        ],
+        "excepcion": "Aunque se refiera al futuro, si es un horario fijado se prefiere el presente al futuro con 'will'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Hablar de retrasos: sustantivo vs adjetivo",
+        "formula": "There is a delay (hay un retraso) vs It is delayed (está retrasado)",
+        "ejemplos": [
+          "There is a twenty-minute delay. (Hay un retraso de veinte minutos.)",
+          "Our train is delayed. (Nuestro tren viene con retraso.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Tipos de billete y preguntas de servicio",
+        "formula": "Single ticket (ida) / Return ticket (ida y vuelta)",
+        "ejemplos": [
+          "A single ticket to Leeds, please. (Un billete de ida a Leeds, por favor.)",
+          "Is this train direct? (¿Es este tren directo?)"
+        ],
+        "excepcion": "En inglés americano se dice 'one-way ticket' y 'round-trip ticket'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "due to",
+        "funcion": "indicar causa o motivo de un retraso o cambio",
+        "uso": "The delay is due to bad weather."
+      },
+      {
+        "palabra": "via",
+        "funcion": "indicar trayecto o parada intermedia",
+        "uso": "This train goes to London via Oxford."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to leave",
+      "traduccion": "salir, marcharse, partir",
+      "tiempo": "Presente Simple",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "leave",
+          "ejemplo": "I leave the house early.",
+          "ejemplo_es": "Salgo de casa temprano."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "leave",
+          "ejemplo": "You leave from platform four.",
+          "ejemplo_es": "Tú sales desde el andén cuatro."
+        },
+        {
+          "persona": "he/she/it (él/ella)",
+          "forma": "leaves",
+          "ejemplo": "The train leaves on time.",
+          "ejemplo_es": "El tren sale puntual."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "leave",
+          "ejemplo": "We leave our bags here.",
+          "ejemplo_es": "Dejamos nuestras maletas aquí."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "leave",
+          "ejemplo": "They leave at midnight.",
+          "ejemplo_es": "Ellos salen a medianoche."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to arrive",
+      "traduccion": "llegar",
+      "tiempo": "Presente Simple",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "arrive",
+          "ejemplo": "I arrive at the airport at two.",
+          "ejemplo_es": "Llego al aeropuerto a las dos."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "arrive",
+          "ejemplo": "You arrive very early today.",
+          "ejemplo_es": "Llegas muy temprano hoy."
+        },
+        {
+          "persona": "he/she/it (él/ella)",
+          "forma": "arrives",
+          "ejemplo": "The coach arrives at six.",
+          "ejemplo_es": "El autocar llega a las seis."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "arrive",
+          "ejemplo": "We arrive together in London.",
+          "ejemplo_es": "Llegamos juntos a Londres."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "arrive",
+          "ejemplo": "They arrive without delays.",
+          "ejemplo_es": "Ellos llegan sin retrasos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "platform",
+      "traduccion": "andén",
+      "ipa": "/ˈplætfɔːm/",
+      "aprox": "plát-fom",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "platforms",
+      "ejemplo": "The train to Oxford is waiting at the platform.",
+      "ejemplo_es": "El tren a Oxford está esperando en el andén."
+    },
+    {
+      "palabra": "return ticket",
+      "traduccion": "billete de ida y vuelta",
+      "ipa": "/rɪˈtɜːn ˈtɪkɪt/",
+      "aprox": "ri-téen tíkit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "return tickets",
+      "ejemplo": "I need to buy a return ticket to London.",
+      "ejemplo_es": "Necesito comprar un billete de ida y vuelta a Londres."
+    },
+    {
+      "palabra": "luggage",
+      "traduccion": "equipaje",
+      "ipa": "/ˈlʌɡɪdʒ/",
+      "aprox": "lágidsh",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Please keep an eye on your luggage.",
+      "ejemplo_es": "Por favor vigila tu equipaje."
+    },
+    {
+      "palabra": "flight",
+      "traduccion": "vuelo",
+      "ipa": "/flaɪt/",
+      "aprox": "fláit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "flights",
+      "ejemplo": "Our flight to Edinburgh is at six.",
+      "ejemplo_es": "Nuestro vuelo a Edimburgo es a las seis."
+    },
+    {
+      "palabra": "boarding pass",
+      "traduccion": "tarjeta de embarque",
+      "ipa": "/ˈbɔːdɪŋ pɑːs/",
+      "aprox": "bóodin paas",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "boarding passes",
+      "ejemplo": "Please show your boarding pass at the desk.",
+      "ejemplo_es": "Por favor muestre su tarjeta de embarque en el mostrador."
+    },
+    {
+      "palabra": "delay",
+      "traduccion": "retraso",
+      "ipa": "/dɪˈleɪ/",
+      "aprox": "di-léi",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "delays",
+      "ejemplo": "There is a short delay on the line.",
+      "ejemplo_es": "Hay un pequeño retraso en la línea."
+    },
+    {
+      "palabra": "delayed",
+      "traduccion": "retrasado",
+      "ipa": "/dɪˈleɪd/",
+      "aprox": "di-léid",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The flight to Manchester is delayed.",
+      "ejemplo_es": "El vuelo a Manchester está retrasado."
+    },
+    {
+      "palabra": "gate",
+      "traduccion": "puerta de embarque",
+      "ipa": "/ɡeɪt/",
+      "aprox": "guéit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "gates",
+      "ejemplo": "Passengers must go to the gate now.",
+      "ejemplo_es": "Los pasajeros deben ir a la puerta ahora."
+    },
+    {
+      "palabra": "to board",
+      "traduccion": "embarcar",
+      "ipa": "/tə bɔːd/",
+      "aprox": "tu bood",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "It is now time to board the plane.",
+      "ejemplo_es": "Ya es hora de embarcar en el avión."
+    },
+    {
+      "palabra": "suitcase",
+      "traduccion": "maleta",
+      "ipa": "/ˈsuːtkeɪs/",
+      "aprox": "sút-keis",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "suitcases",
+      "ejemplo": "My heavy suitcase is in the overhead locker.",
+      "ejemplo_es": "Mi maleta pesada está en el compartimento superior."
+    },
+    {
+      "palabra": "security check",
+      "traduccion": "control de seguridad",
+      "ipa": "/sɪˈkjʊərəti tʃek/",
+      "aprox": "si-kiúrə-ti chek",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "security checks",
+      "ejemplo": "We must go through the security check first.",
+      "ejemplo_es": "Debemos pasar primero por el control de seguridad."
+    },
+    {
+      "palabra": "booking",
+      "traduccion": "reserva",
+      "ipa": "/ˈbʊkɪŋ/",
+      "aprox": "bú-king",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "bookings",
+      "ejemplo": "I want to confirm my hotel booking.",
+      "ejemplo_es": "Quiero confirmar mi reserva de hotel."
+    },
+    {
+      "palabra": "direct",
+      "traduccion": "directo",
+      "ipa": "/dəˈrekt/",
+      "aprox": "da-rékt",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Is there a direct train to Cambridge?",
+      "ejemplo_es": "¿Hay un tren directo a Cambridge?"
+    },
+    {
+      "palabra": "passenger",
+      "traduccion": "pasajero",
+      "ipa": "/ˈpæsɪndʒə/",
+      "aprox": "pásindye",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "passengers",
+      "ejemplo": "Every passenger must show their passport.",
+      "ejemplo_es": "Cada pasajero debe mostrar su pasaporte."
+    },
+    {
+      "palabra": "single ticket",
+      "traduccion": "billete de ida",
+      "ipa": "/ˈsɪŋɡl ˈtɪkɪt/",
+      "aprox": "síngl tíkit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "single tickets",
+      "ejemplo": "A single ticket costs fifteen pounds.",
+      "ejemplo_es": "Un billete de ida cuesta quince libras."
+    }
+  ],
+  "glosario_extra": {
+    "cheaper": {
+      "traduccion": "más barato",
+      "ipa": "/ˈtʃiːpə/",
+      "aprox": "chíipe"
+    },
+    "alone": {
+      "traduccion": "solo/a",
+      "ipa": "/əˈləʊn/",
+      "aprox": "e-lóun"
+    },
+    "screen": {
+      "traduccion": "pantalla",
+      "ipa": "/skriːn/",
+      "aprox": "skriin"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "The train leaves from this platform.",
+      "es": "El tren sale de este andén.",
+      "es_alt": [
+        "El tren parte desde este andén."
+      ],
+      "nota": "En inglés británico siempre se dice 'leaves from platform X'.",
+      "nativa": "The train departs from platform three.",
+      "nativa_es": "El tren sale del andén tres."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "I have a return ticket.",
+      "es": "Tengo un billete de ida y vuelta.",
+      "es_alt": [
+        "Tengo billete de ida y vuelta."
+      ],
+      "nota": "'Return ticket' es la forma británica estándar.",
+      "nativa": "I've got a return ticket.",
+      "nativa_es": "Tengo un billete de ida y vuelta."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Where is your luggage?",
+      "es": "¿Dónde está tu equipaje?",
+      "es_alt": [
+        "¿Dónde están tus maletas?"
+      ],
+      "nota": "'Luggage' es incontable y siempre lleva verbo en singular.",
+      "nativa": "Where are your bags?",
+      "nativa_es": "¿Dónde están tus bolsas?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Our flight is on time.",
+      "es": "Nuestro vuelo va puntual.",
+      "es_alt": [
+        "Nuestro vuelo sale a tiempo.",
+        "Nuestro vuelo está en hora."
+      ],
+      "nota": "'On time' significa que no tiene retraso.",
+      "nativa": "The flight is running on time.",
+      "nativa_es": "El vuelo va puntual."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "We want to arrive early.",
+      "es": "Queremos llegar temprano.",
+      "es_alt": [
+        "Queremos llegar pronto."
+      ],
+      "nota": "'To arrive' va seguido de 'at' para edificios o estaciones y de 'in' para ciudades.",
+      "nativa": "We'd like to get there early.",
+      "nativa_es": "Nos gustaría llegar allí temprano."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "The flight has a delay.",
+      "es": "El vuelo tiene un retraso.",
+      "es_alt": [
+        "Hay retraso en el vuelo."
+      ],
+      "nota": "'Delay' funciona aquí como sustantivo contable.",
+      "nativa": "There's a delay on our flight.",
+      "nativa_es": "Hay retraso en nuestro vuelo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Our train is delayed.",
+      "es": "Nuestro tren viene con retraso.",
+      "es_alt": [
+        "Nuestro tren está retrasado."
+      ],
+      "nota": "'Delayed' es el adjetivo o participio pasivo.",
+      "nativa": "Our train is running late.",
+      "nativa_es": "Nuestro tren viene con retraso."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Have you got your boarding pass?",
+      "es": "¿Tienes tu tarjeta de embarque?",
+      "es_alt": [
+        "¿Tiene su tarjeta de embarque?"
+      ],
+      "nota": "'Have you got' es muy natural y frecuente en inglés británico.",
+      "nativa": "Do you have your boarding pass ready?",
+      "nativa_es": "¿Tienes lista tu tarjeta de embarque?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Which gate is for our flight?",
+      "es": "¿Qué puerta es para nuestro vuelo?",
+      "es_alt": [
+        "¿Cuál es la puerta de nuestro vuelo?"
+      ],
+      "nota": "'Gate' se usa para puertas de embarque en aeropuertos.",
+      "nativa": "What gate are we boarding from?",
+      "nativa_es": "¿Desde qué puerta embarcamos?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Take this suitcase to the security check.",
+      "es": "Lleva esta maleta al control de seguridad.",
+      "es_alt": [
+        "Lleve esta maleta al control de seguridad."
+      ],
+      "nota": "Imperativo directo y claro para instrucciones en aeropuertos.",
+      "nativa": "Put your suitcase through security.",
+      "nativa_es": "Pasa tu maleta por seguridad."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Do you like to travel alone?",
+      "es": "¿Te gusta viajar solo?",
+      "es_alt": [
+        "¿Le gusta viajar sola?"
+      ],
+      "nota": "Pregunta general con el auxiliar 'do'.",
+      "nativa": "Do you enjoy travelling on your own?",
+      "nativa_es": "¿Disfrutas viajando por tu cuenta?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I have a booking for two.",
+      "es": "Tengo una reserva para dos.",
+      "es_alt": [
+        "Tengo una reserva para dos personas."
+      ],
+      "nota": "'Booking' es el término más común en UK (más que reservation).",
+      "nativa": "I've got a booking under my name.",
+      "nativa_es": "Tengo una reserva a mi nombre."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Look at the timetable over there.",
+      "es": "Mira el horario de allí.",
+      "es_alt": [
+        "Mire el horario allí enfrente."
+      ],
+      "nota": "'Over there' indica distancia visual media o larga.",
+      "nativa": "Check the board over there.",
+      "nativa_es": "Mira la pantalla de allí."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Is there a direct flight to London?",
+      "es": "¿Hay un vuelo directo a Londres?",
+      "es_alt": [
+        "¿Hay algún vuelo directo para Londres?"
+      ],
+      "nota": "'Is there' sirve para preguntar por la existencia de algo en singular.",
+      "nativa": "Does this flight go direct to London?",
+      "nativa_es": "¿Va este vuelo directo a Londres?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Each passenger must wait here.",
+      "es": "Cada pasajero debe esperar aquí.",
+      "es_alt": [
+        "Todos los pasajeros deben esperar aquí."
+      ],
+      "nota": "'Each passenger' concuerda en singular.",
+      "nativa": "All passengers need to queue here.",
+      "nativa_es": "Todos los pasajeros deben hacer cola aquí."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "A single ticket is cheaper.",
+      "es": "Un billete de ida es más barato.",
+      "es_alt": [
+        "El billete de ida sale más barato."
+      ],
+      "nota": "'Single ticket' es solo para la ida.",
+      "nativa": "A single works out cheaper.",
+      "nativa_es": "Un billete de ida sale más a cuenta."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'the fast train' (él) ('salir')",
+      "frase_con_hueco": "The fast train ___ at five o'clock.",
+      "infinitivo": "to leave",
+      "palabra_objetivo": "leaves",
+      "solucion": "The fast train leaves at five o'clock.",
+      "solucion_es": "El tren rápido sale a las cinco en punto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular en presente simple añade -s."
+    },
+    {
+      "prompt": "Conjuga para 'they' ('llegar')",
+      "frase_con_hueco": "They usually ___ on time.",
+      "infinitivo": "to arrive",
+      "palabra_objetivo": "arrive",
+      "solucion": "They usually arrive on time.",
+      "solucion_es": "Ellos suelen llegar puntuales.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En presente simple con 'they' se usa la forma base del verbo."
+    },
+    {
+      "prompt": "Conjuga para 'we' ('viajar')",
+      "frase_con_hueco": "We ___ by train every weekend.",
+      "infinitivo": "to travel",
+      "palabra_objetivo": "travel",
+      "solucion": "We travel by train every weekend.",
+      "solucion_es": "Viajamos en tren todos los fines de semana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con 'we' usamos la forma base del verbo sin terminaciones adicionales."
+    },
+    {
+      "prompt": "Conjuga para 'the plane' (ello) ('llegar')",
+      "frase_con_hueco": "The plane ___ at terminal two.",
+      "infinitivo": "to arrive",
+      "palabra_objetivo": "arrives",
+      "solucion": "The plane arrives at terminal two.",
+      "solucion_es": "El avión llega a la terminal dos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'The plane' cuenta como 'it' y requiere la -s final."
+    },
+    {
+      "prompt": "Conjuga para 'you' en pregunta ('salir')",
+      "frase_con_hueco": "What time do you ___ tomorrow?",
+      "infinitivo": "to leave",
+      "palabra_objetivo": "leave",
+      "solucion": "What time do you leave tomorrow?",
+      "solucion_es": "¿A qué hora sales mañana?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tras el auxiliar 'do', el verbo principal va siempre en infinitivo sin 'to'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "The train arrives on time.",
+      "orden": "Transforma a forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "The train does not arrive on time.",
+      "solucion_es": "El tren no llega puntual.",
+      "soluciones_alternativas": [
+        "The train doesn't arrive on time."
+      ],
+      "nota_gramatical": "Usa 'does not' o 'doesn't' para negar en tercera persona de singular.",
+      "version_nativa": "The train isn't on time.",
+      "version_nativa_es": "El tren no viene en hora."
+    },
+    {
+      "base": "The flight is delayed.",
+      "orden": "Convierte la afirmación en una pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Is the flight delayed?",
+      "solucion_es": "¿Está retrasado el vuelo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Invierte el verbo 'to be' poniéndolo al principio de la oración.",
+      "version_nativa": "Is our flight running late?",
+      "version_nativa_es": "¿Va con retraso nuestro vuelo?"
+    },
+    {
+      "base": "I want a single ticket.",
+      "orden": "Cambia a billete de ida y vuelta",
+      "etiqueta": "Single → Return",
+      "solucion": "I want a return ticket.",
+      "solucion_es": "Quiero un billete de ida y vuelta.",
+      "soluciones_alternativas": [
+        "I would like a return ticket."
+      ],
+      "nota_gramatical": "Sustituye 'single' por 'return' para solicitar ida y vuelta.",
+      "version_nativa": "A return ticket, please.",
+      "version_nativa_es": "Un billete de ida y vuelta, por favor."
+    },
+    {
+      "base": "We leave at noon.",
+      "orden": "Cambia el sujeto a 'He'",
+      "etiqueta": "We → He",
+      "solucion": "He leaves at noon.",
+      "solucion_es": "Él sale al mediodía.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Recuerda añadir la terminación -s al verbo con el sujeto 'he'.",
+      "version_nativa": "He's off at twelve.",
+      "version_nativa_es": "Sale a las doce."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo salgo ahora.",
+          "pista_es": "presente con I",
+          "solucion": "I leave now.",
+          "soluciones_alternativas": [
+            "I am leaving now."
+          ],
+          "version_nativa": "I'm heading off now.",
+          "version_nativa_es": "Me marcho ya."
+        },
+        {
+          "prompt_es": "Él sale ahora.",
+          "pista_es": "añade -s con he",
+          "solucion": "He leaves now.",
+          "soluciones_alternativas": [
+            "He is leaving now."
+          ],
+          "version_nativa": "He's leaving right now.",
+          "version_nativa_es": "Se va ahora mismo."
+        },
+        {
+          "prompt_es": "Nosotros no salimos ahora.",
+          "pista_es": "negación con don't",
+          "solucion": "We do not leave now.",
+          "soluciones_alternativas": [
+            "We don't leave now.",
+            "We aren't leaving now."
+          ],
+          "version_nativa": "We're not off yet.",
+          "version_nativa_es": "Aún no nos vamos."
+        },
+        {
+          "prompt_es": "¿Sales tú ahora?",
+          "pista_es": "pregunta con do",
+          "solucion": "Do you leave now?",
+          "soluciones_alternativas": [
+            "Are you leaving now?"
+          ],
+          "version_nativa": "Are you off now?",
+          "version_nativa_es": "¿Te vas ya?"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en la ventanilla de billetes de la estación de tren de St Pancras en Londres.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pide un billete de ida y vuelta para Cambridge.",
+        "keywords": [
+          "return ticket",
+          "Cambridge"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si el servicio es directo o si tiene retraso.",
+        "keywords": [
+          "direct",
+          "delay",
+          "delayed"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta desde qué andén sale el tren.",
+        "keywords": [
+          "platform",
+          "leave"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Good morning! How can I help you today?",
+    "turnos_locales": [
+      "Certainly. The next train is direct, and there is no delay today.",
+      "It leaves in ten minutes from platform three. Here are your tickets.",
+      "You're very welcome! Mind the gap and have a safe journey!"
+    ],
+    "ejemplo_nativo": "A return ticket to Cambridge, please. Is it direct or delayed? Which platform does it leave from?",
+    "ejemplo_nativo_es": "Un billete de ida y vuelta a Cambridge, por favor. ¿Es directo o va con retraso? ¿De qué andén sale?"
+  },
+  "nodos": [
+    {
+      "id": "en-u29-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u29-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u29-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u29-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u29-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en la ventanilla de billetes de la estación de tren de St Pancras en Londres.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pide un billete de ida y vuelta para Cambridge.",
+            "keywords": [
+              "return ticket",
+              "Cambridge"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si el servicio es directo o si tiene retraso.",
+            "keywords": [
+              "direct",
+              "delay",
+              "delayed"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta desde qué andén sale el tren.",
+            "keywords": [
+              "platform",
+              "leave"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Good morning! How can I help you today?",
+        "turnos_locales": [
+          "Certainly. The next train is direct, and there is no delay today.",
+          "It leaves in ten minutes from platform three. Here are your tickets.",
+          "You're very welcome! Mind the gap and have a safe journey!"
+        ],
+        "ejemplo_nativo": "A return ticket to Cambridge, please. Is it direct or delayed? Which platform does it leave from?",
+        "ejemplo_nativo_es": "Un billete de ida y vuelta a Cambridge, por favor. ¿Es directo o va con retraso? ¿De qué andén sale?"
+      }
+    }
+  ]
+}

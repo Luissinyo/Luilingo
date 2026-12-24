@@ -1,0 +1,754 @@
+{
+  "id": "cs-u33",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 33: Negar y preguntar en pasado",
+  "titulo_i18n": {
+    "es": "Unidad 33: Negar y preguntar en pasado",
+    "en": "Unit 33: Negating and asking in the past",
+    "cs": "Jednotka 33: Negace a otázky v minulém čase"
+  },
+  "descripcion": "Domina la negación en pasado con ne- y formula preguntas directas sobre ayer.",
+  "descripcion_i18n": {
+    "es": "Domina la negación en pasado con ne- y formula preguntas directas sobre ayer.",
+    "en": "Master past tense negation with ne- and ask direct questions about yesterday.",
+    "cs": "Zvládněte minulou negaci s ne- a tvořte přímé otázky o včerejšku."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para negar en pasado, el prefijo 'ne-' se une directamente al participio del verbo (ej. nebyl jsem). Las preguntas se forman invirtiendo el orden o añadiendo partículas interrogativas al inicio sin alterar el verbo.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Negación básica en pasado",
+        "formula": "ne- + participio + auxiliary (jsem/jsi...)",
+        "ejemplos": [
+          "Nepracoval jsem včera. (No trabajé ayer.)",
+          "Nebyl jsem doma. (No estuve en casa.)"
+        ],
+        "excepcion": "El verbo auxiliar 'být' en pasado negativo se contrae formando 'nebyl jsem', 'nebyl jsi', etc."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Ausencia y posesión negativa",
+        "formula": "neměl jsem + sustantivo (acusativo)",
+        "ejemplos": [
+          "Neměl jsem čas. (No tuve tiempo.)",
+          "Neměla jsem peníze. (No tuve dinero.)"
+        ],
+        "excepcion": "El objeto directo pasa a caso acusativo/genitivo según la norma de negación."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntas directas en pasado",
+        "formula": "(Interrogativo) + aux + sujeto + participio?",
+        "ejemplos": [
+          "Pracoval jsi včera? (¿Trabajaste ayer?)",
+          "Kde jsi byl? (¿Dónde estuviste?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "včera",
+        "funcion": "ayer",
+        "uso": "Včera jsem pracoval."
+      },
+      {
+        "palabra": "minulý týden",
+        "funcion": "la semana pasada",
+        "uso": "Minulý týden nebyl doma."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pracovat",
+      "traduccion": "trabajar",
+      "tiempo": "Pasado Negativo",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "nepracoval jsem",
+          "ejemplo": "Nepracoval jsem včera.",
+          "ejemplo_es": "No trabajé ayer."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "nepracoval jsi",
+          "ejemplo": "Nepracoval jsi doma.",
+          "ejemplo_es": "No trabajaste en casa."
+        },
+        {
+          "persona": "Ona (ella)",
+          "forma": "nepracovala",
+          "ejemplo": "Ona včera nepracovala.",
+          "ejemplo_es": "Ella no trabajó ayer."
+        }
+      ]
+    },
+    {
+      "infinitivo": "mít",
+      "traduccion": "tener",
+      "tiempo": "Pasado Negativo",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "neměl jsem",
+          "ejemplo": "Neměl jsem čas.",
+          "ejemplo_es": "No tuve tiempo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "neměl jsi",
+          "ejemplo": "Neměl jsi peníze.",
+          "ejemplo_es": "No tuviste dinero."
+        },
+        {
+          "persona": "Ono (ello)",
+          "forma": "nemělo",
+          "ejemplo": "Auto nemělo problém.",
+          "ejemplo_es": "El coche no tuvo ningún problema."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "faktura",
+      "traduccion": "factura",
+      "ipa": "/ˈfaktʊra/",
+      "aprox": "faktura",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "faktury",
+      "ejemplo": "Včera přišla nová faktura.",
+      "ejemplo_es": "Ayer llegó la nueva factura."
+    },
+    {
+      "palabra": "razítko",
+      "traduccion": "sello / cuño",
+      "ipa": "/ˈrazitko/",
+      "aprox": "razitko",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "razítka",
+      "ejemplo": "Proč chybí razítko na dokumentu?",
+      "ejemplo_es": "¿Por qué falta el sello en el documento?"
+    },
+    {
+      "palabra": "minulý týden",
+      "traduccion": "la semana pasada",
+      "ipa": "/ˈmɪnʊliː ˈtiːdɛn/",
+      "aprox": "minuli tiden",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Minulý týden nefungoval počítač.",
+      "ejemplo_es": "La semana pasada no funcionaba el ordenador."
+    },
+    {
+      "palabra": "včera večer",
+      "traduccion": "ayer por la noche",
+      "ipa": "/ˈfʧɛra ˈvɛtʃɛr/",
+      "aprox": "fchera vecher",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Včera večer jsi nezamkl dveře?",
+      "ejemplo_es": "¿Ayer por la noche no cerraste la puerta con llave?"
+    },
+    {
+      "palabra": "stěžovat si",
+      "traduccion": "quejarse",
+      "ipa": "/ˈstɛʒovat sɪ/",
+      "aprox": "stezhovat si",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Stěžovat si na cenu nikdo nechtěl.",
+      "ejemplo_es": "Nadie quiso quejarse del precio."
+    },
+    {
+      "palabra": "reklamovat",
+      "traduccion": "reclamar / devolver",
+      "ipa": "/ˈrɛklamovat/",
+      "aprox": "reklamovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Reklamovat zboží včera nešlo.",
+      "ejemplo_es": "Ayer no se podía reclamar la mercancía."
+    },
+    {
+      "palabra": "užitečný",
+      "traduccion": "útil",
+      "ipa": "/ˈuʒɪtɛtʃniː/",
+      "aprox": "uzheteshni",
+      "categoria": "Adjetivo",
+      "genero": "masculino animado",
+      "plural": "užiteční",
+      "ejemplo": "Byl ten starý návod užitečný?",
+      "ejemplo_es": "¿Fue útil aquel manual viejo?"
+    },
+    {
+      "palabra": "zbytečný",
+      "traduccion": "innecesario / inútil",
+      "ipa": "/ˈzbɪtɛtʃniː/",
+      "aprox": "zbiteshni",
+      "categoria": "Adjetivo",
+      "genero": "masculino animado",
+      "plural": "zbyteční",
+      "ejemplo": "Proč byl ten nákup zbytečný?",
+      "ejemplo_es": "¿Por qué fue innecesaria esa compra?"
+    },
+    {
+      "palabra": "pochybnost",
+      "traduccion": "duda",
+      "ipa": "/ˈpoxɪbnost/",
+      "aprox": "Pojibnost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pochybnosti",
+      "ejemplo": "Tato pochybnost zničila naše dřívější plány na rekonstrukci.",
+      "ejemplo_es": "Esta duda arruinó nuestros planes anteriores de reconstrucción."
+    },
+    {
+      "palabra": "rozhodující",
+      "traduccion": "decisivo",
+      "ipa": "/ˈrožodujɪčiː/",
+      "aprox": "Rozhoduichi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "rozhodující",
+      "ejemplo": "Byl to rozhodující faktor, který ovlivnil celé jednání?",
+      "ejemplo_es": "¿Fue ese el factor decisivo que influyó en toda la negociación?"
+    },
+    {
+      "palabra": "mimochodem",
+      "traduccion": "a propósito / por cierto",
+      "ipa": "/ˈmɪmochodɛm/",
+      "aprox": "Mimojodem",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Mimochodem, nezapomněl jsi na tu důležitou schůzku?",
+      "ejemplo_es": "Por cierto, ¿no te olvidaste de aquella reunión importante?"
+    },
+    {
+      "palabra": "stihnout",
+      "traduccion": "llegar a tiempo / alcanzar",
+      "ipa": "/ˈstɪhnoʊt/",
+      "aprox": "Stijnot",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budeš stihnout ten ranní vlak, když vyrazíš tak pozdě?",
+      "ejemplo_es": "¿Vas a alcanzar el tren matutino si sales tan tarde?"
+    },
+    {
+      "palabra": "překvapivě",
+      "traduccion": "sorprendentemente",
+      "ipa": "/ˈpřekvapɪvɛ/",
+      "aprox": "Pshekvapive",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Překvapivě nikdo nereagoval na naše varování.",
+      "ejemplo_es": "Sorprendentemente, nadie reaccionó a nuestra advertencia."
+    },
+    {
+      "palabra": "připustit",
+      "traduccion": "admitir / permitir",
+      "ipa": "/ˈpřɪpuʃtɪt/",
+      "aprox": "Pshipushtit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budeš muset připustit, že tvoje strategie nefungovala.",
+      "ejemplo_es": "Tendrás que admitir que tu estrategia no funcionó."
+    },
+    {
+      "palabra": "pochopitelně",
+      "traduccion": "comprensiblemente / por supuesto",
+      "ipa": "/ˈpoxopɪtɛlnɛ/",
+      "aprox": "Pojopitelne",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pochopitelně nemohli najít správné řešení včas.",
+      "ejemplo_es": "Comprensiblemente, no pudieron encontrar la solución correcta a tiempo."
+    },
+    {
+      "palabra": "vyhnout se",
+      "traduccion": "evitar / esquivar (algo)",
+      "ipa": "/ˈvɪhnoʊt sɛ/",
+      "aprox": "Vijnot se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu se snažit vyhnout se stejným chybám v budoucnu.",
+      "ejemplo_es": "Intentaré evitar los mismos errores en el futuro."
+    },
+    {
+      "palabra": "nedorozumění",
+      "traduccion": "malentendido",
+      "ipa": "/ˈnedorozuměɲiː/",
+      "aprox": "Nedorozumieni",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "nedorozumění",
+      "ejemplo": "To velké nedorozumění zkomplikovalo naši spolupráci.",
+      "ejemplo_es": "Aquel gran malentendido complicó nuestra cooperación."
+    }
+  ],
+  "glosario_extra": {
+    "klíč": {
+      "traduccion": "llave",
+      "ipa": "/kliːt͡ʃ/",
+      "aprox": "kliich"
+    },
+    "lístek": {
+      "traduccion": "billete / entrada",
+      "ipa": "/ˈliːstɛk/",
+      "aprox": "liistek"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera nebyl doma.",
+      "es": "Ayer no estuvo en casa.",
+      "es_alt": [
+        "Él no estuvo en casa ayer."
+      ],
+      "nota": "Negación en pasado con el verbo být.",
+      "nativa": "Včera nebyl doma.",
+      "nativa_es": "Ayer no estuvo en casa."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nepracoval jsem včera.",
+      "es": "No trabajé ayer.",
+      "es_alt": [
+        "Yo no trabajé ayer."
+      ],
+      "nota": "Uso de ne- prefijado al participio.",
+      "nativa": "Včera jsem nepracoval.",
+      "nativa_es": "Ayer no trabajé."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Neměl jsem čas.",
+      "es": "No tuve tiempo.",
+      "es_alt": [
+        "No disponía de tiempo."
+      ],
+      "nota": "Expresión común con neměl.",
+      "nativa": "Neměl jsem čas.",
+      "nativa_es": "No tuve tiempo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Neměla jsem peníze.",
+      "es": "No tuve dinero.",
+      "es_alt": [
+        "No tenía dinero."
+      ],
+      "nota": "Forma en género femenino.",
+      "nativa": "Neměla jsem peníze.",
+      "nativa_es": "No tuve dinero."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Problém nebyl velký.",
+      "es": "El problema no era grande.",
+      "es_alt": [
+        "El problema no fue grande."
+      ],
+      "nota": "Combinación de sujeto y negación simple.",
+      "nativa": "Problém nebyl velký.",
+      "nativa_es": "El problema no fue grande."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Minulý týden nebyl v kanceláři.",
+      "es": "La semana pasada no estuvo en la oficina.",
+      "es_alt": [
+        "Él no estuvo en la oficina la semana pasada."
+      ],
+      "nota": "Incorpora el marcador temporal del bloque 2.",
+      "nativa": "Minulý týden nebyl v kanceláři.",
+      "nativa_es": "La semana pasada no estuvo en la oficina."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Schůzka nebyla dlouhá.",
+      "es": "La reunión no fue larga.",
+      "es_alt": [
+        "La reunión no resultó larga."
+      ],
+      "nota": "Negación del verbo být con sustantivo femenino.",
+      "nativa": "Schůzka nebyla dlouhá.",
+      "nativa_es": "La reunión no fue larga."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Odpověď nebyla správná.",
+      "es": "La respuesta no fue correcta.",
+      "es_alt": [
+        "La respuesta no era correcta."
+      ],
+      "nota": "Aplicación con adjetivo calificativo.",
+      "nativa": "Odpověď nebyla správná.",
+      "nativa_es": "La respuesta no fue correcta."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zpráva nebyla důležitá.",
+      "es": "El mensaje no fue importante.",
+      "es_alt": [
+        "La noticia no era importante."
+      ],
+      "nota": "Uso de zpráva en pasado negativo.",
+      "nativa": "Zpráva nebyla důležitá.",
+      "nativa_es": "El mensaje no fue importante."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Neměl jsem práci včera.",
+      "es": "No tuve trabajo ayer.",
+      "es_alt": [
+        "Ayer no tuve trabajo."
+      ],
+      "nota": "Combinación de posesión negativa y tiempo.",
+      "nativa": "Včera jsem neměl práci.",
+      "nativa_es": "Ayer no tuve trabajo."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kde jsi byl včera?",
+      "es": "¿Dónde estuviste ayer?",
+      "es_alt": [
+        "¿Dónde estabas ayer?"
+      ],
+      "nota": "Pregunta directa con el pronombre gde.",
+      "nativa": "Kdes byl včera?",
+      "nativa_es": "¿Dónde estuviste ayer?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pracoval jsi minulý týden?",
+      "es": "¿Trabajaste la semana pasada?",
+      "es_alt": [
+        "¿Estuviste trabajando la semana pasada?"
+      ],
+      "nota": "Pregunta directa en pasado con pronombre omitido.",
+      "nativa": "Pracoval jsi minulý týden?",
+      "nativa_es": "¿Trabajaste la semana pasada?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Proč jsi neměl čas?",
+      "es": "¿Por qué no tuviste tiempo?",
+      "es_alt": [
+        "¿Por qué no tenías tiempo?"
+      ],
+      "nota": "Pregunta de causa combinada con negación.",
+      "nativa": "Proč jsi neměl čas?",
+      "nativa_es": "¿Por qué no tuviste tiempo?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdy byla schůzka?",
+      "es": "¿Cuándo fue la reunión?",
+      "es_alt": [
+        "¿Cuándo tuvo lugar la reunión?"
+      ],
+      "nota": "Pregunta sobre el tiempo de un evento.",
+      "nativa": "Kdy byla schůzka?",
+      "nativa_es": "¿Cuándo fue la reunión?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kdo nebyl v kanceláři?",
+      "es": "¿Quién no estuvo en la oficina?",
+      "es_alt": [
+        "¿Quién faltó a la oficina?"
+      ],
+      "nota": "Pregunta interrogativa con sujeto negativo.",
+      "nativa": "Kdo nebyl v kanceláři?",
+      "nativa_es": "¿Quién no estuvo en la oficina?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jaká byla odpověď?",
+      "es": "¿Cómo fue la respuesta?",
+      "es_alt": [
+        "¿Qué tal fue la respuesta?"
+      ],
+      "nota": "Pregunta sobre cualidad en pasado.",
+      "nativa": "Jaká byla odpověď?",
+      "nativa_es": "¿Cómo fue la respuesta?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' en pasado negativo ('trabajar')",
+      "frase_con_hueco": "___ jsem včera.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "Nepracoval",
+      "solucion": "Nepracoval jsem včera.",
+      "solucion_es": "No trabajé ayer.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo ne- unido al participio del verbo."
+    },
+    {
+      "prompt": "Conjuga para 'tú' en pasado negativo ('tener')",
+      "frase_con_hueco": "___ jsi čas.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "Neměl",
+      "solucion": "Neměl jsi čas.",
+      "solucion_es": "No tuviste tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Neměl jsi indica posesión negativa en pasado."
+    },
+    {
+      "prompt": "Completa con el verbo 'ser/estar' en pasado negativo femenino",
+      "frase_con_hueco": "Schůzka ___ dlouhá.",
+      "infinitivo": "být",
+      "palabra_objetivo": "nebyla",
+      "solucion": "Schůzka nebyla dlouhá.",
+      "solucion_es": "La reunión no fue larga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio femenino toma la terminación -la."
+    },
+    {
+      "prompt": "Completa la pregunta en pasado para 'tú' ('trabajar')",
+      "frase_con_hueco": "___ jsi minulý týden?",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "Pracoval",
+      "solucion": "Pracoval jsi minulý týden?",
+      "solucion_es": "¿Trabajaste la semana pasada?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Orden interrogativo directo sin partículas adicionales."
+    },
+    {
+      "prompt": "Completa la negación en pasado para 'él' ('estar')",
+      "frase_con_hueco": "Včera ___ doma.",
+      "infinitivo": "být",
+      "palabra_objetivo": "nebyl",
+      "solucion": "Včera nebyl doma.",
+      "solucion_es": "Ayer no estuvo en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona singular masculina del verbo být en pasado negativo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Pracoval jsem včera.",
+      "orden": "Cambia la frase afirmativa a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nepracoval jsem včera.",
+      "solucion_es": "No trabajé ayer.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al participio del verbo.",
+      "version_nativa": "Včera jsem nepracoval.",
+      "version_nativa_es": "Ayer no trabajé."
+    },
+    {
+      "base": "Měl jsem čas.",
+      "orden": "Transforma a negación en pasado.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neměl jsem čas.",
+      "solucion_es": "No tuve tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mít en pasado negativo se convierte en neměl jsem.",
+      "version_nativa": "Neměl jsem čas.",
+      "version_nativa_es": "No tuve tiempo."
+    },
+    {
+      "base": "Schůzka byla dlouhá.",
+      "orden": "Niega la oración en pasado.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Schůzka nebyla dlouhá.",
+      "solucion_es": "La reunión no fue larga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Byla cambia a nebyla.",
+      "version_nativa": "Schůzka nebyla dlouhá.",
+      "version_nativa_es": "La reunión no fue larga."
+    },
+    {
+      "base": "Včera byl doma.",
+      "orden": "Convierte la afirmación en negación.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Včera nebyl doma.",
+      "solucion_es": "Ayer no estuvo en casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Byl se transforma en nebyl.",
+      "version_nativa": "Včera nebyl doma.",
+      "version_nativa_es": "Ayer no estuvo en casa."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la polaridad y persona:",
+      "pasos": [
+        {
+          "prompt_es": "Yo trabajé ayer.",
+          "pista_es": "afirmativo",
+          "solucion": "Pracoval jsem včera.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Yo no trabajé ayer.",
+          "pista_es": "negativo",
+          "solucion": "Nepracoval jsem včera.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Trabajaste ayer?",
+          "pista_es": "pregunta tú",
+          "solucion": "Pracoval jsi včera?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No trabajaste ayer.",
+          "pista_es": "negativo tú",
+          "solucion": "Nepracoval jsi včera.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un compañero sobre lo que hicisteis o dejasteis de hacer la semana pasada en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que no trabajaste ayer.",
+        "keywords": [
+          "nepracoval",
+          "včera"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si hubo una reunión la semana pasada.",
+        "keywords": [
+          "schůzka",
+          "minulý"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Responde que no tuviste tiempo.",
+        "keywords": [
+          "neměl",
+          "čas"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Kde jsi byl včera?",
+    "turnos_locales": [
+      "Včera jsem nebyl v kanceláři.",
+      "Minulý týden byla velká schůzka.",
+      "Neměl jsem čas na odpověď."
+    ],
+    "ejemplo_nativo": "Včera jsem nebyl v kanceláři, protože jsem neměl čas.",
+    "ejemplo_nativo_es": "Ayer no estuve en la oficina porque no tuve tiempo."
+  },
+  "nodos": [
+    {
+      "id": "cs-u33-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u33-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u33-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u33-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u33-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un compañero sobre lo que hicisteis o dejasteis de hacer la semana pasada en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que no trabajaste ayer.",
+            "keywords": [
+              "nepracoval",
+              "včera"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si hubo una reunión la semana pasada.",
+            "keywords": [
+              "schůzka",
+              "minulý"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Responde que no tuviste tiempo.",
+            "keywords": [
+              "neměl",
+              "čas"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Kde jsi byl včera?",
+        "turnos_locales": [
+          "Včera jsem nebyl v kanceláři.",
+          "Minulý týden byla velká schůzka.",
+          "Neměl jsem čas na odpověď."
+        ],
+        "ejemplo_nativo": "Včera jsem nebyl v kanceláři, protože jsem neměl čas.",
+        "ejemplo_nativo_es": "Ayer no estuve en la oficina porque no tuve tiempo."
+      }
+    }
+  ]
+}

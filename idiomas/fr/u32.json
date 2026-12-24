@@ -1,0 +1,727 @@
+{
+  "id": "fr-u32",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 32: Passé composé II: participios irregulares",
+  "titulo_i18n": {
+    "es": "Unidad 32: Passé composé II: participios irregulares",
+    "en": "Unit 32: Passé composé II: Irregular Participles",
+    "cs": "Jednotka 32: Passé composé II: nepravidelná příčestí"
+  },
+  "descripcion": "Domina los participios irregulares imprescindibles para contar tu día.",
+  "descripcion_i18n": {
+    "es": "Domina los participios irregulares imprescindibles para contar tu día.",
+    "en": "Master essential irregular particples to tell about your day.",
+    "cs": "Zvládněte nepostradatelná nepravidelná příčestí pro vyprávění."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El passé composé con 'avoir' requiere el auxiliar conjugado seguido de un participio pasado irregular. Muchos verbos comunes como faire, voir, prendre, boire y dire cambian totalmente su raíz al pasar al pasado.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Participios de faire y voir",
+        "formula": "avoir + fait / vu",
+        "ejemplos": [
+          "J'ai fait les courses. (Hice las compras.)",
+          "Tu as vu ce film ? (¿Viste esta película?)"
+        ],
+        "excepcion": "El participio no concuerda en género ni número cuando el auxiliar es avoir."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Participios de prendre y boire",
+        "formula": "avoir + pris / bu",
+        "ejemplos": [
+          "Il a pris le train. (Él tomó el tren.)",
+          "Nous avons bu du café. (Bebimos café.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Participio de dire y relatos complejos",
+        "formula": "avoir + dit",
+        "ejemplos": [
+          "Elle a dit la vérité. (Ella dijo la verdad.)",
+          "Ils ont dit non. (Dijeron que no.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hier",
+        "funcion": "ayer",
+        "uso": "Hier, j'ai fait une longue promenade."
+      },
+      {
+        "palabra": "ensuite",
+        "funcion": "entonces / luego",
+        "uso": "Ensuite, nous avons pris un taxi."
+      },
+      {
+        "palabra": "déjà",
+        "funcion": "ya",
+        "uso": "Tu as déjà vu ce monument ?"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "faire",
+      "traduccion": "hacer",
+      "tiempo": "Passé composé",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "j'ai fait",
+          "ejemplo": "J'ai fait un gâteau pour la fête.",
+          "ejemplo_es": "Hice un pastel para la fiesta."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "tu as fait",
+          "ejemplo": "Tu as fait une erreur.",
+          "ejemplo_es": "Cometiste un error."
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "a fait",
+          "ejemplo": "Elle a fait ses devoirs.",
+          "ejemplo_es": "Ella hizo sus deberes."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "avons fait",
+          "ejemplo": "Nous avons fait du sport.",
+          "ejemplo_es": "Hicimos deporte."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "avez fait",
+          "ejemplo": "Vous avez fait un bon choix.",
+          "ejemplo_es": "Ustedes tomaron una buena decisión."
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "ont fait",
+          "ejemplo": "Ils ont fait du bruit.",
+          "ejemplo_es": "Ellos hicieron ruido."
+        }
+      ]
+    },
+    {
+      "infinitivo": "voir",
+      "traduccion": "ver",
+      "tiempo": "Passé composé",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "j'ai vu",
+          "ejemplo": "J'ai vu un chat noir.",
+          "ejemplo_es": "Vi un gato negro."
+        },
+        {
+          "persona": "Tu (tú)",
+          "forma": "tu as vu",
+          "ejemplo": "Tu as vu le nouveau musée ?",
+          "ejemplo_es": "¿Viste el nuevo museo?"
+        },
+        {
+          "persona": "Il / Elle (él / ella)",
+          "forma": "a vu",
+          "ejemplo": "Il a vu ses amis hier.",
+          "ejemplo_es": "Él vio a sus amigos ayer."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "avons vu",
+          "ejemplo": "Nous avons vu la mer.",
+          "ejemplo_es": "Vimos el mar."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "avez vu",
+          "ejemplo": "Vous avez vu cette exposition ?",
+          "ejemplo_es": "¿Vieron esta exposición?"
+        },
+        {
+          "persona": "Ils / Elles (ellos / ellas)",
+          "forma": "ont vu",
+          "ejemplo": "Elles ont vu le coucher de soleil.",
+          "ejemplo_es": "Ellas vieron la puesta de sol."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "bruit",
+      "traduccion": "ruido",
+      "ipa": "/bʁɥi/",
+      "aprox": "brüí",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bruits",
+      "ejemplo": "J'entends un bruit étrange.",
+      "ejemplo_es": "Oigo un ruido extraño."
+    },
+    {
+      "palabra": "mensonge",
+      "traduccion": "mentira",
+      "ipa": "/mɑ̃sɔ̃ʒ/",
+      "aprox": "mansónzh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "mensonges",
+      "ejemplo": "Ce n'est pas un mensonge.",
+      "ejemplo_es": "Esto no es una mentira."
+    },
+    {
+      "palabra": "soudain",
+      "traduccion": "repentinamente",
+      "ipa": "/sudɛ̃/",
+      "aprox": "suden",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Soudain, la lumière s'est éteinte.",
+      "ejemplo_es": "De repente, la luz se apagó."
+    },
+    {
+      "palabra": "trajet",
+      "traduccion": "trayecto",
+      "ipa": "/tʁaʒɛ/",
+      "aprox": "trazhét",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "trajets",
+      "ejemplo": "Le trajet dure trente minutes.",
+      "ejemplo_es": "El trayecto dura treinta minutos."
+    },
+    {
+      "palabra": "boisson",
+      "traduccion": "bebida",
+      "ipa": "/bwasɔ̃/",
+      "aprox": "buasón",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "boissons",
+      "ejemplo": "Quelle boisson préférez-vous ?",
+      "ejemplo_es": "¿Qué bebida prefiere usted?"
+    },
+    {
+      "palabra": "promesse",
+      "traduccion": "promesa",
+      "ipa": "/pʁɔmɛs/",
+      "aprox": "promés",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "promesses",
+      "ejemplo": "Il faut tenir sa promesse.",
+      "ejemplo_es": "Hay que cumplir la promesa."
+    },
+    {
+      "palabra": "depuis",
+      "traduccion": "desde / desde hace",
+      "ipa": "/dəpɥi/",
+      "aprox": "depuí",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "J'habite ici depuis trois ans.",
+      "ejemplo_es": "Vivo aquí desde hace tres años."
+    },
+    {
+      "palabra": "silence",
+      "traduccion": "silencio",
+      "ipa": "/silɑ̃s/",
+      "aprox": "silans",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "silences",
+      "ejemplo": "Le silence dans la salle était total.",
+      "ejemplo_es": "El silencio en la sala era total."
+    },
+    {
+      "palabra": "nouvelle",
+      "traduccion": "noticia",
+      "ipa": "/nuvɛl/",
+      "aprox": "nuvel",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nouvelles",
+      "ejemplo": "C'est une excellente nouvelle.",
+      "ejemplo_es": "Es una excelente noticia."
+    },
+    {
+      "palabra": "souvenir",
+      "traduccion": "recuerdo",
+      "ipa": "/suvniʁ/",
+      "aprox": "suvnir",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "souvenirs",
+      "ejemplo": "J'ai un beau souvenir de ce voyage.",
+      "ejemplo_es": "Tengo un buen recuerdo de este viaje."
+    },
+    {
+      "palabra": "patience",
+      "traduccion": "paciencia",
+      "ipa": "/pasjɑ̃s/",
+      "aprox": "pasians",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "patiences",
+      "ejemplo": "Il faut de la patience pour réussir.",
+      "ejemplo_es": "Se necesita paciencia para triunfar."
+    },
+    {
+      "palabra": "parfois",
+      "traduccion": "a veces",
+      "ipa": "/paʁfwa/",
+      "aprox": "parfuá",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Parfois, je travaille tard le soir.",
+      "ejemplo_es": "A veces, trabajo tarde por la noche."
+    }
+  ],
+  "glosario_extra": {
+    "film": {
+      "traduccion": "película",
+      "ipa": "/film/",
+      "aprox": "film"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'ai fait une réunion au bureau.",
+      "es": "Hice una reunión en la oficina.",
+      "es_alt": [
+        "Tuve una reunión en la oficina."
+      ],
+      "nota": "Uso de 'fait' (participio de faire) con la expresión de lugar.",
+      "nativa": "J'ai fait une réunion au bureau ce matin.",
+      "nativa_es": "Tuve una reunión en la oficina esta mañana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu as vu le dossier sur la table ?",
+      "es": "¿Viste el expediente sobre la mesa?",
+      "es_alt": [
+        "¿Has visto el expediente encima de la mesa?"
+      ],
+      "nota": "Pregunta con 'vu' (participio de voir).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il a fait un bruit étrange soudain.",
+      "es": "Él hizo un ruido extraño de repente.",
+      "es_alt": [
+        "Produjo un ruido extraño de repente."
+      ],
+      "nota": "Combinación de faire y el adverbio soudain.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous avons vu ce mensonge tout de suite.",
+      "es": "Vimos esta mentira enseguida.",
+      "es_alt": [
+        "Nos dimos cuenta de esta mentira inmediatamente."
+      ],
+      "nota": "Uso de voir aplicado a detectar algo abstracto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous avez fait le trajet très tôt.",
+      "es": "Ustedes hicieron el trayecto muy temprano.",
+      "es_alt": [
+        "Hicisteis el trayecto muy temprano."
+      ],
+      "nota": "Uso de 'fait' y el adverbio 'tôt'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai pris le train pour ce voyage.",
+      "es": "Tomé el tren para este viaje.",
+      "es_alt": [
+        "Cogí el tren para este viaje."
+      ],
+      "nota": "Uso de 'pris' (participio de prendre).",
+      "nativa": "J'ai pris le train ce matin.",
+      "nativa_es": "Cogí el tren esta mañana."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu as bu une boisson fraîche.",
+      "es": "Bebiste una bebida fría.",
+      "es_alt": [
+        "Te bebiste una bebida fresca."
+      ],
+      "nota": "Uso de 'bu' (participio de boire).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il a pris la facture depuis le bureau.",
+      "es": "Él cogió la factura desde la oficina.",
+      "es_alt": [
+        "Tomó la factura desde la oficina."
+      ],
+      "nota": "Combinación de prendre y desde (depuis).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous avons bu du café tard.",
+      "es": "Bebimos café tarde.",
+      "es_alt": [
+        "Tomamos café tarde por la noche."
+      ],
+      "nota": "Uso del partitivo 'du' con boire y 'tard'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous avez pris une bonne promesse.",
+      "es": "Tomasteis una buena promesa.",
+      "es_alt": [
+        "Ustedes asumieron una buena promesa."
+      ],
+      "nota": "Estructura avanzada con prendre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'ai dit la vérité sur ce projet.",
+      "es": "Dije la verdad sobre este proyecto.",
+      "es_alt": [
+        "He dicho la verdad acerca de este proyecto."
+      ],
+      "nota": "Uso de 'dit' (participio de dire).",
+      "nativa": "Je lui ai dit la vérité.",
+      "nativa_es": "Le dije la verdad."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu as vu ce magnifique souvenir.",
+      "es": "Viste este magnífico recuerdo.",
+      "es_alt": [
+        "Has visto este recuerdo precioso."
+      ],
+      "nota": "Sintaxis con voir y souvenir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il a fait un projet avec patience.",
+      "es": "Él hizo un proyecto con paciencia.",
+      "es_alt": [
+        "Elaboró un proyecto con paciencia."
+      ],
+      "nota": "Faire combinado con un sustantivo abstracto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous avons dit une nouvelle importante.",
+      "es": "Dijimos una noticia importante.",
+      "es_alt": [
+        "Comunicamos una noticia importante."
+      ],
+      "nota": "Uso de dire con 'nouvelle'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous avez pris le temps parfois.",
+      "es": "Tomasteis el tiempo a veces.",
+      "es_alt": [
+        "Ustedes se tomaron el tiempo a veces."
+      ],
+      "nota": "Uso de prendre con el adverbio 'parfois'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elles ont bu dans le silence total.",
+      "es": "Ellas bebieron en completo silencio.",
+      "es_alt": [
+        "Tomaron algo en silencio total."
+      ],
+      "nota": "Boire combinado con el sustantivo silence.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' (hacer) en passé composé",
+      "frase_con_hueco": "Je ___ un travail formidable.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "ai fait",
+      "solucion": "J'ai fait un travail formidable.",
+      "solucion_es": "Hice un trabajo formidable.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar avoir con el participio irregular fait."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (ver) en passé composé",
+      "frase_con_hueco": "Tu ___ cette belle exposition ?",
+      "infinitivo": "voir",
+      "palabra_objetivo": "as vu",
+      "solucion": "Tu as vu cette belle exposición ?",
+      "solucion_es": "¿Viste esta hermosa exposición?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio vu de voir."
+    },
+    {
+      "prompt": "Conjuga para 'il' (tomar) en passé composé",
+      "frase_con_hueco": "Il ___ le bus ce matin.",
+      "infinitivo": "prendre",
+      "palabra_objetivo": "a pris",
+      "solucion": "Il a pris le bus ce matin.",
+      "solucion_es": "Él tomó el autobús esta mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio pris de prendre."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (beber) en passé composé",
+      "frase_con_hueco": "Nous ___ de l'eau fraîche.",
+      "infinitivo": "boire",
+      "palabra_objetivo": "avons bu",
+      "solucion": "Nous avons bu de l'eau fraîche.",
+      "solucion_es": "Bebimos agua fresca.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio bu de boire."
+    },
+    {
+      "prompt": "Conjuga para 'elles' (decir) en passé composé",
+      "frase_con_hueco": "Elles ___ la vérité.",
+      "infinitivo": "dire",
+      "palabra_objetivo": "ont dit",
+      "solucion": "Elles ont dit la vérité.",
+      "solucion_es": "Ellas dijeron la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio dit de dire."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'ai fait une réunion.",
+      "orden": "Cambia el sujeto a 'nous'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous avons fait une réunion.",
+      "solucion_es": "Hicimos una reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar avoir cambia de ai a avons.",
+      "version_nativa": "On a fait une réunion.",
+      "version_nativa_es": "Hicimos una reunión."
+    },
+    {
+      "base": "Tu as vu le film.",
+      "orden": "Pasa la frase a negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tu n'as pas vu le film.",
+      "solucion_es": "No viste la película.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne... pas envuelve al verbo auxiliar avoir.",
+      "version_nativa": "T'as pas vu le film.",
+      "version_nativa_es": "No viste la película."
+    },
+    {
+      "base": "Il a pris le train.",
+      "orden": "Cambia el verbo a 'boire' (beber café)",
+      "etiqueta": "Sustitución léxica",
+      "solucion": "Il a bu du café.",
+      "solucion_es": "Él bebió café.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución del participio pris por bu con artículo partitivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Elle a dit la vérité.",
+      "orden": "Pasa la frase a plural con 'ils'",
+      "etiqueta": "Femenino singular → Masculino plural",
+      "solucion": "Ils ont dit la vérité.",
+      "solucion_es": "Ellos dijeron la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de pronombre y adaptación del auxiliar.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — El verbo faire en passé composé:",
+      "pasos": [
+        {
+          "prompt_es": "Yo hice",
+          "pista_es": "je",
+          "solucion": "J'ai fait",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú hiciste",
+          "pista_es": "tu",
+          "solucion": "Tu as fait",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros hicimos",
+          "pista_es": "nous",
+          "solucion": "Nous avons fait",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos hicieron",
+          "pista_es": "ils",
+          "solucion": "Ils ont fait",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás contando a un compañero lo que hiciste hoy en la oficina usando participios irregulares.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que hiciste una reunión y viste un expediente.",
+        "keywords": [
+          "réunion",
+          "dossier",
+          "fait",
+          "vu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica que tomaste un café y dijiste la verdad.",
+        "keywords": [
+          "pris",
+          "café",
+          "dit",
+          "vérité"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Qu'est-ce que tu as fait aujourd'hui au bureau ?",
+    "turnos_locales": [
+      "J'ai fait une longue réunion ce matin.",
+      "Ensuite, j'ai pris un café et j'ai dit mon avis sur le projet.",
+      "À bientôt !"
+    ],
+    "ejemplo_nativo": "J'ai fait une réunion ce matin, j'ai vu le nouveau dossier et j'ai pris un café.",
+    "ejemplo_nativo_es": "Tuve una reunión esta mañana, vi el nuevo expediente y tomé un café."
+  },
+  "nodos": [
+    {
+      "id": "fr-u32-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u32-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u32-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u32-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u32-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás contando a un compañero lo que hiciste hoy en la oficina usando participios irregulares.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que hiciste una reunión y viste un expediente.",
+            "keywords": [
+              "réunion",
+              "dossier",
+              "fait",
+              "vu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica que tomaste un café y dijiste la verdad.",
+            "keywords": [
+              "pris",
+              "café",
+              "dit",
+              "vérité"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Qu'est-ce que tu as fait aujourd'hui au bureau ?",
+        "turnos_locales": [
+          "J'ai fait une longue réunion ce matin.",
+          "Ensuite, j'ai pris un café et j'ai dit mon avis sur le projet.",
+          "À bientôt !"
+        ],
+        "ejemplo_nativo": "J'ai fait une réunion ce matin, j'ai vu le nouveau dossier et j'ai pris un café.",
+        "ejemplo_nativo_es": "Tuve una reunión esta mañana, vi el nuevo expediente y tomé un café."
+      }
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "id": "cs-u35",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 35: Contar el fin de semana y anécdotas",
+  "titulo_i18n": {
+    "es": "Unidad 35: Contar el fin de semana y anécdotas",
+    "en": "Unit 35: Telling about the weekend and anecdotes",
+    "cs": "Jednotka 35: Vyprávění o víkendu a příhodách"
+  },
+  "descripcion": "Encadena acciones pasadas usando conectores temporales y verbos de vivencias.",
+  "descripcion_i18n": {
+    "es": "Encadena acciones pasadas usando conectores temporales y verbos de vivencias.",
+    "en": "Chain past actions using time connectors and storytelling verbs.",
+    "cs": "Spojujte minulé děje pomocí časových konektorů a sloves prožitků."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para relatar anécdotas en pasado combinamos marcadores temporales (včera, minulý týden) con conectores de secuencia (pak, potom). El verbo principal se coloca en pasado concordando en género y número.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Ayer y la semana pasada",
+        "formula": "včera / minulý týden + sujeto nominativo + verbo pasado",
+        "ejemplos": [
+          "Včera byla sobota. (Ayer fue sábado.)",
+          "Minulý týden jsem navštívil muzeum. (La semana pasada visité el museo.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Disfrutar y encontrarse",
+        "formula": "užít si + genitivo / potkat + acusativo",
+        "ejemplos": [
+          "Užil jsem si víkend. (Disfruté el fin de semana.)",
+          "Potkal jsem přítelkyni. (Me encontré con la amiga.)"
+        ],
+        "excepcion": "Los verbos reflexivos con 'se' requieren atención con la posición del clítico si la frase es compleja."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Secuencia de eventos con pak y potom",
+        "formula": "pak / potom + acción subsiguiente",
+        "ejemplos": [
+          "Pak jsem šel domů. (Luego me fui a casa.)",
+          "Potom jsme mluvili dlouho. (Después hablamos largo rato.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "včera",
+        "funcion": "ayer",
+        "uso": "Včera byla krásná neděle."
+      },
+      {
+        "palabra": "pak",
+        "funcion": "luego",
+        "uso": "Pak jsem pil čaj."
+      },
+      {
+        "palabra": "potom",
+        "funcion": "después",
+        "uso": "Potom jsem četl knihu."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "potkat",
+      "traduccion": "encontrarse con, tropezar con",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc)",
+          "forma": "potkal jsem",
+          "ejemplo": "Včera jsem potkal starého známého.",
+          "ejemplo_es": "Ayer me encontré con un viejo conocido."
+        },
+        {
+          "persona": "Já (yo, fem)",
+          "forma": "potkala jsem",
+          "ejemplo": "Včera jsem potkala kamarádku.",
+          "ejemplo_es": "Ayer me encontré con una amiga."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "potkal",
+          "ejemplo": "Potkal zajímavého člověka.",
+          "ejemplo_es": "Se encontró con una persona interesante."
+        }
+      ]
+    },
+    {
+      "infinitivo": "navštívit",
+      "traduccion": "visitar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc)",
+          "forma": "navštívil jsem",
+          "ejemplo": "Minulý týden jsem navštívil hrad.",
+          "ejemplo_es": "La semana pasada visité un castillo."
+        },
+        {
+          "persona": "Já (yo, fem)",
+          "forma": "navštívila jsem",
+          "ejemplo": "Minulý týden jsem navštívila výstavu.",
+          "ejemplo_es": "La semana pasada visité una exposición."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "navštívili jsme",
+          "ejemplo": "Navštívili jsme nové muzeum.",
+          "ejemplo_es": "Visitamos el nuevo museo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "užít si",
+      "traduccion": "disfrutar de",
+      "ipa": "/ˈuʒiːt sɪ/",
+      "aprox": "úshit si",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Užít si volný den je skvělé.",
+      "ejemplo_es": "Disfrutar de un día libre es genial."
+    },
+    {
+      "palabra": "navštívit",
+      "traduccion": "visitar",
+      "ipa": "/ˈnavʃtiːvɪt/",
+      "aprox": "navshtívit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Navštívit staré město stojí za to.",
+      "ejemplo_es": "Visitar el caso antiguo vale la pena."
+    },
+    {
+      "palabra": "zážitek",
+      "traduccion": "experiencia, vivencia",
+      "ipa": "/ˈzaːʒɪtɛk/",
+      "aprox": "zázhitek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "zážitky",
+      "ejemplo": "Zážitek byl silný.",
+      "ejemplo_es": "La experiencia fue intensa."
+    },
+    {
+      "palabra": "památka",
+      "traduccion": "monumento, recuerdo",
+      "ipa": "/ˈpamaːtka/",
+      "aprox": "památka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "památky",
+      "ejemplo": "Památka je stará.",
+      "ejemplo_es": "El monumento es antiguo."
+    },
+    {
+      "palabra": "vstupenka",
+      "traduccion": "entrada, billete",
+      "ipa": "/ˈfstupɛŋka/",
+      "aprox": "fstupenka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vstupenky",
+      "ejemplo": "Vstupenka ležela na stole.",
+      "ejemplo_es": "La entrada estaba sobre la mesa."
+    },
+    {
+      "palabra": "suvenýr",
+      "traduccion": "souvenir, recuerdo",
+      "ipa": "/ˈsuvɛniːr/",
+      "aprox": "suvenir",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "suvenýry",
+      "ejemplo": "Suvenýr mi připomíná výlet.",
+      "ejemplo_es": "El souvenir me recuerda el viaje."
+    },
+    {
+      "palabra": "fotit",
+      "traduccion": "hacer fotos, fotografiar",
+      "ipa": "/ˈfotɪt/",
+      "aprox": "fotit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu fotit celou cestu.",
+      "ejemplo_es": "Voy a hacer fotos durante todo el camino."
+    },
+    {
+      "palabra": "bloudit",
+      "traduccion": "deambular, perderse",
+      "ipa": "/ˈbloudɪt/",
+      "aprox": "bludit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím bloudit v tom starém městě.",
+      "ejemplo_es": "Tengo que perderme por esa ciudad vieja."
+    },
+    {
+      "palabra": "nečekaně",
+      "traduccion": "inesperadamente",
+      "ipa": "/ˈnɛtʃɛkanɛ/",
+      "aprox": "nechekané",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nečekaně začalo silně pršet.",
+      "ejemplo_es": "Inesperadamente empezó a llover fuertemente."
+    },
+    {
+      "palabra": "vtipný",
+      "traduccion": "divertido, ingenioso",
+      "ipa": "/ˈftɪpniː/",
+      "aprox": "ftipni",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vtipný příběh rozesmál publikum.",
+      "ejemplo_es": "La historia divertida hizo reír al público."
+    },
+    {
+      "palabra": "přitom",
+      "traduccion": "mientras tanto / a la vez",
+      "ipa": "/ˈpr̝̊ɪtom/",
+      "aprox": "přitom",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přitom to vypadalo jako skvělý víkendový výlet.",
+      "ejemplo_es": "Y eso que parecía una excelente excursión de fin de semana."
+    },
+    {
+      "palabra": "představit si",
+      "traduccion": "imaginarse",
+      "ipa": "/ˈpr̝̊ɛdstavit sɪ/",
+      "aprox": "představit si",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Představit si takovou situaci o víkendu je opravdu těžké.",
+      "ejemplo_es": "Imaginarse una situación así durante el fin de semana es realmente difícil."
+    },
+    {
+      "palabra": "kupodivu",
+      "traduccion": "por extraño que parezca / curiosamente",
+      "ipa": "/ˈkupoduvu/",
+      "aprox": "kupodivu",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kupodivu bylo v neděli na hradě málo turistů.",
+      "ejemplo_es": "Curiosamente, había pocos turistas en el castillo el domingo."
+    },
+    {
+      "palabra": "podařit se",
+      "traduccion": "salir bien / lograrse",
+      "ipa": "/ˈpodařɪt sɛ/",
+      "aprox": "podařit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Podařit se nám to vyřešit hned v sobotu ráno.",
+      "ejemplo_es": "Logramos resolverlo justo el sábado por la mañana."
+    },
+    {
+      "palabra": "ztratit se",
+      "traduccion": "perderse",
+      "ipa": "/ˈstratɪt sɛ/",
+      "aprox": "ztratit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ztratit se v lese během nedělní procházky byla velká nehoda.",
+      "ejemplo_es": "Perderse en el bosque durante el paseo del domingo fue un gran contratiempo."
+    },
+    {
+      "palabra": "bavit se",
+      "traduccion": "divertirse",
+      "ipa": "/ˈbavɪt sɛ/",
+      "aprox": "bavit se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Bavit se celou noc s přáteli byla skvělá tečka za víkendem.",
+      "ejemplo_es": "Divertirse toda la noche con amigos fue un excelente broche de oro para el fin de semana."
+    },
+    {
+      "palabra": "neuvěřitelný",
+      "traduccion": "increíble",
+      "ipa": "/ˈnɛuvɛr̝̊itɛlniː/",
+      "aprox": "neuvěřitelný",
+      "categoria": "Adjetivo",
+      "genero": "m.",
+      "plural": "neuvěřitelní",
+      "ejemplo": "Neuvěřitelný příběh nám vyprávěl průvodce na hradě.",
+      "ejemplo_es": "Una historia increíble nos contó el guía en el castillo."
+    }
+  ],
+  "glosario_extra": {
+    "krásný": {
+      "traduccion": "hermoso",
+      "ipa": "/ˈkraːsniː/",
+      "aprox": "krásni"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera byla sobota.",
+      "es": "Ayer fue sábado.",
+      "es_alt": [
+        "El sábado fue ayer."
+      ],
+      "nota": "Uso básico de včera con el verbo ser en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Minulý týden byl dlouhý.",
+      "es": "La semana pasada fue larga.",
+      "es_alt": [
+        "Fue una semana larga la pasada."
+      ],
+      "nota": "Concordancia de adjetivo con masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Sobota a neděle tvoří víkend.",
+      "es": "El sábado y el domingo forman el fin de semana.",
+      "es_alt": [
+        "El fin de semana se compone de sábado y domingo."
+      ],
+      "nota": "Sustantivos de días y fin de semana.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento příběh je zajímavý.",
+      "es": "Esta historia es interesante.",
+      "es_alt": [
+        "Este relato resulta interesante."
+      ],
+      "nota": "Empleo de příběh.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Včera začal nový týden.",
+      "es": "Ayer empezó una nueva semana.",
+      "es_alt": [
+        "Una nueva semana comenzó ayer."
+      ],
+      "nota": "Combinación temporal y verbal básica.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Včera jsem potkal starého přítele.",
+      "es": "Ayer me encontré con un viejo amigo.",
+      "es_alt": [
+        "Ayer tropecé con un viejo amigo."
+      ],
+      "nota": "Uso del verbo potkat en pasado masculino.",
+      "nativa": "Včera jsem narazil na starého kámoše.",
+      "nativa_es": "Ayer me topé con un viejo colega."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Užil jsem si skvělý víkend.",
+      "es": "Disfruté de un fin de semana genial.",
+      "es_alt": [
+        "Gocé de un fin de semana estupendo."
+      ],
+      "nota": "Užít si rige genitivo.",
+      "nativa": "Parádně jsem si užil víkend.",
+      "nativa_es": "Disfruté a lo grande el fin de semana."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Minulý týden jsem navštívil hrad.",
+      "es": "La semana pasada visité un castillo.",
+      "es_alt": [
+        "Fui a visitar un castillo la semana pasada."
+      ],
+      "nota": "Verbo navštívit en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Výlet přinesl velké překvapení.",
+      "es": "La excursión trajo una gran sorpresa.",
+      "es_alt": [
+        "La salida de campo deparó una gran sorpresa."
+      ],
+      "nota": "Vocabulario de vivencias.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Každý zážitek je cenná památka.",
+      "es": "Cada experiencia es un recuerdo valioso.",
+      "es_alt": [
+        "Todo acontecimiento es un monumento/recuerdo valioso."
+      ],
+      "nota": "Sustantivos zážitek y památka.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Včera jsem potkal přítelkyni a pak jsme šli domů.",
+      "es": "Ayer me encontré con una amiga y luego nos fuimos a casa.",
+      "es_alt": [
+        "Ayer me encontré a una amiga y después fuimos a casa."
+      ],
+      "nota": "Uso de pak para encadenar.",
+      "nativa": "Včera jsem potkal holku a pak jsme šli domů.",
+      "nativa_es": "Ayer me encontré a una chica y luego tiramos para casa."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Navštívili jsme hrad a potom jsme objevili starou památku.",
+      "es": "Visitamos el castillo y después descubrimos un monumento antiguo.",
+      "es_alt": [
+        "Fuimos a ver el castillo y luego descubrimos una antigua reliquia."
+      ],
+      "nota": "Uso de potom y navštívit en plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Náhle začalo pršet, ale nakonec vysvitlo slunce.",
+      "es": "De repente empezó a llover, pero al final salió el sol.",
+      "es_alt": [
+        "Empezó a llover de golpe, pero al final salió el sol."
+      ],
+      "nota": "Uso de náhle y nakonec.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Užili jsme si výlet a konečně nastal klid.",
+      "es": "Disfrutamos de la excursión y por fin llegó la calma.",
+      "es_alt": [
+        "Gozamos del viaje y por fin hubo tranquilidad."
+      ],
+      "nota": "Uso de konečně.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zase jsem potkal zajímavého člověka.",
+      "es": "Me volví a encontrar con una persona interesante.",
+      "es_alt": [
+        "Otra vez me topé con alguien interesante."
+      ],
+      "nota": "Uso de zase.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento příběh má zajímavý zážitek a nakonec překvapení.",
+      "es": "Esta historia tiene una experiencia interesante y al final una sorpresa.",
+      "es_alt": [
+        "Este relato cuenta con una vivencia interesante y una sorpresa final."
+      ],
+      "nota": "Integración completa de vocabulario de la unidad.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo (masc)' ('visité')",
+      "frase_con_hueco": "Minulý týden ___ hrad.",
+      "infinitivo": "navštívit",
+      "palabra_objetivo": "jsem navštívil",
+      "solucion": "Minulý týden jsem navštívil hrad.",
+      "solucion_es": "La semana pasada visité el castillo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado con el verbo auxiliar jsem y el participio en -il."
+    },
+    {
+      "prompt": "Conjuga para 'yo (masc)' ('me encontré con')",
+      "frase_con_hueco": "Včera ___ starého přítele.",
+      "infinitivo": "potkat",
+      "palabra_objetivo": "jsem potkal",
+      "solucion": "Včera jsem potkal starého přítele.",
+      "solucion_es": "Ayer me encontré con un viejo amigo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Formación del pasado masculino singular."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' ('disfrutamos')",
+      "frase_con_hueco": "Víkend ___.",
+      "infinitivo": "užít si",
+      "palabra_objetivo": "jsme si užili",
+      "solucion": "Víkend jsme si užili.",
+      "solucion_es": "Disfrutamos el fin de semana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Los verbos reflexivos con 'si' sitúan el pronombre en segunda posición."
+    },
+    {
+      "prompt": "Conjuga para 'tú (masc)' ('visitaste')",
+      "frase_con_hueco": "___ jsi nové muzeum?",
+      "infinitivo": "navštívit",
+      "palabra_objetivo": "Navštívil",
+      "solucion": "Navštívil jsi nové muzeum?",
+      "solucion_es": "¿Visitaste el nuevo museo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pregunta en pasado en segunda persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'ella' ('se encontró')",
+      "frase_con_hueco": "Včera ___ kamarádku.",
+      "infinitivo": "potkat",
+      "palabra_objetivo": "potkala",
+      "solucion": "Včera potkala kamarádku.",
+      "solucion_es": "Ayer se encontró con una amiga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "En tercera persona se omite el auxiliar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Včera jsem potkal přítele.",
+      "orden": "Cambia el sujeto a femenino (yo mujer).",
+      "etiqueta": "Masculino → Femenino",
+      "solucion": "Včera jsem potkala přítele.",
+      "solucion_es": "Ayer me encontré con un amigo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio femenino toma la terminación -la.",
+      "version_nativa": "Včera jsem potkala kámoše.",
+      "version_nativa_es": "Ayer me encontré con un colega."
+    },
+    {
+      "base": "Navštívil jsem hrad.",
+      "orden": "Cambia a primera persona del plural (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Navštívili jsme hrad.",
+      "solucion_es": "Visitamos el castillo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio plural usa -ili y el auxiliar sme/jsme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Užil jsem si víkend.",
+      "orden": "Pasa la frase a negación.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neužil jsem si víkend.",
+      "solucion_es": "No disfruté el fin de semana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone ne- al verbo principal.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Včera byla sobota.",
+      "orden": "Sustituye 'sobota' por 'neděle'.",
+      "etiqueta": "Sustitución léxica",
+      "solucion": "Včera byla neděle.",
+      "solucion_es": "Ayer fue domingo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de día de la semana manteniendo la estructura.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Ayer visité el castillo.",
+          "pista_es": "navštívit (ja masc)",
+          "solucion": "Včera jsem navštívil hrad.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La semana pasada visitamos el castillo.",
+          "pista_es": "navštívit (my)",
+          "solucion": "Minulý týden jsme navštívili hrad.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ayer nos encontramos con un amigo.",
+          "pista_es": "potkat (my)",
+          "solucion": "Včera jsme potkali přítele.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Disfrutamos el fin de semana.",
+          "pista_es": "užít si (my)",
+          "solucion": "Užili jsme si víkend.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás charlando con un amigo sobre cómo pasaste el fin de semana y qué anécdotas tuviste.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona qué hiciste ayer u el fin de semana pasado.",
+        "keywords": [
+          "včera",
+          "minulý týden"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Cuenta que te encontraste con alguien o visitaste un lugar.",
+        "keywords": [
+          "potkal",
+          "navštívil"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Usa un conector para añadir qué pasó después.",
+        "keywords": [
+          "pak",
+          "potom",
+          "nakonec"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Jaký byl tvůj víkend?",
+    "turnos_locales": [
+      "Včera jsem navštívil zajímavé místo.",
+      "Potom jsem potkal starého známého.",
+      "Nakonec to byl skvělý zážitek!"
+    ],
+    "ejemplo_nativo": "Minulý týden jsem navštívil hrad, pak jsem potkal přítele a nakonec jsme si užili skvělý výlet.",
+    "ejemplo_nativo_es": "La semana pasada visité un castillo, luego me encontré con un amigo y al final disfrutamos de una gran excursión."
+  },
+  "nodos": [
+    {
+      "id": "cs-u35-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u35-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u35-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u35-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u35-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás charlando con un amigo sobre cómo pasaste el fin de semana y qué anécdotas tuviste.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona qué hiciste ayer u el fin de semana pasado.",
+            "keywords": [
+              "včera",
+              "minulý týden"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Cuenta que te encontraste con alguien o visitaste un lugar.",
+            "keywords": [
+              "potkal",
+              "navštívil"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Usa un conector para añadir qué pasó después.",
+            "keywords": [
+              "pak",
+              "potom",
+              "nakonec"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Jaký byl tvůj víkend?",
+        "turnos_locales": [
+          "Včera jsem navštívil zajímavé místo.",
+          "Potom jsem potkal starého známého.",
+          "Nakonec to byl skvělý zážitek!"
+        ],
+        "ejemplo_nativo": "Minulý týden jsem navštívil hrad, pak jsem potkal přítele a nakonec jsme si užili skvělý výlet.",
+        "ejemplo_nativo_es": "La semana pasada visité un castillo, luego me encontré con un amigo y al final disfrutamos de una gran excursión."
+      }
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "id": "en-u32",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 32: Pasado simple regular",
+  "titulo_i18n": {
+    "es": "Unidad 32: Pasado simple regular",
+    "en": "Unit 32: Regular Simple Past",
+    "cs": "Jednotka 32: Pravidelný minulý čas"
+  },
+  "descripcion": "Domina el pasado simple con verbos regulares y marcadores temporales.",
+  "descripcion_i18n": {
+    "es": "Domina el pasado simple con verbos regulares y marcadores temporales.",
+    "en": "Master the simple past with regular verbs and time markers.",
+    "cs": "Zvládněte minulý čas s pravidelnými slovesy a časovými značkami."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El pasado simple de los verbos regulares se forma añadiendo '-ed' (o '-d' si terminan en 'e') al infinitivo para todas las personas. No cambia según el sujeto.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Estructura afirmativa básica",
+        "formula": "Sujeto + Verbo(-ed) + Complemento",
+        "ejemplos": [
+          "I walked home yesterday. (Caminé a casa ayer.)",
+          "She arrived late. (Ella llegó tarde.)"
+        ],
+        "excepcion": "Los verbos terminados en 'y' precedida de consonante cambian la 'y' por 'iED' (study -> studied)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Negación en pasado",
+        "formula": "Sujeto + did not (didn't) + Verbo base",
+        "ejemplos": [
+          "I didn't watch TV. (No vi la tele.)",
+          "They didn't listen. (Ellos no escucharon.)"
+        ],
+        "excepcion": "El verbo principal vuelve a su forma base porque el auxiliar 'did' ya indica el pasado."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntas en pasado",
+        "formula": "Did + Sujeto + Verbo base + ...?",
+        "ejemplos": [
+          "Did you finish the report? (¿Terminaste el informe?)",
+          "What did she paint? (¿Qué pintó ella?)"
+        ],
+        "excepcion": "Con pronombres interrogativos (what, where, when), el 'did' va justo después de la pregunta."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "yesterday",
+        "funcion": "ayer",
+        "uso": "I checked the documents yesterday."
+      },
+      {
+        "palabra": "last week",
+        "funcion": "la semana pasada",
+        "uso": "She traveled abroad last week."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to work",
+      "traduccion": "trabajar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "worked",
+          "ejemplo": "I worked late last night.",
+          "ejemplo_es": "Trabajé hasta tarde anoche."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "worked",
+          "ejemplo": "You worked hard.",
+          "ejemplo_es": "Trabajaste duro."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to finish",
+      "traduccion": "terminar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "he (él)",
+          "forma": "finished",
+          "ejemplo": "He finished the project.",
+          "ejemplo_es": "Él terminó el proyecto."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "finished",
+          "ejemplo": "We finished early.",
+          "ejemplo_es": "Terminamos temprano."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "arrived",
+      "traduccion": "llegó",
+      "ipa": "/əˈraɪvd/",
+      "aprox": "aráivd",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They arrived safely.",
+      "ejemplo_es": "Ellos llegaron a salvo."
+    },
+    {
+      "palabra": "called",
+      "traduccion": "llamó",
+      "ipa": "/kɔːld/",
+      "aprox": "kóld",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You called me twice.",
+      "ejemplo_es": "Me llamaste dos veces."
+    },
+    {
+      "palabra": "checked",
+      "traduccion": "revisó",
+      "ipa": "/tʃekt/",
+      "aprox": "chékt",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I checked the schedule.",
+      "ejemplo_es": "Revisé el horario."
+    },
+    {
+      "palabra": "managed",
+      "traduccion": "gestionó",
+      "ipa": "/ˈmænɪdʒd/",
+      "aprox": "mániydʒd",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "He managed the budget.",
+      "ejemplo_es": "Él gestionó el presupuesto."
+    },
+    {
+      "palabra": "ordered",
+      "traduccion": "pidió",
+      "ipa": "/ˈɔːdəd/",
+      "aprox": "órdad",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She ordered new furniture.",
+      "ejemplo_es": "Ella pidió muebles nuevos."
+    },
+    {
+      "palabra": "planned",
+      "traduccion": "planeó",
+      "ipa": "/plænd/",
+      "aprox": "plánd",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We planned a meeting.",
+      "ejemplo_es": "Planeamos una reunión."
+    },
+    {
+      "palabra": "booked",
+      "traduccion": "reservó",
+      "ipa": "/bʊkt/",
+      "aprox": "búkt",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They booked a flight.",
+      "ejemplo_es": "Ellos reservaron un vuelo."
+    },
+    {
+      "palabra": "client",
+      "traduccion": "cliente",
+      "ipa": "/ˈklaɪənt/",
+      "aprox": "cláiant",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "clients",
+      "ejemplo": "The client called us.",
+      "ejemplo_es": "El cliente nos llamó."
+    },
+    {
+      "palabra": "budget",
+      "traduccion": "presupuesto",
+      "ipa": "/ˈbʌdʒɪt/",
+      "aprox": "báyit",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "budgets",
+      "ejemplo": "We approved the budget.",
+      "ejemplo_es": "Aprobamos el presupuesto."
+    },
+    {
+      "palabra": "discussed",
+      "traduccion": "discutió",
+      "ipa": "/dɪˈskʌst/",
+      "aprox": "diskást",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We discussed the strategy.",
+      "ejemplo_es": "Discutimos la estrategia."
+    },
+    {
+      "palabra": "improved",
+      "traduccion": "mejoró",
+      "ipa": "/ɪmˈpruːvd/",
+      "aprox": "imprúvd",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The service improved.",
+      "ejemplo_es": "El servicio mejoró."
+    },
+    {
+      "palabra": "delivered",
+      "traduccion": "entregó",
+      "ipa": "/dɪˈlɪvəd/",
+      "aprox": "dilívad",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They delivered the package.",
+      "ejemplo_es": "Ellos entregaron el paquete."
+    },
+    {
+      "palabra": "successful",
+      "traduccion": "exitoso",
+      "ipa": "/səkˈsesfl/",
+      "aprox": "saksésfl",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "It was a successful event.",
+      "ejemplo_es": "Fue un evento exitoso."
+    },
+    {
+      "palabra": "strategy",
+      "traduccion": "estrategia",
+      "ipa": "/ˈstrætədʒi/",
+      "aprox": "strátadyi",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "strategies",
+      "ejemplo": "She changed the strategy.",
+      "ejemplo_es": "Ella cambió la estrategia."
+    }
+  ],
+  "glosario_extra": {
+    "twice": {
+      "traduccion": "dos veces",
+      "ipa": "/twaɪs/",
+      "aprox": "twáis"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "I checked the report yesterday",
+      "es": "Revisé el informe ayer",
+      "es_alt": [
+        "Comprobé el informe ayer"
+      ],
+      "nota": "Pasado simple regular afirmativo.",
+      "nativa": "I looked over the report yesterday",
+      "nativa_es": "Echó un vistazo al informe ayer"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She arrived at the office",
+      "es": "Ella llegó a la oficina",
+      "es_alt": [
+        "Llegó a la oficina"
+      ],
+      "nota": "Verbo acabado en 'e', solo añade '-d'.",
+      "nativa": "She got to the office",
+      "nativa_es": "Ella llegó a la oficina"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "They called the client",
+      "es": "Ellos llamaron al cliente",
+      "es_alt": [
+        "Llamaron al cliente"
+      ],
+      "nota": "Sujeto plural, verbo regular.",
+      "nativa": "They gave the client a call",
+      "nativa_es": "Le dieron una llamada al cliente"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "We started a new project",
+      "es": "Empezamos un nuevo proyecto",
+      "es_alt": [
+        "Comenzamos un nuevo proyecto"
+      ],
+      "nota": "Uso de 'started'.",
+      "nativa": "We kicked off a new project",
+      "nativa_es": "Lanzamos un nuevo proyecto"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He managed the budget",
+      "es": "Él gestionó el presupuesto",
+      "es_alt": [
+        "Administró el presupuesto"
+      ],
+      "nota": "Acción pasada completada.",
+      "nativa": "He handled the budget",
+      "nativa_es": "Él manejó el presupuesto"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I didn't plan the meeting",
+      "es": "No planeé la reunión",
+      "es_alt": [
+        "No planifiqué la junta"
+      ],
+      "nota": "Negación con didn't + verbo base.",
+      "nativa": "I didn't set up the meeting",
+      "nativa_es": "No organicé la reunión"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She didn't book a flight",
+      "es": "Ella no reservó un vuelo",
+      "es_alt": [
+        "No reservó ningún vuelo"
+      ],
+      "nota": "didn't mantiene el verbo en infinitivo.",
+      "nativa": "She didn't reserve a flight",
+      "nativa_es": "Ella no reservó un vuelo"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "They didn't order furniture",
+      "es": "Ellos no pidieron muebles",
+      "es_alt": [
+        "No encargaron muebles"
+      ],
+      "nota": "Uso correcto de didn't.",
+      "nativa": "They didn't buy any furniture",
+      "nativa_es": "Ellos no compraron muebles"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "We didn't discuss the strategy",
+      "es": "No discutimos la estrategia",
+      "es_alt": [
+        "No conversamos sobre la estrategia"
+      ],
+      "nota": "Verbo regular 'discussed'.",
+      "nativa": "We didn't go over the strategy",
+      "nativa_es": "No repasamos la estrategia"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He didn't deliver the package",
+      "es": "Él no entregó el paquete",
+      "es_alt": [
+        "No repartió el paquete"
+      ],
+      "nota": "Negación en pasado simple.",
+      "nativa": "He failed to deliver the package",
+      "nativa_es": "No logró entregar el paquete"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Did you finish the project?",
+      "es": "¿Terminaste el proyecto?",
+      "es_alt": [
+        "¿Concluiste el proyecto?"
+      ],
+      "nota": "Pregunta con Did al inicio.",
+      "nativa": "Did you wrap up the project?",
+      "nativa_es": "¿Terminaste el proyecto?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "What did she discuss yesterday?",
+      "es": "¿Qué discutió ella ayer?",
+      "es_alt": "¿Qué conversó ella ayer?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Where did they park?",
+      "es": "¿Dónde aparcaron?",
+      "es_alt": [
+        "¿Dónde estacionaron?"
+      ],
+      "nota": "Pregunta con partícula interrogativa.",
+      "nativa": "Where did they leave the car?",
+      "nativa_es": "¿Dónde dejaron el coche?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Did the service improve?",
+      "es": "¿Mejoró el servicio?",
+      "es_alt": [
+        "¿Se mejoró el servicio?"
+      ],
+      "nota": "Inversión con el auxiliar Did.",
+      "nativa": "Did things get better?",
+      "nativa_es": "¿Mejoraron las cosas?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "When did they arrive?",
+      "es": "¿Cuándo llegaron?",
+      "es_alt": [
+        "¿A qué hora llegaron?"
+      ],
+      "nota": "Pregunta temporal en pasado.",
+      "nativa": "What time did they get here?",
+      "nativa_es": "¿A qué hora llegaron aquí?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Was the event successful?",
+      "es": "¿Fue el evento exitoso?",
+      "es_alt": [
+        "¿Tuvo éxito el evento?"
+      ],
+      "nota": "Uso del verbo to be en pasado (was).",
+      "nativa": "Did the event go well?",
+      "nativa_es": "¿Fue bien el evento?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' ('revisar')",
+      "frase_con_hueco": "I ___ the report yesterday.",
+      "infinitivo": "to check",
+      "palabra_objetivo": "checked",
+      "solucion": "I checked the report yesterday.",
+      "solucion_es": "Revisé el informe ayer.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añade -ed al verbo regular en pasado."
+    },
+    {
+      "prompt": "Conjuga para 'she' ('llegar')",
+      "frase_con_hueco": "She ___ at the office.",
+      "infinitivo": "to arrive",
+      "palabra_objetivo": "arrived",
+      "solucion": "She arrived at the office.",
+      "solucion_es": "Ella llegó a la oficina.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Como termina en e, solo añade -d."
+    },
+    {
+      "prompt": "Conjuga para 'they' ('llamar')",
+      "frase_con_hueco": "They ___ the client.",
+      "infinitivo": "to call",
+      "palabra_objetivo": "called",
+      "solucion": "They called the client.",
+      "solucion_es": "Ellos llamaron al cliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado regular con -ed."
+    },
+    {
+      "prompt": "Conjuga en negativo para 'we' ('planear')",
+      "frase_con_hueco": "We didn't ___ the meeting.",
+      "infinitivo": "to plan",
+      "palabra_objetivo": "plan",
+      "solucion": "We didn't plan the meeting.",
+      "solucion_es": "No planeamos la reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tras didn't, el verbo va en infinitivo sin -ed."
+    },
+    {
+      "prompt": "Conjuga en interrogativo para 'you' ('terminar')",
+      "frase_con_hueco": "Did you ___ the project?",
+      "infinitivo": "to finish",
+      "palabra_objetivo": "finish",
+      "solucion": "Did you finish the project?",
+      "solucion_es": "¿Terminaste el proyecto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Las preguntas usan Did y el verbo en infinitivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "I checked the report.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "I didn't check the report.",
+      "solucion_es": "No revisé el informe.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Usa didn't y el verbo en infinitivo.",
+      "version_nativa": "I didn't look over the report.",
+      "version_nativa_es": "No eché un vistazo al informe."
+    },
+    {
+      "base": "She arrived late.",
+      "orden": "Convierte la frase en pregunta.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Did she arrive late?",
+      "solucion_es": "¿Llegó tarde?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añade Did al principio y quita el -ed del verbo.",
+      "version_nativa": "Did she get here late?",
+      "version_nativa_es": "¿Llegó aquí tarde?"
+    },
+    {
+      "base": "They didn't call the client.",
+      "orden": "Cambia la frase a afirmativa.",
+      "etiqueta": "Negativo → Afirmativo",
+      "solucion": "They called the client.",
+      "solucion_es": "Llamaron al cliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elimina didn't y pon el verbo en pasado (-ed).",
+      "version_nativa": "They reached out to the client.",
+      "version_nativa_es": "Contactaron al cliente."
+    },
+    {
+      "base": "He managed the budget.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "He didn't manage the budget.",
+      "solucion_es": "Él no gestionó el presupuesto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Usa didn't manage.",
+      "version_nativa": "He didn't handle the budget.",
+      "version_nativa_es": "Él no manejó el presupuesto."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo trabajé ayer",
+          "pista_es": "afirmativa",
+          "solucion": "I worked yesterday",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros no trabajamos ayer",
+          "pista_es": "negativa",
+          "solucion": "We didn't work yesterday",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Trabajaste ayer?",
+          "pista_es": "pregunta",
+          "solucion": "Did you work yesterday?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Qué trabajaste ayer?",
+          "pista_es": "con what",
+          "solucion": "What did you work on yesterday?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero sobre las tareas que completasteis ayer en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que revisaste el informe ayer.",
+        "keywords": [
+          "checked",
+          "report",
+          "yesterday"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si él terminó el proyecto.",
+        "keywords": [
+          "did",
+          "finish",
+          "project"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que fue un día exitoso.",
+        "keywords": [
+          "successful"
+        ]
+      }
+    ],
+    "pregunta_inicial": "What did you do at the office yesterday?",
+    "turnos_locales": [
+      "I checked the report yesterday.",
+      "Did you finish the project?",
+      "Yes, it was a very successful day!"
+    ],
+    "ejemplo_nativo": "I checked the report yesterday and we finished the project.",
+    "ejemplo_nativo_es": "Revisé el informe ayer y terminamos el proyecto."
+  },
+  "nodos": [
+    {
+      "id": "en-u32-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u32-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u32-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u32-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u32-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero sobre las tareas que completasteis ayer en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que revisaste el informe ayer.",
+            "keywords": [
+              "checked",
+              "report",
+              "yesterday"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si él terminó el proyecto.",
+            "keywords": [
+              "did",
+              "finish",
+              "project"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que fue un día exitoso.",
+            "keywords": [
+              "successful"
+            ]
+          }
+        ],
+        "pregunta_inicial": "What did you do at the office yesterday?",
+        "turnos_locales": [
+          "I checked the report yesterday.",
+          "Did you finish the project?",
+          "Yes, it was a very successful day!"
+        ],
+        "ejemplo_nativo": "I checked the report yesterday and we finished the project.",
+        "ejemplo_nativo_es": "Revisé el informe ayer y terminamos el proyecto."
+      }
+    }
+  ]
+}

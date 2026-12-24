@@ -1,0 +1,760 @@
+{
+  "id": "en-u25",
+  "etapa_num": 2,
+  "etapa_titulo": "Fase 2: Expansión de Vocabulario y Mundo Real",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unidad 25: Preguntas abiertas avanzadas",
+  "titulo_i18n": {
+    "es": "Unidad 25: Preguntas abiertas avanzadas",
+    "en": "Unit 25: Advanced open questions",
+    "cs": "Jednotka 25: Pokročilé otevřené otázky"
+  },
+  "descripcion": "Domina preguntas complejas usando why, how, how long y respuestas bien estructuradas.",
+  "descripcion_i18n": {
+    "es": "Domina preguntas complejas usando why, how, how long y respuestas bien estructuradas.",
+    "en": "Master complex questions using why, how, how long and well-structured answers.",
+    "cs": "Zvládněte složité otázky pomocí why, how, how long a dobře strukturovaných odpovědí."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Las preguntas abiertas complejas se forman con partículas interrogativas seguidas de auxiliares (do, does, did) o verbos modales, manteniendo el orden lógico del discurso.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Preguntas de causa y motivo con Why",
+        "formula": "Why + auxiliar + sujeto + verbo principal?",
+        "ejemplos": [
+          "Why do you ask this question? (¿Por qué haces esta pregunta?)",
+          "Why did she explain the process? (¿Por qué explicó ella el proceso?)"
+        ],
+        "excepcion": "La respuesta siempre comienza con 'Because' para conectar lógicamente."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Preguntas de método y frecuencia",
+        "formula": "How + adverbio + auxiliar + sujeto + verbo?",
+        "ejemplos": [
+          "How often do you answer emails? (¿Con qué frecuencia respondes correos?)",
+          "How do they solve this issue? (¿Cómo resuelven ellos este problema?)"
+        ],
+        "excepcion": "El adverbio de frecuencia va antes del verbo principal pero después de 'to be'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Duración y justificaciones complejas",
+        "formula": "How long + auxiliar + sujeto + spend/take...?",
+        "ejemplos": [
+          "How long does it take to explain? (¿Cuánto tiempo toma explicarlo?)",
+          "How long did you stay abroad? (¿Cuánto tiempo te quedaste en el extranjero?)"
+        ],
+        "excepcion": "Se usa 'take' para duración impersonal y 'spend' para tiempo personal."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "therefore",
+        "funcion": "por lo tanto",
+        "uso": "She studied hard; therefore, she passed."
+      },
+      {
+        "palabra": "meanwhile",
+        "funcion": "mientras tanto",
+        "uso": "I will check the data; meanwhile, you can wait."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to ask",
+      "trudccion": "preguntar / pedir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "ask",
+          "ejemplo": "I ask difficult questions.",
+          "ejemplo_es": "Hago preguntas difíciles."
+        },
+        {
+          "persona": "You (tú)",
+          "forma": "ask",
+          "ejemplo": "You ask important details.",
+          "ejemplo_es": "Preguntas detalles importantes."
+        },
+        {
+          "persona": "He/She (él/ella)",
+          "forma": "asks",
+          "ejemplo": "She asks for clarification.",
+          "ejemplo_es": "Ella pide aclaración."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to explain",
+      "truduccion": "explicar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "explain",
+          "ejemplo": "I explain the rules clearly.",
+          "ejemplo_es": "Explico las reglas claramente."
+        },
+        {
+          "persona": "You (tú)",
+          "forma": "explain",
+          "ejemplo": "You explain things well.",
+          "ejemplo_es": "Explicas las cosas bien."
+        },
+        {
+          "persona": "He/She (él/ella)",
+          "forma": "explains",
+          "ejemplo": "He explains the main reason.",
+          "ejemplo_es": "Él explica la razón principal."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "reason",
+      "traduccion": "razón",
+      "ipa": "/ˈriːz(ə)n/",
+      "aprox": "ríison",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "reasons",
+      "ejemplo": "What is the main reason for this delay?",
+      "ejemplo_es": "¿Cuál es la razón principal de este retraso?"
+    },
+    {
+      "palabra": "purpose",
+      "traduccion": "propósito",
+      "ipa": "/ˈpɜːpəs/",
+      "aprox": "párpas",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "purposes",
+      "ejemplo": "The purpose of this meeting is clear.",
+      "ejemplo_es": "El propósito de esta reunión es claro."
+    },
+    {
+      "palabra": "frequently",
+      "traduccion": "frecuentemente",
+      "ipa": "/ˈfriːkwəntli/",
+      "aprox": "fríiküentli",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They travel frequently for business.",
+      "ejemplo_es": "Ellos viajan frecuentemente por negocios."
+    },
+    {
+      "palabra": "method",
+      "traduccion": "método",
+      "ipa": "/ˈmɛθəd/",
+      "aprox": "méthad",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "methods",
+      "ejemplo": "This method works very well.",
+      "ejemplo_es": "Este método funciona muy bien."
+    },
+    {
+      "palabra": "detail",
+      "traduccion": "detalle",
+      "ipa": "/ˈdiːteɪl/",
+      "aprox": "díiteil",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "details",
+      "ejemplo": "Every detail matters in this project.",
+      "ejemplo_es": "Cada detalle importa en este proyecto."
+    },
+    {
+      "palabra": "solution",
+      "traduccion": "solución",
+      "ipa": "/səˈluːʃ(ə)n/",
+      "aprox": "salúushan",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "solutions",
+      "ejemplo": "We must find a practical solution.",
+      "ejemplo_es": "Debemos encontrar una solución práctica."
+    },
+    {
+      "palabra": "challenge",
+      "traduccion": "desafío",
+      "ipa": "/ˈtʃælɪndʒ/",
+      "aprox": "chálindzh",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "challenges",
+      "ejemplo": "Learning a new language is a challenge.",
+      "ejemplo_es": "Aprender un nuevo idioma es un desafío."
+    },
+    {
+      "palabra": "process",
+      "traduccion": "proceso",
+      "ipa": "/ˈprəʊsɛs/",
+      "aprox": "próuses",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "processes",
+      "ejemplo": "The hiring process takes two weeks.",
+      "ejemplo_es": "El proceso de contratación toma dos semanas."
+    },
+    {
+      "palabra": "result",
+      "traduccion": "resultado",
+      "ipa": "/rɪˈzʌlt/",
+      "aprox": "rizált",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "results",
+      "ejemplo": "The final result exceeded expectations.",
+      "ejemplo_es": "El resultado final superó las expectativas."
+    },
+    {
+      "palabra": "issue",
+      "traduccion": "problema / asunto",
+      "ipa": "/ˈɪʃuː/",
+      "aprox": "íshuu",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "issues",
+      "ejemplo": "We discussed this technical issue yesterday.",
+      "ejemplo_es": "Discutimos este problema técnico ayer."
+    },
+    {
+      "palabra": "behavior",
+      "traduccion": "comportamiento",
+      "ipa": "/bɪˈheɪvjə/",
+      "aprox": "bihéiviar",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "behaviors",
+      "ejemplo": "His professional behavior is exemplary.",
+      "ejemplo_es": "Su comportamiento profesional es ejemplar."
+    },
+    {
+      "palabra": "to explain",
+      "traduccion": "explicar",
+      "ipa": "/ɪkˈspleɪn/",
+      "aprox": "iksplein",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want to explain the grammar rules.",
+      "ejemplo_es": "Quiero explicar las reglas gramaticales."
+    },
+    {
+      "palabra": "duration",
+      "traduccion": "duración",
+      "ipa": "/djʊˈreɪʃ(ə)n/",
+      "aprox": "diuréishan",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "durations",
+      "ejemplo": "The total duration is three hours.",
+      "ejemplo_es": "La duración total es de tres horas."
+    },
+    {
+      "palabra": "interval",
+      "traduccion": "intervalo",
+      "ipa": "/ˈɪntəv(ə)l/",
+      "aprox": "íntaval",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "intervals",
+      "ejemplo": "Take a short break at every interval.",
+      "ejemplo_es": "Toma un descanso breve en cada intervalo."
+    },
+    {
+      "palabra": "frequency",
+      "traduccion": "frecuencia",
+      "ipa": "/ˈfriːkwənsi/",
+      "aprox": "fríiküensi",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "frequencies",
+      "ejemplo": "Check the radio frequency carefully.",
+      "ejemplo_es": "Revisa la frecuencia de radio cuidadosamente."
+    },
+    {
+      "palabra": "circumstance",
+      "traduccion": "circunstancia",
+      "ipa": "/ˈsɜːkəmstəns/",
+      "aprox": "sárkamstans",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "circumstances",
+      "ejemplo": "Every circumstance requires a different approach.",
+      "ejemplo_es": "Cada circunstancia requiere un enfoque diferente."
+    },
+    {
+      "palabra": "justification",
+      "traduccion": "justificación",
+      "ipa": "/dʒʌstɪfɪˈkeɪʃ(ə)n/",
+      "aprox": "dzhastifikéishan",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "justifications",
+      "ejemplo": "He gave a clear justification for his absence.",
+      "ejemplo_es": "Dio una justificación clara para su ausencia."
+    }
+  ],
+  "glosario_extra": {
+    "delay": {
+      "traduccion": "retraso",
+      "ipa": "/dɪˈleɪ/",
+      "aprox": "dilei"
+    },
+    "absent": {
+      "traduccion": "ausente",
+      "ipa": "/ˈæbsənt/",
+      "aprox": "ábsant"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Why do you ask about this reason?",
+      "es": "¿Por qué preguntas sobre esta razón?",
+      "es_alt": [
+        "¿Por qué preguntas acerca de este motivo?"
+      ],
+      "nota": "Uso de why con el verbo ask.",
+      "nativa": "Why're you asking about this reason?",
+      "nativa_es": "¿Por qué estás preguntando sobre esta razón?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "What is the purpose of the schedule?",
+      "es": "¿Cuál es el propósito del horario?",
+      "es_alt": [
+        "¿Qué propósito tiene el horario?"
+      ],
+      "nota": "Pregunta directa con what.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She frequently reviews every single detail.",
+      "es": "Ella revisa frecuentemente cada detalle.",
+      "es_alt": [
+        "Ella repasa con frecuencia cada detalle individual."
+      ],
+      "nota": "Adverbio de frecuencia antes del verbo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Why did they explain the method?",
+      "es": "¿Por qué explicaron ellos el método?",
+      "es_alt": [
+        "¿Por qué explicaron el método?"
+      ],
+      "nota": "Pasado con did.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "I ask because I need a solution.",
+      "es": "Pregunto porque necesito una solución.",
+      "es_alt": [
+        "Hago la pregunta porque necesito una solución."
+      ],
+      "nota": "Respuesta con because.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "How do you solve this challenge?",
+      "es": "¿Cómo resuelves este desafío?",
+      "es_alt": [
+        "¿De qué manera solucionas este reto?"
+      ],
+      "nota": "Pregunta de método con how.",
+      "nativa": "How're you solving this challenge?",
+      "nativa_es": "¿Cómo estás resolviendo este desafío?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "The process produces a great result.",
+      "es": "El proceso produce un gran resultado.",
+      "es_alt": [
+        "El proceso genera un excelente resultado."
+      ],
+      "nota": "Sujeto singular en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "How often do you check this issue?",
+      "es": "¿Con qué frecuencia revisas este problema?",
+      "es_alt": [
+        "¿Cada cuánto tiempo checas este asunto?"
+      ],
+      "nota": "Uso de how often.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "His behavior causes an unexpected issue.",
+      "es": "Su comportamiento causa un problema inesperado.",
+      "es_alt": [
+        "Su conducta provoca un asunto imprevisto."
+      ],
+      "nota": "Tercera persona singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Can you explain the main process?",
+      "es": "¿Puedes explicar el proceso principal?",
+      "es_alt": [
+        "¿Podrías explicar el proceso principal?"
+      ],
+      "nota": "Petición educada con can.",
+      "nativa": "Could you explain the main process?",
+      "nativa_es": "¿Podrías explicar el proceso principal?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "How long is the total duration?",
+      "es": "¿Cuánto dura la duración total?",
+      "es_alt": [
+        "¿Cuál es la duración total?"
+      ],
+      "nota": "Pregunta de tiempo con how long.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "We meet at a regular interval.",
+      "es": "Nos reunimos en un intervalo regular.",
+      "es_alt": [
+        "Nosotros nos encontramos a intervalos regulares."
+      ],
+      "nota": "Uso de interval en contexto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "What frequency do you use for communication?",
+      "es": "¿Qué frecuencia usas para la comunicación?",
+      "es_alt": [
+        "¿Qué frecuencia utilizas para comunicarte?"
+      ],
+      "nota": "Pregunta directa avanzada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Under this circumstance, we need a justification.",
+      "es": "Bajo esta circunstancia, necesitamos una justificación.",
+      "es_alt": [
+        "En esta circunstancia, requerimos una justificación."
+      ],
+      "nota": "Estructura formal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Why do you ask to explain the challenge?",
+      "es": "¿Por qué pides explicar el desafío?",
+      "es_alt": [
+        "¿Por qué solicitas explicar el reto?"
+      ],
+      "nota": "Combinación de verbos protagonistas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "How long does it take to find a solution?",
+      "es": "¿Cuánto tiempo toma encontrar una solución?",
+      "es_alt": [
+        "¿Cuánto se tarda en hallar una solución?"
+      ],
+      "nota": "Estructura impersonal con takes.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'you' ('tú') con el verbo 'to ask'",
+      "frase_con_hueco": "Why ___ you ask this question?",
+      "infinitivo": "to ask",
+      "palabra_objetivo": "do",
+      "solucion": "Why do you ask this question?",
+      "solucion_es": "¿Por qué haces esta pregunta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del auxiliar do en presente para preguntas con you."
+    },
+    {
+      "prompt": "Conjuga para 'she' ('ella') con el verbo 'to explain'",
+      "frase_con_hueco": "Why ___ she explain the rules?",
+      "infinitivo": "to explain",
+      "palabra_objetivo": "does",
+      "solucion": "Why does she explain the rules?",
+      "solucion_es": "¿Por qué explica ella las reglas?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del auxiliar does para tercera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para pasado con 'they' ('ellos') y el verbo 'to answer'",
+      "frase_con_hueco": "Why ___ they answer late?",
+      "infinitivo": "to answer",
+      "palabra_objetivo": "did",
+      "solucion": "Why did they answer late?",
+      "solucion_es": "¿Por qué respondieron tarde?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del auxiliar did para pasado simple en preguntas."
+    },
+    {
+      "prompt": "Completa con la forma correcta de 3ª persona del presente para 'to ask'",
+      "frase_con_hueco": "He always ___ complex questions.",
+      "infinitivo": "to ask",
+      "palabra_objetivo": "asks",
+      "solucion": "He always asks complex questions.",
+      "solucion_es": "Él siempre hace preguntas complejas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añadir -s al verbo en tercera persona singular afirmativa."
+    },
+    {
+      "prompt": "Completa con el verbo 'to explain' en presente para 'I' ('yo')",
+      "frase_con_hueco": "I ___ the process clearly.",
+      "infinitivo": "to explain",
+      "palabra_objetivo": "explain",
+      "solucion": "I explain the process clearly.",
+      "solucion_es": "Explico el proceso claramente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo base no cambia para la primera persona del singular."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "You ask the right reason.",
+      "orden": "Convierte la frase afirmativa en pregunta usando el auxiliar correcto.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Do you ask the right reason?",
+      "solucion_es": "¿Preguntas por la razón correcta?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el auxiliar Do al inicio para formar la pregunta.",
+      "version_nativa": "Do you ask for the right reason?",
+      "version_nativa_es": "¿Preguntas por la razón correcta?"
+    },
+    {
+      "base": "She explains the solution.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "She doesn't explain the solution.",
+      "solucion_es": "Ella no explica la solución.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se utiliza doesn't y el verbo vuelve a su forma base.",
+      "version_nativa": "She doesn't explain the solution.",
+      "version_nativa_es": "Ella no explica la solución."
+    },
+    {
+      "base": "Why do you answer?",
+      "orden": "Cambia el sujeto de 'you' a 'he'.",
+      "etiqueta": "Cambio de sujeto",
+      "solucion": "Why does he answer?",
+      "solucion_es": "¿Por qué responde él?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar cambia de do a does por el sujeto he.",
+      "version_nativa": "Why does he answer?",
+      "version_nativa_es": "¿Por qué responde él?"
+    },
+    {
+      "base": "They explained the issue.",
+      "orden": "Transforma la oración de pasado a presente.",
+      "etiqueta": "Pasado → Presente",
+      "solucion": "They explain the issue.",
+      "solucion_es": "Ellos explican el problema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se elimina la terminación de pasado del verbo principal.",
+      "version_nativa": "They explain the issue.",
+      "version_nativa_es": "Ellos explican el problema."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Haz la pregunta: ¿Por qué preguntas?",
+          "pista_es": "Usa why y you",
+          "solucion": "Why do you ask?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Why're you asking?",
+          "version_nativa_es": "¿Por qué estás preguntando?"
+        },
+        {
+          "prompt_es": "Cambia a tercera persona: ¿Por qué pregunta él?",
+          "pista_es": "Usa he y does",
+          "solucion": "Why does he ask?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Cambia a pasado: ¿Por qué preguntó él?",
+          "pista_es": "Usa did",
+          "solucion": "Why did he ask?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Cambia a negativa en pasado: ¿Por qué no preguntó él?",
+          "pista_es": "Usa didn't",
+          "solucion": "Why didn't he ask?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una reunión de trabajo discutiendo un proyecto y te piden explicaciones sobre los métodos y problemas recientes.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pregunta la razón de un retraso usando why",
+        "keywords": [
+          "Why",
+          "delay",
+          "reason"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica el proceso con un detalle clave",
+        "keywords": [
+          "explain",
+          "process",
+          "detail"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Pregunta cuánto tiempo toma la solución",
+        "keywords": [
+          "How long",
+          "solution",
+          "take"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Why do we have a delay in the schedule?",
+    "turnos_locales": [
+      "Can you explain the main issue?",
+      "How long does the solution take?",
+      "Great, let's proceed with this method."
+    ],
+    "ejemplo_nativo": "We have a delay because the technical issue requires a new process, and it takes two days.",
+    "ejemplo_nativo_es": "Tenemos un retraso porque el problema técnico requiere un nuevo proceso, y toma dos días."
+  },
+  "nodos": [
+    {
+      "id": "en-u25-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u25-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u25-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u25-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u25-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una reunión de trabajo discutiendo un proyecto y te piden explicaciones sobre los métodos y problemas recientes.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pregunta la razón de un retraso usando why",
+            "keywords": [
+              "Why",
+              "delay",
+              "reason"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica el proceso con un detalle clave",
+            "keywords": [
+              "explain",
+              "process",
+              "detail"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Pregunta cuánto tiempo toma la solución",
+            "keywords": [
+              "How long",
+              "solution",
+              "take"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Why do we have a delay in the schedule?",
+        "turnos_locales": [
+          "Can you explain the main issue?",
+          "How long does the solution take?",
+          "Great, let's proceed with this method."
+        ],
+        "ejemplo_nativo": "We have a delay because the technical issue requires a new process, and it takes two days.",
+        "ejemplo_nativo_es": "Tenemos un retraso porque el problema técnico requiere un nuevo proceso, y toma dos días."
+      }
+    }
+  ]
+}

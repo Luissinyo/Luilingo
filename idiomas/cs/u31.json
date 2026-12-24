@@ -1,0 +1,755 @@
+{
+  "id": "cs-u31",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 31: Pasado básico (participio en -l)",
+  "titulo_i18n": {
+    "es": "Unidad 31: Pasado básico (participio en -l)",
+    "en": "Unit 31: Basic past tense (-l participle)",
+    "cs": "Jednotka 31: Základní minulý čas"
+  },
+  "descripcion": "Aprende a expresar acciones pasadas combinando el participio en -l con los auxiliares.",
+  "descripcion_i18n": {
+    "es": "Aprende a expresar acciones pasadas combinando el participio en -l con los auxiliares.",
+    "en": "Learn to express past actions combining the -l participle with auxiliaries.",
+    "cs": "Naučte se vyjadřovat minulé děje pomocí příčestí minulého."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El pasado en checo se forma con el participio en -l (según el género del sujeto: -l para masculino, -la para femenino, -lo para neutro) seguido de los auxiliares de 'být' en 1ª y 2ª persona (jsem, jsi, jsme, jste). En 3ª persona se omite el auxiliar.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Pasado en 1ª y 2ª persona singular",
+        "formula": "Participio (-l/-la) + jsem / jsi",
+        "ejemplos": [
+          "Já jsem dělal. (Yo hice/trabajé - masc.)",
+          "Ty jsi dělala. (Tú hiciste/trabajaste - fem.)"
+        ],
+        "excepcion": "El pronombre personal se suele omitir si el auxiliar ya marca la persona."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Pasado en 3ª persona (sin auxiliar)",
+        "formula": "Participio puro (-l / -la / -lo / -li)",
+        "ejemplos": [
+          "On pracoval. (Él trabajó)",
+          "Ona pracovala. (Ella trabajó)"
+        ],
+        "excepcion": "No lleva auxiliar 'je' en la tercera persona del singular ni del plural."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Pasado en plural",
+        "formula": "Participio plural (-li / -ly) + jsme / jste",
+        "ejemplos": [
+          "My jsme pracovali. (Nosotros trabajamos)",
+          "Vy jste pracovali. (Vosotros trabajasteis)"
+        ],
+        "excepcion": "El género afecta a la terminación del participio plural (-li para animados, -ly para inanimados/femeninos)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "včera",
+        "funcion": "ayer",
+        "uso": "Včera jsem pracoval celý den."
+      },
+      {
+        "palabra": "už",
+        "funcion": "ya",
+        "uso": "Už jsem to udělal."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pracovat",
+      "traduccion": "trabajar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo - masc.)",
+          "forma": "pracoval jsem",
+          "ejemplo": "Včera jsem pracoval doma.",
+          "ejemplo_es": "Ayer trabajé en casa."
+        },
+        {
+          "persona": "Ty (tú - fem.)",
+          "forma": "pracovala jsi",
+          "ejemplo": "Pracovala jsi v kanceláři?",
+          "ejemplo_es": "¿Trabajaste en la oficina?"
+        },
+        {
+          "persona": "On (él)",
+          "forma": "pracoval",
+          "ejemplo": "On pracoval do večera.",
+          "ejemplo_es": "Él trabajó hasta la noche."
+        }
+      ]
+    },
+    {
+      "infinitivo": "dělat",
+      "traduccion": "hacer / realizar",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo - masc.)",
+          "forma": "dělal jsem",
+          "ejemplo": "Dělal jsem úkol.",
+          "ejemplo_es": "Hice la tarea."
+        },
+        {
+          "persona": "Ona (ella)",
+          "forma": "dělala",
+          "ejemplo": "Ona dělala kávu.",
+          "ejemplo_es": "Ella hizo café."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "dělali jsme",
+          "ejemplo": "Dělali jsme projekt.",
+          "ejemplo_es": "Hicimos un proyecto."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "včera",
+      "traduccion": "ayer",
+      "ipa": "/ˈft͡ʃɛra/",
+      "aprox": "fchera",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Včera jsem pracoval dlouho.",
+      "ejemplo_es": "Ayer trabajé hasta tarde."
+    },
+    {
+      "palabra": "úspěch",
+      "traduccion": "éxito",
+      "ipa": "/ˈuːspɛx/",
+      "aprox": "úspech",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "úspěchy",
+      "ejemplo": "Úspěch byl velký.",
+      "ejemplo_es": "El éxito fue grande."
+    },
+    {
+      "palabra": "klient",
+      "traduccion": "cliente",
+      "ipa": "/ˈklɪjɛnt/",
+      "aprox": "klient",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "klienti",
+      "ejemplo": "Klient volal brzy.",
+      "ejemplo_es": "El cliente llamó temprano."
+    },
+    {
+      "palabra": "dokument",
+      "traduccion": "documento",
+      "ipa": "/ˈdɔkumɛnt/",
+      "aprox": "dokument",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "dokumenty",
+      "ejemplo": "Dokument ležel na stole.",
+      "ejemplo_es": "El documento yacía sobre la mesa."
+    },
+    {
+      "palabra": "minulý",
+      "traduccion": "pasado (adj.)",
+      "ipa": "/ˈmɪnuliː/",
+      "aprox": "minulí",
+      "categoria": "Adjetivo",
+      "genero": "masculino inanimado",
+      "plural": "minulí",
+      "ejemplo": "Minulý týden byl klidný.",
+      "ejemplo_es": "La semana pasada fue tranquila."
+    },
+    {
+      "palabra": "pohovor",
+      "traduccion": "entrevista",
+      "ipa": "/ˈpɔɦɔvɔr/",
+      "aprox": "pohovor",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "pohovory",
+      "ejemplo": "Pohovor byl úspěšný.",
+      "ejemplo_es": "La entrevista fue exitosa."
+    },
+    {
+      "palabra": "výsledek",
+      "traduccion": "resultado",
+      "ipa": "/ˈviːslɛdɛk/",
+      "aprox": "vísledek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "výsledky",
+      "ejemplo": "Výsledek byl skvělý.",
+      "ejemplo_es": "El resultado fue genial."
+    },
+    {
+      "palabra": "přestávka",
+      "traduccion": "descanso / pausa",
+      "ipa": "/ˈpr̝ɛstaːvka/",
+      "aprox": "prjestafka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "přestávky",
+      "ejemplo": "Přestávka byla krátká.",
+      "ejemplo_es": "El descanso fue corto."
+    },
+    {
+      "palabra": "konečně",
+      "traduccion": "por fin",
+      "ipa": "/ˈkɔnɛt͡ʃnɛ/",
+      "aprox": "konetchne",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Konečně jsem skončil.",
+      "ejemplo_es": "Por fin terminé."
+    },
+    {
+      "palabra": "předevčírem",
+      "traduccion": "anteayer",
+      "ipa": "/ˈpředɛvčiːrɛm/",
+      "aprox": "przhedevchirem",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Předevčírem jsem dokončil ten složitý projekt.",
+      "ejemplo_es": "Anteayer terminé ese proyecto complejo."
+    },
+    {
+      "palabra": "předloňském",
+      "traduccion": "del año antepasado",
+      "ipa": "/ˈpředloɲskɛm/",
+      "aprox": "przhedloñskem",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "V předloňském roce jsem navštívil Prahu.",
+      "ejemplo_es": "En el año antepasado visité Praga."
+    },
+    {
+      "palabra": "připravovat",
+      "traduccion": "preparar",
+      "ipa": "/ˈpřipravovat/",
+      "aprox": "przhipravovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu připravovat prezentaci na zítřek.",
+      "ejemplo_es": "Estaré preparando la presentación para mañana."
+    },
+    {
+      "palabra": "uklidit",
+      "traduccion": "ordenar / limpiar",
+      "ipa": "/ˈuklɪdɪt/",
+      "aprox": "uklidit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Uklidit celý byt trvalo hodinu.",
+      "ejemplo_es": "Ordenar todo el apartamento tomó una hora."
+    },
+    {
+      "palabra": "vrtat",
+      "traduccion": "taladrar",
+      "ipa": "/ˈvrtat/",
+      "aprox": "vrtat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Soused začal vrtat do zdi brzy ráno.",
+      "ejemplo_es": "El vecino empezó a taladrar la pared temprano en la mañana."
+    },
+    {
+      "palabra": "zapomenout",
+      "traduccion": "olvidar",
+      "ipa": "/ˈzapomɛnout/",
+      "aprox": "zapomenout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zapomenout klíče na stole byla chyba.",
+      "ejemplo_es": "Olvidar las llaves sobre la mesa fue un error."
+    },
+    {
+      "palabra": "vypnout",
+      "traduccion": "apagar",
+      "ipa": "/ˈvɪpnout/",
+      "aprox": "vipnout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Počítač jsem v noci zapomněl vypnout.",
+      "ejemplo_es": "Olvidé apagar la computadora por la noche."
+    },
+    {
+      "palabra": "přečíst",
+      "traduccion": "leer (por completo)",
+      "ipa": "/ˈpřečiːst/",
+      "aprox": "přechist",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Celou knihu jsem dokázal přečíst za víkend.",
+      "ejemplo_es": "Pude leer el libro entero durante el fin de semana."
+    }
+  ],
+  "glosario_extra": {
+    "skončil": {
+      "traduccion": "terminó",
+      "ipa": "/ˈskɔnt͡ʃɪl/",
+      "aprox": "skonchil"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera jsem pracoval dlouho.",
+      "es": "Ayer trabajé hasta tarde.",
+      "es_alt": [
+        "Ayer trabajé mucho rato."
+      ],
+      "nota": "Uso de 'včera' con el pasado en 1ª persona.",
+      "nativa": "Včera jsem dřel do pozdní noci.",
+      "nativa_es": "Ayer curré hasta altas horas de la noche."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Večer byl klidný.",
+      "es": "La tarde estuvo tranquila.",
+      "es_alt": [
+        "El atardecer fue tranquilo."
+      ],
+      "nota": "Pasado del verbo 'být' en 3ª persona (byl).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kancelář byla prázdná.",
+      "es": "La oficina estaba vacía.",
+      "es_alt": [
+        "La oficina se encontraba vacía."
+      ],
+      "nota": "Participio en femenino 'byla'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Projekt byl úspěšný.",
+      "es": "El proyecto fue exitoso.",
+      "es_alt": [
+        "El proyecto tuvo éxito."
+      ],
+      "nota": "Sustantivo masculino inanimado + 'byl'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zpráva byla dlouhá.",
+      "es": "El mensaje era largo.",
+      "es_alt": [
+        "La noticia fue larga."
+      ],
+      "nota": "Concordancia con sustantivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Schůzka byla krátká.",
+      "es": "La reunión fue corta.",
+      "es_alt": [
+        "La junta estuvo breve."
+      ],
+      "nota": "Ampliación con léxico de oficina.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Úkol byl těžký.",
+      "es": "La tarea era difícil.",
+      "es_alt": [
+        "El deber fue pesado."
+      ],
+      "nota": "Uso de adjetivo calificativo en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kolega pracoval rychle.",
+      "es": "El colega trabajó rápido.",
+      "es_alt": [
+        "El compañero trabajó con rapidez."
+      ],
+      "nota": "Sujeto en 3ª persona masculina animada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Klient volal brzy.",
+      "es": "El cliente llamó temprano.",
+      "es_alt": [
+        "El cliente llamó pronto."
+      ],
+      "nota": "Verbo 'volat' en pasado sin auxiliar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Počítač fungoval skvěle.",
+      "es": "El ordenador funcionaba genial.",
+      "es_alt": [
+        "El equipo funcionó de maravilla."
+      ],
+      "nota": "Verbo 'fungovat' en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Minulý týden byl klidný.",
+      "es": "La semana pasada fue tranquila.",
+      "es_alt": [
+        "El pasado týden transcurrió tranquilo."
+      ],
+      "nota": "Uso del marcador temporal 'minulý týden'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pohovor byl úspěšný.",
+      "es": "La entrevista fue exitosa.",
+      "es_alt": [
+        "La entrevista de trabajo fue bien."
+      ],
+      "nota": "Vocabulario profesional avanzado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Výsledek byl skvělý.",
+      "es": "El resultado fue genial.",
+      "es_alt": [
+        "El resultado resultó magnífico."
+      ],
+      "nota": "Estructura de valoración.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Přestávka byla krátká.",
+      "es": "El descanso fue corto.",
+      "es_alt": [
+        "La pausa duró poco."
+      ],
+      "nota": "Femenino con 'byla'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Konečně jsem skončil.",
+      "es": "Por fin terminé.",
+      "es_alt": [
+        "Ya acabé por fin."
+      ],
+      "nota": "Combinación de conector y pasado en 1ª persona.",
+      "nativa": "Konečně to mám za sebou.",
+      "nativa_es": "Por fin ya pasé por eso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dnes jsem dělal pořádek.",
+      "es": "Hoy hice orden.",
+      "es_alt": [
+        "Hoy estuve ordenando."
+      ],
+      "nota": "Uso de 'dnes' con el verbo 'dělat'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' (yo - masc.) con el verbo 'pracovat'",
+      "frase_con_hueco": "Včera ___ pracoval v kanceláři.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "jsem",
+      "solucion": "Včera jsem pracoval v kanceláři.",
+      "solucion_es": "Ayer trabajé en la oficina.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar 'jsem' en segunda posición."
+    },
+    {
+      "prompt": "Conjuga para 'ona' (ella) con el verbo 'dělat'",
+      "frase_con_hueco": "Ona ___ kávu.",
+      "infinitivo": "dělat",
+      "palabra_objetivo": "dělala",
+      "solucion": "Ona dělala kávu.",
+      "solucion_es": "Ella hizo café.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio femenino sin auxiliar en 3ª persona."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú - fem.) con el verbo 'pracovat'",
+      "frase_con_hueco": "Schůzka ___ krátká.",
+      "infinitivo": "být",
+      "palabra_objetivo": "byla",
+      "solucion": "Schůzka byla krátká.",
+      "solucion_es": "La reunión fue corta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado del verbo 'být' en femenino singular."
+    },
+    {
+      "prompt": "Conjuga para 3ª persona masculina con 'volat'",
+      "frase_con_hueco": "Klient ___ brzy.",
+      "infinitivo": "volat",
+      "palabra_objetivo": "volal",
+      "solucion": "Klient volal brzy.",
+      "solucion_es": "El cliente llamó temprano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio masculino animado sin auxiliar."
+    },
+    {
+      "prompt": "Conjuga para 'ja' (yo - masc.) con 'skončit'",
+      "frase_con_hueco": "Konečně ___ skončil.",
+      "infinitivo": "skončit",
+      "palabra_objetivo": "jsem",
+      "solucion": "Konečně jsem skončil.",
+      "solucion_es": "Por fin terminé.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar 'jsem' acompaña al participio 'skončil'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Pracoval jsem v kanceláři.",
+      "orden": "Cambia la frase a la 3ª persona masculina (él)",
+      "etiqueta": "1ª Persona → 3ª Persona",
+      "solucion": "Pracoval v kanceláři.",
+      "solucion_es": "Él trabajó en la oficina.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se elimina el auxiliar 'jsem'.",
+      "version_nativa": "Pracoval tam.",
+      "version_nativa_es": "Trabajó allí."
+    },
+    {
+      "base": "Schůzka byla krátká.",
+      "orden": "Cambia el adjetivo a 'dlouhá' (larga)",
+      "etiqueta": "Sustitución de adjetivo",
+      "solucion": "Schůzka byla dlouhá.",
+      "solucion_es": "La reunión fue larga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de género femenino.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Projekt byl úspěšný.",
+      "orden": "Pasa la frase al pasado negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Projekt nebyl úspěšný.",
+      "solucion_es": "El proyecto no fue exitoso.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Prefijo 'ne-' unido al verbo 'byl' -> 'nebyl'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dnes jsem dělal úkol.",
+      "orden": "Cambia el marcador temporal a 'včera'",
+      "etiqueta": "Cambio temporal",
+      "solucion": "Včera jsem dělal úkol.",
+      "solucion_es": "Ayer hice la tarea.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de 'dnes' por 'včera'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma del pasado:",
+      "pasos": [
+        {
+          "prompt_es": "Yo trabajé ayer.",
+          "pista_es": "pracovat (ja)",
+          "solucion": "Včera jsem pracoval.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él trabajó ayer.",
+          "pista_es": "pracovat (on)",
+          "solucion": "Včera pracoval.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "La reunión fue corta.",
+          "pista_es": "být (schůzka)",
+          "solucion": "Schůzka byla krátká.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Por fin terminé.",
+          "pista_es": "skončit (ja)",
+          "solucion": "Konečně jsem skončil.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero sobre cómo fue el trabajo ayer y los resultados del proyecto.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona que trabajaste ayer en la oficina.",
+        "keywords": [
+          "včera",
+          "pracoval",
+          "kancelář"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Comenta que la reunión fue corta pero el proyecto fue exitoso.",
+        "keywords": [
+          "schůzka",
+          "krátká",
+          "projekt",
+          "úspěšný"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Indica que por fin terminaste.",
+        "keywords": [
+          "konečně",
+          "skončil"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Jaký byl tvůj včerejší den v práci?",
+    "turnos_locales": [
+      "Včera jsem pracoval v kanceláři dlouho.",
+      "Schůzka byla krátká, ale projekt byl úspěšný.",
+      "Konečně jsem skončil a šel domů."
+    ],
+    "ejemplo_nativo": "Včera jsem pracoval dlouho v kanceláři. Schůzka byla krátká, projekt byl úspěšný a konečně jsem skončil.",
+    "ejemplo_nativo_es": "Ayer trabajé mucho en la oficina. La reunión fue corta, el proyecto fue exitoso y por fin terminé."
+  },
+  "nodos": [
+    {
+      "id": "cs-u31-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u31-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u31-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u31-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u31-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero sobre cómo fue el trabajo ayer y los resultados del proyecto.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona que trabajaste ayer en la oficina.",
+            "keywords": [
+              "včera",
+              "pracoval",
+              "kancelář"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Comenta que la reunión fue corta pero el proyecto fue exitoso.",
+            "keywords": [
+              "schůzka",
+              "krátká",
+              "projekt",
+              "úspěšný"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Indica que por fin terminaste.",
+            "keywords": [
+              "konečně",
+              "skončil"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Jaký byl tvůj včerejší den v práci?",
+        "turnos_locales": [
+          "Včera jsem pracoval v kanceláři dlouho.",
+          "Schůzka byla krátká, ale projekt byl úspěšný.",
+          "Konečně jsem skončil a šel domů."
+        ],
+        "ejemplo_nativo": "Včera jsem pracoval dlouho v kanceláři. Schůzka byla krátká, projekt byl úspěšný a konečně jsem skončil.",
+        "ejemplo_nativo_es": "Ayer trabajé mucho en la oficina. La reunión fue corta, el proyecto fue exitoso y por fin terminé."
+      }
+    }
+  ]
+}

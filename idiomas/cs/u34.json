@@ -1,0 +1,692 @@
+{
+  "id": "cs-u34",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 34: Pasados irregulares esenciales",
+  "titulo_i18n": {
+    "es": "Unidad 34: Pasados irregulares esenciales",
+    "en": "Unit 34: Essential Irregular Past Tenses",
+    "cs": "Jednotka 34: Základní nepravidelné minulé časy"
+  },
+  "descripcion": "Domina los participios pasados irregulares más frecuentes para narrar eventos cotidianos.",
+  "descripcion_i18n": {
+    "es": "Domina los participios pasados irregulares más frecuentes para narrar eventos cotidianos.",
+    "en": "Master the most frequent irregular past participles to narrate everyday events.",
+    "cs": "Zvládněte nejčastější nepravidelné minulé příčestí k vyprávění každodenních událostí."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El pasado en checo se forma con el verbo auxiliar 'být' en presente + el participio pasado del verbo principal (-l, -la, -lo). Los verbos como jít, jíst, pít, číst y psát tienen formas irregulares de participio que debes memorizar.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Participios irregulares básicos (jít y jíst)",
+        "formula": "já jsem šel / jedl (m) - já jsem šla / jedla (f)",
+        "ejemplos": [
+          "Včera jsem šel do obchodu. (Ayer fui a la tienda.)",
+          "Ona jedla polévku. (Ella comió sopa.)"
+        ],
+        "excepcion": "El verbo 'jít' (ir a pie) cambia completamente su raíz en pasado a 'šel/šla/šlo'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Participios de consumo y lectura (pít y číst)",
+        "formula": "pil / pila (bebió) | četl / četla (leyó)",
+        "ejemplos": [
+          "On pil dobrou kávu. (Él bebió un buen café.)",
+          "Četl jsem zajímavou knihu. (Leí un libro interesante.)"
+        ],
+        "excepcion": "La vocal raíz suele alargarse o cambiar según el infinitivo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "El participio de escritura (psát) y relatos complejos",
+        "formula": "psal / psala (escribió) + marcadores temporales",
+        "ejemplos": [
+          "Napsal jsem dlouhý dopis. (Escribí una carta larga.)",
+          "Náhle jsem uviděl přítelkyni. (De repente vi a mi amiga.)"
+        ],
+        "excepcion": "Los prefijos en los verbos (como na-psát) indican acción completada."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "včera",
+        "funcion": "ayer",
+        "uso": "Včera jsem šel ven."
+      },
+      {
+        "palabra": "náhle",
+        "funcion": "de repente",
+        "uso": "Náhle jsem uslyšel hluk."
+      },
+      {
+        "palabra": "potom",
+        "funcion": "luego / después",
+        "uso": "Potom jsem pil čaj."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "jít",
+      "traduccion": "ir (a pie)",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc)",
+          "forma": "šel jsem",
+          "ejemplo": "Včera jsem šel domů pozdě.",
+          "ejemplo_es": "Ayer fui a casa tarde."
+        },
+        {
+          "persona": "Já (yo, fem)",
+          "forma": "šla jsem",
+          "ejemplo": "Včera jsem šla do práce.",
+          "ejemplo_es": "Ayer fui al trabajo."
+        }
+      ]
+    },
+    {
+      "infinitivo": "číst",
+      "traduccion": "leer",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo, masc)",
+          "forma": "četl jsem",
+          "ejemplo": "Večer jsem četl noviny.",
+          "ejemplo_es": "Por la noche leí el periódico."
+        },
+        {
+          "persona": "Já (yo, fem)",
+          "forma": "četla jsem",
+          "ejemplo": "Celý den jsem četla knihu.",
+          "ejemplo_es": "Todo el día leí un libro."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "noviny",
+      "traduccion": "periódico",
+      "ipa": "/ˈnovɪnɪ/",
+      "aprox": "novini",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "noviny",
+      "ejemplo": "Tištěné noviny leží venku.",
+      "ejemplo_es": "El periódico impreso está afuera."
+    },
+    {
+      "palabra": "náhle",
+      "traduccion": "de repente",
+      "ipa": "/ˈnaːɦlɛ/",
+      "aprox": "naahle",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Náhle začalo pršet.",
+      "ejemplo_es": "De repente empezó a llover."
+    },
+    {
+      "palabra": "potom",
+      "traduccion": "luego / después",
+      "ipa": "/ˈpotom/",
+      "aprox": "potom",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potom bude čas.",
+      "ejemplo_es": "Luego habrá tiempo."
+    },
+    {
+      "palabra": "příběh",
+      "traduccion": "historia / relato",
+      "ipa": "/ˈr̝iːbjɛɦ/",
+      "aprox": "rriibjeh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "příběhy",
+      "ejemplo": "Dlouhý příběh končí.",
+      "ejemplo_es": "Una larga historia termina."
+    },
+    {
+      "palabra": "minulost",
+      "traduccion": "pasado",
+      "ipa": "/ˈmɪnulost/",
+      "aprox": "minulost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "minulosti",
+      "ejemplo": "Tato minulost je pryč.",
+      "ejemplo_es": "Este pasado ya se fue."
+    },
+    {
+      "palabra": "zápis",
+      "traduccion": "apunte / registro",
+      "ipa": "/ˈzaːpɪs/",
+      "aprox": "zaapis",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "zápisy",
+      "ejemplo": "Rychlý zápis leží na stole.",
+      "ejemplo_es": "Un apunte rápido está sobre la mesa."
+    },
+    {
+      "palabra": "překvapení",
+      "traduccion": "sorpresa",
+      "ipa": "/ˈpr̝ɛkvapɛɲiː/",
+      "aprox": "prrekvapenii",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "překvapení",
+      "ejemplo": "Hezké překvapení čeká doma.",
+      "ejemplo_es": "Una bonita sorpresa espera en casa."
+    },
+    {
+      "palabra": "přinést",
+      "traduccion": "traer",
+      "ipa": "/r̝ɪneːst/",
+      "aprox": "rzhinest",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci přinést starý kufr z půdy.",
+      "ejemplo_es": "Quiero traer el viejo malón del desván."
+    },
+    {
+      "palabra": "zavřít",
+      "traduccion": "cerrar",
+      "ipa": "/zavr̝iːt/",
+      "aprox": "zavrzhit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím zavřít těžká železná vrata.",
+      "ejemplo_es": "Debo cerrar las pesadas puertas de hierro."
+    },
+    {
+      "palabra": "oblek",
+      "traduccion": "traje",
+      "ipa": "/oplɛk/",
+      "aprox": "oplek",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "obleky",
+      "ejemplo": "Nový oblek visel ve skříni.",
+      "ejemplo_es": "El traje nuevo colgaba en el armario."
+    },
+    {
+      "palabra": "vyprávět",
+      "traduccion": "contar (una historia)",
+      "ipa": "/vɪpraːvjɛt/",
+      "aprox": "vipraviet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Začal vyprávět podivnou příhodu.",
+      "ejemplo_es": "Él empezó a contar un extraño suceso."
+    },
+    {
+      "palabra": "zrcadlo",
+      "traduccion": "espejo",
+      "ipa": "/zrt͡sadlo/",
+      "aprox": "zrtcadlo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "zrcadla",
+      "ejemplo": "Staré zrcadlo spadlo na zem.",
+      "ejemplo_es": "El espejo viejo cayó al suelo."
+    },
+    {
+      "palabra": "vzít",
+      "traduccion": "tomar / coger",
+      "ipa": "/fziːt/",
+      "aprox": "fzit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Může vzít červenou knihu ze stolu.",
+      "ejemplo_es": "Él puede tomar el libro rojo de la mesa."
+    }
+  ],
+  "glosario_extra": {
+    "kino": {
+      "traduccion": "cine",
+      "ipa": "/ˈkino/",
+      "aprox": "kino"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Včera jsem šel do obchodu.",
+      "es": "Ayer fui a la tienda.",
+      "es_alt": [
+        "Ayer fui al comercio."
+      ],
+      "nota": "Uso del pasado irregular 'šel' con el auxiliar 'jsem'.",
+      "nativa": "Včera jsem šel do krámu.",
+      "nativa_es": "Ayer fui a la tiendita (coloquial)."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ona jedla horkou polévku.",
+      "es": "Ella comió sopa caliente.",
+      "es_alt": [
+        "Ella se comió una sopa caliente."
+      ],
+      "nota": "Participio femenino 'jedla' del verbo jíst.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Večer jsem pil teplý čaj.",
+      "es": "Por la noche bebí té caliente.",
+      "es_alt": [
+        "Por la tarde tomé té caliente."
+      ],
+      "nota": "Participio masculino 'pil' del verbo pít.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Četl jsem zajímavou knihu.",
+      "es": "Leí un libro interesante.",
+      "es_alt": [
+        "Estuve leyendo un libro interesante."
+      ],
+      "nota": "Participio masculino 'četl' del verbo číst.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Napsal jsem dlouhý dopis.",
+      "es": "Escribí una carta larga.",
+      "es_alt": [
+        "Redacté una carta larga."
+      ],
+      "nota": "Uso del verbo psát con prefijo perfectivo napsat.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zítra ráno budu číst noviny.",
+      "es": "Mañana por la mañana leeré el periódico.",
+      "es_alt": [
+        "Mañana temprano leeré las noticias."
+      ],
+      "nota": "Combinación de futuro con el verbo číst.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Náhle začalo pršet venku.",
+      "es": "De repente empezó a llover afuera.",
+      "es_alt": [
+        "De la nada se puso a llover afuera."
+      ],
+      "nota": "Conector temporal 'náhle' para narraciones.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Potom jsem pil studený čaj.",
+      "es": "Luego bebí té frío.",
+      "es_alt": [
+        "Después tomé té frío."
+      ],
+      "nota": "Secuencia temporal con 'potom'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tato zpráva byla velké překvapení.",
+      "es": "Esta noticia fue una gran sorpresa.",
+      "es_alt": [
+        "Este mensaje fue toda una sorpresa."
+      ],
+      "nota": "Uso del pasado del verbo být ('byla').",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rychlý zápis leží na stole.",
+      "es": "Un apunte rápido está sobre la mesa.",
+      "es_alt": [
+        "Una nota rápida reposa en la mesa."
+      ],
+      "nota": "Sustantivo 'zápis' con adjetivo calificativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dlouhý příběh končí v minulosti.",
+      "es": "La larga historia termina en el pasado.",
+      "es_alt": [
+        "Un largo relato acaba en el pasado."
+      ],
+      "nota": "Vocabulario abstracto avanzado en contexto narrativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Čistá pravda zvítězí v příběhu.",
+      "es": "La pura verdad triunfará en la historia.",
+      "es_alt": [
+        "La verdad absoluta vencerá en el relato."
+      ],
+      "nota": "Oración compleja con futuro y vocabulario clave.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dobrá myšlenka pomáhá v těžké chvíli.",
+      "es": "Un buen pensamiento ayuda en un momento difícil.",
+      "es_alt": [
+        "Una buena idea ayuda en el momento duro."
+      ],
+      "nota": "Uso de sustantivos abstractos de la unidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Včera jsem napsal důležitou zprávu.",
+      "es": "Ayer escribí un mensaje importante.",
+      "es_alt": [
+        "Ayer redacté una noticia importante."
+      ],
+      "nota": "Sintetiza pasado irregular y vocabulario específico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Náhle jsem uviděl hezké překvapení.",
+      "es": "De repente vi una bonita sorpresa.",
+      "es_alt": [
+        "De la nada avisté una linda sorpresa."
+      ],
+      "nota": "Narración dinámica con conectores de la unidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Celý večer jsem četl tuto knihu.",
+      "es": "Toda la noche leí este libro.",
+      "es_alt": [
+        "Me pasé toda la tarde leyendo este libro."
+      ],
+      "nota": "Acción prolongada en el pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para el pasado (masculino, yo): jít",
+      "frase_con_hueco": "Včera jsem ___ do obchodu.",
+      "infinitivo": "jít",
+      "palabra_objetivo": "šel",
+      "solucion": "Včera jsem šel do obchodu.",
+      "solucion_es": "Ayer fui a la tienda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio masculino de jít es šel."
+    },
+    {
+      "prompt": "Conjuga para el pasado (femenino, yo): jíst",
+      "frase_con_hueco": "Ona ___ horkou polévku.",
+      "infinitivo": "jíst",
+      "palabra_objetivo": "jedla",
+      "solucion": "Ona jedla horkou polévku.",
+      "solucion_es": "Ella comió sopa caliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio femenino de jíst es jedla."
+    },
+    {
+      "prompt": "Conjuga para el pasado (masculino, yo): pít",
+      "frase_con_hueco": "Večer jsem ___ teplý čaj.",
+      "infinitivo": "pít",
+      "palabra_objetivo": "pil",
+      "solucion": "Večer jsem pil teplý čaj.",
+      "solucion_es": "Por la noche bebí té caliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio masculino de pít es pil."
+    },
+    {
+      "prompt": "Conjuga para el pasado (masculino, yo): číst",
+      "frase_con_hueco": "___ jsem zajímavou knihu.",
+      "infinitivo": "číst",
+      "palabra_objetivo": "Četl",
+      "solucion": "Četl jsem zajímavou knihu.",
+      "solucion_es": "Leí un libro interesante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio masculino de číst es četl."
+    },
+    {
+      "prompt": "Conjuga para el pasado (masculino, yo): psát",
+      "frase_con_hueco": "___ jsem dlouhý dopis.",
+      "infinitivo": "psát",
+      "palabra_objetivo": "Psal",
+      "solucion": "Psal jsem dlouhý dopis.",
+      "solucion_es": "Escribí una carta larga.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio masculino de psát es psal."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Včera jsem šel do obchodu.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Včera jsem nešel do obchodu.",
+      "solucion_es": "Ayer no fui a la tienda.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo 'ne-' al verbo pasado.",
+      "version_nativa": "Včera jsem nešel do krámu.",
+      "version_nativa_es": "Ayer no fui a la tiendita."
+    },
+    {
+      "base": "Četl jsem zajímavou knihu.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nečetl jsem zajímavou knihu.",
+      "solucion_es": "No leí un libro interesante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación directa del participio con 'ne-'."
+    },
+    {
+      "base": "Večer jsem pil teplý čaj.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Večer jsem nepil teplý čaj.",
+      "solucion_es": "Por la noche no bebí té caliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pít negado es nepil."
+    },
+    {
+      "base": "Ona jedla horkou polévku.",
+      "orden": "Cambia al negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Ona nejedla horkou polévku.",
+      "solucion_es": "Ella no comió sopa caliente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo jíst negado es nejedla."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Ayer fui a la tienda.",
+          "pista_es": "jít (masculino)",
+          "solucion": "Včera jsem šel do obchodu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ayer no fui a la tienda.",
+          "pista_es": "negar",
+          "solucion": "Včera jsem nešel do obchodu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ayer leí un libro.",
+          "pista_es": "číst (masculino)",
+          "solucion": "Včera jsem četl knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ayer no leí un libro.",
+          "pista_es": "negar",
+          "solucion": "Včera jsem nečetl knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás charlando con un amigo sobre lo que hiciste ayer y los pequeños detalles de tu día.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona a dónde fuiste ayer.",
+        "keywords": [
+          "včera",
+          "šel"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Comenta qué leíste o bebiste.",
+        "keywords": [
+          "četl",
+          "pil"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Añade un detalle sobre una sorpresa o un mensaje.",
+        "keywords": [
+          "zpráva",
+          "překvapení"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Co jsi včera dělat?",
+    "turnos_locales": [
+      "Včera jsem šel do obchodu a potom jsem pil čaj.",
+      "Náhle jsem četl zajímavou zprávu.",
+      "Byla to hezká minulost!"
+    ],
+    "ejemplo_nativo": "Včera jsem šel do obchodu, potom jsem pil teplý čaj a četl zajímavou knihu.",
+    "ejemplo_nativo_es": "Ayer fui a la tienda, luego bebí té caliente y leí un libro interesante."
+  },
+  "nodos": [
+    {
+      "id": "cs-u34-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u34-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u34-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u34-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u34-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás charlando con un amigo sobre lo que hiciste ayer y los pequeños detalles de tu día.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona a dónde fuiste ayer.",
+            "keywords": [
+              "včera",
+              "šel"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Comenta qué leíste o bebiste.",
+            "keywords": [
+              "četl",
+              "pil"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Añade un detalle sobre una sorpresa o un mensaje.",
+            "keywords": [
+              "zpráva",
+              "překvapení"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Co jsi včera dělat?",
+        "turnos_locales": [
+          "Včera jsem šel do obchodu a potom jsem pil čaj.",
+          "Náhle jsem četl zajímavou zprávu.",
+          "Byla to hezká minulost!"
+        ],
+        "ejemplo_nativo": "Včera jsem šel do obchodu, potom jsem pil teplý čaj a četl zajímavou knihu.",
+        "ejemplo_nativo_es": "Ayer fui a la tienda, luego bebí té caliente y leí un libro interesante."
+      }
+    }
+  ]
+}
