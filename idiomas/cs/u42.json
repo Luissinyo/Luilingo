@@ -1,0 +1,725 @@
+{
+  "id": "cs-u42",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 42: Condicional: deseos y cortesía (bych)",
+  "titulo_i18n": {
+    "es": "Unidad 42: Condicional: deseos y cortesía (bych)",
+    "en": "Unit 42: Conditional: wishes and politeness (bych)",
+    "cs": "Jednotka 42: Podmínkový způsob: přání a zdvořilost (bych)"
+  },
+  "descripcion": "Aprende a formular peticiones educadas y expresar deseos con el condicional bych.",
+  "descripcion_i18n": {
+    "es": "Aprende a formular peticiones educadas y expresar deseos con el condicional bych.",
+    "en": "Learn to make polite requests and express wishes with the conditional bych.",
+    "cs": "Naučte se tvořit zdvořilé žádosti a vyjadřovat přání pomocí kondicionálu bych."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El condicional se forma añadiendo las partículas bych, bys, by, bychom, byste al participio pasado del verbo. Se usa para expresar deseos y peticiones educadas de forma muy natural.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Deseos personales con rád bych",
+        "formula": "rád bych + participio pasado (-l/-la)",
+        "ejemplos": [
+          "Rád bych pomohl. (Me gustaría ayudar.)",
+          "Rád bych věděl pravdu. (Me gustaría saber la verdad.)"
+        ],
+        "excepcion": "Los hombres usan -l y las mujeres -la al final del participio."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Peticiones educadas con mohl bys / mohl byste",
+        "formula": "mohl bys / byste + infinitivo",
+        "ejemplos": [
+          "Mohl bys to udělat? (¿Podrías hacer esto?)",
+          "Mohl byste mi pomoci? (¿Podría usted ayudarme?)"
+        ],
+        "excepcion": "Se usa el infinitivo del verbo principal al final."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expresar preferencias con chtěl bych",
+        "formula": "chtěl bych + infinitivo o sustantivo",
+        "ejemplos": [
+          "Chtěl bych jet domů. (Quisiera ir a casa.)",
+          "Chtěl bych novou knihu. (Quisiera un libro nuevo.)"
+        ],
+        "excepcion": "El objeto directo va en caso acusativo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "kdyby",
+        "funcion": "si (condicional)",
+        "uso": "Kdybych měl čas, přišel bych."
+      },
+      {
+        "palabra": "také",
+        "funcion": "también",
+        "uso": "Rád bych také šel."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "chtít",
+      "traduccion": "querer",
+      "tiempo": "Condicional",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "chtěl bych",
+          "ejemplo": "Chtěl bych kávu.",
+          "ejemplo_es": "Quisiera un café."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "chtěl bys",
+          "ejemplo": "Chtěl bys jet?",
+          "ejemplo_es": "¿Te gustaría ir?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "moci",
+      "traduccion": "poder",
+      "tiempo": "Condicional",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "mohl bych",
+          "ejemplo": "Mohl bych pomoci.",
+          "ejemplo_es": "Podría ayudar."
+        },
+        {
+          "persona": "Vy (usted / vosotros)",
+          "forma": "mohl byste",
+          "ejemplo": "Mohl byste počkat?",
+          "ejemplo_es": "¿Podría usted esperar?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "přání",
+      "traduccion": "deseo",
+      "ipa": "/ˈpřaːňi/",
+      "aprox": "priañi",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "přání",
+      "ejemplo": "Toto přání je velké.",
+      "ejemplo_es": "Este deseo es grande."
+    },
+    {
+      "palabra": "zdvořilost",
+      "traduccion": "cortesía",
+      "ipa": "/ˈzdvořilost/",
+      "aprox": "zdvorilost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "zdvořilosti",
+      "ejemplo": "Zdvořilost je důležitá.",
+      "ejemplo_es": "La cortesía es importante."
+    },
+    {
+      "palabra": "návrh",
+      "traduccion": "propuesta",
+      "ipa": "/ˈnaːvr̩x/",
+      "aprox": "navrjh",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "návrhy",
+      "ejemplo": "Tento návrh je zajímavý.",
+      "ejemplo_es": "Esta propuesta es interesante."
+    },
+    {
+      "palabra": "záležitost",
+      "traduccion": "asunto",
+      "ipa": "/ˈzaːlejitosť/",
+      "aprox": "zalejitost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "záležitosti",
+      "ejemplo": "Tato záležitost je tajná.",
+      "ejemplo_es": "Este asunto es secreto."
+    },
+    {
+      "palabra": "záměr",
+      "traduccion": "intención",
+      "ipa": "/ˈzaːmjer/",
+      "aprox": "zamier",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "záměry",
+      "ejemplo": "Dobrý záměr je vidět.",
+      "ejemplo_es": "La buena intención se ve."
+    },
+    {
+      "palabra": "výhoda",
+      "traduccion": "ventaja",
+      "ipa": "/ˈviːhoda/",
+      "aprox": "viihoda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "výhody",
+      "ejemplo": "Hlavní výhoda je jasná.",
+      "ejemplo_es": "La ventaja principal está clara."
+    },
+    {
+      "palabra": "pohoda",
+      "traduccion": "bienestar",
+      "ipa": "/ˈpohoda/",
+      "aprox": "pohoda",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pohody",
+      "ejemplo": "Domácí pohoda je skvělá.",
+      "ejemplo_es": "El bienestar en el hogar es genial."
+    },
+    {
+      "palabra": "pravděpodobně",
+      "traduccion": "probablemente",
+      "ipa": "/ˈpravdɛpudobɲɛ/",
+      "aprox": "pravdepodobñe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pravděpodobně bychom to zvládli sami.",
+      "ejemplo_es": "Probablemente nos apañaríamos solos."
+    },
+    {
+      "palabra": "zahrada",
+      "traduccion": "jardín",
+      "ipa": "/ˈzahrada/",
+      "aprox": "zahrada",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "zahrady",
+      "ejemplo": "Velká zahrada by se mi hodila pro psa.",
+      "ejemplo_es": "Un jardín grande me vendría bien para el perro."
+    },
+    {
+      "palabra": "pohodlný",
+      "traduccion": "cómodo",
+      "ipa": "/ˈpohodlɲiː/",
+      "aprox": "pohodlñi",
+      "categoria": "Adjetivo",
+      "genero": "masculino animado/inanimado",
+      "plural": "pohodlní / pohodlná",
+      "ejemplo": "Tento pohodlný gauč by se hodil do našeho obýváku.",
+      "ejemplo_es": "Este sofá cómodo vendría bien en nuestra sala de estar."
+    },
+    {
+      "palabra": "uvítal",
+      "traduccion": "agradecería / acogería con agrado",
+      "ipa": "/ˈuviːtal/",
+      "aprox": "uviital",
+      "categoria": "Verbo",
+      "genero": "masculino",
+      "plural": "uvítali",
+      "ejemplo": "Kdybychom měli více času, uvítal bych delší diskusi.",
+      "ejemplo_es": "Si tuviéramos más tiempo, agradecería un debate más largo."
+    },
+    {
+      "palabra": "předpokládal",
+      "traduccion": "habría supuesto / habría estimado",
+      "ipa": "/ˈpr̝̊ɛdpoklaːdal/",
+      "aprox": "przedpoklaadal",
+      "categoria": "Verbo",
+      "genero": "masculino",
+      "plural": "předpokládali",
+      "ejemplo": "Kdybych věděl pravdu, předpokládal bych jiné řešení.",
+      "ejemplo_es": "Si supiera la verdad, habría supuesto otra solución."
+    },
+    {
+      "palabra": "dotyčný",
+      "traduccion": "el mencionado / el interesado",
+      "ipa": "/ˈdotɪtʃniː/",
+      "aprox": "dotichnii",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "dotyční",
+      "ejemplo": "Kdybych mohl mluvit s šéfem, dotyčný člověk by to jistě pochopil.",
+      "ejemplo_es": "Si pudiera hablar con el jefe, el individuo en cuestión seguramente lo entendería."
+    },
+    {
+      "palabra": "přinejmenším",
+      "traduccion": "al menos / por lo menos",
+      "ipa": "/ˈpr̝̊ɪnɛjˌmɛɲʃɪm/",
+      "aprox": "przheineimenshim",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdybychom neměli hotovost, přinejmenším bychom mohli zaplatit kartou.",
+      "ejemplo_es": "Si no tuviéramos efectivo, al menos podríamos pagar con tarjeta."
+    },
+    {
+      "palabra": "nevylučoval",
+      "traduccion": "no descartaría",
+      "ipa": "/ˈnɛvɪluːtʃoval/",
+      "aprox": "neviluchoval",
+      "categoria": "Verbo",
+      "genero": "masculino",
+      "plural": "nevylučovali",
+      "ejemplo": "Kdyby se situace změnila, nevylučoval bych tuto možnost.",
+      "ejemplo_es": "Si la situación cambiara, no descartaría esta posibilidad."
+    },
+    {
+      "palabra": "nicméně",
+      "traduccion": "sin embargo / no obstante",
+      "ipa": "/ˈɲɪtsmɛɲɛ/",
+      "aprox": "nicmenie",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Kdybychom měli málo peněz, nicméně bychom našli způsob.",
+      "ejemplo_es": "Si tuviéramos poco dinero, sin embargo encontraríamos una manera."
+    },
+    {
+      "palabra": "nátlak",
+      "traduccion": "presión / coacción",
+      "ipa": "/ˈnaːtlak/",
+      "aprox": "naatlak",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "nátlaky",
+      "ejemplo": "Kdybychom byli pod velkým tlakem, nátlak by nás mohl zlomit.",
+      "ejemplo_es": "Si estuviéramos bajo gran presión, la coacción podría quebrarnos."
+    }
+  ],
+  "glosario_extra": {
+    "pomoci": {
+      "traduccion": "ayudar",
+      "ipa": "/ˈpomot͡si/",
+      "aprox": "pomotsi"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Rád bych věděl pravdu.",
+      "es": "Me gustaría saber la verdad.",
+      "es_alt": [
+        "Quisiera saber la verdad."
+      ],
+      "nota": "Uso de rád bych para expresar deseo personal.",
+      "nativa": "Rád bych věděl, jak to je.",
+      "nativa_es": "Me gustaría saber cómo es esto."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Toto přání je velké.",
+      "es": "Este deseo es grande.",
+      "es_alt": [
+        "Este deseo es enorme."
+      ],
+      "nota": "Sustantivo přání en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zdvořilost je důležitá.",
+      "es": "La cortesía es importante.",
+      "es_alt": [
+        "La educación es importante."
+      ],
+      "nota": "Uso del vocabulario base de la unidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jedna možnost je tady.",
+      "es": "Una posibilidad está aquí.",
+      "es_alt": [
+        "Hay una posibilidad aquí."
+      ],
+      "nota": "Estructura simple con posibilidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tato otázka je těžká.",
+      "es": "Esta pregunta es difícil.",
+      "es_alt": [
+        "Esta pregunta es complicada."
+      ],
+      "nota": "Pregunta como sujeto en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mohl bys to udělat?",
+      "es": "¿Podrías hacer esto?",
+      "es_alt": [
+        "¿Podrías hacerlo?"
+      ],
+      "nota": "Petición educada con mohl bys.",
+      "nativa": "Mohl bys mi s tím pomoci?",
+      "nativa_es": "¿Podrías ayudarme con esto?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mohl byste mi pomoci?",
+      "es": "¿Podría usted ayudarme?",
+      "es_alt": [
+        "¿Podría usted prestarme ayuda?"
+      ],
+      "nota": "Tratamiento formal con mohl byste.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Správná odpověď je jasná.",
+      "es": "La respuesta correcta está clara.",
+      "es_alt": [
+        "La respuesta correcta es evidente."
+      ],
+      "nota": "Uso de respuesta y adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nová podmínka je platná.",
+      "es": "La nueva condición es válida.",
+      "es_alt": [
+        "La nueva condición tiene validez."
+      ],
+      "nota": "Condición en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tato situace je vážná.",
+      "es": "Esta situación es grave.",
+      "es_alt": [
+        "Esta situación es seria."
+      ],
+      "nota": "Situación como sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chtěl bych jet domů.",
+      "es": "Quisiera ir a casa.",
+      "es_alt": [
+        "Me gustaría ir a casa."
+      ],
+      "nota": "Expresar deseo de movimiento.",
+      "nativa": "Hrozně bych chtěl jet domů.",
+      "nativa_es": "Me gustaría muchísimo ir a casa."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento návrh je zajímavý.",
+      "es": "Esta propuesta es interesante.",
+      "es_alt": [
+        "Este proyecto es interesante."
+      ],
+      "nota": "Propuesta en género masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Velký problém je vyřešen.",
+      "es": "El gran problema está resuelto.",
+      "es_alt": [
+        "El gran problema ya se ha solucionado."
+      ],
+      "nota": "Problema resuelto en pasiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Konečný výsledek je dobrý.",
+      "es": "El resultado final es bueno.",
+      "es_alt": [
+        "El resultado final es favorable."
+      ],
+      "nota": "Resultado como sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nová příležitost čeká.",
+      "es": "Una nueva oportunidad espera.",
+      "es_alt": [
+        "Se avecina una nueva oportunidad."
+      ],
+      "nota": "Oportunidad con verbo de espera.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Každý detail je důležitý.",
+      "es": "Cada detalle es importante.",
+      "es_alt": [
+        "Todos los detalles importan."
+      ],
+      "nota": "Detalle con cuantificador.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' (deseo con chtít)",
+      "frase_con_hueco": "___ bych jet domů.",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "Chtěl",
+      "solucion": "Chtěl bych jet domů.",
+      "solucion_es": "Quisiera ir a casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Chtěl bych expresa el deseo del hablante."
+    },
+    {
+      "prompt": "Conjuga para 'tú' (petición con moci)",
+      "frase_con_hueco": "Mohl ___ to udělat?",
+      "infinitivo": "moci",
+      "palabra_objetivo": "bys",
+      "solucion": "Mohl bys to udělat?",
+      "solucion_es": "¿Podrías hacer esto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mohl bys es la forma educada para la segunda persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'yo' (deseo con rád)",
+      "frase_con_hueco": "Rád ___ pomohl.",
+      "infinitivo": "chtít",
+      "palabra_objetivo": "bych",
+      "solucion": "Rád bych pomohl.",
+      "solucion_es": "Me gustaría ayudar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Rád bych va con el participio pasado del verbo principal."
+    },
+    {
+      "prompt": "Conjuga para 'usted' (petición con moci)",
+      "frase_con_hueco": "Mohl ___ mi pomoci?",
+      "infinitivo": "moci",
+      "palabra_objetivo": "byste",
+      "solucion": "Mohl byste mi pomoci?",
+      "solucion_es": "¿Podría usted ayudarme?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mohl byste se usa para un trato formal o plural."
+    },
+    {
+      "prompt": "Completa el deseo con el verbo querer",
+      "frase_con_hueco": "Chtěl bych ___ novou knihu.",
+      "infinitivo": "mít",
+      "palabra_objetivo": "mít",
+      "solucion": "Chtěl bych mít novou knihu.",
+      "solucion_es": "Quisiera tener un libro nuevo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Chtěl bych va seguido de infinitivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Chtěl bych jet domů.",
+      "orden": "Cambia la persona de yo (chtěl bych) a tú (chtěl bys)",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Chtěl bys jet domů?",
+      "solucion_es": "¿Te gustaría ir a casa?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de partícula condicional de bych a bys.",
+      "version_nativa": "Chtělo by se ti jet domů?",
+      "version_nativa_es": "¿Te apetecería ir a casa?"
+    },
+    {
+      "base": "Mohl bys to udělat?",
+      "orden": "Cambia la petición informal (bys) a formal (byste)",
+      "etiqueta": "Informal → Formal",
+      "solucion": "Mohl byste to udělat?",
+      "solucion_es": "¿Podría usted hacer esto?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se sustituye bys por byste para mayor formalidad.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Rád bych pomohl.",
+      "orden": "Pasa la frase a negativa anteponiendo ne- al verbo principal",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Rád bych nepomohl.",
+      "solucion_es": "Preferiría no ayudar.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación se adhiere directamente al verbo en infinitivo/participio.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Chtěl bych kávu.",
+      "orden": "Cambia el objeto directo a té (té de hierbas)",
+      "etiqueta": "Sustitución léxica",
+      "solucion": "Chtěl bych čaj.",
+      "solucion_es": "Quisiera un té.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución del sustantivo manteniendo la estructura de deseo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — expresa deseos y peticiones:",
+      "pasos": [
+        {
+          "prompt_es": "Me gustaría ayudar.",
+          "pista_es": "rád bych...",
+          "solucion": "Rád bych pomohl.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Podrías ayudar?",
+          "pista_es": "mohl bys...",
+          "solucion": "Mohl bys pomoci?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Podría usted ayudar?",
+          "pista_es": "mohl byste...",
+          "solucion": "Mohl byste pomoci?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Quisiera ir a casa.",
+          "pista_es": "chtěl bych...",
+          "solucion": "Chtěl bych jet domů.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una cafetería haciendo un pedido educado y expresando tus deseos.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Expresa que te gustaría tomar un café.",
+        "keywords": [
+          "Chtěl",
+          "bych",
+          "kávu"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Haz una pregunta educada sobre una posibilidad.",
+        "keywords": [
+          "Mohl",
+          "bys",
+          "možnost"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Dobrý den, co byste si přál?",
+    "turnos_locales": [
+      "Dobrý den, rád bych si dal kávu.",
+      "Tady je jedna možnost pro vás.",
+      "Děkuji za vaši laskavost."
+    ],
+    "ejemplo_nativo": "Rád bych si objednal kávu a zeptal se na detail.",
+    "ejemplo_nativo_es": "Me gustaría pedir un café y preguntar por un detalle."
+  },
+  "nodos": [
+    {
+      "id": "cs-u42-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u42-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u42-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u42-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u42-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una cafetería haciendo un pedido educado y expresando tus deseos.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Expresa que te gustaría tomar un café.",
+            "keywords": [
+              "Chtěl",
+              "bych",
+              "kávu"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Haz una pregunta educada sobre una posibilidad.",
+            "keywords": [
+              "Mohl",
+              "bys",
+              "možnost"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Dobrý den, co byste si přál?",
+        "turnos_locales": [
+          "Dobrý den, rád bych si dal kávu.",
+          "Tady je jedna možnost pro vás.",
+          "Děkuji za vaši laskavost."
+        ],
+        "ejemplo_nativo": "Rád bych si objednal kávu a zeptal se na detail.",
+        "ejemplo_nativo_es": "Me gustaría pedir un café y preguntar por un detalle."
+      }
+    }
+  ]
+}

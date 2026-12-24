@@ -1,0 +1,703 @@
+{
+  "id": "fr-u44",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 44: Voz pasiva y construcciones con ON",
+  "titulo_i18n": {
+    "es": "Unidad 44: Voz pasiva y construcciones con ON",
+    "en": "Unit 44: Passive voice and constructions with ON",
+    "cs": "Jednotka 44: Trpný rod a konstrukce s ON"
+  },
+  "descripcion": "Domina la voz pasiva y la generalización con el pronombre on en francés.",
+  "descripcion_i18n": {
+    "es": "Domina la voz pasiva y la generalización con el pronombre on en francés.",
+    "en": "Master the passive voice and general statements using the pronoun on.",
+    "cs": "Zvládněte trpný rod a zevšeobecňování pomocí zájmena on."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El pronombre 'on' equivale a un sujeto impersonal (se dice, uno hace) y concuerda siempre como tercera persona del singular. La voz pasiva se forma con el verbo 'être' conjugado más el participio pasado, que concuerda en género y número con el sujeto.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Uso impersonal con ON",
+        "formula": "on + verbo en 3ª persona singular",
+        "ejemplos": [
+          "On dit que le projet est validé (Se dice que el proyecto está validado)",
+          "On travaille beaucoup ici (Se trabaja mucho aquí)"
+        ],
+        "excepcion": "Equivale a 'nous' en registro coloquial, pero mantiene la gramática en singular."
+      },
+      {
+        "bloque": 2,
+        "titulo": "La voz pasiva básica",
+        "formula": "sujeto + être + participio pasado (+ par)",
+        "ejemplos": [
+          "Le rapport est écrit par le directeur (El informe es escrito por el director)",
+          "La décision est prise rapidement (La decisión es tomada rápidamente)"
+        ],
+        "excepcion": "El participio pasado concuerda en género y número con el sujeto pasivo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Construcciones avanzadas y matices",
+        "formula": "on + se + verbo / pasiva con tiempos compuestos",
+        "ejemplos": [
+          "Le bâtiment a été construit en un an (El edificio fue construido en un año)",
+          "Ça se fait comme ça (Eso se hace así)"
+        ],
+        "excepcion": "En tiempos compuestos de la pasiva, 'être' va en el tiempo correspondiente (a été, était, etc.)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "par conséquent",
+        "funcion": "por consiguiente",
+        "uso": "Le contrat est signé, par conséquent le projet commence."
+      },
+      {
+        "palabra": "en effet",
+        "funcion": "en efecto",
+        "uso": "On dit que c'est difficile, en effet."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dire",
+      "traduccion": "decir",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "on (se)",
+          "forma": "dit",
+          "ejemplo": "On dit la vérité.",
+          "ejemplo_es": "Se dice la verdad."
+        }
+      ]
+    },
+    {
+      "infinitivo": "faire",
+      "traduccion": "hacer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "on (se)",
+          "forma": "fait",
+          "ejemplo": "C'est fait rapidement.",
+          "ejemplo_es": "Está hecho rápidamente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "la règle",
+      "traduccion": "la regla",
+      "ipa": "/la ʁɛɡl/",
+      "aprox": "la regl",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les règles",
+      "ejemplo": "La règle est claire.",
+      "ejemplo_es": "La regla es clara."
+    },
+    {
+      "palabra": "le bâtiment",
+      "traduccion": "el edificio",
+      "ipa": "/lə ba.ti.mɑ̃/",
+      "aprox": "lebatimán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les bâtiments",
+      "ejemplo": "Le bâtiment est ancien.",
+      "ejemplo_es": "El edificio es antiguo."
+    },
+    {
+      "palabra": "publier",
+      "traduccion": "publicar",
+      "ipa": "/py.bli.je/",
+      "aprox": "publiyé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut publier ce document.",
+      "ejemplo_es": "Hay que publicar este documento."
+    },
+    {
+      "palabra": "la méthode",
+      "traduccion": "el método",
+      "ipa": "/la me.tɔd/",
+      "aprox": "la metod",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les méthodes",
+      "ejemplo": "La méthode est efficace.",
+      "ejemplo_es": "El método es eficaz."
+    },
+    {
+      "palabra": "analyser",
+      "traduccion": "analizar",
+      "ipa": "/a.na.li.ze/",
+      "aprox": "analisé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut analyser la situation.",
+      "ejemplo_es": "Hay que analizar la situación."
+    },
+    {
+      "palabra": "officiellement",
+      "traduccion": "oficialmente",
+      "ipa": "/ɔ.fi.sjɛl.mɑ̃/",
+      "aprox": "ofisielmán",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est annoncé officiellement.",
+      "ejemplo_es": "Se anuncia oficialmente."
+    },
+    {
+      "palabra": "notamment",
+      "traduccion": "especialmente, notablemente",
+      "ipa": "/nɔ.ta.mɑ̃/",
+      "aprox": "notamán",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "On observe cela notamment ici.",
+      "ejemplo_es": "Se observa esto especialmente aquí."
+    },
+    {
+      "palabra": "la signature",
+      "traduccion": "la firma",
+      "ipa": "/la si.ɡna.tyʁ/",
+      "aprox": "la sinatiur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les signatures",
+      "ejemplo": "La signature est attendue.",
+      "ejemplo_es": "La firma es esperada."
+    },
+    {
+      "palabra": "contrôler",
+      "traduccion": "controlar",
+      "ipa": "/kɔ̃.tʁɔ.le/",
+      "aprox": "kontrolé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut contrôler la qualité.",
+      "ejemplo_es": "Hay que controlar la calidad."
+    },
+    {
+      "palabra": "le scellé",
+      "traduccion": "el precinto / el sello de seguridad",
+      "ipa": "/lə se.le/",
+      "aprox": "le selee",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les scellés",
+      "ejemplo": "On a posé le scellé sur la porte de l'entrepôt.",
+      "ejemplo_es": "Se ha colocado el precinto en la puerta del almacén."
+    },
+    {
+      "palabra": "brouiller",
+      "traduccion": "confundir / emborronar / interferir",
+      "ipa": "/bʁu.je/",
+      "aprox": "bruyé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "On vient de brouiller les pistes avec de fausses informations.",
+      "ejemplo_es": "Se acaban de desviar las pistas con información falsa."
+    },
+    {
+      "palabra": "le prototype",
+      "traduccion": "el prototipo",
+      "ipa": "/lə pʁɔ.tɔ.tip/",
+      "aprox": "le prototip",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les prototypes",
+      "ejemplo": "Le prototype sera présenté par les ingénieurs demain matin.",
+      "ejemplo_es": "El prototipo será presentado por los ingenieros mañana por la mañana."
+    },
+    {
+      "palabra": "le registre",
+      "traduccion": "el registro",
+      "ipa": "/lə ʁə.ʒistʁ/",
+      "aprox": "le register",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les registres",
+      "ejemplo": "On consulte le registre pour vérifier les données historiques.",
+      "ejemplo_es": "Se consulta el registro para verificar los datos históricos."
+    },
+    {
+      "palabra": "antérieurement",
+      "traduccion": "anteriormente",
+      "ipa": "/ɑ̃.te.ʁjœʁ.mɑ̃/",
+      "aprox": "anteriurman",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ces faits ont été mentionnés antérieurement dans la note de service.",
+      "ejemplo_es": "Estos hechos fueron mencionados anteriormente en la nota de servicio."
+    },
+    {
+      "palabra": "le tournevis",
+      "traduccion": "el destornillador",
+      "ipa": "/lə tuʁ.nə.vis/",
+      "aprox": "le turnevis",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les tournevis",
+      "ejemplo": "On utilise le tournevis pour démonter le boîtier électrique.",
+      "ejemplo_es": "Se utiliza el destornillador para desmontar la caja eléctrica."
+    }
+  ],
+  "glosario_extra": {
+    "interdit": {
+      "traduccion": "prohibido",
+      "ipa": "/ɛ̃.diʁ/",
+      "aprox": "endí"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "On dit que le projet est validé.",
+      "es": "Se dice que el proyecto está validado.",
+      "es_alt": [
+        "Dicen que el proyecto está aprobado."
+      ],
+      "nota": "Uso de 'on' impersonal con la pasiva.",
+      "nativa": "On dit que c'est validé.",
+      "nativa_es": "Se dice que está aprobado."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Le rapport est écrit par le directeur.",
+      "es": "El informe es escrito por el director.",
+      "es_alt": [
+        "El director escribe el informe."
+      ],
+      "nota": "Voz pasiva directa con 'être' + participio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La décision est prise rapidement.",
+      "es": "La decisión se toma rápidamente.",
+      "es_alt": [
+        "La decisión es tomada con rapidez."
+      ],
+      "nota": "Concordancia del participio femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "On publie le résultat aujourd'hui.",
+      "es": "Se publica el resultado hoy.",
+      "es_alt": [
+        "Hoy publican el resultado."
+      ],
+      "nota": "Construcción activa con 'on'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La règle est strictement respectée.",
+      "es": "La regla se respeta estrictamente.",
+      "es_alt": [
+        "La regla es respetada estrictamente."
+      ],
+      "nota": "Uso de adverbio en la pasiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le délai est court pour ce projet.",
+      "es": "El plazo es corto para este proyecto.",
+      "es_alt": [
+        "El tiempo límite es breve para este proyecto."
+      ],
+      "nota": "Vocabulario del bloque 2.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La méthode est analysée par les experts.",
+      "es": "El método es analizado por los expertos.",
+      "es_alt": [
+        "Los expertos analizan el método."
+      ],
+      "nota": "Pasiva con complemento agente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "On doit valider cet accord officiellement.",
+      "es": "Hay que validar este acuerdo oficialmente.",
+      "es_alt": [
+        "Se debe aprobar este acuerdo de forma oficial."
+      ],
+      "nota": "Uso de 'devoir' con 'on'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Le bâtiment actuel est contrôlé.",
+      "es": "El edificio actual es controlado.",
+      "es_alt": [
+        "Inspeccionan el edificio actual."
+      ],
+      "nota": "Adjetivo y participio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "On gère la situation avec efficacité.",
+      "es": "Se gestiona la situación con eficacia.",
+      "es_alt": [
+        "Gestionan la situación eficazmente."
+      ],
+      "nota": "Construcción impersonal natural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La signature est attendue pour demain.",
+      "es": "Se espera la firma para mañana.",
+      "es_alt": [
+        "La firma es esperada para mañana."
+      ],
+      "nota": "Pasiva de estado.",
+      "nativa": "On attend la signature demain.",
+      "nativa_es": "Esperamos la firma mañana."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le résultat est publié notamment sur le site.",
+      "es": "El resultado se publica especialmente en la web.",
+      "es_alt": [
+        "El resultado es publicado notablemente en el sitio."
+      ],
+      "nota": "Inclusión de marcador adverbial.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "On dit que c'est interdit par la loi.",
+      "es": "Se dice que está prohibido por la ley.",
+      "es_alt": [
+        "Dicen que la ley lo prohíbe."
+      ],
+      "nota": "Combinación de 'on' y voz pasiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le système est efficace et performant.",
+      "es": "El sistema es eficaz y eficiente.",
+      "es_alt": [
+        "El sistema funciona con eficacia."
+      ],
+      "nota": "Estructura descriptiva.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "On change les méthodes de travail.",
+      "es": "Se cambian los métodos de trabajo.",
+      "es_alt": [
+        "Cambian los métodos de trabajo."
+      ],
+      "nota": "Generalización con 'on'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le rapport a été validé par la direction.",
+      "es": "El informe ha sido validado por la dirección.",
+      "es_alt": [
+        "La dirección validó el informe."
+      ],
+      "nota": "Pasiva en pretérito perfecto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para on ('decir')",
+      "frase_con_hueco": "On ___ que c'est vrai.",
+      "infinitivo": "dire",
+      "palabra_objetivo": "dit",
+      "solucion": "On dit que c'est vrai.",
+      "solucion_es": "Se dice que es verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo dire en presente con el sujeto on."
+    },
+    {
+      "prompt": "Conjuga para on ('hacer')",
+      "frase_con_hueco": "C'est ___ par l'équipe.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "fait",
+      "solucion": "C'est fait par l'équipe.",
+      "solucion_es": "Es hecho por el equipo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Participio pasado de faire en voz pasiva."
+    },
+    {
+      "prompt": "Conjuga para el informe ('ser')",
+      "frase_con_hueco": "Le rapport ___ publié.",
+      "infinitivo": "être",
+      "palabra_objetivo": "est",
+      "solucion": "Le rapport est publié.",
+      "solucion_es": "El informe está publicado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente del verbo être para la pasiva."
+    },
+    {
+      "prompt": "Conjuga para las decisiones ('ser')",
+      "frase_con_hueco": "Les décisions ___ prises.",
+      "infinitivo": "être",
+      "palabra_objetivo": "sont",
+      "solucion": "Les décisions sont prises.",
+      "solucion_es": "Las decisiones son tomadas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Être en plural para sujeto femenino plural."
+    },
+    {
+      "prompt": "Conjuga para on ('poder')",
+      "frase_con_hueco": "On ___ valider le projet.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "peut",
+      "solucion": "On peut valider le projet.",
+      "solucion_es": "Se puede validar el proyecto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo modal poder con on."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Le directeur écrit le rapport.",
+      "orden": "Transforma la frase activa en voz pasiva.",
+      "etiqueta": "Activa → Pasiva",
+      "solucion": "Le rapport est écrit par le directeur.",
+      "solucion_es": "El informe es escrito por el director.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El objeto directo pasa a ser sujeto pasivo.",
+      "version_nativa": "Le rapport est rédigé par le directeur.",
+      "version_nativa_es": "El informe es redactado por el director."
+    },
+    {
+      "base": "On prend la décision.",
+      "orden": "Transforma la frase con on en voz pasiva.",
+      "etiqueta": "Activa (on) → Pasiva",
+      "solucion": "La décision est prise.",
+      "solucion_es": "La decisión es tomada.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se omite el agente cuando es impersonal.",
+      "version_nativa": "La décision est adoptée.",
+      "version_nativa_es": "La decisión es adoptada."
+    },
+    {
+      "base": "On publie les résultats.",
+      "orden": "Pasa la frase a voz pasiva.",
+      "etiqueta": "Activa → Pasiva",
+      "solucion": "Les résultats sont publiés.",
+      "solucion_es": "Los resultados son publicados.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concuerda el participio en plural masculino.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "On valide l'accord.",
+      "orden": "Pasa la frase a voz pasiva.",
+      "etiqueta": "Activa → Pasiva",
+      "solucion": "L'accord est validé.",
+      "solucion_es": "El acuerdo es validado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elisión obligatoria con l'accord.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Se dice que es verdad.",
+          "pista_es": "on / dire",
+          "solucion": "On dit que c'est vrai.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "El informe es escrito.",
+          "pista_es": "le rapport / être écrit",
+          "solucion": "Le rapport est écrit.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Las decisiones son tomadas.",
+          "pista_es": "les décisions / être pris",
+          "solucion": "Les décisions sont prises.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Se publica el resultado.",
+          "pista_es": "on / publier",
+          "solucion": "On publie le résultat.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás en una reunión de trabajo comentando el estado de los proyectos y las decisiones tomadas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Comenta lo que se dice sobre el proyecto.",
+        "keywords": [
+          "on dit",
+          "projet"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que el informe ya ha sido escrito.",
+        "keywords": [
+          "rapport",
+          "écrit"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que la decisión está tomada.",
+        "keywords": [
+          "décision",
+          "prise"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour, qu'est-ce qu'on dit concernant le nouveau projet ?",
+    "turnos_locales": [
+      "On dit que le projet est validé.",
+      "Et le rapport pour la direction ?",
+      "Parfait, la décision est donc prise."
+    ],
+    "ejemplo_nativo": "On dit que le projet est validé, le rapport est écrit et la décision est enfin prise.",
+    "ejemplo_nativo_es": "Se dice que el proyecto está validado, el informe está escrito y la decisión finalmente está tomada."
+  },
+  "nodos": [
+    {
+      "id": "fr-u44-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u44-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u44-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u44-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u44-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás en una reunión de trabajo comentando el estado de los proyectos y las decisiones tomadas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Comenta lo que se dice sobre el proyecto.",
+            "keywords": [
+              "on dit",
+              "projet"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que el informe ya ha sido escrito.",
+            "keywords": [
+              "rapport",
+              "écrit"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que la decisión está tomada.",
+            "keywords": [
+              "décision",
+              "prise"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour, qu'est-ce qu'on dit concernant le nouveau projet ?",
+        "turnos_locales": [
+          "On dit que le projet est validé.",
+          "Et le rapport pour la direction ?",
+          "Parfait, la décision est donc prise."
+        ],
+        "ejemplo_nativo": "On dit que le projet est validé, le rapport est écrit et la décision est enfin prise.",
+        "ejemplo_nativo_es": "Se dice que el proyecto está validado, el informe está escrito y la decisión finalmente está tomada."
+      }
+    }
+  ]
+}

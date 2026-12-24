@@ -1,0 +1,760 @@
+{
+  "id": "cs-u45",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 45: Dativo en profundidad (a quién)",
+  "titulo_i18n": {
+    "es": "Unidad 45: Dativo en profundidad (a quién)",
+    "en": "Unit 45: Dative in depth (to whom)",
+    "cs": "Jednotka 45: Dativ do hloubky (komu)"
+  },
+  "descripcion": "Domina el dativo con verbos de comunicación y entrega usando pronombres y sustantivos.",
+  "descripcion_i18n": {
+    "es": "Domina el dativo con verbos de comunicación y entrega usando pronombres y sustantivos.",
+    "en": "Master the dative case with communication and delivery verbs using pronouns and nouns.",
+    "cs": "Zvládněte dativ s komunikačními slovesy a slovesy předávání pomocí zájmen a podstatných jmen."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El caso dativo (3. pád) responde a las preguntas 'komu?' (¿a quién?) y 'čemu?' (¿a qué?). Se usa de forma obligatoria tras verbos que implican regalar, enviar, decir o ayudar a alguien.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Pronombres en dativo (formas cortas)",
+        "formula": "Verbo + pronombre en dativo (mi, ti, mu, jí, nám, vám, jim)",
+        "ejemplos": [
+          "Dávám ti knihu. (Te doy un libro.)",
+          "Odpovídá mu. (Le responde.)"
+        ],
+        "excepcion": "Los pronombres cortos van en segunda posición en la frase si hay más elementos."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Sustantivos en dativo singular",
+        "formula": "Sustantivo + terminación de dativo (-ovi, -u, -ě, -i)",
+        "ejemplos": [
+          "Píšu příteli. (Le escribo a un amigo.)",
+          "Kupuji mamince dárek. (Compro un regalo a mamá.)"
+        ],
+        "excepcion": "Los nombres masculinos animados añaden -ovi o -u según la terminación."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Verbos complejos con dativo",
+        "formula": "Verbo de entrega/comunicación + Dativo + Acusativo",
+        "ejemplos": [
+          "Řekl jsem to učiteli. (Se lo dije al profesor.)",
+          "Pomáhám svému bratrov i. (Ayudo a mi hermano.)"
+        ],
+        "excepcion": "El verbo 'pomoct' rige siempre dativo para la persona ayudada."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "protože",
+        "funcion": "porque",
+        "uso": "Pomáhám mu, protože je unavený."
+      },
+      {
+        "palabra": "každý",
+        "funcion": "cada",
+        "uso": "Dávám jí květinu každý den."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dát",
+      "traduccion": "dar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "dávám",
+          "ejemplo": "Dávám ti ten dopis.",
+          "ejemplo_es": "Te doy esa carta."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "dáváš",
+          "ejemplo": "Dáváš mu peníze.",
+          "ejemplo_es": "Le das dinero."
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "dává",
+          "ejemplo": "Dává jí dárek.",
+          "ejemplo_es": "Le da un regalo a ella."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "dáváme",
+          "ejemplo": "Dáváme vám odpověď.",
+          "ejemplo_es": "Os damos una respuesta."
+        }
+      ]
+    },
+    {
+      "infinitivo": "říct",
+      "traduccion": "decir",
+      "tiempo": "Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "řekl jsem",
+          "ejemplo": "Řekl jsem to příteli.",
+          "ejemplo_es": "Se lo dije al amigo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "řekl jsi",
+          "ejemplo": "Řekl jsi jí pravdu.",
+          "ejemplo_es": "Le dijiste la verdad a ella."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "řekl",
+          "ejemplo": "Řekl nám novinku.",
+          "ejemplo_es": "Nos dijo la noticia."
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "řekli",
+          "ejemplo": "Řekli jim tajemství.",
+          "ejemplo_es": "Les dijeron un secreto a ellos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "balík",
+      "traduccion": "paquete",
+      "ipa": "/baliːk/",
+      "aprox": "balík",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "balíky",
+      "ejemplo": "Balík je těžký.",
+      "ejemplo_es": "El paquete es pesado."
+    },
+    {
+      "palabra": "radost",
+      "traduccion": "alegría",
+      "ipa": "/radost/",
+      "aprox": "radost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "radosti",
+      "ejemplo": "Radost je veliká.",
+      "ejemplo_es": "La alegría es grande."
+    },
+    {
+      "palabra": "poslat",
+      "traduccion": "enviar",
+      "ipa": "/poslat/",
+      "aprox": "poslat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci poslat balík.",
+      "ejemplo_es": "Quiero enviar un paquete."
+    },
+    {
+      "palabra": "pomoct",
+      "traduccion": "ayudar",
+      "ipa": "/pomots/",
+      "aprox": "pomots",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím pomoct příteli.",
+      "ejemplo_es": "Debo ayudar a un amigo."
+    },
+    {
+      "palabra": "maminka",
+      "traduccion": "mamá",
+      "ipa": "/mamɪŋka/",
+      "aprox": "maminka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "maminky",
+      "ejemplo": "Maminka je doma.",
+      "ejemplo_es": "Mamá está en casa."
+    },
+    {
+      "palabra": "učitel",
+      "traduccion": "profesor",
+      "ipa": "/uʧɪtɛl/",
+      "aprox": "uchitel",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "učitelé",
+      "ejemplo": "Učitel je přísný.",
+      "ejemplo_es": "El profesor es estricto."
+    },
+    {
+      "palabra": "bratru",
+      "traduccion": "hermano (en dativo)",
+      "ipa": "/bratru/",
+      "aprox": "bratru",
+      "categoria": "Sustantivo",
+      "genero": "masculino animado",
+      "plural": "bratřím",
+      "ejemplo": "Vzkaz pro bratru zůstal bez odpovědi.",
+      "ejemplo_es": "El mensaje para el hermano quedó sin respuesta."
+    },
+    {
+      "palabra": "květina",
+      "traduccion": "flor",
+      "ipa": "/květiːna/",
+      "aprox": "kvyetina",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "květiny",
+      "ejemplo": "Květina voní.",
+      "ejemplo_es": "La flor huele bien."
+    },
+    {
+      "palabra": "předložit",
+      "traduccion": "presentar, someter",
+      "ipa": "/ˈpr̝̊ɛdloʒɪt/",
+      "aprox": "przhedlozhyt",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu předložit detailní plán celému týmu.",
+      "ejemplo_es": "Voy a presentar el plan detallado a todo el equipo."
+    },
+    {
+      "palabra": "připomínka",
+      "traduccion": "observación, recordatorio, comentario crítico",
+      "ipa": "/ˈpřɪpomɪnka/",
+      "traduccion_fonetica": "prhipominka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "připomínky",
+      "ejemplo": "Mám připomínka k tomuto projektu.",
+      "ejemplo_es": "Tengo una observación a este proyecto."
+    },
+    {
+      "palabra": "ustoupit",
+      "traduccion": "ceder, retroceder (dar paso a alguien)",
+      "ipa": "/ˈustoupɪt/",
+      "traduccion_fonetica": "ustoupit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musím ustoupit staršímu člověku.",
+      "ejemplo_es": "Debo ceder el paso a una persona mayor."
+    },
+    {
+      "palabra": "nedůvěra",
+      "traduccion": "desconfianza",
+      "ipa": "/ˈneduvjɛra/",
+      "traduccion_fonetica": "neduviera",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "-",
+      "ejemplo": "Nedůvěra škodí našemu vztahu.",
+      "ejemplo_es": "La desconfianza perjudica nuestra relación."
+    },
+    {
+      "palabra": "prospět",
+      "traduccion": "favorecer, ser provechoso para alguien",
+      "ipa": "/ˈprospɛt/",
+      "traduccion_fonetica": "prospet",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tento lék může prospět nemocnému.",
+      "ejemplo_es": "Este medicamento puede beneficiar al enfermo."
+    },
+    {
+      "palabra": "přednost",
+      "traduccion": "prioridad, preferencia",
+      "ipa": "/ˈpřednost/",
+      "traduccion_fonetica": "prednost",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "přednosti",
+      "ejemplo": "Dám přednost tomuto návrhu.",
+      "ejemplo_es": "Daré prioridad a esta propuesta."
+    },
+    {
+      "palabra": "odporovat",
+      "traduccion": "contradecir, oponerse a alguien",
+      "ipa": "/ˈodporovat/",
+      "traduccion_fonetica": "odporovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nemůžeš odporovat svému nadřízenému.",
+      "ejemplo_es": "No puedes contradecir a tu superior."
+    },
+    {
+      "palabra": "přenechat",
+      "traduccion": "ceder, traspasar algo a alguien",
+      "ipa": "/ˈpřenechat/",
+      "traduccion_fonetica": "prenethat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci přenechat své místo kolegyni.",
+      "ejemplo_es": "Quiero ceder mi lugar a mi colega."
+    },
+    {
+      "palabra": "blahopřát",
+      "traduccion": "felicitar a alguien",
+      "ipa": "/ˈblahopřat/",
+      "traduccion_fonetica": "blahoprat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu blahopřát vítězi soutěže.",
+      "ejemplo_es": "Felicitaré al ganador del concurso."
+    },
+    {
+      "palabra": "přisoudit",
+      "traduccion": "adjudicar, atribuir a alguien",
+      "ipa": "/ˈpřisoudɪt/",
+      "traduccion_fonetica": "prisoudit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Soud může přisoudit odškodné oběti.",
+      "ejemplo_es": "El tribunal puede adjudicar una indemnización a la víctima."
+    }
+  ],
+  "glosario_extra": {
+    "stůl": {
+      "traduccion": "mesa",
+      "ipa": "/stuːl/",
+      "aprox": "stul"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Dávám ti tento dopis.",
+      "es": "Te doy esta carta.",
+      "es_alt": [
+        "Te entrego esta carta."
+      ],
+      "nota": "Uso del pronombre corto en dativo 'ti'.",
+      "nativa": "Dávám ti ten dopis.",
+      "nativa_es": "Te doy esta carta."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Posílá mi zprávu.",
+      "es": "Me envía un mensaje.",
+      "es_alt": [
+        "Me manda una noticia."
+      ],
+      "nota": "Pronombre 'mi' en dativo (a mí).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Kupuji jí krásný dárek.",
+      "es": "Le compro un hermoso regalo a ella.",
+      "es_alt": [
+        "Le estoy comprando un bonito regalo."
+      ],
+      "nota": "Pronombre 'jí' para el dativo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Řekl jsem jim pravdu.",
+      "es": "Les dije la verdad a ellos.",
+      "es_alt": [
+        "Les conté la verdad."
+      ],
+      "nota": "Pronombre 'jim' para el plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pomáháme vám s balíkem.",
+      "es": "Os ayudamos con el paquete.",
+      "es_alt": [
+        "Les ayudamos a ustedes con el paquete."
+      ],
+      "nota": "Uso de 'vám' (a vosotros/ustedes).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Píšu dopis svému příteli.",
+      "es": "Le escribo una carta a mi amigo.",
+      "es_alt": [
+        "Escribo una carta a mi amigo."
+      ],
+      "nota": "Sustantivo masculino animado en dativo ('příteli').",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Kupuji mamince květinu.",
+      "es": "Le compro una flor a mamá.",
+      "es_alt": [
+        "Compro una flor para mamá."
+      ],
+      "nota": "Sustantivo femenino en dativo ('mamince').",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dávám učiteli důležitou odpověď.",
+      "es": "Le doy una respuesta importante al profesor.",
+      "es_alt": [
+        "Entrego la respuesta importante al maestro."
+      ],
+      "nota": "Dativo con sustantivo 'učitel'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Posílám peníze bratrovi.",
+      "es": "Envío dinero al hermano.",
+      "es_alt": [
+        "Le mando dinero a mi hermano."
+      ],
+      "nota": "Terminación en dativo para bratr.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Říkáme tajemství příteli.",
+      "es": "Le decimos el secreto al amigo.",
+      "es_alt": [
+        "Contamos el secreto al amigo."
+      ],
+      "nota": "Verbo de comunicación con dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Chci pomoct svému bratrovi s balíkem.",
+      "es": "Quiero ayudar a mi hermano con el paquete.",
+      "es_alt": [
+        "Quiero echar una mano a mi hermano con el paquete."
+      ],
+      "nota": "Infinitivo 'pomoct' rige dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Musím poslat důležitou zprávu učiteli.",
+      "es": "Debo enviar un mensaje importante al profesor.",
+      "es_alt": [
+        "Tengo que mandar un recado importante al maestro."
+      ],
+      "nota": "Combinación de modal, acusativo y dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budeš chtít koupit dárek mamince?",
+      "es": "¿Querrás comprarle un regalo a mamá?",
+      "es_alt": [
+        "¿Vas a querer comprar un regalo para mamá?"
+      ],
+      "nota": "Futuro del verbo modal con dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Řekl jsem učiteli celou pravdu.",
+      "es": "Le dije toda la verdad al profesor.",
+      "es_alt": [
+        "Conté toda la verdad al maestro."
+      ],
+      "nota": "Estructura narrativa en pasado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dávám příteli klíč od domu.",
+      "es": "Le doy la llave de la casa al amigo.",
+      "es_alt": [
+        "Entrego al amigo la llave de casa."
+      ],
+      "nota": "Entrega física de un objeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Posíláme radost a peníze rodině.",
+      "es": "Enviamos alegría y dinero a la familia.",
+      "es_alt": [
+        "Mandamos alegría y dinero a la familia."
+      ],
+      "nota": "Múltiples objetos en acusativo y un dativo.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' (dar)",
+      "frase_con_hueco": "___ ti ten dopis.",
+      "infinitivo": "dát",
+      "palabra_objetivo": "Dávám",
+      "solucion": "Dávám ti ten dopis.",
+      "solucion_es": "Te doy esta carta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de dávat en 1ª persona singular."
+    },
+    {
+      "prompt": "Conjuga para 'tú' (decir - pasado)",
+      "frase_con_hueco": "___ jí celou pravdu.",
+      "infinitivo": "říct",
+      "palabra_objetivo": "Řekl jsi",
+      "solucion": "Řekl jsi jí celou pravdu.",
+      "solucion_es": "Le dijiste toda la verdad a ella.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado masculino de říct con pronombre auxiliar 'jsi'."
+    },
+    {
+      "prompt": "Conjuga para 'él' (comprar)",
+      "frase_con_hueco": "___ mamince dárek.",
+      "infinitivo": "koupit",
+      "palabra_objetivo": "Kupuje",
+      "solucion": "Kupuje mamince dárek.",
+      "solucion_es": "Le compra un regalo a mamá.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de kupovat/koupit en 3ª persona."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' (enviar)",
+      "frase_con_hueco": "___ balík příteli.",
+      "infinitivo": "poslat",
+      "palabra_objetivo": "Posíláme",
+      "solucion": "Posíláme balík příteli.",
+      "solucion_es": "Enviamos un paquete al amigo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de posílat en 1ª persona plural."
+    },
+    {
+      "prompt": "Conjuga para 'ellos' (ayudar)",
+      "frase_con_hueco": "___ bratrovi.",
+      "infinitivo": "pomoct",
+      "palabra_objetivo": "Pomáhají",
+      "solucion": "Pomáhají bratrovi.",
+      "solucion_es": "Ayudan al hermano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente de pomáhat en 3ª persona plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Dávám ti dopis.",
+      "orden": "Cambia el pronombre 'ti' por 'mu' (a él).",
+      "etiqueta": "Pronombre: 2ª persona → 3ª persona",
+      "solucion": "Dávám mu dopis.",
+      "solucion_es": "Le doy una carta a él.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El dativo cambia de ti a mu.",
+      "version_nativa": "Dávám mu ten dopis.",
+      "version_nativa_es": "Le doy ese carta."
+    },
+    {
+      "base": "Posílá mi zprávu.",
+      "orden": "Pasa la frase a negativo.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neposílá mi zprávu.",
+      "solucion_es": "No me envía un mensaje.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación se antepone al verbo principal con 'ne-'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Řekl jsem to učiteli.",
+      "orden": "Cambia el sujeto a plural (my).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Řekli jsme to učiteli.",
+      "solucion_es": "Se lo dijimos al profesor.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El participio pasa a plural masculino 'řekli'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Kupuji dárek mamince.",
+      "orden": "Transforma al tiempo futuro usando el modal.",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Budu chtít koupit dárek mamince.",
+      "solucion_es": "Querré comprar un regalo a mamá.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del futuro auxiliar 'budu' con el infinitivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y el pronombre:",
+      "pasos": [
+        {
+          "prompt_es": "Yo te doy un regalo.",
+          "pista_es": "dávat",
+          "solucion": "Dávám ti dárek.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él te da un regalo.",
+          "pista_es": "cambia a 3ª persona",
+          "solucion": "Dává ti dárek.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él nos da un regalo.",
+          "pista_es": "cambia el dativo a 'nosotros'",
+          "solucion": "Dává nám dárek.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos nos dan un regalo.",
+          "pista_es": "cambia el verbo a plural",
+          "solucion": "Dávají nám dárek.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un amigo sobre los regalos y mensajes que envías a tu familia.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dile a tu amigo que le envías un paquete a tu hermano.",
+        "keywords": [
+          "poslat",
+          "balík",
+          "bratrovi"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica que le compraste un regalo a mamá.",
+        "keywords": [
+          "koupit",
+          "dárek",
+          "mamince"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Komu posíláš ten velký balík?",
+    "turnos_locales": [
+      "Posílám balík svému bratrovi.",
+      "A co koupíš mamince k svátku?",
+      "Kupuji jí krásnou květinu."
+    ],
+    "ejemplo_nativo": "Posílám balík bratrovi a kupuji mamince květinu.",
+    "ejemplo_nativo_es": "Envío un paquete a mi hermano y le compro una flor a mamá."
+  },
+  "nodos": [
+    {
+      "id": "cs-u45-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u45-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u45-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u45-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u45-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un amigo sobre los regalos y mensajes que envías a tu familia.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Dile a tu amigo que le envías un paquete a tu hermano.",
+            "keywords": [
+              "poslat",
+              "balík",
+              "bratrovi"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica que le compraste un regalo a mamá.",
+            "keywords": [
+              "koupit",
+              "dárek",
+              "mamince"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Komu posíláš ten velký balík?",
+        "turnos_locales": [
+          "Posílám balík svému bratrovi.",
+          "A co koupíš mamince k svátku?",
+          "Kupuji jí krásnou květinu."
+        ],
+        "ejemplo_nativo": "Posílám balík bratrovi a kupuji mamince květinu.",
+        "ejemplo_nativo_es": "Envío un paquete a mi hermano y le compro una flor a mamá."
+      }
+    }
+  ]
+}

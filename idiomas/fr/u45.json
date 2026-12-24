@@ -1,0 +1,683 @@
+{
+  "id": "fr-u45",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 45: El gerundio (en + participe présent)",
+  "titulo_i18n": {
+    "es": "Unidad 45: El gerundio (en + participe présent)",
+    "en": "Unit 45: The gerund (en + present participle)",
+    "cs": "Jednotka 45: Přechodník a gerundium (en + přechodník)"
+  },
+  "descripcion": "Domina el gerundio francés con 'en + participe présent' para expresar acciones simultáneas.",
+  "descripcion_i18n": {
+    "es": "Domina el gerundio francés con 'en + participe présent' para expresar acciones simultáneas.",
+    "en": "Master the French gerund with 'en + present participle' to express simultaneous actions.",
+    "cs": "Zvládněte francouzské gerundium pomocí 'en + přechodník' k vyjádření současných dějů."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El gerundio en francés se forma con la preposición 'en' seguida del participio de presente, el cual se obtiene tomando la forma de la primera persona del plural (nous) en presente, quitando la terminación '-ons' y añadiendo '-ant'. Sirve para expresar acciones simultáneas, manera o condición.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación básica del gerundio",
+        "formula": "en + nous (sin -ons) + -ant",
+        "ejemplos": [
+          "Il écoute de la musique en travaillant. (Él escucha música trabajando.)",
+          "Elle mange en lisant un livre. (Ella come leyendo un libro.)"
+        ],
+        "excepcion": "Excepción importante: 'avoir' (ayant), 'être' (étant) y 'savoir' (sachant)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Simultaneidad y modo",
+        "formula": "sujeto + verbo + en + [gerundio] + complemento",
+        "ejemplos": [
+          "Nous progressons en pratiquant chaque jour. (Progreso practicando cada día.)",
+          "Il a réussi en travaillant dur. (Él triunfó trabajando duro.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Matices avanzados y pronombres",
+        "formula": "en + pronombre reflexivo/objeto + -ant",
+        "ejemplos": [
+          "En s'exerçant, on devient meilleur. (Practicando, uno se vuelve mejor.)",
+          "Elle est sortie en pleurant doucement. (Ella salió llorando suavemente.)"
+        ],
+        "excepcion": "Los pronombres van siempre unidos directamente antes del gerundio."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "tout en",
+        "funcion": "mientras que / al mismo tiempo que",
+        "uso": "Il parle tout en conduisant."
+      },
+      {
+        "palabra": "ainsi",
+        "funcion": "así",
+        "uso": "Il a agi ainsi."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "marcher",
+      "traduccion": "caminar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "marche",
+          "ejemplo": "Je marche dans la rue.",
+          "ejemplo_es": "Camino por la calle."
+        },
+        {
+          "persona": "Nous (nosotros)",
+          "forma": "marchons",
+          "ejemplo": "Nous marchons vite.",
+          "ejemplo_es": "Caminamos rápido."
+        },
+        {
+          "persona": "Gerundio",
+          "forma": "en marchant",
+          "ejemplo": "Il réfléchit en marchant.",
+          "ejemplo_es": "Él reflexiona caminando."
+        }
+      ]
+    },
+    {
+      "infinitivo": "travailler",
+      "traduccion": "trabajar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Tu (tú)",
+          "forma": "travailles",
+          "ejemplo": "Tu travailles beaucoup.",
+          "ejemplo_es": "Trabajas mucho."
+        },
+        {
+          "persona": "Vous (vosotros/ustedes)",
+          "forma": "travaillez",
+          "ejemplo": "Vous travaillez ici.",
+          "ejemplo_es": "Trabajáis aquí."
+        },
+        {
+          "persona": "Gerundio",
+          "forma": "en travaillant",
+          "ejemplo": "Elle apprend en travaillant.",
+          "ejemplo_es": "Ella aprende trabajando."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "marchant",
+      "traduccion": "caminando",
+      "ipa": "/mɑ̃.ʃɑ̃/",
+      "aprox": "manshán",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il réfléchit en marchant dans le parc.",
+      "ejemplo_es": "Él reflexiona caminando por el parque."
+    },
+    {
+      "palabra": "travaillant",
+      "traduccion": "trabajando",
+      "ipa": "/tʁa.va.jɑ̃/",
+      "aprox": "travayán",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle réussit en travaillant avec passion.",
+      "ejemplo_es": "Ella triunfa trabajando con pasión."
+    },
+    {
+      "palabra": "faisant",
+      "traduccion": "haciendo",
+      "ipa": "/fə.zɑ̃/",
+      "aprox": "fuzán",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il progresse en faisant des efforts.",
+      "ejemplo_es": "Él progresa haciendo esfuerzos."
+    },
+    {
+      "palabra": "écoute",
+      "traduccion": "escucha",
+      "ipa": "/e.kut/",
+      "aprox": "ekut",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il écoute la radio.",
+      "ejemplo_es": "Él escucha la radio."
+    },
+    {
+      "palabra": "effort",
+      "traduccion": "esfuerzo",
+      "ipa": "/e.fɔʁ/",
+      "aprox": "efor",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "efforts",
+      "ejemplo": "Il fait un grand effort.",
+      "ejemplo_es": "Él hace un gran esfuerzo."
+    },
+    {
+      "palabra": "progrès",
+      "traduccion": "progreso",
+      "ipa": "/pʁɔ.gʁɛ/",
+      "aprox": "progré",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "progrès",
+      "ejemplo": "Son progrès est remarquable.",
+      "ejemplo_es": "Su progreso es notable."
+    },
+    {
+      "palabra": "vitesse",
+      "traduccion": "velocidad",
+      "ipa": "/vi.tɛs/",
+      "aprox": "vités",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vitesses",
+      "ejemplo": "La voiture roule à grande vitesse.",
+      "ejemplo_es": "El coche circula a gran velocidad."
+    },
+    {
+      "palabra": "raison",
+      "traduccion": "razón",
+      "ipa": "/ʁɛ.zɔ̃/",
+      "aprox": "rézón",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "raisons",
+      "ejemplo": "Tu as raison de dire cela.",
+      "ejemplo_es": "Tienes razón al decir eso."
+    },
+    {
+      "palabra": "réfléchir",
+      "traduccion": "reflexionar",
+      "ipa": "/ʁe.fle.ʃiʁ/",
+      "aprox": "refléshir",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut réfléchir avant d'agir.",
+      "ejemplo_es": "Hay que reflexionar antes de actuar."
+    },
+    {
+      "palabra": "pratiquer",
+      "traduccion": "practicar",
+      "ipa": "/pʁa.ti.ke/",
+      "aprox": "pratiké",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il aime pratiquer le sport.",
+      "ejemplo_es": "A él le gusta practicar deporte."
+    },
+    {
+      "palabra": "apprendre",
+      "traduccion": "aprender",
+      "ipa": "/a.pʁɑ̃dʁ/",
+      "aprox": "aprandr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux apprendre le français.",
+      "ejemplo_es": "Quiero aprender francés."
+    },
+    {
+      "palabra": "doucement",
+      "traduccion": "suavemente",
+      "ipa": "/dus.mɑ̃/",
+      "aprox": "dusmán",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il parle doucement.",
+      "ejemplo_es": "Él habla suavemente."
+    }
+  ],
+  "glosario_extra": {
+    "rue": {
+      "traduccion": "calle",
+      "ipa": "/ʁy/",
+      "aprox": "rü"
+    },
+    "radio": {
+      "traduccion": "radio",
+      "ipa": "/ʁa.djo/",
+      "aprox": "radio"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Il écoute de la musique en marchant.",
+      "es": "Él escucha música caminando.",
+      "es_alt": [
+        "Escucha música mientras camina."
+      ],
+      "nota": "Uso de en + marchant para simultaneidad.",
+      "nativa": "Il écoute de la zique en marchant.",
+      "nativa_es": "Escucha música (coloquial) caminando."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle apprend en travaillant.",
+      "es": "Ella aprende trabajando.",
+      "es_alt": [
+        "Aprende mediante el trabajo."
+      ],
+      "nota": "Uso de en + travaillant.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il progresse en faisant des efforts.",
+      "es": "Él progresa haciendo esfuerzos.",
+      "es_alt": [
+        "Progresa con esfuerzo."
+      ],
+      "nota": "Faisant es el gerundio irregular de faire.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Elle lit un livre en silence.",
+      "es": "Ella lee un libro en silencio.",
+      "es_alt": [
+        "Lee un libro calladamente."
+      ],
+      "nota": "Uso de vocabulario básico conocido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il traverse le parc en marchant.",
+      "es": "Él cruza el parque caminando.",
+      "es_alt": [
+        "Atraviesa el parque a pie."
+      ],
+      "nota": "Combinación de parque y caminar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous progressons en pratiquant chaque jour.",
+      "es": "Progreso practicando cada día.",
+      "es_alt": [
+        "Mejoramos practicando cada día."
+      ],
+      "nota": "Gerundio para indicar el medio o la manera.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il a réussi en travaillant dur.",
+      "es": "Él triunfó trabajando duro.",
+      "es_alt": [
+        "Tuvo éxito trabajando duro."
+      ],
+      "nota": "Acción pasada con gerundio de modo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle réfléchit en prenant son temps.",
+      "es": "Ella reflexiona tomándose su tiempo.",
+      "es_alt": [
+        "Piensa tomándose su tiempo."
+      ],
+      "nota": "Uso de prenant (de prendre).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il avance sur le chemin en souriant.",
+      "es": "Él avanza por el camino sonriendo.",
+      "es_alt": [
+        "Camina por la senda sonriendo."
+      ],
+      "nota": "Gerundio de souriant.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous comprenez la leçon en écoutant.",
+      "es": "Vosotros comprendéis la lección escuchando.",
+      "es_alt": [
+        "Entendéis la lección prestando atención."
+      ],
+      "nota": "Simultaneidad con el verbo écouter.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "En s'exerçant, on devient meilleur.",
+      "es": "Practicando, uno se vuelve mejor.",
+      "es_alt": [
+        "Al ejercitarse, uno mejora."
+      ],
+      "nota": "Gerundio reflexivo con en.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle est sortie en pleurant doucement.",
+      "es": "Ella salió llorando suavemente.",
+      "es_alt": [
+        "Salió sollozando levemente."
+      ],
+      "nota": "Gerundio acompañado de adverbio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il a résolu le problème en réfléchissant.",
+      "es": "Él resolvió el problema reflexionando.",
+      "es_alt": [
+        "Solucionó el problema pensando."
+      ],
+      "nota": "Conexión causal mediante gerundio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tout en conduisant, il écoutait la radio.",
+      "es": "Mientras conducía, escuchaba la radio.",
+      "es_alt": [
+        "A la vez que conducía, oía la radio."
+      ],
+      "nota": "Uso de la locución 'tout en'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous apprenons le français en voyageant.",
+      "es": "Aprendemos francés viajando.",
+      "es_alt": [
+        "Estudiamos francés a través de los viajes."
+      ],
+      "nota": "Gerundio con voyager.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle réussit toujours en faisant de son mieux.",
+      "es": "Ella siempre tiene éxito dando lo mejor de sí.",
+      "es_alt": [
+        "Triunfa siempre esforzándose al máximo."
+      ],
+      "nota": "Expresión idiomática con 'faire'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'marcher' (caminar)",
+      "frase_con_hueco": "Il avance ___ dans la rue.",
+      "infinitivo": "marcher",
+      "palabra_objetivo": "en marchant",
+      "solucion": "Il avance en marchant dans la rue.",
+      "solucion_es": "Él avanza caminando por la calle.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa 'en' + participio presente."
+    },
+    {
+      "prompt": "Conjuga para 'travailler' (trabajar)",
+      "frase_con_hueco": "Elle réussit ___ dur.",
+      "infinitivo": "travailler",
+      "palabra_objetivo": "en travaillant",
+      "solucion": "Elle réussit en travaillant dur.",
+      "solucion_es": "Ella triunfa trabajando duro.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Formación regular a partir de 'nous travaillons'."
+    },
+    {
+      "prompt": "Conjuga para 'faire' (hacer)",
+      "frase_con_hueco": "Il progresse ___ des efforts.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "en faisant",
+      "solucion": "Il progresse en faisant des efforts.",
+      "solucion_es": "Él progresa haciendo esfuerzos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Faire' deriva de 'nous faisons' -> 'faisant'."
+    },
+    {
+      "prompt": "Conjuga para 'pratiquer' (practicar)",
+      "frase_con_hueco": "Nous apprenons ___ chaque jour.",
+      "infinitivo": "pratiquer",
+      "palabra_objetivo": "en pratiquant",
+      "solucion": "Nous apprenons en pratiquant chaque jour.",
+      "solucion_es": "Aprendemos practicando cada día.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Gerundio estándar de verbos en -er."
+    },
+    {
+      "prompt": "Conjuga para 'réfléchir' (reflexionar)",
+      "frase_con_hueco": "Il a trouvé la solution ___.",
+      "infinitivo": "réfléchir",
+      "palabra_objetivo": "en réfléchissant",
+      "solucion": "Il a trouvé la solution en réfléchissant.",
+      "solucion_es": "Encontró la solución reflexionando.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Nous réfléchissons' -> 'réfléchissant'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Il écoute de la musique.",
+      "orden": "Añade la acción simultánea 'en marchant'.",
+      "etiqueta": "Añadir gerundio",
+      "solucion": "Il écoute de la musique en marchant.",
+      "solucion_es": "Él escucha música caminando.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el gerundio al final para indicar simultaneidad.",
+      "version_nativa": "Il écoute de la zique en marchant.",
+      "version_nativa_es": "Escucha música (coloquial) caminando."
+    },
+    {
+      "base": "Elle apprend le français.",
+      "orden": "Transforma indicando que lo hace 'en voyageant'.",
+      "etiqueta": "Expresar medio",
+      "solucion": "Elle apprend le français en voyageant.",
+      "solucion_es": "Ella aprende francés viajando.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El gerundio explica el medio por el cual se aprende.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il progresse.",
+      "orden": "Indica que progresa 'en faisant des efforts'.",
+      "etiqueta": "Modo y condición",
+      "solucion": "Il progresse en faisant des efforts.",
+      "solucion_es": "Él progresa haciendo esfuerzos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso del gerundio irregular 'en faisant'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Nous réussissons.",
+      "orden": "Modifica indicando 'en travaillant'.",
+      "etiqueta": "Causa / Modo",
+      "solucion": "Nous réussissons en travaillant.",
+      "solucion_es": "Triunfamos trabajando.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Construcción directa con 'en + travaillant'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma del gerundio:",
+      "pasos": [
+        {
+          "prompt_es": "Él trabaja caminando.",
+          "pista_es": "Usa marcher",
+          "solucion": "Il travaille en marchant.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él aprende haciendo.",
+          "pista_es": "Usa faire",
+          "solucion": "Il apprend en faisant.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él progresa practicando.",
+          "pista_es": "Usa pratiquer",
+          "solucion": "Il progresse en pratiquant.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él triunfa reflexionando.",
+          "pista_es": "Usa réfléchir",
+          "solucion": "Il réussit en réfléchissant.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un compañero sobre cómo mejoráis vuestro francés.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica que aprendes practicando todos los días.",
+        "keywords": [
+          "en pratiquant",
+          "jour"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que escuchas música caminando por el parque.",
+        "keywords": [
+          "en marchant",
+          "musique"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Comment fais-tu pour progresser en français ?",
+    "turnos_locales": [
+      "C'est une excellente méthode.",
+      "La constance est la clé de la réussite.",
+      "Bonne continuation et bon courage !"
+    ],
+    "ejemplo_nativo": "J'apprends en pratiquant tous les jours et en écoutant de la musique en marchant.",
+    "ejemplo_nativo_es": "Aprendo practicando todos los días y escuchando música mientras camino."
+  },
+  "nodos": [
+    {
+      "id": "fr-u45-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u45-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u45-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u45-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u45-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un compañero sobre cómo mejoráis vuestro francés.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica que aprendes practicando todos los días.",
+            "keywords": [
+              "en pratiquant",
+              "jour"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que escuchas música caminando por el parque.",
+            "keywords": [
+              "en marchant",
+              "musique"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Comment fais-tu pour progresser en français ?",
+        "turnos_locales": [
+          "C'est une excellente méthode.",
+          "La constance est la clé de la réussite.",
+          "Bonne continuation et bon courage !"
+        ],
+        "ejemplo_nativo": "J'apprends en pratiquant tous les jours et en écoutant de la musique en marchant.",
+        "ejemplo_nativo_es": "Aprendo practicando todos los días y escuchando música mientras camino."
+      }
+    }
+  ]
+}

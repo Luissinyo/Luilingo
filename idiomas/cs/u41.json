@@ -1,0 +1,693 @@
+{
+  "id": "cs-u41",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 41: Pares aspectuales del día a día",
+  "titulo_i18n": {
+    "es": "Unidad 41: Pares aspectuales del día a día",
+    "en": "Unit 41: Everyday aspectual pairs",
+    "cs": "Jednotka 41: Vidové dvojice pro každý den"
+  },
+  "descripcion": "Domina el uso de dávat/dát, brát/vzít y říkat/říct en hábitos y hechos concretos.",
+  "descripcion_i18n": {
+    "es": "Domina el uso de dávat/dát, brát/vzít y říkat/říct en hábitos y hechos concretos.",
+    "en": "Master dávat/dát, brát/vzít, and říkat/říct for habits and facts.",
+    "cs": "Zvládněte použití dávat/dát, brát/vzít a říkat/říct pro zvyky a fakta."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "En checo, los verbos tienen aspecto imperfectivo (procesos, hábitos, repetición) y perfectivo (acciones completadas, hechos únicos). Al hablar del pasado o futuro, elige el imperfectivo para rutinas y el perfectivo para tareas terminadas.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Aspecto imperfectivo para hábitos diarios",
+        "formula": "dávat / brát / říkat (proceso o repetición)",
+        "ejemplos": [
+          "Každý den dávám klíče na stůl. (Todos los días pongo las llaves en la mesa.)",
+          "Často říkám pravdu. (A menudo digo la verdad.)"
+        ],
+        "excepcion": "Se usa para acciones en curso o recurrentes."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Aspecto perfectivo para acciones puntuales",
+        "formula": "dát / vzít / říct (resultado único)",
+        "ejemplos": [
+          "Dám to tam zítra. (Lo pondré ahí mañana.)",
+          "Vzal jsem tašku. (Cogí la bolsa.)"
+        ],
+        "excepcion": "Los verbos perfectivos no tienen presente real; su forma de presente expresa futuro."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Contrastando hábitos y resultados",
+        "formula": "Hábito (imperf.) vs. Hecho único (perf.)",
+        "ejemplos": [
+          "Vždycky to říkám. (Siempre lo digo.)",
+          "Už jsem to řekl. (Ya lo he dicho.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "obvykle",
+        "funcion": "habitualmente",
+        "uso": "Obvykle dávám kafe na stůl."
+      },
+      {
+        "palabra": "vždycky",
+        "funcion": "siempre",
+        "uso": "Vždycky beru tašku."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dávat / dát",
+      "traduccion": "dar / poner",
+      "tiempo": "Pasado / Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "dávám / dám",
+          "ejemplo": "Dávám knihu na stůl.",
+          "ejemplo_es": "Pongo el libro en la mesa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "dáváš / dáš",
+          "ejemplo": "Dáš to tam zítra?",
+          "ejemplo_es": "¿Lo pondrás ahí mañana?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "brát / vzít",
+      "traduccion": "tomar / coger",
+      "tiempo": "Pasado / Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "beru / vezmu",
+          "ejemplo": "Beru si tu knihu.",
+          "ejemplo_es": "Me llevo ese libro."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "bere / vezme",
+          "ejemplo": "Vzali to auto.",
+          "ejemplo_es": "Cogieron ese coche."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "zvyk",
+      "traduccion": "hábito",
+      "ipa": "/zvɪk/",
+      "aprox": "zvik",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "zvyky",
+      "ejemplo": "To je starý zvyk.",
+      "ejemplo_es": "Ese es un viejo hábito."
+    },
+    {
+      "palabra": "fakt",
+      "traduccion": "hecho",
+      "ipa": "/fakt/",
+      "aprox": "fakt",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "fakta",
+      "ejemplo": "To je jasný fakt.",
+      "ejemplo_es": "Ese es un claro hecho."
+    },
+    {
+      "palabra": "lež",
+      "traduccion": "mentira",
+      "ipa": "/lɛʃ/",
+      "aprox": "lesh",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lži",
+      "ejemplo": "Každá lež je špatná.",
+      "ejemplo_es": "Cada mentira es mala."
+    },
+    {
+      "palabra": "důkaz",
+      "traduccion": "prueba",
+      "ipa": "/ˈduːkaz/",
+      "aprox": "du-kaz",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "důkazy",
+      "ejemplo": "Jasný důkaz je na stole.",
+      "ejemplo_es": "Una prueba clara está en la mesa."
+    },
+    {
+      "palabra": "detail",
+      "traduccion": "detalle",
+      "ipa": "/ˈdɛtajl/",
+      "aprox": "de-tail",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "detaily",
+      "ejemplo": "Malý detail rozhoduje.",
+      "ejemplo_es": "Un pequeño detalle decide."
+    },
+    {
+      "palabra": "pohled",
+      "traduccion": "mirada",
+      "ipa": "/ˈpohlet/",
+      "aprox": "po-hlet",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "pohledy",
+      "ejemplo": "Rychlý pohled stačí.",
+      "ejemplo_es": "Una mirada rápida basta."
+    },
+    {
+      "palabra": "nápad",
+      "traduccion": "idea",
+      "ipa": "/ˈnaːpat/",
+      "aprox": "na-pat",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "nápady",
+      "ejemplo": "Dobrý nápad vyhrává.",
+      "ejemplo_es": "Una buena idea gana."
+    },
+    {
+      "palabra": "ušít",
+      "traduccion": "coser (completar una prenda)",
+      "ipa": "/uʃiːt/",
+      "aprox": "ushit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu ušít nové šaty pro matku.",
+      "ejemplo_es": "Cosiré un vestido nuevo para mi madre."
+    },
+    {
+      "palabra": "zamknout",
+      "traduccion": "cerrar con llave",
+      "ipa": "/ˈzamknout/",
+      "aprox": "zamknout",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu zamknout dveře od kanceláře.",
+      "ejemplo_es": "Cerraré con llave la puerta de la oficina."
+    },
+    {
+      "palabra": "vyprat",
+      "traduccion": "lavar (ropa)",
+      "ipa": "/ˈvɪprat/",
+      "aprox": "viprat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu vyprat špinavé oblečení v pračce.",
+      "ejemplo_es": "Lavaré la ropa sucia en la lavadora."
+    },
+    {
+      "palabra": "rozsvítit",
+      "traduccion": "encender la luz",
+      "ipa": "/ˈrozsviːcɪt/",
+      "aprox": "rozsvitit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu rozsvítit lampu v obývacím pokoji.",
+      "ejemplo_es": "Encenderé la lámpara en la sala de estar."
+    },
+    {
+      "palabra": "vyhodit",
+      "traduccion": "tirar, desechar",
+      "ipa": "/ˈvɪhodɪt/",
+      "aprox": "vihodit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu vyhodit staré noviny do koše.",
+      "ejemplo_es": "Tiraré los periódicos viejos a la basura."
+    },
+    {
+      "palabra": "zabalit",
+      "traduccion": "envolver, hacer la maleta",
+      "ipa": "/ˈzabalɪt/",
+      "aprox": "zabalit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu zabalit dárky pro narozeninovou oslavu.",
+      "ejemplo_es": "Envolveré los regalos para la fiesta de cumpleaños."
+    }
+  ],
+  "glosario_extra": {
+    "pryč": {
+      "traduccion": "fuera",
+      "ipa": "/prɪt͡ʃ/",
+      "aprox": "prich"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Minulost je pryč.",
+      "es": "El pasado ya pasó.",
+      "es_alt": [
+        "El pasado se fue."
+      ],
+      "nota": "Uso del vocabulario base de la unidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To je starý zvyk.",
+      "es": "Ese es un viejo hábito.",
+      "es_alt": [
+        "Es una costumbre antigua."
+      ],
+      "nota": "Frase corta de 4 palabras.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Výsledek je dobrý.",
+      "es": "El resultado es bueno.",
+      "es_alt": [
+        "El resultado está bien."
+      ],
+      "nota": "Estructura simple con adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dlouhý proces je nutný.",
+      "es": "Un proceso largo es necesario.",
+      "es_alt": [
+        "El proceso largo es necesario."
+      ],
+      "nota": "Sujeto en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "To je jasný fakt.",
+      "es": "Ese es un claro hecho.",
+      "es_alt": [
+        "Es un hecho evidente."
+      ],
+      "nota": "Demostrativo al inicio.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Těžká situace je tady.",
+      "es": "Una situación difícil está aquí.",
+      "es_alt": [
+        "Aquí hay una situación difícil."
+      ],
+      "nota": "Ampliación de vocabulario del bloque 2.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Rychlé rozhodnutí je nutné.",
+      "es": "Una decisión rápida es necesaria.",
+      "es_alt": [
+        "Se requiere una decisión rápida."
+      ],
+      "nota": "Neutro en nominativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Čistá pravda je nejlepší.",
+      "es": "La pura verdad es la mejor.",
+      "es_alt": [
+        "La verdad limpia es la mejor."
+      ],
+      "nota": "Superlativo básico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Každá lež je špatná.",
+      "es": "Cada mentira es mala.",
+      "es_alt": [
+        "Toda mentira es mala."
+      ],
+      "nota": "Uso de 'každá'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nová příležitost je tady.",
+      "es": "Una nueva oportunidad está aquí.",
+      "es_alt": [
+        "Aquí hay una nueva oportunidad."
+      ],
+      "nota": "Adjetivo femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Jasný důkaz je na stole.",
+      "es": "Una prueba clara está en la mesa.",
+      "es_alt": [
+        "La prueba clara está sobre la mesa."
+      ],
+      "nota": "Preposición 'na' con locativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Těžký úkol čeká.",
+      "es": "Una tarea difícil espera.",
+      "es_alt": [
+        "Nos espera una tarea difícil."
+      ],
+      "nota": "Verbo intransitivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Velká změna je fajn.",
+      "es": "Un gran cambio está bien.",
+      "es_alt": [
+        "Un gran cambio es genial."
+      ],
+      "nota": "Palabra coloquial 'fajn'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Malý detail rozhoduje.",
+      "es": "Un pequeño detalle decide.",
+      "es_alt": [
+        "El pequeño detalle es decisivo."
+      ],
+      "nota": "Verbo en presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dobrý nápad vyhrává.",
+      "es": "Una buena idea gana.",
+      "es_alt": [
+        "La buena idea triunfa."
+      ],
+      "nota": "Sujeto y verbo concordados.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Častý omyl se stává.",
+      "es": "Un error frecuente ocurre.",
+      "es_alt": [
+        "Suele pasar un error frecuente."
+      ],
+      "nota": "Uso de verbo reflexivo.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para dávat ('dar / poner')",
+      "frase_con_hueco": "Já ___ knihu na stůl.",
+      "infinitivo": "dávat",
+      "palabra_objetivo": "dávám",
+      "solucion": "Já dávám knihu na stůl.",
+      "solucion_es": "Pongo el libro en la mesa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente imperfectivo."
+    },
+    {
+      "prompt": "Conjuga para dát ('dar / poner' puntual)",
+      "frase_con_hueco": "Zítra to ___ tam.",
+      "infinitivo": "dát",
+      "palabra_objetivo": "dám",
+      "solucion": "Zítra to dám tam.",
+      "solucion_es": "Mañana lo pondré allí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro perfectivo."
+    },
+    {
+      "prompt": "Conjuga para brát ('tomar')",
+      "frase_con_hueco": "Ty ___ tu tašku.",
+      "infinitivo": "brát",
+      "palabra_objetivo": "bereš",
+      "solucion": "Ty bereš tu tašku.",
+      "solucion_es": "Coges esa bolsa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente imperfectivo."
+    },
+    {
+      "prompt": "Conjuga para vzít ('tomar' puntual)",
+      "frase_con_hueco": "On ___ to auto.",
+      "infinitivo": "vzít",
+      "palabra_objetivo": "vezme",
+      "solucion": "On vezme to auto.",
+      "solucion_es": "Él cogerá ese coche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Futuro perfectivo."
+    },
+    {
+      "prompt": "Conjuga para říkat ('decir')",
+      "frase_con_hueco": "My ___ pravdu.",
+      "infinitivo": "říkat",
+      "palabra_objetivo": "říkáme",
+      "solucion": "My říkáme pravdu.",
+      "solucion_es": "Decimos la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente imperfectivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Minulost je pryč.",
+      "orden": "Pasa al plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Minulosti jsou pryč.",
+      "solucion_es": "Los pasados ya pasaron.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de 'je' a 'jsou' y plural de minulost.",
+      "version_nativa": "Minulosti jsou pryč.",
+      "version_nativa_es": "Los pasados ya pasaron."
+    },
+    {
+      "base": "To je starý zvyk.",
+      "orden": "Pasa al plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "To jsou staré zvyky.",
+      "solucion_es": "Esos son viejos hábitos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Demostrativo y adjetivo en plural.",
+      "version_nativa": "To jsou staré zvyky.",
+      "version_nativa_es": "Esos son viejos hábitos."
+    },
+    {
+      "base": "Výsledek je dobrý.",
+      "orden": "Pasa al plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Výsledky jsou dobré.",
+      "solucion_es": "Los resultados son buenos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustantivo y adjetivo masculino inanimado.",
+      "version_nativa": "Výsledky jsou dobré.",
+      "version_nativa_es": "Los resultados son buenos."
+    },
+    {
+      "base": "To je jasný fakt.",
+      "orden": "Pasa al plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "To jsou jasná fakta.",
+      "solucion_es": "Esos son hechos claros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Neutro plural para fakt.",
+      "version_nativa": "To jsou jasná fakta.",
+      "version_nativa_es": "Esos son hechos claros."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo pongo el libro.",
+          "pista_es": "dávat (ja)",
+          "solucion": "Já dávám knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú pones el libro.",
+          "pista_es": "dávat (ty)",
+          "solucion": "Ty dáváš knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él pone el libro.",
+          "pista_es": "dávat (on)",
+          "solucion": "On dává knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros ponemos el libro.",
+          "pista_es": "dávat (my)",
+          "solucion": "My dáváme knihu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablando sobre hábitos diarios y decisiones cotidianas.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Menciona un hábito diario.",
+        "keywords": [
+          "zvyk",
+          "dávám"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Habla de un resultado.",
+        "keywords": [
+          "výsledek",
+          "dobrý"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Menciona una decisión.",
+        "keywords": [
+          "rozhodnutí",
+          "nutné"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Jaký je tvůj nový zvyk?",
+    "turnos_locales": [
+      "Můj zvyk je dobrý.",
+      "Výsledek je tady.",
+      "To rozhodnutí je nutné."
+    ],
+    "ejemplo_nativo": "Můj nový zvyk je dobrý a výsledek je tady.",
+    "ejemplo_nativo_es": "Mi nuevo hábito es bueno y el resultado está aquí."
+  },
+  "nodos": [
+    {
+      "id": "cs-u41-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u41-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u41-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u41-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u41-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablando sobre hábitos diarios y decisiones cotidianas.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Menciona un hábito diario.",
+            "keywords": [
+              "zvyk",
+              "dávám"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Habla de un resultado.",
+            "keywords": [
+              "výsledek",
+              "dobrý"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Menciona una decisión.",
+            "keywords": [
+              "rozhodnutí",
+              "nutné"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Jaký je tvůj nový zvyk?",
+        "turnos_locales": [
+          "Můj zvyk je dobrý.",
+          "Výsledek je tady.",
+          "To rozhodnutí je nutné."
+        ],
+        "ejemplo_nativo": "Můj nový zvyk je dobrý a výsledek je tady.",
+        "ejemplo_nativo_es": "Mi nuevo hábito es bueno y el resultado está aquí."
+      }
+    }
+  ]
+}

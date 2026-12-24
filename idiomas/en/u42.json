@@ -1,0 +1,748 @@
+{
+  "id": "en-u42",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 42: Organizar agendas y citas",
+  "titulo_i18n": {
+    "es": "Unidad 42: Organizar agendas y citas",
+    "en": "Unit 42: Managing schedules and appointments",
+    "cs": "Jednotka 42: Správa harmonogramu a schůzek"
+  },
+  "descripcion": "Aprende a programar citas y cambiar planes usando el presente continuo con valor futuro.",
+  "descripcion_i18n": {
+    "es": "Aprende a programar citas y cambiar planes usando el presente continuo con valor futuro.",
+    "en": "Learn to schedule appointments and change plans using the present continuous for future.",
+    "cs": "Naučte se plánovat schůzky a měnit plány pomocí přítomného průběhového času pro budoucnost."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El presente continuo (am/is/are + verbo-ing) se utiliza frecuentemente en inglés para expresar planes y citas ya confirmadas en el futuro próximo. A diferencia del español, es la forma más natural para hablar de agendas organizadas.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Confirmar horas y fechas",
+        "formula": "Subject + am/is/are + meeting / seeing + [Time]",
+        "ejemplos": [
+          "I am meeting John tomorrow. (Me reúno con John mañana.)",
+          "She is seeing the dentist at five. (Ella ve al dentista a las cinco.)"
+        ],
+        "excepcion": "Siempre se requiere un marcador temporal futuro (tomorrow, next week) para evitar confusiones con el presente."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Proponer y posponer citas",
+        "formula": "Can we postpone...? / Is... working for you?",
+        "ejemplos": [
+          "Can we postpone our meeting? (¿Podemos posponer nuestra reunión?)",
+          "Is Friday working for you? (¿Te viene bien el viernes?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Cambiar planes de última hora",
+        "formula": "Subject + are/is shifting / rescheduling + [Event]",
+        "ejemplos": [
+          "We are rescheduling the call. (Estamos reprogramando la llamada.)",
+          "They are cancelling the reservation. (Están cancelando la reserva.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "meanwhile",
+        "funcion": "mientras tanto",
+        "uso": "Meanwhile, I am checking my schedule."
+      },
+      {
+        "palabra": "otherwise",
+        "funcion": "de lo contrario",
+        "uso": "Let's confirm now, otherwise we lose the slot."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to meet",
+      "traduccion": "reunirse / quedar",
+      "tiempo": "Presente Continuo",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "am meeting",
+          "ejemplo": "I am meeting the client at noon.",
+          "ejemplo_es": "Me reúno con el cliente al mediodía."
+        },
+        {
+          "persona": "you (tú)",
+          "forma": "are meeting",
+          "ejemplo": "You are meeting Sarah later.",
+          "ejemplo_es": "Quedas con Sarah más tarde."
+        },
+        {
+          "persona": "he/she (él/ella)",
+          "forma": "is meeting",
+          "ejemplo": "He is meeting his boss tomorrow.",
+          "ejemplo_es": "Él se reúne con su jefe mañana."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to reschedule",
+      "traduccion": "reprogramar",
+      "tiempo": "Presente Continuo",
+      "formas": [
+        {
+          "persona": "I (yo)",
+          "forma": "am rescheduling",
+          "ejemplo": "I am rescheduling the appointment.",
+          "ejemplo_es": "Estoy reprogramando la cita."
+        },
+        {
+          "persona": "we (nosotros)",
+          "forma": "are rescheduling",
+          "ejemplo": "We are rescheduling our trip.",
+          "ejemplo_es": "Estamos reprogramando nuestro viaje."
+        },
+        {
+          "persona": "they (ellos)",
+          "forma": "are rescheduling",
+          "ejemplo": "They are rescheduling the event.",
+          "ejemplo_es": "Ellos están reprogramando el evento."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "appointment",
+      "traduccion": "cita",
+      "ipa": "/əˈpɔɪntmənt/",
+      "aprox": "a-póint-ment",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "appointments",
+      "ejemplo": "She is booking a medical appointment.",
+      "ejemplo_es": "Ella está reservando una cita médica."
+    },
+    {
+      "palabra": "slot",
+      "traduccion": "hueco / espacio de tiempo",
+      "ipa": "/slɒt/",
+      "aprox": "slot",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "slots",
+      "ejemplo": "We are finding a free slot for the call.",
+      "ejemplo_es": "Estamos encontrando un hueco libre para la llamada."
+    },
+    {
+      "palabra": "confirm",
+      "traduccion": "confirmar",
+      "ipa": "/kənˈfɜːm/",
+      "aprox": "ken-fúrm",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You are calling to confirm our reservation.",
+      "ejemplo_es": "Estás llamando para confirmar nuestra reserva."
+    },
+    {
+      "palabra": "availability",
+      "traduccion": "disponibilidad",
+      "ipa": "/əˌveɪləˈbɪlɪti/",
+      "aprox": "a-véi-la-bí-li-ti",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "availabilities",
+      "ejemplo": "He is checking his availability for next week.",
+      "ejemplo_es": "Él está revisando su disponibilidad para la próxima semana."
+    },
+    {
+      "palabra": "reschedule",
+      "traduccion": "reprogramar",
+      "ipa": "/ˌriːˈʃɛdjuːl/",
+      "aprox": "ri-shéd-yul",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We are discussing how to reschedule.",
+      "ejemplo_es": "Estamos discutiendo cómo reprogramar."
+    },
+    {
+      "palabra": "punctual",
+      "traduccion": "puntual",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "aprox": "pánk-chu-al",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She is being very punctual today.",
+      "ejemplo_es": "Ella está siendo muy puntual hoy."
+    },
+    {
+      "palabra": "promptly",
+      "traduccion": "sin falta / puntualmente",
+      "ipa": "/ˈprɒmptli/",
+      "aprox": "prómp-tli",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They are arriving promptly at ten.",
+      "ejemplo_es": "Ellos están llegando puntualmente a las diez."
+    },
+    {
+      "palabra": "overlap",
+      "traduccion": "superposición / coincidencia",
+      "ipa": "/ˌəʊvəˈlæp/",
+      "aprox": "óu-ver-láp",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "overlaps",
+      "ejemplo": "I am noticing a schedule overlap.",
+      "ejemplo_es": "Estoy notando una superposición de horarios."
+    },
+    {
+      "palabra": "prioritize",
+      "traduccion": "priorizar",
+      "ipa": "/praɪˈɒrɪtaɪz/",
+      "aprox": "prai-ó-ri-taiz",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You are learning to prioritize tasks.",
+      "ejemplo_es": "Estás aprendiendo a priorizar tareas."
+    },
+    {
+      "palabra": "interruption",
+      "traduccion": "interrupción",
+      "ipa": "/ˌɪntəˈrʌpʃən/",
+      "aprox": "ín-te-ráp-shon",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "interruptions",
+      "ejemplo": "He is avoiding any interruption.",
+      "ejemplo_es": "Él está evitando cualquier interrupción."
+    },
+    {
+      "palabra": "interim",
+      "traduccion": "interino / provisional",
+      "ipa": "/ˈɪntərɪm/",
+      "aprox": "ín-te-rim",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "They are using an interim plan.",
+      "ejemplo_es": "Ellos están usando un plan provisional."
+    },
+    {
+      "palabra": "simultaneous",
+      "traduccion": "simultáneo",
+      "ipa": "/ˌsɪməlˈteɪniəs/",
+      "aprox": "sí-mal-téi-ni-as",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I am managing simultaneous calls.",
+      "ejemplo_es": "Estoy gestionando llamadas simultáneas."
+    },
+    {
+      "palabra": "commitment",
+      "traduccion": "compromiso",
+      "ipa": "/kəˈmɪtmənt/",
+      "aprox": "ke-mít-ment",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "commitments",
+      "ejemplo": "She is reviewing her weekly commitment.",
+      "ejemplo_es": "Ella está revisando su compromiso semanal."
+    },
+    {
+      "palabra": "delegate",
+      "traduccion": "delegar",
+      "ipa": "/ˈdɛlɪɡeɪt/",
+      "aprox": "dé-li-gueit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You are willing to delegate tasks.",
+      "ejemplo_es": "Estás dispuesto a delegar tareas."
+    },
+    {
+      "palabra": "workload",
+      "traduccion": "carga de trabajo",
+      "ipa": "/ˈwɜːkləʊd/",
+      "aprox": "wérk-loud",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "workloads",
+      "ejemplo": "He is balancing his workload.",
+      "ejemplo_es": "Él está equilibrando su carga de trabajo."
+    },
+    {
+      "palabra": "streamline",
+      "traduccion": "optimizar / agilizar",
+      "ipa": "/ˈstriːmlaɪn/",
+      "aprox": "strím-lain",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "We are working to streamline the process.",
+      "ejemplo_es": "Estamos trabajando para optimizar el proceso."
+    }
+  ],
+  "glosario_extra": {
+    "tomorrow": {
+      "traduccion": "mañana",
+      "ipa": "/təˈmɒrəʊ/",
+      "aprox": "te-mó-rou"
+    },
+    "later": {
+      "traduccion": "más tarde",
+      "ipa": "/ˈleɪtə/",
+      "aprox": "léi-ta"
+    },
+    "week": {
+      "traduccion": "semana",
+      "ipa": "/wiːk/",
+      "aprox": "wik"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "I am checking my schedule tomorrow.",
+      "es": "Reviso mi agenda mañana.",
+      "es_alt": [
+        "Estoy revisando mi agenda mañana."
+      ],
+      "nota": "Presente continuo con valor de futuro cercano.",
+      "nativa": "I'm checking my schedule tomorrow.",
+      "nativa_es": "Voy a revisar mi agenda mañana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She is booking an appointment.",
+      "es": "Ella reserva una cita.",
+      "es_alt": [
+        "Ella está reservando una cita."
+      ],
+      "nota": "Acción programada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "We are finding a free slot.",
+      "es": "Encontramos un hueco libre.",
+      "es_alt": [
+        "Estamos encontrando un hueco libre."
+      ],
+      "nota": "Uso de 'slot' para espacio horario.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "You are postponing the meeting.",
+      "es": "Pospones la reunión.",
+      "es_alt": [
+        "Estás posponiendo la reunión."
+      ],
+      "nota": "Uso del verbo postpone.",
+      "nativa": "You're putting off the meeting.",
+      "nativa_es": "Estás retrasando la reunión."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "He is confirming his availability.",
+      "es": "Él confirma su disponibilidad.",
+      "es_alt": [
+        "Él está confirmando su disponibilidad."
+      ],
+      "nota": "Coordinación de tiempos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "They are rescheduling the deadline.",
+      "es": "Ellos reprograman la fecha límite.",
+      "es_alt": [
+        "Ellos están reprogramando la fecha límite."
+      ],
+      "nota": "Ampliación de vocabulario temporal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "I am arriving promptly at ten.",
+      "es": "Llego puntualmente a las diez.",
+      "es_alt": [
+        "Estoy llegando puntualmente a las diez."
+      ],
+      "nota": "Uso del adverbio promptly.",
+      "nativa": "I'm showing up right at ten.",
+      "nativa_es": "Aparezco justo a las diez."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She is avoiding any schedule overlap.",
+      "es": "Ella evita cualquier superposición de horarios.",
+      "es_alt": [
+        "Ella está evitando cualquier superposición."
+      ],
+      "nota": "Uso de 'overlap'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "We are prioritizing important tasks.",
+      "es": "Priorizamos tareas importantes.",
+      "es_alt": [
+        "Estamos priorizando tareas importantes."
+      ],
+      "nota": "Organización de trabajo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "You are setting a tentative date.",
+      "es": "Fijas una fecha provisional.",
+      "es_alt": [
+        "Estás fijando una fecha provisional."
+      ],
+      "nota": "Uso de 'tentative'.",
+      "nativa": "You're setting a provisional date.",
+      "nativa_es": "Estás fijando una fecha provisional."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They are managing simultaneous calls.",
+      "es": "Ellos gestionan llamadas simultáneas.",
+      "es_alt": [
+        "Ellos están gestionando llamadas simultáneas."
+      ],
+      "nota": "Estructuras avanzadas de planificación.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I am reviewing my weekly commitment.",
+      "es": "Reviso mi compromiso semanal.",
+      "es_alt": [
+        "Estoy revisando mi compromiso semanal."
+      ],
+      "nota": "Uso de 'commitment'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "He is balancing his heavy workload.",
+      "es": "Él equilibra su pesada carga de trabajo.",
+      "es_alt": [
+        "Él está equilibrando su carga de trabajo."
+      ],
+      "nota": "Uso de 'workload'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "We are working to streamline the process.",
+      "es": "Trabajamos para optimizar el proceso.",
+      "es_alt": [
+        "Estamos trabajando para optimizar el proceso."
+      ],
+      "nota": "Uso de 'streamline'.",
+      "nativa": "We're trying to streamline the process.",
+      "nativa_es": "Estamos intentando agilizar el proceso."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "You are delegating tasks to others.",
+      "es": "Delegas tareas a otros.",
+      "es_alt": [
+        "Estás delegando tareas en otros."
+      ],
+      "nota": "Uso de 'delegate'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She is using an interim plan.",
+      "es": "Ella utiliza un plan provisional.",
+      "es_alt": [
+        "Ella está usando un plan provisional."
+      ],
+      "nota": "Uso de 'interim'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' en presente continuo",
+      "frase_con_hueco": "I ___ meeting John tomorrow.",
+      "infinitivo": "to meet",
+      "palabra_objetivo": "am",
+      "solucion": "I am meeting John tomorrow.",
+      "solucion_es": "Me reúno con John mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El sujeto 'I' utiliza el auxiliar 'am'."
+    },
+    {
+      "prompt": "Conjuga para 'she' en presente continuo",
+      "frase_con_hueco": "She ___ booking an appointment.",
+      "infinitivo": "to book",
+      "palabra_objetivo": "is",
+      "solucion": "She is booking an appointment.",
+      "solucion_es": "Ella está reservando una cita.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La tercera persona del singular utiliza 'is'."
+    },
+    {
+      "prompt": "Conjuga para 'we' en presente continuo",
+      "frase_con_hueco": "We ___ rescheduling the meeting.",
+      "infinitivo": "to reschedule",
+      "palabra_objetivo": "are",
+      "solucion": "We are rescheduling the meeting.",
+      "solucion_es": "Estamos reprogramando la reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El plural 'we' utiliza el auxiliar 'are'."
+    },
+    {
+      "prompt": "Completa con el verbo en gerundio",
+      "frase_con_hueco": "He is ___ his availability.",
+      "infinitivo": "to confirm",
+      "palabra_objetivo": "confirming",
+      "solucion": "He is confirming his availability.",
+      "solucion_es": "Él está confirmando su disponibilidad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añade '-ing' al verbo principal."
+    },
+    {
+      "prompt": "Completa con el verbo en gerundio",
+      "frase_con_hueco": "They are ___ the task.",
+      "infinitivo": "to postpone",
+      "palabra_objetivo": "postponing",
+      "solucion": "They are postponing the task.",
+      "solucion_es": "Ellos están posponiendo la tarea.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Elimina la 'e' final y añade '-ing'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "I am meeting John tomorrow.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "I am not meeting John tomorrow.",
+      "solucion_es": "No me reúno con John mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Coloca 'not' después del verbo to be.",
+      "version_nativa": "I'm not meeting John tomorrow.",
+      "version_nativa_es": "No voy a quedar con John mañana."
+    },
+    {
+      "base": "She is booking an appointment.",
+      "orden": "Convierte en pregunta",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Is she booking an appointment?",
+      "solucion_es": "¿Está ella reservando una cita?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Invierte el sujeto y el verbo to be.",
+      "version_nativa": "Is she booking an appointment?",
+      "version_nativa_es": "¿Va a reservar una cita?"
+    },
+    {
+      "base": "We are rescheduling the meeting.",
+      "orden": "Cambia el sujeto a 'He'",
+      "etiqueta": "Plural → Singular",
+      "solucion": "He is rescheduling the meeting.",
+      "solucion_es": "Él está reprogramando la reunión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambia 'We are' por 'He is'.",
+      "version_nativa": "He's rescheduling the meeting.",
+      "version_nativa_es": "Él está reprogramando la reunión."
+    },
+    {
+      "base": "You are confirming your availability.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "You are not confirming your availability.",
+      "solucion_es": "No estás confirmando tu disponibilidad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Usa 'are not' o la contracción.",
+      "version_nativa": "You're not confirming your availability.",
+      "version_nativa_es": "No estás confirmando tu disponibilidad."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo me reúno mañana.",
+          "pista_es": "I + meeting",
+          "solucion": "I am meeting tomorrow.",
+          "soluciones_alternativas": [],
+          "version_nativa": "I'm meeting tomorrow.",
+          "version_nativa_es": "Quedo mañana."
+        },
+        {
+          "prompt_es": "Ella se reúne mañana.",
+          "pista_es": "She + is",
+          "solucion": "She is meeting tomorrow.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She's meeting tomorrow.",
+          "version_nativa_es": "Ella queda mañana."
+        },
+        {
+          "prompt_es": "¿Ella se reúne mañana?",
+          "pista_es": "Pregunta",
+          "solucion": "Is she meeting tomorrow?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ella no se reúne mañana.",
+          "pista_es": "Negativo",
+          "solucion": "She is not meeting tomorrow.",
+          "soluciones_alternativas": [],
+          "version_nativa": "She isn't meeting tomorrow.",
+          "version_nativa_es": "Ella no queda mañana."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás organizando una cita con un colega de trabajo y necesitas ajustar los horarios.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirma tu disponibilidad para mañana.",
+        "keywords": [
+          "schedule",
+          "tomorrow"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Propón posponer la reunión si hay superposición.",
+        "keywords": [
+          "postpone",
+          "overlap"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Fija una fecha provisional para el nuevo hueco.",
+        "keywords": [
+          "slot",
+          "tentative"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Hi! Are you checking your schedule for tomorrow?",
+    "turnos_locales": [
+      "Yes, I am reviewing my weekly workload.",
+      "Can we postpone our appointment to avoid any overlap?",
+      "That works. Let's set a tentative slot."
+    ],
+    "ejemplo_nativo": "Hi! I'm checking my schedule right now and I'm finding an overlap. Can we postpone our meeting to a tentative slot next week?",
+    "ejemplo_nativo_es": "¡Hola! Estoy revisando mi agenda ahora mismo y encuentro una superposición. ¿Podemos posponer nuestra reunión a un hueco provisional la próxima semana?"
+  },
+  "nodos": [
+    {
+      "id": "en-u42-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u42-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u42-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u42-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u42-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás organizando una cita con un colega de trabajo y necesitas ajustar los horarios.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Confirma tu disponibilidad para mañana.",
+            "keywords": [
+              "schedule",
+              "tomorrow"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Propón posponer la reunión si hay superposición.",
+            "keywords": [
+              "postpone",
+              "overlap"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Fija una fecha provisional para el nuevo hueco.",
+            "keywords": [
+              "slot",
+              "tentative"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Hi! Are you checking your schedule for tomorrow?",
+        "turnos_locales": [
+          "Yes, I am reviewing my weekly workload.",
+          "Can we postpone our appointment to avoid any overlap?",
+          "That works. Let's set a tentative slot."
+        ],
+        "ejemplo_nativo": "Hi! I'm checking my schedule right now and I'm finding an overlap. Can we postpone our meeting to a tentative slot next week?",
+        "ejemplo_nativo_es": "¡Hola! Estoy revisando mi agenda ahora mismo y encuentro una superposición. ¿Podemos posponer nuestra reunión a un hueco provisional la próxima semana?"
+      }
+    }
+  ]
+}

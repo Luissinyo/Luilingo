@@ -1,0 +1,794 @@
+{
+  "id": "cs-u38",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 38: Futuro de verbos de movimiento",
+  "titulo_i18n": {
+    "es": "Unidad 38: Futuro de verbos de movimiento",
+    "en": "Unit 38: Future of Motion Verbs",
+    "cs": "Jednotka 38: Budoucí čas sloves pohybu"
+  },
+  "descripcion": "Aprende el futuro sintético de jít, jet y letět sin usar budu.",
+  "descripcion_i18n": {
+    "es": "Aprende el futuro sintético de jít, jet y letět sin usar budu.",
+    "en": "Master the synthetic future of jít, jet, and letět without using budu.",
+    "cs": "Naučte se budoucí čas sloves jít, jet a letět bez pomocného slovesa budu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Los verbos básicos de movimiento en checo no forman el futuro con 'budu + infinitivo'. En su lugar, reciben prefijos especiales (pů- o po-) directamente sobre la raíz, expresando que una acción de desplazamiento ocurrirá en el futuro.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Futuro de ir a pie (jít)",
+        "formula": "půj- + terminación de presente (-du, -deš, -de, -deme, -dete, -dou)",
+        "ejemplos": [
+          "Zítra půjdu do práce. (Mañana iré al trabajo.)",
+          "Půjdeme pěšky. (Iremos a pie.)"
+        ],
+        "excepcion": "Nunca digas 'budu jít'; es un error muy común en extranjeros."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Futuro de ir en vehículo (jet)",
+        "formula": "po- + conjugación presente de jet (pojedu, pojedeš, pojede...)",
+        "ejemplos": [
+          "Pojedu vlakem. (Iré en tren.)",
+          "Zítra nepojedeme autem. (Mañana no iremos en coche.)"
+        ],
+        "excepcion": "La negación se añade directamente al inicio: ne + pojedu = nepojedu."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Futuro de volar (letět)",
+        "formula": "po- + conjugación presente de letět (poletím, poletíš, poletí...)",
+        "ejemplos": [
+          "V pátek poletím do Londýna. (El viernes volaré a Londres.)",
+          "Kam poletíte? (¿Adónde volarán ustedes?)"
+        ],
+        "excepcion": "Tampoco admite 'budu letět'; el prefijo po- ya marca futuro certero."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "přímo",
+        "funcion": "Indica desplazamiento sin desvíos ni escalas (directamente)",
+        "uso": "Pojedeme přímo do hotelu."
+      },
+      {
+        "palabra": "nakonec",
+        "funcion": "Indica una decisión o resultado final tras considerar opciones (al final)",
+        "uso": "Nakonec poletím letadlem."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "jít",
+      "traduccion": "ir a pie / caminar",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "půjdu",
+          "ejemplo": "Zítra půjdu pěšky.",
+          "ejemplo_es": "Mañana iré a pie."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "půjdeš",
+          "ejemplo": "Půjdeš se mnou?",
+          "ejemplo_es": "¿Irás conmigo?"
+        },
+        {
+          "persona": "On/Ona/Ono (él/ella)",
+          "forma": "půjde",
+          "ejemplo": "Petr půjde brzy spát.",
+          "ejemplo_es": "Petr se irá a dormir pronto."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "půjdeme",
+          "ejemplo": "Půjdeme do centra.",
+          "ejemplo_es": "Iremos al centro."
+        },
+        {
+          "persona": "Vy (vosotros/usted)",
+          "forma": "půjdete",
+          "ejemplo": "Půjdete také pěšky?",
+          "ejemplo_es": "¿Irán ustedes también a pie?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "půjdou",
+          "ejemplo": "Oni půjdou domů.",
+          "ejemplo_es": "Ellos irán a casa."
+        }
+      ]
+    },
+    {
+      "infinitivo": "jet",
+      "traduccion": "ir en vehículo / viajar",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "pojedu",
+          "ejemplo": "Pojedu autem.",
+          "ejemplo_es": "Iré en coche."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "pojedeš",
+          "ejemplo": "Pojedeš autobusem?",
+          "ejemplo_es": "¿Irás en autobús?"
+        },
+        {
+          "persona": "On/Ona/Ono (él/ella)",
+          "forma": "pojede",
+          "ejemplo": "Vlak pojede včas.",
+          "ejemplo_es": "El tren irá puntual."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "pojedeme",
+          "ejemplo": "Pojedeme na výlet.",
+          "ejemplo_es": "Iremos de excursión."
+        },
+        {
+          "persona": "Vy (vosotros/usted)",
+          "forma": "pojedete",
+          "ejemplo": "Pojedete touhle cestou?",
+          "ejemplo_es": "¿Irán por este camino?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "pojedou",
+          "ejemplo": "Pojedou raději metrem.",
+          "ejemplo_es": "Ellos irán mejor en metro."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pěší zóna",
+      "traduccion": "zona peatonal",
+      "ipa": "/ˈpjɛʃiː ˈzoːna/",
+      "aprox": "pyeshi zona",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pěší zóny",
+      "ejemplo": "Pěší zóna je tady nová.",
+      "ejemplo_es": "La zona peatonal es nueva aquí."
+    },
+    {
+      "palabra": "chodník",
+      "traduccion": "acera",
+      "ipa": "/ˈxodɲiːk/",
+      "aprox": "jodnik",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "chodníky",
+      "ejemplo": "Chodník je dnes čistý.",
+      "ejemplo_es": "La acera está limpia hoy."
+    },
+    {
+      "palabra": "parkoviště",
+      "traduccion": "estacionamiento / aparcamiento",
+      "ipa": "/ˈparkovɪʃcɛ/",
+      "aprox": "parkovishte",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "parkoviště",
+      "ejemplo": "Parkoviště je úplně plné.",
+      "ejemplo_es": "El estacionamiento está totalmente lleno."
+    },
+    {
+      "palabra": "zítra ráno",
+      "traduccion": "mañana por la mañana",
+      "ipa": "/ˈziːtra ˈraːno/",
+      "aprox": "zitra rano",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Zítra ráno bude svítit slunce.",
+      "ejemplo_es": "Mañana por la mañana brillará el sol."
+    },
+    {
+      "palabra": "včas",
+      "traduccion": "a tiempo / puntual",
+      "ipa": "/ft͡ʃas/",
+      "aprox": "fchas",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přijít včas je důležité.",
+      "ejemplo_es": "Llegar a tiempo es importante."
+    },
+    {
+      "palabra": "zkratka",
+      "traduccion": "atajo",
+      "ipa": "/ˈzkratka/",
+      "aprox": "zkratka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "zkratky",
+      "ejemplo": "Tato zkratka je velmi rychlá.",
+      "ejemplo_es": "Este atajo es muy rápido."
+    },
+    {
+      "palabra": "dálnice",
+      "traduccion": "autopista",
+      "ipa": "/ˈdaːlɲɪt͡sɛ/",
+      "aprox": "dalnitse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dálnice",
+      "ejemplo": "Dálnice je dnes prázdná.",
+      "ejemplo_es": "La autopista está despejada hoy."
+    },
+    {
+      "palabra": "objížďka",
+      "traduccion": "desvío de tráfico",
+      "ipa": "/ˈobjiːʒd͡ka/",
+      "aprox": "obyizhka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "objížďky",
+      "ejemplo": "Objížďka je docela dlouhá.",
+      "ejemplo_es": "El desvío es bastante largo."
+    },
+    {
+      "palabra": "benzinka",
+      "traduccion": "gasolinera",
+      "ipa": "/ˈbɛnzɪŋka/",
+      "aprox": "benzinka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "benzinky",
+      "ejemplo": "Tato benzinka je otevřená.",
+      "ejemplo_es": "Esta gasolinera está abierta."
+    },
+    {
+      "palabra": "osobní vlak",
+      "traduccion": "tren regional / cercanías",
+      "ipa": "/ˈosobɲiː vlak/",
+      "aprox": "osobni vlak",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "osobní vlaky",
+      "ejemplo": "Osobní vlak je pomalejší.",
+      "ejemplo_es": "El tren regional es más lento."
+    },
+    {
+      "palabra": "směr",
+      "traduccion": "dirección / sentido",
+      "ipa": "/smjɛr/",
+      "aprox": "smyer",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "směry",
+      "ejemplo": "Tento směr je správný.",
+      "ejemplo_es": "Esta dirección es correcta."
+    },
+    {
+      "palabra": "přímý let",
+      "traduccion": "vuelo directo",
+      "ipa": "/ˈpr̝̊iːmiː lɛt/",
+      "aprox": "przhiymi let",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "přímé lety",
+      "ejemplo": "Tento přímý let je pohodlný.",
+      "ejemplo_es": "Este vuelo directo es cómodo."
+    },
+    {
+      "palabra": "příruční zavazadlo",
+      "traduccion": "equipaje de mano",
+      "ipa": "/ˈpr̝̊iːrut͡ʃɲiː ˈzavazadlo/",
+      "aprox": "przhiruchni zavazadlo",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "příruční zavazadla",
+      "ejemplo": "Příruční zavazadlo je lehké.",
+      "ejemplo_es": "El equipaje de mano es liviano."
+    },
+    {
+      "palabra": "zahraničí",
+      "traduccion": "el extranjero",
+      "ipa": "/ˈzaxraɲɪt͡ʃiː/",
+      "aprox": "zajranichi",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "",
+      "ejemplo": "Zahraničí je velmi zajímavé.",
+      "ejemplo_es": "El extranjero es muy interesante."
+    },
+    {
+      "palabra": "mezipřistání",
+      "traduccion": "escala (en vuelo)",
+      "ipa": "/ˈmɛzɪpr̝̊ɪstaːɲiː/",
+      "aprox": "meziprzhistani",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "mezipřistání",
+      "ejemplo": "Toto mezipřistání je krátké.",
+      "ejemplo_es": "Esta escala es corta."
+    }
+  ],
+  "glosario_extra": {
+    "letadlo": {
+      "traduccion": "avión",
+      "ipa": "/ˈlɛtadlo/",
+      "aprox": "letadlo"
+    },
+    "příští": {
+      "traduccion": "próximo / siguiente",
+      "ipa": "/ˈpr̝̊iːʃcaniː/",
+      "aprox": "przhiyshti"
+    },
+    "týden": {
+      "traduccion": "semana",
+      "ipa": "/ˈtiːdɛn/",
+      "aprox": "tiyden"
+    },
+    "autem": {
+      "traduccion": "en coche (instrumental)",
+      "ipa": "/ˈawtɛm/",
+      "aprox": "autem"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Zítra ráno půjdu pěšky.",
+      "es": "Mañana por la mañana iré a pie.",
+      "es_alt": [
+        "Mañana por la mañana iré caminando."
+      ],
+      "nota": "'půjdu' es la forma fija de futuro para 'jít' (ir a pie).",
+      "nativa": "Ráno půjdu pěšky.",
+      "nativa_es": "Por la mañana iré a pie."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Půjdu tam včas.",
+      "es": "Iré allí a tiempo.",
+      "es_alt": [
+        "Llegaré a tiempo allí caminando."
+      ],
+      "nota": "'včas' es un adverbio invariable.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Půjdeme zítra pěšky?",
+      "es": "¿Iremos a pie mañana?",
+      "es_alt": [
+        "¿Vamos a ir a pie mañana?"
+      ],
+      "nota": "Para nosotros (my), la terminación es '-deme'.",
+      "nativa": "Půjdem zítra pěšky?",
+      "nativa_es": "¿Vamos a pie mañana?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nepůjdu přes parkoviště.",
+      "es": "No iré por el aparcamiento.",
+      "es_alt": [
+        "No cruzaré por el estacionamiento."
+      ],
+      "nota": "La negación se forma prefijando 'ne-' a 'půjdu'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zítra ráno půjdeš včas.",
+      "es": "Mañana por la mañana irás puntual.",
+      "es_alt": [
+        "Mañana por la mañana irás a tiempo."
+      ],
+      "nota": "'půjdeš' es la segunda persona singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zítra ráno pojedu autem.",
+      "es": "Mañana por la mañana iré en coche.",
+      "es_alt": [
+        "Iré en coche mañana por la mañana."
+      ],
+      "nota": "El futuro de 'jet' es 'pojedu' (nunca 'budu jet').",
+      "nativa": "Ráno pojedu autem.",
+      "nativa_es": "Por la mañana iré en coche."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pojedeme přes dálnici.",
+      "es": "Iremos por la autopista.",
+      "es_alt": [
+        "Viajaremos por la autopista."
+      ],
+      "nota": "'přes' rige caso acusativo: dálnici.",
+      "nativa": "Pojedem po dálnici.",
+      "nativa_es": "Iremos por la autopista."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Osobní vlak pojede včas.",
+      "es": "El tren regional irá puntual.",
+      "es_alt": [
+        "El tren de cercanías saldrá a tiempo."
+      ],
+      "nota": "3.ª persona singular: 'pojede'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Zítra nepojedu tímto směrem.",
+      "es": "Mañana no iré en esta dirección.",
+      "es_alt": [
+        "Mañana no viajaré en este sentido."
+      ],
+      "nota": "Forma negativa 'nepojedu'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pojedeš zítra na benzinku?",
+      "es": "¿Irás mañana a la gasolinera?",
+      "es_alt": [
+        "¿Vas a ir mañana a la estación de servicio?"
+      ],
+      "nota": "Pregunta de segunda persona con 'pojedeš'.",
+      "nativa": "Stavíš se zítra na benzince?",
+      "nativa_es": "¿Pasarás mañana por la gasolinera?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Příští týden poletím do zahraničí.",
+      "es": "La próxima semana volaré al extranjero.",
+      "es_alt": [
+        "La semana que viene viajaré en avión al extranjero."
+      ],
+      "nota": "'poletím' es el futuro de primera persona del verbo 'letět'.",
+      "nativa": "Příští týden letím ven.",
+      "nativa_es": "La próxima semana viajo fuera."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tento přímý let poletí včas.",
+      "es": "Este vuelo directo saldrá puntual.",
+      "es_alt": [
+        "Este vuelo directo volará a tiempo."
+      ],
+      "nota": "3.ª persona singular de letět: 'poletí'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zítra nepoletím, poletím až v pátek.",
+      "es": "Mañana no volaré, volaré recién el viernes.",
+      "es_alt": [
+        "No volaré mañana, viajaré en avión recién el viernes."
+      ],
+      "nota": "'až v pátek' recalca que no ocurrirá antes del viernes.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Kam poletíte na dovolenou?",
+      "es": "¿Adónde volarán ustedes de vacaciones?",
+      "es_alt": [
+        "¿A dónde viajarán en avión de vacaciones?"
+      ],
+      "nota": "'poletíte' expresa respeto formal o plural.",
+      "nativa": "Kam letíte na dovču?",
+      "nativa_es": "¿Adónde vuelan de vacaciones?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Poletíme bez mezipřistání.",
+      "es": "Volaremos sin escalas.",
+      "es_alt": [
+        "Viajaremos en avión sin escala."
+      ],
+      "nota": "'bez' rige caso genitivo: mezipřistání.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mám jen příruční zavazadlo.",
+      "es": "Tengo solo equipaje de mano.",
+      "es_alt": [
+        "Solo llevo equipaje de mano."
+      ],
+      "nota": "Neutro en acusativo singular idéntico al nominativo.",
+      "nativa": "Mám jen příruční bágl.",
+      "nativa_es": "Solo llevo mochila de mano."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para Já ('yo iré a pie')",
+      "frase_con_hueco": "Zítra ráno ___ pěšky.",
+      "infinitivo": "jít",
+      "palabra_objetivo": "půjdu",
+      "solucion": "Zítra ráno půjdu pěšky.",
+      "solucion_es": "Mañana por la mañana iré a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El futuro de 'jít' para já es siempre 'půjdu'."
+    },
+    {
+      "prompt": "Conjuga para My ('nosotros iremos en vehículo')",
+      "frase_con_hueco": "Příští týden ___ na výlet.",
+      "infinitivo": "jet",
+      "palabra_objetivo": "pojedeme",
+      "solucion": "Příští týden pojedeme na výlet.",
+      "solucion_es": "La próxima semana iremos de excursión.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Para nosotros (my) con jet usamos 'pojedeme'."
+    },
+    {
+      "prompt": "Conjuga para On ('el avión volará')",
+      "frase_con_hueco": "Letadlo ___ přesně včas.",
+      "infinitivo": "letět",
+      "palabra_objetivo": "poletí",
+      "solucion": "Letadlo poletí přesně včas.",
+      "solucion_es": "El avión volará exactamente a tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3.ª persona singular en futuro sintético: 'poletí'."
+    },
+    {
+      "prompt": "Conjuga para Ty ('¿irás a pie?')",
+      "frase_con_hueco": "___ zítra do centra pěšky?",
+      "infinitivo": "jít",
+      "palabra_objetivo": "Půjdeš",
+      "solucion": "Půjdeš zítra do centra pěšky?",
+      "solucion_es": "¿Irás mañana al centro a pie?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "2.ª persona singular de jít: 'půjdeš'."
+    },
+    {
+      "prompt": "Conjuga para Oni en negativo ('ellos no irán en tren')",
+      "frase_con_hueco": "Oni zítra vlakem ___.",
+      "infinitivo": "jet",
+      "palabra_objetivo": "nepojedou",
+      "solucion": "Oni zítra vlakem nepojedou.",
+      "solucion_es": "Ellos no irán en tren mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con prefijo: ne + pojedou = nepojedou."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Jdu do práce pěšky.",
+      "orden": "Pasa la frase al futuro",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Půjdu do práce pěšky.",
+      "solucion_es": "Iré al trabajo a pie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "'Jdu' se transforma en 'půjdu', sin usar 'budu'.",
+      "version_nativa": "Půjdu do práce po svejch.",
+      "version_nativa_es": "Iré al curro a pata."
+    },
+    {
+      "base": "Pojedu zítra autem.",
+      "orden": "Haz la frase negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nepojedu zítra autem.",
+      "solucion_es": "No iré mañana en coche.",
+      "soluciones_alternativas": [
+        "Zítra nepojedu autem."
+      ],
+      "nota_gramatical": "Añade el prefijo 'ne-' directamente: nepojedu.",
+      "version_nativa": "Autem zítra nepojedu.",
+      "version_nativa_es": "En coche mañana no voy."
+    },
+    {
+      "base": "Letí do zahraničí.",
+      "orden": "Cambia el sujeto a 'my' (nosotros) en futuro",
+      "etiqueta": "Singular → Plural Futuro",
+      "solucion": "Poletíme do zahraničí.",
+      "solucion_es": "Volaremos al extranjero.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La forma de primera persona plural para letět es 'poletíme'.",
+      "version_nativa": "Poletíme ven.",
+      "version_nativa_es": "Nos vamos volando fuera."
+    },
+    {
+      "base": "Pojedeš včas?",
+      "orden": "Cambia a fórmula de cortesía formal (Vy)",
+      "etiqueta": "Informal → Formal",
+      "solucion": "Pojedete včas?",
+      "solucion_es": "¿Irá usted puntual? / ¿Irán ustedes a tiempo?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La terminación formal/plural de segunda persona es '-ete': pojedete.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la persona y polaridad de 'jet':",
+      "pasos": [
+        {
+          "prompt_es": "Yo iré (en transporte)",
+          "pista_es": "1.ª persona singular futuro",
+          "solucion": "Pojedu",
+          "soluciones_alternativas": [
+            "já pojedu"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros iremos (en transporte)",
+          "pista_es": "1.ª persona plural futuro",
+          "solucion": "Pojedeme",
+          "soluciones_alternativas": [
+            "my pojedeme"
+          ],
+          "version_nativa": "Pojedem",
+          "version_nativa_es": "Iremos"
+        },
+        {
+          "prompt_es": "Ellos no irán (en transporte)",
+          "pista_es": "3.ª persona plural negativa",
+          "solucion": "Nepojedou",
+          "soluciones_alternativas": [
+            "oni nepojedou"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Irás tú? (en transporte)",
+          "pista_es": "Pregunta 2.ª persona singular",
+          "solucion": "Pojedeš?",
+          "soluciones_alternativas": [
+            "pojedeš ty?"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás organizando las próximas vacaciones y los desplazamientos con un amigo checo en Praga.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dile que mañana por la mañana irás al centro a pie.",
+        "keywords": [
+          "zítra",
+          "ráno",
+          "půjdu",
+          "pěšky"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregúntale si el fin de semana irán en tren.",
+        "keywords": [
+          "pojedeme",
+          "vlakem"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Explica que al extranjero volarás sin escalas.",
+        "keywords": [
+          "poletím",
+          "bez",
+          "mezipřistání"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj! Jak se zítra dostaneš do města a co plánuješ na dovolenou?",
+    "turnos_locales": [
+      "To zní fajn, procházka městu prospěje. A jak pojedeme o víkendu mimo Prahu?",
+      "Skvělý nápad, vlakem to bude bez zácpy. A jak to bude s tou cestou do ciziny v létě?",
+      "To je nejlepší volba, ušetříš hromadu času. Šťastnou cestu!"
+    ],
+    "ejemplo_nativo": "Zítra ráno půjdu do centra pěšky. O víkendu pojedeme vlakem a v létě poletím do zahraničí bez mezipřistání.",
+    "ejemplo_nativo_es": "Mañana por la mañana iré al centro a pie. El fin de semana iremos en tren y en verano volaré al extranjero sin escalas."
+  },
+  "nodos": [
+    {
+      "id": "cs-u38-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u38-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u38-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u38-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u38-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás organizando las próximas vacaciones y los desplazamientos con un amigo checo en Praga.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Dile que mañana por la mañana irás al centro a pie.",
+            "keywords": [
+              "zítra",
+              "ráno",
+              "půjdu",
+              "pěšky"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregúntale si el fin de semana irán en tren.",
+            "keywords": [
+              "pojedeme",
+              "vlakem"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Explica que al extranjero volarás sin escalas.",
+            "keywords": [
+              "poletím",
+              "bez",
+              "mezipřistání"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj! Jak se zítra dostaneš do města a co plánuješ na dovolenou?",
+        "turnos_locales": [
+          "To zní fajn, procházka městu prospěje. A jak pojedeme o víkendu mimo Prahu?",
+          "Skvělý nápad, vlakem to bude bez zácpy. A jak to bude s tou cestou do ciziny v létě?",
+          "To je nejlepší volba, ušetříš hromadu času. Šťastnou cestu!"
+        ],
+        "ejemplo_nativo": "Zítra ráno půjdu do centra pěšky. O víkendu pojedeme vlakem a v létě poletím do zahraničí bez mezipřistání.",
+        "ejemplo_nativo_es": "Mañana por la mañana iré al centro a pie. El fin de semana iremos en tren y en verano volaré al extranjero sin escalas."
+      }
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "id": "cs-u46",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 46: Vocativo: dirigirse a personas",
+  "titulo_i18n": {
+    "es": "Unidad 46: Vocativo: dirigirse a personas",
+    "en": "Unit 46: Vocative: addressing people",
+    "cs": "Jednotka 46: Vocativ: oslovování osob"
+  },
+  "descripcion": "Aprende a usar el vocativo en checo para llamar o dirigirte directamente a la gente.",
+  "descripcion_i18n": {
+    "es": "Aprende a usar el vocativo en checo para llamar o dirigirte directamente a la gente.",
+    "en": "Learn how to use the vocative in Czech to call or address people directly.",
+    "cs": "Naučte se používat vocativ v češtině pro přímé oslovování lidí."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El caso vocativo (5. pád) se utiliza exclusivamente para llamar o dirigirse a personas y animales de forma directa. Los nombres masculinos y femeninos sufren cambios muy particulares en su terminación.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Vocativo masculino básico",
+        "formula": "Nombre + -e / -u / -če",
+        "ejemplos": [
+          "Petře! (¡Pedro!)",
+          "kamaráde! (¡amigo!)"
+        ],
+        "excepcion": "Los nombres masculinos terminados en -a cambian a -o (např. Jirka -> Jirko)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Vocativo femenino básico",
+        "formula": "Nombre -a -> -o",
+        "ejemplos": [
+          "Jano! (¡Jana!)",
+          "Marie! (¡María! permanece igual)"
+        ],
+        "excepcion": "Los nombres femeninos terminados en -e o -í no cambian."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Títulos y cortesía",
+        "formula": "pane / paní + Apellido modificado",
+        "ejemplos": [
+          "pane Nováku! (¡señor Novak!)",
+          "paní Doktorová! (¡doctora!)"
+        ],
+        "excepcion": "La palabra 'pan' siempre cambia a 'pane' en vocativo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hele",
+        "funcion": "oye / mira (para captar atención)",
+        "uso": "Hele, Petře, pojď sem."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "volat",
+      "traduccion": "llamar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "volám",
+          "ejemplo": "Já volám domů.",
+          "ejemplo_es": "Yo llamo a casa."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "voláš",
+          "ejemplo": "Budeš volat zítra?",
+          "ejemplo_es": "¿Llamarás mañana?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "slyšet",
+      "traduccion": "oír",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "slyším",
+          "ejemplo": "Já tě slyším.",
+          "ejemplo_es": "Yo te oigo."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "slyšíš",
+          "ejemplo": "Slyšíš mě?",
+          "ejemplo_es": "¿Me oyes?"
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "slečna",
+      "traduccion": "señorita",
+      "ipa": "/ˈslɛtʃna/",
+      "aprox": "sletchna",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "slečny",
+      "ejemplo": "Slečna čte knihu.",
+      "ejemplo_es": "La señorita lee un libro."
+    },
+    {
+      "palabra": "chlapec",
+      "traduccion": "muchacho",
+      "ipa": "/ˈxlapt͡sɛtʃ/",
+      "aprox": "jlaptsetch",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "chlapci",
+      "ejemplo": "Chlapec běží venku.",
+      "ejemplo_es": "El muchacho corre afuera."
+    },
+    {
+      "palabra": "dívka",
+      "traduccion": "muchacha",
+      "ipa": "/ˈdiːfka/",
+      "aprox": "difka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dívky",
+      "ejemplo": "Dívka zpívá píseň.",
+      "ejemplo_es": "La muchacha canta una canción."
+    },
+    {
+      "palabra": "cizinec",
+      "traduccion": "extranjero",
+      "ipa": "/ˈt͡sɪzɪnɛt͡s/",
+      "aprox": "tsisinetz",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cizinci",
+      "ejemplo": "Cizinec hledá hotel.",
+      "ejemplo_es": "El extranjero busca un hotel."
+    },
+    {
+      "palabra": "turista",
+      "traduccion": "turista",
+      "ipa": "/ˈturɪsta/",
+      "aprox": "turista",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "turisté",
+      "ejemplo": "Turista fotí hrad.",
+      "ejemplo_es": "El turista fotografía el castillo."
+    },
+    {
+      "palabra": "policista",
+      "traduccion": "policía",
+      "ipa": "/polɪˈt͡sɪsta/",
+      "aprox": "politsista",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "policisté",
+      "ejemplo": "Policista hlídá ulici.",
+      "ejemplo_es": "El policía vigila la calle."
+    },
+    {
+      "palabra": "zápas",
+      "traduccion": "partido / combate",
+      "ipa": "/ˈzaːpas/",
+      "aprox": "zapas",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "zápasy",
+      "ejemplo": "Zápas začíná brzy.",
+      "ejemplo_es": "El partido empieza pronto."
+    },
+    {
+      "palabra": "generace",
+      "traduccion": "generación",
+      "ipa": "/ˈɡɛnarat͡sɛ/",
+      "aprox": "genaratse",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "generace",
+      "ejemplo": "Generace mluví jinak.",
+      "ejemplo_es": "La generación habla diferente."
+    },
+    {
+      "palabra": "osoba",
+      "traduccion": "persona",
+      "ipa": "/ˈosoba/",
+      "aprox": "osoba",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "osoby",
+      "ejemplo": "Osoba čeká venku.",
+      "ejemplo_es": "La persona espera afuera."
+    },
+    {
+      "palabra": "pozdrav",
+      "traduccion": "saludo",
+      "ipa": "/ˈpozdraw/",
+      "aprox": "pozdrav",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pozdravy",
+      "ejemplo": "Pozdrav je milý.",
+      "ejemplo_es": "El saludo es amable."
+    },
+    {
+      "palabra": "oslovení",
+      "traduccion": "tratamiento / vocativo",
+      "ipa": "/ˈoslovɛniː/",
+      "aprox": "oslovení",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "oslovení",
+      "ejemplo": "Oslovení je správné.",
+      "ejemplo_es": "El tratamiento es correcto."
+    },
+    {
+      "palabra": "dialog",
+      "traduccion": "diálogo",
+      "ipa": "/ˈdɪaloɡ/",
+      "aprox": "dialog",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dialogy",
+      "ejemplo": "Dialog je zajímavý.",
+      "ejemplo_es": "El diálogo es interesante."
+    }
+  ],
+  "glosario_extra": {
+    "sem": {
+      "traduccion": "aquí",
+      "ipa": "/sɛm/",
+      "aprox": "sem"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Ahoj, Petře!",
+      "es": "¡Hola, Pedro!",
+      "es_alt": [
+        "¡Hola, Pedrito!"
+      ],
+      "nota": "Uso del vocativo masculino con un nombre propio.",
+      "nativa": "Nazdar, Petře!",
+      "nativa_es": "¡Qué tal, Pedro!"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Dobrý den, pane!",
+      "es": "¡Buenos días, señor!",
+      "es_alt": [
+        "¡Hola, señor!"
+      ],
+      "nota": "Tratamiento formal masculino en vocativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jak se máš, kamaráde?",
+      "es": "¿Cómo estás, amigo?",
+      "es_alt": [
+        "¿Qué tal, amigo?"
+      ],
+      "nota": "Vocativo común para amigos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Slyšíš mě, chlapče?",
+      "es": "¿Me oyes, muchacho?",
+      "es_alt": [
+        "¿Escuchas, muchacho?"
+      ],
+      "nota": "Vocativo para un chico joven.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pozdravuj, příteli!",
+      "es": "¡Saluda, amigo!",
+      "es_alt": [
+        "¡Manda saludos, amigo!"
+      ],
+      "nota": "Vocativo formal de přítel.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ahoj, Jano!",
+      "es": "¡Hola, Jana!",
+      "es_alt": [
+        "¡Hola, Yana!"
+      ],
+      "nota": "Cambio de -a a -o en nombres femeninos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dobrý den, paní Nováková!",
+      "es": "¡Buenos días, señora Novaková!",
+      "es_alt": [
+        "¡Hola, señora Novaková!"
+      ],
+      "nota": "Vocativo para apellido femenino casado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Slečno, pomozte mi!",
+      "es": "¡Señorita, ayúdeme!",
+      "es_alt": [
+        "¡Ayúdeme, señorita!"
+      ],
+      "nota": "Vocativo para slečna.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dívko, zpívej!",
+      "es": "¡Muchacha, canta!",
+      "es_alt": [
+        "¡Canta, muchacha!"
+      ],
+      "nota": "Vocativo directo para una muchacha.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Marie, pojď sem!",
+      "es": "¡María, ven aquí!",
+      "es_alt": [
+        "¡Ven aquí, María!"
+      ],
+      "nota": "Nombres femeninos en -e no cambian en vocativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane Nováku, slyšíte mě?",
+      "es": "Señor Novak, ¿me oye?",
+      "es_alt": [
+        "¿Me escucha, señor Novak?"
+      ],
+      "nota": "Combinación de título y apellido en vocativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane doktore, děkuji!",
+      "es": "¡Doctor, gracias!",
+      "es_alt": [
+        "¡Muchas gracias, doctor!"
+      ],
+      "nota": "Vocativo profesional para médico.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane učiteli, rozumím.",
+      "es": "Profesor, comprendo.",
+      "es_alt": [
+        "Entiendo, profesor."
+      ],
+      "nota": "Vocativo para profesor.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane kolego, začínáme.",
+      "es": "Colega, empezamos.",
+      "es_alt": [
+        "Empezamos, colega."
+      ],
+      "nota": "Vocativo entre colegas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane sousede, dobrý den!",
+      "es": "¡Vecino, buenos días!",
+      "es_alt": [
+        "¡Buenos días, vecino!"
+      ],
+      "nota": "Vocativo para el vecino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pane cizinci, pozor!",
+      "es": "¡Extranjero, cuidado!",
+      "es_alt": [
+        "¡Atención, extranjero!"
+      ],
+      "nota": "Vocativo masculino con terminación especial.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'ja' el verbo 'volat'",
+      "frase_con_hueco": "Já ___ domů.",
+      "infinitivo": "volat",
+      "palabra_objetivo": "volám",
+      "solucion": "Já volám domů.",
+      "solucion_es": "Yo llamo a casa.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular del presente."
+    },
+    {
+      "prompt": "Conjuga para 'ty' el verbo 'volat'",
+      "frase_con_hueco": "Ty ___ zítra?",
+      "infinitivo": "volat",
+      "palabra_objetivo": "voláš",
+      "solucion": "Ty voláš zítra?",
+      "solucion_es": "¿Llamas mañana?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular del presente."
+    },
+    {
+      "prompt": "Conjuga para 'ja' el verbo 'slyšet'",
+      "frase_con_hueco": "Já tě ___.",
+      "infinitivo": "slyšet",
+      "palabra_objetivo": "slyším",
+      "solucion": "Já tě slyším.",
+      "solucion_es": "Yo te oigo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del singular del presente."
+    },
+    {
+      "prompt": "Conjuga para 'ty' el verbo 'slyšet'",
+      "frase_con_hueco": "___ mě?",
+      "infinitivo": "slyšet",
+      "palabra_objetivo": "Slyšíš",
+      "solucion": "Slyšíš mě?",
+      "solucion_es": "¿Me oyes?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Segunda persona del singular del presente."
+    },
+    {
+      "prompt": "Completa con el verbo 'volat' en primera persona",
+      "frase_con_hueco": "Já ___ dnes.",
+      "infinitivo": "volat",
+      "palabra_objetivo": "volám",
+      "solucion": "Já volám dnes.",
+      "solucion_es": "Yo llamo hoy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso básico del presente."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Ahoj, Petr.",
+      "orden": "Cambia el nombre al caso vocativo.",
+      "etiqueta": "Nominativo → Vocativo",
+      "solucion": "Ahoj, Petře!",
+      "solucion_es": "¡Hola, Pedro!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Petr cambia a Petře.",
+      "version_nativa": "Nazdar, Petře!",
+      "version_nativa_es": "¡Qué tal, Pedro!"
+    },
+    {
+      "base": "Dobrý den, pan Novak.",
+      "orden": "Cambia el título y apellido al vocativo.",
+      "etiqueta": "Nominativo → Vocativo",
+      "solucion": "Dobrý den, pane Nováku!",
+      "solucion_es": "¡Buenos días, señor Novak!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pán cambia a pane y Novak a Nováku.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Ahoj, Jana.",
+      "orden": "Cambia el nombre femenino al vocativo.",
+      "etiqueta": "Nominativo → Vocativo",
+      "solucion": "Ahoj, Jano!",
+      "solucion_es": "¡Hola, Jana!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Jana cambia a Jano.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dobrý den, paní Novaková.",
+      "orden": "Aplica el vocativo al apellido femenino.",
+      "etiqueta": "Nominativo → Vocativo",
+      "solucion": "Dobrý den, paní Nováková!",
+      "solucion_es": "¡Buenos días, señora Novaková!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Paní se mantiene y Novaková añade á larga.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo llamo a casa.",
+          "pista_es": "volat (ja)",
+          "solucion": "Já volám domů.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Llamas mañana?",
+          "pista_es": "volat (ty)",
+          "solucion": "Ty voláš zítra?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Yo te oigo.",
+          "pista_es": "slyšet (ja)",
+          "solucion": "Já tě slyším.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Me oyes?",
+          "pista_es": "slyšet (ty)",
+          "solucion": "Slyšíš mě?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Saludas a un conocido y a un profesor en la calle utilizando el vocativo correcto.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluda a Pedro usando el vocativo.",
+        "keywords": [
+          "Petře"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregúntale cómo está.",
+        "keywords": [
+          "máš"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Despídete cortésmente de un profesor.",
+        "keywords": [
+          "pane",
+          "učiteli"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Ahoj, Petře! Jak se máš?",
+    "turnos_locales": [
+      "Mám se dobře, díky.",
+      "A co ty?",
+      "Na shledanou, pane učiteli!"
+    ],
+    "ejemplo_nativo": "Ahoj, Petře! Mám se skvěle, děkuji.",
+    "ejemplo_nativo_es": "¡Hola, Pedro! Estoy genial, gracias."
+  },
+  "nodos": [
+    {
+      "id": "cs-u46-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u46-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u46-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u46-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u46-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Saludas a un conocido y a un profesor en la calle utilizando el vocativo correcto.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Saluda a Pedro usando el vocativo.",
+            "keywords": [
+              "Petře"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregúntale cómo está.",
+            "keywords": [
+              "máš"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Despídete cortésmente de un profesor.",
+            "keywords": [
+              "pane",
+              "učiteli"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Ahoj, Petře! Jak se máš?",
+        "turnos_locales": [
+          "Mám se dobře, díky.",
+          "A co ty?",
+          "Na shledanou, pane učiteli!"
+        ],
+        "ejemplo_nativo": "Ahoj, Petře! Mám se skvěle, děkuji.",
+        "ejemplo_nativo_es": "¡Hola, Pedro! Estoy genial, gracias."
+      }
+    }
+  ]
+}

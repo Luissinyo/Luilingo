@@ -1,0 +1,779 @@
+{
+  "id": "fr-u42",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 42: Subjonctif présent II: emociones y duda",
+  "titulo_i18n": {
+    "es": "Unidad 42: Subjonctif présent II: emociones y duda",
+    "en": "Unit 42: Subjunctive Present II: Emotions and Doubt",
+    "cs": "Jednotka 42: Přítomný subjektiv II: emoce a pochybnosti"
+  },
+  "descripcion": "Expresa emociones, alegría, miedo y duda usando el modo subjuntivo.",
+  "descripcion_i18n": {
+    "es": "Expresa emociones, alegría, miedo y duda usando el modo subjuntivo.",
+    "en": "Express emotions, joy, fear and doubt using the subjunctive mood.",
+    "cs": "Vyjadřujte emoce, radost, strach a pochybnosti pomocí konjunktivu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El subjuntivo se usa tras expresiones de emoción (avoir peur que, être content que) o duda (ne pas penser que). El verbo secundario cambia su raíz y terminación obligatoriamente.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Emociones de alegría y tristeza",
+        "formula": "je suis + adjetivo + que + [subjuntivo]",
+        "ejemplos": [
+          "Je suis content qu'il vienne.",
+          "Je suis triste qu'elle parte."
+        ],
+        "excepcion": "Si el sujeto es el mismo, se usa el infinitivo (ex: Je suis content de partir)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Miedo y temor",
+        "formula": "j'ai peur que + [subjuntivo]",
+        "ejemplos": [
+          "J'ai peur qu'il pleuve.",
+          "J'ai peur qu'ils arrivent en retard."
+        ],
+        "excepcion": "Cuidado con la elisión obligatoria ante vocal (que + il = qu'il)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Duda e incerteza",
+        "formula": "je ne pense pas que + [subjuntivo]",
+        "ejemplos": [
+          "Je ne pense pas qu'il sache la vérité.",
+          "Je doute qu'elle réussisse."
+        ],
+        "excepcion": "En afirmativo (je pense que) se usa el indicativo, no el subjuntivo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "malheureusement",
+        "funcion": "desafortunadamente",
+        "uso": "Malheureusement, il ne peut pas venir ce soir."
+      },
+      {
+        "palabra": "peut-être",
+        "funcion": "tal vez",
+        "uso": "Peut-être qu'elle comprendra notre situation."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "craindre",
+      "traduccion": "temer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "crains",
+          "ejemplo": "Je crains qu'il ne soit trop tard.",
+          "ejemplo_es": "Temo que sea demasiado tarde."
+        },
+        {
+          "persona": "tu",
+          "forma": "crains",
+          "ejemplo": "Tu crains l'échec.",
+          "ejemplo_es": "Temes el fracaso."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "craint",
+          "ejemplo": "Il craint la réaction du directeur.",
+          "ejemplo_es": "Él teme la reacción del director."
+        },
+        {
+          "persona": "nous",
+          "forma": "craignons",
+          "ejemplo": "Nous craignons le pire.",
+          "ejemplo_es": "Tememos lo peor."
+        },
+        {
+          "persona": "vous",
+          "forma": "craignez",
+          "ejemplo": "Vous craignez le froid.",
+          "ejemplo_es": "Teméis el frío."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "craignent",
+          "ejemplo": "Ils craignent l'orage.",
+          "ejemplo_es": "Temen la tormenta."
+        }
+      ]
+    },
+    {
+      "infinitivo": "douter",
+      "traduccion": "dudar",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "doute",
+          "ejemplo": "Je doute de sa sincérité.",
+          "ejemplo_es": "Dudo de su sinceridad."
+        },
+        {
+          "persona": "tu",
+          "forma": "doutes",
+          "ejemplo": "Tu doutes de tes capacités.",
+          "ejemplo_es": "Dudas de tus capacidades."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "doute",
+          "ejemplo": "Elle doute qu'il vienne.",
+          "ejemplo_es": "Ella duda que él venga."
+        },
+        {
+          "persona": "nous",
+          "forma": "doutons",
+          "ejemplo": "Nous doutons de cette information.",
+          "ejemplo_es": "Dudamos de esta información."
+        },
+        {
+          "persona": "vous",
+          "forma": "doutez",
+          "ejemplo": "Vous doutez toujours.",
+          "ejemplo_es": "Siempre dudáis."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "doutent",
+          "ejemplo": "Ils doutent de la réussite du projet.",
+          "ejemplo_es": "Dudan del éxito del proyecto."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ravi",
+      "traduccion": "encantado",
+      "ipa": "/ʁavi/",
+      "aprox": "ravi",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "ravis",
+      "ejemplo": "Je suis ravi de vous voir.",
+      "ejemplo_es": "Estoy encantado de veros."
+    },
+    {
+      "palabra": "regret",
+      "traduccion": "arrepentimiento",
+      "ipa": "/ʁəɡʁɛ/",
+      "aprox": "regré",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "regrets",
+      "ejemplo": "J'ai un grand regret.",
+      "ejemplo_es": "Tengo un gran arrepentimiento."
+    },
+    {
+      "palabra": "inquiet",
+      "traduccion": "preocupado",
+      "ipa": "/ɛ̃kjɛ/",
+      "aprox": "inquié",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "inquiets",
+      "ejemplo": "Je suis inquiet pour l'avenir.",
+      "ejemplo_es": "Estoy preocupado por el futuro."
+    },
+    {
+      "palabra": "soulagement",
+      "traduccion": "alivio",
+      "ipa": "/sulajmɑ̃/",
+      "aprox": "sulayamán",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "soulagements",
+      "ejemplo": "C'est un grand soulagement.",
+      "ejemplo_es": "Es un gran alivio."
+    },
+    {
+      "palabra": "surpris",
+      "traduccion": "sorprendido",
+      "ipa": "/syʁpʁi/",
+      "aprox": "sürpri",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "surpris",
+      "ejemplo": "Je suis surpris par cette nouvelle.",
+      "ejemplo_es": "Estoy sorprendido por esta noticia."
+    },
+    {
+      "palabra": "triste",
+      "traduccion": "triste",
+      "ipa": "/tʁist/",
+      "aprox": "trist",
+      "categoria": "Adjetivo",
+      "genero": "invariable",
+      "plural": "tristes",
+      "ejemplo": "Il est triste de partir.",
+      "ejemplo_es": "Él está triste por irse."
+    },
+    {
+      "palabra": "peur",
+      "traduccion": "miedo",
+      "ipa": "/pœʁ/",
+      "aprox": "pör",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "peurs",
+      "ejemplo": "J'ai peur qu'il pleuve.",
+      "ejemplo_es": "Tengo miedo de que llueva."
+    },
+    {
+      "palabra": "doute",
+      "traduccion": "duda",
+      "ipa": "/dut/",
+      "aprox": "dut",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "doutes",
+      "ejemplo": "Il n'y a aucun doute.",
+      "ejemplo_es": "No hay ninguna duda."
+    },
+    {
+      "palabra": "surprise",
+      "traduccion": "sorpresa",
+      "ipa": "/syʁpʁiz/",
+      "aprox": "sürpriz",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "surprises",
+      "ejemplo": "C'est une belle surprise.",
+      "ejemplo_es": "Es una hermosa sorpresa."
+    },
+    {
+      "palabra": "espoir",
+      "traduccion": "esperanza",
+      "ipa": "/ɛspwaʁ/",
+      "aprox": "espwár",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "espoirs",
+      "ejemplo": "Gardons un peu d'espoir.",
+      "ejemplo_es": "Mantengamos un poco de esperanza."
+    },
+    {
+      "palabra": "regretter",
+      "traduccion": "lamentar",
+      "ipa": "/ʁəɡʁete/",
+      "aprox": "regreté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je dois regretter cette erreur.",
+      "ejemplo_es": "Debo lamentar este error."
+    },
+    {
+      "palabra": "redouter",
+      "traduccion": "temer / recelar",
+      "ipa": "/ʁədute/",
+      "aprox": "reduté",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Il faut redouter les tempêtes.",
+      "ejemplo_es": "Hay que temer las tormentas."
+    },
+    {
+      "palabra": "angoisse",
+      "traduccion": "angustia",
+      "ipa": "/ɑ̃ɡwas/",
+      "aprox": "angwas",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "angoisses",
+      "ejemplo": "Cette situation crée une grande angoisse.",
+      "ejemplo_es": "Esta situación crea una gran angustia."
+    },
+    {
+      "palabra": "bonheur",
+      "traduccion": "felicidad",
+      "ipa": "/bɔnœʁ/",
+      "aprox": "bonör",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bonheurs",
+      "ejemplo": "Je te souhaite tout le bonheur du monde.",
+      "ejemplo_es": "Te deseo toda la felicidad del mundo."
+    },
+    {
+      "palabra": "étonnement",
+      "traduccion": "asombro",
+      "ipa": "/etɔnmɑ̃/",
+      "aprox": "etonmam",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "étonnements",
+      "ejemplo": "Son étonnement était visible.",
+      "ejemplo_es": "Su asombro era visible."
+    },
+    {
+      "palabra": "hésitation",
+      "traduccion": "vacilación",
+      "ipa": "/ezitatjɔ̃/",
+      "aprox": "ezitatsión",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hésitations",
+      "ejemplo": "Sans aucune hésitation, il a accepté.",
+      "ejemplo_es": "Sin ninguna vacilación, aceptó."
+    }
+  ],
+  "glosario_extra": {
+    "avenir": {
+      "traduccion": "futuro",
+      "ipa": "/avnɛʁ/",
+      "aprox": "avnér"
+    },
+    "vérité": {
+      "traduccion": "verdad",
+      "ipa": "/veʁite/",
+      "aprox": "verité"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Je suis content que tu sois là.",
+      "es": "Estoy contento de que estés aquí.",
+      "es_alt": [
+        "Me alegra que estés aquí."
+      ],
+      "nota": "Uso de être content que + subjuntivo (sois).",
+      "nativa": "Je suis trop content que tu sois là.",
+      "nativa_es": "Me alegra muchísimo que estés aquí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je suis ravi qu'il vienne ce soir.",
+      "es": "Estoy encantado de que él venga esta noche.",
+      "es_alt": [
+        "Me encanta que venga esta noche."
+      ],
+      "nota": "Elisión obligatoria qu'il.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il est triste qu'elle parte si tôt.",
+      "es": "Es triste que ella se vaya tan pronto.",
+      "es_alt": [
+        "Da pena que se marche tan pronto."
+      ],
+      "nota": "Emoción de tristeza con subjuntivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Je suis surpris qu'ils réussissent.",
+      "es": "Estoy sorprendido de que ellos tengan éxito.",
+      "es_alt": [
+        "Me sorprende que triunfen."
+      ],
+      "nota": "Surpris que exige subjuntivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "C'est un grand soulagement que tu aies réussi.",
+      "es": "Es un gran alivio que hayas tenido éxito.",
+      "es_alt": [
+        "Es un gran alivio que lo hayas logrado."
+      ],
+      "nota": "Subjuntivo pasado (aies réussi).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai peur qu'il pleuve demain.",
+      "es": "Tengo miedo de que llueva mañana.",
+      "es_alt": [
+        "Temo que llueva mañana."
+      ],
+      "nota": "Avoir peur que + subjuntivo (pleuve).",
+      "nativa": "J'ai trop peur qu'il pleuve.",
+      "nativa_es": "Me da muchísimo miedo que llueva."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu as peur qu'elle découvre la vérité.",
+      "es": "Tienes miedo de que ella descubra la verdad.",
+      "es_alt": [
+        "Temes que ella descubra la verdad."
+      ],
+      "nota": "Uso del verbo craindre o avoir peur.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il craint que nous soyons en retard.",
+      "es": "Él teme que nosotros lleguemos tarde.",
+      "es_alt": [
+        "Tiene miedo de que vayamos con retraso."
+      ],
+      "nota": "Craindre que + subjuntivo (soyons).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'ai peur qu'ils ne comprennent pas.",
+      "es": "Tengo miedo de que no entiendan.",
+      "es_alt": [
+        "Temo que no comprendan."
+      ],
+      "nota": "El 'ne' explótico tras expresiones de temor es opcional pero culto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle redoute que la situation empire.",
+      "es": "Ella teme que la situación empeore.",
+      "es_alt": [
+        "Recela que la situación empeore."
+      ],
+      "nota": "Redouter que exige subjuntivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je ne pense pas qu'il sache la vérité.",
+      "es": "No pienso que él sepa la verdad.",
+      "es_alt": [
+        "No creo que sepa la verdad."
+      ],
+      "nota": "La duda en negativa exige subjuntivo (sache).",
+      "nativa": "Je crois pas qu'il sache la vérité.",
+      "nativa_es": "No creo que sepa la verdad."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je doute qu'elle accepte cette proposition.",
+      "es": "Dudo que ella acepte esta propuesta.",
+      "es_alt": [
+        "Tengo dudas de que acepte esta propuesta."
+      ],
+      "nota": "Douter que + subjuntivo (accepte).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il est incertain qu'ils viennent nous voir.",
+      "es": "Es incierto que vengan a vernos.",
+      "es_alt": [
+        "Es dudoso que vengan a visitarnos."
+      ],
+      "nota": "Impersonal de duda + subjuntivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je ne suis pas sûr qu'il comprenne le problème.",
+      "es": "No estoy seguro de que él comprenda el problema.",
+      "es_alt": [
+        "No tengo claro que entienda el problema."
+      ],
+      "nota": "Être sûr que va con indicativo en afirmativo, pero con subjuntivo en negativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous doutons que ce projet réussisse.",
+      "es": "Dudamos que este proyecto tenga éxito.",
+      "es_alt": [
+        "Tenemos dudas de que este proyecto triunfe."
+      ],
+      "nota": "Douter que con nous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je ne crois pas qu'il y ait une solution facile.",
+      "es": "No creo que haya una solución fácil.",
+      "es_alt": [
+        "No pienso que exista una solución sencilla."
+      ],
+      "nota": "Verbo avoir en subjuntivo (ait).",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga en subjuntivo para 'il' ('savoir')",
+      "frase_con_hueco": "Je ne pense pas qu'il ___ la vérité.",
+      "infinitivo": "savoir",
+      "palabra_objetivo": "sache",
+      "solucion": "Je ne pense pas qu'il sache la vérité.",
+      "solucion_es": "No pienso que él sepa la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Savoir es irregular en subjuntivo: je sache, tu saches, il sache..."
+    },
+    {
+      "prompt": "Conjuga en subjuntivo para 'tu' ('pouvoir')",
+      "frase_con_hueco": "J'ai peur que tu ne ___ pas venir.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "puisses",
+      "solucion": "J'ai peur que tu ne puisses pas venir.",
+      "solucion_es": "Tengo miedo de que no puedas venir.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pouvoir cambia su raíz a puiss- en subjuntivo."
+    },
+    {
+      "prompt": "Conjuga en subjuntivo para 'il' ('pleuvoir')",
+      "frase_con_hueco": "Je crains qu'il ___ cet après-midi.",
+      "infinitivo": "pleuvoir",
+      "palabra_objetivo": "pleuve",
+      "solucion": "Je crains qu'il pleuve cet après-midi.",
+      "solucion_es": "Temo que llueva esta tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo impersonal pleuvoir: il pleuve."
+    },
+    {
+      "prompt": "Conjuga en subjuntivo para 'nous' ('venir')",
+      "frase_con_hueco": "Je suis content que nous ___ ensemble.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "venions",
+      "solucion": "Je suis content que nous venions ensemble.",
+      "solucion_es": "Estoy contento de que vengamos juntos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Venir mantiene la raíz ven- en nous/vous del subjuntivo."
+    },
+    {
+      "prompt": "Conjuga en subjuntivo para 'ils' ('faire')",
+      "frase_con_hueco": "Je doute qu'ils ___ leurs devoirs.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "fassent",
+      "solucion": "Je doute qu'ils fassent leurs devoirs.",
+      "solucion_es": "Dudo que ellos hagan sus deberes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Faire toma la raíz fass- en todo el subjuntivo."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Je pense qu'il vient ce soir.",
+      "orden": "Cambia a negación para obligar el uso del subjuntivo.",
+      "etiqueta": "Afirmativo → Negativo con duda",
+      "solucion": "Je ne pense pas qu'il vienne ce soir.",
+      "solucion_es": "No pienso que él venga esta noche.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Al negar 'penser que', el verbo secundario pasa del indicativo (vient) al subjuntivo (vienne).",
+      "version_nativa": "Je crois pas qu'il vienne ce soir.",
+      "version_nativa_es": "No creo que venga esta noche."
+    },
+    {
+      "base": "Il a réussi l'examen.",
+      "orden": "Introduce alegría usando 'Je suis ravi que'.",
+      "etiqueta": "Indicativo → Emoción con Subjuntivo",
+      "solucion": "Je suis ravi qu'il ait réussi l'examen.",
+      "solucion_es": "Estoy encantado de que él haya aprobado el examen.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa el subjuntivo pasado (ait réussi) para una acción anterior.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il pleut demain.",
+      "orden": "Expresa temor usando 'J'ai peur que'.",
+      "etiqueta": "Afirmación → Temor con Subjuntivo",
+      "solucion": "J'ai peur qu'il pleuve demain.",
+      "solucion_es": "Tengo miedo de que llueva mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo pleuvoir adopta la forma pleuve.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Elle comprend la situation.",
+      "orden": "Introduce duda usando 'Je doute que'.",
+      "etiqueta": "Afirmación → Duda con Subjuntivo",
+      "solucion": "Je doute qu'elle comprenne la situation.",
+      "solucion_es": "Dudo que ella comprenda la situación.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Comprendre se conjuga como prendre en subjuntivo (comprenne).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — expresa temor cambiando la persona:",
+      "pasos": [
+        {
+          "prompt_es": "Tengo miedo de que llueva.",
+          "pista_es": "je / pleuvoir",
+          "solucion": "J'ai peur qu'il pleuve.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tienes miedo de que llueva.",
+          "pista_es": "tu / pleuvoir",
+          "solucion": "Tu as peur qu'il pleuve.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tenemos miedo de que llueva.",
+          "pista_es": "nous / pleuvoir",
+          "solucion": "Nous avons peur qu'il pleuve.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tienen miedo de que llueva.",
+          "pista_es": "ils / pleuvoir",
+          "solucion": "Ils ont peur qu'il pleuve.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hablas con un amigo sobre tus inquietudes y dudas acerca del próximo viaje.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Exangüe una emoción de alegría por el viaje.",
+        "keywords": [
+          "ravi",
+          "que"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Expresa un temor sobre el clima o los retrasos.",
+        "keywords": [
+          "peur",
+          "pleuve"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Manifiesta una duda sobre la hora de salida.",
+        "keywords": [
+          "doute",
+          "tôt"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Salut ! Comment tu te sens par rapport au voyage de demain ?",
+    "turnos_locales": [
+      "Je suis ravi que nous partions enfin !",
+      "Mais j'ai peur qu'il y ait des retards à l'aéroport.",
+      "Bon voyage et à très bientôt !"
+    ],
+    "ejemplo_nativo": "Je suis ravi que nous partions, mais j'ai peur qu'il y ait des retards.",
+    "ejemplo_nativo_es": "Estoy encantado de que nos vayamos, pero tengo miedo de que haya retrasos."
+  },
+  "nodos": [
+    {
+      "id": "fr-u42-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u42-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u42-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u42-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u42-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Hablas con un amigo sobre tus inquietudes y dudas acerca del próximo viaje.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Exangüe una emoción de alegría por el viaje.",
+            "keywords": [
+              "ravi",
+              "que"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Expresa un temor sobre el clima o los retrasos.",
+            "keywords": [
+              "peur",
+              "pleuve"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Manifiesta una duda sobre la hora de salida.",
+            "keywords": [
+              "doute",
+              "tôt"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Salut ! Comment tu te sens par rapport au voyage de demain ?",
+        "turnos_locales": [
+          "Je suis ravi que nous partions enfin !",
+          "Mais j'ai peur qu'il y ait des retards à l'aéroport.",
+          "Bon voyage et à très bientôt !"
+        ],
+        "ejemplo_nativo": "Je suis ravi que nous partions, mais j'ai peur qu'il y ait des retards.",
+        "ejemplo_nativo_es": "Estoy encantado de que nos vayamos, pero tengo miedo de que haya retrasos."
+      }
+    }
+  ]
+}

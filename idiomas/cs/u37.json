@@ -1,0 +1,815 @@
+{
+  "id": "cs-u37",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 37: Futuro compuesto (budu + infinitivo)",
+  "titulo_i18n": {
+    "es": "Unidad 37: Futuro compuesto (budu + infinitivo)",
+    "en": "Unit 37: Future tense with budu",
+    "cs": "Jednotka 37: Budoucí čas (budu + infinitiv)"
+  },
+  "descripcion": "Aprende a expresar acciones futuras imperfectivas usando el auxiliar budu más el infinitivo.",
+  "descripcion_i18n": {
+    "es": "Aprende a expresar acciones futuras imperfectivas usando el auxiliar budu más el infinitivo.",
+    "en": "Learn to express imperfective future actions using budu plus the infinitive.",
+    "cs": "Naučte se vyjadřovat budoucí děje pomocí pomozného slovesa budu a infinitivu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para formar el futuro de los verbos imperfectivos se utiliza el verbo auxiliar 'být' conjugado en futuro ('budu, budeš, bude, budeme, budete, budou') seguido del verbo principal en infinitivo. La negación se forma añadiendo el prefijo 'ne-' directamente al auxiliar.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Estructura básica del futuro",
+        "formula": "budu + infinitivo (trabajar, estudiar)",
+        "ejemplos": [
+          "Zítra budu pracovat celý den. (Mañana trabajaré todo el día.)",
+          "Večer budu studovat novou knihu. (Por la noche estudiaré un libro nuevo.)"
+        ],
+        "excepcion": "Los verbos perfectivos no usan esta estructura, sino que forman su futuro con la forma de presente."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Negación en el futuro",
+        "formula": "ne- + budu = nebudu + infinitivo",
+        "ejemplos": [
+          "Nebudu pracovat v neděli. (No trabajaré el domingo.)",
+          "Nebudu kupovat drahé auto. (No compraré un coche caro.)"
+        ],
+        "excepcion": "El prefijo 'ne-' se une siempre al verbo auxiliar 'budu'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Preguntas y plurales en futuro",
+        "formula": "Budeme + infinitivo ...?",
+        "ejemplos": [
+          "Budeme dnes večer vařit? (¿Cocinaremos esta noche?)",
+          "Budou studenti poslouchat přednášku? (¿Escucharán los estudiantes la conferencia?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "zítra",
+        "funcion": "mañana (tiempo futuro)",
+        "uso": "Zítra budu mít volno."
+      },
+      {
+        "palabra": "potom",
+        "funcion": "luego / después",
+        "uso": "Budu pracovat a potom budu odpočívat."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pracovat",
+      "traduccion": "trabajar",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "budu pracovat",
+          "ejemplo": "Zítra budu pracovat dlouho.",
+          "ejemplo_es": "Mañana trabajaré hasta tarde."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "budeš pracovat",
+          "ejemplo": "Budeš pracovat doma?",
+          "ejemplo_es": "¿Trabajarás en casa?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "bude pracovat",
+          "ejemplo": "Ona bude pracovat v Praze.",
+          "ejemplo_es": "Ella trabajará en Praga."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "budeme pracovat",
+          "ejemplo": "Budeme pracovat společně.",
+          "ejemplo_es": "Trabajaremos juntos."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "budete pracovat",
+          "ejemplo": "Budete pracovat o víkendu?",
+          "ejemplo_es": "¿Trabajaréis el fin de semana?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "budou pracovat",
+          "ejemplo": "Oni budou pracovat v kanceláři.",
+          "ejemplo_es": "Ellos trabajarán en la oficina."
+        }
+      ]
+    },
+    {
+      "infinitivo": "studovat",
+      "traduccion": "estudiar",
+      "tiempo": "Futuro",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "budu studovat",
+          "ejemplo": "Budu studovat chemii.",
+          "ejemplo_es": "Estudiaré química."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "budeš studovat",
+          "ejemplo": "Budeš studovat cizí jazyky?",
+          "ejemplo_es": "¿Estudiarás idiomas extranjeros?"
+        },
+        {
+          "persona": "On/Ona (él/ella)",
+          "forma": "bude studovat",
+          "ejemplo": "Pavel bude studovat historii.",
+          "ejemplo_es": "Pavel estudiará historia."
+        },
+        {
+          "persona": "My (nosotros)",
+          "forma": "budeme studovat",
+          "ejemplo": "Budeme studovat každý den.",
+          "ejemplo_es": "Estudiaremos todos los días."
+        },
+        {
+          "persona": "Vy (vosotros)",
+          "forma": "budete studovat",
+          "ejemplo": "Budete studovat na univerzitě?",
+          "ejemplo_es": "¿Estudiaréis en la universidad?"
+        },
+        {
+          "persona": "Oni (ellos)",
+          "forma": "budou studovat",
+          "ejemplo": "Studenti budou studovat gramatiku.",
+          "ejemplo_es": "Los estudiantes estudiarán gramática."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "plán",
+      "traduccion": "plan",
+      "ipa": "/plaːn/",
+      "aprox": "plán",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "plány",
+      "ejemplo": "Můj plán je velmi jasný.",
+      "ejemplo_es": "Mi plan es muy claro."
+    },
+    {
+      "palabra": "budoucí",
+      "traduccion": "futuro (adjetivo)",
+      "ipa": "/ˈbudoutʃiː/",
+      "aprox": "budouchi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budoucí týden bude náročný.",
+      "ejemplo_es": "La próxima semana será exigente."
+    },
+    {
+      "palabra": "vysavač",
+      "traduccion": "aspiradora",
+      "ipa": "/ˈvɪsavatʃ/",
+      "aprox": "visavach",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "vysavače",
+      "ejemplo": "Nový vysavač budu používat každý den na úklid celého bytu.",
+      "ejemplo_es": "Usaré la nueva aspiradora todos los días para limpiar todo el apartamento."
+    },
+    {
+      "palabra": "kancelářská sponka",
+      "traduccion": "clip para papel",
+      "ipa": "/ˈkant͡sɛlaːrʃkaː ˈuponka/",
+      "aprox": "kantselarshka sponka",
+      "categoria": "Sustantivo",
+      "genero": "f.",
+      "plural": "kancelářské sponky",
+      "ejemplo": "Každá kancelářská sponka bude držet tyto důležité dokumenty pohromadě.",
+      "ejemplo_es": "Cada clip para papel mantendrá juntos estos documentos importantes."
+    },
+    {
+      "palabra": "odpadkový koš",
+      "traduccion": "papelera",
+      "ipa": "/ˈodpatkofkiː kosh/",
+      "aprox": "odpatkovyi kosh",
+      "categoria": "Sustantivo",
+      "genero": "m.",
+      "plural": "odpadkové koše",
+      "ejemplo": "Plný odpadkový koš budu muset brzy vyprázdnit do kontejneru.",
+      "ejemplo_es": "Tendré que vaciar pronto la papelera llena en el contenedor."
+    },
+    {
+      "palabra": "prodloužit",
+      "traduccion": "prolongar / extender",
+      "ipa": "/ˈprodloʊʒɪt/",
+      "aprox": "prodlozhitch",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Smlouvu s novým dodavatelem budu chtít prodloužit o další rok.",
+      "ejemplo_es": "Quereré prolongar el contrato con el nuevo proveedor por otro año."
+    },
+    {
+      "palabra": "přetřídit",
+      "traduccion": "reclasificar / reordenar",
+      "ipa": "/ˈpr̝ɛtr̝iːdɪt/",
+      "aprox": "przetrziditch",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Archivované složky ve skříni budu muset přetřídit během víkendu.",
+      "ejemplo_es": "Tendré que reordenar las carpetas archivadas en el armario durante el fin de semana."
+    },
+    {
+      "palabra": "pozítří",
+      "traduccion": "pasado mañana",
+      "ipa": "/ˈpozɛi̯tʃriː/",
+      "aprox": "pocheitri",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pozítří budu cestovat na pracovní konferenci do zahraničí.",
+      "ejemplo_es": "Pasado mañana viajaré a una conferencia de trabajo al extranjero."
+    },
+    {
+      "palabra": "příští týden",
+      "traduccion": "la próxima semana",
+      "ipa": "/ˈpr̝iːʃtiː ˈtɛvɛn/",
+      "aprox": "prishti tieven",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Příští týden budu podepisovat důležitou dohodu s investory.",
+      "ejemplo_es": "La próxima semana firmaré un acuerdo importante con los inversores."
+    },
+    {
+      "palabra": "do konce roku",
+      "traduccion": "para finales de año",
+      "ipa": "/do kont͡sɛ roku/",
+      "aprox": "do kontse roku",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Do konce roku budu dokončovat výstavbu nového rodinného domu.",
+      "ejemplo_es": "Para finales de año estaré terminando la construcción de la nueva casa familiar."
+    },
+    {
+      "palabra": "v dohledné době",
+      "traduccion": "en un futuro próximo",
+      "ipa": "/f dohɛdneː dobɛ/",
+      "aprox": "f dohedne dobe",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "V dohledné době budu kupovat modernější vybavení pro naši laboratoř.",
+      "ejemplo_es": "En un futuro próximo compraré equipos más modernos para nuestro laboratorio."
+    },
+    {
+      "palabra": "přehodnotit",
+      "traduccion": "reevaluar, reconsiderar",
+      "aprox": "pzhehodnotit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu muset přehodnotit svoji dosavadní strategii.",
+      "ejemplo_es": "Tendré que reconsiderar mi estrategia actual."
+    },
+    {
+      "palabra": "předpoklad",
+      "traduccion": "condición previa, supuesto",
+      "aprox": "pzhedpoklad",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "předpoklady",
+      "ejemplo": "Klíčový předpoklad úspěchu bude spočívat v dobré přípravě.",
+      "ejemplo_es": "La condición previa clave para el éxito residirá en una buena preparación."
+    },
+    {
+      "palabra": "souběžně",
+      "traduccion": "paralelamente, simultáneamente",
+      "aprox": "soubiezhnié",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tyto dva projekty budeme spouštět souběžně.",
+      "ejemplo_es": "Lanzaremos estos dos proyectos paralelamente."
+    },
+    {
+      "palabra": "zohlednit",
+      "traduccion": "tener en cuenta, considerar",
+      "aprox": "zohlednit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budoucí analýza bude muset zohlednit i vnější vlivy.",
+      "ejemplo_es": "El análisis futuro tendrá que tener en cuenta también las influencias externas."
+    },
+    {
+      "palabra": "nevyhnutelný",
+      "traduccion": "inevitabile, ineludible",
+      "aprox": "nevyhnutelni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "nevyhnutelní",
+      "ejemplo": "Tento kompromis bude pro nás nevyhnutelný.",
+      "ejemplo_es": "Este compromiso será inevitable para nosotros."
+    },
+    {
+      "palabra": "víceméně",
+      "traduccion": "más o menos, prácticamente",
+      "aprox": "vitsiemienie",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Výsledek bude víceméně odpovídat našim odhadům.",
+      "ejemplo_es": "El resultado corresponderá más o menos a nuestras estimaciones."
+    },
+    {
+      "palabra": "prozatím",
+      "traduccion": "por ahora, provisionalmente",
+      "aprox": "prozatim",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tento nouzový stav budeme udržovat prozatím.",
+      "ejemplo_es": "Mantendremos este estado de emergencia por ahora."
+    },
+    {
+      "palabra": "dosavadní",
+      "traduccion": "hasta la fecha, actual, previo",
+      "aprox": "dosavadni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "dosavadní",
+      "ejemplo": "Dosavadní praxe se bude brzy měnit.",
+      "ejemplo_es": "La práctica hasta la fecha cambiará pronto."
+    },
+    {
+      "palabra": "navzdory",
+      "traduccion": "a pesar de",
+      "aprox": "navzdori",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Navzdory všem překážkám budeme pokračovat v práci.",
+      "ejemplo_es": "A pesar de todos los obstáculos, continuaremos trabajando."
+    }
+  ],
+  "glosario_extra": {
+    "celý": {
+      "traduccion": "entero / todo",
+      "ipa": "/ˈtsɛliː/",
+      "aprox": "tseli"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Zítra budu pracovat.",
+      "es": "Mañana trabajaré.",
+      "es_alt": [
+        "Trabajaré mañana."
+      ],
+      "nota": "Futuro básico con el verbo pracovat.",
+      "nativa": "Zítra budu makat.",
+      "nativa_es": "Mañana le daré duro al trabajo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Večer budu studovat.",
+      "es": "Estudiaré por la tarde.",
+      "es_alt": [
+        "Por la tarde estudiaré."
+      ],
+      "nota": "Uso de budu con studovat.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Můj plán bude jednoduchý.",
+      "es": "Mi plan será sencillo.",
+      "es_alt": [
+        "El plan mío será simple."
+      ],
+      "nota": "Atributo en futuro usando el adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tento týden bude dlouhý.",
+      "es": "Esta semana será larga.",
+      "es_alt": [
+        "La semana será larga."
+      ],
+      "nota": "Sustantivo femenino como sujeto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Čas bude stačit.",
+      "es": "El tiempo bastará.",
+      "es_alt": [
+        "Habrá suficiente tiempo."
+      ],
+      "nota": "Expresión con el sustantivo čas.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nebudu pracovat v kanceláři.",
+      "es": "No trabajaré en la oficina.",
+      "es_alt": [
+        "No voy a trabajar en la oficina."
+      ],
+      "nota": "Negación del futuro con nebudu.",
+      "nativa": "Nebudu sedět v kanceláři.",
+      "nativa_es": "No estaré sentado en la oficina."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Schůzka bude v pondělí.",
+      "es": "La reunión será el lunes.",
+      "es_alt": [
+        "El lunes habrá reunión."
+      ],
+      "nota": "Uso del sustantivo schůzka.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tato zpráva bude důležitá.",
+      "es": "Este mensaje será importante.",
+      "es_alt": [
+        "Esta noticia será importante."
+      ],
+      "nota": "Combinación con adjetivo calificativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Projekt bude hotový brzy.",
+      "es": "El proyecto estará listo pronto.",
+      "es_alt": [
+        "Pronto terminará el proyecto."
+      ],
+      "nota": "Uso de projekt con futuro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Počítač bude zapnutý celou noc.",
+      "es": "El ordenador estará encendido toda la noche.",
+      "es_alt": [
+        "La computadora permanecerá encendida toda la noche."
+      ],
+      "nota": "Sustantivo técnico en futuro.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budeme studovat nové otázky?",
+      "es": "¿Estudiaremos nuevas preguntas?",
+      "es_alt": [
+        "¿Vamos a estudiar nuevas preguntas?"
+      ],
+      "nota": "Pregunta en plural con budeme.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budeš odpovídat na telefon?",
+      "es": "¿Contestarás al teléfono?",
+      "es_alt": [
+        "¿Vas a responder el teléfono?"
+      ],
+      "nota": "Uso de budeš con telefon.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Budoucí víkend bude skvělý.",
+      "es": "El próximo fin de semana será genial.",
+      "es_alt": [
+        "El fin de semana que viene será magnífico."
+      ],
+      "nota": "Adjetivo budoucí junto a víkend.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Naše budoucnost bude jasná.",
+      "es": "Nuestro futuro será claro.",
+      "es_alt": [
+        "El futuro nuestro será brillante."
+      ],
+      "nota": "Sustantivo abstracto budúcnost.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nebudeme mít žádné pochybnosti.",
+      "es": "No tendremos ninguna duda.",
+      "es_alt": [
+        "No nos quedará ninguna duda."
+      ],
+      "nota": "Negación plural con budeme.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Všechny úkoly budou hotové zítra.",
+      "es": "Todas las tareas estarán listas mañana.",
+      "es_alt": [
+        "Mañana se terminarán todas las tareas."
+      ],
+      "nota": "Plural completo con úkoly y zítra.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'já' (yo) el verbo trabajar en futuro",
+      "frase_con_hueco": "Zítra ___ pracovat.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "budu",
+      "solucion": "Zítra budu pracovat.",
+      "solucion_es": "Mañana trabajaré.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de budu para la primera persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'ty' (tú) el verbo estudiar en futuro",
+      "frase_con_hueco": "Večer ___ studovat.",
+      "infinitivo": "studovat",
+      "palabra_objetivo": "budeš",
+      "solucion": "Večer budeš studovat.",
+      "solucion_es": "Estudiarás por la tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de budeš para la segunda persona del singular."
+    },
+    {
+      "prompt": "Conjuga para 'my' (nosotros) el verbo trabajar en futuro",
+      "frase_con_hueco": "V pondělí ___ pracovat.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "budeme",
+      "solucion": "V pondělí budeme pracovat.",
+      "solucion_es": "Trabajaremos el lunes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de budeme para la primera persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'vy' (vosotros) el verbo estudiar en futuro",
+      "frase_con_hueco": "Zítra ___ studovat.",
+      "infinitivo": "studovat",
+      "palabra_objetivo": "budete",
+      "solucion": "Zítra budete studovat.",
+      "solucion_es": "Estudiaréis mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uso de budete para la segunda persona del plural."
+    },
+    {
+      "prompt": "Conjuga para 'oni' (ellos) el verbo trabajar en negativo en futuro",
+      "frase_con_hueco": "Oni ___ pracovat v neděli.",
+      "infinitivo": "pracovat",
+      "palabra_objetivo": "nebudou",
+      "solucion": "Oni nebudou pracovat v neděli.",
+      "solucion_es": "Ellos no trabajarán el domingo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con nebudou para la tercera persona del plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Budu pracovat zítra.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nebudu pracovat zítra.",
+      "solucion_es": "No trabajaré mañana.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade el prefijo ne- al auxiliar budu.",
+      "version_nativa": "Zítra pracovat nebudu.",
+      "version_nativa_es": "Mañana no trabajaré."
+    },
+    {
+      "base": "Budeš studovat večer.",
+      "orden": "Cambia la frase a la persona 'my' (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Budeme studovat večer.",
+      "solucion_es": "Estudiaremos por la tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de budeš a budeme.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Projekt bude hotový.",
+      "orden": "Cambia la frase a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Projekt nebude hotový.",
+      "solucion_es": "El proyecto no estará listo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo byť en futuro se niega como nebude.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Zítra budu studovat.",
+      "orden": "Transforma la frase en pregunta.",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Budeš zítra studovat?",
+      "solucion_es": "¿Estudiarás mañana?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión o cambio a segunda persona al preguntar.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma del futuro:",
+      "pasos": [
+        {
+          "prompt_es": "Trabajaré mañana.",
+          "pista_es": "já (pracovat)",
+          "solucion": "Zítra budu pracovat.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Trabajarás mañana?",
+          "pista_es": "ty (pracovat)",
+          "solucion": "Budeš zítra pracovat?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "No trabajaremos mañana.",
+          "pista_es": "my (pracovat) negativo",
+          "solucion": "Zítra nebudeme pracovat.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Ellos trabajarán mañana.",
+          "pista_es": "oni (pracovat)",
+          "solucion": "Zítra budou pracovat.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Organizando los planes de trabajo y estudio para la próxima semana con un colega.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que trabajarás mañana.",
+        "keywords": [
+          "zítra",
+          "budu",
+          "pracovat"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Pregunta si la reunión será el lunes.",
+        "keywords": [
+          "schůzka",
+          "bude",
+          "pondělí"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que el proyecto estará listo.",
+        "keywords": [
+          "projekt",
+          "bude",
+          "hotový"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Co budeš dělat zítra?",
+    "turnos_locales": [
+      "Zítra budu pracovat v kanceláři.",
+      "Schůzka bude v pondělí.",
+      "Projekt bude hotový včas."
+    ],
+    "ejemplo_nativo": "Zítra budu celý den pracovat v kanceláři a večer budu studovat.",
+    "ejemplo_nativo_es": "Mañana trabajaré todo el día en la oficina y por la tarde estudiaré."
+  },
+  "nodos": [
+    {
+      "id": "cs-u37-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u37-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u37-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u37-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u37-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Organizando los planes de trabajo y estudio para la próxima semana con un colega.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que trabajarás mañana.",
+            "keywords": [
+              "zítra",
+              "budu",
+              "pracovat"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Pregunta si la reunión será el lunes.",
+            "keywords": [
+              "schůzka",
+              "bude",
+              "pondělí"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que el proyecto estará listo.",
+            "keywords": [
+              "projekt",
+              "bude",
+              "hotový"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Co budeš dělat zítra?",
+        "turnos_locales": [
+          "Zítra budu pracovat v kanceláři.",
+          "Schůzka bude v pondělí.",
+          "Projekt bude hotový včas."
+        ],
+        "ejemplo_nativo": "Zítra budu celý den pracovat v kanceláři a večer budu studovat.",
+        "ejemplo_nativo_es": "Mañana trabajaré todo el día en la oficina y por la tarde estudiaré."
+      }
+    }
+  ]
+}

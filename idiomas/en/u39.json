@@ -1,0 +1,738 @@
+{
+  "id": "en-u39",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 39: Pasado continuo y contexto",
+  "titulo_i18n": {
+    "es": "Unidad 39: Pasado continuo y contexto",
+    "en": "Unit 39: Past Continuous and Context",
+    "cs": "Jednotka 39: Minulý průběhový čas a kontext"
+  },
+  "descripcion": "Aprende a narrar escenas de fondo interrumpidas por un hecho puntual.",
+  "descripcion_i18n": {
+    "es": "Aprende a narrar escenas de fondo interrumpidas por un hecho puntual.",
+    "en": "Learn to narrate background scenes interrupted by a specific event.",
+    "cs": "Naučte se vyprávět pozadí scén přerušených konkrétní událostí."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El pasado continuo se forma con 'was/were' seguido del verbo principal con la terminación '-ing'. Se usa para describir una acción larga que estaba ocurriendo cuando otra acción más corta la interrumpió (conectadas frecuentemente con 'while' y 'when').",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación básica del pasado continuo",
+        "formula": "Sujeto + was/were + verbo-ing",
+        "ejemplos": [
+          "I was reading a book. (Estaba leyendo un libro.)",
+          "They were working hard. (Ellos estaban trabajando duro.)"
+        ],
+        "excepcion": "I, he, she, it usan 'was'; you, we, they usan 'were'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Interrupciones con 'when'",
+        "formula": "Pasado continuo + when + pasado simple",
+        "ejemplos": [
+          "I was sleeping when the phone rang. (Estaba durmiendo cuando sonó el teléfono.)",
+          "She was cooking when he arrived. (Ella estaba cocinando cuando él llegó.)"
+        ],
+        "excepcion": "La acción puntual que interrumpe va siempre en pasado simple."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Acciones paralelas con 'while'",
+        "formula": "While + pasado continuo, pasado continuo",
+        "ejemplos": [
+          "While I was reading, she was writing. (Mientras yo leía, ella escribía.)",
+          "He was driving while listening to music. (Él conducía mientras escuchaba música.)"
+        ],
+        "excepcion": "Se usa 'while' para dos acciones que ocurren al mismo tiempo en el pasado."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "while",
+        "funcion": "mientras",
+        "uso": "While I was working, the lights went out."
+      },
+      {
+        "palabra": "when",
+        "funcion": "cuando",
+        "uso": "I was walking when it started to rain."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "to work",
+      "traduccion": "trabajar",
+      "tiempo": "Pasado continuo",
+      "formas": [
+        {
+          "persona": "I / he / she / it",
+          "forma": "was working",
+          "ejemplo": "I was working late last night.",
+          "ejemplo_es": "Estuve trabajando hasta tarde anoche."
+        },
+        {
+          "persona": "you / we / they",
+          "forma": "were working",
+          "ejemplo": "They were working in the garden.",
+          "ejemplo_es": "Ellos estaban trabajando en el jardín."
+        }
+      ]
+    },
+    {
+      "infinitivo": "to sleep",
+      "traduccion": "dormir",
+      "tiempo": "Pasado continuo",
+      "formas": [
+        {
+          "persona": "I / he / she / it",
+          "forma": "was sleeping",
+          "ejemplo": "She was sleeping when I called.",
+          "ejemplo_es": "Ella estaba durmiendo cuando llamé."
+        },
+        {
+          "persona": "you / we / they",
+          "forma": "were sleeping",
+          "ejemplo": "We were sleeping peacefully.",
+          "ejemplo_es": "Estábamos durmiendo pacíficamente."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "storm",
+      "traduccion": "tormenta",
+      "ipa": "/stɔːm/",
+      "aprox": "stóm",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "storms",
+      "ejemplo": "A heavy storm started during the night.",
+      "ejemplo_es": "Una fuerte tormenta comenzó durante la noche."
+    },
+    {
+      "palabra": "noise",
+      "traduccion": "ruido",
+      "ipa": "/nɔɪz/",
+      "aprox": "nóiz",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "noises",
+      "ejemplo": "I heard a strange noise outside.",
+      "ejemplo_es": "Escuché un ruido extraño afuera."
+    },
+    {
+      "palabra": "heavy",
+      "traduccion": "pesado",
+      "ipa": "/ˈhevi/",
+      "aprox": "hévi",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "There was heavy traffic on the road.",
+      "ejemplo_es": "Había tráfico pesado en la carretera."
+    },
+    {
+      "palabra": "traffic",
+      "traduccion": "tráfico",
+      "ipa": "/ˈtræfɪk/",
+      "aprox": "tráfik",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Traffic was moving slowly.",
+      "ejemplo_es": "El tráfico avanzaba lentamente."
+    },
+    {
+      "palabra": "crowd",
+      "traduccion": "multitud",
+      "ipa": "/kraʊd/",
+      "aprox": "cráud",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "crowds",
+      "ejemplo": "A large crowd was gathering.",
+      "ejemplo_es": "Una gran multitud se estaba reuniendo."
+    },
+    {
+      "palabra": "blueprint",
+      "traduccion": "plano, anteproyecto",
+      "ipa": "/ˈbluːˌprɪnt/",
+      "aprox": "BLU-print",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "blueprints",
+      "ejemplo": "They were examining the architectural blueprint when the power outage suddenly occurred.",
+      "ejemplo_es": "Ellos estaban examinando el plano arquitectónico cuando de repente ocurrió el corte de luz."
+    },
+    {
+      "palabra": "strobe",
+      "traduccion": "luz estroboscópica",
+      "ipa": "/strəʊb/",
+      "aprox": "stroub",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "strobes",
+      "ejemplo": "The emergency strobe was flashing intermittently as the rescue team approached the wreck.",
+      "ejemplo_es": "La luz estroboscópica de emergencia parpadeaba intermitentemente mientras el equipo de rescate se acercaba al resto."
+    },
+    {
+      "palabra": "flicker",
+      "traduccion": "parpadear, parpadeo",
+      "ipa": "/ˈflɪk.ə(r)/",
+      "aprox": "FLI-ka",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The fluorescent tube was beginning to flicker right before the entire office went dark.",
+      "ejemplo_es": "El tubo fluorescente estaba empezando a parpadear justo antes de que toda la oficina se quedara a oscuras."
+    },
+    {
+      "palabra": "pendulum",
+      "traduccion": "péndulo",
+      "ipa": "/ˈpen.djʊ.ləm/",
+      "aprox": "PEN-diu-lam",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "pendulums",
+      "ejemplo": "The grand antique clock was swinging its heavy pendulum while midnight approached.",
+      "ejemplo_es": "El gran reloj antiguo estaba balanceando su pesado péndulo mientras se acercaba la medianoche."
+    },
+    {
+      "palabra": "wiretap",
+      "traduccion": "escucha telefónica, grabar ilegalmente",
+      "ipa": "/ˈwaɪə.tæp/",
+      "aprox": "WAI-a-tap",
+      "categoria": "Sustantivo",
+      "genero": "",
+      "plural": "wiretaps",
+      "ejemplo": "Detectives were monitoring the illegal wiretap when the informant suddenly hung up.",
+      "ejemplo_es": "Los detectives estaban vigilando la escucha telefónica ilegal cuando el informante colgó de repente."
+    },
+    {
+      "palabra": "intermittent",
+      "traduccion": "intermitente",
+      "ipa": "/ˌɪn.təˈmɪt.ənt/",
+      "aprox": "in-ta-MI-tant",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "An intermittent drizzle was soaking the pavement while the marchers were advancing.",
+      "ejemplo_es": "Una llovizna intermitente estaba empapando el pavimento mientras los manifestantes avanzaban."
+    },
+    {
+      "palabra": "interrupt",
+      "traduccion": "interrumpir",
+      "ipa": "/ˌɪn.təˈrʌpt/",
+      "aprox": "in-ta-rapt",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "I want to interrupt you while you are explaining the project.",
+      "ejemplo_es": "Quiero interrumpirte mientras estás explicando el proyecto."
+    },
+    {
+      "palabra": "distracted",
+      "traduccion": "distraído",
+      "ipa": "/dɪˈstræk.tɪd/",
+      "aprox": "dis-strak-tid",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "She was feeling totally distracted because the music was playing too loudly.",
+      "ejemplo_es": "Ella se sentía totalmente distraída porque la música estaba sonando demasiado alta."
+    },
+    {
+      "palabra": "subtle",
+      "traduccion": "sutil",
+      "ipa": "/ˈsʌt.əl/",
+      "aprox": "sat-el",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "There was a subtle change in the atmosphere while the teacher was speaking.",
+      "ejemplo_es": "Hubo un cambio sutil en el ambiente mientras el profesor estaba hablando."
+    },
+    {
+      "palabra": "all of a sudden",
+      "traduccion": "de la nada / de repente",
+      "ipa": "/ɔːl əv ə ˈsʌd.ən/",
+      "aprox": "ol ov a sad-en",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "The children were playing in the garden when all of a sudden the lights went out.",
+      "ejemplo_es": "Los niños estaban jugando en el jardín cuando de repente se apagaron las luces."
+    },
+    {
+      "palabra": "hesitate",
+      "traduccion": "vacilar / dudar",
+      "ipa": "/ˈhez.ɪ.teɪt/",
+      "aprox": "hez-i-teit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "You should not hesitate to ask questions while the presentation is running.",
+      "ejemplo_es": "No deberías dudar en hacer preguntas mientras la presentación está en marcha."
+    }
+  ],
+  "glosario_extra": {
+    "lights": {
+      "traduccion": "luces",
+      "ipa": "/laɪts/",
+      "aprox": "láits"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Meanwhlie, the storm was getting worse.",
+      "es": "Mientras tanto, la tormenta estaba empeorando.",
+      "es_alt": [
+        "A su vez, empeoraba la tormenta."
+      ],
+      "nota": "Uso de meanwhile con pasado continuo.",
+      "nativa": "Meanwhile, the storm was worsening.",
+      "nativa_es": "Mientras tanto, la tormenta iba a peor."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "She was looking out of the window.",
+      "es": "Ella estaba mirando por la ventana.",
+      "es_alt": [
+        "Miraba a través de la ventana."
+      ],
+      "nota": "Estructura básica was + -ing.",
+      "nativa": "She was peering out the window.",
+      "nativa_es": "Estaba asomada a la ventana."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "The streets were very quiet.",
+      "es": "Las calles estaban muy silenciosas.",
+      "es_alt": [
+        "Había mucho silencio en las calles."
+      ],
+      "nota": "Contexto estático de fondo.",
+      "nativa": "The streets were completely silent.",
+      "nativa_es": "Las calles estaban totalmente silenciosas."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Traffic was moving slowly.",
+      "es": "El tráfico avanzaba lentamente.",
+      "es_alt": [
+        "La circulación iba despacio."
+      ],
+      "nota": "Acción en desarrollo.",
+      "nativa": "Traffic was crawling.",
+      "nativa_es": "El tráfico iba a vuelta de rueda."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "People were walking down the street.",
+      "es": "La gente estaba caminando por la calle.",
+      "es_alt": [
+        "La gente caminaba por la calle."
+      ],
+      "nota": "Plural con were.",
+      "nativa": "People were strolling down the street.",
+      "nativa_es": "La gente paseaba por la calle."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Suddenly, the lights went out while I was working.",
+      "es": "De repente, las luces se apagaron mientras yo estaba trabajando.",
+      "es_alt": [
+        "Se fue la luz de repente mientras trabajaba."
+      ],
+      "nota": "Interrupción con pasado simple.",
+      "nativa": "All of a sudden, the lights cut out while I was working.",
+      "nativa_es": "De repente se cortó la luz mientras curraba."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "She was cooking dinner when the phone rang.",
+      "es": "Ella estaba cocinando la cena cuando sonó el teléfono.",
+      "es_alt": [
+        "Cocinaba la cena cuando sonó el teléfono."
+      ],
+      "nota": "Acción larga interrumpida por llamada.",
+      "nativa": "She was fixing dinner when her phone started ringing.",
+      "nativa_es": "Estaba preparando la cena cuando le sonó el móvil."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "He was fixing his computer when the noise started.",
+      "es": "Él estaba arreglando su ordenador cuando empezó el ruido.",
+      "es_alt": [
+        "Reparaba su ordenador al empezar el ruido."
+      ],
+      "nota": "Uso de when para hecho puntual.",
+      "nativa": "He was tinkering with his PC when the noise kicked off.",
+      "nativa_es": "Estaba trasteando con el PC cuando empezó el escándalo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "A large crowd was gathering outside the office.",
+      "es": "Una gran multitud se estaba reuniendo fuera de la oficina.",
+      "es_alt": [
+        "Se juntaba mucha gente a las puertas de la oficina."
+      ],
+      "nota": "Contexto de escena exterior.",
+      "nativa": "A big crowd was massing outside the office.",
+      "nativa_es": "Se estaba aglomerando mucha gente fuera de la oficina."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "My phone was ringing while I was reading a message.",
+      "es": "Mi teléfono estaba sonando mientras yo leía un mensaje.",
+      "es_alt": [
+        "Sonaba el móvil mientras leía un mensaje."
+      ],
+      "nota": "Combinación de continuo y continuo.",
+      "nativa": "My phone was buzzing while I was checking a text.",
+      "nativa_es": "El móvil me vibraba mientras miraba un mensaje."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "While they were listening to music, we were preparing dinner.",
+      "es": "Mientras ellos estaban escuchando música, nosotros estábamos preparando la cena.",
+      "es_alt": [
+        "Mientras escuchaban música, preparábamos la cena."
+      ],
+      "nota": "Acciones paralelas.",
+      "nativa": "While they jammed to music, we whipped up dinner.",
+      "nativa_es": "Mientras escuchaban música, preparamos rapidito la cena."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Everyone was dancing at the party when the storm hit.",
+      "es": "Todos estaban bailando en la fiesta cuando azotó la tormenta.",
+      "es_alt": [
+        "Bailaban todos en la fiesta al llegar la tormenta."
+      ],
+      "nota": "Clímax de relato con storm.",
+      "nativa": "The whole party was dancing when the storm struck.",
+      "nativa_es": "Toda la fiesta estaba bailando cuando pegó la tormenta."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "She was writing a message in the kitchen while he was sleeping.",
+      "es": "Ella estaba escribiendo un mensaje en la cocina mientras él estaba durmiendo.",
+      "es_alt": [
+        "Escribía un mensaje en la cocina mientras él dormía."
+      ],
+      "nota": "Dos acciones simultáneas en la casa.",
+      "nativa": "She was typing a text in the kitchen while he was fast asleep.",
+      "nativa_es": "Estaba escribiendo un mensaje en la cocina mientras él dormía plácidamente."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Meanwhile, heavy traffic was blocking the main street.",
+      "es": "Mientras tanto, el tráfico pesado estaba bloqueando la calle principal.",
+      "es_alt": [
+        "A la vez, la circulación densa bloqueaba la calle principal."
+      ],
+      "nota": "Conector temporal avanzado.",
+      "nativa": "Meanwhile, heavy traffic clogged the main drag.",
+      "nativa_es": "Mientras tanto, el tráfico denso atascó la calle principal."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "I was looking out of the window while the noise was getting louder.",
+      "es": "Yo estaba mirando por la ventana mientras el ruido se hacía más fuerte.",
+      "es_alt": [
+        "Miraba por la ventana mientras aumentaba el ruido."
+      ],
+      "nota": "Sensación de progresión auditiva.",
+      "nativa": "I was gazing out the window as the noise escalated.",
+      "nativa_es": "Miraba por la ventana mientras el ruido iba a más."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "They were working in the office when suddenly the power went out.",
+      "es": "Ellos estaban trabajando en la oficina cuando de repente se fue la luz.",
+      "es_alt": [
+        "Trabajaban en la oficina cuando de pronto se cortó el suministro."
+      ],
+      "nota": "Cierre narrativo perfecto.",
+      "nativa": "They were grinding away at the office when out of nowhere the power died.",
+      "nativa_es": "Estaban dándole al curro en la oficina cuando de la nada se fue la luz."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'I' en pasado continuo ('trabajar')",
+      "frase_con_hueco": "I ___ working when you called.",
+      "infinitivo": "to work",
+      "palabra_objetivo": "was",
+      "solucion": "I was working when you called.",
+      "solucion_es": "Estaba trabajando cuando llamaste.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con I se usa 'was'."
+    },
+    {
+      "prompt": "Conjuga para 'they' en pasado continuo ('dormir')",
+      "frase_con_hueco": "They ___ sleeping during the storm.",
+      "infinitivo": "to sleep",
+      "palabra_objetivo": "were",
+      "solucion": "They were sleeping during the storm.",
+      "solucion_es": "Ellos estaban durmiendo durante la tormenta.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con they se usa 'were'."
+    },
+    {
+      "prompt": "Completa el pasado continuo con 'she' ('cocinar')",
+      "frase_con_hueco": "She ___ cooking dinner.",
+      "infinitivo": "to cook",
+      "palabra_objetivo": "was cooking",
+      "solucion": "She was cooking dinner.",
+      "solucion_es": "Ella estaba cocinando la cena.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Estructura was + verbo-ing."
+    },
+    {
+      "prompt": "Completa con 'we' en pasado continuo ('escuchar')",
+      "frase_con_hueco": "We ___ listening to music.",
+      "infinitivo": "to listen",
+      "palabra_objetivo": "were listening",
+      "solucion": "We were listening to music.",
+      "solucion_es": "Estábamos escuchando música.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Con we se emplea 'were'."
+    },
+    {
+      "prompt": "Completa con 'he' en pasado continuo ('arreglar')",
+      "frase_con_hueco": "He ___ fixing his computer.",
+      "infinitivo": "to fix",
+      "palabra_objetivo": "was fixing",
+      "solucion": "He was fixing his computer.",
+      "solucion_es": "Él estaba arreglando su ordenador.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular usa 'was'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "I was working in the office.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "I was not working in the office.",
+      "solucion_es": "Yo no estaba trabajando en la oficina.",
+      "soluciones_alternativas": [
+        "I wasn't working in the office."
+      ],
+      "nota_gramatical": "Se añade 'not' tras was/were.",
+      "version_nativa": "I wasn't working at the office.",
+      "version_nativa_es": "No estaba currando en la oficina."
+    },
+    {
+      "base": "They were sleeping when it happened.",
+      "orden": "Cambia a interrogativa",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Were they sleeping when it happened?",
+      "solucion_es": "¿Estaban durmiendo cuando sucedió?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión de sujeto y verbo to be.",
+      "version_nativa": "Were they asleep when it went down?",
+      "version_nativa_es": "¿Estaban dormidos cuando pasó?"
+    },
+    {
+      "base": "She was cooking dinner.",
+      "orden": "Cambia el sujeto a 'we'",
+      "etiqueta": "Cambio de sujeto",
+      "solucion": "We were cooking dinner.",
+      "solucion_es": "Nosotros estábamos preparando la cena.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El auxiliar cambia de was a were.",
+      "version_nativa": "We were cooking dinner.",
+      "version_nativa_es": "Estábamos preparando la cena."
+    },
+    {
+      "base": "He was looking out of the window.",
+      "orden": "Cambia a negativo",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "He was not looking out of the window.",
+      "solucion_es": "Él no estaba mirando por la ventana.",
+      "soluciones_alternativas": [
+        "He wasn't looking out of the window."
+      ],
+      "nota_gramatical": "Negación directa con wasn't.",
+      "version_nativa": "He wasn't looking out the window.",
+      "version_nativa_es": "No estaba mirando por la ventana."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo estaba trabajando.",
+          "pista_es": "trabajar (I)",
+          "solucion": "I was working",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros estábamos trabajando.",
+          "pista_es": "cambiar a we",
+          "solucion": "We were working",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros no estábamos trabajando.",
+          "pista_es": "negativo",
+          "solucion": "We were not working",
+          "soluciones_alternativas": [
+            "We weren't working"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "¿Estabais trabajando vosotros?",
+          "pista_es": "interrogativo you",
+          "solucion": "Were you working?",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás charlando con un compañero sobre lo que estabais haciendo anoche cuando empezó la gran tormenta.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explica qué estabas haciendo cuando empezó la tormenta.",
+        "keywords": [
+          "was",
+          "storm",
+          "when"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona qué hacía otra persona mientras tanto.",
+        "keywords": [
+          "meanwhile",
+          "were",
+          "cooking"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Describe el ruido o la situación en la calle.",
+        "keywords": [
+          "noise",
+          "street",
+          "traffic"
+        ]
+      }
+    ],
+    "pregunta_inicial": "What were you doing when the storm started last night?",
+    "turnos_locales": [
+      "I was working on my computer when suddenly the power went out.",
+      "Meanwhile, my family was cooking dinner in the kitchen.",
+      "Yes, the noise outside on the street was really loud!"
+    ],
+    "ejemplo_nativo": "I was reading a book by the window when the storm hit, and suddenly the streets were completely empty.",
+    "ejemplo_nativo_es": "Estaba leyendo un libro junto a la ventana cuando azotó la tormenta, y de repente las calles se quedaron completamente vacías."
+  },
+  "nodos": [
+    {
+      "id": "en-u39-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "en-u39-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "en-u39-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "en-u39-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "en-u39-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás charlando con un compañero sobre lo que estabais haciendo anoche cuando empezó la gran tormenta.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explica qué estabas haciendo cuando empezó la tormenta.",
+            "keywords": [
+              "was",
+              "storm",
+              "when"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona qué hacía otra persona mientras tanto.",
+            "keywords": [
+              "meanwhile",
+              "were",
+              "cooking"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Describe el ruido o la situación en la calle.",
+            "keywords": [
+              "noise",
+              "street",
+              "traffic"
+            ]
+          }
+        ],
+        "pregunta_inicial": "What were you doing when the storm started last night?",
+        "turnos_locales": [
+          "I was working on my computer when suddenly the power went out.",
+          "Meanwhile, my family was cooking dinner in the kitchen.",
+          "Yes, the noise outside on the street was really loud!"
+        ],
+        "ejemplo_nativo": "I was reading a book by the window when the storm hit, and suddenly the streets were completely empty.",
+        "ejemplo_nativo_es": "Estaba leyendo un libro junto a la ventana cuando azotó la tormenta, y de repente las calles se quedaron completamente vacías."
+      }
+    }
+  ]
+}

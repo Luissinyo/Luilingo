@@ -1,0 +1,654 @@
+{
+  "id": "fr-u41",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 41: Subjonctif présent I: necesidad y deseo",
+  "titulo_i18n": {
+    "es": "Unidad 41: Subjonctif présent I: necesidad y deseo",
+    "en": "Unit 41: Present Subjunctive I: necessity and desire",
+    "cs": "Jednotka 41: Přítomný subjektiv I: nutnost a přání"
+  },
+  "descripcion": "Aprende a expresar necesidad y deseo usando las estructuras de subjuntivo en francés.",
+  "descripcion_i18n": {
+    "es": "Aprende a expresar necesidad y deseo usando las estructuras de subjuntivo en francés.",
+    "en": "Learn to express necessity and desire using French subjunctive structures.",
+    "cs": "Naučte se vyjadřovat nutnost a přání pomocí francouzského konjunktivu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El subjuntivo en francés se usa tras expresiones de voluntad, deseo, necesidad u obligación (como 'il faut que' o 'je veux que'). Se introduce habitualmente con la conjunción 'que' seguida del sujeto y el verbo conjugado.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Obligación impersonal con 'il faut que'",
+        "formula": "Il faut que + sujeto + verbo en subjonctif",
+        "ejemplos": [
+          "Il faut que tu partes tôt. (Es necesario que te vayas temprano.)",
+          "Il faut qu'il vienne maintenant. (Es necesario que él venga ahora.)"
+        ],
+        "excepcion": "La contracción 'que' pasa a 'qu'' ante vocal o h muda."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Deseo personal con 'je veux que'",
+        "formula": "Je veux que + sujeto + verbo en subjonctif",
+        "ejemplos": [
+          "Je veux que tu finisses ton travail. (Quiero que termines tu trabajo.)",
+          "Je veux qu'elle comprenne la situation. (Quiero que ella entienda la situación.)"
+        ],
+        "excepcion": "Los verbos irregulares como 'venir' o 'prendre' cambian su raíz en el subjuntivo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Deseo cortés con 'j'aimerais que'",
+        "formula": "J'aimerais que + sujeto + verbo en subjonctif",
+        "ejemplos": [
+          "J'aimerais que tu m'aides ce soir. (Me gustaría que me ayudaras esta noche.)",
+          "J'aimerais qu'ils réussissent l'examen. (Me gustaría que ellos aprobaran el examen.)"
+        ],
+        "excepcion": "Se emplea el condicional del verbo aimer seguido de que y subjuntivo para suavizar la petición."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "afin que",
+        "funcion": "para que / con el fin de que",
+        "uso": "Il travaille dur afin qu'il réussisse."
+      },
+      {
+        "palabra": "avant que",
+        "funcion": "antes de que",
+        "uso": "Pars avant qu'il ne pleuve."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "falloir",
+      "traduccion": "ser necesario",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Il (él/ello)",
+          "forma": "il faut",
+          "ejemplo": "Il faut partir.",
+          "ejemplo_es": "Es necesario partir."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vouloir",
+      "traduccion": "querer",
+      "tiempo": "Presente",
+      "formas": [
+        {
+          "persona": "Je (yo)",
+          "forma": "je veux",
+          "ejemplo": "Je veux réussir.",
+          "ejemplo_es": "Quiero triunfar."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "la nécessité",
+      "traduccion": "la necesidad",
+      "ipa": "/la ne.se.si.te/",
+      "aprox": "la nesesité",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les nécessités",
+      "ejemplo": "Comprendre la nécessité est important.",
+      "ejemplo_es": "Comprender la necesidad es importante."
+    },
+    {
+      "palabra": "le souhait",
+      "traduccion": "el deseo",
+      "ipa": "/lə swɛ/",
+      "aprox": "le sué",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les souhaits",
+      "ejemplo": "Réaliser le souhait est important.",
+      "ejemplo_es": "Cumplir el deseo es importante."
+    },
+    {
+      "palabra": "exiger",
+      "traduccion": "exigir",
+      "ipa": "/ɛɡ.zi.ʒe/",
+      "aprox": "egsigé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ils doivent exiger plus de rigueur.",
+      "ejemplo_es": "Ellos deben exigir más rigor."
+    },
+    {
+      "palabra": "impératif",
+      "traduccion": "imperativo",
+      "ipa": "/ɛ̃.pe.ʁa.tif/",
+      "aprox": "inperatif",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "impératifs",
+      "ejemplo": "Ce critère est impératif.",
+      "ejemplo_es": "Este criterio es imperativo."
+    },
+    {
+      "palabra": "la volonté",
+      "traduccion": "la voluntad",
+      "ipa": "/la vɔ.lɔ̃.te/",
+      "aprox": "la volonté",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les volontés",
+      "ejemplo": "La volonté de réussir est clé.",
+      "ejemplo_es": "La voluntad de triunfar es clave."
+    },
+    {
+      "palabra": "nécessaire",
+      "traduccion": "necesario",
+      "ipa": "/ne.se.sɛʁ/",
+      "aprox": "nesesér",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "nécessaires",
+      "ejemplo": "C'est un outil nécessaire.",
+      "ejemplo_es": "Es una herramienta necesaria."
+    },
+    {
+      "palabra": "explicite",
+      "traduccion": "explícito",
+      "ipa": "/ɛks.pli.sit/",
+      "aprox": "eksplisit",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "explicites",
+      "ejemplo": "Le message est explicite.",
+      "ejemplo_es": "El mensaje es explícito."
+    },
+    {
+      "palabra": "ambitieux",
+      "traduccion": "ambicioso",
+      "ipa": "/ɑ̃.bi.sjø/",
+      "aprox": "anbisió",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "ambitieux",
+      "ejemplo": "C'est un projet ambitieux.",
+      "ejemplo_es": "Es un proyecto ambicioso."
+    },
+    {
+      "palabra": "exaucer",
+      "traduccion": "cumplir (un deseo)",
+      "ipa": "/ɛɡ.zo.se/",
+      "aprox": "egsosé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dieu peut exaucer ce vœu.",
+      "ejemplo_es": "Dios puede cumplir este deseo."
+    },
+    {
+      "palabra": "fondamental",
+      "traduccion": "fundamental",
+      "ipa": "/fɔ̃.da.mɑ̃.tal/",
+      "aprox": "fondamantal",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "fondamentaux",
+      "ejemplo": "C'est un point fondamental.",
+      "ejemplo_es": "Es un punto fundamental."
+    },
+    {
+      "palabra": "strictement",
+      "traduccion": "estrictamente",
+      "ipa": "/stʁikt.mɑ̃/",
+      "aprox": "striktmán",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "C'est strictement interdit.",
+      "ejemplo_es": "Está estrictamente prohibido."
+    },
+    {
+      "palabra": "décisif",
+      "traduccion": "decisivo",
+      "ipa": "/de.si.zif/",
+      "aprox": "desizif",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "décisifs",
+      "ejemplo": "Ce moment est décisif.",
+      "ejemplo_es": "Este momento es decisivo."
+    }
+  ],
+  "glosario_extra": {
+    "dossier": {
+      "traduccion": "expediente",
+      "ipa": "/dɔ.sje/",
+      "aprox": "dosié"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Il faut que tu viennes.",
+      "es": "Es necesario que vengas.",
+      "es_alt": [
+        "Hace falta que vengas."
+      ],
+      "nota": "Uso de 'il faut que' con subjuntivo.",
+      "nativa": "Faut que tu viennes.",
+      "nativa_es": "Hay que vengas (coloquial)."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut qu'il parte maintenant.",
+      "es": "Es necesario que él se vaya ahora.",
+      "es_alt": [
+        "Hace falta que se marche ahora."
+      ],
+      "nota": "Elisión de que ante vocal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut que nous soyons prêts.",
+      "es": "Es necesario que estemos listos.",
+      "es_alt": [
+        "Hace falta que estemos preparados."
+      ],
+      "nota": "Subjuntivo de être para la primera persona del plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut que vous fassiez attention.",
+      "es": "Es necesario que prestéis atención.",
+      "es_alt": [
+        "Hace falta que tengáis cuidado."
+      ],
+      "nota": "Subjuntivo irregular del verbo faire.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il faut qu'elles aient le dossier.",
+      "es": "Es necesario que ellas tengan el expediente.",
+      "es_alt": [
+        "Hace falta que tengan el documento."
+      ],
+      "nota": "Subjuntivo del verbo avoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux que tu finisses ton travail.",
+      "es": "Quiero que termines tu trabajo.",
+      "es_alt": [
+        "Deseo que acabes tu labor."
+      ],
+      "nota": "Expresión de deseo directo con 'je veux que'.",
+      "nativa": "Je veux que tu finisses ton boulot.",
+      "nativa_es": "Quiero que acabes tu curro."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux qu'il comprenne la situation.",
+      "es": "Quiero que él entienda la situación.",
+      "es_alt": [
+        "Deseo que comprenda el panorama."
+      ],
+      "nota": "Verbo comprendre en subjuntivo presente.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux que nous partions ensemble.",
+      "es": "Quiero que nos vayamos juntos.",
+      "es_alt": [
+        "Deseo que partamos juntos."
+      ],
+      "nota": "Subjuntivo de partir para nous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux que vous sachiez la vérité.",
+      "es": "Quiero que sepáis la verdad.",
+      "es_alt": [
+        "Deseo que conozcáis la verdad."
+      ],
+      "nota": "Subjuntivo irregular del verbo savoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je veux qu'ils réussissent l'examen.",
+      "es": "Quiero que ellos aprueben el examen.",
+      "es_alt": [
+        "Deseo que tengan éxito en la prueba."
+      ],
+      "nota": "Verbo réussir en subjuntivo plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais que tu m'aides ce soir.",
+      "es": "Me gustaría que me ayudaras esta noche.",
+      "es_alt": [
+        "Desearía que me echaras una mano esta noche."
+      ],
+      "nota": "Condicional + subjuntivo para cortesía.",
+      "nativa": "J'aimerais bien que tu m'aides ce soir.",
+      "nativa_es": "Me encantaría que me ayudaras esta noche."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais qu'elle vienne à la réunion.",
+      "es": "Me gustaría que ella viniera a la reunión.",
+      "es_alt": [
+        "Desearía que asistiera al encuentro."
+      ],
+      "nota": "Subjuntivo de venir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais que nous ayons plus de temps.",
+      "es": "Me gustaría que tuviéramos más tiempo.",
+      "es_alt": [
+        "Desearía que dispusiéramos de más tiempo."
+      ],
+      "nota": "Subjuntivo de avoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais que vous puissiez m'accompagner.",
+      "es": "Me gustaría que pudierais acompañarme.",
+      "es_alt": [
+        "Desearía que me acompañarais."
+      ],
+      "nota": "Subjuntivo de pouvoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais qu'ils soient plus ponctuels.",
+      "es": "Me gustaría que ellos fueran más puntuales.",
+      "es_alt": [
+        "Desearía que llegasen más a tiempo."
+      ],
+      "nota": "Subjuntivo de être.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'aimerais que ce projet soit un succès.",
+      "es": "Me gustaría que este proyecto sea un éxito.",
+      "es_alt": [
+        "Desearía que este proyecto triunfase."
+      ],
+      "nota": "Estructura avanzada con sujeto inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'tu' ('vengas')",
+      "frase_con_hueco": "Il faut que tu ___ tôt.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "viennes",
+      "solucion": "Il faut que tu viennes tôt.",
+      "solucion_es": "Es necesario que vengas temprano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El verbo venir cambia su radical en subjuntivo."
+    },
+    {
+      "prompt": "Conjuga para 'il' ('venga')",
+      "frase_con_hueco": "Il faut qu'il ___ maintenant.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "vienne",
+      "solucion": "Il faut qu'il vienne maintenant.",
+      "solucion_es": "Es necesario que él venga ahora.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular en subjuntivo."
+    },
+    {
+      "prompt": "Conjuga para 'tu' ('termines')",
+      "frase_con_hueco": "Je veux que tu ___ ton travail.",
+      "infinitivo": "finir",
+      "palabra_objetivo": "finisses",
+      "solucion": "Je veux que tu finisses ton travail.",
+      "solucion_es": "Quiero que termines tu trabajo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbos del segundo grupo añaden -iss- en subjuntivo."
+    },
+    {
+      "prompt": "Conjuga para 'nous' ('tengamos')",
+      "frase_con_hueco": "J'aimerais que nous ___ plus de temps.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "ayons",
+      "solucion": "J'aimerais que nous ayons plus de temps.",
+      "solucion_es": "Me gustaría que tuviéramos más tiempo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Forma irregular de avoir para nous."
+    },
+    {
+      "prompt": "Conjuga para 'vous' ('sepáis')",
+      "frase_con_hueco": "Je veux que vous ___ la vérité.",
+      "infinitivo": "savoir",
+      "palabra_objetivo": "sachiez",
+      "solucion": "Je veux que vous sachiez la vérité.",
+      "solucion_es": "Quiero que sepáis la verdad.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Forma irregular de savoir para vous."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Il faut que tu viennes.",
+      "orden": "Cambia de 'il faut que' a 'je veux que'.",
+      "etiqueta": "Necesidad → Deseo",
+      "solucion": "Je veux que tu viennes.",
+      "solucion_es": "Quiero que vengas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Mantiene el subjuntivo tras el cambio de verbo principal.",
+      "version_nativa": "Je veux que tu viennes.",
+      "version_nativa_es": "Quiero que vengas."
+    },
+    {
+      "base": "Je veux qu'il finisse.",
+      "orden": "Cambia de 'je veux que' a 'j'aimerais que'.",
+      "etiqueta": "Deseo directo → Deseo cortés",
+      "solucion": "J'aimerais qu'il finisse.",
+      "solucion_es": "Me gustaría que él terminara.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "El condicional suaviza la expresión del deseo.",
+      "version_nativa": "J'aimerais bien qu'il finisse.",
+      "version_nativa_es": "Me encantaría que él terminara."
+    },
+    {
+      "base": "Il faut que nous soyons prêts.",
+      "orden": "Transforma al singular con 'tu'.",
+      "etiqueta": "Plural → Singular",
+      "solucion": "Il faut que tu sois prêt.",
+      "solucion_es": "Es necesario que estés listo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambia la persona del verbo y el género del adjetivo si procede.",
+      "version_nativa": "Faut que tu sois prêt.",
+      "version_nativa_es": "Hay que estés listo."
+    },
+    {
+      "base": "Je veux que vous veniez.",
+      "orden": "Pasa la frase a obligación impersonal con 'il faut que'.",
+      "etiqueta": "Deseo → Obligación",
+      "solucion": "Il faut que vous veniez.",
+      "solucion_es": "Es necesario que vengáis.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de la estructura principal manteniendo el subjuntivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma del subjuntivo:",
+      "pasos": [
+        {
+          "prompt_es": "Es necesario que vengas.",
+          "pista_es": "il faut que + tu",
+          "solucion": "Il faut que tu viennes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Faut que tu viennes.",
+          "version_nativa_es": "Hay que vengas."
+        },
+        {
+          "prompt_es": "Quiero que vengas.",
+          "pista_es": "je veux que + tu",
+          "solucion": "Je veux que tu viennes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Quiero que él venga.",
+          "pista_es": "je veux que + il",
+          "solucion": "Je veux qu'il vienne.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Me gustaría que él viniera.",
+          "pista_es": "j'aimerais que + il",
+          "solucion": "J'aimerais qu'il vienne.",
+          "soluciones_alternativas": [],
+          "version_nativa": "J'aimerais bien qu'il vienne.",
+          "version_nativa_es": "Me encantaría que él viniera."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Organizas un proyecto urgente y discutes con un colega lo que es necesario y lo que deseas para sacarlo adelante.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que es necesario que tu colega termine el informe.",
+        "keywords": [
+          "il faut que",
+          "finisses"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Expresa tu deseo de que todo salga bien.",
+        "keywords": [
+          "je veux que",
+          "succès"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Bonjour ! Qu'est-ce qu'il faut faire pour ce projet ?",
+    "turnos_locales": [
+      "Il faut que tu révises le dossier.",
+      "Je veux que tout soit parfait.",
+      "D'accord, je m'en charge tout de suite !"
+    ],
+    "ejemplo_nativo": "Il faut que tu finisses ce rapport avant ce soir.",
+    "ejemplo_nativo_es": "Es necesario que termines este informe antes de esta noche."
+  },
+  "nodos": [
+    {
+      "id": "fr-u41-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u41-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u41-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u41-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u41-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Organizas un proyecto urgente y discutes con un colega lo que es necesario y lo que deseas para sacarlo adelante.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que es necesario que tu colega termine el informe.",
+            "keywords": [
+              "il faut que",
+              "finisses"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Expresa tu deseo de que todo salga bien.",
+            "keywords": [
+              "je veux que",
+              "succès"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Bonjour ! Qu'est-ce qu'il faut faire pour ce projet ?",
+        "turnos_locales": [
+          "Il faut que tu révises le dossier.",
+          "Je veux que tout soit parfait.",
+          "D'accord, je m'en charge tout de suite !"
+        ],
+        "ejemplo_nativo": "Il faut que tu finisses ce rapport avant ce soir.",
+        "ejemplo_nativo_es": "Es necesario que termines este informe antes de esta noche."
+      }
+    }
+  ]
+}

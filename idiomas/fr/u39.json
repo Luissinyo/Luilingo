@@ -1,0 +1,796 @@
+{
+  "id": "fr-u39",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 39: Hipótesis imaginarias (si + imparfait → conditionnel)",
+  "titulo_i18n": {
+    "es": "Unidad 39: Hipótesis imaginarias (si + imparfait → conditionnel)",
+    "en": "Unit 39: Imaginary hypotheses (si + imperfect → conditional)",
+    "cs": "Jednotka 39: Hypotetické situace (si + imparfait → conditionnel)"
+  },
+  "descripcion": "Crea escenarios alternativos combinando el imperfecto con el condicional.",
+  "descripcion_i18n": {
+    "es": "Crea escenarios alternativos combinando el imperfecto con el condicional.",
+    "en": "Create alternative scenarios by combining the imperfect with the conditional.",
+    "cs": "Vytvářejte alternativní scénáře kombinací imperfekta a kondicionálu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "Para plantear situaciones hipotéticas en francés, se utiliza 'si' seguido del imperfecto en la condición, y el condicional simple en el resultado. Nunca se pone el condicional después de 'si'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "La condición con 'si + imparfait'",
+        "formula": "si + [sujeto] + [verbo en imparfait], [sujeto] + [conditionnel]",
+        "ejemplos": [
+          "Si j'avais le temps, je voyagerais plus souvent. (Si tuviera tiempo, viajaría más a menudo.)",
+          "Si tu savais la vérité, tu serais surpris. (Si supieras la verdad, te sorprenderías.)"
+        ],
+        "excepcion": "El verbo 'avoir' e 'être' en imperfecto siguen la misma regla de formación con las terminaciones -ais, -ais, -ait, -ions, -iez, -aient."
+      },
+      {
+        "bloque": 2,
+        "titulo": "El condicional simple para el resultado",
+        "formula": "[infinitivo o raíz de futuro] + [terminaciones de imparfait]",
+        "ejemplos": [
+          "Je voudrais acheter une grande maison. (Quisiera comprar una casa grande.)",
+          "Il pourrait réussir s'il travaillait plus. (Él podría tener éxito si trabajara más.)"
+        ],
+        "excepcion": "Los verbos irregulares cambian su raíz (ej. aller -> ir-, avoir -> aur-, être -> ser-)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Hipótesis complejas y inversión de cláusulas",
+        "formula": "[conditionnel] + si + [imparfait]",
+        "ejemplos": [
+          "Je changerais de vie si je gagnais à la loto. (Cambiaría de vida si ganara la lotería.)",
+          "Nous partirions en vacances si nous avions assez d'argent. (Nos iríamos de vacaciones si tuviéramos bastante dinero.)"
+        ],
+        "excepcion": "No hay coma cuando la cláusula con 'si' va en segunda posición."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "au cas où",
+        "funcion": "en caso de que",
+        "uso": "Au cas où tu viendrais, appelle-moi avant."
+      },
+      {
+        "palabra": "à condition que",
+        "funcion": "a condición de que",
+        "uso": "Je viendrai à condition que tu m'aides."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "pouvoir",
+      "traduccion": "poder",
+      "tiempo": "Conditionnel Présent",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "pourrais",
+          "ejemplo": "Je pourrais t'aider demain.",
+          "ejemplo_es": "Podría ayudarte mañana."
+        },
+        {
+          "persona": "tu",
+          "forma": "pourrais",
+          "ejemplo": "Tu pourrais venir plus tôt.",
+          "ejemplo_es": "Podrías venir más temprano."
+        },
+        {
+          "persona": "il / elle",
+          "forma": "pourrait",
+          "ejemplo": "Il pourrait faire beau ce week-end.",
+          "ejemplo_es": "Podría hacer buen tiempo este fin de semana."
+        },
+        {
+          "persona": "nous",
+          "forma": "pourrions",
+          "ejemplo": "Nous pourrions partir en voyage.",
+          "ejemplo_es": "Podríamos irnos de viaje."
+        },
+        {
+          "persona": "vous",
+          "forma": "pourriez",
+          "ejemplo": "Vous pourriez signer ici, s'il vous plaît.",
+          "ejemplo_es": "Podrían firmar aquí, por favor."
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "pourraient",
+          "ejemplo": "Elles pourraient arriver en retard.",
+          "ejemplo_es": "Ellas podrían llegar tarde."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vouloir",
+      "traduccion": "querer",
+      "tiempo": "Conditionnel Présent",
+      "formas": [
+        {
+          "persona": "je",
+          "forma": "voudrais",
+          "ejemplo": "Je voudrais un café, s'il vous plaît.",
+          "ejemplo_es": "Quisiera un café, por favor."
+        },
+        {
+          "persona": "tu",
+          "forma": "voudrais",
+          "ejemplo": "Tu voudrais changer de travail ?",
+          "ejemplo_es": "¿Te gustaría cambiar de trabajo?"
+        },
+        {
+          "persona": "il / elle",
+          "forma": "voudrait",
+          "ejemplo": "Il voudrait savoir la vérité.",
+          "ejemplo_es": "Él quisiera saber la verdad."
+        },
+        {
+          "persona": "nous",
+          "forma": "voudrions",
+          "ejemplo": "Nous voudrions louer une voiture.",
+          "ejemplo_es": "Quisiéramos alquilar un coche."
+        },
+        {
+          "persona": "vous",
+          "forma": "voudriez",
+          "ejemplo": "Vous voudriez participer au projet ?",
+          "ejemplo_es": "¿Les gustaría participar en el proyecto?"
+        },
+        {
+          "persona": "ils / elles",
+          "forma": "voudraient",
+          "ejemplo": "Ils voudraient vivre à la campagne.",
+          "ejemplo_es": "Ellos quisieran vivir en el campo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "le temps",
+      "traduccion": "el tiempo",
+      "ipa": "/lu tɑ̃/",
+      "aprox": "lu tan",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "les temps",
+      "ejemplo": "Tu as le temps de finir ce livre.",
+      "ejemplo_es": "Tienes tiempo para terminar este libro."
+    },
+    {
+      "palabra": "imaginer",
+      "traduccion": "imaginar",
+      "ipa": "/i.ma.ʒi.ne/",
+      "aprox": "i-ma-zhi-né",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "On peut imaginer un scénario différent.",
+      "ejemplo_es": "Se puede imaginar un escenario diferente."
+    },
+    {
+      "palabra": "différent",
+      "traduccion": "diferente",
+      "ipa": "/di.fe.ʁɑ̃/",
+      "aprox": "di-fe-ran",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "différents",
+      "ejemplo": "C'est un mode de vie totalement différent.",
+      "ejemplo_es": "Es un estilo de vida totalmente diferente."
+    },
+    {
+      "palabra": "la solution",
+      "traduccion": "la solución",
+      "ipa": "/la sɔ.ly.sjɔ̃/",
+      "aprox": "la so-lü-syon",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "les solutions",
+      "ejemplo": "Nous devons trouver la solution rapidement.",
+      "ejemplo_es": "Debemos encontrar la solución rápidamente."
+    },
+    {
+      "palabra": "gagner",
+      "traduccion": "ganar",
+      "ipa": "/ɡa.ɲe/",
+      "aprox": "ga-ñé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Travailler dur permet de gagner sa vie.",
+      "ejemplo_es": "Trabajar duro permite ganarse la vida."
+    },
+    {
+      "palabra": "riche",
+      "traduccion": "rico",
+      "ipa": "/ʁiʃ/",
+      "aprox": "rish",
+      "categoria": "Adjetivo",
+      "genero": "m/f",
+      "plural": "riches",
+      "ejemplo": "Ce musée est riche en œuvres d'art.",
+      "ejemplo_es": "Este museo es rico en obras de arte."
+    },
+    {
+      "palabra": "le monde",
+      "traduccion": "el mundo",
+      "ipa": "/lu mɔ̃d/",
+      "aprox": "lu mond",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "les mondes",
+      "ejemplo": "Voyager permet de découvrir le monde.",
+      "ejemplo_es": "Viajar permite descubrir el mundo."
+    },
+    {
+      "palabra": "la chance",
+      "traduccion": "la suerte",
+      "ipa": "/la ʃɑ̃s/",
+      "aprox": "la shans",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "les chances",
+      "ejemplo": "Avoir de la chance aide dans la vie.",
+      "ejemplo_es": "Tener suerte ayuda en la vida."
+    },
+    {
+      "palabra": "finalement",
+      "traduccion": "finalmente",
+      "ipa": "/fi.nal.mɑ̃/",
+      "aprox": "fi-nal-man",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nous allons finalement rester à la maison.",
+      "ejemplo_es": "Finalmente nos vamos a quedar en casa."
+    },
+    {
+      "palabra": "le coffre-fort",
+      "traduccion": "la caja fuerte",
+      "ipa": "/lə kɔfʁ fɔʁ/",
+      "aprox": "lə kofr for",
+      "categoria": "Sustantivo",
+      "genero": "masculin",
+      "plural": "les coffres-forts",
+      "ejemplo": "Si tu connaissais la combinaison, tu viderais le coffre-fort immédiatement.",
+      "ejemplo_es": "Si conocieras la combinación, vaciarías la caja fuerte inmediatamente."
+    },
+    {
+      "palabra": "le paratonnerre",
+      "traduccion": "el pararrayos",
+      "ipa": "/lə pa.ʁa.tɔ.nɛʁ/",
+      "aprox": "lə paratoner",
+      "categoria": "Sustantivo",
+      "genero": "masculin",
+      "plural": "les paratonnerres",
+      "ejemplo": "S'il y avait un orage violent, il faudrait installer le paratonnerre sur le toit.",
+      "ejemplo_es": "Si hubiera una tormenta violenta, haría falta instalar el pararrayos en el tejado."
+    },
+    {
+      "palabra": "le microscope",
+      "traduccion": "el microscopio",
+      "ipa": "/lə mi.kʁɔ.skɔp/",
+      "aprox": "lə microskop",
+      "categoria": "Sustantivo",
+      "genero": "masculin",
+      "plural": "les microscopes",
+      "ejemplo": "Si nous étions biologistes, nous utiliserions le microscope pour analyser ces cellules.",
+      "ejemplo_es": "Si fuéramos biólogos, usaríamos el microscopio para analizar estas células."
+    },
+    {
+      "palabra": "déchiffrer",
+      "traduccion": "descifrar",
+      "ipa": "/de.ʃi.fʁe/",
+      "aprox": "deshifre",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si tu avais ce manuscrit ancien, tu pourrais déchiffrer les symboles secrets.",
+      "ejemplo_es": "Si tuvieras este manuscrito antiguo, podrías descifrar los símbolos secretos."
+    },
+    {
+      "palabra": "transmuter",
+      "traduccion": "transmutar",
+      "ipa": "/tʁɑ̃s.my.te/",
+      "aprox": "tranzmute",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "S'il possédait la pierre philosophale, il saurait transmuter le plomb en or.",
+      "ejemplo_es": "Si poseyera la piedra filosofal, sabría transmutar el plomo en oro."
+    },
+    {
+      "palabra": "hypothétiquement",
+      "traduccion": "hipotéticamente",
+      "ipa": "/i.pɔ.te.tik.mɑ̃/",
+      "aprox": "hipotetikman",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si nous changions les variables, cela fonctionnerait hypothétiquement sans aucun risque.",
+      "ejemplo_es": "Si cambiáramos las variables, funcionaría hipotéticamente sin ningún riesgo."
+    },
+    {
+      "palabra": "subitement",
+      "traduccion": "repentinamente",
+      "ipa": "/syb.it.mɑ̃/",
+      "aprox": "subitmman",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si la température chutait subitement, la rivière gèlerait en quelques minutes.",
+      "ejemplo_es": "Si la temperatura bajara repentinamente, el río se congelaría en pocos minutos."
+    },
+    {
+      "palabra": "au cas où",
+      "traduccion": "por si acaso",
+      "ipa": "/o ka u/",
+      "aprox": "o ka u",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "S'il pleuvait des cordes, tu emporterais ton parapluie au cas où.",
+      "ejemplo_es": "Si lloviera a cántaros, te llevarías tu paraguas por si acaso."
+    },
+    {
+      "palabra": "à supposer que",
+      "traduccion": "suponiendo que",
+      "ipa": "/a sy.po.ze kə/",
+      "aprox": "a supoze kə",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "À supposer que tu acceptes cette offre, tu signerais le contrat dès demain.",
+      "ejemplo_es": "Suponiendo que aceptaras esta oferta, firmarías el contrato mañana mismo."
+    }
+  ],
+  "glosario_extra": {
+    "rêve": {
+      "traduccion": "sueño",
+      "ipa": "/ʁɛv/",
+      "aprox": "rev"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Si j'avais le temps, je ferais un long voyage.",
+      "es": "Si tuviera tiempo, haría un viaje largo.",
+      "es_alt": [
+        "Si tuviese tiempo, haría un largo viaje."
+      ],
+      "nota": "Estructura clásica si + imparfait → conditionnel.",
+      "nativa": "Si j'avais le temps, je me ferais un beau voyage.",
+      "nativa_es": "Si tuviera tiempo, me haría un buen viaje."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si tu changeais de vie, tu serais plus heureux.",
+      "es": "Si cambiaras de vida, serías más feliz.",
+      "es_alt": [
+        "Si cambiases de vida, serías más feliz."
+      ],
+      "nota": "Uso de 'changer' en imperfecto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "S'il faisait beau demain, nous partirions en randonnée.",
+      "es": "Si hiciera buen tiempo mañana, saldríamos de excursión.",
+      "es_alt": [
+        "Si hiciese buen tiempo mañana, nos iríamos de excursión."
+      ],
+      "nota": "Elisión obligatoria en 'S'il'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si nous avions la chance, nous gagnerions le concours.",
+      "es": "Si tuviéramos suerte, ganaríamos el concurso.",
+      "es_alt": [
+        "Si tuviésemos suerte, ganaríamos el concurso."
+      ],
+      "nota": "Uso del plural con nous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si vous vouliez, vous pourriez imaginer un autre monde.",
+      "es": "Si quisiera usted, podría imaginar otro mundo.",
+      "es_alt": [
+        "Si quisierais, podríais imaginar otro mundo."
+      ],
+      "nota": "Tratamiento de cortesía o plural con vous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Je voudrais prendre une décision importante.",
+      "es": "Quisiera tomar una decisión importante.",
+      "es_alt": [
+        "Me gustaría tomar una decisión importante."
+      ],
+      "nota": "Uso de 'voudrais' como fórmula de cortesía.",
+      "nativa": "J'aimerais bien prendre une décision importante.",
+      "nativa_es": "Me encantaría tomar una decisión importante."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu pourrais choisir une meilleure solution.",
+      "es": "Podrías elegir una solución mejor.",
+      "es_alt": [
+        "Podrías escoger una mejor solución."
+      ],
+      "nota": "Condicional del verbo poder.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Il pourrait réussir s'il travaillait plus souvent.",
+      "es": "Él podría triunfar si trabajara más a menudo.",
+      "es_alt": [
+        "Podría tener éxito si trabajase más a menudo."
+      ],
+      "nota": "Combinación en la misma frase.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous aimerions comprendre ce monde différent.",
+      "es": "Nos gustaría comprender este mundo diferente.",
+      "es_alt": [
+        "Quisiéramos comprender este mundo diferente."
+      ],
+      "nota": "Verbo aimer en condicional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vous seriez riches si vous gagniez beaucoup d'argent.",
+      "es": "Seríais ricos si ganarais mucho dinero.",
+      "es_alt": [
+        "Ustedes serían ricos si ganaran mucho dinero."
+      ],
+      "nota": "Hipótesis con 'gagner'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Je voyagerais dans le monde entier si j'étais riche.",
+      "es": "Viajaría por todo el mundo si fuera rico.",
+      "es_alt": [
+        "Viajaría por el mundo entero si fuese rico."
+      ],
+      "nota": "Cláusula condicional invertida.",
+      "nativa": "Je ferais le tour du monde si j'étais riche.",
+      "nativa_es": "Daríá la vuelta al mundo si fuera rico."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu changerais d'avis si tu comprenais la situation.",
+      "es": "Cambiarías de opinión si comprendieras la situación.",
+      "es_alt": [
+        "Cambiarías de parecer si comprendieses la situación."
+      ],
+      "nota": "Imperfecto de comprendre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle réussirait son examen si elle étudiait pendant des heures.",
+      "es": "Ella aprobaría su examen si estudiara durante horas.",
+      "es_alt": [
+        "Ella superaría su examen si estudiase durante horas."
+      ],
+      "nota": "Uso de 'pendant'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous serions plus heureux si nous vivions à la campagne.",
+      "es": "Seríamos más felices si viviéramos en el campo.",
+      "es_alt": [
+        "Seríamos más felices si viviésemos en el campo."
+      ],
+      "nota": "Imperfecto de vivre.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous choisiriez cette option si c'était plus facile.",
+      "es": "Elegiríais esta opción si fuera más fácil.",
+      "es_alt": [
+        "Ustedes elegirían esta opción si fuese más fácil."
+      ],
+      "nota": "Imperfecto del verbo être.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ils partiraient finalement si le temps était toujours mauvais.",
+      "es": "Ellos se marcharían finalmente si el tiempo estuviera siempre malo.",
+      "es_alt": [
+        "Finalmente se marcharían si el tiempo estuviese siempre malo."
+      ],
+      "nota": "Con el adverbio 'finalement'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para je ('tener' en imperfecto)",
+      "frase_con_hueco": "Si j'___ le temps, je voyagerais.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "avais",
+      "solucion": "Si j'avais le temps, je voyagerais.",
+      "solucion_es": "Si tuviera tiempo, viajaría.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imperfecto del verbo avoir con elisión."
+    },
+    {
+      "prompt": "Conjuga para tu ('ser' en condicional)",
+      "frase_con_hueco": "Tu ___ plus heureux.",
+      "infinitivo": "être",
+      "palabra_objetivo": "serais",
+      "solucion": "Tu serais plus heureux.",
+      "solucion_es": "Serías más feliz.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Condicional simple del verbo être."
+    },
+    {
+      "prompt": "Conjuga para il ('hacer' en imperfecto)",
+      "frase_con_hueco": "S'il ___ beau, nous sortirions.",
+      "infinitivo": "faire",
+      "palabra_objetivo": "faisait",
+      "solucion": "S'il faisait beau, nous sortirions.",
+      "solucion_es": "Si hiciera buen tiempo, saldríamos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imperfecto de faire para el clima."
+    },
+    {
+      "prompt": "Conjuga para nous ('poder' en condicional)",
+      "frase_con_hueco": "Nous ___ réussir ensemble.",
+      "infinitivo": "pouvoir",
+      "palabra_objetivo": "pourrions",
+      "solucion": "Nous pourrions réussir ensemble.",
+      "solucion_es": "Podríamos triunfar juntos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Condicional de pouvoir para la primera persona del plural."
+    },
+    {
+      "prompt": "Conjuga para vous ('querer' en condicional)",
+      "frase_con_hueco": "Vous ___ un café ?",
+      "infinitivo": "vouloir",
+      "palabra_objetivo": "voudriez",
+      "solucion": "Vous voudriez un café ?",
+      "solucion_es": "¿Quisieran un café?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Fórmula de cortesía en condicional."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Si j'avais le temps, je voyagerais.",
+      "orden": "Pasa la oración condicional a la segunda persona del plural (vous).",
+      "etiqueta": "je → vous",
+      "solucion": "Si vous aviez le temps, vous voyageriez.",
+      "solucion_es": "Si tuvieran tiempo, viajarían.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de persona en ambas cláusulas.",
+      "version_nativa": "Si vous aviez le temps, vous voyageriez.",
+      "version_nativa_es": "Si tuvieran tiempo, viajarían."
+    },
+    {
+      "base": "Tu serais riche si tu gagnais au loto.",
+      "orden": "Invierte el orden de las cláusulas poniendo 'si' al principio.",
+      "etiqueta": "Inversión de cláusulas",
+      "solucion": "Si tu gagnais au loto, tu serais riche.",
+      "solucion_es": "Si ganaras la lotería, serías rico.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Al poner la cláusula con 'si' al inicio, se añade una coma antes del resultado.",
+      "version_nativa": "Si tu gagnais au loto, tu serais riche.",
+      "version_nativa_es": "Si ganaras la lotería, serías rico."
+    },
+    {
+      "base": "Il pourrait réussir s'il travaillait.",
+      "orden": "Pasa la oración a la forma negativa en la cláusula principal.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Il ne pourrait pas réussir s'il travaillait.",
+      "solucion_es": "Él no podría triunfar si trabajara.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne...pas rodea al verbo en condicional.",
+      "version_nativa": "Il pourrait pas réussir s'il bossait.",
+      "version_nativa_es": "No podría triunfar si currase."
+    },
+    {
+      "base": "Nous changerions de vie si nous le pouvions.",
+      "orden": "Pasa la oración al singular con la primera persona (je).",
+      "etiqueta": "nous → je",
+      "solucion": "Je changerais de vie si je le pouvais.",
+      "solucion_es": "Cambiaría de vida si pudiera.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ajuste de los verbos al sujeto 'je'.",
+      "version_nativa": "Je changerais de vie si je le pouvais.",
+      "version_nativa_es": "Cambiaría de vida si pudiera."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Si tuviera tiempo...",
+          "pista_es": "avoir (je)",
+          "solucion": "Si j'avais le temps",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "...viajaría por el mundo.",
+          "pista_es": "voyager (je)",
+          "solucion": "je voyagerais dans le monde",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Si tuviéramos dinero...",
+          "pista_es": "avoir (nous)",
+          "solucion": "Si nous avions de l'argent",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "...compraríamos una casa.",
+          "pista_es": "acheter (nous)",
+          "solucion": "nous achèterions une maison",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Imaginas cómo sería tu vida ideal si cambiaras de rumbo y tuvieras más recursos.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Di qué harías si tuvieras mucho tiempo libre.",
+        "keywords": [
+          "temps",
+          "voyagerais"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explica qué decisión tomarías para cambiar tu vida.",
+        "keywords": [
+          "décision",
+          "changer"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye diciendo dónde vivirías si pudieras elegir.",
+        "keywords": [
+          "vivrais",
+          "choisir"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Si tu avais l'opportunité de changer de vie radicalement, que ferais-tu ?",
+    "turnos_locales": [
+      "C'est une question très intéressante.",
+      "Beaucoup de gens aimeraient imaginer un autre avenir.",
+      "Merci d'avoir partagé tes rêves avec moi !"
+    ],
+    "ejemplo_nativo": "Si j'avais le temps et l'argent, je quitterais la ville pour vivre à la campagne et je voyagerais dans le monde entier.",
+    "ejemplo_nativo_es": "Si tuviera tiempo y dinero, dejaría la ciudad para vivir en el campo y viajaría por todo el mundo."
+  },
+  "nodos": [
+    {
+      "id": "fr-u39-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u39-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u39-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u39-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u39-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Imaginas cómo sería tu vida ideal si cambiaras de rumbo y tuvieras más recursos.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Di qué harías si tuvieras mucho tiempo libre.",
+            "keywords": [
+              "temps",
+              "voyagerais"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explica qué decisión tomarías para cambiar tu vida.",
+            "keywords": [
+              "décision",
+              "changer"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye diciendo dónde vivirías si pudieras elegir.",
+            "keywords": [
+              "vivrais",
+              "choisir"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Si tu avais l'opportunité de changer de vie radicalement, que ferais-tu ?",
+        "turnos_locales": [
+          "C'est une question très intéressante.",
+          "Beaucoup de gens aimeraient imaginer un autre avenir.",
+          "Merci d'avoir partagé tes rêves avec moi !"
+        ],
+        "ejemplo_nativo": "Si j'avais le temps et l'argent, je quitterais la ville pour vivre à la campagne et je voyagerais dans le monde entier.",
+        "ejemplo_nativo_es": "Si tuviera tiempo y dinero, dejaría la ciudad para vivir en el campo y viajaría por todo el mundo."
+      }
+    }
+  ]
+}

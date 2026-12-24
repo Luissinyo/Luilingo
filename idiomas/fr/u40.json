@@ -1,0 +1,773 @@
+{
+  "id": "fr-u40",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 40: Plus-que-parfait: el pasado anterior",
+  "titulo_i18n": {
+    "es": "Unidad 40: Plus-que-parfait: el pasado anterior",
+    "en": "Unit 40: Past Perfect: The Plus-que-parfait",
+    "cs": "Jednotka 40: Plus-que-parfait: předminulý čas"
+  },
+  "descripcion": "Domina el plus-que-parfait para ordenar eventos en el pasado.",
+  "descripcion_i18n": {
+    "es": "Domina el plus-que-parfait para ordenar eventos en el pasado.",
+    "en": "Master the plus-que-parfait to order past events.",
+    "cs": "Zvládněte plus-que-parfait k řazení minulých událostí."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El plus-que-parfait (pluscuamperfecto) se forma con el auxiliar 'avoir' o 'être' en imperfecto (avais, étais...) más el participio pasado del verbo principal. Se usa para indicar una acción anterior a otra ya pasada.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Formación básica con Avoir",
+        "formula": "sujeto + avais/avait/avions... + participio",
+        "ejemplos": [
+          "J'avais fini mon travail. (Yo había terminado mi trabajo.)",
+          "Tu avais mangé avant de partir. (Tú habías comido antes de marcharte.)"
+        ],
+        "excepcion": "Los verbos de movimiento y reflexivos usan être."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Formación con Être y concordancia",
+        "formula": "sujeto + étais/était/étions... + participio + (e/s)",
+        "ejemplos": [
+          "Elle était déjà partie. (Ella ya se había marchado.)",
+          "Nous étions rentrés tôt. (Nosotros habíamos vuelto temprano.)"
+        ],
+        "excepcion": "Añade 'e' o 's' según género y número del sujeto con être."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Uso de marcadores temporales",
+        "formula": "plus-que-parfait + déjà / auparavant / quand + passé composé",
+        "ejemplos": [
+          "Il avait déjà compris quand j'ai parlé. (Él ya había entendido cuando hablé.)",
+          "J'avais oublié mes clés auparavant. (Yo había olvidado mis llaves de antemano.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "auparavant",
+        "funcion": "antes / previamente",
+        "uso": "Il avait fini son rapport auparavant."
+      },
+      {
+        "palabra": "déjà",
+        "funcion": "ya",
+        "uso": "Elle l'avait déjà vu la veille."
+      },
+      {
+        "palabra": "pourtant",
+        "funcion": "sin embargo",
+        "uso": "Il avait réussi, pourtant il doutait."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "avoir",
+      "traduccion": "haber / tener",
+      "tiempo": "Imparfait (para plus-que-parfait)",
+      "formas": [
+        {
+          "persona": "j' (yo)",
+          "forma": "avais",
+          "ejemplo": "J'avais préparé le dossier.",
+          "ejemplo_es": "Yo había preparado el expediente."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "avais",
+          "ejemplo": "Tu avais compris la leçón.",
+          "ejemplo_es": "Tú habías comprendido la lección."
+        },
+        {
+          "persona": "il / elle (él / ella)",
+          "forma": "avait",
+          "ejemplo": "Il avait acheté une voiture.",
+          "ejemplo_es": "Él había comprado un coche."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "avions",
+          "ejemplo": "Nous avions voyagé en Espagne.",
+          "ejemplo_es": "Nosotros habíamos viajado a España."
+        },
+        {
+          "persona": "vous (vosotros)",
+          "forma": "aviez",
+          "ejemplo": "Vous aviez signé le contrat.",
+          "ejemplo_es": "Vosotros habíais firmado el contrato."
+        },
+        {
+          "persona": "ils / elles (ellos / ellas)",
+          "forma": "avaient",
+          "ejemplo": "Elles avaient fini à midi.",
+          "ejemplo_es": "Ellas habían terminado a mediodía."
+        }
+      ]
+    },
+    {
+      "infinitivo": "être",
+      "traduccion": "ser / estar",
+      "tiempo": "Imparfait (para plus-que-parfait)",
+      "formas": [
+        {
+          "persona": "j' (yo)",
+          "forma": "étais",
+          "ejemplo": "J'étais parti très tôt.",
+          "ejemplo_es": "Me había marchado muy temprano."
+        },
+        {
+          "persona": "tu (tú)",
+          "forma": "étais",
+          "ejemplo": "Tu étais venu seul.",
+          "ejemplo_es": "Habías venido solo."
+        },
+        {
+          "persona": "il / elle (él / ella)",
+          "forma": "était",
+          "ejemplo": "Elle était sortie sans manteau.",
+          "ejemplo_es": "Ella había salido sin abrigo."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "forma": "étions",
+          "ejemplo": "Nous étions rentrés tard.",
+          "ejemplo_es": "Nosotros habíamos vuelto tarde."
+        },
+        {
+          "persona": "vous (vosotros)",
+          "forma": "étiez",
+          "ejemplo": "Vous étiez tombés d'accord.",
+          "ejemplo_es": "Os habíais puesto de acuerdo."
+        },
+        {
+          "persona": "ils / elles (ellos / ellas)",
+          "forma": "étaient",
+          "ejemplo": "Ils étaient arrivés avant la pluie.",
+          "ejemplo_es": "Ellos habían llegado antes de la lluvia."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "oublier",
+      "traduccion": "olvidar",
+      "ipa": "/ublije/",
+      "aprox": "ubliyé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je veux oublier.",
+      "ejemplo_es": "Quiero olvidar."
+    },
+    {
+      "palabra": "préciser",
+      "traduccion": "matizar / precisar",
+      "ipa": "/pʁe.sije/",
+      "aprox": "presisé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux préciser.",
+      "ejemplo_es": "Puedo precisar."
+    },
+    {
+      "palabra": "le projet",
+      "traduccion": "el proyecto",
+      "ipa": "/lə pʁɔ.ʒɛ/",
+      "aprox": "lo proyé",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "les projets",
+      "ejemplo": "Nous validons le projet.",
+      "ejemplo_es": "Validamos el proyecto."
+    },
+    {
+      "palabra": "annuler",
+      "traduccion": "cancelar / anular",
+      "ipa": "/a.ny.le/",
+      "aprox": "anulé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux annuler.",
+      "ejemplo_es": "Puedo cancelar."
+    },
+    {
+      "palabra": "résoudre",
+      "traduccion": "resolver",
+      "ipa": "/ʁe.zudʁ/",
+      "aprox": "rezudr",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Je peux résoudre.",
+      "ejemplo_es": "Puedo resolver."
+    },
+    {
+      "palabra": "ultérieur",
+      "traduccion": "ulterior / posterior",
+      "ipa": "/yl.te.ʁjœʁ/",
+      "aprox": "ül-ter-yör",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "ultérieurs",
+      "ejemplo": "C'est un délai ultérieur.",
+      "ejemplo_es": "Es un plazo posterior."
+    },
+    {
+      "palabra": "verrouiller",
+      "traduccion": "bloquear / echar el cerrojo",
+      "ipa": "/vɛ.ʁu.je/",
+      "aprox": "verruyé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle venait de verrouiller la porte quand le téléphone a sonné.",
+      "ejemplo_es": "Ella acababa de echar el cerrojo a la puerta cuando sonó el teléfono."
+    },
+    {
+      "palabra": "la valise",
+      "traduccion": "la maleta",
+      "ipa": "/la va.liz/",
+      "aprox": "la valís",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les valises",
+      "ejemplo": "Nous avions bouclé la valise avant l'aube.",
+      "ejemplo_es": "Habíamos cerrado la maleta antes del amanecer."
+    },
+    {
+      "palabra": "la quittance",
+      "traduccion": "el recibo / el comprobante de pago",
+      "ipa": "/la ki.tɑ̃s/",
+      "aprox": "la kitáns",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les quittances",
+      "ejemplo": "Tu avais imprimé la quittance avant de payer en ligne.",
+      "ejemplo_es": "Tú habías impreso el recibo antes de pagar en línea."
+    },
+    {
+      "palabra": "débrancher",
+      "traduccion": "desenchufar / desconectar",
+      "ipa": "/de.bʁɑ̃.ʃe/",
+      "aprox": "debranshé",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ils avaient dû débrancher l'appareil suite à l'orage.",
+      "ejemplo_es": "Ellos habían tenido que desenchufar el aparato a raíz de la tormenta."
+    },
+    {
+      "palabra": "la serrure",
+      "traduccion": "la cerradura",
+      "ipa": "/la se.ʁyʁ/",
+      "aprox": "la serur",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "les serrures",
+      "ejemplo": "On avait changé la serrure pendant mon absence.",
+      "ejemplo_es": "Habían cambiado la cerradura durante mi ausencia."
+    },
+    {
+      "palabra": "décevoir",
+      "traduccion": "decepcionar",
+      "ipa": "/de.sə.vwaʁ/",
+      "aprox": "de-se-vuár",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tu vas décevoir tous ceux qui t'avaient soutenu.",
+      "ejemplo_es": "Vas a decepcionar a todos los que te habían apoyado."
+    },
+    {
+      "palabra": "faute de",
+      "traduccion": "a falta de",
+      "ipa": "/fot də/",
+      "aprox": "fot de",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Faute de l'avoir trouvé, il avait abandonné ses recherches.",
+      "ejemplo_es": "A falta de haberlo encontrado, había abandonado sus búsquedas."
+    },
+    {
+      "palabra": "inattendu",
+      "traduccion": "inesperado",
+      "ipa": "/i.na.tɑ̃.dy/",
+      "aprox": "i-na-tán-dü",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "inattendus",
+      "ejemplo": "C'était un succès inattendu qu'ils avaient savouré pleinement.",
+      "ejemplo_es": "Era un éxito inesperado que habían saboreado plenamente."
+    },
+    {
+      "palabra": "soupçonner",
+      "traduccion": "sospechar",
+      "ipa": "/sup.sɔ.ne/",
+      "aprox": "sup-so-né",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Elle venait de soupçonner qu'on l'avait trahie.",
+      "ejemplo_es": "Acababa de sospechar que la habían traicionado."
+    }
+  ],
+  "glosario_extra": {
+    "déjà": {
+      "traduccion": "ya",
+      "ipa": "/de.ʒa/",
+      "aprox": "de-shá"
+    },
+    "quand": {
+      "traduccion": "cuando",
+      "ipa": "/kɑ̃/",
+      "aprox": "cán"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "J'avais préparé le dossier auparavant.",
+      "es": "Yo había preparado el expediente antes.",
+      "es_alt": [
+        "Ya había preparado el dossier previamente."
+      ],
+      "nota": "Uso de avais + participio preparado con un conector temporal.",
+      "nativa": "J'avais tout préparé avant.",
+      "nativa_es": "Lo había preparado todo antes."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu avais lu le rapport avant la réunion.",
+      "es": "Tú habías leído el informe antes de la reunión.",
+      "es_alt": [
+        "Habías leído el informe previo a la junta."
+      ],
+      "nota": "Estructura directa con tu avais.",
+      "nativa": "Tu avais déjà checké le rapport.",
+      "nativa_es": "Ya habías revisado el informe."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Il avait oublié de signer.",
+      "es": "Él había olvidado firmar.",
+      "es_alt": [
+        "Se le había olvidado firmar."
+      ],
+      "nota": "Verbo oublier conjugado con avoir en plus-que-parfait.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nous avions déjà fini.",
+      "es": "Nosotros ya habíamos terminado.",
+      "es_alt": [
+        "Ya habíamos acabado."
+      ],
+      "nota": "Primera persona del plural con nous.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vous aviez précisé les détails.",
+      "es": "Vosotros habíais precisado los detalles.",
+      "es_alt": [
+        "Ustedes habían detallado los puntos."
+      ],
+      "nota": "Tratamiento de vous en plus-que-parfait.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Elle avait validé le contrat.",
+      "es": "Ella había validado el contrato.",
+      "es_alt": [
+        "Había aprobado el contrato."
+      ],
+      "nota": "Acción anterior completada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "J'étais parti avant la décision.",
+      "es": "Yo me había marchado antes de la decisión.",
+      "es_alt": [
+        "Me había ido antes de la resolución."
+      ],
+      "nota": "Uso del auxiliar être con verbo de movimiento y concordancia.",
+      "nativa": "J'étais déjà barré avant ça.",
+      "nativa_es": "Ya me había pirado antes de eso."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ils avaient confirmé le projet.",
+      "es": "Ellos habían confirmado el proyecto.",
+      "es_alt": [
+        "Habían ratificado el proyecto."
+      ],
+      "nota": "Plural masculino con avoir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tu avais annulé la réunion.",
+      "es": "Tú habías cancelado la reunión.",
+      "es_alt": [
+        "Habías suspendido el encuentro."
+      ],
+      "nota": "Verbo annuler en plus-que-parfait.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nous étions rentrés tard.",
+      "es": "Nosotros habíamos vuelto tarde.",
+      "es_alt": [
+        "Habíamos regresado tarde."
+      ],
+      "nota": "Être en plus-que-parfait con concordancia de plural (rentrés).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elle avait déjà expédié le message quand j'ai téléphoné.",
+      "es": "Ella ya había enviado el mensaje cuando llamé.",
+      "es_alt": [
+        "Ya había mandado el recado al telefonear."
+      ],
+      "nota": "Combinación clásica de plus-que-parfait con passé composé.",
+      "nativa": "Elle avait déjà envoyé le truc quand j'ai call.",
+      "nativa_es": "Ya había mandado eso cuando llamé."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Il avait atteint l'objectif soudainement.",
+      "es": "Él había alcanzado el objetivo de repente.",
+      "es_alt": [
+        "Había llegado a la meta de forma súbita."
+      ],
+      "nota": "Uso de vocabulario avanzado con l'objectif.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nous avions analysé le résultat auparavant.",
+      "es": "Nosotros habíamos analizado el resultado antes.",
+      "es_alt": [
+        "Habíamos examinado el resultado previamente."
+      ],
+      "nota": "Acción pasada anterior a otra.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vous aviez changé la stratégie avec succès.",
+      "es": "Vosotros habíais cambiado la estrategia con éxito.",
+      "es_alt": [
+        "Habíais modificado la estrategia exitosamente."
+      ],
+      "nota": "Integración de la estrategia comercial.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "J'avais anticipé le problème pour le résoudre.",
+      "es": "Yo había anticipado el problema para resolverlo.",
+      "es_alt": [
+        "Había previsto el problema con tal de solucionarlo."
+      ],
+      "nota": "Uso doble de verbos avanzados en infinitivo y plus-que-parfait.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Elles avaient accepté un délai ultérieur.",
+      "es": "Ellas habían aceptado un plazo posterior.",
+      "es_alt": [
+        "Habían consentido una fecha posterior."
+      ],
+      "nota": "Concordancia femenina plural con elles.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'je' (avoir)",
+      "frase_con_hueco": "J'___ préparé le dossier.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "avais",
+      "solucion": "J'avais préparé le dossier.",
+      "solucion_es": "Yo había preparado el expediente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar avoir en imperfecto para primera persona."
+    },
+    {
+      "prompt": "Conjuga para 'tu' (être)",
+      "frase_con_hueco": "Tu ___ parti trop tôt.",
+      "infinitivo": "être",
+      "palabra_objetivo": "étais",
+      "solucion": "Tu étais parti trop tôt.",
+      "solucion_es": "Tú te habías marchado demasiado temprano.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar être para verbos de movimiento."
+    },
+    {
+      "prompt": "Conjuga para 'il' (avoir)",
+      "frase_con_hueco": "Il ___ oublié son contrat.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "avait",
+      "solucion": "Il avait oublié son contrat.",
+      "solucion_es": "Él había olvidado su contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tercera persona del singular de avoir."
+    },
+    {
+      "prompt": "Conjuga para 'nous' (avoir)",
+      "frase_con_hueco": "Nous ___ validé le projet.",
+      "infinitivo": "avoir",
+      "palabra_objetivo": "avions",
+      "solucion": "Nous avions validé le projet.",
+      "solucion_es": "Nosotros habíamos validado el proyecto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Primera persona del plural con avoir."
+    },
+    {
+      "prompt": "Conjuga para 'elles' (être)",
+      "frase_con_hueco": "Elles ___ rentrées tard.",
+      "infinitivo": "être",
+      "palabra_objetivo": "étaient",
+      "solucion": "Elles étaient rentrées tard.",
+      "solucion_es": "Ellas habían regresado tarde.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Auxiliar être con concordancia en femenino plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "J'avais préparé le dossier.",
+      "orden": "Pasa la frase a la forma negativa",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Je n'avais pas préparé le dossier.",
+      "solucion_es": "Yo no había preparado el expediente.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación ne...pas envuelve al verbo auxiliar.",
+      "version_nativa": "J'avais pas préparé le dossier.",
+      "version_nativa_es": "No había preparado el expediente."
+    },
+    {
+      "base": "Tu avais lu le rapport.",
+      "orden": "Cambia el sujeto a 'nous'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nous avions lu le rapport.",
+      "solucion_es": "Nosotros habíamos leído el informe.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio de tu avais a nous avions.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Il était parti.",
+      "orden": "Cambia el sujeto a femenino plural 'elles'",
+      "etiqueta": "Género y número",
+      "solucion": "Elles étaient parties.",
+      "solucion_es": "Ellas se habían marchado.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Añade 'es' al participio por concordancia con être en femenino plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Vous aviez confirmé la réunion.",
+      "orden": "Transforma la frase en pregunta invirtiendo sujeto y verbo",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "Aviez-vous confirmé la réunion ?",
+      "solucion_es": "¿Habíais confirmado la reunión?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Inversión del auxiliar y el pronombre con guion.",
+      "version_nativa": "Vous aviez confirmé la réunion ?",
+      "version_nativa_es": "¿Habíais confirmado la reunión?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo había preparado el informe",
+          "pista_es": "rapport",
+          "solucion": "J'avais préparé le rapport",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú habías preparado el informe",
+          "pista_es": "tu",
+          "solucion": "Tu avais préparé le rapport",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú no habías preparado el informe",
+          "pista_es": "negación",
+          "solucion": "Tu n'avais pas préparé le rapport",
+          "soluciones_alternativas": [],
+          "version_nativa": "Tu avais pas préparé le rapport",
+          "version_nativa_es": "No habías preparado el informe"
+        },
+        {
+          "prompt_es": "¿Habíais preparado el informe?",
+          "pista_es": "vous",
+          "solucion": "Aviez-vous préparé le rapport ?",
+          "soluciones_alternativas": [],
+          "version_nativa": "Vous aviez préparé le rapport ?",
+          "version_nativa_es": "¿Habíais preparado el informe?"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un compañero de trabajo sobre los preparativos previos a una reunión crucial.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indica que ya habías preparado el expediente.",
+        "keywords": [
+          "dossier",
+          "avais"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Menciona que habías analizado el resultado de antemano.",
+        "keywords": [
+          "résultat",
+          "auparavant"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirma que habías validado la estrategia.",
+        "keywords": [
+          "stratégie",
+          "validé"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Est-ce que tout était prêt pour la réunion ?",
+    "turnos_locales": [
+      "Oui, j'avais déjà fini mon travail.",
+      "Et pour le contrat, tu avais fait le nécessaire ?",
+      "Parfait, nous pouvons commencer."
+    ],
+    "ejemplo_nativo": "J'avais tout préparé et j'avais validé la stratégie auparavant.",
+    "ejemplo_nativo_es": "Lo había preparado todo y había validado la estrategia previamente."
+  },
+  "nodos": [
+    {
+      "id": "fr-u40-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u40-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u40-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u40-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "fr-u40-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un compañero de trabajo sobre los preparativos previos a una reunión crucial.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Indica que ya habías preparado el expediente.",
+            "keywords": [
+              "dossier",
+              "avais"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Menciona que habías analizado el resultado de antemano.",
+            "keywords": [
+              "résultat",
+              "auparavant"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirma que habías validado la estrategia.",
+            "keywords": [
+              "stratégie",
+              "validé"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Est-ce que tout était prêt pour la réunion ?",
+        "turnos_locales": [
+          "Oui, j'avais déjà fini mon travail.",
+          "Et pour le contrat, tu avais fait le nécessaire ?",
+          "Parfait, nous pouvons commencer."
+        ],
+        "ejemplo_nativo": "J'avais tout préparé et j'avais validé la stratégie auparavant.",
+        "ejemplo_nativo_es": "Lo había preparado todo y había validado la estrategia previamente."
+      }
+    }
+  ]
+}

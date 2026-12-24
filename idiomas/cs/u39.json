@@ -1,0 +1,742 @@
+{
+  "id": "cs-u39",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 39: Aspecto verbal I: proceso vs. resultado",
+  "titulo_i18n": {
+    "es": "Unidad 39: Aspecto verbal I: proceso vs. resultado",
+    "en": "Unit 39: Verbal Aspect I: Process vs. Result",
+    "cs": "Jednotka 39: Slovesný aspekt I: proces vs. výsledek"
+  },
+  "descripcion": "Aprende la diferencia entre verbos imperfectivos (proceso) y perfectivos (resultado).",
+  "descripcion_i18n": {
+    "es": "Aprende la diferencia entre verbos imperfectivos (proceso) y perfectivos (resultado).",
+    "en": "Learn the difference between imperfective (process) and perfective (result) verbs.",
+    "cs": "Naučte se rozdíl mezi nedokonavými (proces) a dokonavými (výsledek) slovesy."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "En checo, los verbos tienen aspecto. Los imperfectivos (ej. dělat) enfocan la acción en curso o repetida. Los perfectivos (ej. udělat) miran la acción completa como un resultado cerrado sin importar cuánto duró.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "El proceso en curso (Imperfectivo)",
+        "formula": "verbo imperfectivo + contexto de duración",
+        "ejemplos": [
+          "Dlouhá zpráva je složitá. (El informe largo es complejo.)",
+          "Nová smlouva je důležitá. (El contrato nuevo es importante.)"
+        ],
+        "excepcion": "Los verbos imperfectivos no tienen tiempo futuro simple, usan 'budu' + infinitivo."
+      },
+      {
+        "bloque": 2,
+        "titulo": "El resultado final (Perfectivo)",
+        "formula": "verbo perfectivo (prefijo) = acción terminada",
+        "ejemplos": [
+          "Čistá kniha je tady. (El libro limpio está aquí.)",
+          "Stará úloha je hotová. (La tarea antigua está lista.)"
+        ],
+        "excepcion": "Los verbos perfectivos en forma presente tienen significado de futuro."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Contrastando proceso y resultado",
+        "formula": "imperf. (hacer) vs. perf. (terminar de hacer)",
+        "ejemplos": [
+          "Běžný úkol je snadný. (La tarea habitual es fácil.)",
+          "Jasná odpověď je lepší. (Una respuesta clara es mejor.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "zatímco",
+        "funcion": "mientras",
+        "uso": "Zatímco já pracuji, ty odpočíváš."
+      },
+      {
+        "palabra": "nakonec",
+        "funcion": "al final / por fin",
+        "uso": "Nakonec to všechno pochopíš."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dělat / udělat",
+      "traduccion": "hacer / realizar",
+      "tiempo": "Presente y Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "dělám / udělám",
+          "ejemplo": "Dělat chyby je normální.",
+          "ejemplo_es": "Cometer errores es normal."
+        },
+        {
+          "persona": "Ty (tú)",
+          "forma": "děláš / uděláš",
+          "ejemplo": "Budeš chtít kávu?",
+          "ejemplo_es": "¿Querrás café?"
+        }
+      ]
+    },
+    {
+      "infinitivo": "psát / napsat",
+      "traduccion": "escribir",
+      "tiempo": "Presente y Pasado",
+      "formas": [
+        {
+          "persona": "Já (yo)",
+          "forma": "píšu / napíšu",
+          "ejemplo": "Psát dlouhé dopisy je hezké.",
+          "ejemplo_es": "Escribir cartas largas es bonito."
+        },
+        {
+          "persona": "On (él)",
+          "forma": "píše / napíše",
+          "ejemplo": "Nová zpráva je dlouhá.",
+          "ejemplo_es": "El informe nuevo es largo."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chyba",
+      "traduccion": "error / fallo",
+      "ipa": "/ˈxɪbɑ/",
+      "aprox": "jiba",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "chyby",
+      "ejemplo": "Malá chyba je normální.",
+      "ejemplo_es": "Un pequeño error es normal."
+    },
+    {
+      "palabra": "proces",
+      "traduccion": "proceso",
+      "ipa": "/ˈprot͡sɛs/",
+      "aprox": "protses",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "procesy",
+      "ejemplo": "Dlouhý proces je složitý.",
+      "ejemplo_es": "Un proceso largo es complejo."
+    },
+    {
+      "palabra": "přehled",
+      "traduccion": "resumen / perspectiva",
+      "ipa": "/ˈpr̝̊ɛɦlɛd/",
+      "aprox": "prjehled",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "přehledy",
+      "ejemplo": "Jasný přehled je užitečný.",
+      "ejemplo_es": "Un resumen claro es útil."
+    },
+    {
+      "palabra": "dosud",
+      "traduccion": "hasta ahora",
+      "ipa": "/ˈdosud/",
+      "aprox": "dosud",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Dosud je všechno v pořádku.",
+      "ejemplo_es": "Hasta ahora todo está en orden."
+    },
+    {
+      "palabra": "pomalý",
+      "traduccion": "lento",
+      "ipa": "/ˈpomalıː/",
+      "aprox": "pomali",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "pomalí",
+      "ejemplo": "Pomalý proces je nudný.",
+      "ejemplo_es": "Un proceso lento es aburrido."
+    },
+    {
+      "palabra": "hotový",
+      "traduccion": "terminado / listo",
+      "ipa": "/ˈhotoviː/",
+      "aprox": "hotovi",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "hotoví",
+      "ejemplo": "Hotový úkol je skvělý.",
+      "ejemplo_es": "Una tarea terminada es genial."
+    },
+    {
+      "palabra": "složitý",
+      "traduccion": "complejo / complicado",
+      "ipa": "/ˈsloʒitiː/",
+      "aprox": "sloziti",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "složití",
+      "ejemplo": "Složitý problém je tady.",
+      "ejemplo_es": "Un problema complejo está aquí."
+    },
+    {
+      "palabra": "jasný",
+      "traduccion": "claro",
+      "ipa": "/ˈjasniː/",
+      "aprox": "jasni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "jasní",
+      "ejemplo": "Jasný výsledek je lepší.",
+      "ejemplo_es": "Un resultado claro es mejor."
+    },
+    {
+      "palabra": "nutný",
+      "traduccion": "necesario",
+      "ipa": "/ˈnutniː/",
+      "aprox": "nutni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "nutní",
+      "ejemplo": "Nutný krok je správný.",
+      "ejemplo_es": "Un paso necesario es correcto."
+    },
+    {
+      "palabra": "správný",
+      "traduccion": "correcto",
+      "ipa": "/ˈspraːvniː/",
+      "aprox": "spravni",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "správní",
+      "ejemplo": "Správný směr je tam.",
+      "ejemplo_es": "La dirección correcta está allí."
+    },
+    {
+      "palabra": "zápisník",
+      "traduccion": "cuaderno de notas",
+      "ipa": "/ˈzaːpɪsɲiːk/",
+      "aprox": "zaapisñik",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "zápisníky",
+      "ejemplo": "Zápisník leží na stole.",
+      "ejemplo_es": "El cuaderno de notas está sobre la mesa."
+    },
+    {
+      "palabra": "šroubovák",
+      "traduccion": "destornillador",
+      "ipa": "/ˈʃroubovaːk/",
+      "aprox": "shroubovaak",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "šroubováky",
+      "ejemplo": "Šroubovák leží v dílně.",
+      "ejemplo_es": "El destornillador está en el taller."
+    },
+    {
+      "palabra": "zkoumat",
+      "traduccion": "investigar / examinar en curso",
+      "ipa": "/ˈskoumat/",
+      "aprox": "skoumat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci zkoumat tento problém.",
+      "ejemplo_es": "Quiero investigar este problema."
+    },
+    {
+      "palabra": "dokončit",
+      "traduccion": "terminar / completar con resultado",
+      "ipa": "/ˈdokontʃɪt/",
+      "aprox": "dokonchit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Chci dokončit tento úkol.",
+      "ejemplo_es": "Quiero terminar esta tarea."
+    },
+    {
+      "palabra": "vzájemně",
+      "traduccion": "mutuamente",
+      "ipa": "/ˈvzaːjɛmɲɛ/",
+      "aprox": "vzaiemñe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vzájemně se respektují.",
+      "ejemplo_es": "Se respetan mutuamente."
+    },
+    {
+      "palabra": "opakovaně",
+      "traduccion": "repetidamente",
+      "ipa": "/ˈopakovãɲɛ/",
+      "aprox": "opakovañe",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Opakovaně se ptal na totéž.",
+      "ejemplo_es": "Preguntaba repetidamente por lo mismo."
+    },
+    {
+      "palabra": "přechodný",
+      "traduccion": "transitorio / provisional",
+      "ipa": "/ˈpřɛxodnɨː/",
+      "aprox": "přexodnii",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Přechodný stav trvá dlouho.",
+      "ejemplo_es": "El estado transitorio dura mucho tiempo."
+    }
+  ],
+  "glosario_extra": {
+    "problém": {
+      "traduccion": "problema",
+      "ipa": "/ˈproblɛm/",
+      "aprox": "problem"
+    },
+    "krok": {
+      "traduccion": "paso",
+      "ipa": "/krok/",
+      "aprox": "krok"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Nová zpráva je velmi dlouhá.",
+      "es": "El informe nuevo es muy largo.",
+      "es_alt": [
+        "La nueva noticia es muy larga."
+      ],
+      "nota": "Uso de sustantivo femenino en nominativo.",
+      "nativa": "Nová zpráva je fakt dlouhá.",
+      "nativa_es": "El informe nuevo es súper largo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Důležitá smlouva je na stole.",
+      "es": "El contrato importante está sobre la mesa.",
+      "es_alt": [
+        "La importante escritura está en la mesa."
+      ],
+      "nota": "Sustantivo smlouva con adjetivo calificativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Malá chyba je zcela normální.",
+      "es": "Un pequeño error es completamente normal.",
+      "es_alt": [
+        "Un pequeño fallo es del todo normal."
+      ],
+      "nota": "Adjetivo y sustantivo en género femenino.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Těžká otázka je velmi zajímavá.",
+      "es": "Una pregunta difícil es muy interesante.",
+      "es_alt": [
+        "La pregunta difícil es muy interesante."
+      ],
+      "nota": "Estructura básica de sujeto y atributo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Jasná odpověď je vždy lepší.",
+      "es": "Una respuesta clara es siempre mejor.",
+      "es_alt": [
+        "La respuesta clara siempre es mejor."
+      ],
+      "nota": "Contraste de cualidad con adjetivo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Těžký úkol je konečně hotový.",
+      "es": "La tarea difícil está finalmente lista.",
+      "es_alt": [
+        "El encargo pesado ya está terminado."
+      ],
+      "nota": "Uso del adjetivo hotový (terminado).",
+      "nativa": "Těžký úkol je už hotový.",
+      "nativa_es": "La tarea difícil ya está lista."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dobrý výsledek je už tady.",
+      "es": "Un buen resultado ya está aquí.",
+      "es_alt": [
+        "El buen resultado ya se encuentra aquí."
+      ],
+      "nota": "Sustantivo masculino inanimado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dlouhý proces je dost složitý.",
+      "es": "Un proceso largo es bastante complejo.",
+      "es_alt": [
+        "El proceso largo es bastante complicado."
+      ],
+      "nota": "Combinación de proceso y complejidad.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Jasný přehled je opravdu užitečný.",
+      "es": "Un resumen claro es realmente útil.",
+      "es_alt": [
+        "La perspectiva clara es muy útil."
+      ],
+      "nota": "Adjetivo útil con sustantivo abstracto.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Dosud je všechno v pořádku.",
+      "es": "Hasta ahora todo está en orden.",
+      "es_alt": [
+        "Todo va bien hasta el momento."
+      ],
+      "nota": "Marcador temporal dosud (hasta ahora).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nakonec je každý člověk spokojený.",
+      "es": "Al final cada persona está satisfecha.",
+      "es_alt": [
+        "Al final todo el mundo está contento."
+      ],
+      "nota": "Conector nakonec combinada con atributo.",
+      "nativa": "Nakonec je každej spokojenej.",
+      "nativa_es": "Al final todo el mundo está contento."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Často je tady velký klid.",
+      "es": "A menudo hay mucha tranquilidad aquí.",
+      "es_alt": [
+        "Frecuentemente reina mucha paz aquí."
+      ],
+      "nota": "Expresión frecuente de estado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pomalý proces je docela nudný.",
+      "es": "Un proceso lento es bastante aburrido.",
+      "es_alt": [
+        "El proceso lento resulta bastante aburrido."
+      ],
+      "nota": "Crítica a la velocidad del proceso.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nutný krok je zcela správný.",
+      "es": "Un paso necesario es completamente correcto.",
+      "es_alt": [
+        "El paso necesario es del todo correcto."
+      ],
+      "nota": "Evaluación de una acción necesaria.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Pokračovat v práci je nutné.",
+      "es": "Continuar en el trabajo es necesario.",
+      "es_alt": [
+        "Es necesario seguir trabajando."
+      ],
+      "nota": "Infinitivo al inicio con verbo modal/estativo.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Zkusit to znovu je možné.",
+      "es": "Intentarlo de nuevo es posible.",
+      "es_alt": [
+        "Volver a intentarlo es posible."
+      ],
+      "nota": "Uso de zkusit (intentar) con pronombre.",
+      "nativa": "Zkusit to znova jde.",
+      "nativa_es": "Se puede intentar otra vez."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' (dělat)",
+      "frase_con_hueco": "Já ___ tento úkol.",
+      "infinitivo": "dělat",
+      "palabra_objetivo": "dělám",
+      "solucion": "Já dělám tento úkol.",
+      "solucion_es": "Yo hago esta tarea.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente imperfectivo de acción en curso."
+    },
+    {
+      "prompt": "Conjuga para 'tú' (psát)",
+      "frase_con_hueco": "Ty ___ novou zprávu.",
+      "infinitivo": "psát",
+      "palabra_objetivo": "píšeš",
+      "solucion": "Ty píšeš novou zpráva.",
+      "solucion_es": "Tú escribes un informe nuevo.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugación estándar del verbo psát."
+    },
+    {
+      "prompt": "Completa con el verbo en infinitivo",
+      "frase_con_hueco": "Chci ___ tento problém.",
+      "infinitivo": "vyřešit",
+      "palabra_objetivo": "vyřešit",
+      "solucion": "Chci vyřešit tento problém.",
+      "solucion_es": "Quiero resolver este problema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verbo modal seguido de infinitivo perfectivo."
+    },
+    {
+      "prompt": "Conjuga para 'él' (číst)",
+      "frase_con_hueco": "On ___ zajímavou knihu.",
+      "infinitivo": "číst",
+      "palabra_objetivo": "čte",
+      "solucion": "On čte zajímavou knihu.",
+      "solucion_es": "Él lee un libro interesante.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Presente del verbo imperfectivo číst."
+    },
+    {
+      "prompt": "Completa con el verbo pasado",
+      "frase_con_hueco": "Oni ___ celou smlouvu.",
+      "infinitivo": "podepsat",
+      "palabra_objetivo": "podepsali",
+      "solucion": "Oni podepsali celou smlouvu.",
+      "solucion_es": "Ellos firmaron todo el contrato.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pasado perfectivo masculino animado."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Nová zpráva je velmi dlouhá.",
+      "orden": "Cambia el adjetivo de largo a corto (krátká).",
+      "etiqueta": "Atributo → Opuesto",
+      "solucion": "Nová zpráva je velmi krátká.",
+      "solucion_es": "El informe nuevo es muy corto.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Cambio léxico manteniendo la estructura sintáctica.",
+      "version_nativa": "Nová zpráva je fakt krátká.",
+      "version_nativa_es": "El informe nuevo es súper corto."
+    },
+    {
+      "base": "Těžký úkol je konečně hotový.",
+      "orden": "Cambia el adjetivo de difícil (těžký) a fácil (snadný).",
+      "etiqueta": "Modificación de Dificultad",
+      "solucion": "Snadný úkol je konečně hotový.",
+      "solucion_es": "La tarea fácil está finalmente lista.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Sustitución de adjetivo en nominativo masculino.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Jasná odpověď je vždy lepší.",
+      "orden": "Pasa la oración al negativo añadiendo 'ne-' al verbo copulativo (není).",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Jasná odpověď není vždy lepší.",
+      "solucion_es": "Una respuesta clara no siempre es mejor.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "La negación del verbo být se prefija formando není.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Dlouhý proces je dost složitý.",
+      "orden": "Cambia el sujeto a plural (Dlouhé procesy).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Dlouhé procesy jsou dost složité.",
+      "solucion_es": "Los procesos largos son bastante complejos.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Concordancia de plural en sustantivo, verbo y adjetivo.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Yo hago la tarea.",
+          "pista_es": "dělat (yo)",
+          "solucion": "Já dělám úkol.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Tú haces la tarea.",
+          "pista_es": "dělat (tú)",
+          "solucion": "Ty děláš úkol.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Él hace la tarea.",
+          "pista_es": "dělat (él)",
+          "solucion": "On dělá úkol.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Nosotros hacemos la tarea.",
+          "pista_es": "dělat (nosotros)",
+          "solucion": "My děláme úkol.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás hablando con un colega sobre el estado de un informe y las tareas pendientes en la oficina.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Comenta que el informe nuevo es muy largo.",
+        "keywords": [
+          "zpráva",
+          "dlouhá"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Indica que la tarea difícil ya está lista.",
+        "keywords": [
+          "úkol",
+          "hotový"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Concluye diciendo que al final todo está en orden.",
+        "keywords": [
+          "nakonec",
+          "pořádku"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Jaký je dnešní výsledek?",
+    "turnos_locales": [
+      "Nová zpráva je velmi dlouhá.",
+      "Těžký úkol je konečně hotový.",
+      "Nakonec je všechno v pořádku."
+    ],
+    "ejemplo_nativo": "Nová zpráva je fakt dlouhá, ale těžký úkol je už hotový a nakonec je všechno v pořádku.",
+    "ejemplo_nativo_es": "El informe nuevo es súper largo, pero la tarea difícil ya está lista y al final todo está bien."
+  },
+  "nodos": [
+    {
+      "id": "cs-u39-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u39-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u39-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u39-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u39-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás hablando con un colega sobre el estado de un informe y las tareas pendientes en la oficina.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Comenta que el informe nuevo es muy largo.",
+            "keywords": [
+              "zpráva",
+              "dlouhá"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Indica que la tarea difícil ya está lista.",
+            "keywords": [
+              "úkol",
+              "hotový"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Concluye diciendo que al final todo está en orden.",
+            "keywords": [
+              "nakonec",
+              "pořádku"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Jaký je dnešní výsledek?",
+        "turnos_locales": [
+          "Nová zpráva je velmi dlouhá.",
+          "Těžký úkol je konečně hotový.",
+          "Nakonec je všechno v pořádku."
+        ],
+        "ejemplo_nativo": "Nová zpráva je fakt dlouhá, ale těžký úkol je už hotový a nakonec je všechno v pořádku.",
+        "ejemplo_nativo_es": "El informe nuevo es súper largo, pero la tarea difícil ya está lista y al final todo está bien."
+      }
+    }
+  ]
+}

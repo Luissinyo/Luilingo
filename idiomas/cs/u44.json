@@ -1,0 +1,704 @@
+{
+  "id": "cs-u44",
+  "etapa_num": 3,
+  "etapa_titulo": "Fase 3: Tiempos Verbales y Relatos",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unidad 44: Imperativo: instrucciones y avisos",
+  "titulo_i18n": {
+    "es": "Unidad 44: Imperativo: instrucciones y avisos",
+    "en": "Unit 44: Imperatives, instructions and warnings",
+    "cs": "Jednotka 44: Imperativ: pokyny a varování"
+  },
+  "descripcion": "Domina las órdenes, indicaciones y prohibiciones en checo usando el imperativo.",
+  "descripcion_i18n": {
+    "es": "Domina las órdenes, indicaciones y prohibiciones en checo usando el imperativo.",
+    "en": "Master commands, directions and prohibitions in Czech using the imperative.",
+    "cs": "Zvládněte rozkazy, pokyny a zákazy v češtině pomocí imperativu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "El imperativo en checo tiene formas especiales para la segunda persona del singular (ty) y del plural (vy). Para prohibir, se añade el prefijo ne- al verbo o se usan advertencias directas.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Imperativo singular (ty)",
+        "formula": "Raíz verbal + terminación (-i, -ě, o ø)",
+        "ejemplos": [
+          "Počkej tady! (¡Espera aquí!)",
+          "Řekni mi pravdu! (¡Dime la verdad!)"
+        ],
+        "excepcion": "Los verbos irregulares como jít cambian a pojď."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Imperativo plural (vy)",
+        "formula": "Forma singular + -te / -tě",
+        "ejemplos": [
+          "Počkejte chvíli! (¡Esperad un momento!)",
+          "Řekněte mi to! (¡Decídmelo!)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Prohibiciones y avisos",
+        "formula": "ne- + verbo imperativo",
+        "ejemplos": [
+          "Nechoď tam! (¡No vayas allí!)",
+          "Neříkej nic! (¡No digas nada!)"
+        ],
+        "excepcion": "La negación siempre se pega al inicio del verbo."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "pozor",
+        "funcion": "atención / cuidado",
+        "uso": "Pozor, auto jede!"
+      },
+      {
+        "palabra": "raději",
+        "funcion": "más bien / mejor",
+        "uso": "Raději počkej tady."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "počkat",
+      "traduccion": "esperar",
+      "tiempo": "Imperativo",
+      "formas": [
+        {
+          "persona": "Ty (tú)",
+          "forma": "počkej",
+          "ejemplo": "Počkej na mě!",
+          "ejemplo_es": "¡Espera por mí!"
+        },
+        {
+          "persona": "Vy (ustedes/vosotros)",
+          "forma": "počkejte",
+          "ejemplo": "Počkejte venku.",
+          "ejemplo_es": "Esperad afuera."
+        }
+      ]
+    },
+    {
+      "infinitivo": "říci",
+      "traduccion": "decir",
+      "tiempo": "Imperativo",
+      "formas": [
+        {
+          "persona": "Ty (tú)",
+          "forma": "řekni",
+          "ejemplo": "Řekni to nahlas.",
+          "ejemplo_es": "Dígalo en voz alta."
+        },
+        {
+          "persona": "Vy (ustedes/vosotros)",
+          "forma": "řekněte",
+          "ejemplo": "Řekněte mi pravdu.",
+          "ejemplo_es": "Decidme la verdad."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "pozor",
+      "traduccion": "cuidado",
+      "ipa": "/ˈpozor/",
+      "aprox": "pózor",
+      "categoria": "Sustantivo",
+      "genero": "inanimado",
+      "plural": "pozory",
+      "ejemplo": "Pozor je nutný na ulici.",
+      "ejemplo_es": "La precaución es necesaria en la calle."
+    },
+    {
+      "palabra": "brána",
+      "traduccion": "puerta / portón",
+      "ipa": "/ˈbraːna/",
+      "aprox": "brana",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "brány",
+      "ejemplo": "Stará brána je otevřená.",
+      "ejemplo_es": "La puerta vieja está abierta."
+    },
+    {
+      "palabra": "krok",
+      "traduccion": "paso",
+      "ipa": "/ˈkrok/",
+      "aprox": "krok",
+      "categoria": "Sustantivo",
+      "genero": "inanimado",
+      "plural": "kroky",
+      "ejemplo": "První krok je nejtěžší.",
+      "ejemplo_es": "El primer paso es el más difícil."
+    },
+    {
+      "palabra": "tajemství",
+      "traduccion": "secreto",
+      "ipa": "/ˈtajɛmstviː/",
+      "aprox": "tayemstvii",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "tajemství",
+      "ejemplo": "Velké tajemství zůstává.",
+      "ejemplo_es": "El gran secreto permanece."
+    },
+    {
+      "palabra": "zákaz",
+      "traduccion": "prohibición",
+      "ipa": "/ˈzaːkaz/",
+      "aprox": "zakas",
+      "categoria": "Sustantivo",
+      "genero": "inanimado",
+      "plural": "zákazy",
+      "ejemplo": "Přísný zákaz platí dnes.",
+      "ejemplo_es": "Una prohibición estricta rige hoy."
+    },
+    {
+      "palabra": "varování",
+      "traduccion": "advertencia",
+      "ipa": "/ˈvarovaːniː/",
+      "aprox": "varovanii",
+      "categoria": "Sustantivo",
+      "genero": "neutro",
+      "plural": "varování",
+      "ejemplo": "Jasné varování už zaznělo.",
+      "ejemplo_es": "Una clara advertencia ya sonó."
+    },
+    {
+      "palabra": "uzávěr",
+      "traduccion": "tapa / cierre",
+      "ipa": "/ˈuzaːvɛr/",
+      "aprox": "úzhaver",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "uzávěry",
+      "ejemplo": "Bezpečný uzávěr zabrání úniku plynu.",
+      "ejemplo_es": "El cierre de seguridad evitará la fuga de gas."
+    },
+    {
+      "palabra": "vypínač",
+      "traduccion": "interruptor",
+      "ipa": "/ˈvɪpiːnatʃ/",
+      "aprox": "vípinach",
+      "categoria": "Sustantivo",
+      "genero": "masculino inanimado",
+      "plural": "vypínače",
+      "ejemplo": "Hlavní vypínač vypne proud okamžitě.",
+      "ejemplo_es": "El interruptor principal cortará la corriente inmediatamente."
+    },
+    {
+      "palabra": "páka",
+      "traduccion": "palanca",
+      "ipa": "/ˈpaːka/",
+      "aprox": "paka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "páky",
+      "ejemplo": "Nouzová páka aktivuje brzdu.",
+      "ejemplo_es": "La palanca de emergencia activará el freno."
+    },
+    {
+      "palabra": "kladka",
+      "traduccion": "polea",
+      "ipa": "/ˈkladka/",
+      "aprox": "kladka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "kladky",
+      "ejemplo": "Zaseknutá kladka zastaví celý mechanismus.",
+      "ejemplo_es": "La polea atascada detendrá todo el mecanismo."
+    },
+    {
+      "palabra": "kleště",
+      "traduccion": "tenazas / alicates",
+      "ipa": "/ˈklɛʃcɛ/",
+      "aprox": "kleshtche",
+      "categoria": "Sustantivo",
+      "genero": "femenino plural",
+      "plural": "kleště",
+      "ejemplo": "Izolované kleště ochrání před úrazem.",
+      "ejemplo_es": "Los alicates aislados protegerán contra accidentes."
+    },
+    {
+      "palabra": "předem",
+      "traduccion": "de antemano / por adelantado",
+      "ipa": "/ˈpr̝̊ɛdɛm/",
+      "aprox": "przhedem",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Budu vás předem informovat o rizicích.",
+      "ejemplo_es": "Le informaré de antemano sobre los riesgos."
+    },
+    {
+      "palabra": "zablokovat",
+      "traduccion": "bloquear",
+      "ipa": "/ˈzablokovat/",
+      "aprox": "zablokovat",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Musíš zablokovat přístupový kód.",
+      "ejemplo_es": "Tienes que bloquear el código de acceso."
+    },
+    {
+      "palabra": "upevnit",
+      "traduccion": "fijar / asegurar",
+      "ipa": "/ˈupɛvɲɪt/",
+      "aprox": "upevñit",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Potřebuji upevnit tento volný šroub.",
+      "ejemplo_es": "Necesito fijar este tornillo suelto."
+    }
+  ],
+  "glosario_extra": {
+    "auto": {
+      "traduccion": "coche",
+      "ipa": "/ˈauto/",
+      "aprox": "auto"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Počkej chvíli.",
+      "es": "Espera un momento.",
+      "es_alt": [
+        "Aguarda un segundo."
+      ],
+      "nota": "Imperativo singular informal con ty.",
+      "nativa": "Počkej vteřinu.",
+      "nativa_es": "Espera un segundo."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Řekni mi pravdu.",
+      "es": "Dime la verdad.",
+      "es_alt": [
+        "Cuéntame la verdad."
+      ],
+      "nota": "Verbo irregular řekni en singular.",
+      "nativa": "Řekni mi to rovnou.",
+      "nativa_es": "Dímelo directamente."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pozor na bránu.",
+      "es": "Cuidado con la puerta.",
+      "es_alt": [
+        "Atención al portón."
+      ],
+      "nota": "Uso de sustantivo con preposición y sustantivo en nominativo.",
+      "nativa": "Pozor tam.",
+      "nativa_es": "Cuidado allí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Raději počkej tady.",
+      "es": "Espera mejor aquí.",
+      "es_alt": [
+        "Más bien quédate aquí."
+      ],
+      "nota": "Adverbio raději para dar consejos suaves.",
+      "nativa": "Raději zůstaň tady.",
+      "nativa_es": "Quédate mejor aquí."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Zvol správný směr.",
+      "es": "Elige la dirección correcta.",
+      "es_alt": [
+        "Toma el rumbo correcto."
+      ],
+      "nota": "Instrucción clara en singular.",
+      "nativa": "Jdi tím směrem.",
+      "nativa_es": "Ve en esa dirección."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Počkejte chvíli.",
+      "es": "Esperen un momento.",
+      "es_alt": [
+        "Esperad un momento."
+      ],
+      "nota": "Imperativo plural formal o de grupo con vy.",
+      "nativa": "Počkejte chvilku.",
+      "nativa_es": "Esperad un ratito."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Řekněte mi novou zprávu.",
+      "es": "Díganme la nueva noticia.",
+      "es_alt": [
+        "Decidme el nuevo mensaje."
+      ],
+      "nota": "Forma plural de cortesía para pedir información.",
+      "nativa": "Řekněte mi, co se stalo.",
+      "nativa_es": "Díganme qué pasó."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Udělejte první krok.",
+      "es": "Den el primer paso.",
+      "es_alt": [
+        "Haced el primer paso."
+      ],
+      "nota": "Indicación para iniciar una acción.",
+      "nativa": "Udělejte to hned.",
+      "nativa_es": "Háganlo ahora mismo."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vysvětlete každý detail.",
+      "es": "Expliquen cada detalle.",
+      "es_alt": [
+        "Explicad cada detalle."
+      ],
+      "nota": "Imperativo plural aplicado a explicaciones.",
+      "nativa": "Řekněte detaily.",
+      "nativa_es": "Digannos los detalles."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mějte velký klid.",
+      "es": "Tengan mucha tranquilidad.",
+      "es_alt": [
+        "Tened mucha calma."
+      ],
+      "nota": "Consejo de actitud en plural.",
+      "nativa": "Zůstaňte v klidu.",
+      "nativa_es": "Manténganse tranquilos."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nechoď tam.",
+      "es": "No vayas allí.",
+      "es_alt": [
+        "No vayas para allá."
+      ],
+      "nota": "Negación del imperativo de jít.",
+      "nativa": "Nechoď raději ven.",
+      "nativa_es": "Mejor no salgas fuera."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Neříkej žádné tajemství.",
+      "es": "No digas ningún secreto.",
+      "es_alt": [
+        "No cuentes ningún secreto."
+      ],
+      "nota": "Prohibición con el verbo decir.",
+      "nativa": "Nikomu to neříkej.",
+      "nativa_es": "No se lo digas a nadie."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nedělejte žádnou chybu.",
+      "es": "No cometan ningún error.",
+      "es_alt": [
+        "No hagáis ningún fallo."
+      ],
+      "nota": "Advertencia en plural con ne-.",
+      "nativa": "Vyhněte se chybám.",
+      "nativa_es": "Eviten los errores."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Respektujte přísný zákaz.",
+      "es": "Respeten la prohibición estricta.",
+      "es_alt": [
+        "Respetad el veto estricto."
+      ],
+      "nota": "Aviso formal ante normas.",
+      "nativa": "Dodržujte zákaz.",
+      "nativa_es": "Cumplan la prohibición."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Věnujte pozornost varování.",
+      "es": "Presten atención a la advertencia.",
+      "es_alt": [
+        "Prestad atención al aviso."
+      ],
+      "nota": "Consejo preventivo formal.",
+      "nativa": "Poslouchejte varování.",
+      "nativa_es": "Escuchen la advertencia."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nečekejte na mou pomoc.",
+      "es": "No esperen mi ayuda.",
+      "es_alt": [
+        "No esperéis mi asistencia."
+      ],
+      "nota": "Prohibición de esperar en plural.",
+      "nativa": "Poradíme si sami.",
+      "nativa_es": "Nos apañaremos solos."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para ty ('espera')",
+      "frase_con_hueco": "___ na mě chvíli!",
+      "infinitivo": "počkat",
+      "palabra_objetivo": "Počkej",
+      "solucion": "Počkej na mě chvíli!",
+      "solucion_es": "¡Espera un momento por mí!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imperativo singular para la segunda persona (ty)."
+    },
+    {
+      "prompt": "Conjuga para vy ('esperad')",
+      "frase_con_hueco": "___ venku před bránou!",
+      "infinitivo": "počkat",
+      "palabra_objetivo": "Počkejte",
+      "solucion": "Počkejte venku před bránou!",
+      "solucion_es": "¡Esperad afuera ante la puerta!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imperativo plural para la segunda persona (vy)."
+    },
+    {
+      "prompt": "Conjuga para ty ('di')",
+      "frase_con_hueco": "___ mi celou pravdu!",
+      "infinitivo": "říci",
+      "palabra_objetivo": "Řekni",
+      "solucion": "Řekni mi celou pravdu!",
+      "solucion_es": "¡Dime toda la verdad!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Forma irregular de imperativo singular para říci."
+    },
+    {
+      "prompt": "Conjuga para vy ('decreto negativo / no vayas')",
+      "frase_con_hueco": "___ tam, je to nebezpečné!",
+      "infinitivo": "jít",
+      "palabra_objetivo": "Nechoď",
+      "solucion": "Nechoď tam, je to nebezpečné!",
+      "solucion_es": "¡No vayas allí, es peligroso!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negación con ne- añadida al imperativo."
+    },
+    {
+      "prompt": "Conjuga para vy ('no digáis')",
+      "frase_con_hueco": "___ o tomto tajemství!",
+      "infinitivo": "říci",
+      "palabra_objetivo": "Neříkejte",
+      "solucion": "Neříkejte o tomto tajemství!",
+      "solucion_es": "¡No digáis nada sobre este secreto!",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Imperativo negativo en plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Počkej tady.",
+      "orden": "Cambia la orden del singular (ty) al plural (vy).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Počkejte tady.",
+      "solucion_es": "Esperad aquí.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se añade la terminación -te al verbo en imperativo.",
+      "version_nativa": "Počkejte raději tady.",
+      "version_nativa_es": "Esperad mejor aquí."
+    },
+    {
+      "base": "Řekni mi to.",
+      "orden": "Pasa la orden afirmativa a negativa.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Neříkej mi to.",
+      "solucion_es": "No me lo digas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se antepone el prefijo ne- al verbo principal.",
+      "version_nativa": "Raději mi to neříkej.",
+      "version_nativa_es": "Mejor no me lo digas."
+    },
+    {
+      "base": "Jdi tím směrem.",
+      "orden": "Cambia la instrucción afirmativa a prohibición.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Nechoď tím směrem.",
+      "solucion_es": "No vayas en esa dirección.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se usa el imperativo negativo nechoď.",
+      "version_nativa": "Tam nechoď.",
+      "version_nativa_es": "No vayas allí."
+    },
+    {
+      "base": "Počkejte na zprávu.",
+      "orden": "Pasa del plural al singular (ty).",
+      "etiqueta": "Plural → Singular",
+      "solucion": "Počkej na zprávu.",
+      "solucion_es": "Espera el mensaje.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Se elimina la terminación plural -te.",
+      "version_nativa": "Počkej na novou zprávu.",
+      "version_nativa_es": "Espera la nueva noticia."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "pasos": [
+        {
+          "prompt_es": "Espera aquí (tú)",
+          "pista_es": "počkat",
+          "solucion": "Počkej tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Počkej.",
+          "version_nativa_es": "Espera."
+        },
+        {
+          "prompt_es": "Esperad aquí (ustedes/vosotros)",
+          "pista_es": "počkat",
+          "solucion": "Počkejte tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Počkejte.",
+          "version_nativa_es": "Esperad."
+        },
+        {
+          "prompt_es": "No esperes aquí",
+          "pista_es": "ne- + počkat",
+          "solucion": "Nečekej tady.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Tady nečekej.",
+          "version_nativa_es": "No esperes aquí."
+        },
+        {
+          "prompt_es": "Dime la verdad (tú)",
+          "pista_es": "říci",
+          "solucion": "Řekni mi pravdu.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Řekni mi to.",
+          "version_nativa_es": "Dímelo."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Estás dando instrucciones y advertencias a un compañero antes de abrir una puerta importante.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pídele que espere un momento.",
+        "keywords": [
+          "počkej",
+          "chvíle"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Advierte que tenga cuidado con la puerta.",
+        "keywords": [
+          "pozor",
+          "brána"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Dile que no diga nada.",
+        "keywords": [
+          "neříkej",
+          "tajemství"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Můžeme otevřít tuto bránu?",
+    "turnos_locales": [
+      "Počkej chvíli u brány.",
+      "Pozor na ten detail!",
+      "Nikomu nic neříkej."
+    ],
+    "ejemplo_nativo": "Počkej chvíli, dej pozor na bránu a nikomu neříkej o tomto tajemství.",
+    "ejemplo_nativo_es": "Espera un momento, ten cuidado con la puerta y no le digas a nadie sobre este secreto."
+  },
+  "nodos": [
+    {
+      "id": "cs-u44-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u44-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u44-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u44-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "cs-u44-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Estás dando instrucciones y advertencias a un compañero antes de abrir una puerta importante.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Pídele que espere un momento.",
+            "keywords": [
+              "počkej",
+              "chvíle"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Advierte que tenga cuidado con la puerta.",
+            "keywords": [
+              "pozor",
+              "brána"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Dile que no diga nada.",
+            "keywords": [
+              "neříkej",
+              "tajemství"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Můžeme otevřít tuto bránu?",
+        "turnos_locales": [
+          "Počkej chvíli u brány.",
+          "Pozor na ten detail!",
+          "Nikomu nic neříkej."
+        ],
+        "ejemplo_nativo": "Počkej chvíli, dej pozor na bránu a nikomu neříkej o tomto tajemství.",
+        "ejemplo_nativo_es": "Espera un momento, ten cuidado con la puerta y no le digas a nadie sobre este secreto."
+      }
+    }
+  ]
+}
