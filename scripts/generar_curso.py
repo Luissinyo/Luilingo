@@ -380,32 +380,47 @@ TEMARIO_FR = [
     (65, 4, "Maestría práctica: conversación abierta y síntesis", "síntesis integral de tiempos, pronombres y registros", "Sostener una charla completa sobre tu experiencia, valores y proyectos en francés."),
 ]
 
+# Palabras claramente españolas (sin homógrafos compartidos con francés como tu, la, de, en, un, nos, su, es, bien, mal, si, me, te, se, le, son)
 SPANISH_HINTS = {
     "hola", "adios", "adiós", "gracias", "por", "favor", "buenos", "buenas", "dias", "días",
-    "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "tu", "él",
-    "ella", "nosotros", "ellos", "soy", "eres", "es", "estoy", "estás", "está", "somos",
+    "tardes", "noches", "perdón", "perdon", "disculpa", "sí", "yo", "tú", "él",
+    "ella", "nosotros", "ellos", "soy", "eres", "estoy", "estás", "está", "somos",
     "estamos", "están", "esto", "eso", "aquí", "aqui", "allí", "alli", "ahí", "ahi",
-    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "en", "con",
-    "para", "que", "qué", "cómo", "como", "dónde", "donde", "quién", "quien", "muy",
-    "bien", "mal", "agua", "café", "tiempo", "tengo", "tienes", "tiene", "quiero", "quiere",
-    "necesito", "necesita", "mi", "mis", "su", "sus", "pero", "porque", "aunque", "hoy",
+    "el", "los", "las", "una", "unos", "unas", "del", "al", "con",
+    "para", "qué", "cómo", "como", "dónde", "donde", "quién", "quien", "muy",
+    "agua", "tiempo", "tengo", "tienes", "tiene", "quiero", "quiere",
+    "necesito", "necesita", "mi", "mis", "sus", "pero", "porque", "aunque", "hoy",
     "mañana", "ayer", "frío", "calor", "cansado", "cansada", "feliz", "llamo", "nombre",
     "encantado", "encantada", "hasta", "luego", "mucho", "gusto", "españa", "usted", "ustedes",
     "no", "voy", "vas", "va", "vamos", "van", "trabajo", "entiendo", "entiendes", "sabe",
     "saber", "hago", "haces", "hace", "hacer", "puedo", "puede", "gusta", "hay", "todo",
     "nada", "siempre", "nunca", "también", "cuando", "cuándo", "cuánto", "más", "menos",
-    "sin", "sobre", "entre", "desde", "hacia", "lo", "les", "nos"
+    "sin", "sobre", "entre", "desde", "hacia", "lo", "les", "debo", "debes", "debe",
+    "debemos", "comprender", "comprendo", "pregunta", "preguntas", "respuesta"
+}
+
+FRENCH_HINTS = {
+    "je", "vous", "nous", "ils", "elles", "suis", "sommes", "êtes", "sont", "avons", "avez", "ont",
+    "dois", "doit", "devons", "devez", "peux", "peut", "pouvons", "pouvez", "veux", "veut",
+    "voulons", "voulez", "faut", "pas", "très", "avec", "dans", "pour", "chez", "mais", "aussi",
+    "toujours", "jamais", "comprendre", "comprends", "comprend", "question", "voilà", "merci",
+    "bonjour", "bonsoir", "salut", "oui", "non", "beaucoup", "trop", "peu", "tout", "tous",
+    "rien", "maintenant", "demain", "hier", "cet", "cette", "ces", "mon", "mes", "ton", "tes",
+    "notre", "votre", "leur", "leurs", "du", "des", "au", "aux", "est", "était", "étais",
+    "vont", "vais", "allons", "allez", "venir", "viens", "vient", "faire", "fais", "fait",
+    "dire", "dis", "dit", "savoir", "sais", "sait", "voir", "vois", "voit", "aller", "être", "avoir"
 }
 
 SPANISH_EXCLUSIVE_RE = re.compile(r"[ñ¿¡]")
 TARGET_EXCLUSIVE_RE = re.compile(r"[čďěňřšťůýžàâæçèêëîïôœùûÿ]")
+FRENCH_ELISION_RE = re.compile(r"\b(?:qu|[cdjlmnst])[’']", re.IGNORECASE)
 
 
 def puntaje_espanol(texto: str) -> int:
     if not texto:
         return 0
     low = texto.lower()
-    if TARGET_EXCLUSIVE_RE.search(low):
+    if TARGET_EXCLUSIVE_RE.search(low) or FRENCH_ELISION_RE.search(low):
         return 0
     score = 5 if SPANISH_EXCLUSIVE_RE.search(low) else 0
     word_hits = 0
@@ -425,8 +440,13 @@ def puntaje_objetivo(texto: str, vocab_objetivo: set[str]) -> int:
         return 0
     low = texto.lower()
     score = 5 if TARGET_EXCLUSIVE_RE.search(low) else 0
+    if FRENCH_ELISION_RE.search(low):
+        score += 4
     tokens = re.findall(r"[^\W\d_']+", low)
     for p in tokens:
+        if p in FRENCH_HINTS and p not in SPANISH_HINTS:
+            score += 2
+            continue
         if p in SPANISH_HINTS:
             continue
         if p in vocab_objetivo:
