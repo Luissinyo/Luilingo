@@ -371,19 +371,27 @@ def validar_overlay_unidad(original: dict, overlay: dict) -> list[str]:
     return errores
 
 
+def idioma_soporte_origen(curso: str) -> tuple[str, str]:
+    """Devuelve (codigo, nombre) del idioma base en el que están redactadas las explicaciones del curso."""
+    if curso == "es":
+        return "en", IDIOMAS_NOMBRE["en"]
+    return "es", IDIOMAS_NOMBRE["es"]
+
+
 def construir_prompt_unidad(curso: str, dest_lang: str, payload: dict, feedback: str = "") -> str:
     curso_nombre = IDIOMAS_NOMBRE.get(curso, curso)
     dest_nombre = IDIOMAS_NOMBRE.get(dest_lang, dest_lang)
+    _, orig_nombre = idioma_soporte_origen(curso)
     bloque_feedback = f"\nCORRECCIÓN OBLIGATORIA DEL INTENTO ANTERIOR:\n{feedback}\n" if feedback else ""
     return f"""Eres un traductor pedagógico profesional para Luilingo (app de aprendizaje de idiomas).
 El usuario está estudiando el curso de **{curso_nombre}** usando la interfaz en **{dest_nombre}**.
 
-Traduce del **español** al **{dest_nombre}** TODOS los valores de texto del siguiente JSON, siguiendo estas reglas estrictas:
+Traduce del **{orig_nombre}** al **{dest_nombre}** TODOS los valores de texto del siguiente JSON, siguiendo estas reglas estrictas:
 1. Mantén EXACTAMENTE la misma estructura JSON, los mismos nombres de claves y EXACTAMENTE el mismo número de elementos y orden en cada lista.
 2. Las claves `_ref` son contexto de solo lectura en {curso_nombre} para desambiguar significados: NO traduzcas `_ref` y puedes omitir `_ref` en la salida.
 3. En `teoria.reglas_bloque[].ejemplos` (p. ej. `"Je suis espagnol. (Soy español.)"`), conserva INTACTA la parte en {curso_nombre} y traduce únicamente la explicación/traducción entre paréntesis al {dest_nombre}.
 4. En `verbos[].formas[].persona` (p. ej. `"je (yo)"`), conserva el pronombre en {curso_nombre} y traduce la aclaración entre paréntesis al {dest_nombre}.
-5. En `teoria.reglas_bloque[].formula`, conserva las palabras en {curso_nombre} y traduce solo las etiquetas gramaticales en español (p. ej. `Sujeto`, `Verbo`, `Infinitivo`) al {dest_nombre}.
+5. En `teoria.reglas_bloque[].formula`, conserva las palabras en {curso_nombre} y traduce solo las etiquetas gramaticales en {orig_nombre} (p. ej. `Sujeto`/`Subject`, `Verbo`/`Verb`, `Infinitivo`/`Infinitive`) al {dest_nombre}.
 6. Usa un {dest_nombre} natural, claro, conciso y didáctico.
 7. Devuelve ÚNICAMENTE JSON válido, sin comentarios ni markdown.
 {bloque_feedback}
@@ -419,6 +427,7 @@ def traducir_index(
 
     curso_nombre = IDIOMAS_NOMBRE.get(curso, curso)
     dest_nombre = IDIOMAS_NOMBRE.get(dest_lang, dest_lang)
+    _, orig_nombre = idioma_soporte_origen(curso)
 
     # 1) Secciones y metadatos de unidades
     orig_secciones = orig_index.get("secciones", [])
@@ -450,7 +459,7 @@ def traducir_index(
 
     if necesita_secciones:
         print(f"[{curso} -> {dest_lang}] Traduciendo secciones y títulos de index.json...", end=" ", flush=True)
-        prompt_sec = f"""Traduce del español al {dest_nombre} los títulos de fases (`secciones[].titulo`) y los títulos/descripciones de unidades (`unidades[].titulo`, `unidades[].descripcion`) del curso de {curso_nombre}.
+        prompt_sec = f"""Traduce del {orig_nombre} al {dest_nombre} los títulos de fases (`secciones[].titulo`) y los títulos/descripciones de unidades (`unidades[].titulo`, `unidades[].descripcion`) del curso de {curso_nombre}.
 Reglas:
 - Conserva intactos todos los campos `id` y el número exacto de secciones y unidades.
 - Conserva entre paréntesis las palabras del idioma estudiado ({curso_nombre}) cuando aparezcan como ejemplo en el título.
@@ -496,7 +505,7 @@ ENTRADA:
                 end=" ",
                 flush=True,
             )
-            prompt_gloss = f"""Traduce del español al {dest_nombre} cada entrada del glosario del curso de {curso_nombre}.
+            prompt_gloss = f"""Traduce del {orig_nombre} al {dest_nombre} cada entrada del glosario del curso de {curso_nombre}.
 Reglas:
 - Cada clave del objeto JSON es la palabra original en {curso_nombre}: NO cambies, renombres ni elimines ninguna clave.
 - Traduce los campos `traduccion`, `categoria` (si existe) y `ejemplo_es` (si existe) al {dest_nombre} de forma natural y concisa.
@@ -614,8 +623,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(
         description="Genera overlays de traducción (idiomas/{curso}/i18n/{lang}/) para Luilingo."
     )
-    parser.add_argument("--curso", required=True, choices=["en", "cs", "fr"], help="Curso origen a traducir.")
-    parser.add_argument("--a", dest="dest_lang", required=True, choices=["en", "fr", "cs"], help="Idioma destino del overlay.")
+    parser.add_argument("--curso", required=True, choices=["en", "cs", "fr", "es"], help="Curso origen a traducir.")
+    parser.add_argument("--a", dest="dest_lang", required=True, choices=["es", "en", "fr", "cs"], help="Idioma destino del overlay.")
     parser.add_argument("--desde", type=int, default=1, help="Unidad inicial (por defecto: 1).")
     parser.add_argument("--hasta", type=int, default=65, help="Unidad final (por defecto: 65).")
     parser.add_argument("--solo-index", action="store_true", help="Traduce únicamente index.json y el glosario.")
@@ -628,6 +637,14 @@ def main() -> None:
         print(
             f"Aviso: --curso ({args.curso}) y --a ({args.dest_lang}) coinciden. "
             "No se traduce un curso a sí mismo; en modo inmersión la app usa el idioma de apoyo."
+        )
+        sys.exit(0)
+
+    orig_code, _ = idioma_soporte_origen(args.curso)
+    if args.dest_lang == orig_code:
+        print(
+            f"Aviso: el curso '{args.curso}' ya tiene '{orig_code}' como idioma base de soporte. "
+            "No hace falta generar overlay para ese idioma."
         )
         sys.exit(0)
 

@@ -1,0 +1,640 @@
+{
+  "id": "es-u1",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "titulo": "Unit 1: Greetings, Politeness & Ser / Estar",
+  "descripcion": "Essential greetings, Spanish vowels, and the core difference between ser (identity) and estar (state/location).",
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "In Spanish, subject pronouns (yo, tú, él) are usually optional because the verb ending already shows who speaks. Use ser for identity and estar for states or location.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Ser (identity) vs. Estar (state & place)",
+        "formula": "(yo) soy / estoy · (tú) eres / estás",
+        "ejemplos": [
+          "Soy Luis. (I am Luis.)",
+          "Estoy aquí y estoy bien. (I am here and I am fine.)"
+        ],
+        "excepcion": "Do not forget the written accent in estás and está: without it, esta means 'this'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Greetings and everyday politeness",
+        "formula": "Hola / Buenos días / Gracias / Por favor",
+        "ejemplos": [
+          "Buenos días, gracias. (Good morning, thank you.)",
+          "Perdón, ¿estás bien? (Excuse me, are you okay?)"
+        ],
+        "excepcion": "Spanish uses opening marks ¿ and ¡ at the start of questions and exclamations."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Simple adjectives and gender agreement",
+        "formula": "contento (m.) / contenta (f.) · cansado / cansada",
+        "ejemplos": [
+          "Estoy muy contento hoy. (I am very happy today.)",
+          "Ella está un poco cansada. (She is a little tired.)"
+        ],
+        "excepcion": "Adjectives ending in -o usually change to -a for feminine subjects."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "y",
+        "funcion": "link ideas",
+        "uso": "Estoy cansado y contento."
+      },
+      {
+        "palabra": "pero",
+        "funcion": "contrast",
+        "uso": "Estoy cansado, pero bien."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "ser",
+      "traduccion": "to be (identity / origin)",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "soy",
+          "ejemplo": "Soy Luis."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "eres",
+          "ejemplo": "Eres muy amable."
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "es",
+          "ejemplo": "Ella es Ana."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "somos",
+          "ejemplo": "Somos amigos."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "sois",
+          "ejemplo": "Sois de Madrid."
+        },
+        {
+          "persona": "ellos/ellas (they/you pl. formal)",
+          "forma": "son",
+          "ejemplo": "Son muy amables."
+        }
+      ]
+    },
+    {
+      "infinitivo": "estar",
+      "traduccion": "to be (state / location)",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "estoy",
+          "ejemplo": "Estoy aquí."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "estás",
+          "ejemplo": "¿Cómo estás?"
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "está",
+          "ejemplo": "Está muy bien."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "estamos",
+          "ejemplo": "Estamos contentos."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "estáis",
+          "ejemplo": "Estáis aquí."
+        },
+        {
+          "persona": "ellos/ellas (they/you pl. formal)",
+          "forma": "están",
+          "ejemplo": "Están cansados."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "hola",
+      "traduccion": "hello / hi",
+      "ipa": "/ˈo.la/",
+      "aprox": "o-la",
+      "categoria": "Greeting",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "¡Hola, estoy aquí!",
+      "ejemplo_es": "Hello, I am here!"
+    },
+    {
+      "palabra": "buenos días",
+      "traduccion": "good morning",
+      "ipa": "/ˈbwe.nos ˈdi.as/",
+      "aprox": "bwe-nos dee-as",
+      "categoria": "Greeting",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Buenos días, ¿cómo estás?",
+      "ejemplo_es": "Good morning, how are you?"
+    },
+    {
+      "palabra": "buenas tardes",
+      "traduccion": "good afternoon",
+      "ipa": "/ˈbwe.nas ˈtaɾ.ðes/",
+      "aprox": "bwe-nas tar-des",
+      "categoria": "Greeting",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Buenas tardes, estamos aquí.",
+      "ejemplo_es": "Good afternoon, we are here."
+    },
+    {
+      "palabra": "adiós",
+      "traduccion": "goodbye",
+      "ipa": "/aˈðjos/",
+      "aprox": "a-dyos",
+      "categoria": "Greeting",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "¡Adiós, muchas gracias!",
+      "ejemplo_es": "Goodbye, thank you very much!"
+    },
+    {
+      "palabra": "gracias",
+      "traduccion": "thank you",
+      "ipa": "/ˈɡɾa.θjas/",
+      "aprox": "gra-thyas",
+      "categoria": "Politeness",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Gracias, estoy muy bien.",
+      "ejemplo_es": "Thank you, I am very well."
+    },
+    {
+      "palabra": "por favor",
+      "traduccion": "please",
+      "ipa": "/poɾ faˈβoɾ/",
+      "aprox": "por fa-vor",
+      "categoria": "Politeness",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Aquí, por favor.",
+      "ejemplo_es": "Here, please."
+    },
+    {
+      "palabra": "perdón",
+      "traduccion": "excuse me / sorry",
+      "ipa": "/peɾˈðon/",
+      "aprox": "per-don",
+      "categoria": "Politeness",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Perdón, ¿estás cansado?",
+      "ejemplo_es": "Excuse me, are you tired?"
+    },
+    {
+      "palabra": "sí",
+      "traduccion": "yes",
+      "ipa": "/si/",
+      "aprox": "see",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Sí, estoy listo.",
+      "ejemplo_es": "Yes, I am ready."
+    },
+    {
+      "palabra": "no",
+      "traduccion": "no / not",
+      "ipa": "/no/",
+      "aprox": "no",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No, gracias.",
+      "ejemplo_es": "No, thank you."
+    },
+    {
+      "palabra": "bien",
+      "traduccion": "well / fine",
+      "ipa": "/bjen/",
+      "aprox": "byen",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Estoy muy bien, gracias.",
+      "ejemplo_es": "I am very well, thank you."
+    },
+    {
+      "palabra": "contento",
+      "traduccion": "happy / glad",
+      "ipa": "/konˈten.to/",
+      "aprox": "kon-ten-to",
+      "categoria": "Adjective",
+      "genero": "m",
+      "plural": "contentos",
+      "ejemplo": "Estoy muy contento aquí.",
+      "ejemplo_es": "I am very happy here."
+    },
+    {
+      "palabra": "cansado",
+      "traduccion": "tired",
+      "ipa": "/kanˈsa.ðo/",
+      "aprox": "kan-sa-do",
+      "categoria": "Adjective",
+      "genero": "m",
+      "plural": "cansados",
+      "ejemplo": "Hoy estoy cansado, pero bien.",
+      "ejemplo_es": "Today I am tired, but fine."
+    },
+    {
+      "palabra": "aquí",
+      "traduccion": "here",
+      "ipa": "/aˈki/",
+      "aprox": "a-kee",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Estamos aquí ahora.",
+      "ejemplo_es": "We are here now."
+    },
+    {
+      "palabra": "amable",
+      "traduccion": "kind / polite",
+      "ipa": "/aˈma.βle/",
+      "aprox": "a-ma-ble",
+      "categoria": "Adjective",
+      "genero": "",
+      "plural": "amables",
+      "ejemplo": "Eres muy amable, gracias.",
+      "ejemplo_es": "You are very kind, thank you."
+    },
+    {
+      "palabra": "hasta luego",
+      "traduccion": "see you later",
+      "ipa": "/ˈas.ta ˈlwe.ɣo/",
+      "aprox": "as-ta lwe-go",
+      "categoria": "Greeting",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Gracias, ¡hasta luego!",
+      "ejemplo_es": "Thank you, see you later!"
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "¡Hola! Buenos días.",
+      "es": "Hello! Good morning.",
+      "es_alt": [
+        "Hi! Good morning."
+      ],
+      "ipa": "/ˈo.la ˈbwe.nos ˈdi.as/",
+      "aprox": "o-la bwe-nos dee-as"
+    },
+    {
+      "objetivo": "Estoy muy bien, gracias.",
+      "es": "I am very well, thank you.",
+      "es_alt": [
+        "I'm very well, thanks."
+      ],
+      "ipa": "/esˈtoi mui bjen ˈɡɾa.θjas/",
+      "aprox": "es-toy mwee byen gra-thyas"
+    },
+    {
+      "objetivo": "Sí, estoy aquí.",
+      "es": "Yes, I am here.",
+      "es_alt": [
+        "Yes, I'm here."
+      ],
+      "ipa": "/si esˈtoi aˈki/",
+      "aprox": "see es-toy a-kee"
+    },
+    {
+      "objetivo": "No, gracias.",
+      "es": "No, thank you.",
+      "es_alt": [
+        "No, thanks."
+      ],
+      "ipa": "/no ˈɡɾa.θjas/",
+      "aprox": "no gra-thyas"
+    },
+    {
+      "objetivo": "Perdón, ¿estás bien?",
+      "es": "Excuse me, are you okay?",
+      "es_alt": [
+        "Sorry, are you well?"
+      ],
+      "ipa": "/peɾˈðon esˈtas bjen/",
+      "aprox": "per-don es-tas byen"
+    },
+    {
+      "objetivo": "Estoy muy contento aquí.",
+      "es": "I am very happy here.",
+      "es_alt": [
+        "I'm very glad here."
+      ],
+      "ipa": "/esˈtoi mui konˈten.to aˈki/",
+      "aprox": "es-toy mwee kon-ten-to a-kee"
+    },
+    {
+      "objetivo": "Hoy estoy cansado, pero bien.",
+      "es": "Today I am tired, but fine.",
+      "es_alt": [
+        "I am tired today, but okay."
+      ],
+      "ipa": "/oi esˈtoi kanˈsa.ðo ˈpe.ɾo bjen/",
+      "aprox": "oy es-toy kan-sa-do pe-ro byen"
+    },
+    {
+      "objetivo": "Eres muy amable, gracias.",
+      "es": "You are very kind, thank you.",
+      "es_alt": [
+        "You're very kind, thanks."
+      ],
+      "ipa": "/ˈe.ɾes mui aˈma.βle ˈɡɾa.θjas/",
+      "aprox": "e-res mwee a-ma-ble gra-thyas"
+    },
+    {
+      "objetivo": "Buenas tardes, estamos aquí.",
+      "es": "Good afternoon, we are here.",
+      "es_alt": [
+        "Good afternoon, we're here."
+      ],
+      "ipa": "/ˈbwe.nas ˈtaɾ.ðes esˈta.mos aˈki/",
+      "aprox": "bwe-nas tar-des es-ta-mos a-kee"
+    },
+    {
+      "objetivo": "Aquí, por favor.",
+      "es": "Here, please.",
+      "es_alt": [
+        "Over here, please."
+      ],
+      "ipa": "/aˈki poɾ faˈβoɾ/",
+      "aprox": "a-kee por fa-vor"
+    },
+    {
+      "objetivo": "¡Adiós, muchas gracias!",
+      "es": "Goodbye, thank you very much!",
+      "es_alt": [
+        "Bye, thanks a lot!"
+      ],
+      "ipa": "/aˈðjos ˈmu.tʃas ˈɡɾa.θjas/",
+      "aprox": "a-dyos moo-chas gra-thyas"
+    },
+    {
+      "objetivo": "¡Hasta luego!",
+      "es": "See you later!",
+      "es_alt": [
+        "See you soon!"
+      ],
+      "ipa": "/ˈas.ta ˈlwe.ɣo/",
+      "aprox": "as-ta lwe-go"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "estar",
+      "frase_con_hueco": "Yo ___ aquí.",
+      "respuesta": "estoy",
+      "solucion_es": "I am here."
+    },
+    {
+      "infinitivo": "estar",
+      "frase_con_hueco": "¿Cómo ___?",
+      "respuesta": "estás",
+      "solucion_es": "How are you?"
+    },
+    {
+      "infinitivo": "estar",
+      "frase_con_hueco": "Ella ___ muy bien.",
+      "respuesta": "está",
+      "solucion_es": "She is very well."
+    },
+    {
+      "infinitivo": "estar",
+      "frase_con_hueco": "Nosotros ___ contentos.",
+      "respuesta": "estamos",
+      "solucion_es": "We are happy."
+    },
+    {
+      "infinitivo": "ser",
+      "frase_con_hueco": "Yo ___ Luis.",
+      "respuesta": "soy",
+      "solucion_es": "I am Luis."
+    },
+    {
+      "infinitivo": "ser",
+      "frase_con_hueco": "Tú ___ muy amable.",
+      "respuesta": "eres",
+      "solucion_es": "You are very kind."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Change to 'tú'",
+      "orden": "Change the subject to tú",
+      "base": "Estoy muy bien.",
+      "solucion": "Estás muy bien.",
+      "solucion_es": "You are very well."
+    },
+    {
+      "etiqueta": "Change to 'nosotros'",
+      "orden": "Change the subject to nosotros",
+      "base": "Estoy aquí.",
+      "solucion": "Estamos aquí.",
+      "solucion_es": "We are here."
+    },
+    {
+      "etiqueta": "Make negative",
+      "orden": "Make the sentence negative with 'no'",
+      "base": "Estoy cansado.",
+      "solucion": "No estoy cansado.",
+      "solucion_es": "I am not tired."
+    },
+    {
+      "etiqueta": "Make a question",
+      "orden": "Turn into a question with ¿...?",
+      "base": "Estás bien.",
+      "solucion": "¿Estás bien?",
+      "solucion_es": "Are you okay?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Using estar",
+      "pasos": [
+        {
+          "prompt_es": "I am here.",
+          "solucion": "Estoy aquí.",
+          "pista_es": "estoy + aquí"
+        },
+        {
+          "prompt_es": "Are you okay?",
+          "solucion": "¿Estás bien?",
+          "pista_es": "¿estás + bien?"
+        },
+        {
+          "prompt_es": "We are happy.",
+          "solucion": "Estamos contentos.",
+          "pista_es": "estamos + contentos"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Quick greetings",
+      "pasos": [
+        {
+          "prompt_es": "Good morning.",
+          "solucion": "Buenos días.",
+          "pista_es": "morning greeting"
+        },
+        {
+          "prompt_es": "Yes, thank you.",
+          "solucion": "Sí, gracias.",
+          "pista_es": "sí + gracias"
+        },
+        {
+          "prompt_es": "See you later!",
+          "solucion": "¡Hasta luego!",
+          "pista_es": "farewell"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You arrive at a café in Madrid and greet the host for the first time.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet politely in Spanish (hola / buenos días)",
+        "keywords": [
+          "hola",
+          "buenos días",
+          "buenas tardes"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Say how you are using 'estoy' (bien / contento / cansado)",
+        "keywords": [
+          "estoy",
+          "bien",
+          "contento",
+          "cansado"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! Buenos días, ¿cómo estás?",
+    "turnos_locales": [
+      "¡Qué bien! Gracias por venir. ¿Estás listo para empezar?",
+      "¡Perfecto! Muchas gracias y hasta luego."
+    ],
+    "ejemplo_nativo": "¡Hola! Buenos días, estoy muy bien y contento de estar aquí. ¡Gracias!",
+    "ejemplo_nativo_es": "Hello! Good morning, I am very well and happy to be here. Thank you!"
+  },
+  "nodos": [
+    {
+      "id": "es-u1-n1",
+      "rol": "bloque_1",
+      "titulo": "Block 1 · Core",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "es-u1-n2",
+      "rol": "bloque_2",
+      "titulo": "Block 2 · Expansion",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "es-u1-n3",
+      "rol": "bloque_3",
+      "titulo": "Block 3 · Mastery",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "es-u1-n4",
+      "rol": "contexto",
+      "titulo": "Fluency in context",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "es-u1-n5",
+      "rol": "conversacion",
+      "titulo": "Real conversation",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "You arrive at a café in Madrid and greet the host for the first time.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Greet politely in Spanish (hola / buenos días)",
+            "keywords": [
+              "hola",
+              "buenos días",
+              "buenas tardes"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Say how you are using 'estoy' (bien / contento / cansado)",
+            "keywords": [
+              "estoy",
+              "bien",
+              "contento",
+              "cansado"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! Buenos días, ¿cómo estás?",
+        "turnos_locales": [
+          "¡Qué bien! Gracias por venir. ¿Estás listo para empezar?",
+          "¡Perfecto! Muchas gracias y hasta luego."
+        ],
+        "ejemplo_nativo": "¡Hola! Buenos días, estoy muy bien y contento de estar aquí. ¡Gracias!",
+        "ejemplo_nativo_es": "Hello! Good morning, I am very well and happy to be here. Thank you!"
+      }
+    }
+  ],
+  "etapa_titulo_i18n": {
+    "en": "Phase 1: Core Conversation Kit",
+    "es": "Fase 1: Kit de Conversación Base",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo_i18n": {
+    "en": "Unit 1: Greetings, Politeness & Ser / Estar",
+    "es": "Unidad 1: Saludos, cortesía y ser / estar",
+    "fr": "Unité 1 : Salutations, politesse et ser / estar",
+    "cs": "Jednotka 1: Pozdravy, zdvořilost a ser / estar"
+  },
+  "descripcion_i18n": {
+    "en": "Essential greetings, Spanish vowels, and the core difference between ser (identity) and estar (state/location).",
+    "es": "Saludos esenciales, vocales del español y diferencia clave entre ser (identidad) y estar (estado/lugar).",
+    "fr": "Salutations essentielles, voyelles espagnoles et différence clé entre ser (identité) et estar (état/lieu).",
+    "cs": "Základní pozdravy, španělské samohlásky a klíčový rozdíl mezi ser (identita) a estar (stav/místo)."
+  }
+}

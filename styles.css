@@ -88,6 +88,11 @@
   --lang-accent: #D62456;
 }
 
+/* Español: ámbar cálido solo para detalles sutiles */
+:root[data-course="es"] {
+  --lang-accent: #F59E0B;
+}
+
 /* === MODO CLARO: LIMPIO, NEUTRO Y CON EL MISMO VERDE TÁCTIL === */
 :root[data-theme="light"] {
   --bg: #F4F6F9;
@@ -147,6 +152,10 @@
 
 :root[data-theme="light"][data-course="fr"] {
   --lang-accent: #D62456;
+}
+
+:root[data-theme="light"][data-course="es"] {
+  --lang-accent: #D97706;
 }
 
 /* === BASE Y RESET === */
@@ -2816,6 +2825,11 @@ input[type="password"]:focus {
   --opt-accent: #D62456;
   --opt-soft: rgba(244, 63, 110, 0.14);
   --opt-border: rgba(244, 63, 110, 0.48);
+}
+.course-option-card[data-course-id="es"] {
+  --opt-accent: #F59E0B;
+  --opt-soft: rgba(245, 158, 11, 0.14);
+  --opt-border: rgba(245, 158, 11, 0.48);
 }
 .course-option-card:hover {
   background: var(--opt-soft);

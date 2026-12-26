@@ -1,4 +1,4 @@
-const CACHE_NAME = "Luilingo-offline-v15";
+const CACHE_NAME = "Luilingo-offline-v16";
 const FONT_CACHE_NAME = "Luilingo-fonts-v2";
 const NETWORK_TIMEOUT_MS = 2600;
 const GOOGLE_FONTS_CSS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap";
@@ -11,7 +11,8 @@ const CORE_ASSETS = [
   "./icon-180.png",
   "./icon-192.png",
   "./icon-512.png",
-  "./idiomas/cursos.json"
+  "./idiomas/cursos.json",
+  "./idiomas/es/index.json"
 ];
 
 const FONT_ORIGINS = new Set([
@@ -32,7 +33,7 @@ function isIconAsset(pathname) {
 }
 
 function isUnitJsonAsset(pathname) {
-  return /\/idiomas\/[a-z0-9_-]+\/u\d+\.json$/i.test(pathname);
+  return /\/idiomas\/[a-z0-9_-]+\/(?:i18n\/[a-z0-9_-]+\/)?u\d+\.json$/i.test(pathname);
 }
 
 async function fetchWithTimeout(request, options = {}, timeoutMs = NETWORK_TIMEOUT_MS) {

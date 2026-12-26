@@ -1,0 +1,336 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 3 : Au café, articles et commander",
+  "descripcion": "Commandez boissons et plats avec querer et necesitar, et maîtrisez les articles (el/la, un/una).",
+  "teoria": {
+    "regla_clave": "Chaque nom espagnol a un genre grammatical : masculin (el / un) ou féminin (la / una). Utilisez querer (vouloir) + por favor pour commander naturellement au café.",
+    "reglas_bloque": [
+      {
+        "titulo": "Articles définis et indéfinis",
+        "formula": "el / un (masc.) · la / una (fém.)",
+        "ejemplos": [
+          "un café y un vaso de agua (un café et un verre d'eau)",
+          "la mesa y la cuenta (la table et l'addition)"
+        ],
+        "excepcion": "Agua est féminin mais prend « el » au singulier (el agua fría) pour éviter deux « a » de suite."
+      },
+      {
+        "titulo": "Commander avec querer et necesitar",
+        "formula": "Quiero [article], por favor · Necesito [article]",
+        "ejemplos": [
+          "Quiero un café con leche, por favor. (Je veux un café au lait, s'il vous plaît.)",
+          "Necesito un vaso de agua fría. (J'ai besoin d'un verre d'eau fraîche.)"
+        ],
+        "excepcion": "Querer diphtongue (e -> ie) à quiero, quieres, quiere, quieren (pas à queremos)."
+      },
+      {
+        "titulo": "Précisions utiles au café : con / sin",
+        "formula": "con leche / sin azúcar / caliente / frío",
+        "ejemplos": [
+          "Un té caliente sin azúcar. (Un thé chaud sans sucre.)",
+          "Otro café, por favor. (Un autre café, s'il vous plaît.)"
+        ],
+        "excepcion": "Les adjectifs se placent généralement après le nom : café caliente, agua fría."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "inclure"
+      },
+      {
+        "funcion": "exclure"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vouloir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "Je veux un café, s'il vous plaît."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "Veux-tu de l'eau ou du thé ?"
+        },
+        {
+          "persona": "él/ella/usted (il/elle/vous)",
+          "ejemplo_es": "Elle veut un thé chaud."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "Nous voulons une table ici."
+        },
+        {
+          "persona": "vosotros (vous pl.)",
+          "ejemplo_es": "Voulez-vous un autre café ?"
+        },
+        {
+          "persona": "ellos/ellas (ils/elles)",
+          "ejemplo_es": "Ils veulent l'addition maintenant."
+        }
+      ]
+    },
+    {
+      "traduccion": "avoir besoin de",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "J'ai besoin d'un verre d'eau."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "As-tu besoin de sucre ?"
+        },
+        {
+          "persona": "él/ella/usted (il/elle/vous)",
+          "ejemplo_es": "Il/Elle a besoin d'une table."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "café",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux un café, s'il vous plaît."
+    },
+    {
+      "traduccion": "eau",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai besoin d'un verre d'eau."
+    },
+    {
+      "traduccion": "thé",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux un thé chaud."
+    },
+    {
+      "traduccion": "lait",
+      "categoria": "Nom",
+      "ejemplo_es": "Un café au lait, s'il vous plaît."
+    },
+    {
+      "traduccion": "pain",
+      "categoria": "Nom",
+      "ejemplo_es": "Nous voulons un peu de pain."
+    },
+    {
+      "traduccion": "table",
+      "categoria": "Nom",
+      "ejemplo_es": "Nous voulons une table ici."
+    },
+    {
+      "traduccion": "addition / note",
+      "categoria": "Nom",
+      "ejemplo_es": "L'addition, s'il vous plaît."
+    },
+    {
+      "traduccion": "serveur",
+      "categoria": "Nom",
+      "ejemplo_es": "Le serveur est très aimable."
+    },
+    {
+      "traduccion": "tasse",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux une tasse de thé."
+    },
+    {
+      "traduccion": "verre",
+      "categoria": "Nom",
+      "ejemplo_es": "Un verre d'eau, s'il vous plaît."
+    },
+    {
+      "traduccion": "chaud",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le café est très chaud."
+    },
+    {
+      "traduccion": "froid",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Le café est froid maintenant."
+    },
+    {
+      "traduccion": "sucre",
+      "categoria": "Nom",
+      "ejemplo_es": "Je veux le thé sans sucre."
+    },
+    {
+      "traduccion": "maintenant",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Nous voulons l'addition maintenant."
+    },
+    {
+      "traduccion": "autre",
+      "categoria": "Déterminant",
+      "ejemplo_es": "Je veux un autre café, s'il vous plaît."
+    }
+  ],
+  "frases": [
+    {
+      "es": "Je veux un café au lait, s'il vous plaît.",
+      "es_alt": [
+        "Je voudrais un café au lait, s'il vous plaît."
+      ]
+    },
+    {
+      "es": "J'ai besoin d'un verre d'eau.",
+      "es_alt": [
+        "Il me faut un verre d'eau."
+      ]
+    },
+    {
+      "es": "Veux-tu du café ou du thé ?",
+      "es_alt": [
+        "Tu veux du café ou du thé ?"
+      ]
+    },
+    {
+      "es": "Je veux un thé chaud sans sucre.",
+      "es_alt": [
+        "Je voudrais un thé chaud sans sucre."
+      ]
+    },
+    {
+      "es": "Nous voulons une table ici.",
+      "es_alt": [
+        "On voudrait une table ici."
+      ]
+    },
+    {
+      "es": "L'addition, s'il vous plaît.",
+      "es_alt": [
+        "La note, s'il vous plaît."
+      ]
+    },
+    {
+      "es": "Le serveur est très aimable.",
+      "es_alt": [
+        "Le serveur est très gentil."
+      ]
+    },
+    {
+      "es": "Le café est très chaud.",
+      "es_alt": [
+        "Le café est brûlant."
+      ]
+    },
+    {
+      "es": "Le thé est froid maintenant.",
+      "es_alt": [
+        "Maintenant le thé est froid."
+      ]
+    },
+    {
+      "es": "Je veux une tasse de thé.",
+      "es_alt": [
+        "Je voudrais une tasse de thé."
+      ]
+    },
+    {
+      "es": "Nous voulons un peu de pain.",
+      "es_alt": [
+        "On voudrait un peu de pain."
+      ]
+    },
+    {
+      "es": "Je veux un autre café, s'il vous plaît.",
+      "es_alt": [
+        "Un autre café, s'il vous plaît."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Je veux un café au lait."
+    },
+    {
+      "solucion_es": "Veux-tu de l'eau ou du thé ?"
+    },
+    {
+      "solucion_es": "Elle veut un thé chaud."
+    },
+    {
+      "solucion_es": "Nous voulons une table ici."
+    },
+    {
+      "solucion_es": "J'ai besoin d'un verre d'eau."
+    },
+    {
+      "solucion_es": "As-tu besoin de sucre ?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Passez à « nosotros »",
+      "orden": "Changez le sujet pour nosotros",
+      "solucion_es": "Nous voulons une table ici."
+    },
+    {
+      "etiqueta": "Remplacez par « sin azúcar »",
+      "orden": "Remplacez « con leche » par « sin azúcar »",
+      "solucion_es": "Je veux un café sans sucre."
+    },
+    {
+      "etiqueta": "Forme négative",
+      "orden": "Mettez à la négative avec « no »",
+      "solucion_es": "Je n'ai pas besoin de sucre."
+    },
+    {
+      "etiqueta": "Posez une question",
+      "orden": "Transformez en question avec ¿...?",
+      "solucion_es": "Veux-tu un autre café ?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Au café",
+      "pasos": [
+        {
+          "prompt_es": "Un café au lait, s'il vous plaît.",
+          "pista_es": "un café + con leche"
+        },
+        {
+          "prompt_es": "J'ai besoin d'un verre d'eau.",
+          "pista_es": "necesito + un vaso de agua"
+        },
+        {
+          "prompt_es": "L'addition, s'il vous plaît.",
+          "pista_es": "la cuenta + por favor"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Utiliser querer",
+      "pasos": [
+        {
+          "prompt_es": "Je veux un thé chaud.",
+          "pista_es": "quiero + té caliente"
+        },
+        {
+          "prompt_es": "Nous voulons une table ici.",
+          "pista_es": "queremos + una mesa"
+        },
+        {
+          "prompt_es": "Je veux un autre café.",
+          "pista_es": "quiero + otro café"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous vous installez en terrasse à Séville et commandez une boisson puis l'addition.",
+    "ejemplo_nativo_es": "Bon après-midi, je veux un café au lait et un verre d'eau, s'il vous plaît. L'addition, s'il vous plaît ?",
+    "misiones": [
+      {
+        "texto": "Commandez une boisson poliment avec « Quiero... » ou « por favor »"
+      },
+      {
+        "texto": "Demandez l'addition (la cuenta)"
+      }
+    ]
+  }
+}

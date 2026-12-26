@@ -1,0 +1,682 @@
+{
+  "idioma_base": "en-US",
+  "idioma_soporte_base": "en",
+  "idioma_codigo": "es-ES",
+  "idioma_nombre": "Español",
+  "objetivo_palabras": 1500,
+  "version_curso": "es-76391013eb0c",
+  "reglas_motor": {
+    "sujeto_obligatorio": false,
+    "tiene_genero": true,
+    "diacriticos_estrictos": true,
+    "detectar_tiempos_en": false,
+    "contracciones": {
+      "al": "a el",
+      "del": "de el"
+    },
+    "pronombres": [
+      "yo",
+      "tú",
+      "él",
+      "ella",
+      "usted",
+      "nosotros",
+      "nosotras",
+      "vosotros",
+      "vosotras",
+      "ellos",
+      "ellas",
+      "ustedes"
+    ],
+    "articulos": [
+      "el",
+      "la",
+      "los",
+      "las",
+      "un",
+      "una",
+      "unos",
+      "unas"
+    ],
+    "preposiciones": [
+      "a",
+      "de",
+      "en",
+      "con",
+      "sin",
+      "para",
+      "por",
+      "sobre",
+      "entre",
+      "hasta"
+    ],
+    "sufijos_flexion": [
+      "s",
+      "es",
+      "o",
+      "a",
+      "os",
+      "as",
+      "mos",
+      "is",
+      "n"
+    ],
+    "pares_morfologicos": [
+      [
+        "soy",
+        "eres"
+      ],
+      [
+        "eres",
+        "es"
+      ],
+      [
+        "soy",
+        "es"
+      ],
+      [
+        "somos",
+        "son"
+      ],
+      [
+        "estoy",
+        "estás"
+      ],
+      [
+        "estás",
+        "está"
+      ],
+      [
+        "estoy",
+        "está"
+      ],
+      [
+        "estamos",
+        "están"
+      ],
+      [
+        "tengo",
+        "tienes"
+      ],
+      [
+        "tienes",
+        "tiene"
+      ],
+      [
+        "tenemos",
+        "tienen"
+      ],
+      [
+        "quiero",
+        "quieres"
+      ],
+      [
+        "quieres",
+        "quiere"
+      ],
+      [
+        "queremos",
+        "quieren"
+      ]
+    ]
+  },
+  "glosario_base": {
+    "hola": {
+      "traduccion": "hello / hi",
+      "ipa": "/ˈo.la/",
+      "aprox": "o-la",
+      "categoria": "Greeting",
+      "ejemplo": "¡Hola, estoy aquí!",
+      "ejemplo_es": "Hello, I am here!"
+    },
+    "buenos días": {
+      "traduccion": "good morning",
+      "ipa": "/ˈbwe.nos ˈdi.as/",
+      "aprox": "bwe-nos dee-as",
+      "categoria": "Greeting",
+      "ejemplo": "Buenos días, ¿cómo estás?",
+      "ejemplo_es": "Good morning, how are you?"
+    },
+    "buenas tardes": {
+      "traduccion": "good afternoon",
+      "ipa": "/ˈbwe.nas ˈtaɾ.ðes/",
+      "aprox": "bwe-nas tar-des",
+      "categoria": "Greeting",
+      "ejemplo": "Buenas tardes, estamos aquí.",
+      "ejemplo_es": "Good afternoon, we are here."
+    },
+    "adiós": {
+      "traduccion": "goodbye",
+      "ipa": "/aˈðjos/",
+      "aprox": "a-dyos",
+      "categoria": "Greeting",
+      "ejemplo": "¡Adiós, muchas gracias!",
+      "ejemplo_es": "Goodbye, thank you very much!"
+    },
+    "gracias": {
+      "traduccion": "thank you",
+      "ipa": "/ˈɡɾa.θjas/",
+      "aprox": "gra-thyas",
+      "categoria": "Politeness",
+      "ejemplo": "Gracias, estoy muy bien.",
+      "ejemplo_es": "Thank you, I am very well."
+    },
+    "por favor": {
+      "traduccion": "please",
+      "ipa": "/poɾ faˈβoɾ/",
+      "aprox": "por fa-vor",
+      "categoria": "Politeness",
+      "ejemplo": "Aquí, por favor.",
+      "ejemplo_es": "Here, please."
+    },
+    "perdón": {
+      "traduccion": "excuse me / sorry",
+      "ipa": "/peɾˈðon/",
+      "aprox": "per-don",
+      "categoria": "Politeness",
+      "ejemplo": "Perdón, ¿estás cansado?",
+      "ejemplo_es": "Excuse me, are you tired?"
+    },
+    "sí": {
+      "traduccion": "yes",
+      "ipa": "/si/",
+      "aprox": "see",
+      "categoria": "Adverb",
+      "ejemplo": "Sí, estoy listo.",
+      "ejemplo_es": "Yes, I am ready."
+    },
+    "no": {
+      "traduccion": "no / not",
+      "ipa": "/no/",
+      "aprox": "no",
+      "categoria": "Adverb",
+      "ejemplo": "No, gracias.",
+      "ejemplo_es": "No, thank you."
+    },
+    "bien": {
+      "traduccion": "well / fine",
+      "ipa": "/bjen/",
+      "aprox": "byen",
+      "categoria": "Adverb",
+      "ejemplo": "Estoy muy bien, gracias.",
+      "ejemplo_es": "I am very well, thank you."
+    },
+    "contento": {
+      "traduccion": "happy / glad",
+      "ipa": "/konˈten.to/",
+      "aprox": "kon-ten-to",
+      "categoria": "Adjective",
+      "ejemplo": "Estoy muy contento aquí.",
+      "ejemplo_es": "I am very happy here."
+    },
+    "cansado": {
+      "traduccion": "tired",
+      "ipa": "/kanˈsa.ðo/",
+      "aprox": "kan-sa-do",
+      "categoria": "Adjective",
+      "ejemplo": "Hoy estoy cansado, pero bien.",
+      "ejemplo_es": "Today I am tired, but fine."
+    },
+    "aquí": {
+      "traduccion": "here",
+      "ipa": "/aˈki/",
+      "aprox": "a-kee",
+      "categoria": "Adverb",
+      "ejemplo": "Estamos aquí ahora.",
+      "ejemplo_es": "We are here now."
+    },
+    "amable": {
+      "traduccion": "kind / polite",
+      "ipa": "/aˈma.βle/",
+      "aprox": "a-ma-ble",
+      "categoria": "Adjective",
+      "ejemplo": "Eres muy amable, gracias.",
+      "ejemplo_es": "You are very kind, thank you."
+    },
+    "hasta luego": {
+      "traduccion": "see you later",
+      "ipa": "/ˈas.ta ˈlwe.ɣo/",
+      "aprox": "as-ta lwe-go",
+      "categoria": "Greeting",
+      "ejemplo": "Gracias, ¡hasta luego!",
+      "ejemplo_es": "Thank you, see you later!"
+    },
+    "nombre": {
+      "traduccion": "name",
+      "ipa": "/ˈnom.bɾe/",
+      "aprox": "nom-bre",
+      "categoria": "Noun",
+      "ejemplo": "Mi nombre es Luis.",
+      "ejemplo_es": "My name is Luis."
+    },
+    "amigo": {
+      "traduccion": "friend (m.)",
+      "ipa": "/aˈmi.ɣo/",
+      "aprox": "a-mee-go",
+      "categoria": "Noun",
+      "ejemplo": "Tengo un amigo en Madrid.",
+      "ejemplo_es": "I have a friend in Madrid."
+    },
+    "familia": {
+      "traduccion": "family",
+      "ipa": "/faˈmi.lja/",
+      "aprox": "fa-mee-lya",
+      "categoria": "Noun",
+      "ejemplo": "Mi familia está en España.",
+      "ejemplo_es": "My family is in Spain."
+    },
+    "ciudad": {
+      "traduccion": "city",
+      "ipa": "/θjuˈðað/",
+      "aprox": "thyoo-dad",
+      "categoria": "Noun",
+      "ejemplo": "Esta ciudad es muy bonita.",
+      "ejemplo_es": "This city is very pretty."
+    },
+    "país": {
+      "traduccion": "country",
+      "ipa": "/paˈis/",
+      "aprox": "pa-ees",
+      "categoria": "Noun",
+      "ejemplo": "España es un país muy grande.",
+      "ejemplo_es": "Spain is a very big country."
+    },
+    "casa": {
+      "traduccion": "house / home",
+      "ipa": "/ˈka.sa/",
+      "aprox": "ka-sa",
+      "categoria": "Noun",
+      "ejemplo": "Mi casa está cerca.",
+      "ejemplo_es": "My house is nearby."
+    },
+    "años": {
+      "traduccion": "years (age)",
+      "ipa": "/ˈa.ɲos/",
+      "aprox": "a-nyos",
+      "categoria": "Noun",
+      "ejemplo": "Tengo treinta años.",
+      "ejemplo_es": "I am thirty years old."
+    },
+    "español": {
+      "traduccion": "Spanish",
+      "ipa": "/es.paˈɲol/",
+      "aprox": "es-pa-nyol",
+      "categoria": "Noun",
+      "ejemplo": "Estudio español hoy.",
+      "ejemplo_es": "I study Spanish today."
+    },
+    "inglés": {
+      "traduccion": "English",
+      "ipa": "/inˈɡles/",
+      "aprox": "een-gles",
+      "categoria": "Noun",
+      "ejemplo": "Hablo inglés y español.",
+      "ejemplo_es": "I speak English and Spanish."
+    },
+    "estudiante": {
+      "traduccion": "student",
+      "ipa": "/es.tuˈðjan.te/",
+      "aprox": "es-too-dyan-te",
+      "categoria": "Noun",
+      "ejemplo": "Soy estudiante aquí.",
+      "ejemplo_es": "I am a student here."
+    },
+    "trabajo": {
+      "traduccion": "work / job",
+      "ipa": "/tɾaˈβa.xo/",
+      "aprox": "tra-ba-ho",
+      "categoria": "Noun",
+      "ejemplo": "Tengo un buen trabajo.",
+      "ejemplo_es": "I have a good job."
+    },
+    "tiempo": {
+      "traduccion": "time / weather",
+      "ipa": "/ˈtjem.po/",
+      "aprox": "tyem-po",
+      "categoria": "Noun",
+      "ejemplo": "¿Tienes tiempo hoy?",
+      "ejemplo_es": "Do you have time today?"
+    },
+    "dónde": {
+      "traduccion": "where",
+      "ipa": "/ˈdon.de/",
+      "aprox": "don-de",
+      "categoria": "Adverb",
+      "ejemplo": "¿De dónde eres tú?",
+      "ejemplo_es": "Where are you from?"
+    },
+    "cómo": {
+      "traduccion": "how",
+      "ipa": "/ˈko.mo/",
+      "aprox": "ko-mo",
+      "categoria": "Adverb",
+      "ejemplo": "¿Cómo te llamas?",
+      "ejemplo_es": "What is your name?"
+    },
+    "quién": {
+      "traduccion": "who",
+      "ipa": "/kjen/",
+      "aprox": "kyen",
+      "categoria": "Pronoun",
+      "ejemplo": "¿Quién es tu amigo?",
+      "ejemplo_es": "Who is your friend?"
+    },
+    "café": {
+      "traduccion": "coffee",
+      "ipa": "/kaˈfe/",
+      "aprox": "ka-fe",
+      "categoria": "Noun",
+      "ejemplo": "Quiero un café, por favor.",
+      "ejemplo_es": "I want a coffee, please."
+    },
+    "agua": {
+      "traduccion": "water",
+      "ipa": "/ˈa.ɣwa/",
+      "aprox": "a-gwa",
+      "categoria": "Noun",
+      "ejemplo": "Necesito un vaso de agua.",
+      "ejemplo_es": "I need a glass of water."
+    },
+    "té": {
+      "traduccion": "tea",
+      "ipa": "/te/",
+      "aprox": "te",
+      "categoria": "Noun",
+      "ejemplo": "Quiero un té caliente.",
+      "ejemplo_es": "I want a hot tea."
+    },
+    "leche": {
+      "traduccion": "milk",
+      "ipa": "/ˈle.tʃe/",
+      "aprox": "le-che",
+      "categoria": "Noun",
+      "ejemplo": "Un café con leche, por favor.",
+      "ejemplo_es": "A coffee with milk, please."
+    },
+    "pan": {
+      "traduccion": "bread",
+      "ipa": "/pan/",
+      "aprox": "pan",
+      "categoria": "Noun",
+      "ejemplo": "Queremos un poco de pan.",
+      "ejemplo_es": "We want some bread."
+    },
+    "mesa": {
+      "traduccion": "table",
+      "ipa": "/ˈme.sa/",
+      "aprox": "me-sa",
+      "categoria": "Noun",
+      "ejemplo": "Queremos una mesa aquí.",
+      "ejemplo_es": "We want a table here."
+    },
+    "cuenta": {
+      "traduccion": "bill / check",
+      "ipa": "/ˈkwen.ta/",
+      "aprox": "kwen-ta",
+      "categoria": "Noun",
+      "ejemplo": "La cuenta, por favor.",
+      "ejemplo_es": "The bill, please."
+    },
+    "camarero": {
+      "traduccion": "waiter",
+      "ipa": "/ka.maˈɾe.ɾo/",
+      "aprox": "ka-ma-re-ro",
+      "categoria": "Noun",
+      "ejemplo": "El camarero es muy amable.",
+      "ejemplo_es": "The waiter is very kind."
+    },
+    "taza": {
+      "traduccion": "cup / mug",
+      "ipa": "/ˈta.θa/",
+      "aprox": "ta-tha",
+      "categoria": "Noun",
+      "ejemplo": "Quiero una taza de té.",
+      "ejemplo_es": "I want a cup of tea."
+    },
+    "vaso": {
+      "traduccion": "glass",
+      "ipa": "/ˈba.so/",
+      "aprox": "ba-so",
+      "categoria": "Noun",
+      "ejemplo": "Un vaso de agua, por favor.",
+      "ejemplo_es": "A glass of water, please."
+    },
+    "caliente": {
+      "traduccion": "hot / warm",
+      "ipa": "/kaˈljen.te/",
+      "aprox": "ka-lyen-te",
+      "categoria": "Adjective",
+      "ejemplo": "El café está muy caliente.",
+      "ejemplo_es": "The coffee is very hot."
+    },
+    "frío": {
+      "traduccion": "cold",
+      "ipa": "/ˈfɾi.o/",
+      "aprox": "free-o",
+      "categoria": "Adjective",
+      "ejemplo": "El café está frío ahora.",
+      "ejemplo_es": "The coffee is cold now."
+    },
+    "azúcar": {
+      "traduccion": "sugar",
+      "ipa": "/aˈθu.kaɾ/",
+      "aprox": "a-thoo-kar",
+      "categoria": "Noun",
+      "ejemplo": "Quiero el té sin azúcar.",
+      "ejemplo_es": "I want the tea without sugar."
+    },
+    "ahora": {
+      "traduccion": "now",
+      "ipa": "/aˈo.ɾa/",
+      "aprox": "a-o-ra",
+      "categoria": "Adverb",
+      "ejemplo": "Queremos la cuenta ahora.",
+      "ejemplo_es": "We want the bill now."
+    },
+    "otro": {
+      "traduccion": "another / other",
+      "ipa": "/ˈo.tɾo/",
+      "aprox": "o-tro",
+      "categoria": "Determiner",
+      "ejemplo": "Quiero otro café, por favor.",
+      "ejemplo_es": "I want another coffee, please."
+    }
+  },
+  "secciones": [
+    {
+      "id": "sec-1",
+      "titulo": "Phase 1: Core Conversation Kit",
+      "etapa_titulo_i18n": {
+        "en": "Phase 1: Core Conversation Kit",
+        "es": "Fase 1: Kit de Conversación Base",
+        "fr": "Phase 1 : Kit de conversation de base",
+        "cs": "Fáze 1: Základní konverzační sada"
+      },
+      "unidades": [
+        {
+          "id": "es-u1",
+          "titulo": "Unit 1: Greetings, Politeness & Ser / Estar",
+          "descripcion": "Essential greetings, Spanish vowels, and the core difference between ser (identity) and estar (state/location).",
+          "titulo_i18n": {
+            "en": "Unit 1: Greetings, Politeness & Ser / Estar",
+            "es": "Unidad 1: Saludos, cortesía y ser / estar",
+            "fr": "Unité 1 : Salutations, politesse et ser / estar",
+            "cs": "Jednotka 1: Pozdravy, zdvořilost a ser / estar"
+          },
+          "descripcion_i18n": {
+            "en": "Essential greetings, Spanish vowels, and the core difference between ser (identity) and estar (state/location).",
+            "es": "Saludos esenciales, vocales del español y diferencia clave entre ser (identidad) y estar (estado/lugar).",
+            "fr": "Salutations essentielles, voyelles espagnoles et différence clé entre ser (identité) et estar (état/lieu).",
+            "cs": "Základní pozdravy, španělské samohlásky a klíčový rozdíl mezi ser (identita) a estar (stav/místo)."
+          },
+          "color": "#f59e0b",
+          "archivo": "u1.json",
+          "nodos": [
+            {
+              "id": "es-u1-n1",
+              "rol": "bloque_1",
+              "titulo": "Block 1 · Core",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🌱"
+            },
+            {
+              "id": "es-u1-n2",
+              "rol": "bloque_2",
+              "titulo": "Block 2 · Expansion",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🧩"
+            },
+            {
+              "id": "es-u1-n3",
+              "rol": "bloque_3",
+              "titulo": "Block 3 · Mastery",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "⚡"
+            },
+            {
+              "id": "es-u1-n4",
+              "rol": "contexto",
+              "titulo": "Fluency in context",
+              "tipo": "practica",
+              "rondas": 2,
+              "icono": "🎯"
+            },
+            {
+              "id": "es-u1-n5",
+              "rol": "conversacion",
+              "titulo": "Real conversation",
+              "tipo": "conversacion",
+              "rondas": 1,
+              "icono": "💬"
+            }
+          ]
+        },
+        {
+          "id": "es-u2",
+          "titulo": "Unit 2: Introducing Yourself, Tener & Questions",
+          "descripcion": "Share your name, origin, and age with tener, and ask clear questions using ¿dónde?, ¿cómo?, and ¿quién?.",
+          "titulo_i18n": {
+            "en": "Unit 2: Introducing Yourself, Tener & Questions",
+            "es": "Unidad 2: Presentarse, tener y preguntas",
+            "fr": "Unité 2 : Se présenter, tener et questions",
+            "cs": "Jednotka 2: Představení se, tener a otázky"
+          },
+          "descripcion_i18n": {
+            "en": "Share your name, origin, and age with tener, and ask clear questions using ¿dónde?, ¿cómo?, and ¿quién?.",
+            "es": "Di tu nombre, origen y edad con tener, y haz preguntas claras usando ¿dónde?, ¿cómo? y ¿quién?.",
+            "fr": "Dites votre nom, origine et âge avec tener, et posez des questions avec ¿dónde?, ¿cómo? et ¿quién?.",
+            "cs": "Řekněte své jméno, původ a věk se slovesem tener a ptejte se pomocí ¿dónde?, ¿cómo? a ¿quién?."
+          },
+          "color": "#f59e0b",
+          "archivo": "u2.json",
+          "nodos": [
+            {
+              "id": "es-u2-n1",
+              "rol": "bloque_1",
+              "titulo": "Block 1 · Core",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🌱"
+            },
+            {
+              "id": "es-u2-n2",
+              "rol": "bloque_2",
+              "titulo": "Block 2 · Expansion",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🧩"
+            },
+            {
+              "id": "es-u2-n3",
+              "rol": "bloque_3",
+              "titulo": "Block 3 · Mastery",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "⚡"
+            },
+            {
+              "id": "es-u2-n4",
+              "rol": "contexto",
+              "titulo": "Fluency in context",
+              "tipo": "practica",
+              "rondas": 2,
+              "icono": "🎯"
+            },
+            {
+              "id": "es-u2-n5",
+              "rol": "conversacion",
+              "titulo": "Real conversation",
+              "tipo": "conversacion",
+              "rondas": 1,
+              "icono": "💬"
+            }
+          ]
+        },
+        {
+          "id": "es-u3",
+          "titulo": "Unit 3: At the Café, Articles & Ordering",
+          "descripcion": "Order drinks and food with querer and necesitar, and master masculine/feminine articles (el/la, un/una).",
+          "titulo_i18n": {
+            "en": "Unit 3: At the Café, Articles & Ordering",
+            "es": "Unidad 3: En la cafetería, artículos y pedir",
+            "fr": "Unité 3 : Au café, articles et commander",
+            "cs": "Jednotka 3: V kavárně, členy a objednávání"
+          },
+          "descripcion_i18n": {
+            "en": "Order drinks and food with querer and necesitar, and master masculine/feminine articles (el/la, un/una).",
+            "es": "Pide bebidas y comida con querer y necesitar, y domina los artículos masculino/femenino (el/la, un/una).",
+            "fr": "Commandez boissons et plats avec querer et necesitar, et maîtrisez les articles (el/la, un/una).",
+            "cs": "Objednávejte nápoje a jídlo se slovesy querer a necesitar a zvládněte členy (el/la, un/una)."
+          },
+          "color": "#f59e0b",
+          "archivo": "u3.json",
+          "nodos": [
+            {
+              "id": "es-u3-n1",
+              "rol": "bloque_1",
+              "titulo": "Block 1 · Core",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🌱"
+            },
+            {
+              "id": "es-u3-n2",
+              "rol": "bloque_2",
+              "titulo": "Block 2 · Expansion",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "🧩"
+            },
+            {
+              "id": "es-u3-n3",
+              "rol": "bloque_3",
+              "titulo": "Block 3 · Mastery",
+              "tipo": "practica",
+              "rondas": 3,
+              "icono": "⚡"
+            },
+            {
+              "id": "es-u3-n4",
+              "rol": "contexto",
+              "titulo": "Fluency in context",
+              "tipo": "practica",
+              "rondas": 2,
+              "icono": "🎯"
+            },
+            {
+              "id": "es-u3-n5",
+              "rol": "conversacion",
+              "titulo": "Real conversation",
+              "tipo": "conversacion",
+              "rondas": 1,
+              "icono": "💬"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

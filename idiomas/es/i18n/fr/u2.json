@@ -1,0 +1,336 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 2 : Se présenter, tener et questions",
+  "descripcion": "Dites votre nom, origine et âge avec tener, et posez des questions avec ¿dónde?, ¿cómo? et ¿quién?.",
+  "teoria": {
+    "regla_clave": "En espagnol, on utilise tener (avoir) pour l'âge (« Tengo veinte años ») et llamarse (« Me llamo... ») pour dire son nom. Les mots interrogatifs portent toujours un accent écrit.",
+    "reglas_bloque": [
+      {
+        "titulo": "Se présenter avec llamarse et ser de",
+        "formula": "Me llamo [nom] · Soy de [ville/pays]",
+        "ejemplos": [
+          "Me llamo Ana y soy de España. (Je m'appelle Ana et je suis d'Espagne.)",
+          "¿Cómo te llamas? (Comment t'appelles-tu ?)"
+        ],
+        "excepcion": "Pour l'âge, utilisez toujours tener : Tengo veinticinco años."
+      },
+      {
+        "titulo": "Le verbe tener (avoir)",
+        "formula": "tengo / tienes / tiene / tenemos / tienen",
+        "ejemplos": [
+          "Tengo un amigo en Madrid. (J'ai un ami à Madrid.)",
+          "¿Tienes tiempo hoy? (As-tu le temps aujourd'hui ?)"
+        ],
+        "excepcion": "Tener diphtongue (e -> ie) à tienes, tiene, tienen et fait tengo à la 1re personne."
+      },
+      {
+        "titulo": "Mots interrogatifs accentués",
+        "formula": "¿Dónde? / ¿Cómo? / ¿Quién? / ¿De dónde?",
+        "ejemplos": [
+          "¿De dónde eres? (D'où viens-tu ?)",
+          "¿Quién es tu amigo? (Qui est ton ami ?)"
+        ],
+        "excepcion": "Placez toujours ¿ au début et l'accent sur le mot interrogatif (dónde, cómo, quién)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "ajouter une similarité"
+      },
+      {
+        "funcion": "donner une raison"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "avoir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "J'ai un ami ici."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "As-tu le temps aujourd'hui ?"
+        },
+        {
+          "persona": "él/ella/usted (il/elle/vous)",
+          "ejemplo_es": "Elle a une grande maison."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "Nous avons de la famille en Espagne."
+        },
+        {
+          "persona": "vosotros (vous pl.)",
+          "ejemplo_es": "Vous avez un bon travail."
+        },
+        {
+          "persona": "ellos/ellas (ils/elles)",
+          "ejemplo_es": "Ils ont le temps maintenant."
+        }
+      ]
+    },
+    {
+      "traduccion": "s'appeler",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "Je m'appelle Luis."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "Comment t'appelles-tu ?"
+        },
+        {
+          "persona": "él/ella/usted (il/elle/vous)",
+          "ejemplo_es": "Mon ami s'appelle Carlos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "prénom / nom",
+      "categoria": "Nom",
+      "ejemplo_es": "Mon nom est Luis."
+    },
+    {
+      "traduccion": "ami",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai un ami à Madrid."
+    },
+    {
+      "traduccion": "famille",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma famille est en Espagne."
+    },
+    {
+      "traduccion": "ville",
+      "categoria": "Nom",
+      "ejemplo_es": "Cette ville est très jolie."
+    },
+    {
+      "traduccion": "pays",
+      "categoria": "Nom",
+      "ejemplo_es": "L'Espagne est un très grand pays."
+    },
+    {
+      "traduccion": "maison",
+      "categoria": "Nom",
+      "ejemplo_es": "Ma maison est proche."
+    },
+    {
+      "traduccion": "ans (âge)",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai trente ans."
+    },
+    {
+      "traduccion": "espagnol",
+      "categoria": "Nom",
+      "ejemplo_es": "J'étudie l'espagnol aujourd'hui."
+    },
+    {
+      "traduccion": "anglais",
+      "categoria": "Nom",
+      "ejemplo_es": "Je parle anglais et espagnol."
+    },
+    {
+      "traduccion": "étudiant",
+      "categoria": "Nom",
+      "ejemplo_es": "Je suis étudiant ici."
+    },
+    {
+      "traduccion": "travail / emploi",
+      "categoria": "Nom",
+      "ejemplo_es": "J'ai un bon travail."
+    },
+    {
+      "traduccion": "temps",
+      "categoria": "Nom",
+      "ejemplo_es": "As-tu le temps aujourd'hui ?"
+    },
+    {
+      "traduccion": "où",
+      "categoria": "Adverbe",
+      "ejemplo_es": "D'où viens-tu ?"
+    },
+    {
+      "traduccion": "comment",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Comment t'appelles-tu ?"
+    },
+    {
+      "traduccion": "qui",
+      "categoria": "Pronom",
+      "ejemplo_es": "Qui est ton ami ?"
+    }
+  ],
+  "frases": [
+    {
+      "es": "Je m'appelle Luis.",
+      "es_alt": [
+        "Mon nom est Luis."
+      ]
+    },
+    {
+      "es": "Comment t'appelles-tu ?",
+      "es_alt": [
+        "Tu t'appelles comment ?"
+      ]
+    },
+    {
+      "es": "D'où viens-tu ?",
+      "es_alt": [
+        "D'où es-tu ?"
+      ]
+    },
+    {
+      "es": "Je suis d'Espagne.",
+      "es_alt": [
+        "Je viens d'Espagne."
+      ]
+    },
+    {
+      "es": "J'ai un ami à Madrid.",
+      "es_alt": [
+        "J'ai un copain à Madrid."
+      ]
+    },
+    {
+      "es": "Ma famille est dans cette ville.",
+      "es_alt": [
+        "Ma famille vit dans cette ville."
+      ]
+    },
+    {
+      "es": "J'ai trente ans.",
+      "es_alt": [
+        "J'ai 30 ans."
+      ]
+    },
+    {
+      "es": "Je suis étudiant et je travaille aussi.",
+      "es_alt": [
+        "Je suis étudiant et je travaille également."
+      ]
+    },
+    {
+      "es": "Je parle anglais et espagnol.",
+      "es_alt": [
+        "Je parle anglais et espagnol."
+      ]
+    },
+    {
+      "es": "As-tu le temps aujourd'hui ?",
+      "es_alt": [
+        "Tu as le temps aujourd'hui ?"
+      ]
+    },
+    {
+      "es": "Qui est ton ami ?",
+      "es_alt": [
+        "C'est qui ton ami ?"
+      ]
+    },
+    {
+      "es": "Ma maison est proche.",
+      "es_alt": [
+        "Ma maison est tout près."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "J'ai un ami ici."
+    },
+    {
+      "solucion_es": "As-tu le temps aujourd'hui ?"
+    },
+    {
+      "solucion_es": "Elle a une maison tout près."
+    },
+    {
+      "solucion_es": "Nous avons de la famille en Espagne."
+    },
+    {
+      "solucion_es": "Je m'appelle Ana."
+    },
+    {
+      "solucion_es": "Comment t'appelles-tu ?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Passez à « tú »",
+      "orden": "Changez le sujet pour tú",
+      "solucion_es": "Tu as le temps aujourd'hui."
+    },
+    {
+      "etiqueta": "Passez à « nosotros »",
+      "orden": "Changez le sujet pour nosotros",
+      "solucion_es": "Nous avons une maison."
+    },
+    {
+      "etiqueta": "Forme négative",
+      "orden": "Mettez à la négative avec « no »",
+      "solucion_es": "Je n'ai pas le temps aujourd'hui."
+    },
+    {
+      "etiqueta": "Posez une question",
+      "orden": "Transformez en question avec ¿...?",
+      "solucion_es": "As-tu un ami ici ?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Se présenter",
+      "pasos": [
+        {
+          "prompt_es": "Je m'appelle Ana.",
+          "pista_es": "me llamo + prénom"
+        },
+        {
+          "prompt_es": "Je suis d'Espagne.",
+          "pista_es": "soy de + pays"
+        },
+        {
+          "prompt_es": "D'où viens-tu ?",
+          "pista_es": "¿de dónde + eres?"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Utiliser tener",
+      "pasos": [
+        {
+          "prompt_es": "J'ai le temps.",
+          "pista_es": "tengo + tiempo"
+        },
+        {
+          "prompt_es": "As-tu un ami ici ?",
+          "pista_es": "¿tienes + un amigo?"
+        },
+        {
+          "prompt_es": "Nous avons de la famille ici.",
+          "pista_es": "tenemos + familia"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous rencontrez une nouvelle collègue à Barcelone et vous vous présentez.",
+    "ejemplo_nativo_es": "Salut Clara ! Je m'appelle Luis et je suis de Madrid. Et toi, d'où viens-tu ?",
+    "misiones": [
+      {
+        "texto": "Dites votre prénom avec « Me llamo... »"
+      },
+      {
+        "texto": "Demandez d'où vient l'autre personne ou comment elle s'appelle"
+      }
+    ]
+  }
+}

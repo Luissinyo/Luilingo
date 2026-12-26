@@ -1,0 +1,629 @@
+{
+  "id": "es-u3",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "titulo": "Unit 3: At the Café, Articles & Ordering",
+  "descripcion": "Order drinks and food with querer and necesitar, and master masculine/feminine articles (el/la, un/una).",
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Every Spanish noun has grammatical gender: masculine (el / un) or feminine (la / una). Use querer (to want) + por favor for natural café orders.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Definite & indefinite articles",
+        "formula": "el / un (masc.) · la / una (fem.)",
+        "ejemplos": [
+          "un café y un vaso de agua (a coffee and a glass of water)",
+          "la mesa y la cuenta (the table and the bill)"
+        ],
+        "excepcion": "Agua is feminine, yet takes 'el' in singular (el agua fría) to avoid double 'a' sound."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Ordering with querer & necesitar",
+        "formula": "Quiero [item], por favor · Necesito [item]",
+        "ejemplos": [
+          "Quiero un café con leche, por favor. (I want a coffee with milk, please.)",
+          "Necesito un vaso de agua fría. (I need a glass of cold water.)"
+        ],
+        "excepcion": "Querer changes e -> ie in quiero, quieres, quiere, quieren (not in queremos)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Useful café modifiers: con / sin",
+        "formula": "con leche / sin azúcar / caliente / frío",
+        "ejemplos": [
+          "Un té caliente sin azúcar. (A hot tea without sugar.)",
+          "Otro café, por favor. (Another coffee, please.)"
+        ],
+        "excepcion": "Adjectives usually go after the noun in Spanish: café caliente, agua fría."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "con",
+        "funcion": "include something",
+        "uso": "Quiero un café con leche."
+      },
+      {
+        "palabra": "sin",
+        "funcion": "exclude something",
+        "uso": "Prefiero el té sin azúcar."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "querer",
+      "traduccion": "to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "quiero",
+          "ejemplo": "Quiero un café, por favor."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "quieres",
+          "ejemplo": "¿Quieres agua o té?"
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "quiere",
+          "ejemplo": "Ella quiere un té caliente."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "queremos",
+          "ejemplo": "Queremos una mesa aquí."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "queréis",
+          "ejemplo": "¿Queréis otro café?"
+        },
+        {
+          "persona": "ellos/ellas (they/you pl. formal)",
+          "forma": "quieren",
+          "ejemplo": "Quieren la cuenta ahora."
+        }
+      ]
+    },
+    {
+      "infinitivo": "necesitar",
+      "traduccion": "to need",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "necesito",
+          "ejemplo": "Necesito un vaso de agua."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "necesitas",
+          "ejemplo": "¿Necesitas azúcar?"
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "necesita",
+          "ejemplo": "Necesita una mesa."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "café",
+      "traduccion": "coffee",
+      "ipa": "/kaˈfe/",
+      "aprox": "ka-fe",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "cafés",
+      "ejemplo": "Quiero un café, por favor.",
+      "ejemplo_es": "I want a coffee, please."
+    },
+    {
+      "palabra": "agua",
+      "traduccion": "water",
+      "ipa": "/ˈa.ɣwa/",
+      "aprox": "a-gwa",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "aguas",
+      "ejemplo": "Necesito un vaso de agua.",
+      "ejemplo_es": "I need a glass of water."
+    },
+    {
+      "palabra": "té",
+      "traduccion": "tea",
+      "ipa": "/te/",
+      "aprox": "te",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "tés",
+      "ejemplo": "Quiero un té caliente.",
+      "ejemplo_es": "I want a hot tea."
+    },
+    {
+      "palabra": "leche",
+      "traduccion": "milk",
+      "ipa": "/ˈle.tʃe/",
+      "aprox": "le-che",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "leches",
+      "ejemplo": "Un café con leche, por favor.",
+      "ejemplo_es": "A coffee with milk, please."
+    },
+    {
+      "palabra": "pan",
+      "traduccion": "bread",
+      "ipa": "/pan/",
+      "aprox": "pan",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "panes",
+      "ejemplo": "Queremos un poco de pan.",
+      "ejemplo_es": "We want some bread."
+    },
+    {
+      "palabra": "mesa",
+      "traduccion": "table",
+      "ipa": "/ˈme.sa/",
+      "aprox": "me-sa",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "mesas",
+      "ejemplo": "Queremos una mesa aquí.",
+      "ejemplo_es": "We want a table here."
+    },
+    {
+      "palabra": "cuenta",
+      "traduccion": "bill / check",
+      "ipa": "/ˈkwen.ta/",
+      "aprox": "kwen-ta",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "cuentas",
+      "ejemplo": "La cuenta, por favor.",
+      "ejemplo_es": "The bill, please."
+    },
+    {
+      "palabra": "camarero",
+      "traduccion": "waiter",
+      "ipa": "/ka.maˈɾe.ɾo/",
+      "aprox": "ka-ma-re-ro",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "camareros",
+      "ejemplo": "El camarero es muy amable.",
+      "ejemplo_es": "The waiter is very kind."
+    },
+    {
+      "palabra": "taza",
+      "traduccion": "cup / mug",
+      "ipa": "/ˈta.θa/",
+      "aprox": "ta-tha",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "tazas",
+      "ejemplo": "Quiero una taza de té.",
+      "ejemplo_es": "I want a cup of tea."
+    },
+    {
+      "palabra": "vaso",
+      "traduccion": "glass",
+      "ipa": "/ˈba.so/",
+      "aprox": "ba-so",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "vasos",
+      "ejemplo": "Un vaso de agua, por favor.",
+      "ejemplo_es": "A glass of water, please."
+    },
+    {
+      "palabra": "caliente",
+      "traduccion": "hot / warm",
+      "ipa": "/kaˈljen.te/",
+      "aprox": "ka-lyen-te",
+      "categoria": "Adjective",
+      "genero": "",
+      "plural": "calientes",
+      "ejemplo": "El café está muy caliente.",
+      "ejemplo_es": "The coffee is very hot."
+    },
+    {
+      "palabra": "frío",
+      "traduccion": "cold",
+      "ipa": "/ˈfɾi.o/",
+      "aprox": "free-o",
+      "categoria": "Adjective",
+      "genero": "m",
+      "plural": "fríos",
+      "ejemplo": "El café está frío ahora.",
+      "ejemplo_es": "The coffee is cold now."
+    },
+    {
+      "palabra": "azúcar",
+      "traduccion": "sugar",
+      "ipa": "/aˈθu.kaɾ/",
+      "aprox": "a-thoo-kar",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "azúcares",
+      "ejemplo": "Quiero el té sin azúcar.",
+      "ejemplo_es": "I want the tea without sugar."
+    },
+    {
+      "palabra": "ahora",
+      "traduccion": "now",
+      "ipa": "/aˈo.ɾa/",
+      "aprox": "a-o-ra",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Queremos la cuenta ahora.",
+      "ejemplo_es": "We want the bill now."
+    },
+    {
+      "palabra": "otro",
+      "traduccion": "another / other",
+      "ipa": "/ˈo.tɾo/",
+      "aprox": "o-tro",
+      "categoria": "Determiner",
+      "genero": "m",
+      "plural": "otros",
+      "ejemplo": "Quiero otro café, por favor.",
+      "ejemplo_es": "I want another coffee, please."
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "Quiero un café con leche, por favor.",
+      "es": "I want a coffee with milk, please.",
+      "es_alt": [
+        "I'd like a coffee with milk, please."
+      ],
+      "ipa": "/ˈkje.ɾo un kaˈfe kon ˈle.tʃe poɾ faˈβoɾ/",
+      "aprox": "kye-ro oon ka-fe kon le-che por fa-vor"
+    },
+    {
+      "objetivo": "Necesito un vaso de agua.",
+      "es": "I need a glass of water.",
+      "es_alt": [
+        "I need a glass of water."
+      ],
+      "ipa": "/ne.θeˈsi.to un ˈba.so de ˈa.ɣwa/",
+      "aprox": "ne-the-see-to oon ba-so de a-gwa"
+    },
+    {
+      "objetivo": "¿Quieres café o té?",
+      "es": "Do you want coffee or tea?",
+      "es_alt": [
+        "Would you like coffee or tea?"
+      ],
+      "ipa": "/ˈkje.ɾes kaˈfe o te/",
+      "aprox": "kye-res ka-fe o te"
+    },
+    {
+      "objetivo": "Quiero un té caliente sin azúcar.",
+      "es": "I want a hot tea without sugar.",
+      "es_alt": [
+        "I'd like hot tea with no sugar."
+      ],
+      "ipa": "/ˈkje.ɾo un te kaˈljen.te sin aˈθu.kaɾ/",
+      "aprox": "kye-ro oon te ka-lyen-te seen a-thoo-kar"
+    },
+    {
+      "objetivo": "Queremos una mesa aquí.",
+      "es": "We want a table here.",
+      "es_alt": [
+        "We'd like a table here."
+      ],
+      "ipa": "/keˈɾe.mos ˈu.na ˈme.sa aˈki/",
+      "aprox": "ke-re-mos oo-na me-sa a-kee"
+    },
+    {
+      "objetivo": "La cuenta, por favor.",
+      "es": "The bill, please.",
+      "es_alt": [
+        "Check, please."
+      ],
+      "ipa": "/la ˈkwen.ta poɾ faˈβoɾ/",
+      "aprox": "la kwen-ta por fa-vor"
+    },
+    {
+      "objetivo": "El camarero es muy amable.",
+      "es": "The waiter is very kind.",
+      "es_alt": [
+        "The waiter is very polite."
+      ],
+      "ipa": "/el ka.maˈɾe.ɾo es mui aˈma.βle/",
+      "aprox": "el ka-ma-re-ro es mwee a-ma-ble"
+    },
+    {
+      "objetivo": "El café está muy caliente.",
+      "es": "The coffee is very hot.",
+      "es_alt": [
+        "The coffee's really hot."
+      ],
+      "ipa": "/el kaˈfe esˈta mui kaˈljen.te/",
+      "aprox": "el ka-fe es-ta mwee ka-lyen-te"
+    },
+    {
+      "objetivo": "El té está frío ahora.",
+      "es": "The tea is cold now.",
+      "es_alt": [
+        "The tea's cold now."
+      ],
+      "ipa": "/el te esˈta ˈfɾi.o aˈo.ɾa/",
+      "aprox": "el te es-ta free-o a-o-ra"
+    },
+    {
+      "objetivo": "Quiero una taza de té.",
+      "es": "I want a cup of tea.",
+      "es_alt": [
+        "I'd like a cup of tea."
+      ],
+      "ipa": "/ˈkje.ɾo ˈu.na ˈta.θa de te/",
+      "aprox": "kye-ro oo-na ta-tha de te"
+    },
+    {
+      "objetivo": "Queremos un poco de pan.",
+      "es": "We want some bread.",
+      "es_alt": [
+        "We want a little bread."
+      ],
+      "ipa": "/keˈɾe.mos un ˈpo.ko de pan/",
+      "aprox": "ke-re-mos oon po-ko de pan"
+    },
+    {
+      "objetivo": "Quiero otro café, por favor.",
+      "es": "I want another coffee, please.",
+      "es_alt": [
+        "Another coffee, please."
+      ],
+      "ipa": "/ˈkje.ɾo ˈo.tɾo kaˈfe poɾ faˈβoɾ/",
+      "aprox": "kye-ro o-tro ka-fe por fa-vor"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "querer",
+      "frase_con_hueco": "Yo ___ un café con leche.",
+      "respuesta": "quiero",
+      "solucion_es": "I want a coffee with milk."
+    },
+    {
+      "infinitivo": "querer",
+      "frase_con_hueco": "¿___ agua o té?",
+      "respuesta": "Quieres",
+      "solucion_es": "Do you want water or tea?"
+    },
+    {
+      "infinitivo": "querer",
+      "frase_con_hueco": "Ella ___ un té caliente.",
+      "respuesta": "quiere",
+      "solucion_es": "She wants a hot tea."
+    },
+    {
+      "infinitivo": "querer",
+      "frase_con_hueco": "Nosotros ___ una mesa aquí.",
+      "respuesta": "queremos",
+      "solucion_es": "We want a table here."
+    },
+    {
+      "infinitivo": "necesitar",
+      "frase_con_hueco": "Yo ___ un vaso de agua.",
+      "respuesta": "necesito",
+      "solucion_es": "I need a glass of water."
+    },
+    {
+      "infinitivo": "necesitar",
+      "frase_con_hueco": "¿___ azúcar?",
+      "respuesta": "Necesitas",
+      "solucion_es": "Do you need sugar?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Change to 'nosotros'",
+      "orden": "Change the subject to nosotros",
+      "base": "Quiero una mesa aquí.",
+      "solucion": "Queremos una mesa aquí.",
+      "solucion_es": "We want a table here."
+    },
+    {
+      "etiqueta": "Change to 'sin azúcar'",
+      "orden": "Replace 'con leche' with 'sin azúcar'",
+      "base": "Quiero un café con leche.",
+      "solucion": "Quiero un café sin azúcar.",
+      "solucion_es": "I want a coffee without sugar."
+    },
+    {
+      "etiqueta": "Make negative",
+      "orden": "Make negative with 'no'",
+      "base": "Necesito azúcar.",
+      "solucion": "No necesito azúcar.",
+      "solucion_es": "I don't need sugar."
+    },
+    {
+      "etiqueta": "Ask a question",
+      "orden": "Turn into a question with ¿...?",
+      "base": "Quieres otro café.",
+      "solucion": "¿Quieres otro café?",
+      "solucion_es": "Do you want another coffee?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "At the café",
+      "pasos": [
+        {
+          "prompt_es": "A coffee with milk, please.",
+          "solucion": "Un café con leche, por favor.",
+          "pista_es": "un café + con leche"
+        },
+        {
+          "prompt_es": "I need a glass of water.",
+          "solucion": "Necesito un vaso de agua.",
+          "pista_es": "necesito + un vaso de agua"
+        },
+        {
+          "prompt_es": "The bill, please.",
+          "solucion": "La cuenta, por favor.",
+          "pista_es": "la cuenta + por favor"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Using querer",
+      "pasos": [
+        {
+          "prompt_es": "I want a hot tea.",
+          "solucion": "Quiero un té caliente.",
+          "pista_es": "quiero + té caliente"
+        },
+        {
+          "prompt_es": "We want a table here.",
+          "solucion": "Queremos una mesa aquí.",
+          "pista_es": "queremos + una mesa"
+        },
+        {
+          "prompt_es": "I want another coffee.",
+          "solucion": "Quiero otro café.",
+          "pista_es": "quiero + otro café"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You sit at a terrace café in Seville and order a drink and the bill.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Order a drink politely using 'Quiero...' or 'por favor'",
+        "keywords": [
+          "quiero",
+          "café",
+          "agua",
+          "té",
+          "por favor"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask for the bill (la cuenta)",
+        "keywords": [
+          "cuenta",
+          "por favor",
+          "necesito",
+          "quiero"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Buenas tardes! ¿Qué quieres tomar hoy?",
+    "turnos_locales": [
+      "¡Claro! Un momento, por favor. ¿Con leche o sin azúcar?",
+      "Aquí tienes la cuenta. ¡Muchas gracias y hasta pronto!"
+    ],
+    "ejemplo_nativo": "Buenas tardes, quiero un café con leche y un vaso de agua, por favor. ¿La cuenta, por favor?",
+    "ejemplo_nativo_es": "Good afternoon, I want a coffee with milk and a glass of water, please. The bill, please?"
+  },
+  "nodos": [
+    {
+      "id": "es-u3-n1",
+      "rol": "bloque_1",
+      "titulo": "Block 1 · Core",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "es-u3-n2",
+      "rol": "bloque_2",
+      "titulo": "Block 2 · Expansion",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "es-u3-n3",
+      "rol": "bloque_3",
+      "titulo": "Block 3 · Mastery",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "es-u3-n4",
+      "rol": "contexto",
+      "titulo": "Fluency in context",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "es-u3-n5",
+      "rol": "conversacion",
+      "titulo": "Real conversation",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "You sit at a terrace café in Seville and order a drink and the bill.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Order a drink politely using 'Quiero...' or 'por favor'",
+            "keywords": [
+              "quiero",
+              "café",
+              "agua",
+              "té",
+              "por favor"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask for the bill (la cuenta)",
+            "keywords": [
+              "cuenta",
+              "por favor",
+              "necesito",
+              "quiero"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Buenas tardes! ¿Qué quieres tomar hoy?",
+        "turnos_locales": [
+          "¡Claro! Un momento, por favor. ¿Con leche o sin azúcar?",
+          "Aquí tienes la cuenta. ¡Muchas gracias y hasta pronto!"
+        ],
+        "ejemplo_nativo": "Buenas tardes, quiero un café con leche y un vaso de agua, por favor. ¿La cuenta, por favor?",
+        "ejemplo_nativo_es": "Good afternoon, I want a coffee with milk and a glass of water, please. The bill, please?"
+      }
+    }
+  ],
+  "etapa_titulo_i18n": {
+    "en": "Phase 1: Core Conversation Kit",
+    "es": "Fase 1: Kit de Conversación Base",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo_i18n": {
+    "en": "Unit 3: At the Café, Articles & Ordering",
+    "es": "Unidad 3: En la cafetería, artículos y pedir",
+    "fr": "Unité 3 : Au café, articles et commander",
+    "cs": "Jednotka 3: V kavárně, členy a objednávání"
+  },
+  "descripcion_i18n": {
+    "en": "Order drinks and food with querer and necesitar, and master masculine/feminine articles (el/la, un/una).",
+    "es": "Pide bebidas y comida con querer y necesitar, y domina los artículos masculino/femenino (el/la, un/una).",
+    "fr": "Commandez boissons et plats avec querer et necesitar, et maîtrisez les articles (el/la, un/una).",
+    "cs": "Objednávejte nápoje a jídlo se slovesy querer a necesitar a zvládněte členy (el/la, un/una)."
+  }
+}

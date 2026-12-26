@@ -1,0 +1,336 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Jednotka 2: Představení se, tener a otázky",
+  "descripcion": "Řekněte své jméno, původ a věk se slovesem tener a ptejte se pomocí ¿dónde?, ¿cómo? a ¿quién?.",
+  "teoria": {
+    "regla_clave": "Ve španělštině se pro věk používá tener („Tengo veinte años“) a pro jméno llamarse („Me llamo...“). Tázací slova mají vždy čárku.",
+    "reglas_bloque": [
+      {
+        "titulo": "Představení pomocí llamarse a ser de",
+        "formula": "Me llamo [jméno] · Soy de [město/země]",
+        "ejemplos": [
+          "Me llamo Ana y soy de España. (Jmenuji se Ana a jsem ze Španělska.)",
+          "¿Cómo te llamas? (Jak se jmenuješ?)"
+        ],
+        "excepcion": "Pro věk nikdy nepoužívejte ser, ale vždy tener: Tengo veinticinco años."
+      },
+      {
+        "titulo": "Sloveso tener (mít)",
+        "formula": "tengo / tienes / tiene / tenemos / tienen",
+        "ejemplos": [
+          "Tengo un amigo en Madrid. (Mám kamaráda v Madridu.)",
+          "¿Tienes tiempo hoy? (Máš dnes čas?)"
+        ],
+        "excepcion": "U tener se mění kmen (e -> ie) v tienes, tiene, tienen a v 1. osobě je nepravidelné tengo."
+      },
+      {
+        "titulo": "Tázací slova s přízvukem",
+        "formula": "¿Dónde? / ¿Cómo? / ¿Quién? / ¿De dónde?",
+        "ejemplos": [
+          "¿De dónde eres? (Odkud jsi?)",
+          "¿Quién es tu amigo? (Kdo je tvůj kamarád?)"
+        ],
+        "excepcion": "Vždy napište úvodní ¿ a čárku nad tázacím slovem (dónde, cómo, quién)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "přidat shodu"
+      },
+      {
+        "funcion": "uvést důvod"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "mít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Mám tady kamaráda."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Máš dnes čas?"
+        },
+        {
+          "persona": "él/ella/usted (on/ona/vy)",
+          "ejemplo_es": "Má velký dům."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "Máme rodinu ve Španělsku."
+        },
+        {
+          "persona": "vosotros (vy mn. č.)",
+          "ejemplo_es": "Máte dobrou práci."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "Mají teď čas."
+        }
+      ]
+    },
+    {
+      "traduccion": "jmenovat se",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Jmenuji se Luis."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Jak se jmenuješ?"
+        },
+        {
+          "persona": "él/ella/usted (on/ona/vy)",
+          "ejemplo_es": "Můj kamarád se jmenuje Carlos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "jméno",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje jméno je Luis."
+    },
+    {
+      "traduccion": "kamarád / přítel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám kamaráda v Madridu."
+    },
+    {
+      "traduccion": "rodina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje rodina je ve Španělsku."
+    },
+    {
+      "traduccion": "město",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Toto město je velmi hezké."
+    },
+    {
+      "traduccion": "země / stát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Španělsko je velmi velká země."
+    },
+    {
+      "traduccion": "dům / domov",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj dům je blízko."
+    },
+    {
+      "traduccion": "roky / let (věk)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je mi třicet let."
+    },
+    {
+      "traduccion": "španělština",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes studuji španělštinu."
+    },
+    {
+      "traduccion": "angličtina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mluvím anglicky a španělsky."
+    },
+    {
+      "traduccion": "student",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jsem tady student."
+    },
+    {
+      "traduccion": "práce / zaměstnání",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám dobrou práci."
+    },
+    {
+      "traduccion": "čas",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Máš dnes čas?"
+    },
+    {
+      "traduccion": "kde / kam",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Odkud jsi?"
+    },
+    {
+      "traduccion": "jak",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Jak se jmenuješ?"
+    },
+    {
+      "traduccion": "kdo",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Kdo je tvůj kamarád?"
+    }
+  ],
+  "frases": [
+    {
+      "es": "Jmenuji se Luis.",
+      "es_alt": [
+        "Moje jméno je Luis."
+      ]
+    },
+    {
+      "es": "Jak se jmenuješ?",
+      "es_alt": [
+        "Jak se jmenuješ ty?"
+      ]
+    },
+    {
+      "es": "Odkud jsi?",
+      "es_alt": [
+        "Odkud pocházíš?"
+      ]
+    },
+    {
+      "es": "Jsem ze Španělska.",
+      "es_alt": [
+        "Pocházím ze Španělska."
+      ]
+    },
+    {
+      "es": "Mám kamaráda v Madridu.",
+      "es_alt": [
+        "Mám v Madridu přítele."
+      ]
+    },
+    {
+      "es": "Moje rodina je v tomto městě.",
+      "es_alt": [
+        "Moje rodina bydlí v tomhle městě."
+      ]
+    },
+    {
+      "es": "Je mi třicet let.",
+      "es_alt": [
+        "Je mi 30 let."
+      ]
+    },
+    {
+      "es": "Jsem student a také pracuji.",
+      "es_alt": [
+        "Studuji a taky pracuji."
+      ]
+    },
+    {
+      "es": "Mluvím anglicky a španělsky.",
+      "es_alt": [
+        "Mluvím anglicky i španělsky."
+      ]
+    },
+    {
+      "es": "Máš dnes čas?",
+      "es_alt": [
+        "Máš dneska čas?"
+      ]
+    },
+    {
+      "es": "Kdo je tvůj kamarád?",
+      "es_alt": [
+        "Kdo je ten tvůj přítel?"
+      ]
+    },
+    {
+      "es": "Můj dům je blízko.",
+      "es_alt": [
+        "Bydlím blízko."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Mám tady kamaráda."
+    },
+    {
+      "solucion_es": "Máš dnes čas?"
+    },
+    {
+      "solucion_es": "Má dům blízko."
+    },
+    {
+      "solucion_es": "Máme rodinu ve Španělsku."
+    },
+    {
+      "solucion_es": "Jmenuji se Ana."
+    },
+    {
+      "solucion_es": "Jak se jmenuješ?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Změňte na „tú“",
+      "orden": "Změňte podmět na tú",
+      "solucion_es": "Máš dnes čas."
+    },
+    {
+      "etiqueta": "Změňte na „nosotros“",
+      "orden": "Změňte podmět na nosotros",
+      "solucion_es": "Máme dům."
+    },
+    {
+      "etiqueta": "Vytvořte zápor",
+      "orden": "Vytvořte zápor pomocí „no“",
+      "solucion_es": "Dnes nemám čas."
+    },
+    {
+      "etiqueta": "Vytvořte otázku",
+      "orden": "Převěďte na otázku s ¿...?",
+      "solucion_es": "Máš tady kamaráda?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Představení se",
+      "pasos": [
+        {
+          "prompt_es": "Jmenuji se Ana.",
+          "pista_es": "me llamo + jméno"
+        },
+        {
+          "prompt_es": "Jsem ze Španělska.",
+          "pista_es": "soy de + země"
+        },
+        {
+          "prompt_es": "Odkud jsi?",
+          "pista_es": "¿de dónde + eres?"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Použití tener",
+      "pasos": [
+        {
+          "prompt_es": "Mám čas.",
+          "pista_es": "tengo + tiempo"
+        },
+        {
+          "prompt_es": "Máš tady kamaráda?",
+          "pista_es": "¿tienes + un amigo?"
+        },
+        {
+          "prompt_es": "Máme tady rodinu.",
+          "pista_es": "tenemos + familia"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Potkáváte novou kolegyni v Barceloně a představujete se.",
+    "ejemplo_nativo_es": "Ahoj Claro! Jmenuji se Luis a jsem z Madridu. Odkud jsi ty?",
+    "misiones": [
+      {
+        "texto": "Řekněte své jméno pomocí „Me llamo...“"
+      },
+      {
+        "texto": "Zeptejte se, odkud je druhá osoba nebo jak se jmenuje"
+      }
+    ]
+  }
+}

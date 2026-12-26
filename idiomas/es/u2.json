@@ -1,0 +1,625 @@
+{
+  "id": "es-u2",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "titulo": "Unit 2: Introducing Yourself, Tener & Questions",
+  "descripcion": "Share your name, origin, and age with tener, and ask clear questions using ¿dónde?, ¿cómo?, and ¿quién?.",
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "In Spanish, you use tener (to have) for age ('Tengo veinte años') and llamarse ('Me llamo...') to say your name. Question words always carry a written accent.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Introducing yourself with llamarse & ser de",
+        "formula": "Me llamo [name] · Soy de [city/country]",
+        "ejemplos": [
+          "Me llamo Ana y soy de España. (My name is Ana and I am from Spain.)",
+          "¿Cómo te llamas? (What is your name?)"
+        ],
+        "excepcion": "Do not translate 'I am 25' with ser; Spanish always uses tener: Tengo veinticinco años."
+      },
+      {
+        "bloque": 2,
+        "titulo": "The verb tener (to have)",
+        "formula": "tengo / tienes / tiene / tenemos / tienen",
+        "ejemplos": [
+          "Tengo un amigo en Madrid. (I have a friend in Madrid.)",
+          "¿Tienes tiempo hoy? (Do you have time today?)"
+        ],
+        "excepcion": "Tener is stem-changing (e -> ie) in tienes, tiene, tienen, and irregular in yo: tengo."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Question words with written accents",
+        "formula": "¿Dónde? / ¿Cómo? / ¿Quién? / ¿De dónde?",
+        "ejemplos": [
+          "¿De dónde eres? (Where are you from?)",
+          "¿Quién es tu amigo? (Who is your friend?)"
+        ],
+        "excepcion": "Always place ¿ at the start and an accent on the interrogative word (dónde, cómo, quién)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "también",
+        "funcion": "add similarity",
+        "uso": "Soy estudiante y también trabajo."
+      },
+      {
+        "palabra": "porque",
+        "funcion": "give a reason",
+        "uso": "Estudio español porque me gusta."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "tener",
+      "traduccion": "to have",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "tengo",
+          "ejemplo": "Tengo un amigo aquí."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "tienes",
+          "ejemplo": "¿Tienes tiempo hoy?"
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "tiene",
+          "ejemplo": "Ella tiene una casa grande."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "tenemos",
+          "ejemplo": "Tenemos familia en España."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "tenéis",
+          "ejemplo": "Tenéis un buen trabajo."
+        },
+        {
+          "persona": "ellos/ellas (they/you pl. formal)",
+          "forma": "tienen",
+          "ejemplo": "Tienen tiempo ahora."
+        }
+      ]
+    },
+    {
+      "infinitivo": "llamarse",
+      "traduccion": "to be called",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me llamo",
+          "ejemplo": "Me llamo Luis."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te llamas",
+          "ejemplo": "¿Cómo te llamas?"
+        },
+        {
+          "persona": "él/ella/usted (he/she/you formal)",
+          "forma": "se llama",
+          "ejemplo": "Mi amigo se llama Carlos."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "nombre",
+      "traduccion": "name",
+      "ipa": "/ˈnom.bɾe/",
+      "aprox": "nom-bre",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "nombres",
+      "ejemplo": "Mi nombre es Luis.",
+      "ejemplo_es": "My name is Luis."
+    },
+    {
+      "palabra": "amigo",
+      "traduccion": "friend (m.)",
+      "ipa": "/aˈmi.ɣo/",
+      "aprox": "a-mee-go",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "amigos",
+      "ejemplo": "Tengo un amigo en Madrid.",
+      "ejemplo_es": "I have a friend in Madrid."
+    },
+    {
+      "palabra": "familia",
+      "traduccion": "family",
+      "ipa": "/faˈmi.lja/",
+      "aprox": "fa-mee-lya",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "familias",
+      "ejemplo": "Mi familia está en España.",
+      "ejemplo_es": "My family is in Spain."
+    },
+    {
+      "palabra": "ciudad",
+      "traduccion": "city",
+      "ipa": "/θjuˈðað/",
+      "aprox": "thyoo-dad",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "ciudades",
+      "ejemplo": "Esta ciudad es muy bonita.",
+      "ejemplo_es": "This city is very pretty."
+    },
+    {
+      "palabra": "país",
+      "traduccion": "country",
+      "ipa": "/paˈis/",
+      "aprox": "pa-ees",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "países",
+      "ejemplo": "España es un país muy grande.",
+      "ejemplo_es": "Spain is a very big country."
+    },
+    {
+      "palabra": "casa",
+      "traduccion": "house / home",
+      "ipa": "/ˈka.sa/",
+      "aprox": "ka-sa",
+      "categoria": "Noun",
+      "genero": "f",
+      "plural": "casas",
+      "ejemplo": "Mi casa está cerca.",
+      "ejemplo_es": "My house is nearby."
+    },
+    {
+      "palabra": "años",
+      "traduccion": "years (age)",
+      "ipa": "/ˈa.ɲos/",
+      "aprox": "a-nyos",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "años",
+      "ejemplo": "Tengo treinta años.",
+      "ejemplo_es": "I am thirty years old."
+    },
+    {
+      "palabra": "español",
+      "traduccion": "Spanish",
+      "ipa": "/es.paˈɲol/",
+      "aprox": "es-pa-nyol",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "españoles",
+      "ejemplo": "Estudio español hoy.",
+      "ejemplo_es": "I study Spanish today."
+    },
+    {
+      "palabra": "inglés",
+      "traduccion": "English",
+      "ipa": "/inˈɡles/",
+      "aprox": "een-gles",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "ingleses",
+      "ejemplo": "Hablo inglés y español.",
+      "ejemplo_es": "I speak English and Spanish."
+    },
+    {
+      "palabra": "estudiante",
+      "traduccion": "student",
+      "ipa": "/es.tuˈðjan.te/",
+      "aprox": "es-too-dyan-te",
+      "categoria": "Noun",
+      "genero": "m/f",
+      "plural": "estudiantes",
+      "ejemplo": "Soy estudiante aquí.",
+      "ejemplo_es": "I am a student here."
+    },
+    {
+      "palabra": "trabajo",
+      "traduccion": "work / job",
+      "ipa": "/tɾaˈβa.xo/",
+      "aprox": "tra-ba-ho",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "trabajos",
+      "ejemplo": "Tengo un buen trabajo.",
+      "ejemplo_es": "I have a good job."
+    },
+    {
+      "palabra": "tiempo",
+      "traduccion": "time / weather",
+      "ipa": "/ˈtjem.po/",
+      "aprox": "tyem-po",
+      "categoria": "Noun",
+      "genero": "m",
+      "plural": "tiempos",
+      "ejemplo": "¿Tienes tiempo hoy?",
+      "ejemplo_es": "Do you have time today?"
+    },
+    {
+      "palabra": "dónde",
+      "traduccion": "where",
+      "ipa": "/ˈdon.de/",
+      "aprox": "don-de",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "¿De dónde eres tú?",
+      "ejemplo_es": "Where are you from?"
+    },
+    {
+      "palabra": "cómo",
+      "traduccion": "how",
+      "ipa": "/ˈko.mo/",
+      "aprox": "ko-mo",
+      "categoria": "Adverb",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "¿Cómo te llamas?",
+      "ejemplo_es": "What is your name?"
+    },
+    {
+      "palabra": "quién",
+      "traduccion": "who",
+      "ipa": "/kjen/",
+      "aprox": "kyen",
+      "categoria": "Pronoun",
+      "genero": "",
+      "plural": "quiénes",
+      "ejemplo": "¿Quién es tu amigo?",
+      "ejemplo_es": "Who is your friend?"
+    }
+  ],
+  "frases": [
+    {
+      "objetivo": "Me llamo Luis.",
+      "es": "My name is Luis.",
+      "es_alt": [
+        "I am called Luis."
+      ],
+      "ipa": "/me ˈʎa.mo lwis/",
+      "aprox": "me ya-mo lwees"
+    },
+    {
+      "objetivo": "¿Cómo te llamas?",
+      "es": "What is your name?",
+      "es_alt": [
+        "What's your name?"
+      ],
+      "ipa": "/ˈko.mo te ˈʎa.mas/",
+      "aprox": "ko-mo te ya-mas"
+    },
+    {
+      "objetivo": "¿De dónde eres?",
+      "es": "Where are you from?",
+      "es_alt": [
+        "Where do you come from?"
+      ],
+      "ipa": "/de ˈdon.de ˈe.ɾes/",
+      "aprox": "de don-de e-res"
+    },
+    {
+      "objetivo": "Soy de España.",
+      "es": "I am from Spain.",
+      "es_alt": [
+        "I'm from Spain."
+      ],
+      "ipa": "/soi de esˈpa.ɲa/",
+      "aprox": "soy de es-pa-nya"
+    },
+    {
+      "objetivo": "Tengo un amigo en Madrid.",
+      "es": "I have a friend in Madrid.",
+      "es_alt": [
+        "I've got a friend in Madrid."
+      ],
+      "ipa": "/ˈten.ɡo un aˈmi.ɣo en maˈðɾið/",
+      "aprox": "ten-go oon a-mee-go en ma-dreed"
+    },
+    {
+      "objetivo": "Mi familia está en esta ciudad.",
+      "es": "My family is in this city.",
+      "es_alt": [
+        "My family lives in this city."
+      ],
+      "ipa": "/mi faˈmi.lja esˈta en ˈes.ta θjuˈðað/",
+      "aprox": "mee fa-mee-lya es-ta en es-ta thyoo-dad"
+    },
+    {
+      "objetivo": "Tengo treinta años.",
+      "es": "I am thirty years old.",
+      "es_alt": [
+        "I'm 30 years old."
+      ],
+      "ipa": "/ˈten.ɡo ˈtɾein.ta ˈa.ɲos/",
+      "aprox": "ten-go treyn-ta a-nyos"
+    },
+    {
+      "objetivo": "Soy estudiante y también trabajo.",
+      "es": "I am a student and I also work.",
+      "es_alt": [
+        "I'm a student and I work too."
+      ],
+      "ipa": "/soi es.tuˈðjan.te i tamˈbjen tɾaˈβa.xo/",
+      "aprox": "soy es-too-dyan-te ee tam-byen tra-ba-ho"
+    },
+    {
+      "objetivo": "Hablo inglés y español.",
+      "es": "I speak English and Spanish.",
+      "es_alt": [
+        "I speak English and Spanish."
+      ],
+      "ipa": "/ˈa.βlo inˈɡles i es.paˈɲol/",
+      "aprox": "a-blo een-gles ee es-pa-nyol"
+    },
+    {
+      "objetivo": "¿Tienes tiempo hoy?",
+      "es": "Do you have time today?",
+      "es_alt": [
+        "Have you got time today?"
+      ],
+      "ipa": "/ˈtje.nes ˈtjem.po oi/",
+      "aprox": "tye-nes tyem-po oy"
+    },
+    {
+      "objetivo": "¿Quién es tu amigo?",
+      "es": "Who is your friend?",
+      "es_alt": [
+        "Who's your friend?"
+      ],
+      "ipa": "/kjen es tu aˈmi.ɣo/",
+      "aprox": "kyen es too a-mee-go"
+    },
+    {
+      "objetivo": "Mi casa está cerca.",
+      "es": "My house is nearby.",
+      "es_alt": [
+        "My home is close."
+      ],
+      "ipa": "/mi ˈka.sa esˈta ˈθeɾ.ka/",
+      "aprox": "mee ka-sa es-ta ther-ka"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "infinitivo": "tener",
+      "frase_con_hueco": "Yo ___ un amigo aquí.",
+      "respuesta": "tengo",
+      "solucion_es": "I have a friend here."
+    },
+    {
+      "infinitivo": "tener",
+      "frase_con_hueco": "¿___ tiempo hoy?",
+      "respuesta": "Tienes",
+      "solucion_es": "Do you have time today?"
+    },
+    {
+      "infinitivo": "tener",
+      "frase_con_hueco": "Ella ___ una casa cerca.",
+      "respuesta": "tiene",
+      "solucion_es": "She has a house nearby."
+    },
+    {
+      "infinitivo": "tener",
+      "frase_con_hueco": "Nosotros ___ familia en España.",
+      "respuesta": "tenemos",
+      "solucion_es": "We have family in Spain."
+    },
+    {
+      "infinitivo": "llamarse",
+      "frase_con_hueco": "Yo ___ Ana.",
+      "respuesta": "me llamo",
+      "solucion_es": "My name is Ana."
+    },
+    {
+      "infinitivo": "llamarse",
+      "frase_con_hueco": "¿Cómo ___?",
+      "respuesta": "te llamas",
+      "solucion_es": "What is your name?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Change to 'tú'",
+      "orden": "Change the subject to tú",
+      "base": "Tengo tiempo hoy.",
+      "solucion": "Tienes tiempo hoy.",
+      "solucion_es": "You have time today."
+    },
+    {
+      "etiqueta": "Change to 'nosotros'",
+      "orden": "Change the subject to nosotros",
+      "base": "Tengo una casa.",
+      "solucion": "Tenemos una casa.",
+      "solucion_es": "We have a house."
+    },
+    {
+      "etiqueta": "Make negative",
+      "orden": "Make negative with 'no'",
+      "base": "Tengo tiempo hoy.",
+      "solucion": "No tengo tiempo hoy.",
+      "solucion_es": "I don't have time today."
+    },
+    {
+      "etiqueta": "Ask a question",
+      "orden": "Turn into a question with ¿...?",
+      "base": "Tienes un amigo aquí.",
+      "solucion": "¿Tienes un amigo aquí?",
+      "solucion_es": "Do you have a friend here?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Introducing yourself",
+      "pasos": [
+        {
+          "prompt_es": "My name is Ana.",
+          "solucion": "Me llamo Ana.",
+          "pista_es": "me llamo + name"
+        },
+        {
+          "prompt_es": "I am from Spain.",
+          "solucion": "Soy de España.",
+          "pista_es": "soy de + country"
+        },
+        {
+          "prompt_es": "Where are you from?",
+          "solucion": "¿De dónde eres?",
+          "pista_es": "¿de dónde + eres?"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Using tener",
+      "pasos": [
+        {
+          "prompt_es": "I have time.",
+          "solucion": "Tengo tiempo.",
+          "pista_es": "tengo + tiempo"
+        },
+        {
+          "prompt_es": "Do you have a friend here?",
+          "solucion": "¿Tienes un amigo aquí?",
+          "pista_es": "¿tienes + un amigo?"
+        },
+        {
+          "prompt_es": "We have family here.",
+          "solucion": "Tenemos familia aquí.",
+          "pista_es": "tenemos + familia"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You meet a new colleague in Barcelona and introduce yourself.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Say your name using 'Me llamo...'",
+        "keywords": [
+          "me llamo",
+          "mi nombre",
+          "soy"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask where the other person is from or how they are",
+        "keywords": [
+          "dónde",
+          "eres",
+          "cómo",
+          "llamas"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! Me llamo Clara. ¿Cómo te llamas tú?",
+    "turnos_locales": [
+      "¡Mucho gusto! ¿De dónde eres? ¿Vives en esta ciudad?",
+      "¡Qué bien! Tengo muchos amigos aquí. ¡Hasta pronto!"
+    ],
+    "ejemplo_nativo": "¡Hola, Clara! Me llamo Luis y soy de Madrid. ¿De dónde eres tú?",
+    "ejemplo_nativo_es": "Hi, Clara! My name is Luis and I am from Madrid. Where are you from?"
+  },
+  "nodos": [
+    {
+      "id": "es-u2-n1",
+      "rol": "bloque_1",
+      "titulo": "Block 1 · Core",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🌱"
+    },
+    {
+      "id": "es-u2-n2",
+      "rol": "bloque_2",
+      "titulo": "Block 2 · Expansion",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "🧩"
+    },
+    {
+      "id": "es-u2-n3",
+      "rol": "bloque_3",
+      "titulo": "Block 3 · Mastery",
+      "tipo": "practica",
+      "rondas": 3,
+      "icono": "⚡"
+    },
+    {
+      "id": "es-u2-n4",
+      "rol": "contexto",
+      "titulo": "Fluency in context",
+      "tipo": "practica",
+      "rondas": 2,
+      "icono": "🎯"
+    },
+    {
+      "id": "es-u2-n5",
+      "rol": "conversacion",
+      "titulo": "Real conversation",
+      "tipo": "conversacion",
+      "rondas": 1,
+      "icono": "💬",
+      "conversacion": {
+        "contexto_es": "You meet a new colleague in Barcelona and introduce yourself.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Say your name using 'Me llamo...'",
+            "keywords": [
+              "me llamo",
+              "mi nombre",
+              "soy"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask where the other person is from or how they are",
+            "keywords": [
+              "dónde",
+              "eres",
+              "cómo",
+              "llamas"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! Me llamo Clara. ¿Cómo te llamas tú?",
+        "turnos_locales": [
+          "¡Mucho gusto! ¿De dónde eres? ¿Vives en esta ciudad?",
+          "¡Qué bien! Tengo muchos amigos aquí. ¡Hasta pronto!"
+        ],
+        "ejemplo_nativo": "¡Hola, Clara! Me llamo Luis y soy de Madrid. ¿De dónde eres tú?",
+        "ejemplo_nativo_es": "Hi, Clara! My name is Luis and I am from Madrid. Where are you from?"
+      }
+    }
+  ],
+  "etapa_titulo_i18n": {
+    "en": "Phase 1: Core Conversation Kit",
+    "es": "Fase 1: Kit de Conversación Base",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo_i18n": {
+    "en": "Unit 2: Introducing Yourself, Tener & Questions",
+    "es": "Unidad 2: Presentarse, tener y preguntas",
+    "fr": "Unité 2 : Se présenter, tener et questions",
+    "cs": "Jednotka 2: Představení se, tener a otázky"
+  },
+  "descripcion_i18n": {
+    "en": "Share your name, origin, and age with tener, and ask clear questions using ¿dónde?, ¿cómo?, and ¿quién?.",
+    "es": "Di tu nombre, origen y edad con tener, y haz preguntas claras usando ¿dónde?, ¿cómo? y ¿quién?.",
+    "fr": "Dites votre nom, origine et âge avec tener, et posez des questions avec ¿dónde?, ¿cómo? et ¿quién?.",
+    "cs": "Řekněte své jméno, původ a věk se slovesem tener a ptejte se pomocí ¿dónde?, ¿cómo? a ¿quién?."
+  }
+}

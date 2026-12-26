@@ -1,0 +1,336 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Jednotka 3: V kavárně, členy a objednávání",
+  "descripcion": "Objednávejte nápoje a jídlo se slovesy querer a necesitar a zvládněte členy (el/la, un/una).",
+  "teoria": {
+    "regla_clave": "Každé španělské podstatné jméno má rod: mužský (el / un) nebo ženský (la / una). Pro přirozené objednávání v kavárně používejte querer (chtít) + por favor.",
+    "reglas_bloque": [
+      {
+        "titulo": "Určité a neurčité členy",
+        "formula": "el / un (muž.) · la / una (žen.)",
+        "ejemplos": [
+          "un café y un vaso de agua (káva a sklenice vody)",
+          "la mesa y la cuenta (stůl a účet)"
+        ],
+        "excepcion": "Agua je ženského rodu, ale v jednotném čísle má člen „el“ (el agua fría), aby se nesrazila dvě „a“."
+      },
+      {
+        "titulo": "Objednávání s querer a necesitar",
+        "formula": "Quiero [položka], por favor · Necesito [položka]",
+        "ejemplos": [
+          "Quiero un café con leche, por favor. (Chci kávu s mlékem, prosím.)",
+          "Necesito un vaso de agua fría. (Potřebuji sklenici studené vody.)"
+        ],
+        "excepcion": "Querer mění e -> ie v quiero, quieres, quiere, quieren (ne v queremos)."
+      },
+      {
+        "titulo": "Užitečné výrazy v kavárně: con / sin",
+        "formula": "con leche / sin azúcar / caliente / frío",
+        "ejemplos": [
+          "Un té caliente sin azúcar. (Horký čaj bez cukru.)",
+          "Otro café, por favor. (Ještě jednu kávu, prosím.)"
+        ],
+        "excepcion": "Přídavná jména stojí ve španělštině obvykle až za podstatným jménem: café caliente, agua fría."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "zahrnout"
+      },
+      {
+        "funcion": "vyloučit"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "chtít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Chci kávu, prosím."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Chceš vodu nebo čaj?"
+        },
+        {
+          "persona": "él/ella/usted (on/ona/vy)",
+          "ejemplo_es": "Chce horký čaj."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "Chceme stůl tady."
+        },
+        {
+          "persona": "vosotros (vy mn. č.)",
+          "ejemplo_es": "Chcete další kávu?"
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "Chtějí teď účet."
+        }
+      ]
+    },
+    {
+      "traduccion": "potřebovat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Potřebuji sklenici vody."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Potřebuješ cukr?"
+        },
+        {
+          "persona": "él/ella/usted (on/ona/vy)",
+          "ejemplo_es": "Potřebuje stůl."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "káva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci kávu, prosím."
+    },
+    {
+      "traduccion": "voda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji sklenici vody."
+    },
+    {
+      "traduccion": "čaj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci horký čaj."
+    },
+    {
+      "traduccion": "mléko",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kávu s mlékem, prosím."
+    },
+    {
+      "traduccion": "chléb / pečivo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceme trochu chleba."
+    },
+    {
+      "traduccion": "stůl",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceme stůl tady."
+    },
+    {
+      "traduccion": "účet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Účet, prosím."
+    },
+    {
+      "traduccion": "číšník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Číšník je velmi milý."
+    },
+    {
+      "traduccion": "šálek / hrnek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci šálek čaje."
+    },
+    {
+      "traduccion": "sklenice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Sklenici vody, prosím."
+    },
+    {
+      "traduccion": "horký / teplý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Káva je velmi horká."
+    },
+    {
+      "traduccion": "studený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Káva je teď studená."
+    },
+    {
+      "traduccion": "cukr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci čaj bez cukru."
+    },
+    {
+      "traduccion": "teď / nyní",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Chceme teď účet."
+    },
+    {
+      "traduccion": "další / jiný",
+      "categoria": "Determinant",
+      "ejemplo_es": "Chci další kávu, prosím."
+    }
+  ],
+  "frases": [
+    {
+      "es": "Chci kávu s mlékem, prosím.",
+      "es_alt": [
+        "Dal bych si kávu s mlékem, prosím."
+      ]
+    },
+    {
+      "es": "Potřebuji sklenici vody.",
+      "es_alt": [
+        "Potřebuju sklenici vody."
+      ]
+    },
+    {
+      "es": "Chceš kávu nebo čaj?",
+      "es_alt": [
+        "Dáš si kávu nebo čaj?"
+      ]
+    },
+    {
+      "es": "Chci horký čaj bez cukru.",
+      "es_alt": [
+        "Dal bych si horký čaj bez cukru."
+      ]
+    },
+    {
+      "es": "Chceme stůl tady.",
+      "es_alt": [
+        "Chceme tady stůl."
+      ]
+    },
+    {
+      "es": "Účet, prosím.",
+      "es_alt": [
+        "Zaplatím, prosím."
+      ]
+    },
+    {
+      "es": "Číšník je velmi milý.",
+      "es_alt": [
+        "Číšník je moc laskavý."
+      ]
+    },
+    {
+      "es": "Káva je velmi horká.",
+      "es_alt": [
+        "Káva je moc horká."
+      ]
+    },
+    {
+      "es": "Čaj je teď studený.",
+      "es_alt": [
+        "Teď je čaj studený."
+      ]
+    },
+    {
+      "es": "Chci šálek čaje.",
+      "es_alt": [
+        "Dal bych si šálek čaje."
+      ]
+    },
+    {
+      "es": "Chceme trochu chleba.",
+      "es_alt": [
+        "Chtěli bychom trochu chleba."
+      ]
+    },
+    {
+      "es": "Chci další kávu, prosím.",
+      "es_alt": [
+        "Ještě jednu kávu, prosím."
+      ]
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "solucion_es": "Chci kávu s mlékem."
+    },
+    {
+      "solucion_es": "Chceš vodu nebo čaj?"
+    },
+    {
+      "solucion_es": "Chce horký čaj."
+    },
+    {
+      "solucion_es": "Chceme stůl tady."
+    },
+    {
+      "solucion_es": "Potřebuji sklenici vody."
+    },
+    {
+      "solucion_es": "Potřebuješ cukr?"
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Změňte na „nosotros“",
+      "orden": "Změňte podmět na nosotros",
+      "solucion_es": "Chceme stůl tady."
+    },
+    {
+      "etiqueta": "Nahraďte za „sin azúcar“",
+      "orden": "Nahraďte „con leche“ za „sin azúcar“",
+      "solucion_es": "Chci kávu bez cukru."
+    },
+    {
+      "etiqueta": "Vytvořte zápor",
+      "orden": "Vytvořte zápor pomocí „no“",
+      "solucion_es": "Nepotřebuji cukr."
+    },
+    {
+      "etiqueta": "Vytvořte otázku",
+      "orden": "Převěďte na otázku s ¿...?",
+      "solucion_es": "Chceš další kávu?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "V kavárně",
+      "pasos": [
+        {
+          "prompt_es": "Kávu s mlékem, prosím.",
+          "pista_es": "un café + con leche"
+        },
+        {
+          "prompt_es": "Potřebuji sklenici vody.",
+          "pista_es": "necesito + un vaso de agua"
+        },
+        {
+          "prompt_es": "Účet, prosím.",
+          "pista_es": "la cuenta + por favor"
+        }
+      ]
+    },
+    {
+      "titulo_rafaga": "Použití querer",
+      "pasos": [
+        {
+          "prompt_es": "Chci horký čaj.",
+          "pista_es": "quiero + té caliente"
+        },
+        {
+          "prompt_es": "Chceme stůl tady.",
+          "pista_es": "queremos + una mesa"
+        },
+        {
+          "prompt_es": "Chci další kávu.",
+          "pista_es": "quiero + otro café"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Sedíte na terase kavárny v Seville a objednáváte si nápoj a účet.",
+    "ejemplo_nativo_es": "Dobré odpoledne, chci kávu s mlékem a sklenici vody, prosím. Účet, prosím?",
+    "misiones": [
+      {
+        "texto": "Zdvořile si objednejte nápoj pomocí „Quiero...“ nebo „por favor“"
+      },
+      {
+        "texto": "Požádejte o účet (la cuenta)"
+      }
+    ]
+  }
+}

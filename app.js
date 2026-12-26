@@ -1009,6 +1009,7 @@ const UI_STRINGS = {
 };
 
 const COURSE_LANG_NAMES = {
+  es: { es: "Español", en: "Spanish", fr: "Espagnol", cs: "Španělština" },
   en: { es: "Inglés", en: "English", fr: "Anglais", cs: "Angličtina" },
   cs: { es: "Checo", en: "Czech", fr: "Tchèque", cs: "Čeština" },
   fr: { es: "Francés", en: "French", fr: "Français", cs: "Francouzština" },
@@ -1018,35 +1019,61 @@ const COURSE_LANG_NAMES = {
 };
 
 const GRAMMAR_META_I18N = {
-  "presente": { en: "Present", fr: "Présent", cs: "Přítomný čas" },
-  "pasado": { en: "Past", fr: "Passé", cs: "Minulý čas" },
-  "futuro": { en: "Future", fr: "Futur", cs: "Budoucí čas" },
-  "sustantivo": { en: "Noun", fr: "Nom", cs: "Podstatné jméno" },
-  "verbo": { en: "Verb", fr: "Verbe", cs: "Sloveso" },
-  "adjetivo": { en: "Adjective", fr: "Adjectif", cs: "Přídavné jméno" },
-  "adverbio": { en: "Adverb", fr: "Adverbe", cs: "Příslovce" },
-  "preposición": { en: "Preposition", fr: "Préposition", cs: "Předložka" },
-  "conector": { en: "Connector", fr: "Connecteur", cs: "Spojka" },
-  "pronombre": { en: "Pronoun", fr: "Pronom", cs: "Zájmeno" },
-  "artículo": { en: "Article", fr: "Article", cs: "Člen" },
-  "determinante": { en: "Determiner", fr: "Déterminant", cs: "Determinant" },
-  "expresión": { en: "Expression", fr: "Expression", cs: "Výraz" },
-  "saludo": { en: "Greeting", fr: "Salutation", cs: "Pozdrav" },
-  "vocabulario": { en: "Vocabulary", fr: "Vocabulaire", cs: "Slovíčko" },
-  "descubierta": { en: "Discovered", fr: "Découvert", cs: "Objeveno" }
+  "presente": { es: "Presente", en: "Present", fr: "Présent", cs: "Přítomný čas" },
+  "present": { es: "Presente", en: "Present", fr: "Présent", cs: "Přítomný čas" },
+  "pasado": { es: "Pasado", en: "Past", fr: "Passé", cs: "Minulý čas" },
+  "past": { es: "Pasado", en: "Past", fr: "Passé", cs: "Minulý čas" },
+  "futuro": { es: "Futuro", en: "Future", fr: "Futur", cs: "Budoucí čas" },
+  "future": { es: "Futuro", en: "Future", fr: "Futur", cs: "Budoucí čas" },
+  "sustantivo": { es: "Sustantivo", en: "Noun", fr: "Nom", cs: "Podstatné jméno" },
+  "noun": { es: "Sustantivo", en: "Noun", fr: "Nom", cs: "Podstatné jméno" },
+  "verbo": { es: "Verbo", en: "Verb", fr: "Verbe", cs: "Sloveso" },
+  "verb": { es: "Verbo", en: "Verb", fr: "Verbe", cs: "Sloveso" },
+  "adjetivo": { es: "Adjetivo", en: "Adjective", fr: "Adjectif", cs: "Přídavné jméno" },
+  "adjective": { es: "Adjetivo", en: "Adjective", fr: "Adjectif", cs: "Přídavné jméno" },
+  "adverbio": { es: "Adverbio", en: "Adverb", fr: "Adverbe", cs: "Příslovce" },
+  "adverb": { es: "Adverbio", en: "Adverb", fr: "Adverbe", cs: "Příslovce" },
+  "preposición": { es: "Preposición", en: "Preposition", fr: "Préposition", cs: "Předložka" },
+  "preposition": { es: "Preposición", en: "Preposition", fr: "Préposition", cs: "Předložka" },
+  "conector": { es: "Conector", en: "Connector", fr: "Connecteur", cs: "Spojka" },
+  "connector": { es: "Conector", en: "Connector", fr: "Connecteur", cs: "Spojka" },
+  "pronombre": { es: "Pronombre", en: "Pronoun", fr: "Pronom", cs: "Zájmeno" },
+  "pronoun": { es: "Pronombre", en: "Pronoun", fr: "Pronom", cs: "Zájmeno" },
+  "artículo": { es: "Artículo", en: "Article", fr: "Article", cs: "Člen" },
+  "article": { es: "Artículo", en: "Article", fr: "Article", cs: "Člen" },
+  "determinante": { es: "Determinante", en: "Determiner", fr: "Déterminant", cs: "Determinant" },
+  "determiner": { es: "Determinante", en: "Determiner", fr: "Déterminant", cs: "Determinant" },
+  "expresión": { es: "Expresión", en: "Expression", fr: "Expression", cs: "Výraz" },
+  "expression": { es: "Expresión", en: "Expression", fr: "Expression", cs: "Výraz" },
+  "saludo": { es: "Saludo", en: "Greeting", fr: "Salutation", cs: "Pozdrav" },
+  "greeting": { es: "Saludo", en: "Greeting", fr: "Salutation", cs: "Pozdrav" },
+  "cortesía": { es: "Cortesía", en: "Politeness", fr: "Politesse", cs: "Zdvořilost" },
+  "politeness": { es: "Cortesía", en: "Politeness", fr: "Politesse", cs: "Zdvořilost" },
+  "vocabulario": { es: "Vocabulario", en: "Vocabulary", fr: "Vocabulaire", cs: "Slovíčko" },
+  "vocabulary": { es: "Vocabulario", en: "Vocabulary", fr: "Vocabulaire", cs: "Slovíčko" },
+  "descubierta": { es: "Descubierta", en: "Discovered", fr: "Découvert", cs: "Objeveno" },
+  "discovered": { es: "Descubierta", en: "Discovered", fr: "Découvert", cs: "Objeveno" }
 };
 
 const PERSON_GLOSS_I18N = {
-  "yo": { en: "I", fr: "je", cs: "já" },
-  "tú/usted": { en: "you", fr: "tu/vous", cs: "ty/vy" },
-  "tú": { en: "you", fr: "tu", cs: "ty" },
-  "él": { en: "he", fr: "il", cs: "on" },
-  "ella": { en: "she", fr: "elle", cs: "ona" },
-  "ello/cosa": { en: "it", fr: "cela", cs: "to/ono" },
-  "nosotros": { en: "we", fr: "nous", cs: "my" },
-  "vosotros": { en: "you pl.", fr: "vous", cs: "vy" },
-  "ellos": { en: "they", fr: "ils", cs: "oni" },
-  "ellos/ellas": { en: "they", fr: "ils/elles", cs: "oni/ony" }
+  "yo": { es: "yo", en: "I", fr: "je", cs: "já" },
+  "i": { es: "yo", en: "I", fr: "je", cs: "já" },
+  "tú/usted": { es: "tú/usted", en: "you", fr: "tu/vous", cs: "ty/vy" },
+  "you": { es: "tú", en: "you", fr: "tu", cs: "ty" },
+  "tú": { es: "tú", en: "you", fr: "tu", cs: "ty" },
+  "él": { es: "él", en: "he", fr: "il", cs: "on" },
+  "he": { es: "él", en: "he", fr: "il", cs: "on" },
+  "ella": { es: "ella", en: "she", fr: "elle", cs: "ona" },
+  "she": { es: "ella", en: "she", fr: "elle", cs: "ona" },
+  "he/she/you formal": { es: "él/ella/usted", en: "he/she/you formal", fr: "il/elle/vous", cs: "on/ona/vy" },
+  "ello/cosa": { es: "ello/cosa", en: "it", fr: "cela", cs: "to/ono" },
+  "nosotros": { es: "nosotros", en: "we", fr: "nous", cs: "my" },
+  "we": { es: "nosotros", en: "we", fr: "nous", cs: "my" },
+  "vosotros": { es: "vosotros", en: "you pl.", fr: "vous", cs: "vy" },
+  "you pl.": { es: "vosotros", en: "you pl.", fr: "vous", cs: "vy" },
+  "ellos": { es: "ellos", en: "they", fr: "ils", cs: "oni" },
+  "ellos/ellas": { es: "ellos/ellas", en: "they", fr: "ils/elles", cs: "oni/ony" },
+  "they/you pl. formal": { es: "ellos/ellas/ustedes", en: "they/you pl.", fr: "ils/elles/vous", cs: "oni/ony/vy" }
 };
 
 const SRS_FALLBACKS_BY_UI = {
@@ -1174,6 +1201,33 @@ const COMMON_GLOSSARIES_BY_LANG = {
     "ou": { traduccion: "o", ipa: "/u/", aprox: "u", categoria: "Conector" },
     "c'est": { traduccion: "es / esto es", ipa: "/sɛ/", aprox: "se", categoria: "Expresión" },
     "j'ai": { traduccion: "yo tengo", ipa: "/ʒe/", aprox: "zhe", categoria: "Verbo" }
+  },
+  es: {
+    "el": { traduccion: "the (masc. sg.)", ipa: "/el/", aprox: "el", categoria: "Article" },
+    "la": { traduccion: "the (fem. sg.)", ipa: "/la/", aprox: "la", categoria: "Article" },
+    "los": { traduccion: "the (masc. pl.)", ipa: "/los/", aprox: "los", categoria: "Article" },
+    "las": { traduccion: "the (fem. pl.)", ipa: "/las/", aprox: "las", categoria: "Article" },
+    "un": { traduccion: "a / an (masc.)", ipa: "/un/", aprox: "oon", categoria: "Article" },
+    "una": { traduccion: "a / an (fem.)", ipa: "/ˈu.na/", aprox: "oo-na", categoria: "Article" },
+    "de": { traduccion: "of / from", ipa: "/de/", aprox: "de", categoria: "Preposition" },
+    "del": { traduccion: "of the / from the (de + el)", ipa: "/del/", aprox: "del", categoria: "Preposition" },
+    "a": { traduccion: "to / at", ipa: "/a/", aprox: "a", categoria: "Preposition" },
+    "al": { traduccion: "to the (a + el)", ipa: "/al/", aprox: "al", categoria: "Preposition" },
+    "en": { traduccion: "in / on / at", ipa: "/en/", aprox: "en", categoria: "Preposition" },
+    "con": { traduccion: "with", ipa: "/kon/", aprox: "kon", categoria: "Preposition" },
+    "sin": { traduccion: "without", ipa: "/sin/", aprox: "seen", categoria: "Preposition" },
+    "para": { traduccion: "for / in order to", ipa: "/ˈpa.ɾa/", aprox: "pa-ra", categoria: "Preposition" },
+    "por": { traduccion: "by / for / through", ipa: "/poɾ/", aprox: "por", categoria: "Preposition" },
+    "y": { traduccion: "and", ipa: "/i/", aprox: "ee", categoria: "Connector" },
+    "o": { traduccion: "or", ipa: "/o/", aprox: "o", categoria: "Connector" },
+    "pero": { traduccion: "but", ipa: "/ˈpe.ɾo/", aprox: "pe-ro", categoria: "Connector" },
+    "porque": { traduccion: "because", ipa: "/ˈpoɾ.ke/", aprox: "por-ke", categoria: "Connector" },
+    "que": { traduccion: "that / which", ipa: "/ke/", aprox: "ke", categoria: "Connector" },
+    "muy": { traduccion: "very", ipa: "/mui/", aprox: "mwee", categoria: "Adverb" },
+    "también": { traduccion: "also / too", ipa: "/tamˈbjen/", aprox: "tam-byen", categoria: "Adverb" },
+    "aquí": { traduccion: "here", ipa: "/aˈki/", aprox: "a-kee", categoria: "Adverb" },
+    "no": { traduccion: "no / not", ipa: "/no/", aprox: "no", categoria: "Adverb" },
+    "sí": { traduccion: "yes", ipa: "/si/", aprox: "see", categoria: "Adverb" }
   }
 };
 
@@ -1436,7 +1490,7 @@ function getLocalizedNodeTitle(nodeMeta) {
   if (!nodeMeta) return "";
   const uiLang = getEffectiveUiLang();
   const key = `node_${nodeMeta.rol || ""}`;
-  if (uiLang !== "es" && UI_STRINGS[uiLang]?.[key]) {
+  if (UI_STRINGS[uiLang]?.[key]) {
     return UI_STRINGS[uiLang][key];
   }
   return nodeMeta.titulo || "";
@@ -1444,23 +1498,25 @@ function getLocalizedNodeTitle(nodeMeta) {
 
 function translateMetaTerm(text = "") {
   const lang = getEffectiveContentLang();
-  if (!text || lang === "es") return text;
+  if (!text) return text;
   const low = String(text).trim().toLowerCase();
   return GRAMMAR_META_I18N[low]?.[lang] || text;
 }
 
 function translatePersonLabel(persona = "") {
   const lang = getEffectiveContentLang();
-  if (!persona || lang === "es") return persona;
+  const baseLang = getCourseBaseSupportLang();
+  if (!persona || lang === baseLang) return persona;
+  const courseLang = getActiveCourseLang();
   return persona.replace(/\(([^)]+)\)/g, (_, inner) => {
     const mapped = PERSON_GLOSS_I18N[inner.trim().toLowerCase()];
     if (!mapped) return `(${inner})`;
-    return lang === "en" ? "" : `(${mapped[lang] || inner})`;
+    return (lang === "en" && courseLang === "en") ? "" : `(${mapped[lang] || inner})`;
   }).replace(/\s+/g, " ").trim();
 }
 
 function loadContentDict(lang = getEffectiveContentLang()) {
-  if (lang === "es") return {};
+  if (!lang || lang === getCourseBaseSupportLang()) return {};
   try {
     return JSON.parse(localStorage.getItem(`lc_i18n_dict_${lang}`) || "{}");
   } catch (e) {
@@ -1469,7 +1525,7 @@ function loadContentDict(lang = getEffectiveContentLang()) {
 }
 
 function saveContentDict(dict, lang = getEffectiveContentLang()) {
-  if (lang === "es") return;
+  if (!lang || lang === getCourseBaseSupportLang()) return;
   try {
     localStorage.setItem(`lc_i18n_dict_${lang}`, JSON.stringify(dict));
   } catch (e) {}
@@ -1571,6 +1627,13 @@ function getActiveCourseLang(courseObj = null) {
   return fromBase || "en";
 }
 
+function getCourseBaseSupportLang(courseObj = null) {
+  const src = courseObj || state.course || state.rawCourse;
+  const declared = String(src?.idioma_soporte_base || "").slice(0, 2).toLowerCase();
+  if (declared && SUPPORTED_IMMERSION_LANGS.includes(declared)) return declared;
+  return getActiveCourseLang(src) === "es" ? "en" : "es";
+}
+
 function getSavedImmersionLang(courseLang) {
   const key = String(courseLang || "").toLowerCase();
   const saved = String(state.immersionLangs?.[key] || "").toLowerCase();
@@ -1596,7 +1659,7 @@ function getEffectiveContentLang(courseObj = null) {
   // Inmersión (uiLang === courseLang): usa el idioma elegido por curso; nunca traduce el curso a sí mismo.
   const chosen = getSavedImmersionLang(courseLang);
   if (chosen) return chosen;
-  return "es";
+  return courseLang === "es" ? "en" : "es";
 }
 
 function getEffectiveUiLang(courseObj = null) {
@@ -1607,7 +1670,7 @@ function getEffectiveUiLang(courseObj = null) {
 
 function trContent(text = "") {
   const contentLang = getEffectiveContentLang();
-  if (!text || contentLang === "es") return text;
+  if (!text || contentLang === getCourseBaseSupportLang()) return text;
   const key = String(text).trim();
   const staticHit = STATIC_COURSE_I18N[key]?.[contentLang];
   const translated = staticHit || state.contentDict[key] || text;
@@ -1617,10 +1680,10 @@ function trContent(text = "") {
 function getLocalizedField(obj, field, i18nField) {
   if (!obj) return "";
   const contentLang = getEffectiveContentLang();
-  if (contentLang === "es") return obj[field] || "";
   const map = obj[i18nField];
   const direct = map && typeof map === "object" ? map[contentLang] : "";
   if (typeof direct === "string" && direct.trim()) return direct.trim();
+  if (contentLang === getCourseBaseSupportLang()) return obj[field] || "";
   return trContent(obj[field] || "");
 }
 
@@ -1647,7 +1710,7 @@ function cloneJsonSafe(obj) {
 }
 
 async function fetchOverlayJson(basePath, lang, fileName) {
-  if (!basePath || !lang || lang === "es" || !fileName) return null;
+  if (!basePath || !lang || lang === getCourseBaseSupportLang() || !fileName) return null;
   const cacheKey = `${basePath}:${lang}:${fileName}`;
   if (Object.prototype.hasOwnProperty.call(state.overlayCache, cacheKey)) {
     return state.overlayCache[cacheKey];
@@ -1859,7 +1922,8 @@ function aplicarTraduccionUnidad(rawUnit, overlayUnit) {
 async function refreshActiveCourseLocalization() {
   if (!state.rawCourse) return;
   const contentLang = getEffectiveContentLang(state.rawCourse);
-  const overlayIndex = contentLang !== "es"
+  const baseSupportLang = getCourseBaseSupportLang(state.rawCourse);
+  const overlayIndex = contentLang !== baseSupportLang
     ? await fetchOverlayJson(state.activeCourseBase, contentLang, "index.json")
     : null;
   state.course = aplicarTraduccionCurso(state.rawCourse, overlayIndex, contentLang);
@@ -1869,7 +1933,8 @@ async function refreshActiveCourseLocalization() {
 
 async function ensureContentTranslations(texts = []) {
   const targetLang = getEffectiveContentLang();
-  if (targetLang === "es") return false;
+  const baseSupportLang = getCourseBaseSupportLang();
+  if (targetLang === baseSupportLang) return false;
   state.contentDict = loadContentDict(targetLang);
 
   const missing = [];
@@ -1884,6 +1949,7 @@ async function ensureContentTranslations(texts = []) {
 
   if (!missing.length || !hasAI() || !navigator.onLine) return false;
 
+  const sourceName = UI_LANG_META[baseSupportLang]?.name || "Spanish";
   const targetName = UI_LANG_META[targetLang]?.name || targetLang;
   const url = getGeminiUrl(state.aiModel);
 
@@ -1891,8 +1957,8 @@ async function ensureContentTranslations(texts = []) {
   for (let i = 0; i < missing.length; i += 60) {
     const chunk = missing.slice(i, i + 60);
     const payload = Object.fromEntries(chunk.map((txt, idx) => [String(idx), txt]));
-    const prompt = `Translate every Spanish string in this JSON object into natural ${targetName}.
-Return ONLY valid JSON with the exact same numeric keys ("0", "1", ...). Never leave any value in Spanish:
+    const prompt = `Translate every ${sourceName} string in this JSON object into natural ${targetName}.
+Return ONLY valid JSON with the exact same numeric keys ("0", "1", ...). Never leave any value in ${sourceName}:
 ${JSON.stringify(payload)}`;
 
     try {
@@ -1948,8 +2014,9 @@ function collectUnitTranslatableTexts(unit) {
 
 async function syncAllVisibleTranslations(showHintIfNoKey = false) {
   const targetLang = getEffectiveContentLang();
+  const baseSupportLang = getCourseBaseSupportLang();
   state.contentDict = loadContentDict(targetLang);
-  if (targetLang === "es") return;
+  if (targetLang === baseSupportLang) return;
   if (!hasAI()) {
     if (showHintIfNoKey) showToast(t("ai_needed_i18n"), "warn", 3800);
     return;
@@ -2589,6 +2656,7 @@ function getUnitFileUrl(unitMeta) {
 
 async function loadUnitData(unitMeta) {
   const contentLang = getEffectiveContentLang();
+  const baseSupportLang = getCourseBaseSupportLang();
   const cacheKey = `${unitMeta.id}:${contentLang}`;
   let merged = unitMeta;
   if (unitMeta.archivo) {
@@ -2603,7 +2671,7 @@ async function loadUnitData(unitMeta) {
         rawUnit = await res.json();
         state.rawUnitCache[unitMeta.id] = rawUnit;
       }
-      const overlayUnit = contentLang !== "es"
+      const overlayUnit = contentLang !== baseSupportLang
         ? await fetchOverlayJson(state.activeCourseBase, contentLang, unitMeta.archivo)
         : null;
       const localizedUnit = aplicarTraduccionUnidad(rawUnit, overlayUnit);
@@ -2612,7 +2680,7 @@ async function loadUnitData(unitMeta) {
     }
   }
   const hasUnitOverlay = Boolean(unitMeta.archivo && state.overlayCache[`${state.activeCourseBase}:${contentLang}:${unitMeta.archivo}`]);
-  if (contentLang !== "es" && !hasUnitOverlay) {
+  if (contentLang !== baseSupportLang && !hasUnitOverlay) {
     await ensureContentTranslations(collectUnitTranslatableTexts(merged));
   }
   return merged;
@@ -5704,6 +5772,7 @@ function triggerStepAnimation() {
 }
 
 const DIACRITICS_BY_LANG = {
+  es: ["á", "é", "í", "ó", "ú", "ü", "ñ", "¿", "¡"],
   cs: ["á", "č", "ď", "é", "ě", "í", "ň", "ó", "ř", "š", "ť", "ú", "ů", "ý", "ž"],
   fr: ["é", "è", "ê", "ë", "à", "â", "ç", "î", "ï", "ô", "ù", "û", "ü", "ÿ", "œ"]
 };
@@ -7739,7 +7808,8 @@ function setupEventListeners() {
     populateVoiceSelector();
     await refreshActiveCourseLocalization();
     const contentLang = getEffectiveContentLang();
-    if (contentLang !== "es" && hasAI() && !state.overlayCache[`${state.activeCourseBase}:${contentLang}:index.json`]) {
+    const baseSupportLang = getCourseBaseSupportLang();
+    if (contentLang !== baseSupportLang && hasAI() && !state.overlayCache[`${state.activeCourseBase}:${contentLang}:index.json`]) {
       showToast(t("translating_content"), "info", 2200);
     }
     await syncAllVisibleTranslations(true);
@@ -7820,7 +7890,7 @@ function setupEventListeners() {
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
 
-    if (getEffectiveContentLang() !== "es" && hasAI()) {
+    if (getEffectiveContentLang() !== getCourseBaseSupportLang() && hasAI()) {
       showToast(t("translating_content"), "info", 2200);
       await syncAllVisibleTranslations(false);
       renderRoadmap();
@@ -9005,22 +9075,57 @@ function buildWritingDiff(originalText = "", correctedText = "") {
   const flushDiff = () => {
     if (!delBuf.length && !insBuf.length) return;
     const allPunct = [...delBuf, ...insBuf].every(t => t.kind === "punct");
-    const origTxt = joinDiffTokens(delBuf);
-    const fixedTxt = joinDiffTokens(insBuf);
-
     if (allPunct) {
-      segments.push({ type: "punctuation_only", subkind: "punct", orig: origTxt, fixed: fixedTxt });
-    } else if (delBuf.length && insBuf.length) {
-      const minorKind = isDiacriticOrCaseOnly(delBuf, insBuf);
-      if (minorKind) {
-        segments.push({ type: "punctuation_only", subkind: minorKind, orig: origTxt, fixed: fixedTxt });
+      segments.push({ type: "punctuation_only", subkind: "punct", orig: joinDiffTokens(delBuf), fixed: joinDiffTokens(insBuf) });
+      delBuf = [];
+      insBuf = [];
+      return;
+    }
+
+    // Separa puntuación de apertura/cierre (p. ej. ¿, ¡, !, ?) pegada a un cambio de tildes/palabras
+    const leadDel = [];
+    const leadIns = [];
+    while (delBuf.length && delBuf[0].kind === "punct") leadDel.push(delBuf.shift());
+    while (insBuf.length && insBuf[0].kind === "punct") leadIns.push(insBuf.shift());
+
+    const trailDel = [];
+    const trailIns = [];
+    while (delBuf.length && delBuf[delBuf.length - 1].kind === "punct") trailDel.unshift(delBuf.pop());
+    while (insBuf.length && insBuf[insBuf.length - 1].kind === "punct") trailIns.unshift(insBuf.pop());
+
+    if (leadDel.length || leadIns.length) {
+      segments.push({
+        type: "punctuation_only",
+        subkind: "punct",
+        orig: joinDiffTokens(leadDel),
+        fixed: joinDiffTokens(leadIns)
+      });
+    }
+
+    if (delBuf.length || insBuf.length) {
+      const origTxt = joinDiffTokens(delBuf);
+      const fixedTxt = joinDiffTokens(insBuf);
+      if (delBuf.length && insBuf.length) {
+        const minorKind = isDiacriticOrCaseOnly(delBuf, insBuf);
+        if (minorKind) {
+          segments.push({ type: "punctuation_only", subkind: minorKind, orig: origTxt, fixed: fixedTxt });
+        } else {
+          segments.push({ type: "replace", orig: origTxt, fixed: fixedTxt });
+        }
+      } else if (insBuf.length) {
+        segments.push({ type: "insert", orig: "", fixed: fixedTxt });
       } else {
-        segments.push({ type: "replace", orig: origTxt, fixed: fixedTxt });
+        segments.push({ type: "delete", orig: origTxt, fixed: "" });
       }
-    } else if (insBuf.length) {
-      segments.push({ type: "insert", orig: "", fixed: fixedTxt });
-    } else {
-      segments.push({ type: "delete", orig: origTxt, fixed: "" });
+    }
+
+    if (trailDel.length || trailIns.length) {
+      segments.push({
+        type: "punctuation_only",
+        subkind: "punct",
+        orig: joinDiffTokens(trailDel),
+        fixed: joinDiffTokens(trailIns)
+      });
     }
 
     delBuf = [];
