@@ -8218,7 +8218,7 @@ Instructions:
    - If "user_level" is "auto", infer the student's real CEFR level ("A1", "A2", "B1", "B2", or "C1") in "detected_level".
    - Otherwise, use "${userLevel}" as the target benchmark in "detected_level".
 4. "strengths": give 2 or 3 concrete things the student did well for their level. Check "recent_mistakes": if the student used a structure related to one of those past tags and got it right this time, celebrate that improvement explicitly in "strengths".
-5. "corrections": list the most helpful corrections (prioritizing naturalness and real impact). Each "category" MUST be exactly one of: "calque" (literal translation from ${nativeLangName}), "syntax" (word order / phrasing), or "grammar" (conjugation, declension, agreement, articles, diacritics/spelling).
+5. "corrections": list the most helpful corrections (prioritizing naturalness and real impact). NEVER create a correction just for a missing or extra final period (".") at the end of a sentence. Each "category" MUST be exactly one of: "calque" (literal translation from ${nativeLangName}), "syntax" (word order / phrasing), or "grammar" (conjugation, declension, agreement, articles, diacritics/spelling).
 6. "polished_version": rewrite the full text in ${targetLangName} keeping the student's exact voice, tone, and intent, elevating it naturally by one step proportional to "detected_level" (do not turn an A2 diary entry into C2 literature).
 7. "mistake_tags": return 2 to 4 short snake_case tags summarizing the main mistakes in this text (e.g. "word_order", "missing_diacritics", "verb_preposition"), or [] if there are no mistakes.
 8. Return ONLY strict valid JSON (no markdown fences, no commentary outside JSON) with this exact schema:
@@ -8905,12 +8905,16 @@ function buildWritingDiff(originalText = "", correctedText = "") {
   if (!origStr && !corrStr) {
     return { hasChanges: false, isPunctuationOnly: false, usedFallback: false, segments: [], changes: [] };
   }
-  if (origStr === corrStr) {
+  const stripTrailingPeriod = (s) => String(s || "").trim().replace(/(?<!\.)\.$/, "").trim();
+  const origNoDot = stripTrailingPeriod(origStr);
+  const corrNoDot = stripTrailingPeriod(corrStr);
+
+  if (origStr === corrStr || (origNoDot && origNoDot === corrNoDot)) {
     return {
       hasChanges: false,
       isPunctuationOnly: false,
       usedFallback: false,
-      segments: [{ type: "equal", orig: origStr, fixed: corrStr }],
+      segments: [{ type: "equal", orig: corrStr, fixed: corrStr }],
       changes: []
     };
   }
@@ -8923,8 +8927,8 @@ function buildWritingDiff(originalText = "", correctedText = "") {
     return { hasChanges: true, isPunctuationOnly: false, usedFallback: false, segments: [seg], changes: [seg] };
   }
 
-  const a = tokenizeWritingDiff(origStr);
-  const b = tokenizeWritingDiff(corrStr);
+  const a = tokenizeWritingDiff(origNoDot);
+  const b = tokenizeWritingDiff(corrNoDot);
   const m = a.length;
   const n = b.length;
 
@@ -9035,6 +9039,22 @@ function buildWritingDiff(originalText = "", correctedText = "") {
   });
   flushEq();
   flushDiff();
+
+  // Ignora un punto final (.) añadido o quitado al cierre de la frase
+  if (segments.length) {
+    const lastSeg = segments[segments.length - 1];
+    if (
+      lastSeg.type === "punctuation_only" &&
+      lastSeg.subkind === "punct" &&
+      ((lastSeg.orig === "" && lastSeg.fixed === ".") || (lastSeg.orig === "." && lastSeg.fixed === ""))
+    ) {
+      if (lastSeg.fixed === ".") {
+        segments[segments.length - 1] = { type: "equal", orig: ".", fixed: "." };
+      } else {
+        segments.pop();
+      }
+    }
+  }
 
   const changes = segments.filter(s => s.type !== "equal");
   const hasChanges = changes.length > 0;
@@ -9152,11 +9172,19 @@ function renderWritingResult(resData) {
       </div>
     `;
 
-  const correctionsBody = resData.corrections.length
+  const visibleCorrections = (resData.corrections || [])
+    .map((c, idx) => ({ c, idx, diff: buildWritingDiff(c.original, c.fixed) }))
+    .filter(({ c, diff }) => {
+      const orig = String(c.original || "").trim();
+      const fixed = String(c.fixed || "").trim();
+      if (!diff.hasChanges && orig && fixed && orig !== fixed) return false;
+      return true;
+    });
+
+  const correctionsBody = visibleCorrections.length
     ? `<div class="write-corrections-list">
-        ${resData.corrections.map((c, idx) => {
+        ${visibleCorrections.map(({ c, idx, diff }) => {
           const meta = getWritingCategoryMeta(c.category);
-          const diff = buildWritingDiff(c.original, c.fixed);
           const dedupKey = buildWritingCorrectionKey(courseLang, c.original, c.fixed);
           const inNb = isWritingCorrectionInNotebook(dedupKey);
           const inSrs = isWritingCorrectionInSRS(dedupKey);
