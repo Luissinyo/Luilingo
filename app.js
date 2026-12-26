@@ -277,7 +277,40 @@ const UI_STRINGS = {
     write_note_diacritic: "Tilde / diacrítico",
     write_note_case: "Mayúscula / minúscula",
     write_note_style_ok: "Sin errores · matiz natural",
-    btn_clear_cache_reload: "Limpiar caché y recargar"
+    btn_clear_cache_reload: "Limpiar caché y recargar",
+    tab_talk: "Hablar",
+    talk_title: "Hablar con la IA",
+    talk_clear_btn: "Nueva charla",
+    talk_scenario_label: "Escenario",
+    talk_scen_free: "Libre",
+    talk_scen_cafe: "Cafetería",
+    talk_scen_intro: "Presentación",
+    talk_scen_debate: "Debate corto",
+    talk_mic_start: "Hablar",
+    talk_mic_stop: "Detener",
+    talk_mic_lang_prefix: "Micro",
+    talk_stt_unsupported: "Tu navegador no admite dictado por voz; escribe normalmente.",
+    talk_stt_listening: "Escuchando...",
+    talk_placeholder: "Escribe o dicta en {lang}...",
+    talk_send: "Enviar",
+    talk_thinking: "Pensando...",
+    talk_empty_hint: "Practica una conversación real en {lang}. Escribe o pulsa Hablar para empezar.",
+    talk_starter_btn: "Que empiece la IA",
+    talk_action_listen: "Escuchar",
+    talk_action_slow: "Lento",
+    talk_action_translate: "Traducir / Explicar",
+    talk_action_hide_tr: "Ocultar ayuda",
+    talk_action_translating: "Traduciendo...",
+    talk_action_notebook: "+ Cuaderno",
+    talk_action_srs: "+ Repaso",
+    talk_toast_cleared: "Conversación reiniciada",
+    talk_toast_notebook_ok: "Frase guardada en Cuaderno",
+    talk_toast_notebook_dup: "Ya estaba en tu Cuaderno",
+    talk_toast_srs_ok: "Frase enviada a Repaso",
+    talk_toast_srs_dup: "Ya estaba en tu Repaso",
+    tab_practice: "Practicar",
+    practice_write_sub: "Redacción, foto y corrección IA",
+    practice_talk_sub: "Chat multi-turno y voz con IA"
   },
   en: {
     tab_path: "Path",
@@ -519,7 +552,40 @@ const UI_STRINGS = {
     write_note_diacritic: "Accent / diacritic",
     write_note_case: "Capitalization",
     write_note_style_ok: "No errors · natural nuance",
-    btn_clear_cache_reload: "Clear cache & reload"
+    btn_clear_cache_reload: "Clear cache & reload",
+    tab_talk: "Talk",
+    talk_title: "Talk with AI",
+    talk_clear_btn: "New chat",
+    talk_scenario_label: "Scenario",
+    talk_scen_free: "Free chat",
+    talk_scen_cafe: "Café",
+    talk_scen_intro: "Introduction",
+    talk_scen_debate: "Short debate",
+    talk_mic_start: "Speak",
+    talk_mic_stop: "Stop",
+    talk_mic_lang_prefix: "Mic",
+    talk_stt_unsupported: "Voice dictation is not supported in this browser; type normally.",
+    talk_stt_listening: "Listening...",
+    talk_placeholder: "Type or dictate in {lang}...",
+    talk_send: "Send",
+    talk_thinking: "Thinking...",
+    talk_empty_hint: "Practice a real conversation in {lang}. Type or tap Speak to start.",
+    talk_starter_btn: "Let AI start",
+    talk_action_listen: "Listen",
+    talk_action_slow: "Slow",
+    talk_action_translate: "Translate / Explain",
+    talk_action_hide_tr: "Hide help",
+    talk_action_translating: "Translating...",
+    talk_action_notebook: "+ Notebook",
+    talk_action_srs: "+ Review",
+    talk_toast_cleared: "Conversation cleared",
+    talk_toast_notebook_ok: "Phrase saved to Notebook",
+    talk_toast_notebook_dup: "Already in your Notebook",
+    talk_toast_srs_ok: "Phrase sent to Review",
+    talk_toast_srs_dup: "Already in your Review",
+    tab_practice: "Practice",
+    practice_write_sub: "Free writing, photo & AI feedback",
+    practice_talk_sub: "Multi-turn voice & AI chat"
   },
   cs: {
     tab_path: "Trasa",
@@ -762,7 +828,40 @@ const UI_STRINGS = {
     write_note_diacritic: "Diakritika",
     write_note_case: "Velké / malé písmeno",
     write_note_style_ok: "Bez chyb · přirozený styl",
-    btn_clear_cache_reload: "Vyčistit cache a obnovit"
+    btn_clear_cache_reload: "Vyčistit cache a obnovit",
+    tab_talk: "Mluvit",
+    talk_title: "Mluvit s AI",
+    talk_clear_btn: "Nový chat",
+    talk_scenario_label: "Scénář",
+    talk_scen_free: "Volná konverzace",
+    talk_scen_cafe: "Kavárna",
+    talk_scen_intro: "Představení",
+    talk_scen_debate: "Krátká debata",
+    talk_mic_start: "Mluvit",
+    talk_mic_stop: "Zastavit",
+    talk_mic_lang_prefix: "Mikrofon",
+    talk_stt_unsupported: "Tvůj prohlížeč nepodporuje hlasové diktování; piš normálně.",
+    talk_stt_listening: "Poslouchám...",
+    talk_placeholder: "Napiš nebo nadiktuj v jazyce {lang}...",
+    talk_send: "Odeslat",
+    talk_thinking: "Přemýšlím...",
+    talk_empty_hint: "Procvič si skutečnou konverzaci v jazyce {lang}. Napiš nebo klepni na Mluvit.",
+    talk_starter_btn: "Ať začne AI",
+    talk_action_listen: "Poslechnout",
+    talk_action_slow: "Pomalu",
+    talk_action_translate: "Přeložit / Vysvětlit",
+    talk_action_hide_tr: "Skrýt nápovědu",
+    talk_action_translating: "Překládám...",
+    talk_action_notebook: "+ Zápisník",
+    talk_action_srs: "+ Opakování",
+    talk_toast_cleared: "Konverzace vymazána",
+    talk_toast_notebook_ok: "Věta uložena do Zápisníku",
+    talk_toast_notebook_dup: "Už je v tvém Zápisníku",
+    talk_toast_srs_ok: "Věta odeslána do Opakování",
+    talk_toast_srs_dup: "Už je v tvém Opakování",
+    tab_practice: "Procvičovat",
+    practice_write_sub: "Psaní, fotka a korekce s AI",
+    practice_talk_sub: "Konverzace a hlas s AI"
   },
   fr: {
     tab_path: "Parcours",
@@ -1004,7 +1103,40 @@ const UI_STRINGS = {
     write_note_diacritic: "Accent / diacritique",
     write_note_case: "Majuscule / minuscule",
     write_note_style_ok: "Sans erreur · nuance naturelle",
-    btn_clear_cache_reload: "Vider le cache et recharger"
+    btn_clear_cache_reload: "Vider le cache et recharger",
+    tab_talk: "Parler",
+    talk_title: "Parler avec l'IA",
+    talk_clear_btn: "Nouvelle discussion",
+    talk_scenario_label: "Scénario",
+    talk_scen_free: "Libre",
+    talk_scen_cafe: "Café",
+    talk_scen_intro: "Présentation",
+    talk_scen_debate: "Court débat",
+    talk_mic_start: "Parler",
+    talk_mic_stop: "Arrêter",
+    talk_mic_lang_prefix: "Micro",
+    talk_stt_unsupported: "La dictée vocale n'est pas prise en charge ; écrivez normalement.",
+    talk_stt_listening: "Écoute en cours...",
+    talk_placeholder: "Écrivez ou dictez en {lang}...",
+    talk_send: "Envoyer",
+    talk_thinking: "Réflexion...",
+    talk_empty_hint: "Pratiquez une vraie conversation en {lang}. Écrivez ou touchez Parler pour commencer.",
+    talk_starter_btn: "Laisser l'IA commencer",
+    talk_action_listen: "Écouter",
+    talk_action_slow: "Lent",
+    talk_action_translate: "Traduire / Expliquer",
+    talk_action_hide_tr: "Masquer l'aide",
+    talk_action_translating: "Traduction...",
+    talk_action_notebook: "+ Carnet",
+    talk_action_srs: "+ Révision",
+    talk_toast_cleared: "Conversation réinitialisée",
+    talk_toast_notebook_ok: "Phrase enregistrée dans le Carnet",
+    talk_toast_notebook_dup: "Déjà dans votre Carnet",
+    talk_toast_srs_ok: "Phrase envoyée en Révision",
+    talk_toast_srs_dup: "Déjà dans votre Révision",
+    tab_practice: "Pratiquer",
+    practice_write_sub: "Rédaction, photo et correction IA",
+    practice_talk_sub: "Chat multi-tour et voix avec l'IA"
   }
 };
 
@@ -1324,6 +1456,17 @@ const state = {
     chatHistory: [],
     historyOpen: false
   },
+  talk: {
+    scenario: "free",
+    level: "auto",
+    micMode: "target",
+    isLoading: false,
+    isRecording: false,
+    recognition: null,
+    translatingIdx: -1,
+    loadedCourseLang: "",
+    messages: []
+  },
   matchLock: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
@@ -1456,6 +1599,25 @@ const el = {
   writeSubmitLabel: document.getElementById("write-submit-label"),
   writeErrorBanner: document.getElementById("write-error-banner"),
   writeResultArea: document.getElementById("write-result-area"),
+  talkImmersionBar: document.getElementById("talk-immersion-bar"),
+  btnImmersionLangTalk: document.getElementById("btn-immersion-lang-talk"),
+  talkTargetPill: document.getElementById("talk-target-pill"),
+  btnTalkClear: document.getElementById("btn-talk-clear"),
+  talkScenarioSelect: document.getElementById("talk-scenario-select"),
+  talkLevelSelect: document.getElementById("talk-level-select"),
+  talkMessages: document.getElementById("talk-messages"),
+  talkErrorBanner: document.getElementById("talk-error-banner"),
+  talkDiacriticsBar: document.getElementById("talk-diacritics-bar"),
+  btnTalkMic: document.getElementById("btn-talk-mic"),
+  talkMicLabel: document.getElementById("talk-mic-label"),
+  btnTalkMicLang: document.getElementById("btn-talk-mic-lang"),
+  talkSttStatus: document.getElementById("talk-stt-status"),
+  talkInput: document.getElementById("talk-input"),
+  btnTalkSend: document.getElementById("btn-talk-send"),
+  btnPracticeMenu: document.getElementById("btn-practice-menu"),
+  practicePopover: document.getElementById("practice-popover"),
+  tabPracticeLabel: document.getElementById("tab-practice-label"),
+  tabPracticeSubdot: document.getElementById("tab-practice-subdot"),
   uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
@@ -2151,6 +2313,7 @@ function applyTranslations() {
   syncOfflineButtonInSettings();
   updateImmersionBadgeUI();
   syncWritingViewUI();
+  syncTalkViewUI();
 }
 
 let swRefreshing = false;
@@ -2335,6 +2498,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupTabs();
   setupEventListeners();
   setupWritingPractice();
+  setupTalkPractice();
   updateAiButtonUI();
   await loadCatalogAndActiveCourse();
 });
@@ -2455,6 +2619,15 @@ function updateImmersionBadgeUI() {
     }
   }
 
+  if (el.talkImmersionBar && el.btnImmersionLangTalk) {
+    el.talkImmersionBar.classList.toggle("hidden", !show);
+    if (show) {
+      el.btnImmersionLangTalk.innerHTML = chipHtml;
+      el.btnImmersionLangTalk.setAttribute("aria-label", aria);
+      el.btnImmersionLangTalk.title = aria;
+    }
+  }
+
   const pathBtn = document.getElementById("btn-immersion-lang-path");
   if (pathBtn) {
     pathBtn.classList.toggle("hidden", !show);
@@ -2514,6 +2687,7 @@ function openImmersionLangModal(courseLang = getActiveCourseLang(), isChangeMode
       renderNotebook();
       renderSRSView(false);
       syncWritingViewUI();
+      syncTalkViewUI();
       renderStreakCalendar();
     });
   });
@@ -3283,15 +3457,76 @@ function speakText(text, rate = 1.0) {
   speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate);
 }
 
+function stopAllSpeech() {
+  try {
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  } catch {}
+}
+
 // === NAVEGACIÓN ===
+function isPracticeTab(tabId) {
+  return tabId === "write-view" || tabId === "talk-view";
+}
+
+function syncPracticeMenuState(activeTab = document.body.dataset.activeTab || "path-view") {
+  const inPractice = isPracticeTab(activeTab);
+  if (el.btnPracticeMenu) {
+    el.btnPracticeMenu.classList.toggle("active", inPractice);
+  }
+  if (el.tabPracticeSubdot) {
+    el.tabPracticeSubdot.classList.toggle("hidden", !inPractice);
+  }
+  if (el.tabPracticeLabel) {
+    const labelKey = activeTab === "write-view"
+      ? "tab_write"
+      : (activeTab === "talk-view" ? "tab_talk" : "tab_practice");
+    el.tabPracticeLabel.textContent = t(labelKey);
+  }
+  if (el.practicePopover) {
+    el.practicePopover.querySelectorAll("[data-practice-tab]").forEach(item => {
+      item.classList.toggle("active", item.dataset.practiceTab === activeTab);
+    });
+  }
+}
+
+function closePracticeMenu() {
+  if (!el.practicePopover || !el.btnPracticeMenu) return;
+  el.practicePopover.classList.add("hidden");
+  el.btnPracticeMenu.setAttribute("aria-expanded", "false");
+}
+
+function togglePracticeMenu() {
+  if (!el.practicePopover || !el.btnPracticeMenu) return;
+  const willOpen = el.practicePopover.classList.contains("hidden");
+  if (!willOpen) {
+    closePracticeMenu();
+    return;
+  }
+  syncPracticeMenuState();
+  el.practicePopover.classList.remove("hidden");
+  el.btnPracticeMenu.setAttribute("aria-expanded", "true");
+}
+
 function activateMainTab(tabId) {
+  if (!tabId) return;
+  closePracticeMenu();
+  stopAllSpeech();
+  if (typeof stopTalkRecognition === "function" && tabId !== "talk-view") {
+    stopTalkRecognition();
+  }
   document.body.dataset.activeTab = tabId;
-  el.tabs.forEach(b => b.classList.toggle("active", b.dataset.tab === tabId));
+  el.tabs.forEach(b => {
+    if (!b.dataset.tab) return;
+    b.classList.toggle("active", b.dataset.tab === tabId);
+  });
+  syncPracticeMenuState(tabId);
   el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
   if (tabId === "path-view") {
     scheduleCurvedPathRedraw();
   } else if (tabId === "write-view") {
     syncWritingViewUI();
+  } else if (tabId === "talk-view") {
+    syncTalkViewUI();
   } else if (tabId === "review-view") {
     state.srsPracticeAll = false;
     renderSRSView(true);
@@ -3300,10 +3535,39 @@ function activateMainTab(tabId) {
 
 function setupTabs() {
   el.tabs.forEach(btn => {
+    if (!btn.dataset.tab) return;
     btn.addEventListener("click", () => {
       hideWordTooltip();
       activateMainTab(btn.dataset.tab);
     });
+  });
+
+  el.btnPracticeMenu?.addEventListener("click", (e) => {
+    e.stopPropagation();
+    hideWordTooltip();
+    togglePracticeMenu();
+  });
+
+  el.practicePopover?.addEventListener("click", (e) => {
+    const item = e.target.closest("[data-practice-tab]");
+    if (!item) return;
+    e.stopPropagation();
+    hideWordTooltip();
+    activateMainTab(item.dataset.practiceTab);
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!el.practicePopover || el.practicePopover.classList.contains("hidden")) return;
+    if (!e.target.closest(".tab-dropdown-wrap")) {
+      closePracticeMenu();
+    }
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && el.practicePopover && !el.practicePopover.classList.contains("hidden")) {
+      closePracticeMenu();
+      el.btnPracticeMenu?.focus();
+    }
   });
 
   el.nbTabBtns.forEach(btn => {
@@ -7818,6 +8082,7 @@ function setupEventListeners() {
     renderNotebook();
     renderSRSView(false);
     syncWritingViewUI();
+    syncTalkViewUI();
     renderStreakCalendar();
     const courseLang = getActiveCourseLang();
     if (state.uiLang === courseLang && !getSavedImmersionLang(courseLang)) {
@@ -7836,6 +8101,9 @@ function setupEventListeners() {
     openImmersionLangModal(getActiveCourseLang(), true);
   });
   el.btnImmersionLangWrite?.addEventListener("click", () => {
+    openImmersionLangModal(getActiveCourseLang(), true);
+  });
+  el.btnImmersionLangTalk?.addEventListener("click", () => {
     openImmersionLangModal(getActiveCourseLang(), true);
   });
   el.btnCloseImmersionLang?.addEventListener("click", closeImmersionLangModal);
@@ -9606,4 +9874,526 @@ function setupWritingPractice() {
 
   el.btnWriteSubmit?.addEventListener("click", handleWritingSubmit);
   syncWritingViewUI();
+}
+
+// =========================================================================
+// MÓDULO HABLAR / CHAT CON LA IA (MULTI-TURNO + VOZ STT/TTS)
+// =========================================================================
+
+const TALK_HISTORY_LIMIT = 30;
+
+const TALK_SCENARIO_PROMPTS = {
+  free: "Free everyday conversation about daily life, hobbies, plans, or whatever the student brings up.",
+  cafe: "Roleplay at a local café or restaurant: you are a friendly waiter/barista taking orders and chatting briefly.",
+  intro: "First meeting / self-introduction: you are a new friendly colleague or neighbor getting to know the student.",
+  debate: "Short, friendly opinion exchange on an everyday topic (travel, habits, work, cities, technology): ask for reasons and react naturally."
+};
+
+function getTalkStorageKey(courseLang = getActiveCourseLang()) {
+  const lang = String(courseLang || "en").slice(0, 2).toLowerCase();
+  return `lc_talk_history_${lang}`;
+}
+
+function loadTalkHistory(courseLang = getActiveCourseLang()) {
+  const key = getTalkStorageKey(courseLang);
+  try {
+    const raw = JSON.parse(localStorage.getItem(key) || "null");
+    if (!raw || typeof raw !== "object") {
+      return { scenario: "free", level: "auto", messages: [] };
+    }
+    const scenario = TALK_SCENARIO_PROMPTS[raw.scenario] ? raw.scenario : "free";
+    const level = ["auto", "A1", "A2", "B1", "B2", "C1"].includes(raw.level) ? raw.level : "auto";
+    const msgs = Array.isArray(raw.messages)
+      ? raw.messages
+          .filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string" && m.text.trim())
+          .slice(-TALK_HISTORY_LIMIT)
+          .map(m => ({
+            role: m.role,
+            text: m.text.trim().slice(0, 2000),
+            translation: typeof m.translation === "string" ? m.translation.slice(0, 2000) : "",
+            showTranslation: Boolean(m.showTranslation && m.translation),
+            ts: Number(m.ts) || Date.now()
+          }))
+      : [];
+    return { scenario, level, messages: msgs };
+  } catch {
+    return { scenario: "free", level: "auto", messages: [] };
+  }
+}
+
+function saveTalkHistory(courseLang = getActiveCourseLang()) {
+  const key = getTalkStorageKey(courseLang);
+  const trimmed = (state.talk.messages || [])
+    .slice(-TALK_HISTORY_LIMIT)
+    .map(m => ({
+      role: m.role,
+      text: String(m.text || "").trim().slice(0, 2000),
+      translation: String(m.translation || "").slice(0, 2000),
+      showTranslation: Boolean(m.showTranslation && m.translation),
+      ts: Number(m.ts) || Date.now()
+    }));
+  state.talk.messages = trimmed;
+  try {
+    localStorage.setItem(key, JSON.stringify({
+      scenario: state.talk.scenario || "free",
+      level: state.talk.level || "auto",
+      messages: trimmed
+    }));
+  } catch { /* ignore quota */ }
+}
+
+function buildTalkPhraseKey(courseLang, text = "") {
+  const norm = String(text || "").trim().toLowerCase().replace(/\s+/g, " ");
+  const lang = String(courseLang || getActiveCourseLang() || "en").slice(0, 2).toLowerCase();
+  return `talk::${lang}::${norm}`;
+}
+
+function saveTalkPhraseToNotebook(turn) {
+  if (!turn || !turn.text) return { added: false, key: "" };
+  const courseLang = getActiveCourseLang();
+  const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const targetPhrase = String(turn.text || "").trim();
+  const dedupKey = buildTalkPhraseKey(courseLang, targetPhrase);
+
+  if (isWritingCorrectionInNotebook(dedupKey)) {
+    showToast(t("talk_toast_notebook_dup"), "info", 1500);
+    return { added: false, key: dedupKey };
+  }
+
+  const meaning = String(turn.translation || "").trim() || t("tab_talk");
+  state.vocabList.unshift({
+    key: dedupKey,
+    writeKey: dedupKey,
+    idioma: state.course?.idioma_nombre || "",
+    langCode,
+    palabra: targetPhrase,
+    traduccion: meaning,
+    ipa: "",
+    aprox: "",
+    categoria: t("tab_talk"),
+    plural: "",
+    genero: "",
+    ejemplo: targetPhrase,
+    ejemplo_es: meaning,
+    source: "talk"
+  });
+
+  saveLanguageState();
+  updateBadges();
+  renderNotebook();
+  showToast(t("talk_toast_notebook_ok"), "ok", 1600);
+  return { added: true, key: dedupKey };
+}
+
+function sendTalkPhraseToSRS(turn) {
+  if (!turn || !turn.text) return { added: false, key: "" };
+  const courseLang = getActiveCourseLang();
+  const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const targetPhrase = String(turn.text || "").trim();
+  const dedupKey = buildTalkPhraseKey(courseLang, targetPhrase);
+
+  if (isWritingCorrectionInSRS(dedupKey)) {
+    showToast(t("talk_toast_srs_dup"), "info", 1500);
+    return { added: false, key: dedupKey };
+  }
+
+  const meaning = String(turn.translation || "").trim() || t("tab_talk");
+  upsertSRSCard({
+    id: dedupKey,
+    tipo: "frase",
+    langCode,
+    target: targetPhrase,
+    spanish: meaning,
+    ipa: "",
+    aprox: "",
+    ejemplo: targetPhrase,
+    ejemplo_es: meaning,
+    box: 1,
+    dueNow: true
+  }, false, true);
+
+  saveLanguageState();
+  updateBadges();
+  showToast(t("talk_toast_srs_ok"), "ok", 1600);
+  return { added: true, key: dedupKey };
+}
+
+function isTalkSttSupported() {
+  return Boolean(window.SpeechRecognition || window.webkitSpeechRecognition);
+}
+
+function getTalkMicLangMeta() {
+  const courseLang = getActiveCourseLang();
+  const supportLang = getEffectiveContentLang();
+  const useSupport = state.talk.micMode === "support" && supportLang && supportLang !== courseLang;
+  const code = useSupport ? supportLang : courseLang;
+  const bcp47 = useSupport
+    ? (UI_LANG_META[supportLang]?.tts || "es-ES")
+    : (state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB");
+  return { code, bcp47, isSupport: useSupport };
+}
+
+function stopTalkRecognition() {
+  if (state.talk.recognition) {
+    try { state.talk.recognition.abort(); } catch {}
+    state.talk.recognition = null;
+  }
+  state.talk.isRecording = false;
+  if (el.btnTalkMic) {
+    el.btnTalkMic.classList.remove("recording");
+    el.btnTalkMic.setAttribute("aria-pressed", "false");
+  }
+  if (el.talkMicLabel) el.talkMicLabel.textContent = t("talk_mic_start");
+  if (el.talkSttStatus && isTalkSttSupported()) el.talkSttStatus.textContent = "";
+}
+
+function toggleTalkMic() {
+  if (!isTalkSttSupported()) {
+    if (el.talkSttStatus) el.talkSttStatus.textContent = t("talk_stt_unsupported");
+    el.talkInput?.focus();
+    return;
+  }
+  if (state.talk.isRecording) {
+    stopTalkRecognition();
+    return;
+  }
+  stopAllSpeech();
+  stopSpeechRecognition();
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  try {
+    const rec = new SR();
+    const micMeta = getTalkMicLangMeta();
+    state.talk.recognition = rec;
+    rec.lang = micMeta.bcp47;
+    rec.interimResults = true;
+    rec.continuous = false;
+
+    const baseVal = (el.talkInput?.value || "").trim();
+    const prefix = baseVal ? `${baseVal} ` : "";
+
+    rec.onstart = () => {
+      state.talk.isRecording = true;
+      el.btnTalkMic?.classList.add("recording");
+      el.btnTalkMic?.setAttribute("aria-pressed", "true");
+      if (el.talkMicLabel) el.talkMicLabel.textContent = t("talk_mic_stop");
+      if (el.talkSttStatus) el.talkSttStatus.textContent = `${t("talk_stt_listening")} (${micMeta.code.toUpperCase()})`;
+    };
+    rec.onresult = (e) => {
+      let transcript = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        transcript += e.results[i][0].transcript;
+      }
+      if (el.talkInput) el.talkInput.value = `${prefix}${transcript.trim()}`.trim();
+    };
+    rec.onerror = (e) => {
+      stopTalkRecognition();
+      if (el.talkSttStatus && e?.error && e.error !== "aborted" && e.error !== "no-speech") {
+        el.talkSttStatus.textContent = `(${e.error})`;
+      }
+    };
+    rec.onend = () => {
+      stopTalkRecognition();
+      el.talkInput?.focus();
+    };
+    rec.start();
+  } catch {
+    stopTalkRecognition();
+  }
+}
+
+function clearTalkError() {
+  if (!el.talkErrorBanner) return;
+  el.talkErrorBanner.textContent = "";
+  el.talkErrorBanner.classList.add("hidden");
+}
+
+function showTalkError(msg) {
+  if (!el.talkErrorBanner) return;
+  el.talkErrorBanner.textContent = msg;
+  el.talkErrorBanner.classList.remove("hidden");
+}
+
+function renderTalkMessages() {
+  if (!el.talkMessages) return;
+  const courseLang = getActiveCourseLang();
+  const courseName = getLocalizedCourseName(courseLang, state.course?.idioma_nombre || courseLang.toUpperCase());
+  const msgs = state.talk.messages || [];
+
+  if (!msgs.length && !state.talk.isLoading) {
+    el.talkMessages.innerHTML = `
+      <div class="talk-empty-state">
+        <p>${escapeHtml(t("talk_empty_hint", { lang: courseName }))}</p>
+        <button id="btn-talk-starter" class="pill-btn talk-starter-btn" type="button">${escapeHtml(t("talk_starter_btn"))}</button>
+      </div>
+    `;
+    el.talkMessages.querySelector("#btn-talk-starter")?.addEventListener("click", () => {
+      sendTalkMessage("", true);
+    });
+    return;
+  }
+
+  el.talkMessages.innerHTML = msgs.map((m, idx) => {
+    if (m.role === "user") {
+      return `
+        <div class="talk-msg is-user">
+          <div class="talk-msg-body">${escapeHtml(m.text)}</div>
+        </div>
+      `;
+    }
+    const dedupKey = buildTalkPhraseKey(courseLang, m.text);
+    const inNb = isWritingCorrectionInNotebook(dedupKey);
+    const inSrs = isWritingCorrectionInSRS(dedupKey);
+    const isTranslating = state.talk.translatingIdx === idx;
+    const trLabel = isTranslating
+      ? t("talk_action_translating")
+      : (m.showTranslation && m.translation ? t("talk_action_hide_tr") : t("talk_action_translate"));
+
+    return `
+      <div class="talk-msg is-model" data-talk-idx="${idx}">
+        <div class="talk-msg-body">${renderFollowupMarkdown(m.text)}</div>
+        ${m.showTranslation && m.translation ? `<div class="talk-msg-translation">${renderFollowupMarkdown(m.translation)}</div>` : ""}
+        <div class="talk-msg-actions">
+          <button class="talk-action-btn" type="button" data-talk-act="listen" data-idx="${idx}">${escapeHtml(t("talk_action_listen"))}</button>
+          <button class="talk-action-btn" type="button" data-talk-act="slow" data-idx="${idx}">${escapeHtml(t("talk_action_slow"))}</button>
+          <button class="talk-action-btn" type="button" data-talk-act="translate" data-idx="${idx}" ${isTranslating ? "disabled" : ""}>${escapeHtml(trLabel)}</button>
+          <button class="talk-action-btn ${inNb ? "is-saved" : ""}" type="button" data-talk-act="notebook" data-idx="${idx}">${escapeHtml(inNb ? t("write_btn_saved_ok") : t("talk_action_notebook"))}</button>
+          <button class="talk-action-btn ${inSrs ? "is-saved" : ""}" type="button" data-talk-act="srs" data-idx="${idx}">${escapeHtml(inSrs ? t("write_btn_saved_ok") : t("talk_action_srs"))}</button>
+        </div>
+      </div>
+    `;
+  }).join("") + (state.talk.isLoading ? `<div class="talk-typing">${escapeHtml(t("talk_thinking"))}</div>` : "");
+
+  el.talkMessages.scrollTop = el.talkMessages.scrollHeight;
+}
+
+function syncTalkViewUI() {
+  if (!el.talkMessages) return;
+  const courseLang = getActiveCourseLang();
+  const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const courseName = getLocalizedCourseName(courseLang, state.course?.idioma_nombre || courseLang.toUpperCase());
+
+  if (state.talk.loadedCourseLang !== courseLang) {
+    stopTalkRecognition();
+    stopAllSpeech();
+    const loaded = loadTalkHistory(courseLang);
+    state.talk.scenario = loaded.scenario;
+    state.talk.level = loaded.level;
+    state.talk.messages = loaded.messages;
+    state.talk.loadedCourseLang = courseLang;
+    state.talk.translatingIdx = -1;
+    clearTalkError();
+  }
+
+  if (el.talkTargetPill) el.talkTargetPill.textContent = `${courseLang.toUpperCase()} · ${courseName}`;
+  if (el.talkScenarioSelect) el.talkScenarioSelect.value = state.talk.scenario || "free";
+  if (el.talkLevelSelect) el.talkLevelSelect.value = state.talk.level || "auto";
+  if (el.talkInput) el.talkInput.placeholder = t("talk_placeholder", { lang: courseName });
+  syncDiacriticsBar(el.talkDiacriticsBar, el.talkInput, courseCode);
+
+  const sttOk = isTalkSttSupported();
+  if (el.btnTalkMic) el.btnTalkMic.disabled = !sttOk;
+  if (el.btnTalkMicLang) {
+    const micMeta = getTalkMicLangMeta();
+    el.btnTalkMicLang.disabled = !sttOk;
+    el.btnTalkMicLang.textContent = `${t("talk_mic_lang_prefix")}: ${micMeta.code.toUpperCase()}`;
+  }
+  if (el.talkSttStatus && !state.talk.isRecording) {
+    el.talkSttStatus.textContent = sttOk ? "" : t("talk_stt_unsupported");
+  }
+
+  syncPracticeMenuState();
+  renderTalkMessages();
+}
+
+function buildTalkSystemInstruction() {
+  const courseLang = getActiveCourseLang();
+  const supportLang = getEffectiveContentLang();
+  const targetName = COURSE_LANG_NAMES[courseLang]?.en || state.course?.idioma_nombre || courseLang;
+  const supportName = UI_LANG_META[supportLang]?.name || "Spanish";
+  const scenDesc = TALK_SCENARIO_PROMPTS[state.talk.scenario] || TALK_SCENARIO_PROMPTS.free;
+  const levelRule = state.talk.level && state.talk.level !== "auto"
+    ? `Target CEFR level: ${state.talk.level}. Adapt vocabulary and sentence complexity strictly to ${state.talk.level}.`
+    : "Adapt your vocabulary and sentence complexity naturally to match the student's level.";
+
+  return `You are a warm, natural conversation partner in Luilingo practicing ${targetName} (${courseLang}).
+Scenario: ${scenDesc}
+${levelRule}
+Rules:
+1. Reply ONLY in natural ${targetName} (2 to 4 concise sentences) and end with a natural follow-up question to keep the conversation flowing.
+2. If the student writes in ${supportName} asking how to say something or seems stuck, briefly help them in ${targetName} with a short model phrase they can reuse, keeping the conversation going.
+3. Do not output JSON, markdown headings, or long grammar lectures. Be conversational and natural.`;
+}
+
+async function sendTalkMessage(rawText = "", isStarter = false) {
+  if (state.talk.isLoading) return;
+  const text = String(rawText || "").trim();
+  if (!isStarter && !text) return;
+
+  stopTalkRecognition();
+  stopAllSpeech();
+  clearTalkError();
+
+  const courseLang = getActiveCourseLang();
+  if (!isStarter) {
+    state.talk.messages.push({ role: "user", text, translation: "", showTranslation: false, ts: Date.now() });
+    if (el.talkInput) el.talkInput.value = "";
+    saveTalkHistory(courseLang);
+  }
+
+  state.talk.isLoading = true;
+  if (el.btnTalkSend) el.btnTalkSend.disabled = true;
+  renderTalkMessages();
+
+  try {
+    const sysInstruction = buildTalkSystemInstruction();
+    const recent = state.talk.messages.slice(-14);
+    const contents = [
+      { role: "user", parts: [{ text: `${sysInstruction}\n\n${isStarter ? "Start the conversation now with a natural greeting and opening question." : "Continue the conversation below."}` }] }
+    ];
+
+    if (!isStarter) {
+      contents.push({ role: "model", parts: [{ text: "Understood." }] });
+      recent.forEach(m => {
+        contents.push({ role: m.role === "model" ? "model" : "user", parts: [{ text: m.text }] });
+      });
+    }
+
+    const reply = await callWritingGemini({
+      contents,
+      temperature: 0.65,
+      expectJson: false,
+      maxOutputTokens: 1024
+    });
+
+    const cleanReply = String(reply || "").trim();
+    if (cleanReply) {
+      state.talk.messages.push({
+        role: "model",
+        text: cleanReply,
+        translation: "",
+        showTranslation: false,
+        ts: Date.now()
+      });
+      saveTalkHistory(courseLang);
+    }
+  } catch (err) {
+    showTalkError(formatWritingError(err));
+  } finally {
+    state.talk.isLoading = false;
+    if (el.btnTalkSend) el.btnTalkSend.disabled = false;
+    renderTalkMessages();
+    el.talkInput?.focus();
+  }
+}
+
+async function translateTalkTurn(idx) {
+  const turn = state.talk.messages?.[idx];
+  if (!turn || turn.role !== "model") return;
+
+  if (turn.translation) {
+    turn.showTranslation = !turn.showTranslation;
+    saveTalkHistory(getActiveCourseLang());
+    renderTalkMessages();
+    return;
+  }
+
+  if (state.talk.translatingIdx >= 0) return;
+  state.talk.translatingIdx = idx;
+  clearTalkError();
+  renderTalkMessages();
+
+  try {
+    const courseLang = getActiveCourseLang();
+    const supportLang = getEffectiveContentLang();
+    const targetName = COURSE_LANG_NAMES[courseLang]?.en || courseLang;
+    const supportName = UI_LANG_META[supportLang]?.name || "Spanish";
+    const prompt = `Translate this ${targetName} message into natural ${supportName} and add 1-2 very short, practical notes on any useful phrase or structure (max 4 lines total, plain markdown with **bold** if helpful):\n"""\n${turn.text}\n"""`;
+
+    const help = await callWritingGemini({
+      contents: [{ role: "user", parts: [{ text: prompt }] }],
+      temperature: 0.25,
+      expectJson: false,
+      maxOutputTokens: 512
+    });
+
+    turn.translation = String(help || "").trim();
+    turn.showTranslation = Boolean(turn.translation);
+    saveTalkHistory(courseLang);
+  } catch (err) {
+    showTalkError(formatWritingError(err));
+  } finally {
+    state.talk.translatingIdx = -1;
+    renderTalkMessages();
+  }
+}
+
+function setupTalkPractice() {
+  el.talkScenarioSelect?.addEventListener("change", () => {
+    state.talk.scenario = el.talkScenarioSelect.value || "free";
+    saveTalkHistory(getActiveCourseLang());
+  });
+
+  el.talkLevelSelect?.addEventListener("change", () => {
+    state.talk.level = el.talkLevelSelect.value || "auto";
+    saveTalkHistory(getActiveCourseLang());
+  });
+
+  el.btnTalkClear?.addEventListener("click", () => {
+    stopTalkRecognition();
+    stopAllSpeech();
+    clearTalkError();
+    state.talk.messages = [];
+    state.talk.translatingIdx = -1;
+    saveTalkHistory(getActiveCourseLang());
+    renderTalkMessages();
+    showToast(t("talk_toast_cleared"), "info", 1400);
+  });
+
+  el.btnTalkMic?.addEventListener("click", toggleTalkMic);
+
+  el.btnTalkMicLang?.addEventListener("click", () => {
+    stopTalkRecognition();
+    state.talk.micMode = state.talk.micMode === "support" ? "target" : "support";
+    syncTalkViewUI();
+  });
+
+  el.btnTalkSend?.addEventListener("click", () => {
+    sendTalkMessage(el.talkInput?.value || "", false);
+  });
+
+  el.talkInput?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      sendTalkMessage(el.talkInput?.value || "", false);
+    }
+  });
+
+  el.talkMessages?.addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-talk-act]");
+    if (!btn) return;
+    const act = btn.dataset.talkAct;
+    const idx = Number(btn.dataset.idx);
+    const turn = state.talk.messages?.[idx];
+    if (!turn) return;
+    const courseLang = getActiveCourseLang();
+    const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+
+    if (act === "listen") {
+      stopAllSpeech();
+      speakCustom(turn.text, courseCode, 0.94);
+    } else if (act === "slow") {
+      stopAllSpeech();
+      speakCustom(turn.text, courseCode, 0.72);
+    } else if (act === "translate") {
+      translateTalkTurn(idx);
+    } else if (act === "notebook") {
+      saveTalkPhraseToNotebook(turn);
+      renderTalkMessages();
+    } else if (act === "srs") {
+      sendTalkPhraseToSRS(turn);
+      renderTalkMessages();
+    }
+  });
+
+  syncTalkViewUI();
 }

@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=61" />
+  <link rel="stylesheet" href="styles.css?v=63" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -86,15 +86,44 @@
         <span data-i18n="tab_notebook">Cuaderno</span>
         <span id="notebook-count" class="badge">0</span>
       </button>
-      <button class="tab-btn" type="button" data-tab="write-view">
-        <span class="tab-icon" aria-hidden="true">
-          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 20h9" />
-            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
-          </svg>
-        </span>
-        <span data-i18n="tab_write">Escribir</span>
-      </button>
+      <div class="tab-dropdown-wrap">
+        <button id="btn-practice-menu" class="tab-btn tab-practice-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="practice-popover">
+          <span class="tab-icon" aria-hidden="true">
+            <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m12 3 1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3Z" />
+              <path d="M5 17.5 6 20l2.5 1L6 22l-1 2.5-1-2.5-2.5-1L4 20l1-2.5Z" />
+            </svg>
+          </span>
+          <span id="tab-practice-label" data-i18n="tab_practice">Practicar</span>
+          <span id="tab-practice-subdot" class="tab-practice-subdot hidden" aria-hidden="true"></span>
+        </button>
+        <div id="practice-popover" class="practice-popover hidden" role="menu" aria-labelledby="btn-practice-menu">
+          <button class="practice-menu-item" type="button" role="menuitem" data-practice-tab="write-view">
+            <span class="practice-menu-icon is-write" aria-hidden="true">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </span>
+            <span class="practice-menu-text">
+              <strong data-i18n="tab_write">Escribir</strong>
+              <small data-i18n="practice_write_sub">Redacción, foto y corrección IA</small>
+            </span>
+          </button>
+          <button class="practice-menu-item" type="button" role="menuitem" data-practice-tab="talk-view">
+            <span class="practice-menu-icon is-talk" aria-hidden="true">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                <path d="M8 10h.01M12 10h.01M16 10h.01" />
+              </svg>
+            </span>
+            <span class="practice-menu-text">
+              <strong data-i18n="tab_talk">Hablar</strong>
+              <small data-i18n="practice_talk_sub">Chat multi-turno y voz con IA</small>
+            </span>
+          </button>
+        </div>
+      </div>
       <button class="tab-btn" type="button" data-tab="review-view">
         <span class="tab-icon" aria-hidden="true">
           <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -452,7 +481,82 @@
       <div id="write-result-area" class="write-result-area hidden"></div>
     </section>
 
-    <!-- PESTAÑA 4: REPASO SRS -->
+    <!-- PESTAÑA 4: HABLAR / CHAT CON IA -->
+    <section id="talk-view" class="tab-content">
+      <div id="talk-immersion-bar" class="immersion-bar hidden">
+        <button id="btn-immersion-lang-talk" class="pill-btn immersion-badge-btn" type="button"></button>
+      </div>
+
+      <div class="talk-shell-card">
+        <div class="talk-header-row">
+          <div class="write-title-group">
+            <h2 class="write-title" data-i18n="talk_title">Hablar con la IA</h2>
+            <span id="talk-target-pill" class="write-target-pill"></span>
+          </div>
+          <button id="btn-talk-clear" class="pill-btn talk-clear-btn" type="button" data-i18n="talk_clear_btn">Nueva charla</button>
+        </div>
+
+        <div class="talk-controls-row">
+          <label class="talk-select-control" for="talk-scenario-select">
+            <span class="write-level-label" data-i18n="talk_scenario_label">Escenario</span>
+            <select id="talk-scenario-select" class="write-level-select talk-select" aria-label="Escenario" data-i18n-aria="talk_scenario_label">
+              <option value="free" data-i18n="talk_scen_free">Libre</option>
+              <option value="cafe" data-i18n="talk_scen_cafe">Cafetería</option>
+              <option value="intro" data-i18n="talk_scen_intro">Presentación</option>
+              <option value="debate" data-i18n="talk_scen_debate">Debate corto</option>
+            </select>
+          </label>
+          <label class="talk-select-control" for="talk-level-select">
+            <span class="write-level-label" data-i18n="write_level_label">Nivel</span>
+            <select id="talk-level-select" class="write-level-select" aria-label="Nivel" data-i18n-aria="write_level_label">
+              <option value="auto" data-i18n="write_level_auto">Auto</option>
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="talk-messages" class="talk-messages" role="log" aria-live="polite"></div>
+
+        <div id="talk-error-banner" class="write-error-banner hidden" role="alert"></div>
+
+        <div class="talk-composer">
+          <div id="talk-diacritics-bar" class="diacritics-bar hidden" role="toolbar"></div>
+
+          <div class="talk-voice-row">
+            <button id="btn-talk-mic" class="pill-btn talk-mic-btn" type="button" aria-pressed="false">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                <line x1="12" x2="12" y1="19" y2="22" />
+              </svg>
+              <span id="talk-mic-label" data-i18n="talk_mic_start">Hablar</span>
+            </button>
+            <button id="btn-talk-mic-lang" class="pill-btn talk-mic-lang-btn" type="button" title="Idioma del micrófono"></button>
+            <span id="talk-stt-status" class="talk-stt-status" aria-live="polite"></span>
+          </div>
+
+          <div class="talk-input-row">
+            <input
+              type="text"
+              id="talk-input"
+              class="talk-text-input"
+              autocomplete="off"
+              autocorrect="off"
+              spellcheck="false"
+              enterkeyhint="send"
+              placeholder="Escribe o dicta tu mensaje..."
+            />
+            <button id="btn-talk-send" class="btn-primary talk-send-btn" type="button" data-i18n="talk_send">Enviar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PESTAÑA 5: REPASO SRS -->
     <section id="review-view" class="tab-content">
       <div id="review-session-area"></div>
     </section>
@@ -650,6 +754,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=61"></script>
+  <script src="app.js?v=63"></script>
 </body>
 </html>
