@@ -40,6 +40,7 @@ const UI_STRINGS = {
   es: {
     tab_path: "Ruta",
     tab_notebook: "Cuaderno",
+    tab_write: "Escribir",
     tab_review: "Repaso",
     loading_lesson: "Cargando lección...",
     btn_hint: "Pista",
@@ -217,11 +218,44 @@ const UI_STRINGS = {
     node_contexto: "Fluidez y Voz",
     node_conversacion: "Charla práctica",
     ai_needed_i18n: "Activa tu API Key en Ajustes para traducir también el contenido del curso.",
-    translating_content: "Traduciendo contenido..."
+    translating_content: "Traduciendo contenido...",
+    write_title: "Escritura libre",
+    write_level_label: "Nivel",
+    write_level_auto: "Auto",
+    write_placeholder: "Escribe en {lang} sobre tu día, un plan o una anécdota...",
+    write_photo_btn: "Subir foto manuscrita",
+    write_photo_short: "Foto",
+    write_photo_remove: "Quitar foto",
+    write_photo_ready: "Foto lista ({kb} KB)",
+    write_photo_compressing: "Optimizando foto...",
+    write_photo_error: "No se pudo leer esta imagen. Prueba con otra foto.",
+    write_clear: "Limpiar",
+    write_btn_correct: "Corregir",
+    write_btn_loading: "Analizando...",
+    write_empty_warn: "Escribe algo o sube una foto primero.",
+    write_words_one: "{n} palabra",
+    write_words_few: "{n} palabras",
+    write_words_many: "{n} palabras",
+    write_detected_level: "Nivel estimado: {level}",
+    write_transcribed_title: "Texto transcrito de la foto",
+    write_strengths_title: "Lo que hiciste bien",
+    write_corrections_title: "Correcciones clave",
+    write_no_errors: "¡Muy bien! No hay errores destacados en este texto.",
+    write_polished_title: "Versión natural pulida",
+    write_cat_calque: "Calco",
+    write_cat_syntax: "Sintaxis",
+    write_cat_grammar: "Gramática",
+    write_btn_copy: "Copiar",
+    write_copied: "Copiado al portapapeles",
+    write_err_network: "Sin conexión a internet. Comprueba tu red e inténtalo de nuevo.",
+    write_err_rate_limit: "Demasiadas peticiones seguidas (429). Espera unos segundos y vuelve a intentarlo.",
+    write_err_unavailable: "El tutor IA está temporalmente saturado (503). Inténtalo de nuevo en un momento.",
+    write_err_generic: "No se pudo completar la corrección. Inténtalo de nuevo."
   },
   en: {
     tab_path: "Path",
     tab_notebook: "Notebook",
+    tab_write: "Write",
     tab_review: "Review",
     loading_lesson: "Loading lesson...",
     btn_hint: "Hint",
@@ -399,11 +433,44 @@ const UI_STRINGS = {
     node_contexto: "Fluency & Voice",
     node_conversacion: "Practice chat",
     ai_needed_i18n: "Add your API Key in Settings to also translate course content.",
-    translating_content: "Translating content..."
+    translating_content: "Translating content...",
+    write_title: "Free writing",
+    write_level_label: "Level",
+    write_level_auto: "Auto",
+    write_placeholder: "Write in {lang} about your day, a plan, or an anecdote...",
+    write_photo_btn: "Upload handwritten photo",
+    write_photo_short: "Photo",
+    write_photo_remove: "Remove photo",
+    write_photo_ready: "Photo ready ({kb} KB)",
+    write_photo_compressing: "Optimizing photo...",
+    write_photo_error: "Could not read this image. Please try another photo.",
+    write_clear: "Clear",
+    write_btn_correct: "Check writing",
+    write_btn_loading: "Analyzing...",
+    write_empty_warn: "Write something or upload a photo first.",
+    write_words_one: "{n} word",
+    write_words_few: "{n} words",
+    write_words_many: "{n} words",
+    write_detected_level: "Estimated level: {level}",
+    write_transcribed_title: "Transcribed from photo",
+    write_strengths_title: "What you did well",
+    write_corrections_title: "Key corrections",
+    write_no_errors: "Great job! No notable mistakes found in this text.",
+    write_polished_title: "Polished natural version",
+    write_cat_calque: "Calque",
+    write_cat_syntax: "Syntax",
+    write_cat_grammar: "Grammar",
+    write_btn_copy: "Copy",
+    write_copied: "Copied to clipboard",
+    write_err_network: "No internet connection. Check your network and try again.",
+    write_err_rate_limit: "Too many requests (429). Wait a few seconds and try again.",
+    write_err_unavailable: "The AI tutor is temporarily busy (503). Please try again shortly.",
+    write_err_generic: "Could not complete the correction. Please try again."
   },
   cs: {
     tab_path: "Trasa",
     tab_notebook: "Zápisník",
+    tab_write: "Psát",
     tab_review: "Opakování",
     loading_lesson: "Načítání lekce...",
     btn_hint: "Nápověda",
@@ -582,11 +649,44 @@ const UI_STRINGS = {
     node_contexto: "Plynulost a hlas",
     node_conversacion: "Praktický rozhovor",
     ai_needed_i18n: "Přidej API klíč v Nastavení pro překlad obsahu kurzu.",
-    translating_content: "Překládání obsahu..."
+    translating_content: "Překládání obsahu...",
+    write_title: "Volné psaní",
+    write_level_label: "Úroveň",
+    write_level_auto: "Auto",
+    write_placeholder: "Napiš v jazyce {lang} o svém dni, plánu nebo zážitku...",
+    write_photo_btn: "Nahrát fotku rukopisu",
+    write_photo_short: "Fotka",
+    write_photo_remove: "Odebrat fotku",
+    write_photo_ready: "Fotka připravena ({kb} KB)",
+    write_photo_compressing: "Optimalizuji fotku...",
+    write_photo_error: "Obrázek se nepodařilo načíst. Zkus jinou fotku.",
+    write_clear: "Vymazat",
+    write_btn_correct: "Opravit",
+    write_btn_loading: "Analyzuji...",
+    write_empty_warn: "Nejprve něco napiš nebo nahraj fotku.",
+    write_words_one: "{n} slovo",
+    write_words_few: "{n} slova",
+    write_words_many: "{n} slov",
+    write_detected_level: "Odhadovaná úroveň: {level}",
+    write_transcribed_title: "Přepsaný text z fotky",
+    write_strengths_title: "Co se povedlo",
+    write_corrections_title: "Hlavní opravy",
+    write_no_errors: "Skvělé! V textu nejsou žádné zásadní chyby.",
+    write_polished_title: "Přirozenější verze",
+    write_cat_calque: "Kalk",
+    write_cat_syntax: "Slovosled",
+    write_cat_grammar: "Gramatika",
+    write_btn_copy: "Kopírovat",
+    write_copied: "Zkopírováno do schránky",
+    write_err_network: "Bez připojení k internetu. Zkontroluj síť a zkus to znovu.",
+    write_err_rate_limit: "Příliš mnoho požadavků (429). Počkej pár sekund a zkus to znovu.",
+    write_err_unavailable: "AI tutor je dočasně přetížený (503). Zkus to za chvilku znovu.",
+    write_err_generic: "Opravu se nepodařilo dokončit. Zkus to prosím znovu."
   },
   fr: {
     tab_path: "Parcours",
     tab_notebook: "Carnet",
+    tab_write: "Écrire",
     tab_review: "Révision",
     loading_lesson: "Chargement de la leçon...",
     btn_hint: "Indice",
@@ -764,7 +864,39 @@ const UI_STRINGS = {
     node_contexto: "Fluidité et Voix",
     node_conversacion: "Dialogue pratique",
     ai_needed_i18n: "Active ta clé API dans Paramètres pour traduire aussi le contenu du cours.",
-    translating_content: "Traduction du contenu..."
+    translating_content: "Traduction du contenu...",
+    write_title: "Écriture libre",
+    write_level_label: "Niveau",
+    write_level_auto: "Auto",
+    write_placeholder: "Écris en {lang} sur ta journée, un projet ou une anecdote...",
+    write_photo_btn: "Importer une photo manuscrite",
+    write_photo_short: "Photo",
+    write_photo_remove: "Retirer la photo",
+    write_photo_ready: "Photo prête ({kb} Ko)",
+    write_photo_compressing: "Optimisation de la photo...",
+    write_photo_error: "Impossible de lire cette image. Essaie une autre photo.",
+    write_clear: "Effacer",
+    write_btn_correct: "Corriger",
+    write_btn_loading: "Analyse en cours...",
+    write_empty_warn: "Écris quelque chose ou importe d'abord une photo.",
+    write_words_one: "{n} mot",
+    write_words_few: "{n} mots",
+    write_words_many: "{n} mots",
+    write_detected_level: "Niveau estimé : {level}",
+    write_transcribed_title: "Texte transcrit de la photo",
+    write_strengths_title: "Points forts",
+    write_corrections_title: "Corrections clés",
+    write_no_errors: "Bravo ! Aucune erreur notable dans ce texte.",
+    write_polished_title: "Version naturelle améliorée",
+    write_cat_calque: "Calque",
+    write_cat_syntax: "Syntaxe",
+    write_cat_grammar: "Grammaire",
+    write_btn_copy: "Copier",
+    write_copied: "Copié dans le presse-papiers",
+    write_err_network: "Pas de connexion Internet. Vérifie ton réseau et réessaie.",
+    write_err_rate_limit: "Trop de requêtes (429). Patiente quelques secondes et réessaie.",
+    write_err_unavailable: "Le tuteur IA est temporairement surchargé (503). Réessaie dans un instant.",
+    write_err_generic: "Impossible de terminer la correction. Réessaie."
   }
 };
 
@@ -1016,6 +1148,15 @@ const state = {
   matchSelectedRight: null,
   matchSolvedIds: new Set(),
   matchHadMistake: false,
+  writing: {
+    photoBase64: "",
+    photoMime: "",
+    photoDataUrl: "",
+    photoKb: 0,
+    isSubmitting: false,
+    lastResult: null,
+    lastCourseLang: ""
+  },
   matchLock: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
   aiModel: localStorage.getItem("lc_gemini_model") || "gemini-3.5-flash-lite",
@@ -1125,6 +1266,24 @@ const el = {
   btnCloseImmersionLang: document.getElementById("btn-close-immersion-lang"),
   nbImmersionBar: document.getElementById("nb-immersion-bar"),
   btnImmersionLangNb: document.getElementById("btn-immersion-lang-nb"),
+  writeImmersionBar: document.getElementById("write-immersion-bar"),
+  btnImmersionLangWrite: document.getElementById("btn-immersion-lang-write"),
+  writeTargetPill: document.getElementById("write-target-pill"),
+  writeLevelSelect: document.getElementById("write-level-select"),
+  writeDiacriticsBar: document.getElementById("write-diacritics-bar"),
+  writeInput: document.getElementById("write-input"),
+  writePhotoInput: document.getElementById("write-photo-input"),
+  btnWritePhoto: document.getElementById("btn-write-photo"),
+  writePhotoPreviewWrap: document.getElementById("write-photo-preview-wrap"),
+  writePhotoThumb: document.getElementById("write-photo-thumb"),
+  btnWritePhotoRemove: document.getElementById("btn-write-photo-remove"),
+  writePhotoMeta: document.getElementById("write-photo-meta"),
+  btnWriteClear: document.getElementById("btn-write-clear"),
+  writeWordCount: document.getElementById("write-word-count"),
+  btnWriteSubmit: document.getElementById("btn-write-submit"),
+  writeSubmitLabel: document.getElementById("write-submit-label"),
+  writeErrorBanner: document.getElementById("write-error-banner"),
+  writeResultArea: document.getElementById("write-result-area"),
   uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
@@ -1705,7 +1864,10 @@ const SVG_ICON_PATHS = {
   x_circle: '<circle cx="12" cy="12" r="9" /><path d="m15 9-6 6M9 9l6 6" />',
   check_circle: '<circle cx="12" cy="12" r="9" /><path d="m8.5 12.4 2.3 2.3 4.8-5" />',
   mute: '<path d="M11 5 6 9H2v6h4l5 4V5Z" /><path d="m22 9-6 6M16 9l6 6" />',
-  spark: '<path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3Z" />'
+  spark: '<path d="m12 3 1.9 5.6L19.5 10.5l-5.6 1.9L12 18l-1.9-5.6L4.5 10.5l5.6-1.9L12 3Z" />',
+  copy: '<rect width="14" height="14" x="8" y="8" rx="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />',
+  file_text: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" />',
+  loader: '<path d="M21 12a9 9 0 1 1-6.219-8.56" />'
 };
 
 function icon(name, cls = "") {
@@ -1778,6 +1940,7 @@ function applyTranslations() {
   updateTopbarStreak();
   syncOfflineButtonInSettings();
   updateImmersionBadgeUI();
+  syncWritingViewUI();
 }
 
 let swRefreshing = false;
@@ -1932,6 +2095,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   setupTabs();
   setupEventListeners();
+  setupWritingPractice();
   updateAiButtonUI();
   await loadCatalogAndActiveCourse();
 });
@@ -2040,6 +2204,15 @@ function updateImmersionBadgeUI() {
     }
   }
 
+  if (el.writeImmersionBar && el.btnImmersionLangWrite) {
+    el.writeImmersionBar.classList.toggle("hidden", !show);
+    if (show) {
+      el.btnImmersionLangWrite.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      el.btnImmersionLangWrite.setAttribute("aria-label", aria);
+      el.btnImmersionLangWrite.title = aria;
+    }
+  }
+
   const pathBtn = document.getElementById("btn-immersion-lang-path");
   if (pathBtn) {
     pathBtn.classList.toggle("hidden", !show);
@@ -2096,6 +2269,7 @@ function openImmersionLangModal(courseLang = getActiveCourseLang(), isChangeMode
       renderRoadmap();
       renderNotebook();
       renderSRSView(false);
+      syncWritingViewUI();
     });
   });
 
@@ -2213,6 +2387,7 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
     populateVoiceSelector();
     updateBadges();
     updateImmersionBadgeUI();
+    onWritingCourseChanged();
     renderNotebook();
     renderSRSView(true);
     renderRoadmap();
@@ -2866,6 +3041,8 @@ function activateMainTab(tabId) {
   el.tabContents.forEach(c => c.classList.toggle("active", c.id === tabId));
   if (tabId === "path-view") {
     scheduleCurvedPathRedraw();
+  } else if (tabId === "write-view") {
+    syncWritingViewUI();
   } else if (tabId === "review-view") {
     state.srsPracticeAll = false;
     renderSRSView(true);
@@ -7372,6 +7549,7 @@ function setupEventListeners() {
     renderRoadmap();
     renderNotebook();
     renderSRSView(false);
+    syncWritingViewUI();
     renderStreakCalendar();
     const courseLang = getActiveCourseLang();
     if (state.uiLang === courseLang && !getSavedImmersionLang(courseLang)) {
@@ -7387,6 +7565,9 @@ function setupEventListeners() {
   });
 
   el.btnImmersionLangNb?.addEventListener("click", () => {
+    openImmersionLangModal(getActiveCourseLang(), true);
+  });
+  el.btnImmersionLangWrite?.addEventListener("click", () => {
     openImmersionLangModal(getActiveCourseLang(), true);
   });
   el.btnCloseImmersionLang?.addEventListener("click", closeImmersionLangModal);
@@ -7519,4 +7700,605 @@ function setupEventListeners() {
     renderRoadmap();
     showToast(t("saved_ok"), "ok", 1500);
   });
+}
+
+// =========================================================================
+// PRÁCTICA Y CORRECCIÓN DE ESCRITURA LIBRE (MULTIMODAL GEMINI)
+// =========================================================================
+
+function getWritingMistakesKey(courseLang) {
+  const code = String(courseLang || getActiveCourseLang() || "en").slice(0, 2).toLowerCase();
+  return `lc_writing_mistakes_${code}`;
+}
+
+function loadRecentWritingMistakes(courseLang) {
+  try {
+    const raw = JSON.parse(localStorage.getItem(getWritingMistakesKey(courseLang)) || "[]");
+    if (!Array.isArray(raw)) return [];
+    return raw
+      .map(x => String(x || "").trim())
+      .filter(Boolean)
+      .slice(-5);
+  } catch {
+    return [];
+  }
+}
+
+function saveRecentWritingMistakes(courseLang, newTags = []) {
+  if (!Array.isArray(newTags) || !newTags.length) return;
+  const sanitizeTag = (tag) => String(tag || "")
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9_ -]/g, "")
+    .replace(/[\s-]+/g, "_")
+    .replace(/_+/g, "_")
+    .replace(/^_|_$/g, "")
+    .slice(0, 48);
+
+  const cleanedNew = newTags.map(sanitizeTag).filter(Boolean);
+  if (!cleanedNew.length) return;
+
+  const prev = loadRecentWritingMistakes(courseLang);
+  const merged = [...prev];
+  cleanedNew.forEach(tag => {
+    const idx = merged.indexOf(tag);
+    if (idx !== -1) merged.splice(idx, 1);
+    merged.push(tag);
+  });
+  const finalTags = merged.slice(-5);
+  try {
+    localStorage.setItem(getWritingMistakesKey(courseLang), JSON.stringify(finalTags));
+  } catch { /* quota */ }
+}
+
+function countWritingWords(text = "") {
+  const clean = String(text || "").trim();
+  if (!clean) return 0;
+  try {
+    const matches = clean.match(/\p{L}[\p{L}\p{N}'’-]*/gu);
+    return matches ? matches.length : clean.split(/\s+/).filter(Boolean).length;
+  } catch {
+    return clean.split(/\s+/).filter(Boolean).length;
+  }
+}
+
+function formatWritingWordCount(n) {
+  const abs = Math.abs(Number(n) || 0);
+  if (abs === 1) return t("write_words_one", { n: abs });
+  if (state.uiLang === "cs" && abs >= 2 && abs <= 4) return t("write_words_few", { n: abs });
+  return t("write_words_many", { n: abs });
+}
+
+function updateWritingWordCountUI() {
+  if (!el.writeWordCount || !el.writeInput) return;
+  const count = countWritingWords(el.writeInput.value);
+  el.writeWordCount.textContent = formatWritingWordCount(count);
+  const hasContent = Boolean(el.writeInput.value.trim() || state.writing.photoBase64 || state.writing.lastResult);
+  el.btnWriteClear?.classList.toggle("hidden", !hasContent);
+}
+
+function clearWritingError() {
+  if (!el.writeErrorBanner) return;
+  el.writeErrorBanner.textContent = "";
+  el.writeErrorBanner.classList.add("hidden");
+}
+
+function showWritingError(msg) {
+  if (!el.writeErrorBanner) return;
+  el.writeErrorBanner.textContent = msg;
+  el.writeErrorBanner.classList.remove("hidden");
+}
+
+function clearWritingPhoto() {
+  state.writing.photoBase64 = "";
+  state.writing.photoMime = "";
+  state.writing.photoDataUrl = "";
+  state.writing.photoKb = 0;
+  if (el.writePhotoInput) el.writePhotoInput.value = "";
+  if (el.writePhotoThumb) el.writePhotoThumb.removeAttribute("src");
+  if (el.writePhotoMeta) el.writePhotoMeta.textContent = "";
+  el.writePhotoPreviewWrap?.classList.add("hidden");
+  updateWritingWordCountUI();
+}
+
+function setWritingSubmitting(loading) {
+  state.writing.isSubmitting = Boolean(loading);
+  if (!el.btnWriteSubmit) return;
+  el.btnWriteSubmit.disabled = state.writing.isSubmitting;
+  el.btnWriteSubmit.classList.toggle("is-loading", state.writing.isSubmitting);
+  if (state.writing.isSubmitting) {
+    el.btnWriteSubmit.innerHTML = `${icon("loader", "ui-icon-sm spin-icon")}<span>${escapeHtml(t("write_btn_loading"))}</span>`;
+  } else {
+    el.btnWriteSubmit.innerHTML = `<span id="write-submit-label">${escapeHtml(t("write_btn_correct"))}</span>`;
+    el.writeSubmitLabel = document.getElementById("write-submit-label");
+  }
+}
+
+function syncWritingViewUI() {
+  if (!el.writeInput) return;
+  const courseLang = getActiveCourseLang();
+  const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const courseDisplayName = COURSE_LANG_NAMES[courseLang]?.[state.uiLang]
+    || getLocalizedCourseName(state.course)
+    || courseLang.toUpperCase();
+
+  el.writeInput.setAttribute("lang", courseCode);
+  el.writeInput.placeholder = t("write_placeholder", { lang: courseDisplayName });
+
+  if (el.writeTargetPill) {
+    el.writeTargetPill.innerHTML = `${courseFlagSvg(courseLang)}<span>${escapeHtml(courseDisplayName)}</span>`;
+  }
+
+  syncDiacriticsBar(el.writeDiacriticsBar, el.writeInput, courseCode);
+
+  if (state.writing.photoBase64 && el.writePhotoMeta) {
+    el.writePhotoMeta.textContent = t("write_photo_ready", { kb: state.writing.photoKb });
+  }
+
+  if (!state.writing.isSubmitting && el.btnWriteSubmit) {
+    el.btnWriteSubmit.innerHTML = `<span id="write-submit-label">${escapeHtml(t("write_btn_correct"))}</span>`;
+    el.writeSubmitLabel = document.getElementById("write-submit-label");
+  }
+
+  updateWritingWordCountUI();
+
+  if (state.writing.lastResult && state.writing.lastCourseLang === courseLang) {
+    renderWritingResult(state.writing.lastResult);
+  }
+}
+
+function onWritingCourseChanged() {
+  const courseLang = getActiveCourseLang();
+  if (state.writing.lastCourseLang && state.writing.lastCourseLang !== courseLang) {
+    state.writing.lastResult = null;
+    if (el.writeResultArea) {
+      el.writeResultArea.innerHTML = "";
+      el.writeResultArea.classList.add("hidden");
+    }
+    clearWritingError();
+  }
+  state.writing.lastCourseLang = courseLang;
+  syncWritingViewUI();
+}
+
+function compressImageForGemini(file, maxSide = 1200, quality = 0.75) {
+  return new Promise((resolve, reject) => {
+    const objUrl = URL.createObjectURL(file);
+    const img = new Image();
+    img.onload = () => {
+      try {
+        const srcW = img.naturalWidth || img.width || 1;
+        const srcH = img.naturalHeight || img.height || 1;
+        const scale = Math.min(1, maxSide / Math.max(srcW, srcH));
+        const dstW = Math.max(1, Math.round(srcW * scale));
+        const dstH = Math.max(1, Math.round(srcH * scale));
+
+        const canvas = document.createElement("canvas");
+        canvas.width = dstW;
+        canvas.height = dstH;
+        const ctx = canvas.getContext("2d");
+        if (!ctx) throw new Error("Canvas context unavailable");
+        ctx.fillStyle = "#FFFFFF";
+        ctx.fillRect(0, 0, dstW, dstH);
+        ctx.drawImage(img, 0, 0, dstW, dstH);
+
+        const dataUrl = canvas.toDataURL("image/jpeg", quality);
+        const base64 = dataUrl.replace(/^data:image\/jpeg;base64,/, "");
+        const kb = Math.max(1, Math.round((base64.length * 3) / 4 / 1024));
+        URL.revokeObjectURL(objUrl);
+        resolve({ base64, mimeType: "image/jpeg", dataUrl, kb, width: dstW, height: dstH });
+      } catch (err) {
+        URL.revokeObjectURL(objUrl);
+        reject(err);
+      }
+    };
+    img.onerror = () => {
+      URL.revokeObjectURL(objUrl);
+      reject(new Error("Image decode error"));
+    };
+    img.src = objUrl;
+  });
+}
+
+function parseGeminiJsonResponse(rawText = "") {
+  const stripped = String(rawText || "").trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+  let parsed = null;
+  try {
+    parsed = JSON.parse(stripped);
+  } catch {
+    const start = stripped.indexOf("{");
+    const end = stripped.lastIndexOf("}");
+    if (start !== -1 && end > start) {
+      parsed = JSON.parse(stripped.slice(start, end + 1));
+    } else {
+      throw new Error("Invalid JSON response");
+    }
+  }
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new Error("Unexpected JSON structure");
+  }
+
+  const normalizeCat = (cat) => {
+    const c = String(cat || "").trim().toLowerCase();
+    if (c.includes("calqu") || c.includes("calco") || c.includes("kalk")) return "calque";
+    if (c.includes("synta") || c.includes("order") || c.includes("slovosled")) return "syntax";
+    return "grammar";
+  };
+
+  const rawCorrections = Array.isArray(parsed.corrections) ? parsed.corrections : [];
+  const corrections = rawCorrections
+    .filter(item => item && typeof item === "object" && (item.original || item.fixed || item.explanation))
+    .map(item => ({
+      category: normalizeCat(item.category),
+      original: String(item.original || "").trim(),
+      fixed: String(item.fixed || "").trim(),
+      explanation: String(item.explanation || "").trim()
+    }));
+
+  const rawStrengths = Array.isArray(parsed.strengths) ? parsed.strengths : [];
+  const strengths = rawStrengths.map(s => String(s || "").trim()).filter(Boolean);
+
+  const rawTags = Array.isArray(parsed.mistake_tags) ? parsed.mistake_tags : [];
+  const mistakeTags = rawTags.map(tag => String(tag || "").trim()).filter(Boolean).slice(0, 4);
+
+  const levelMatch = String(parsed.detected_level || "").toUpperCase().match(/\b(A1|A2|B1|B2|C1|C2)\b/);
+  return {
+    transcribed_text: String(parsed.transcribed_text || "").trim(),
+    detected_level: levelMatch ? levelMatch[1] : (String(parsed.detected_level || "").trim() || "A2"),
+    strengths,
+    corrections,
+    polished_version: String(parsed.polished_version || "").trim(),
+    mistake_tags: mistakeTags
+  };
+}
+
+function buildWritingCorrectionPrompt({
+  targetLangCode,
+  targetLangName,
+  nativeLangCode,
+  nativeLangName,
+  userLevel,
+  recentMistakes,
+  userText,
+  hasImage
+}) {
+  const hiddenParams = {
+    target_language: `${targetLangCode} (${targetLangName})`,
+    native_language: `${nativeLangCode} (${nativeLangName})`,
+    user_level: userLevel,
+    recent_mistakes: recentMistakes
+  };
+
+  const inputSection = hasImage
+    ? (userText
+      ? `The student attached a handwritten photo AND wrote the following text:\n"""\n${userText}\n"""\nTranscribe the handwritten text in the image into "transcribed_text", and evaluate the complete submission (photo + text).`
+      : `The student attached a handwritten photo in ${targetLangName}. First transcribe it accurately into "transcribed_text", then evaluate and polish it.`)
+    : `Student text in ${targetLangName}:\n"""\n${userText}\n"""\nThere is no image attached, so set "transcribed_text" to "".`;
+
+  return `You are an encouraging, sharp language tutor for Luilingo.
+Hidden pedagogical parameters:
+${JSON.stringify(hiddenParams, null, 2)}
+
+Instructions:
+1. Write ALL feedback ("strengths" and every "explanation") in natural ${nativeLangName}, addressing the student directly in 2nd person, without heavy linguistic jargon.
+2. Keep "transcribed_text", "original", "fixed", and "polished_version" strictly in ${targetLangName}.
+3. Level calibration:
+   - If "user_level" is "auto", infer the student's real CEFR level ("A1", "A2", "B1", "B2", or "C1") in "detected_level".
+   - Otherwise, use "${userLevel}" as the target benchmark in "detected_level".
+4. "strengths": give 2 or 3 concrete things the student did well for their level. Check "recent_mistakes": if the student used a structure related to one of those past tags and got it right this time, celebrate that improvement explicitly in "strengths".
+5. "corrections": list the most helpful corrections (prioritizing naturalness and real impact). Each "category" MUST be exactly one of: "calque" (literal translation from ${nativeLangName}), "syntax" (word order / phrasing), or "grammar" (conjugation, declension, agreement, articles, diacritics/spelling).
+6. "polished_version": rewrite the full text in ${targetLangName} keeping the student's exact voice, tone, and intent, elevating it naturally by one step proportional to "detected_level" (do not turn an A2 diary entry into C2 literature).
+7. "mistake_tags": return 2 to 4 short snake_case tags summarizing the main mistakes in this text (e.g. "word_order", "missing_diacritics", "verb_preposition"), or [] if there are no mistakes.
+8. Return ONLY strict valid JSON (no markdown fences, no commentary outside JSON) with this exact schema:
+{
+  "transcribed_text": "",
+  "detected_level": "A2",
+  "strengths": ["..."],
+  "corrections": [
+    {
+      "category": "calque | syntax | grammar",
+      "original": "...",
+      "fixed": "...",
+      "explanation": "..."
+    }
+  ],
+  "polished_version": "...",
+  "mistake_tags": ["..."]
+}
+
+${inputSection}`;
+}
+
+async function requestWritingCorrection(parts) {
+  const primaryModel = state.aiModel || "gemini-3.5-flash-lite";
+  const fallbackModels = ["gemini-3.5-flash-lite", "gemini-3.8-flash"].filter(m => m !== primaryModel);
+  const candidates = [primaryModel, ...fallbackModels];
+
+  const attemptCall = async (model, useMimeType) => {
+    const url = getGeminiUrl(model);
+    const generationConfig = { temperature: 0.35 };
+    if (useMimeType) generationConfig.responseMimeType = "application/json";
+
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts }],
+        generationConfig
+      })
+    });
+    if (!res.ok) {
+      const err = new Error(`HTTP ${res.status}`);
+      err.status = res.status;
+      throw err;
+    }
+    const data = await res.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    if (!rawText.trim()) {
+      const err = new Error("Empty model response");
+      err.status = 502;
+      throw err;
+    }
+    return parseGeminiJsonResponse(rawText);
+  };
+
+  let lastErr = null;
+  for (const model of candidates) {
+    try {
+      return await attemptCall(model, true);
+    } catch (err) {
+      lastErr = err;
+      if (err?.status === 400) {
+        try {
+          return await attemptCall(model, false);
+        } catch (err2) {
+          lastErr = err2;
+        }
+      }
+      if (err?.status === 429 || err?.status === 503 || err?.status === 404) {
+        continue;
+      }
+      break;
+    }
+  }
+  throw lastErr || new Error("Writing correction failed");
+}
+
+function getWritingCategoryMeta(cat) {
+  if (cat === "calque") return { cls: "write-cat-calque", label: t("write_cat_calque") };
+  if (cat === "syntax") return { cls: "write-cat-syntax", label: t("write_cat_syntax") };
+  return { cls: "write-cat-grammar", label: t("write_cat_grammar") };
+}
+
+function renderWritingResult(resData) {
+  if (!el.writeResultArea || !resData) return;
+  const courseCode = state.course?.idioma_codigo || UI_LANG_META[getActiveCourseLang()]?.tts || "en-GB";
+
+  const transcribedHtml = resData.transcribed_text
+    ? `
+      <div class="write-res-card">
+        <div class="write-res-header">
+          <h3 class="write-res-title">${icon("file_text", "ui-icon-sm")}<span>${escapeHtml(t("write_transcribed_title"))}</span></h3>
+        </div>
+        <p class="write-transcribed-text" lang="${escapeHtml(courseCode)}">${escapeHtml(resData.transcribed_text)}</p>
+      </div>
+    `
+    : "";
+
+  const strengthsHtml = resData.strengths.length
+    ? `
+      <div class="write-res-card write-strengths-card">
+        <div class="write-res-header">
+          <h3 class="write-res-title write-strengths-title">${icon("check_circle", "ui-icon-sm")}<span>${escapeHtml(t("write_strengths_title"))}</span></h3>
+          <span class="write-level-badge">${escapeHtml(t("write_detected_level", { level: resData.detected_level }))}</span>
+        </div>
+        <ul class="write-strengths-list">
+          ${resData.strengths.map(s => `<li>${escapeHtml(s)}</li>`).join("")}
+        </ul>
+      </div>
+    `
+    : `
+      <div class="write-res-card">
+        <div class="write-res-header">
+          <span class="write-level-badge">${escapeHtml(t("write_detected_level", { level: resData.detected_level }))}</span>
+        </div>
+      </div>
+    `;
+
+  const correctionsBody = resData.corrections.length
+    ? `<div class="write-corrections-list">
+        ${resData.corrections.map(c => {
+          const meta = getWritingCategoryMeta(c.category);
+          return `
+            <div class="write-corr-item">
+              <div class="write-corr-top">
+                <span class="write-cat-badge ${meta.cls}">${escapeHtml(meta.label)}</span>
+              </div>
+              ${(c.original || c.fixed) ? `
+                <div class="write-diff-row" lang="${escapeHtml(courseCode)}">
+                  ${c.original ? `<span class="write-orig-frag">${escapeHtml(c.original)}</span>` : ""}
+                  ${(c.original && c.fixed) ? `<span class="write-arrow" aria-hidden="true">→</span>` : ""}
+                  ${c.fixed ? `<span class="write-fixed-frag">${escapeHtml(c.fixed)}</span>` : ""}
+                </div>
+              ` : ""}
+              ${c.explanation ? `<p class="write-corr-expl">${escapeHtml(c.explanation)}</p>` : ""}
+            </div>
+          `;
+        }).join("")}
+      </div>`
+    : `<p class="write-no-errors">${escapeHtml(t("write_no_errors"))}</p>`;
+
+  const correctionsHtml = `
+    <div class="write-res-card">
+      <div class="write-res-header">
+        <h3 class="write-res-title">${icon("spark", "ui-icon-sm")}<span>${escapeHtml(t("write_corrections_title"))}</span></h3>
+      </div>
+      ${correctionsBody}
+    </div>
+  `;
+
+  const polishedHtml = resData.polished_version
+    ? `
+      <div class="write-res-card write-polished-card">
+        <div class="write-res-header">
+          <h3 class="write-res-title">${icon("award", "ui-icon-sm")}<span>${escapeHtml(t("write_polished_title"))}</span></h3>
+        </div>
+        <p class="write-polished-text" lang="${escapeHtml(courseCode)}">${escapeHtml(resData.polished_version)}</p>
+        <div class="write-polished-actions">
+          <button type="button" class="pill-btn" data-write-speak="normal">
+            ${icon("speaker", "ui-icon-xs")}<span>${escapeHtml(t("btn_listen"))}</span>
+          </button>
+          <button type="button" class="pill-btn" data-write-speak="slow">
+            ${icon("slow", "ui-icon-xs")}<span>${escapeHtml(t("btn_slow"))}</span>
+          </button>
+          <button type="button" class="pill-btn" data-write-copy="1">
+            ${icon("copy", "ui-icon-xs")}<span>${escapeHtml(t("write_btn_copy"))}</span>
+          </button>
+        </div>
+      </div>
+    `
+    : "";
+
+  el.writeResultArea.innerHTML = `${transcribedHtml}${strengthsHtml}${correctionsHtml}${polishedHtml}`;
+  el.writeResultArea.classList.remove("hidden");
+
+  el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", () => {
+    speakCustom(resData.polished_version, courseCode, 0.96);
+  });
+  el.writeResultArea.querySelector("[data-write-speak='slow']")?.addEventListener("click", () => {
+    speakCustom(resData.polished_version, courseCode, 0.72);
+  });
+  el.writeResultArea.querySelector("[data-write-copy='1']")?.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(resData.polished_version);
+      showToast(t("write_copied"), "ok", 1600);
+    } catch {
+      showToast(t("write_copied"), "info", 1400);
+    }
+  });
+}
+
+async function handleWritingSubmit() {
+  if (state.writing.isSubmitting) return;
+  clearWritingError();
+
+  const userText = (el.writeInput?.value || "").trim();
+  const hasImage = Boolean(state.writing.photoBase64);
+  if (!userText && !hasImage) {
+    showWritingError(t("write_empty_warn"));
+    el.writeInput?.focus();
+    return;
+  }
+
+  if (!navigator.onLine) {
+    showWritingError(t("write_err_network"));
+    return;
+  }
+
+  const courseLang = getActiveCourseLang();
+  const nativeLang = getEffectiveContentLang();
+  const targetLangName = UI_LANG_META[courseLang]?.name || state.course?.idioma_nombre || courseLang;
+  const nativeLangName = UI_LANG_META[nativeLang]?.name || "Spanish";
+  const userLevel = el.writeLevelSelect?.value || "auto";
+  const recentMistakes = loadRecentWritingMistakes(courseLang);
+
+  const prompt = buildWritingCorrectionPrompt({
+    targetLangCode: courseLang,
+    targetLangName,
+    nativeLangCode: nativeLang,
+    nativeLangName,
+    userLevel,
+    recentMistakes,
+    userText,
+    hasImage
+  });
+
+  const parts = [{ text: prompt }];
+  if (hasImage) {
+    parts.push({
+      inlineData: {
+        mimeType: state.writing.photoMime || "image/jpeg",
+        data: state.writing.photoBase64
+      }
+    });
+  }
+
+  setWritingSubmitting(true);
+  try {
+    const result = await requestWritingCorrection(parts);
+    state.writing.lastResult = result;
+    state.writing.lastCourseLang = courseLang;
+    saveRecentWritingMistakes(courseLang, result.mistake_tags);
+    renderWritingResult(result);
+    updateWritingWordCountUI();
+    el.writeResultArea?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+  } catch (err) {
+    if (!navigator.onLine || err instanceof TypeError) {
+      showWritingError(t("write_err_network"));
+    } else if (err?.status === 429) {
+      showWritingError(t("write_err_rate_limit"));
+    } else if (err?.status === 503) {
+      showWritingError(t("write_err_unavailable"));
+    } else {
+      showWritingError(t("write_err_generic"));
+    }
+  } finally {
+    setWritingSubmitting(false);
+  }
+}
+
+function setupWritingPractice() {
+  if (!el.writeInput) return;
+
+  el.writeInput.addEventListener("input", () => {
+    clearWritingError();
+    updateWritingWordCountUI();
+  });
+
+  el.writeInput.addEventListener("focus", () => ensureActiveInputVisible(el.writeInput));
+
+  el.btnWritePhoto?.addEventListener("click", () => {
+    el.writePhotoInput?.click();
+  });
+
+  el.writePhotoInput?.addEventListener("change", async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    clearWritingError();
+    if (el.writePhotoMeta) el.writePhotoMeta.textContent = t("write_photo_compressing");
+    el.writePhotoPreviewWrap?.classList.remove("hidden");
+    try {
+      const compressed = await compressImageForGemini(file, 1200, 0.75);
+      state.writing.photoBase64 = compressed.base64;
+      state.writing.photoMime = compressed.mimeType;
+      state.writing.photoDataUrl = compressed.dataUrl;
+      state.writing.photoKb = compressed.kb;
+      if (el.writePhotoThumb) el.writePhotoThumb.src = compressed.dataUrl;
+      if (el.writePhotoMeta) el.writePhotoMeta.textContent = t("write_photo_ready", { kb: compressed.kb });
+      updateWritingWordCountUI();
+    } catch {
+      clearWritingPhoto();
+      showWritingError(t("write_photo_error"));
+    }
+  });
+
+  el.btnWritePhotoRemove?.addEventListener("click", () => {
+    clearWritingPhoto();
+    clearWritingError();
+  });
+
+  el.btnWriteClear?.addEventListener("click", () => {
+    if (el.writeInput) el.writeInput.value = "";
+    clearWritingPhoto();
+    clearWritingError();
+    state.writing.lastResult = null;
+    if (el.writeResultArea) {
+      el.writeResultArea.innerHTML = "";
+      el.writeResultArea.classList.add("hidden");
+    }
+    updateWritingWordCountUI();
+  });
+
+  el.btnWriteSubmit?.addEventListener("click", handleWritingSubmit);
+  syncWritingViewUI();
 }

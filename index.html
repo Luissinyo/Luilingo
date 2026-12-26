@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=51" />
+  <link rel="stylesheet" href="styles.css?v=52" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -85,6 +85,15 @@
         </span>
         <span data-i18n="tab_notebook">Cuaderno</span>
         <span id="notebook-count" class="badge">0</span>
+      </button>
+      <button class="tab-btn" type="button" data-tab="write-view">
+        <span class="tab-icon" aria-hidden="true">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 20h9" />
+            <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z" />
+          </svg>
+        </span>
+        <span data-i18n="tab_write">Escribir</span>
       </button>
       <button class="tab-btn" type="button" data-tab="review-view">
         <span class="tab-icon" aria-hidden="true">
@@ -347,7 +356,83 @@
       </div>
     </section>
 
-    <!-- PESTAÑA 3: REPASO SRS -->
+    <!-- PESTAÑA 3: ESCRITURA LIBRE -->
+    <section id="write-view" class="tab-content">
+      <div id="write-immersion-bar" class="immersion-bar hidden">
+        <button id="btn-immersion-lang-write" class="pill-btn immersion-badge-btn" type="button"></button>
+      </div>
+
+      <div class="write-composer-card">
+        <div class="write-header-row">
+          <div class="write-title-group">
+            <h2 class="write-title" data-i18n="write_title">Escritura libre</h2>
+            <span id="write-target-pill" class="write-target-pill"></span>
+          </div>
+          <label class="write-level-control" for="write-level-select">
+            <span class="write-level-label" data-i18n="write_level_label">Nivel</span>
+            <select id="write-level-select" class="write-level-select" aria-label="Nivel" data-i18n-aria="write_level_label">
+              <option value="auto" data-i18n="write_level_auto">Auto</option>
+              <option value="A1">A1</option>
+              <option value="A2">A2</option>
+              <option value="B1">B1</option>
+              <option value="B2">B2</option>
+              <option value="C1">C1</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="write-diacritics-bar" class="diacritics-bar hidden" role="toolbar"></div>
+
+        <textarea
+          id="write-input"
+          class="write-textarea"
+          rows="6"
+          autocomplete="off"
+          autocorrect="off"
+          spellcheck="false"
+          placeholder="Cuéntame algo de tu día o una anécdota..."
+        ></textarea>
+
+        <div id="write-photo-preview-wrap" class="write-photo-preview-wrap hidden">
+          <div class="write-photo-thumb-box">
+            <img id="write-photo-thumb" class="write-photo-thumb" alt="" />
+            <button id="btn-write-photo-remove" class="write-photo-remove-btn" type="button" title="Quitar foto" aria-label="Quitar foto" data-i18n-title="write_photo_remove" data-i18n-aria="write_photo_remove">
+              <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 6 6 18M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
+          <span id="write-photo-meta" class="write-photo-meta"></span>
+        </div>
+
+        <div class="write-toolbar-row">
+          <div class="write-tools-left">
+            <input type="file" id="write-photo-input" accept="image/*" class="hidden" />
+            <button id="btn-write-photo" class="pill-btn write-photo-btn" type="button" title="Subir foto manuscrita" aria-label="Subir foto manuscrita" data-i18n-title="write_photo_btn" data-i18n-aria="write_photo_btn">
+              <svg class="ui-icon ui-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" />
+                <circle cx="12" cy="13" r="3" />
+              </svg>
+              <span data-i18n="write_photo_short">Foto</span>
+            </button>
+            <button id="btn-write-clear" class="link-btn write-clear-btn hidden" type="button" data-i18n="write_clear">Limpiar</button>
+          </div>
+          <span id="write-word-count" class="write-word-count" aria-live="polite">0 palabras</span>
+        </div>
+
+        <div class="write-submit-row">
+          <button id="btn-write-submit" class="btn-primary full-btn write-submit-btn" type="button">
+            <span id="write-submit-label" data-i18n="write_btn_correct">Corregir</span>
+          </button>
+        </div>
+
+        <div id="write-error-banner" class="write-error-banner hidden" role="alert"></div>
+      </div>
+
+      <div id="write-result-area" class="write-result-area hidden"></div>
+    </section>
+
+    <!-- PESTAÑA 4: REPASO SRS -->
     <section id="review-view" class="tab-content">
       <div id="review-session-area"></div>
     </section>
@@ -544,6 +629,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=51"></script>
+  <script src="app.js?v=52"></script>
 </body>
 </html>
