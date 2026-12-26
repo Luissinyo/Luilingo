@@ -1398,7 +1398,8 @@ const el = {
 // =========================================================================
 
 function t(key, vars = {}) {
-  const dict = UI_STRINGS[state.uiLang] || UI_STRINGS.es;
+  const uiLang = getEffectiveUiLang();
+  const dict = UI_STRINGS[uiLang] || UI_STRINGS.es;
   let str = dict[key] || UI_STRINGS.es[key] || key;
   Object.entries(vars).forEach(([k, v]) => {
     str = str.replace(new RegExp(`\\{${k}\\}`, "g"), String(v));
@@ -1408,17 +1409,19 @@ function t(key, vars = {}) {
 
 function getLocalizedCourseName(courseObj) {
   if (!courseObj) return "";
+  const uiLang = getEffectiveUiLang();
   const id = (courseObj.id || courseObj.idioma_codigo || "").slice(0, 2).toLowerCase();
   const map = COURSE_LANG_NAMES[id];
-  if (map && map[state.uiLang]) return map[state.uiLang];
+  if (map && map[uiLang]) return map[uiLang];
   return courseObj.nombre || courseObj.idioma_nombre || "";
 }
 
 function getLocalizedNodeTitle(nodeMeta) {
   if (!nodeMeta) return "";
+  const uiLang = getEffectiveUiLang();
   const key = `node_${nodeMeta.rol || ""}`;
-  if (state.uiLang !== "es" && UI_STRINGS[state.uiLang]?.[key]) {
-    return UI_STRINGS[state.uiLang][key];
+  if (uiLang !== "es" && UI_STRINGS[uiLang]?.[key]) {
+    return UI_STRINGS[uiLang][key];
   }
   return nodeMeta.titulo || "";
 }
@@ -1458,7 +1461,7 @@ function saveContentDict(dict, lang = getEffectiveContentLang()) {
 
 function formatDays(n) {
   const num = Math.max(0, Number(n) || 0);
-  if (state.uiLang === "cs") {
+  if (getEffectiveUiLang() === "cs") {
     if (num === 1) return `${num} ${t("day_one")}`;
     if (num >= 2 && num <= 4) return `${num} ${t("day_few")}`;
     return `${num} ${t("day_many")}`;
@@ -1466,7 +1469,7 @@ function formatDays(n) {
   return `${num} ${num === 1 ? t("day_one") : t("day_many")}`;
 }
 
-function normalizeLocalizedText(text = "", lang = state.uiLang) {
+function normalizeLocalizedText(text = "", lang = getEffectiveUiLang()) {
   let out = String(text || "");
   if (lang === "cs") {
     out = out
@@ -1547,7 +1550,8 @@ function getActiveCourseLang(courseObj = null) {
   const src = courseObj || state.course || state.rawCourse;
   const fromCode = String(src?.idioma_codigo || "").split("-")[0].toLowerCase();
   if (fromCode) return fromCode;
-  const fromBase = String(state.activeCourseBase || "").split("/").pop().slice(0, 2).toLowerCase();
+  const baseDir = state.activeCourseBase || localStorage.getItem("lc_active_course_dir") || "";
+  const fromBase = String(baseDir).replace(/\/$/, "").split("/").pop().slice(0, 2).toLowerCase();
   return fromBase || "en";
 }
 
@@ -1577,6 +1581,12 @@ function getEffectiveContentLang(courseObj = null) {
   const chosen = getSavedImmersionLang(courseLang);
   if (chosen) return chosen;
   return "es";
+}
+
+function getEffectiveUiLang(courseObj = null) {
+  const courseLang = getActiveCourseLang(courseObj);
+  if (state.uiLang === courseLang) return getEffectiveContentLang(courseObj);
+  return state.uiLang;
 }
 
 function trContent(text = "") {
@@ -2040,7 +2050,7 @@ function refreshCourseSelectorLabels() {
 }
 
 function applyTranslations() {
-  document.documentElement.lang = state.uiLang;
+  document.documentElement.lang = getEffectiveUiLang();
   document.querySelectorAll("[data-i18n]").forEach(node => {
     node.textContent = t(node.dataset.i18n);
   });
@@ -2204,7 +2214,7 @@ async function clearCacheAndReload() {
 }
 
 document.addEventListener("DOMContentLoaded", async () => {
-  state.contentDict = loadContentDict(state.uiLang);
+  state.contentDict = loadContentDict(getEffectiveContentLang());
   applyTheme(state.uiTheme);
   applyTranslations();
 
@@ -2414,11 +2424,14 @@ function openImmersionLangModal(courseLang = getActiveCourseLang(), isChangeMode
       closeImmersionLangModal();
       await refreshActiveCourseLocalization();
       await syncAllVisibleTranslations(true);
+      applyTranslations();
+      updateCourseIdentityUI();
       updateImmersionBadgeUI();
       renderRoadmap();
       renderNotebook();
       renderSRSView(false);
       syncWritingViewUI();
+      renderStreakCalendar();
     });
   });
 
@@ -2534,12 +2547,14 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
     }
 
     populateVoiceSelector();
+    applyTranslations();
     updateBadges();
     updateImmersionBadgeUI();
     onWritingCourseChanged();
     renderNotebook();
     renderSRSView(true);
     renderRoadmap();
+    renderStreakCalendar();
     maybePromptImmersionLang();
 
     const loadedBase = state.activeCourseBase;
@@ -2805,8 +2820,9 @@ function renderStreakCalendar() {
   if (titleEl) titleEl.textContent = t("streak_title", { days: formatDays(daily.streak) });
   if (bestEl) bestEl.textContent = t("streak_best", { days: formatDays(daily.bestStreak) });
 
+  const uiLang = getEffectiveUiLang();
   const localeMap = { es: "es-ES", en: "en-US", fr: "fr-FR", cs: "cs-CZ" };
-  const locale = localeMap[state.uiLang] || "es-ES";
+  const locale = localeMap[uiLang] || "es-ES";
   const year = streakCalViewDate.getFullYear();
   const month = streakCalViewDate.getMonth();
 
@@ -2815,7 +2831,7 @@ function renderStreakCalendar() {
     monthLabelEl.textContent = rawMonth.charAt(0).toUpperCase() + rawMonth.slice(1);
   }
 
-  const labels = WEEK_DAY_LABELS[state.uiLang] || WEEK_DAY_LABELS.es;
+  const labels = WEEK_DAY_LABELS[uiLang] || WEEK_DAY_LABELS.es;
   if (weekdaysEl) {
     weekdaysEl.innerHTML = labels.map(l => `<span>${escapeHtml(l)}</span>`).join("");
   }
@@ -2866,7 +2882,7 @@ function closeStreakModal() {
 }
 
 function renderWeekStreakHtml(daysMap = {}) {
-  const labels = WEEK_DAY_LABELS[state.uiLang] || WEEK_DAY_LABELS.es;
+  const labels = WEEK_DAY_LABELS[getEffectiveUiLang()] || WEEK_DAY_LABELS.es;
   const now = new Date();
   const todayKey = getTodayKey();
   const dayOfWeek = (now.getDay() + 6) % 7;
@@ -5713,7 +5729,7 @@ function syncDiacriticsBar(barEl, inputEl, langCodeOrBool) {
     return;
   }
   barEl.classList.remove("hidden");
-  const langLabel = COURSE_LANG_NAMES[baseLang]?.[state.uiLang] || baseLang.toUpperCase();
+  const langLabel = COURSE_LANG_NAMES[baseLang]?.[getEffectiveUiLang()] || baseLang.toUpperCase();
   barEl.setAttribute("aria-label", t("diacritics_aria", { lang: langLabel }));
 
   if (barEl.dataset.builtLang !== baseLang) {
@@ -6005,7 +6021,7 @@ function renderCurrentExercise() {
   } else if (rawEx.tipo === "traduccion_lectura") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_translate"), state.isRetryPass ? "tag-retry" : "tag-audio");
     const supportLang = getEffectiveContentLang();
-    const supportLangName = COURSE_LANG_NAMES[supportLang]?.[state.uiLang] || supportLang.toUpperCase();
+    const supportLangName = COURSE_LANG_NAMES[supportLang]?.[getEffectiveUiLang()] || supportLang.toUpperCase();
     el.exercisePrompt.textContent = isImmersionMode()
       ? t("prompt_translate_to", { lang: supportLangName })
       : t("prompt_translate_base");
@@ -6600,7 +6616,7 @@ async function checkAnswer() {
   const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput);
   const matchingCandidates = candidates.filter(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
   const matchedCandidate = matchingCandidates.sort((a, b) => countDiacriticMismatches(rawInput, a) - countDiacriticMismatches(rawInput, b))[0];
-  const answerLang = isToUiLang ? (UI_LANG_META[state.uiLang]?.tts || "es-ES") : state.course.idioma_codigo;
+  const answerLang = isToUiLang ? (UI_LANG_META[getEffectiveContentLang()]?.tts || "es-ES") : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
   el.speechInputArea.classList.add("hidden");
@@ -7788,7 +7804,7 @@ function setupEventListeners() {
     updateAiButtonUI();
     el.aiModal.classList.add("hidden");
 
-    if (state.uiLang !== "es" && hasAI()) {
+    if (getEffectiveContentLang() !== "es" && hasAI()) {
       showToast(t("translating_content"), "info", 2200);
       await syncAllVisibleTranslations(false);
       renderRoadmap();
@@ -7931,7 +7947,7 @@ function countWritingWords(text = "") {
 function formatWritingWordCount(n) {
   const abs = Math.abs(Number(n) || 0);
   if (abs === 1) return t("write_words_one", { n: abs });
-  if (state.uiLang === "cs" && abs >= 2 && abs <= 4) return t("write_words_few", { n: abs });
+  if (getEffectiveUiLang() === "cs" && abs >= 2 && abs <= 4) return t("write_words_few", { n: abs });
   return t("write_words_many", { n: abs });
 }
 
@@ -8008,7 +8024,7 @@ function syncWritingViewUI() {
   if (!el.writeInput) return;
   const courseLang = getActiveCourseLang();
   const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
-  const courseDisplayName = COURSE_LANG_NAMES[courseLang]?.[state.uiLang]
+  const courseDisplayName = COURSE_LANG_NAMES[courseLang]?.[getEffectiveUiLang()]
     || getLocalizedCourseName(state.course)
     || courseLang.toUpperCase();
 
@@ -8441,7 +8457,7 @@ function deleteWritingHistoryEntry(courseLang, entryId) {
 function formatWritingHistoryDate(ts) {
   const localeMap = { es: "es-ES", en: "en-GB", fr: "fr-FR", cs: "cs-CZ" };
   try {
-    return new Intl.DateTimeFormat(localeMap[state.uiLang] || "es-ES", {
+    return new Intl.DateTimeFormat(localeMap[getEffectiveUiLang()] || "es-ES", {
       day: "2-digit",
       month: "short",
       hour: "2-digit",
