@@ -338,6 +338,14 @@ def validar_overlay_unidad(original: dict, overlay: dict) -> list[str]:
                         errores.append(
                             f"verbos[{i}].formas: esperados {len(orig_f)}, recibidos {len(ov_f) if isinstance(ov_f, list) else 'N/A'}."
                         )
+                    else:
+                        for j, (ofrm, ov_frm) in enumerate(zip(orig_f, ov_f)):
+                            orig_ej = str(ofrm.get("ejemplo") or "").strip() if isinstance(ofrm, dict) else ""
+                            ov_ej = str(ov_frm.get("ejemplo_es") or "").strip() if isinstance(ov_frm, dict) else ""
+                            if orig_ej and not ov_ej:
+                                errores.append(f"verbos[{i}].formas[{j}].ejemplo_es vacío.")
+                            elif orig_ej and ov_ej.lower() == orig_ej.lower() and len(orig_ej.split()) >= 2:
+                                errores.append(f"verbos[{i}].formas[{j}].ejemplo_es sin traducir ('{ov_ej}').")
 
     orig_rafagas = original.get("rafagas")
     if isinstance(orig_rafagas, list):

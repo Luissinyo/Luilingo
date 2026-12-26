@@ -872,7 +872,7 @@ REGLAS CRÍTICAS DE CALIDAD:
 2. IDIOMA ESTRICTO POR CAMPO (NUNCA INVERTIR): "objetivo", "ejemplo", "solucion", "nativa", "version_nativa" y "ejemplo_nativo" van SIEMPRE en {cfg['nombre']}. "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" y "ejemplo_nativo_es" van SIEMPRE en español natural (sin notas entre paréntesis como "(primitivo)" o "(literal)").
 3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera 18-20 palabras/expresiones NUEVAS y específicas en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo específico o conector para poder formar frases naturales.
 4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
-5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español).
+5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español). Mantén SIEMPRE el mismo patrón sintáctico y semántico en todas las personas de cada tabla (p. ej. verbo + preposición/lugar, verbo + objeto o verbo + adjetivo), sin mezclar categorías distintas; PERO aplica siempre la concordancia gramatical obligatoria de género, número, reflexivos, casos y pronombres en cada persona (p. ej. "Soy estudiante / Somos estudiantes", "Je suis prêt / Nous sommes prêts", "Jsem připravený / Jsme připravení", "Me llamo Luis / Te llamas Ana"), sin forzar nunca una copia literal que rompa la gramática.
 6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN ESPAÑOL), "es_alt" (1-2 variantes EN ESPAÑOL), "nota" (EN ESPAÑOL), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL ESPAÑOL de "nativa", o "" si "nativa" está vacía).
 7. En "ejercicios_verbo", incluye 5 huecos de conjugación ("frase_con_hueco" con "___", "infinitivo", "palabra_objetivo", "solucion" = frase completa EN {cfg['nombre']}, "solucion_es" = traducción completa AL ESPAÑOL).
 8. En "transformaciones", incluye 4 transformaciones claras (con "solucion_es" y "version_nativa_es" en español).
@@ -1135,6 +1135,88 @@ def validar_y_sanear_unidad(
     data.setdefault("teoria", {})
     data["teoria"].setdefault("reglas_bloque", [])
     return data, reparados
+
+
+PERSON_SLOT_PATTERNS = {
+    "1sg": re.compile(r"\b(yo|i|je|j'|já)\b", re.IGNORECASE),
+    "2sg": re.compile(r"\b(tú|tu|ty|you(?!\s*pl\b))\b", re.IGNORECASE),
+    "3sg": re.compile(r"\b(él|ella|usted|he|she|it|il|elle|on|ona|ono)\b", re.IGNORECASE),
+    "1pl": re.compile(r"\b(nosotros|nosotras|we|nous|my)\b", re.IGNORECASE),
+    "3pl": re.compile(r"\b(ellos|ellas|ustedes|they|ils|elles|oni|ony)\b", re.IGNORECASE),
+}
+
+
+def auditar_tablas_verbos(unidad: dict, ufile_name: str, lang_dir: Path) -> list[str]:
+    """Valida cobertura mínima de personas en tablas de verbos y consistencia de overlays i18n."""
+    avisos: list[str] = []
+    verbos = unidad.get("verbos") or []
+    if not isinstance(verbos, list) or not verbos:
+        return avisos
+
+    for vi, vb in enumerate(verbos):
+        if not isinstance(vb, dict):
+            continue
+        inf = (vb.get("infinitivo") or f"verbos[{vi}]").strip()
+        formas = vb.get("formas") or []
+        if not isinstance(formas, list) or len(formas) < 3:
+            avisos.append(f"{ufile_name}: verbo '{inf}' con pocas formas ({len(formas) if isinstance(formas, list) else 0})")
+            continue
+
+        slots_vistos: set[str] = set()
+        for fi, frm in enumerate(formas):
+            persona = str((frm or {}).get("persona") or "").strip()
+            forma = str((frm or {}).get("forma") or "").strip()
+            ejemplo = str((frm or {}).get("ejemplo") or "").strip()
+            if not persona or not forma or not ejemplo:
+                avisos.append(f"{ufile_name}: '{inf}' forma[{fi}] incompleta (persona/forma/ejemplo)")
+            for slot, rx in PERSON_SLOT_PATTERNS.items():
+                if rx.search(persona):
+                    slots_vistos.add(slot)
+
+        # Si es una tabla conjugada completa (>=4 formas), avisa si faltan personas base clave
+        if len(formas) >= 4:
+            faltantes = [s for s in ("1sg", "2sg", "3sg") if s not in slots_vistos]
+            if faltantes:
+                avisos.append(f"{ufile_name}: '{inf}' sin persona(s) esperada(s) ({', '.join(faltantes)})")
+
+    # Comprueba consistencia de overlays existentes (en, fr, cs, es)
+    i18n_root = lang_dir / "i18n"
+    if i18n_root.is_dir():
+        for ov_lang_dir in sorted(p for p in i18n_root.iterdir() if p.is_dir()):
+            ov_path = ov_lang_dir / ufile_name
+            if not ov_path.exists():
+                continue
+            try:
+                ov = json.loads(ov_path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: JSON inválido ({exc})")
+                continue
+            ov_verbos = ov.get("verbos")
+            if not isinstance(ov_verbos, list) or len(ov_verbos) != len(verbos):
+                avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: verbos desalineados ({len(ov_verbos) if isinstance(ov_verbos, list) else 'N/A'} vs {len(verbos)})")
+                continue
+            for vi, (vb, ov_vb) in enumerate(zip(verbos, ov_verbos)):
+                inf = (vb.get("infinitivo") or f"verbos[{vi}]").strip()
+                orig_f = vb.get("formas") or []
+                ov_f = (ov_vb.get("formas") if isinstance(ov_vb, dict) else None) or []
+                if len(ov_f) != len(orig_f):
+                    avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: '{inf}' formas desalineadas ({len(ov_f)} vs {len(orig_f)})")
+                    continue
+                seen_tr: dict[str, str] = {}
+                for fi, (ofrm, ov_frm) in enumerate(zip(orig_f, ov_f)):
+                    orig_ej = str((ofrm or {}).get("ejemplo") or "").strip()
+                    ov_ej = str((ov_frm or {}).get("ejemplo_es") or "").strip()
+                    if orig_ej and not ov_ej:
+                        avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: '{inf}' forma[{fi}] sin ejemplo_es")
+                    elif orig_ej and ov_ej.lower() == orig_ej.lower() and len(orig_ej.split()) >= 2:
+                        avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: '{inf}' forma[{fi}] ejemplo sin traducir")
+                    elif orig_ej and ov_ej:
+                        low_tr = ov_ej.lower()
+                        if low_tr in seen_tr and seen_tr[low_tr].lower() != orig_ej.lower():
+                            avisos.append(f"{ufile_name} [{ov_lang_dir.name}]: '{inf}' traducción duplicada '{ov_ej}' para personas distintas")
+                        seen_tr[low_tr] = orig_ej
+
+    return avisos
 
 
 def reconstruir_indice_y_catalogo(cfg: dict, lang_dir: Path):
@@ -1412,6 +1494,7 @@ def main():
         sin_traducir = []
         avisos_diacriticos = []
         avisos_cobertura_i1 = []
+        avisos_verbos = []
         total_frases = 0
 
         # Léxico base conocido del motor (pronombres, artículos, preposiciones, stop_words, pistas)
@@ -1430,6 +1513,7 @@ def main():
 
         for ufile in archivos:
             u = json.loads(ufile.read_text(encoding="utf-8"))
+            avisos_verbos.extend(auditar_tablas_verbos(u, ufile.name, lang_dir))
             vocab_obj = set(cfg.get("pistas_idioma") or [])
             unit_known = set(known_cumulative)
 
@@ -1515,6 +1599,7 @@ def main():
         if diac_chars:
             print(f"   • [Warning] Diacríticos sospechosamente bajos ({cfg['id']}): {len(avisos_diacriticos)}" + (f" -> {avisos_diacriticos[:5]}" if avisos_diacriticos else ""))
         print(f"   • [Warning] Cobertura léxica i+1 (raíces no vistas): {len(avisos_cobertura_i1)}" + (f" -> {avisos_cobertura_i1[:5]}" if avisos_cobertura_i1 else ""))
+        print(f"   • [Warning] Tablas de verbos y consistencia de overlays: {len(avisos_verbos)}" + (f" -> {avisos_verbos[:5]}" if avisos_verbos else ""))
         reconstruir_indice_y_catalogo(cfg, lang_dir)
         if args.strict and (clozes_vocab_rotos or huecos_rotos or sin_traducir):
             sys.exit(1)
