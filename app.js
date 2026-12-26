@@ -223,6 +223,10 @@ const UI_STRINGS = {
     write_level_label: "Nivel",
     write_level_auto: "Auto",
     write_placeholder: "Escribe en {lang} sobre tu día, un plan o una anécdota...",
+    write_camera_btn: "Hacer foto con cámara",
+    write_camera_short: "Cámara",
+    write_gallery_btn: "Elegir foto de la galería",
+    write_gallery_short: "Galería",
     write_photo_btn: "Subir foto manuscrita",
     write_photo_short: "Foto",
     write_photo_remove: "Quitar foto",
@@ -438,6 +442,10 @@ const UI_STRINGS = {
     write_level_label: "Level",
     write_level_auto: "Auto",
     write_placeholder: "Write in {lang} about your day, a plan, or an anecdote...",
+    write_camera_btn: "Take a photo with camera",
+    write_camera_short: "Camera",
+    write_gallery_btn: "Choose photo from gallery",
+    write_gallery_short: "Gallery",
     write_photo_btn: "Upload handwritten photo",
     write_photo_short: "Photo",
     write_photo_remove: "Remove photo",
@@ -654,6 +662,10 @@ const UI_STRINGS = {
     write_level_label: "Úroveň",
     write_level_auto: "Auto",
     write_placeholder: "Napiš v jazyce {lang} o svém dni, plánu nebo zážitku...",
+    write_camera_btn: "Vyfotit fotoaparátem",
+    write_camera_short: "Fotoaparát",
+    write_gallery_btn: "Vybrat fotku z galerie",
+    write_gallery_short: "Galerie",
     write_photo_btn: "Nahrát fotku rukopisu",
     write_photo_short: "Fotka",
     write_photo_remove: "Odebrat fotku",
@@ -869,6 +881,10 @@ const UI_STRINGS = {
     write_level_label: "Niveau",
     write_level_auto: "Auto",
     write_placeholder: "Écris en {lang} sur ta journée, un projet ou une anecdote...",
+    write_camera_btn: "Prendre une photo",
+    write_camera_short: "Caméra",
+    write_gallery_btn: "Choisir dans la galerie",
+    write_gallery_short: "Galerie",
     write_photo_btn: "Importer une photo manuscrite",
     write_photo_short: "Photo",
     write_photo_remove: "Retirer la photo",
@@ -1272,6 +1288,8 @@ const el = {
   writeLevelSelect: document.getElementById("write-level-select"),
   writeDiacriticsBar: document.getElementById("write-diacritics-bar"),
   writeInput: document.getElementById("write-input"),
+  writeCameraInput: document.getElementById("write-camera-input"),
+  btnWriteCamera: document.getElementById("btn-write-camera"),
   writePhotoInput: document.getElementById("write-photo-input"),
   btnWritePhoto: document.getElementById("btn-write-photo"),
   writePhotoPreviewWrap: document.getElementById("write-photo-preview-wrap"),
@@ -7794,6 +7812,7 @@ function clearWritingPhoto() {
   state.writing.photoMime = "";
   state.writing.photoDataUrl = "";
   state.writing.photoKb = 0;
+  if (el.writeCameraInput) el.writeCameraInput.value = "";
   if (el.writePhotoInput) el.writePhotoInput.value = "";
   if (el.writePhotoThumb) el.writePhotoThumb.removeAttribute("src");
   if (el.writePhotoMeta) el.writePhotoMeta.textContent = "";
@@ -8257,12 +8276,7 @@ function setupWritingPractice() {
 
   el.writeInput.addEventListener("focus", () => ensureActiveInputVisible(el.writeInput));
 
-  el.btnWritePhoto?.addEventListener("click", () => {
-    el.writePhotoInput?.click();
-  });
-
-  el.writePhotoInput?.addEventListener("change", async (e) => {
-    const file = e.target.files?.[0];
+  const handleWritingPhotoFile = async (file) => {
     if (!file) return;
     clearWritingError();
     if (el.writePhotoMeta) el.writePhotoMeta.textContent = t("write_photo_compressing");
@@ -8280,6 +8294,24 @@ function setupWritingPractice() {
       clearWritingPhoto();
       showWritingError(t("write_photo_error"));
     }
+  };
+
+  el.btnWriteCamera?.addEventListener("click", () => {
+    if (el.writeCameraInput) el.writeCameraInput.value = "";
+    el.writeCameraInput?.click();
+  });
+
+  el.btnWritePhoto?.addEventListener("click", () => {
+    if (el.writePhotoInput) el.writePhotoInput.value = "";
+    el.writePhotoInput?.click();
+  });
+
+  el.writeCameraInput?.addEventListener("change", (e) => {
+    handleWritingPhotoFile(e.target.files?.[0]);
+  });
+
+  el.writePhotoInput?.addEventListener("change", (e) => {
+    handleWritingPhotoFile(e.target.files?.[0]);
   });
 
   el.btnWritePhotoRemove?.addEventListener("click", () => {
