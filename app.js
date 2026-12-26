@@ -273,6 +273,10 @@ const UI_STRINGS = {
     write_toast_notebook_dup: "Ya está en tu Cuaderno",
     write_toast_srs_ok: "Añadido a Repaso",
     write_toast_srs_dup: "Ya está en tu cola de Repaso",
+    write_note_punct: "Signo de puntuación",
+    write_note_diacritic: "Tilde / diacrítico",
+    write_note_case: "Mayúscula / minúscula",
+    write_note_style_ok: "Sin errores · matiz natural",
     btn_clear_cache_reload: "Limpiar caché y recargar"
   },
   en: {
@@ -511,6 +515,10 @@ const UI_STRINGS = {
     write_toast_notebook_dup: "Already in your Notebook",
     write_toast_srs_ok: "Added to Review",
     write_toast_srs_dup: "Already in your Review queue",
+    write_note_punct: "Punctuation",
+    write_note_diacritic: "Accent / diacritic",
+    write_note_case: "Capitalization",
+    write_note_style_ok: "No errors · natural nuance",
     btn_clear_cache_reload: "Clear cache & reload"
   },
   cs: {
@@ -750,6 +758,10 @@ const UI_STRINGS = {
     write_toast_notebook_dup: "Už je v Zápisníku",
     write_toast_srs_ok: "Přidáno do opakování",
     write_toast_srs_dup: "Už je ve frontě opakování",
+    write_note_punct: "Interpunkce",
+    write_note_diacritic: "Diakritika",
+    write_note_case: "Velké / malé písmeno",
+    write_note_style_ok: "Bez chyb · přirozený styl",
     btn_clear_cache_reload: "Vyčistit cache a obnovit"
   },
   fr: {
@@ -988,6 +1000,10 @@ const UI_STRINGS = {
     write_toast_notebook_dup: "Déjà dans ton Carnet",
     write_toast_srs_ok: "Ajouté à la Révision",
     write_toast_srs_dup: "Déjà dans ta file de Révision",
+    write_note_punct: "Ponctuation",
+    write_note_diacritic: "Accent / diacritique",
+    write_note_case: "Majuscule / minuscule",
+    write_note_style_ok: "Sans erreur · nuance naturelle",
     btn_clear_cache_reload: "Vider le cache et recharger"
   }
 };
@@ -8816,6 +8832,290 @@ function sendWritingCorrectionToSRS(corr) {
   return { added: true, key: dedupKey };
 }
 
+const WRITING_DIFF_MAX_TOKENS = 400;
+const NO_SPACE_BEFORE_RE = /^[.,!?;:)\]}»”"’%…]+$/;
+const NO_SPACE_AFTER_RE = /^[(\[{«“"¡¿]+$/;
+
+function stripWritingDiacritics(str = "") {
+  return String(str || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function tokenizeWritingDiff(text = "") {
+  const src = String(text || "").trim();
+  if (!src) return [];
+  const tokens = [];
+  let rx;
+  try {
+    rx = /\p{L}[\p{L}\p{M}\p{N}'’-]*|\p{N}+|[^\p{L}\p{N}\s]/gu;
+  } catch {
+    rx = /[A-Za-zÀ-ÿ0-9'’-]+|[^\sA-Za-zÀ-ÿ0-9]/g;
+  }
+  let m;
+  while ((m = rx.exec(src)) !== null) {
+    const val = m[0];
+    const isWord = /[\p{L}\p{N}]/u.test(val);
+    tokens.push({ value: val, kind: isWord ? "word" : "punct" });
+  }
+  return tokens;
+}
+
+function joinDiffTokens(tokens = []) {
+  let out = "";
+  for (let i = 0; i < tokens.length; i++) {
+    const val = tokens[i].value;
+    if (!out) {
+      out = val;
+    } else if (NO_SPACE_BEFORE_RE.test(val) || NO_SPACE_AFTER_RE.test(tokens[i - 1].value)) {
+      out += val;
+    } else {
+      out += ` ${val}`;
+    }
+  }
+  return out;
+}
+
+function isDiacriticOrCaseOnly(delTokens, insTokens) {
+  if (!delTokens.length || delTokens.length !== insTokens.length) return "";
+  let hasDiacritic = false;
+  let hasCase = false;
+  for (let i = 0; i < delTokens.length; i++) {
+    const a = delTokens[i];
+    const b = insTokens[i];
+    if (a.kind !== "word" || b.kind !== "word") return "";
+    if (a.value === b.value) continue;
+    if (a.value.toLowerCase() === b.value.toLowerCase()) {
+      hasCase = true;
+      continue;
+    }
+    if (stripWritingDiacritics(a.value).toLowerCase() === stripWritingDiacritics(b.value).toLowerCase()) {
+      hasDiacritic = true;
+      continue;
+    }
+    return "";
+  }
+  if (hasDiacritic) return "diacritic";
+  if (hasCase) return "case";
+  return "";
+}
+
+function buildWritingDiff(originalText = "", correctedText = "") {
+  const origStr = String(originalText || "").trim();
+  const corrStr = String(correctedText || "").trim();
+
+  if (!origStr && !corrStr) {
+    return { hasChanges: false, isPunctuationOnly: false, usedFallback: false, segments: [], changes: [] };
+  }
+  if (origStr === corrStr) {
+    return {
+      hasChanges: false,
+      isPunctuationOnly: false,
+      usedFallback: false,
+      segments: [{ type: "equal", orig: origStr, fixed: corrStr }],
+      changes: []
+    };
+  }
+  if (!origStr) {
+    const seg = { type: "insert", orig: "", fixed: corrStr };
+    return { hasChanges: true, isPunctuationOnly: false, usedFallback: false, segments: [seg], changes: [seg] };
+  }
+  if (!corrStr) {
+    const seg = { type: "delete", orig: origStr, fixed: "" };
+    return { hasChanges: true, isPunctuationOnly: false, usedFallback: false, segments: [seg], changes: [seg] };
+  }
+
+  const a = tokenizeWritingDiff(origStr);
+  const b = tokenizeWritingDiff(corrStr);
+  const m = a.length;
+  const n = b.length;
+
+  // Fallback seguro si el texto es muy largo o cambia drásticamente de longitud
+  const maxLen = Math.max(m, n);
+  const minLen = Math.max(1, Math.min(m, n));
+  if (m > WRITING_DIFF_MAX_TOKENS || n > WRITING_DIFF_MAX_TOKENS || (maxLen > 24 && maxLen > minLen * 3.5)) {
+    const aWords = a.filter(t => t.kind === "word");
+    const bWords = b.filter(t => t.kind === "word");
+    const sameWordsExact = aWords.length === bWords.length && aWords.every((w, i) => w.value === bWords[i].value);
+    if (sameWordsExact) {
+      const seg = { type: "punctuation_only", subkind: "punct", orig: origStr, fixed: corrStr };
+      return { hasChanges: true, isPunctuationOnly: true, usedFallback: true, segments: [seg], changes: [seg] };
+    }
+    const minorKind = isDiacriticOrCaseOnly(aWords, bWords);
+    if (minorKind) {
+      const seg = { type: "punctuation_only", subkind: minorKind, orig: origStr, fixed: corrStr };
+      return { hasChanges: true, isPunctuationOnly: true, usedFallback: true, segments: [seg], changes: [seg] };
+    }
+    const seg = { type: "replace", orig: origStr, fixed: corrStr };
+    return { hasChanges: true, isPunctuationOnly: false, usedFallback: true, segments: [seg], changes: [seg] };
+  }
+
+  // Alineación LCS / DP por tokens
+  const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      if (a[i - 1].value === b[j - 1].value) {
+        dp[i][j] = dp[i - 1][j - 1] + 1;
+      } else {
+        dp[i][j] = dp[i - 1][j] >= dp[i][j - 1] ? dp[i - 1][j] : dp[i][j - 1];
+      }
+    }
+  }
+
+  const rawOps = [];
+  let i = m;
+  let j = n;
+  while (i > 0 && j > 0) {
+    if (a[i - 1].value === b[j - 1].value) {
+      rawOps.push({ op: "equal", tok: a[i - 1] });
+      i--;
+      j--;
+    } else if (dp[i - 1][j] >= dp[i][j - 1]) {
+      rawOps.push({ op: "delete", tok: a[i - 1] });
+      i--;
+    } else {
+      rawOps.push({ op: "insert", tok: b[j - 1] });
+      j--;
+    }
+  }
+  while (i > 0) {
+    rawOps.push({ op: "delete", tok: a[i - 1] });
+    i--;
+  }
+  while (j > 0) {
+    rawOps.push({ op: "insert", tok: b[j - 1] });
+    j--;
+  }
+  rawOps.reverse();
+
+  const segments = [];
+  let eqBuf = [];
+  let delBuf = [];
+  let insBuf = [];
+
+  const flushEq = () => {
+    if (!eqBuf.length) return;
+    const txt = joinDiffTokens(eqBuf);
+    segments.push({ type: "equal", orig: txt, fixed: txt });
+    eqBuf = [];
+  };
+
+  const flushDiff = () => {
+    if (!delBuf.length && !insBuf.length) return;
+    const allPunct = [...delBuf, ...insBuf].every(t => t.kind === "punct");
+    const origTxt = joinDiffTokens(delBuf);
+    const fixedTxt = joinDiffTokens(insBuf);
+
+    if (allPunct) {
+      segments.push({ type: "punctuation_only", subkind: "punct", orig: origTxt, fixed: fixedTxt });
+    } else if (delBuf.length && insBuf.length) {
+      const minorKind = isDiacriticOrCaseOnly(delBuf, insBuf);
+      if (minorKind) {
+        segments.push({ type: "punctuation_only", subkind: minorKind, orig: origTxt, fixed: fixedTxt });
+      } else {
+        segments.push({ type: "replace", orig: origTxt, fixed: fixedTxt });
+      }
+    } else if (insBuf.length) {
+      segments.push({ type: "insert", orig: "", fixed: fixedTxt });
+    } else {
+      segments.push({ type: "delete", orig: origTxt, fixed: "" });
+    }
+
+    delBuf = [];
+    insBuf = [];
+  };
+
+  rawOps.forEach(step => {
+    if (step.op === "equal") {
+      flushDiff();
+      eqBuf.push(step.tok);
+    } else {
+      flushEq();
+      if (step.op === "delete") delBuf.push(step.tok);
+      else insBuf.push(step.tok);
+    }
+  });
+  flushEq();
+  flushDiff();
+
+  const changes = segments.filter(s => s.type !== "equal");
+  const hasChanges = changes.length > 0;
+  const isPunctuationOnly = hasChanges && changes.every(s => s.type === "punctuation_only");
+
+  return { hasChanges, isPunctuationOnly, usedFallback: false, segments, changes };
+}
+
+function getWritingMinorNoteLabel(subkind) {
+  if (subkind === "diacritic") return t("write_note_diacritic");
+  if (subkind === "case") return t("write_note_case");
+  return t("write_note_punct");
+}
+
+function renderWritingInlineDiffHtml(diff) {
+  if (!diff || !diff.segments.length) return "";
+  let html = "";
+  let prevChar = "";
+
+  diff.segments.forEach(seg => {
+    const sample = seg.fixed || seg.orig || "";
+    const needsSpace = Boolean(
+      html &&
+      sample &&
+      !NO_SPACE_BEFORE_RE.test(sample[0]) &&
+      !NO_SPACE_AFTER_RE.test(prevChar)
+    );
+    const lead = needsSpace ? " " : "";
+
+    if (seg.type === "equal") {
+      html += `${lead}<span class="wd-eq">${escapeHtml(seg.fixed)}</span>`;
+      prevChar = seg.fixed.slice(-1);
+    } else if (seg.type === "punctuation_only") {
+      if (seg.subkind === "punct") {
+        const shown = seg.fixed || seg.orig;
+        html += `${lead}<span class="wd-punct-add">${escapeHtml(shown)}</span>`;
+        prevChar = shown.slice(-1);
+      } else {
+        html += `${lead}<span class="wd-diacritic-fix" title="${escapeHtml(seg.orig)} → ${escapeHtml(seg.fixed)}">${escapeHtml(seg.fixed)}</span>`;
+        prevChar = seg.fixed.slice(-1);
+      }
+    } else if (seg.type === "replace") {
+      html += `${lead}<span class="wd-del-soft">${escapeHtml(seg.orig)}</span> <span class="wd-add">${escapeHtml(seg.fixed)}</span>`;
+      prevChar = seg.fixed.slice(-1);
+    } else if (seg.type === "insert") {
+      html += `${lead}<span class="wd-add">${escapeHtml(seg.fixed)}</span>`;
+      prevChar = seg.fixed.slice(-1);
+    } else if (seg.type === "delete") {
+      html += `${lead}<span class="wd-del-soft">${escapeHtml(seg.orig)}</span>`;
+      prevChar = seg.orig.slice(-1);
+    }
+  });
+
+  return html;
+}
+
+function renderWritingChangesListHtml(diff, courseCode) {
+  if (!diff || !diff.changes.length) return "";
+  return `<div class="write-changes-list">
+    ${diff.changes.map(ch => {
+      if (ch.type === "punctuation_only") {
+        const note = getWritingMinorNoteLabel(ch.subkind);
+        if (ch.subkind === "punct") {
+          const punctText = ch.orig && ch.fixed
+            ? `<span class="wd-punct-add">${escapeHtml(ch.orig)}</span> <span class="write-arrow" aria-hidden="true">→</span> <span class="wd-punct-add">${escapeHtml(ch.fixed)}</span>`
+            : `<span class="wd-punct-add">${escapeHtml(ch.fixed || ch.orig)}</span>`;
+          return `<span class="write-change-chip is-minor"><span class="write-change-note">${escapeHtml(note)}:</span> ${punctText}</span>`;
+        }
+        return `<span class="write-change-chip is-minor" lang="${escapeHtml(courseCode)}"><span>${escapeHtml(ch.orig)}</span><span class="write-arrow" aria-hidden="true">→</span><span class="wd-diacritic-fix">${escapeHtml(ch.fixed)}</span><span class="write-change-note">· ${escapeHtml(note)}</span></span>`;
+      }
+      if (ch.type === "replace") {
+        return `<span class="write-change-chip" lang="${escapeHtml(courseCode)}"><span class="wd-del-soft">${escapeHtml(ch.orig)}</span><span class="write-arrow" aria-hidden="true">→</span><span class="wd-add">${escapeHtml(ch.fixed)}</span></span>`;
+      }
+      if (ch.type === "insert") {
+        return `<span class="write-change-chip" lang="${escapeHtml(courseCode)}"><span class="wd-add">+ ${escapeHtml(ch.fixed)}</span></span>`;
+      }
+      return `<span class="write-change-chip" lang="${escapeHtml(courseCode)}"><span class="wd-del-soft">− ${escapeHtml(ch.orig)}</span></span>`;
+    }).join("")}
+  </div>`;
+}
+
 function renderWritingResult(resData) {
   if (!el.writeResultArea || !resData) return;
   const courseLang = getActiveCourseLang();
@@ -8856,21 +9156,23 @@ function renderWritingResult(resData) {
     ? `<div class="write-corrections-list">
         ${resData.corrections.map((c, idx) => {
           const meta = getWritingCategoryMeta(c.category);
+          const diff = buildWritingDiff(c.original, c.fixed);
           const dedupKey = buildWritingCorrectionKey(courseLang, c.original, c.fixed);
           const inNb = isWritingCorrectionInNotebook(dedupKey);
           const inSrs = isWritingCorrectionInSRS(dedupKey);
+          const minorPill = diff.isPunctuationOnly
+            ? `<span class="write-minor-pill">${escapeHtml(getWritingMinorNoteLabel(diff.changes[0]?.subkind))}</span>`
+            : (!diff.hasChanges ? `<span class="write-minor-pill">${escapeHtml(t("write_note_style_ok"))}</span>` : "");
           return `
             <div class="write-corr-item">
               <div class="write-corr-top">
                 <span class="write-cat-badge ${meta.cls}">${escapeHtml(meta.label)}</span>
+                ${minorPill}
               </div>
-              ${(c.original || c.fixed) ? `
-                <div class="write-diff-row" lang="${escapeHtml(courseCode)}">
-                  ${c.original ? `<span class="write-orig-frag">${escapeHtml(c.original)}</span>` : ""}
-                  ${(c.original && c.fixed) ? `<span class="write-arrow" aria-hidden="true">→</span>` : ""}
-                  ${c.fixed ? `<span class="write-fixed-frag">${escapeHtml(c.fixed)}</span>` : ""}
-                </div>
+              ${diff.segments.length ? `
+                <div class="write-inline-diff" lang="${escapeHtml(courseCode)}">${renderWritingInlineDiffHtml(diff)}</div>
               ` : ""}
+              ${renderWritingChangesListHtml(diff, courseCode)}
               ${c.explanation ? `<p class="write-corr-expl">${escapeHtml(c.explanation)}</p>` : ""}
               ${(c.fixed || c.original) ? `
                 <div class="write-corr-actions">
@@ -8897,6 +9199,17 @@ function renderWritingResult(resData) {
     </div>
   `;
 
+  const polishedSource = state.writing.activeOriginalText || resData.transcribed_text || "";
+  const polishedCorrObj = {
+    category: "syntax",
+    original: polishedSource,
+    fixed: resData.polished_version || "",
+    explanation: t("write_polished_title")
+  };
+  const polishedKey = buildWritingCorrectionKey(courseLang, polishedCorrObj.original, polishedCorrObj.fixed);
+  const polishedInNb = isWritingCorrectionInNotebook(polishedKey);
+  const polishedInSrs = isWritingCorrectionInSRS(polishedKey);
+
   const polishedHtml = resData.polished_version
     ? `
       <div class="write-res-card write-polished-card">
@@ -8913,6 +9226,12 @@ function renderWritingResult(resData) {
           </button>
           <button type="button" class="pill-btn" data-write-copy="1">
             ${icon("copy", "ui-icon-xs")}<span>${escapeHtml(t("write_btn_copy"))}</span>
+          </button>
+          <button type="button" class="write-corr-action-btn ${polishedInNb ? "is-saved" : ""}" data-write-polished-nb="1">
+            ${icon(polishedInNb ? "check" : "book", "ui-icon-xs")}<span>${escapeHtml(polishedInNb ? t("write_saved_notebook_badge") : t("write_save_notebook"))}</span>
+          </button>
+          <button type="button" class="write-corr-action-btn ${polishedInSrs ? "is-saved" : ""}" data-write-polished-srs="1">
+            ${icon(polishedInSrs ? "check" : "layers", "ui-icon-xs")}<span>${escapeHtml(polishedInSrs ? t("write_saved_srs_badge") : t("write_send_srs"))}</span>
           </button>
         </div>
       </div>
@@ -8959,6 +9278,20 @@ function renderWritingResult(resData) {
       btn.classList.add("is-saved");
       btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_srs_badge"))}</span>`;
     });
+  });
+
+  el.writeResultArea.querySelector("[data-write-polished-nb='1']")?.addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    saveWritingCorrectionToNotebook(polishedCorrObj);
+    btn.classList.add("is-saved");
+    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_notebook_badge"))}</span>`;
+  });
+
+  el.writeResultArea.querySelector("[data-write-polished-srs='1']")?.addEventListener("click", (e) => {
+    const btn = e.currentTarget;
+    sendWritingCorrectionToSRS(polishedCorrObj);
+    btn.classList.add("is-saved");
+    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_srs_badge"))}</span>`;
   });
 
   el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", () => {
