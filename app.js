@@ -254,7 +254,17 @@ const UI_STRINGS = {
     write_err_network: "Sin conexión a internet. Comprueba tu red e inténtalo de nuevo.",
     write_err_rate_limit: "Demasiadas peticiones seguidas (429). Espera unos segundos y vuelve a intentarlo.",
     write_err_unavailable: "El tutor IA está temporalmente saturado (503). Inténtalo de nuevo en un momento.",
-    write_err_generic: "No se pudo completar la corrección. Inténtalo de nuevo."
+    write_err_max_tokens: "La respuesta se cortó por longitud. Prueba con un texto algo más breve.",
+    write_err_invalid_json: "La IA devolvió un formato inesperado. Inténtalo de nuevo.",
+    write_err_generic: "No se pudo completar la corrección. Inténtalo de nuevo.",
+    write_history_btn: "Historial",
+    write_history_empty: "Todavía no hay correcciones guardadas en este curso.",
+    write_history_delete: "Borrar entrada",
+    write_followup_title: "¿Dudas sobre esta corrección?",
+    write_followup_hint: "Pregunta por una palabra, el orden de la frase o una alternativa más natural.",
+    write_followup_ph: "Escribe tu duda...",
+    write_followup_send: "Preguntar",
+    write_followup_thinking: "Pensando..."
   },
   en: {
     tab_path: "Path",
@@ -473,7 +483,17 @@ const UI_STRINGS = {
     write_err_network: "No internet connection. Check your network and try again.",
     write_err_rate_limit: "Too many requests (429). Wait a few seconds and try again.",
     write_err_unavailable: "The AI tutor is temporarily busy (503). Please try again shortly.",
-    write_err_generic: "Could not complete the correction. Please try again."
+    write_err_max_tokens: "The response was cut off by length. Try a slightly shorter text.",
+    write_err_invalid_json: "The AI returned an unexpected format. Please try again.",
+    write_err_generic: "Could not complete the correction. Please try again.",
+    write_history_btn: "History",
+    write_history_empty: "No saved corrections in this course yet.",
+    write_history_delete: "Delete entry",
+    write_followup_title: "Questions about this feedback?",
+    write_followup_hint: "Ask about a word choice, sentence order, or a more natural alternative.",
+    write_followup_ph: "Ask a quick question...",
+    write_followup_send: "Ask",
+    write_followup_thinking: "Thinking..."
   },
   cs: {
     tab_path: "Trasa",
@@ -693,7 +713,17 @@ const UI_STRINGS = {
     write_err_network: "Bez připojení k internetu. Zkontroluj síť a zkus to znovu.",
     write_err_rate_limit: "Příliš mnoho požadavků (429). Počkej pár sekund a zkus to znovu.",
     write_err_unavailable: "AI tutor je dočasně přetížený (503). Zkus to za chvilku znovu.",
-    write_err_generic: "Opravu se nepodařilo dokončit. Zkus to prosím znovu."
+    write_err_max_tokens: "Odpověď byla zkrácena kvůli délce. Zkus o něco kratší text.",
+    write_err_invalid_json: "AI vrátila neočekávaný formát. Zkus to prosím znovu.",
+    write_err_generic: "Opravu se nepodařilo dokončit. Zkus to prosím znovu.",
+    write_history_btn: "Historie",
+    write_history_empty: "V tomto kurzu zatím nejsou uložené žádné opravy.",
+    write_history_delete: "Smazat záznam",
+    write_followup_title: "Otázky k této opravě?",
+    write_followup_hint: "Zeptej se na rozdíl mezi slovy, slovosled nebo přirozenější variantu.",
+    write_followup_ph: "Napiš svůj dotaz...",
+    write_followup_send: "Zeptat se",
+    write_followup_thinking: "Přemýšlím..."
   },
   fr: {
     tab_path: "Parcours",
@@ -912,7 +942,17 @@ const UI_STRINGS = {
     write_err_network: "Pas de connexion Internet. Vérifie ton réseau et réessaie.",
     write_err_rate_limit: "Trop de requêtes (429). Patiente quelques secondes et réessaie.",
     write_err_unavailable: "Le tuteur IA est temporairement surchargé (503). Réessaie dans un instant.",
-    write_err_generic: "Impossible de terminer la correction. Réessaie."
+    write_err_max_tokens: "La réponse a été tronquée par sa longueur. Essaie un texte un peu plus court.",
+    write_err_invalid_json: "L'IA a renvoyé un format inattendu. Réessaie.",
+    write_err_generic: "Impossible de terminer la correction. Réessaie.",
+    write_history_btn: "Historique",
+    write_history_empty: "Aucune correction enregistrée dans ce cours pour le moment.",
+    write_history_delete: "Supprimer l'entrée",
+    write_followup_title: "Des questions sur cette correction ?",
+    write_followup_hint: "Demande la différence entre deux mots, l'ordre de la phrase ou une tournure plus naturelle.",
+    write_followup_ph: "Pose ta question...",
+    write_followup_send: "Demander",
+    write_followup_thinking: "Réflexion..."
   }
 };
 
@@ -1170,8 +1210,13 @@ const state = {
     photoDataUrl: "",
     photoKb: 0,
     isSubmitting: false,
+    isFollowupLoading: false,
     lastResult: null,
-    lastCourseLang: ""
+    lastCourseLang: "",
+    activeOriginalText: "",
+    activeHistoryId: "",
+    chatHistory: [],
+    historyOpen: false
   },
   matchLock: false,
   aiKey: localStorage.getItem("lc_gemini_key") || "",
@@ -1285,6 +1330,9 @@ const el = {
   writeImmersionBar: document.getElementById("write-immersion-bar"),
   btnImmersionLangWrite: document.getElementById("btn-immersion-lang-write"),
   writeTargetPill: document.getElementById("write-target-pill"),
+  btnWriteHistory: document.getElementById("btn-write-history"),
+  writeHistoryBtnLabel: document.getElementById("write-history-btn-label"),
+  writeHistoryPanel: document.getElementById("write-history-panel"),
   writeLevelSelect: document.getElementById("write-level-select"),
   writeDiacriticsBar: document.getElementById("write-diacritics-bar"),
   writeInput: document.getElementById("write-input"),
@@ -7859,6 +7907,10 @@ function syncWritingViewUI() {
     el.writeSubmitLabel = document.getElementById("write-submit-label");
   }
 
+  updateWritingHistoryButtonUI(courseLang);
+  if (state.writing.historyOpen) {
+    renderWritingHistoryPanel(courseLang);
+  }
   updateWritingWordCountUI();
 
   if (state.writing.lastResult && state.writing.lastCourseLang === courseLang) {
@@ -7870,6 +7922,12 @@ function onWritingCourseChanged() {
   const courseLang = getActiveCourseLang();
   if (state.writing.lastCourseLang && state.writing.lastCourseLang !== courseLang) {
     state.writing.lastResult = null;
+    state.writing.activeOriginalText = "";
+    state.writing.activeHistoryId = "";
+    state.writing.chatHistory = [];
+    state.writing.historyOpen = false;
+    el.writeHistoryPanel?.classList.add("hidden");
+    el.btnWriteHistory?.setAttribute("aria-expanded", "false");
     if (el.writeResultArea) {
       el.writeResultArea.innerHTML = "";
       el.writeResultArea.classList.add("hidden");
@@ -8028,59 +8086,447 @@ Instructions:
 ${inputSection}`;
 }
 
-async function requestWritingCorrection(parts) {
-  const primaryModel = state.aiModel || "gemini-3.5-flash-lite";
-  const fallbackModels = ["gemini-3.5-flash-lite", "gemini-3.8-flash"].filter(m => m !== primaryModel);
-  const candidates = [primaryModel, ...fallbackModels];
+const WRITING_MODELS_ORDER = ["gemini-3.5-flash-lite", "gemini-3.8-flash"];
+const WRITING_HISTORY_MAX = 15;
 
-  const attemptCall = async (model, useMimeType) => {
-    const url = getGeminiUrl(model);
-    const generationConfig = { temperature: 0.35 };
+function extractGeminiCandidateText(data) {
+  const cand = data?.candidates?.[0] || {};
+  const finishReason = String(cand.finishReason || "").toUpperCase();
+  const respParts = Array.isArray(cand?.content?.parts) ? cand.content.parts : [];
+  const text = respParts
+    .filter(p => p && !p.thought && typeof p.text === "string")
+    .map(p => p.text)
+    .join("")
+    .trim();
+  return { text, finishReason };
+}
+
+function getWritingProxyUrl(model, forceProxy = false) {
+  const m = encodeURIComponent(model || WRITING_MODELS_ORDER[0]);
+  if (forceProxy) return `${GEMINI_PROXY_URL}/v1beta/models/${m}:generateContent`;
+  return getGeminiUrl(model);
+}
+
+async function callWritingGemini({ contents, temperature = 0.35, expectJson = false, maxOutputTokens = 4096 }) {
+  const attemptCall = async (model, useMimeType, forceProxy) => {
+    const url = getWritingProxyUrl(model, forceProxy);
+    const generationConfig = { temperature, maxOutputTokens };
     if (useMimeType) generationConfig.responseMimeType = "application/json";
 
     const res = await fetch(url, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ role: "user", parts }],
-        generationConfig
-      })
+      body: JSON.stringify({ contents, generationConfig })
     });
     if (!res.ok) {
-      const err = new Error(`HTTP ${res.status}`);
+      let bodySnippet = "";
+      try {
+        bodySnippet = (await res.text()).slice(0, 180);
+      } catch { /* ignore */ }
+      const err = new Error(`HTTP ${res.status}${bodySnippet ? `: ${bodySnippet}` : ""}`);
       err.status = res.status;
+      err.detail = `HTTP ${res.status}`;
       throw err;
     }
+
     const data = await res.json();
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || "";
-    if (!rawText.trim()) {
-      const err = new Error("Empty model response");
-      err.status = 502;
+    const { text, finishReason } = extractGeminiCandidateText(data);
+    if (finishReason === "MAX_TOKENS") {
+      const err = new Error("Gemini output truncated by MAX_TOKENS");
+      err.code = "MAX_TOKENS";
+      err.detail = "MAX_TOKENS";
       throw err;
     }
-    return parseGeminiJsonResponse(rawText);
+    if (!text) {
+      const err = new Error(`Empty model response (finishReason=${finishReason || "none"})`);
+      err.status = 502;
+      err.detail = finishReason ? `EMPTY:${finishReason}` : "EMPTY";
+      throw err;
+    }
+    if (expectJson) {
+      try {
+        return parseGeminiJsonResponse(text);
+      } catch (parseErr) {
+        const err = new Error(`Invalid JSON from ${model}: ${parseErr.message}`);
+        err.code = "INVALID_JSON";
+        err.detail = "JSON inválido";
+        throw err;
+      }
+    }
+    return text;
   };
 
   let lastErr = null;
-  for (const model of candidates) {
+  for (const model of WRITING_MODELS_ORDER) {
     try {
-      return await attemptCall(model, true);
+      return await attemptCall(model, expectJson, false);
     } catch (err) {
       lastErr = err;
-      if (err?.status === 400) {
+      const hadCustomKey = Boolean((state.aiKey || "").trim());
+
+      // Si había una state.aiKey antigua guardada y falla con 400/403, la limpiamos y reintentamos contra GEMINI_PROXY_URL
+      if (hadCustomKey && (err?.status === 400 || err?.status === 403)) {
+        state.aiKey = "";
+        try { localStorage.removeItem("lc_gemini_key"); } catch { /* ignore */ }
+        if (el.aiApiKeyInput) el.aiApiKeyInput.value = "";
+        updateAiButtonUI();
         try {
-          return await attemptCall(model, false);
-        } catch (err2) {
-          lastErr = err2;
+          return await attemptCall(model, expectJson, true);
+        } catch (proxyErr) {
+          lastErr = proxyErr;
+          err = proxyErr;
         }
       }
-      if (err?.status === 429 || err?.status === 503 || err?.status === 404) {
+
+      // Fallback sin responseMimeType si el endpoint/proxy devuelve 400
+      if (expectJson && err?.status === 400) {
+        try {
+          return await attemptCall(model, false, true);
+        } catch (err2) {
+          lastErr = err2;
+          err = err2;
+        }
+      }
+
+      // Si falla este modelo, probar el respaldo (gemini-3.8-flash)
+      if (
+        err?.status === 429 ||
+        err?.status === 503 ||
+        err?.status === 404 ||
+        err?.status === 500 ||
+        err?.status === 502 ||
+        err?.code === "MAX_TOKENS" ||
+        err?.code === "INVALID_JSON"
+      ) {
         continue;
       }
       break;
     }
   }
-  throw lastErr || new Error("Writing correction failed");
+  throw lastErr || new Error("Writing Gemini request failed");
+}
+
+async function requestWritingCorrection(parts) {
+  return callWritingGemini({
+    contents: [{ role: "user", parts }],
+    temperature: 0.35,
+    expectJson: true,
+    maxOutputTokens: 4096
+  });
+}
+
+function formatWritingError(err) {
+  console.error("[Luilingo Write]", err);
+  let baseMsg = t("write_err_generic");
+  let detail = err?.detail || "";
+
+  if (!navigator.onLine || err instanceof TypeError) {
+    baseMsg = t("write_err_network");
+    if (!detail) detail = "Network";
+  } else if (err?.code === "MAX_TOKENS") {
+    baseMsg = t("write_err_max_tokens");
+    detail = "MAX_TOKENS";
+  } else if (err?.code === "INVALID_JSON") {
+    baseMsg = t("write_err_invalid_json");
+    detail = "JSON inválido";
+  } else if (err?.status === 429) {
+    baseMsg = t("write_err_rate_limit");
+    detail = "HTTP 429";
+  } else if (err?.status === 503) {
+    baseMsg = t("write_err_unavailable");
+    detail = "HTTP 503";
+  } else if (err?.status) {
+    detail = `HTTP ${err.status}`;
+  } else if (!detail && err?.message) {
+    detail = String(err.message).slice(0, 48);
+  }
+
+  return detail && !baseMsg.includes(`(${detail})`)
+    ? `${baseMsg} (${detail})`
+    : baseMsg;
+}
+
+// === HISTORIAL LOCAL DE ESCRITURA POR CURSO (MÁX. 15, SIN BASE64) ===
+function getWritingHistoryKey(courseLang) {
+  const code = String(courseLang || getActiveCourseLang() || "en").slice(0, 2).toLowerCase();
+  return `lc_writing_history_${code}`;
+}
+
+function loadWritingHistory(courseLang) {
+  try {
+    const raw = JSON.parse(localStorage.getItem(getWritingHistoryKey(courseLang)) || "[]");
+    if (!Array.isArray(raw)) return [];
+    return raw.filter(item => item && typeof item === "object" && item.id && item.result).slice(0, WRITING_HISTORY_MAX);
+  } catch {
+    return [];
+  }
+}
+
+function persistWritingHistory(courseLang, list) {
+  const clean = (Array.isArray(list) ? list : []).slice(0, WRITING_HISTORY_MAX).map(item => ({
+    id: String(item.id),
+    createdAt: Number(item.createdAt) || Date.now(),
+    originalText: String(item.originalText || ""),
+    transcribedText: String(item.transcribedText || ""),
+    detectedLevel: String(item.detectedLevel || item.result?.detected_level || "A2"),
+    result: item.result,
+    chatHistory: Array.isArray(item.chatHistory) ? item.chatHistory.slice(-20) : []
+  }));
+  try {
+    localStorage.setItem(getWritingHistoryKey(courseLang), JSON.stringify(clean));
+  } catch { /* quota */ }
+  return clean;
+}
+
+function saveWritingHistoryEntry(courseLang, { originalText, result }) {
+  const list = loadWritingHistory(courseLang);
+  const entry = {
+    id: `wh_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+    createdAt: Date.now(),
+    originalText: String(originalText || "").trim(),
+    transcribedText: String(result?.transcribed_text || "").trim(),
+    detectedLevel: String(result?.detected_level || "A2"),
+    result,
+    chatHistory: []
+  };
+  const updated = [entry, ...list].slice(0, WRITING_HISTORY_MAX);
+  persistWritingHistory(courseLang, updated);
+  updateWritingHistoryButtonUI(courseLang);
+  if (state.writing.historyOpen) renderWritingHistoryPanel(courseLang);
+  return entry;
+}
+
+function updateWritingHistoryChat(courseLang, entryId, chatHistory) {
+  if (!entryId) return;
+  const list = loadWritingHistory(courseLang);
+  const idx = list.findIndex(item => item.id === entryId);
+  if (idx === -1) return;
+  list[idx].chatHistory = Array.isArray(chatHistory) ? chatHistory.slice(-20) : [];
+  persistWritingHistory(courseLang, list);
+}
+
+function deleteWritingHistoryEntry(courseLang, entryId) {
+  const list = loadWritingHistory(courseLang).filter(item => item.id !== entryId);
+  persistWritingHistory(courseLang, list);
+  if (state.writing.activeHistoryId === entryId) {
+    state.writing.activeHistoryId = "";
+  }
+  updateWritingHistoryButtonUI(courseLang);
+  renderWritingHistoryPanel(courseLang);
+}
+
+function formatWritingHistoryDate(ts) {
+  const localeMap = { es: "es-ES", en: "en-GB", fr: "fr-FR", cs: "cs-CZ" };
+  try {
+    return new Intl.DateTimeFormat(localeMap[state.uiLang] || "es-ES", {
+      day: "2-digit",
+      month: "short",
+      hour: "2-digit",
+      minute: "2-digit"
+    }).format(new Date(ts));
+  } catch {
+    return new Date(ts).toLocaleDateString();
+  }
+}
+
+function updateWritingHistoryButtonUI(courseLang = getActiveCourseLang()) {
+  if (!el.writeHistoryBtnLabel) return;
+  const count = loadWritingHistory(courseLang).length;
+  el.writeHistoryBtnLabel.textContent = count > 0
+    ? `${t("write_history_btn")} (${count})`
+    : t("write_history_btn");
+}
+
+function openWritingHistoryEntry(entry) {
+  if (!entry || !entry.result) return;
+  const courseLang = getActiveCourseLang();
+  clearWritingError();
+  clearWritingPhoto();
+  const displaySource = entry.originalText || entry.transcribedText || "";
+  if (el.writeInput) el.writeInput.value = displaySource;
+  state.writing.lastResult = entry.result;
+  state.writing.lastCourseLang = courseLang;
+  state.writing.activeOriginalText = displaySource;
+  state.writing.activeHistoryId = entry.id;
+  state.writing.chatHistory = Array.isArray(entry.chatHistory) ? entry.chatHistory.map(m => ({ ...m })) : [];
+  state.writing.historyOpen = false;
+  el.writeHistoryPanel?.classList.add("hidden");
+  el.btnWriteHistory?.setAttribute("aria-expanded", "false");
+  updateWritingWordCountUI();
+  renderWritingResult(entry.result);
+  el.writeResultArea?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function renderWritingHistoryPanel(courseLang = getActiveCourseLang()) {
+  if (!el.writeHistoryPanel) return;
+  const list = loadWritingHistory(courseLang);
+  if (!list.length) {
+    el.writeHistoryPanel.innerHTML = `<p class="write-history-empty">${escapeHtml(t("write_history_empty"))}</p>`;
+    return;
+  }
+
+  const delLabel = t("write_history_delete");
+  el.writeHistoryPanel.innerHTML = list.map(item => {
+    const isActive = item.id === state.writing.activeHistoryId;
+    const snippet = (item.originalText || item.transcribedText || item.result?.polished_version || "").replace(/\s+/g, " ").trim();
+    return `
+      <div class="write-history-item ${isActive ? "active" : ""}" data-history-id="${escapeHtml(item.id)}">
+        <button type="button" class="write-history-open-btn" data-history-open="${escapeHtml(item.id)}">
+          <span class="write-history-meta">
+            <span class="write-history-lvl">${escapeHtml(item.detectedLevel || "A2")}</span>
+            <span>${escapeHtml(formatWritingHistoryDate(item.createdAt))}</span>
+          </span>
+          <span class="write-history-snippet">${escapeHtml(snippet)}</span>
+        </button>
+        <button type="button" class="write-history-del-btn" data-history-del="${escapeHtml(item.id)}" title="${escapeHtml(delLabel)}" aria-label="${escapeHtml(delLabel)}">
+          <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    `;
+  }).join("");
+
+  el.writeHistoryPanel.querySelectorAll("[data-history-open]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const found = list.find(it => it.id === btn.dataset.historyOpen);
+      if (found) openWritingHistoryEntry(found);
+    });
+  });
+
+  el.writeHistoryPanel.querySelectorAll("[data-history-del]").forEach(btn => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      deleteWritingHistoryEntry(courseLang, btn.dataset.historyDel);
+    });
+  });
+}
+
+// === MINI-CHAT DE DUDAS RÁPIDAS ===
+function buildWritingFollowupContents({
+  targetLangCode,
+  targetLangName,
+  nativeLangCode,
+  nativeLangName,
+  sourceText,
+  feedbackJson,
+  chatHistory,
+  newQuestion
+}) {
+  const contextPrompt = `You are a concise, helpful language tutor for Luilingo.
+Target language being practiced: ${targetLangCode} (${targetLangName}).
+Explanation language: ${nativeLangCode} (${nativeLangName}).
+
+Student's original/transcribed text:
+"""
+${sourceText}
+"""
+
+Active correction feedback JSON:
+${JSON.stringify(feedbackJson)}
+
+Rules for this follow-up Q&A:
+- Answer the student's specific doubt briefly and directly in ${nativeLangName} (2–5 sentences max unless they ask for more examples).
+- Do NOT re-evaluate the entire text from scratch or repeat the full JSON.
+- Give concrete examples in ${targetLangName} when explaining differences between words, word order, prepositions, or more natural alternatives.`;
+
+  const contents = [
+    { role: "user", parts: [{ text: contextPrompt }] },
+    { role: "model", parts: [{ text: "OK" }] }
+  ];
+
+  (chatHistory || []).forEach(turn => {
+    if (!turn || !turn.text) return;
+    contents.push({
+      role: turn.role === "model" ? "model" : "user",
+      parts: [{ text: String(turn.text) }]
+    });
+  });
+
+  contents.push({ role: "user", parts: [{ text: newQuestion }] });
+  return contents;
+}
+
+function renderWritingFollowupThread() {
+  const threadEl = document.getElementById("write-followup-thread");
+  if (!threadEl) return;
+  threadEl.innerHTML = (state.writing.chatHistory || []).map(msg => `
+    <div class="write-followup-bubble ${msg.role === "user" ? "is-user" : "is-model"}">${escapeHtml(msg.text)}</div>
+  `).join("");
+  threadEl.scrollTop = threadEl.scrollHeight;
+}
+
+async function handleWritingFollowupSubmit() {
+  if (state.writing.isFollowupLoading || !state.writing.lastResult) return;
+  const inputEl = document.getElementById("write-followup-input");
+  const sendBtn = document.getElementById("btn-write-followup-send");
+  const errEl = document.getElementById("write-followup-error");
+  if (!inputEl || !sendBtn) return;
+
+  const question = inputEl.value.trim();
+  if (!question) return;
+
+  if (errEl) {
+    errEl.textContent = "";
+    errEl.classList.add("hidden");
+  }
+
+  if (!navigator.onLine) {
+    if (errEl) {
+      errEl.textContent = formatWritingError(new TypeError("Offline"));
+      errEl.classList.remove("hidden");
+    }
+    return;
+  }
+
+  const courseLang = getActiveCourseLang();
+  const nativeLang = getEffectiveContentLang();
+  const targetLangName = UI_LANG_META[courseLang]?.name || state.course?.idioma_nombre || courseLang;
+  const nativeLangName = UI_LANG_META[nativeLang]?.name || "Spanish";
+  const sourceText = state.writing.activeOriginalText || state.writing.lastResult.transcribed_text || "";
+
+  const prevHistory = [...(state.writing.chatHistory || [])];
+  state.writing.chatHistory.push({ role: "user", text: question });
+  inputEl.value = "";
+  renderWritingFollowupThread();
+
+  state.writing.isFollowupLoading = true;
+  sendBtn.disabled = true;
+  sendBtn.innerHTML = `${icon("loader", "ui-icon-xs spin-icon")}<span>${escapeHtml(t("write_followup_thinking"))}</span>`;
+
+  try {
+    const contents = buildWritingFollowupContents({
+      targetLangCode: courseLang,
+      targetLangName,
+      nativeLangCode: nativeLang,
+      nativeLangName,
+      sourceText,
+      feedbackJson: state.writing.lastResult,
+      chatHistory: prevHistory,
+      newQuestion: question
+    });
+    const reply = await callWritingGemini({
+      contents,
+      temperature: 0.4,
+      expectJson: false,
+      maxOutputTokens: 4096
+    });
+    state.writing.chatHistory.push({ role: "model", text: reply });
+    updateWritingHistoryChat(courseLang, state.writing.activeHistoryId, state.writing.chatHistory);
+    renderWritingFollowupThread();
+  } catch (err) {
+    state.writing.chatHistory.pop();
+    inputEl.value = question;
+    renderWritingFollowupThread();
+    if (errEl) {
+      errEl.textContent = formatWritingError(err);
+      errEl.classList.remove("hidden");
+    }
+  } finally {
+    state.writing.isFollowupLoading = false;
+    sendBtn.disabled = false;
+    sendBtn.innerHTML = `<span>${escapeHtml(t("write_followup_send"))}</span>`;
+  }
 }
 
 function getWritingCategoryMeta(cat) {
@@ -8178,8 +8624,27 @@ function renderWritingResult(resData) {
     `
     : "";
 
-  el.writeResultArea.innerHTML = `${transcribedHtml}${strengthsHtml}${correctionsHtml}${polishedHtml}`;
+  const followupHtml = `
+    <div class="write-res-card write-followup-card">
+      <div class="write-res-header">
+        <h3 class="write-res-title">${icon("chat", "ui-icon-sm")}<span>${escapeHtml(t("write_followup_title"))}</span></h3>
+      </div>
+      <p class="write-followup-hint">${escapeHtml(t("write_followup_hint"))}</p>
+      <div id="write-followup-thread" class="write-followup-thread" aria-live="polite"></div>
+      <div class="write-followup-row">
+        <input type="text" id="write-followup-input" class="write-followup-input" autocomplete="off" enterkeyhint="send" placeholder="${escapeHtml(t("write_followup_ph"))}" />
+        <button type="button" id="btn-write-followup-send" class="btn-primary write-followup-send">
+          <span>${escapeHtml(t("write_followup_send"))}</span>
+        </button>
+      </div>
+      <div id="write-followup-error" class="write-error-banner hidden" role="alert"></div>
+    </div>
+  `;
+
+  el.writeResultArea.innerHTML = `${transcribedHtml}${strengthsHtml}${correctionsHtml}${polishedHtml}${followupHtml}`;
   el.writeResultArea.classList.remove("hidden");
+
+  renderWritingFollowupThread();
 
   el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", () => {
     speakCustom(resData.polished_version, courseCode, 0.96);
@@ -8195,6 +8660,17 @@ function renderWritingResult(resData) {
       showToast(t("write_copied"), "info", 1400);
     }
   });
+
+  const followupInput = document.getElementById("write-followup-input");
+  const followupBtn = document.getElementById("btn-write-followup-send");
+  followupBtn?.addEventListener("click", handleWritingFollowupSubmit);
+  followupInput?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      handleWritingFollowupSubmit();
+    }
+  });
+  followupInput?.addEventListener("focus", () => ensureActiveInputVisible(followupInput));
 }
 
 async function handleWritingSubmit() {
@@ -8210,7 +8686,7 @@ async function handleWritingSubmit() {
   }
 
   if (!navigator.onLine) {
-    showWritingError(t("write_err_network"));
+    showWritingError(formatWritingError(new TypeError("Offline")));
     return;
   }
 
@@ -8245,22 +8721,21 @@ async function handleWritingSubmit() {
   setWritingSubmitting(true);
   try {
     const result = await requestWritingCorrection(parts);
+    const savedEntry = saveWritingHistoryEntry(courseLang, {
+      originalText: userText || result.transcribed_text || "",
+      result
+    });
     state.writing.lastResult = result;
     state.writing.lastCourseLang = courseLang;
+    state.writing.activeOriginalText = userText || result.transcribed_text || "";
+    state.writing.activeHistoryId = savedEntry.id;
+    state.writing.chatHistory = [];
     saveRecentWritingMistakes(courseLang, result.mistake_tags);
     renderWritingResult(result);
     updateWritingWordCountUI();
     el.writeResultArea?.scrollIntoView({ behavior: "smooth", block: "nearest" });
   } catch (err) {
-    if (!navigator.onLine || err instanceof TypeError) {
-      showWritingError(t("write_err_network"));
-    } else if (err?.status === 429) {
-      showWritingError(t("write_err_rate_limit"));
-    } else if (err?.status === 503) {
-      showWritingError(t("write_err_unavailable"));
-    } else {
-      showWritingError(t("write_err_generic"));
-    }
+    showWritingError(formatWritingError(err));
   } finally {
     setWritingSubmitting(false);
   }
@@ -8275,6 +8750,15 @@ function setupWritingPractice() {
   });
 
   el.writeInput.addEventListener("focus", () => ensureActiveInputVisible(el.writeInput));
+
+  el.btnWriteHistory?.addEventListener("click", () => {
+    state.writing.historyOpen = !state.writing.historyOpen;
+    el.writeHistoryPanel?.classList.toggle("hidden", !state.writing.historyOpen);
+    el.btnWriteHistory.setAttribute("aria-expanded", state.writing.historyOpen ? "true" : "false");
+    if (state.writing.historyOpen) {
+      renderWritingHistoryPanel(getActiveCourseLang());
+    }
+  });
 
   const handleWritingPhotoFile = async (file) => {
     if (!file) return;
@@ -8324,6 +8808,9 @@ function setupWritingPractice() {
     clearWritingPhoto();
     clearWritingError();
     state.writing.lastResult = null;
+    state.writing.activeOriginalText = "";
+    state.writing.activeHistoryId = "";
+    state.writing.chatHistory = [];
     if (el.writeResultArea) {
       el.writeResultArea.innerHTML = "";
       el.writeResultArea.classList.add("hidden");

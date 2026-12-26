@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=53" />
+  <link rel="stylesheet" href="styles.css?v=54" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -368,18 +368,29 @@
             <h2 class="write-title" data-i18n="write_title">Escritura libre</h2>
             <span id="write-target-pill" class="write-target-pill"></span>
           </div>
-          <label class="write-level-control" for="write-level-select">
-            <span class="write-level-label" data-i18n="write_level_label">Nivel</span>
-            <select id="write-level-select" class="write-level-select" aria-label="Nivel" data-i18n-aria="write_level_label">
-              <option value="auto" data-i18n="write_level_auto">Auto</option>
-              <option value="A1">A1</option>
-              <option value="A2">A2</option>
-              <option value="B1">B1</option>
-              <option value="B2">B2</option>
-              <option value="C1">C1</option>
-            </select>
-          </label>
+          <div class="write-header-controls">
+            <button id="btn-write-history" class="pill-btn write-history-toggle-btn" type="button" aria-expanded="false" aria-controls="write-history-panel">
+              <svg class="ui-icon ui-icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15.5 14" />
+              </svg>
+              <span id="write-history-btn-label" data-i18n="write_history_btn">Historial</span>
+            </button>
+            <label class="write-level-control" for="write-level-select">
+              <span class="write-level-label" data-i18n="write_level_label">Nivel</span>
+              <select id="write-level-select" class="write-level-select" aria-label="Nivel" data-i18n-aria="write_level_label">
+                <option value="auto" data-i18n="write_level_auto">Auto</option>
+                <option value="A1">A1</option>
+                <option value="A2">A2</option>
+                <option value="B1">B1</option>
+                <option value="B2">B2</option>
+                <option value="C1">C1</option>
+              </select>
+            </label>
+          </div>
         </div>
+
+        <div id="write-history-panel" class="write-history-panel hidden"></div>
 
         <div id="write-diacritics-bar" class="diacritics-bar hidden" role="toolbar"></div>
 
@@ -638,6 +649,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=53"></script>
+  <script src="app.js?v=54"></script>
 </body>
 </html>

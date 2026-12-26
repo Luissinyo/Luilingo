@@ -3903,6 +3903,206 @@ body {
   color: #059669;
 }
 
+/* === HISTORIAL LOCAL DE ESCRITURA === */
+.write-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.write-history-toggle-btn {
+  min-height: 36px;
+  padding: 0.28rem 0.68rem;
+  font-size: 0.78rem;
+  border-radius: 10px;
+}
+
+.write-history-panel {
+  margin-bottom: 0.85rem;
+  padding: 0.65rem;
+  border-radius: var(--radius-md, 14px);
+  background: var(--bg);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  max-height: 270px;
+  overflow-y: auto;
+}
+
+.write-history-empty {
+  margin: 0.35rem 0.4rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.write-history-item {
+  display: flex;
+  align-items: stretch;
+  gap: 0.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.write-history-item.active {
+  border-color: color-mix(in srgb, var(--section-accent, #10B981) 55%, var(--border));
+  background: color-mix(in srgb, var(--section-accent, #10B981) 8%, var(--surface));
+}
+
+.write-history-open-btn {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 0.65rem;
+  background: transparent;
+  border: none;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+}
+
+.write-history-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.write-history-lvl {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.06rem 0.42rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--section-accent, #10B981) 16%, var(--surface-elevated));
+  color: var(--section-accent, #10B981);
+}
+
+.write-history-snippet {
+  font-size: 0.84rem;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.write-history-del-btn {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: none;
+  border-left: 1px solid var(--border);
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.14s ease, color 0.14s ease;
+}
+
+.write-history-del-btn:hover {
+  background: rgba(239, 68, 68, 0.14);
+  color: #F87171;
+}
+
+/* === MINI-CHAT DE DUDAS RÁPIDAS === */
+.write-followup-card {
+  border-color: color-mix(in srgb, var(--section-accent, #10B981) 28%, var(--border));
+}
+
+.write-followup-hint {
+  margin: 0 0 0.65rem;
+  font-size: 0.82rem;
+  line-height: 1.42;
+  color: var(--text-muted);
+}
+
+.write-followup-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-height: 280px;
+  overflow-y: auto;
+  margin-bottom: 0.7rem;
+}
+
+.write-followup-thread:empty {
+  display: none;
+  margin-bottom: 0;
+}
+
+.write-followup-bubble {
+  max-width: 90%;
+  padding: 0.58rem 0.78rem;
+  border-radius: 14px;
+  font-size: 0.88rem;
+  line-height: 1.48;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.write-followup-bubble.is-user {
+  align-self: flex-end;
+  background: color-mix(in srgb, var(--section-accent, #10B981) 18%, var(--surface-elevated));
+  border: 1px solid color-mix(in srgb, var(--section-accent, #10B981) 42%, transparent);
+  color: var(--text);
+  border-bottom-right-radius: 4px;
+}
+
+.write-followup-bubble.is-model {
+  align-self: flex-start;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-bottom-left-radius: 4px;
+}
+
+.write-followup-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.write-followup-input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md, 14px);
+  padding: 0.5rem 0.8rem;
+  font-family: inherit;
+  font-size: 0.92rem;
+  outline: none;
+}
+
+.write-followup-input:focus {
+  border-color: var(--section-accent, #10B981);
+}
+
+.write-followup-send {
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
