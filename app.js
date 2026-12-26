@@ -7921,17 +7921,40 @@ function showWritingError(msg) {
   el.writeErrorBanner.classList.remove("hidden");
 }
 
-function clearWritingPhoto() {
+function clearWritingAttachment() {
   state.writing.photoBase64 = "";
   state.writing.photoMime = "";
   state.writing.photoDataUrl = "";
   state.writing.photoKb = 0;
-  if (el.writeCameraInput) el.writeCameraInput.value = "";
-  if (el.writePhotoInput) el.writePhotoInput.value = "";
-  if (el.writePhotoThumb) el.writePhotoThumb.removeAttribute("src");
-  if (el.writePhotoMeta) el.writePhotoMeta.textContent = "";
-  el.writePhotoPreviewWrap?.classList.add("hidden");
+  state.writing.pendingTranscription = "";
+  const camInput = el.writeCameraInput || document.getElementById("write-camera-input");
+  const photoInput = el.writePhotoInput || document.getElementById("write-photo-input");
+  if (camInput) camInput.value = "";
+  if (photoInput) photoInput.value = "";
+  const thumb = el.writePhotoThumb || document.getElementById("write-photo-thumb");
+  const meta = el.writePhotoMeta || document.getElementById("write-photo-meta");
+  const previewWrap = el.writePhotoPreviewWrap || document.getElementById("write-photo-preview-wrap");
+  if (thumb) thumb.removeAttribute("src");
+  if (meta) meta.textContent = "";
+  previewWrap?.classList.add("hidden");
   updateWritingWordCountUI();
+}
+
+function clearWritingPhoto() {
+  clearWritingAttachment();
+}
+
+function clearWritingResultArea() {
+  state.writing.lastResult = null;
+  state.writing.activeOriginalText = "";
+  state.writing.activeHistoryId = "";
+  state.writing.chatHistory = [];
+  state.writing.pendingTranscription = "";
+  const area = el.writeResultArea || document.getElementById("write-result-area");
+  if (area) {
+    area.innerHTML = "";
+    area.classList.add("hidden");
+  }
 }
 
 function setWritingSubmitting(loading) {
@@ -8932,6 +8955,12 @@ async function handleWritingSubmit() {
     return;
   }
 
+  // Limpia cualquier adjunto residual si esta corrección es solo texto y vacía el resultado/mini-chat anterior
+  if (!hasImage) {
+    clearWritingAttachment();
+  }
+  clearWritingResultArea();
+
   const courseLang = getActiveCourseLang();
   const nativeLang = getEffectiveContentLang();
   const targetLangName = UI_LANG_META[courseLang]?.name || state.course?.idioma_nombre || courseLang;
@@ -8963,6 +8992,9 @@ async function handleWritingSubmit() {
   setWritingSubmitting(true);
   try {
     const result = await requestWritingCorrection(parts);
+    if (!hasImage) {
+      result.transcribed_text = "";
+    }
     const savedEntry = saveWritingHistoryEntry(courseLang, {
       originalText: userText || result.transcribed_text || "",
       result
@@ -8973,6 +9005,9 @@ async function handleWritingSubmit() {
     state.writing.activeHistoryId = savedEntry.id;
     state.writing.chatHistory = [];
     saveRecentWritingMistakes(courseLang, result.mistake_tags);
+    if (hasImage) {
+      clearWritingAttachment();
+    }
     renderWritingResult(result);
     updateWritingWordCountUI();
     el.writeResultArea?.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -9017,7 +9052,7 @@ function setupWritingPractice() {
       if (el.writePhotoMeta) el.writePhotoMeta.textContent = t("write_photo_ready", { kb: compressed.kb });
       updateWritingWordCountUI();
     } catch {
-      clearWritingPhoto();
+      clearWritingAttachment();
       showWritingError(t("write_photo_error"));
     }
   };
@@ -9041,22 +9076,15 @@ function setupWritingPractice() {
   });
 
   el.btnWritePhotoRemove?.addEventListener("click", () => {
-    clearWritingPhoto();
+    clearWritingAttachment();
     clearWritingError();
   });
 
   el.btnWriteClear?.addEventListener("click", () => {
     if (el.writeInput) el.writeInput.value = "";
-    clearWritingPhoto();
+    clearWritingAttachment();
+    clearWritingResultArea();
     clearWritingError();
-    state.writing.lastResult = null;
-    state.writing.activeOriginalText = "";
-    state.writing.activeHistoryId = "";
-    state.writing.chatHistory = [];
-    if (el.writeResultArea) {
-      el.writeResultArea.innerHTML = "";
-      el.writeResultArea.classList.add("hidden");
-    }
     updateWritingWordCountUI();
   });
 
