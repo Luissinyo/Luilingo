@@ -1,0 +1,396 @@
+{
+  "etapa_titulo": "Phase 3 : Temps verbaux et récits",
+  "titulo": "Unité 42 : Organiser des agendas et des rendez-vous",
+  "descripcion": "Apprenez à programmer des rendez-vous et à modifier des plans en utilisant le présent continu à valeur future.",
+  "teoria": {
+    "regla_clave": "Le présent continu (am/is/are + verbe-ing) est fréquemment utilisé en anglais pour exprimer des plans et des rendez-vous déjà confirmés dans un avenir proche. Contrairement à l'espagnol, c'est la forme la plus naturelle pour parler d'agendas organisés.",
+    "reglas_bloque": [
+      {
+        "titulo": "Confirmer des heures et des dates",
+        "formula": "Sujet + am/is/are + meeting / seeing + [Temps]",
+        "ejemplos": [
+          "I am meeting John tomorrow. (Je rencontre John demain.)",
+          "She is seeing the dentist at five. (Elle voit le dentiste à cinq heures.)"
+        ],
+        "excepcion": "Un marqueur temporel futur (tomorrow, next week) est toujours requis pour éviter toute confusion avec le présent."
+      },
+      {
+        "titulo": "Proposer et reporter des rendez-vous",
+        "formula": "Can we postpone...? / Is... working for you?",
+        "ejemplos": [
+          "Can we postpone our meeting? (Pouvons-nous reporter notre réunion ?)",
+          "Is Friday working for you? (Est-ce que vendredi vous/te convient ?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Changer des plans à la dernière minute",
+        "formula": "Sujet + are/is shifting / rescheduling + [Événement]",
+        "ejemplos": [
+          "We are rescheduling the call. (Nous reprogrammons l'appel.)",
+          "They are cancelling the reservation. (Ils annulent la réservation.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "pendant ce temps"
+      },
+      {
+        "funcion": "sinon"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "se réunir / se donner rendez-vous",
+      "tiempo": "Présent Continu",
+      "formas": [
+        {
+          "persona": "je (moi)",
+          "ejemplo_es": "Je rencontre le client à midi."
+        },
+        {
+          "persona": "tu (toi)",
+          "ejemplo_es": "Tu retrouves Sarah plus tard."
+        },
+        {
+          "persona": "il/elle (il/elle)",
+          "ejemplo_es": "Il rencontre son chef demain."
+        }
+      ]
+    },
+    {
+      "traduccion": "reprogrammer",
+      "tiempo": "Présent Continu",
+      "formas": [
+        {
+          "persona": "je (moi)",
+          "ejemplo_es": "Je reprogramme le rendez-vous."
+        },
+        {
+          "persona": "nous (nous)",
+          "ejemplo_es": "Nous reprogrammons notre voyage."
+        },
+        {
+          "persona": "ils (eux)",
+          "ejemplo_es": "Ils reprogramment l'événement."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "rendez-vous",
+      "categoria": "Nom",
+      "ejemplo_es": "Elle réserve un rendez-vous médical."
+    },
+    {
+      "traduccion": "créneau / plage horaire",
+      "categoria": "Nom",
+      "ejemplo_es": "Nous trouvons un créneau libre pour l'appel."
+    },
+    {
+      "traduccion": "confirmer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu appelles pour confirmer notre réservation."
+    },
+    {
+      "traduccion": "disponibilité",
+      "categoria": "Nom",
+      "ejemplo_es": "Il vérifie sa disponibilité pour la semaine prochaine."
+    },
+    {
+      "traduccion": "reprogrammer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Nous discutons de la manière de reprogrammer."
+    },
+    {
+      "traduccion": "ponctuel",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Elle est très ponctuelle aujourd'hui."
+    },
+    {
+      "traduccion": "sans faute / ponctuellement",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Ils arrivent ponctuellement à dix heures."
+    },
+    {
+      "traduccion": "chevauchement / coïncidence",
+      "categoria": "Nom",
+      "ejemplo_es": "Je remarque un chevauchement d'horaires."
+    },
+    {
+      "traduccion": "donner la priorité",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu apprends à prioriser les tâches."
+    },
+    {
+      "traduccion": "interruption",
+      "categoria": "Nom",
+      "ejemplo_es": "Il évite toute interruption."
+    },
+    {
+      "traduccion": "intérimaire / provisoire",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Ils utilisent un plan provisoire."
+    },
+    {
+      "traduccion": "simultané",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Je gère des appels simultanés."
+    },
+    {
+      "traduccion": "engagement",
+      "categoria": "Nom",
+      "ejemplo_es": "Elle examine son engagement hebdomadaire."
+    },
+    {
+      "traduccion": "déléguer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Tu es disposé à déléguer des tâches."
+    },
+    {
+      "traduccion": "charge de travail",
+      "categoria": "Nom",
+      "ejemplo_es": "Il équilibre sa charge de travail."
+    },
+    {
+      "traduccion": "optimiser / simplifier",
+      "categoria": "Verbe",
+      "ejemplo_es": "Nous travaillons pour optimiser le processus."
+    }
+  ],
+  "glosario_extra": {
+    "tomorrow": {
+      "traduccion": "demain"
+    },
+    "later": {
+      "traduccion": "plus tard"
+    },
+    "week": {
+      "traduccion": "semaine"
+    }
+  },
+  "frases": [
+    {
+      "es": "Je vérifie mon agenda demain.",
+      "es_alt": [
+        "Je suis en train de vérifier mon agenda demain."
+      ],
+      "nota": "Présent continu à valeur de futur proche.",
+      "nativa_es": "Je vais vérifier mon agenda demain."
+    },
+    {
+      "es": "Elle réserve un rendez-vous.",
+      "es_alt": [
+        "Elle est en train de réserver un rendez-vous."
+      ],
+      "nota": "Action programmée."
+    },
+    {
+      "es": "Nous trouvons un créneau libre.",
+      "es_alt": [
+        "Nous sommes en train de trouver un créneau libre."
+      ],
+      "nota": "Utilisation de 'slot' pour un espace horaire."
+    },
+    {
+      "es": "Tu repousses la réunion.",
+      "es_alt": [
+        "Tu es en train de repousser la réunion."
+      ],
+      "nota": "Utilisation du verbe postpone.",
+      "nativa_es": "Tu retardes la réunion."
+    },
+    {
+      "es": "Il confirme sa disponibilité.",
+      "es_alt": [
+        "Il est en train de confirmer sa disponibilité."
+      ],
+      "nota": "Coordination des temps."
+    },
+    {
+      "es": "Ils reprogramment la date limite.",
+      "es_alt": [
+        "Ils sont en train de reprogrammer la date limite."
+      ],
+      "nota": "Élargissement du vocabulaire temporel."
+    },
+    {
+      "es": "J'arrive ponctuellement à dix heures.",
+      "es_alt": [
+        "Je suis en train d'arriver ponctuellement à dix heures."
+      ],
+      "nota": "Utilisation de l'adverbe promptly.",
+      "nativa_es": "J'arrive pile à dix heures."
+    },
+    {
+      "es": "Elle évite tout chevauchement d'horaires.",
+      "es_alt": [
+        "Elle est en train d'éviter tout chevauchement."
+      ],
+      "nota": "Utilisation de 'overlap'."
+    },
+    {
+      "es": "Nous priorisons des tâches importantes.",
+      "es_alt": [
+        "Nous sommes en train de prioriser des tâches importantes."
+      ],
+      "nota": "Organisation du travail."
+    },
+    {
+      "es": "Tu fixes une date provisoire.",
+      "es_alt": [
+        "Tu es en train de fixer une date provisoire."
+      ],
+      "nota": "Utilisation de 'tentative'.",
+      "nativa_es": "Tu fixes une date provisoire."
+    },
+    {
+      "es": "Ils gèrent des appels simultanés.",
+      "es_alt": [
+        "Ils sont en train de gérer des appels simultanés."
+      ],
+      "nota": "Structures avancées de planification."
+    },
+    {
+      "es": "Je révise mon engagement hebdomadaire.",
+      "es_alt": [
+        "Je suis en train de réviser mon engagement hebdomadaire."
+      ],
+      "nota": "Utilisation de 'commitment'."
+    },
+    {
+      "es": "Il équilibre sa lourde charge de travail.",
+      "es_alt": [
+        "Il est en train d'équilibrer sa charge de travail."
+      ],
+      "nota": "Utilisation de 'workload'."
+    },
+    {
+      "es": "Nous travaillons pour optimiser le processus.",
+      "es_alt": [
+        "Nous sommes en train de travailler pour optimiser le processus."
+      ],
+      "nota": "Utilisation de 'streamline'.",
+      "nativa_es": "Nous essayons de simplifier le processus."
+    },
+    {
+      "es": "Tu délègues des tâches à d'autres.",
+      "es_alt": [
+        "Tu es en train de déléguer des tâches à d'autres."
+      ],
+      "nota": "Utilisation de 'delegate'."
+    },
+    {
+      "es": "Elle utilise un plan provisoire.",
+      "es_alt": [
+        "Elle est en train d'utiliser un plan provisoire."
+      ],
+      "nota": "Utilisation de 'interim'."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'I' au présent continu",
+      "solucion_es": "Je rencontre John demain.",
+      "nota_gramatical": "Le sujet 'I' utilise l'auxiliaire 'am'."
+    },
+    {
+      "prompt": "Conjuguez pour 'she' au présent continu",
+      "solucion_es": "Elle réserve un rendez-vous.",
+      "nota_gramatical": "La troisième personne du singulier utilise 'is'."
+    },
+    {
+      "prompt": "Conjuguez pour 'we' au présent continu",
+      "solucion_es": "Nous reprogrammons la réunion.",
+      "nota_gramatical": "Le pluriel 'we' utilise l'auxiliaire 'are'."
+    },
+    {
+      "prompt": "Complétez avec le verbe au gérondif",
+      "solucion_es": "Il confirme sa disponibilité.",
+      "nota_gramatical": "Ajoutez '-ing' au verbe principal."
+    },
+    {
+      "prompt": "Complétez avec le verbe au gérondif",
+      "solucion_es": "Ils reportent la tâche.",
+      "nota_gramatical": "Supprimez le 'e' final et ajoutez '-ing'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer à la forme négative",
+      "solucion_es": "Je ne rencontre pas John demain.",
+      "nota_gramatical": "Placez 'not' après le verbe to be.",
+      "version_nativa_es": "Je ne vais pas voir John demain."
+    },
+    {
+      "etiqueta": "Affirmatif → Interrogatif",
+      "orden": "Transformer en question",
+      "solucion_es": "Est-ce qu'elle réserve un rendez-vous ?",
+      "nota_gramatical": "Inversez le sujet et le verbe to be.",
+      "version_nativa_es": "Va-t-elle réserver un rendez-vous ?"
+    },
+    {
+      "etiqueta": "Pluriel → Singulier",
+      "orden": "Changer le sujet en 'He'",
+      "solucion_es": "Il reprogramme la réunion.",
+      "nota_gramatical": "Remplacez 'We are' par 'He is'.",
+      "version_nativa_es": "Il est en train de reprogrammer la réunion."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer à la forme négative",
+      "solucion_es": "Tu ne confirmes pas ta disponibilité.",
+      "nota_gramatical": "Utilisez 'are not' ou la contraction.",
+      "version_nativa_es": "Tu ne confirmes pas ta disponibilité."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Je me rencontre demain.",
+          "pista_es": "I + meeting",
+          "version_nativa_es": "Je me retrouve demain."
+        },
+        {
+          "prompt_es": "Elle se rencontre demain.",
+          "pista_es": "She + is",
+          "version_nativa_es": "Elle se retrouve demain."
+        },
+        {
+          "prompt_es": "Est-ce qu'elle se rencontre demain ?",
+          "pista_es": "Question"
+        },
+        {
+          "prompt_es": "Elle ne se rencontre pas demain.",
+          "pista_es": "Négatif",
+          "version_nativa_es": "Elle ne se retrouve pas demain."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous organisez un rendez-vous avec un collègue de travail et vous devez ajuster les horaires.",
+    "ejemplo_nativo_es": "Bonjour ! Je vérifie mon agenda en ce moment et je trouve un chevauchement. Pouvons-nous reporter notre réunion à un créneau provisoire la semaine prochaine ?",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Confirmez votre disponibilité pour demain."
+      },
+      {
+        "id": "m2",
+        "texto": "Proposez de reporter la réunion en cas de chevauchement."
+      },
+      {
+        "id": "m3",
+        "texto": "Fixez une date provisoire pour le nouveau créneau."
+      }
+    ]
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "etapa_titulo": "Fáze 4: Koheze a rodilý registr",
+  "titulo": "Lekce 58: Frázová slovesa II (komunikace)",
+  "descripcion": "Zvládněte pokročilá frázová slovesa pro práci, studium a řešení problémů.",
+  "teoria": {
+    "regla_clave": "Frázová slovesa kombinují sloveso s částicí a vytvářejí tak zcela nové významy. Předmět může stát uprostřed nebo na konci podle typu.",
+    "reglas_bloque": [
+      {
+        "titulo": "Zjištění informací (find out)",
+        "formula": "find + out + [informace]",
+        "ejemplos": [
+          "I need to find out the truth. (Potřebuji zjistit pravdu.)",
+          "She wants to find out early. (Ona se chce dozvědět brzy.)"
+        ],
+        "excepcion": "Částice 'out' jde za zájmeno, pokud je předmětem osobní zájmeno."
+      },
+      {
+        "titulo": "Řešení a výpočet (figure out)",
+        "formula": "figure + out + [problém]",
+        "ejemplos": [
+          "We can figure out this puzzle. (Můžeme vyřešit tuto hádanku.)",
+          "He will figure out the cost. (On spočítá náklady.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Hledání a vzdání se (look for / give up)",
+        "formula": "look for + [předmět] / give up + [činnost]",
+        "ejemplos": [
+          "I am looking for my keys. (Hledám své klíče.)",
+          "Never give up your dreams. (Nikdy se nevzdávej svých snů.)"
+        ],
+        "excepcion": "'Look for' neodlučuje sloveso od předložky."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "proto"
+      },
+      {
+        "funcion": "mezitím"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "zjistit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "I (já)",
+          "ejemplo_es": "Zjisťuji pravdu."
+        },
+        {
+          "persona": "You (ty)",
+          "ejemplo_es": "Zjisťuješ pravdu."
+        },
+        {
+          "persona": "He/She (on/ona)",
+          "ejemplo_es": "Ona zjišťuje pravdu."
+        },
+        {
+          "persona": "We (my)",
+          "ejemplo_es": "Zjišťujeme pravdu."
+        },
+        {
+          "persona": "They (vy/oni)",
+          "ejemplo_es": "Zjišťují pravdu."
+        }
+      ]
+    },
+    {
+      "traduccion": "vyřešit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "I (já)",
+          "ejemplo_es": "Řeším problém."
+        },
+        {
+          "persona": "You (ty)",
+          "ejemplo_es": "Řešíš problém."
+        },
+        {
+          "persona": "He/She (on/ona)",
+          "ejemplo_es": "On řeší problém."
+        },
+        {
+          "persona": "We (my)",
+          "ejemplo_es": "Řešíme problém."
+        },
+        {
+          "persona": "They (vy/oni)",
+          "ejemplo_es": "Řeší problém."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "tajemství",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Uchovej toto tajemství v bezpečí."
+    },
+    {
+      "traduccion": "fakt",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Toto je ověřený fakt."
+    },
+    {
+      "traduccion": "hádanka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vyřeš tuto těžkou hádanku."
+    },
+    {
+      "traduccion": "chyba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nedělej chybu."
+    },
+    {
+      "traduccion": "klíče",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám své klíče."
+    },
+    {
+      "traduccion": "naděje",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nikdy neztrácej naději."
+    },
+    {
+      "traduccion": "příležitost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Využij skvělé příležitosti."
+    },
+    {
+      "traduccion": "sen",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nevzdávej se svého snu."
+    },
+    {
+      "traduccion": "vyhrknout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci vyhrknout důvěrnou audity zprávu dříve, než skončí schůzka."
+    },
+    {
+      "traduccion": "ztratit nit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Mívám tendenci ztratit nit během živého přenosu pokaždé, když kamera přiblíží."
+    },
+    {
+      "traduccion": "vytratit se (o hlase)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Neměl bys nechat vyznít svůj hlas do prázdna při přednášení technické prezentace před představenstvem."
+    },
+    {
+      "traduccion": "přehlušit křikem",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pokusili se přehlušit křikem hlavního řečníka během bouřlivé parlamentní debaty."
+    },
+    {
+      "traduccion": "ozvat se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíme se ozvat proti korporátní korupci pomocí našeho interního oznamovacího kanálu."
+    },
+    {
+      "traduccion": "podrobně vysvětlit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš podrobně vysvětlit každou z doložek o odpovědnosti ve smlouvě pro investory."
+    },
+    {
+      "traduccion": "probrat do hloubki",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pojďme zítra ráno v zasedací místnosti podrobně probrat strategii akvizice."
+    },
+    {
+      "traduccion": "vyřídit vzkaz",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Prosím, předejte toto šifrované diplomatické depeše velvyslanci okamžitě."
+    },
+    {
+      "traduccion": "zaseknout se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Podezřelý se rozhodl zaseknout, jakmile obhájce vstoupil do výslechové místnosti."
+    },
+    {
+      "traduccion": "přijít na chuť",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Začal jsem přicházet na chuť jeho radikálnímu návrhu, jakmile ukázal finanční projekce."
+    }
+  ],
+  "glosario_extra": {
+    "know": {
+      "traduccion": "vědět"
+    },
+    "make": {
+      "traduccion": "dělat"
+    }
+  },
+  "frases": [
+    {
+      "es": "Potřebuji zjistit pravdu.",
+      "es_alt": [
+        "Musím odhalit pravdu."
+      ],
+      "nota": "Použití find out pro skryté informace.",
+      "nativa_es": "Musím se dozvědět pravdu."
+    },
+    {
+      "es": "Ona chce odhalit tajemství.",
+      "es_alt": [
+        "Ona chce zjistit tajemství."
+      ],
+      "nota": "Třetí osoba jednotného čísla."
+    },
+    {
+      "es": "Musíme zjistit každý detail.",
+      "es_alt": [
+        "Musíme odhalit každý detail."
+      ],
+      "nota": "Použití s modálním slovesem must."
+    },
+    {
+      "es": "Můžeš zjistit odpověď?",
+      "es_alt": [
+        "Můžeš odhalit odpověď?"
+      ],
+      "nota": "Tázací věta."
+    },
+    {
+      "es": "Oni chtějí zjistit důvod.",
+      "es_alt": [
+        "Oni chtějí vědět proč."
+      ],
+      "nota": "Množné číslo s want."
+    },
+    {
+      "es": "Dokážu vyřešit tuto hádanku.",
+      "es_alt": [
+        "Jsem schopen rozluštit tuto hádanku."
+      ],
+      "nota": "Figure out pro složité problémy.",
+      "nativa_es": "Dokázal bych si s touto hádankou poradit."
+    },
+    {
+      "es": "Ona potřebuje najít řešení.",
+      "es_alt": [
+        "Ona potřebuje vymyslet řešení."
+      ],
+      "nota": "Kombinace s novým podstatným jménem."
+    },
+    {
+      "es": "Musíme přijít na chybu.",
+      "es_alt": [
+        "Musíme vyřešit nedostatek."
+      ],
+      "nota": "Povinnost s must."
+    },
+    {
+      "es": "Můžeš vyřešit problém?",
+      "es_alt": [
+        "Můžeš vyřešit potíž?"
+      ],
+      "nota": "Formální otázka."
+    },
+    {
+      "es": "Oni chtějí spočítat výsledek.",
+      "es_alt": [
+        "Oni chtějí zjistit výsledek."
+      ],
+      "nota": "Sloveso want + infinitiv."
+    },
+    {
+      "es": "Hledám své klíče.",
+      "es_alt": [
+        "Hledám klíče."
+      ],
+      "nota": "Přítomný průběhový čas s look for.",
+      "nativa_es": "Pátrám po svých klíčích."
+    },
+    {
+      "es": "Ona se svého snu nikdy nevzdá.",
+      "es_alt": [
+        "Ona se se svým snem nikdy nerozloučí."
+      ],
+      "nota": "Budoucí čas s will a give up.",
+      "nativa_es": "Ona nikdy nehodí flintu do žita."
+    },
+    {
+      "es": "Nesmíme se vzdát našeho cíle.",
+      "es_alt": [
+        "Nesmíme se vzdát našeho záměru."
+      ],
+      "nota": "Zápor s modálním slovesem."
+    },
+    {
+      "es": "Hledáš příležitost?",
+      "es_alt": [
+        "Pátráš po příležitosti?"
+      ],
+      "nota": "Průběhová otázka."
+    },
+    {
+      "es": "Oni dál hledají řešení.",
+      "es_alt": [
+        "Pokračují v hledání řešení."
+      ],
+      "nota": "Použití keep + ing."
+    },
+    {
+      "es": "Nevzdávej své úsilí.",
+      "es_alt": [
+        "Nevzdávej to se svým úsilím."
+      ],
+      "nota": "Záporný rozkaz."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro I ('zjistit')",
+      "solucion_es": "Zjišťuji pravdu.",
+      "nota_gramatical": "Přítomný prostý čas, první osoba."
+    },
+    {
+      "prompt": "Časuj pro She ('vyřešit')",
+      "solucion_es": "Ona řeší problém.",
+      "nota_gramatical": "Třetí osoba přidává -s."
+    },
+    {
+      "prompt": "Časuj pro We ('hledat')",
+      "solucion_es": "Hledáme naše klíče.",
+      "nota_gramatical": "Přítomný prostý čas množného čísla."
+    },
+    {
+      "prompt": "Časuj pro You ('vzdát se')",
+      "solucion_es": "Nikdy se nevzdáváš svého snu.",
+      "nota_gramatical": "Příslovce frekvence před slovesem."
+    },
+    {
+      "prompt": "Časuj pro They ('zjistit')",
+      "solucion_es": "Oni objevují tajemství.",
+      "nota_gramatical": "Množné číslo bez změn."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Změnit na zápor",
+      "solucion_es": "Nezjišťuji pravdu.",
+      "nota_gramatical": "Použití do not.",
+      "version_nativa_es": "Nedozvídám se pravdu."
+    },
+    {
+      "etiqueta": "Kladná → Tázací",
+      "orden": "Změnit na otázku",
+      "solucion_es": "Vyřeší ona ten problém?",
+      "nota_gramatical": "Pomocné does na začátku a základní tvar slovesa."
+    },
+    {
+      "etiqueta": "Přítomný → Minulý",
+      "orden": "Změnit na minulý čas",
+      "solucion_es": "Hledali jsme klíče.",
+      "nota_gramatical": "Pravidelné sloveso look s -ed."
+    },
+    {
+      "etiqueta": "Kladná → Záporný rozkaz",
+      "orden": "Změnit na záporný rozkaz",
+      "solucion_es": "Nevzdávej se svého snu.",
+      "nota_gramatical": "Použití Don't pro zákaz.",
+      "version_nativa_es": "Neházej flintu do žita s tím svým snem."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovní smršť — pokaždé změň tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Já zjišťuji pravdu.",
+          "pista_es": "find out"
+        },
+        {
+          "prompt_es": "On zjišťuje pravdu.",
+          "pista_es": "třetí osoba"
+        },
+        {
+          "prompt_es": "Zjišťuje on pravdu?",
+          "pista_es": "otázka"
+        },
+        {
+          "prompt_es": "On nezjišťuje pravdu.",
+          "pista_es": "zápor"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Jsi na pracovní schůzce a snažíš se vyřešit složitý problém s kolegou.",
+    "ejemplo_nativo_es": "Vyřeším problém a zjistím každý detail.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Uveď, že potřebuješ zjistit pravdu o zprávě."
+      },
+      {
+        "id": "m2",
+        "texto": "Poznamenej, že dokážeš vyřešit technický problém."
+      },
+      {
+        "id": "m3",
+        "texto": "Požádej, aby nevzdávali hledání řešení."
+      }
+    ]
+  }
+}

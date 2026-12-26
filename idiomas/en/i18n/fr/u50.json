@@ -1,0 +1,406 @@
+{
+  "etapa_titulo": "Phase 4 : Cohésion et Registre Natif",
+  "titulo": "Unité 50 : Conditionnel réel (1er conditionnel)",
+  "descripcion": "Négociez des conditions réelles, des avertissements et des conséquences avec le premier conditionnel.",
+  "teoria": {
+    "regla_clave": "Le premier conditionnel relie une condition probable au présent à sa conséquence directe au futur ('will' ou 'can'). Il est utilisé pour négocier, avertir et promettre des situations réelles.",
+    "reglas_bloque": [
+      {
+        "titulo": "La structure de base avec if",
+        "formula": "If + présent simple, + will / can",
+        "ejemplos": [
+          "If you sign the contract, we will start tomorrow. (Si vous signez le contrat, nous commencerons demain.)",
+          "If it rains, we can stay indoors. (S'il pleut, nous pouvons rester à l'intérieur.)"
+        ],
+        "excepcion": "La clause 'if' peut se placer au début ou à la fin de la phrase ; si elle est au début, elle est suivie d'une virgule de séparation."
+      },
+      {
+        "titulo": "Avertissements et conditions strictes",
+        "formula": "Unless + présent, + will / won't",
+        "ejemplos": [
+          "Unless you pay today, they will cancel the order. (À moins que vous ne payiez aujourd'hui, ils annuleront la commande.)",
+          "If you hurry, you will catch the train. (Si vous vous dépêchez, vous attraperez le train.)"
+        ],
+        "excepcion": "'Unless' contient déjà un sens négatif (à moins que / si ce n'est pas), le verbe qui l'accompagne est donc à la forme affirmative."
+      },
+      {
+        "titulo": "Conséquences et alternatives modales",
+        "formula": "If + présent, + modal verb + infinitif",
+        "ejemplos": [
+          "If prices rise, customers might complain. (Si les prix augmentent, les clients pourraient se plaindre.)",
+          "If you need help, just ask me. (Si vous avez besoin d'aide, demandez-le-moi.)"
+        ],
+        "excepcion": "On peut utiliser des modaux comme 'can', 'may' ou 'might' dans la conséquence pour exprimer la probabilité ou la permission au lieu d'une certitude absolue."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "À moins que / si ce n'est pas"
+      },
+      {
+        "funcion": "Sinon"
+      },
+      {
+        "funcion": "À condition que"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "signer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "I (je)",
+          "ejemplo_es": "Je signe le document tous les matins."
+        },
+        {
+          "persona": "you (tu)",
+          "ejemplo_es": "Tu signes les papiers si tu es d'accord."
+        },
+        {
+          "persona": "he/she/it (il/elle)",
+          "ejemplo_es": "Il signe l'accord aujourd'hui."
+        },
+        {
+          "persona": "we (nous)",
+          "ejemplo_es": "Nous signons les contrats avec soin."
+        },
+        {
+          "persona": "they (ils/elles)",
+          "ejemplo_es": "Ils signent quand ils sont prêts."
+        }
+      ]
+    },
+    {
+      "traduccion": "fournir / faciliter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "I (je)",
+          "ejemplo_es": "Je fournis les détails."
+        },
+        {
+          "persona": "you (tu)",
+          "ejemplo_es": "Tu fournis du soutien."
+        },
+        {
+          "persona": "he/she/it (il/elle)",
+          "ejemplo_es": "Elle fournit des commentaires."
+        },
+        {
+          "persona": "we (nous)",
+          "ejemplo_es": "Nous fournissons des mises à jour."
+        },
+        {
+          "persona": "they (ils/elles)",
+          "ejemplo_es": "Ils fournissent des solutions."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "proposition",
+      "categoria": "Nom",
+      "ejemplo_es": "Si vous lisez la proposition, vous verrez les avantages."
+    },
+    {
+      "traduccion": "envoi",
+      "categoria": "Nom",
+      "ejemplo_es": "Si l'envoi arrive aujourd'hui, nous pouvons l'expédier."
+    },
+    {
+      "traduccion": "condition",
+      "categoria": "Nom",
+      "ejemplo_es": "Si vous acceptez cette condition, nous signerons maintenant."
+    },
+    {
+      "traduccion": "à moins que",
+      "categoria": "Connecteur",
+      "ejemplo_es": "À moins que vous ne les appeliez, ils ne répondront pas."
+    },
+    {
+      "traduccion": "urgent",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Si la demande est urgente, nous la prioriserons."
+    },
+    {
+      "traduccion": "sûr",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Si nous utilisons ce mot de passe, notre compte sera en sécurité."
+    },
+    {
+      "traduccion": "clair",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Si les instructions sont claires, tout le monde comprendra."
+    },
+    {
+      "traduccion": "disponible",
+      "categoria": "Adjectif",
+      "ejemplo_es": "Si la salle est disponible, nous pouvons l'utiliser."
+    },
+    {
+      "traduccion": "confirmer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux confirmer les détails."
+    },
+    {
+      "traduccion": "améliorer",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux améliorer mes compétences."
+    },
+    {
+      "traduccion": "protéger",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux protéger ma vie privée."
+    },
+    {
+      "traduccion": "décider",
+      "categoria": "Verbe",
+      "ejemplo_es": "Je veux décider aujourd'hui."
+    },
+    {
+      "traduccion": "à condition que",
+      "categoria": "Expression",
+      "ejemplo_es": "Vous pouvez assister au cours, à condition de payer à l'avance."
+    }
+  ],
+  "glosario_extra": {
+    "contract": {
+      "traduccion": "contrat"
+    }
+  },
+  "frases": [
+    {
+      "es": "Si vous lisez la proposition, vous verrez les avantages.",
+      "es_alt": [
+        "Si vous lisez la proposition, vous allez voir les avantages."
+      ],
+      "nota": "Utilisation classique du premier conditionnel avec 'if' et du futur avec 'will'.",
+      "nativa_es": "Lisez la proposition et vous verrez les bénéfices."
+    },
+    {
+      "es": "Si nous offrons une réduction, plus de clients achèteront.",
+      "es_alt": [
+        "Si nous donnons une réduction, davantage de clients achèteront."
+      ],
+      "nota": "Présent simple dans la clause conditionnelle et 'will' dans la conséquence.",
+      "nativa_es": "Offrez une réduction et les ventes augmenteront."
+    },
+    {
+      "es": "S'ils dépassent la date limite, nous annulerons le projet.",
+      "es_alt": [
+        "S'ils ratent la date limite, nous annulerons le projet."
+      ],
+      "nota": "'Miss the deadline' signifie ne pas arriver à temps pour la date limite.",
+      "nativa_es": "S'ils dépassent la date limite, le projet est annulé."
+    },
+    {
+      "es": "Si l'envoi arrive aujourd'hui, nous pouvons l'expédier.",
+      "es_alt": [
+        "Si l'envoi arrive aujourd'hui, nous pouvons l'envoyer."
+      ],
+      "nota": "On peut utiliser le modal 'can' dans la conséquence pour exprimer la capacité.",
+      "nativa_es": "Si l'envoi arrive ici aujourd'hui, nous pouvons l'expédier."
+    },
+    {
+      "es": "Si vous donnez du feedback, nous améliorerons le produit.",
+      "es_alt": [
+        "Si vous donnez des avis, nous améliorerons le produit."
+      ],
+      "nota": "Connexion directe entre l'action présente et l'amélioration future.",
+      "nativa_es": "Donnez-nous vos avis et nous améliorerons le produit."
+    },
+    {
+      "es": "À moins que vous ne les appeliez, ils ne répondront pas.",
+      "es_alt": [
+        "Si vous ne les appelez pas, ils ne répondront pas."
+      ],
+      "nota": "'Unless' introduit une condition négative équivalente à 'if not'.",
+      "nativa_es": "À moins de leur passer un coup de fil, ils ne vous répondront pas."
+    },
+    {
+      "es": "Terminez la tâche aujourd'hui ; sinon, vous aurez des problèmes.",
+      "es_alt": [
+        "Finissez la tâche aujourd'hui ou vous aurez des problèmes."
+      ],
+      "nota": "Utilisation du connecteur 'otherwise' pour avertir des conséquences négatives.",
+      "nativa_es": "Faites-le aujourd'hui ou vous aurez des ennuis."
+    },
+    {
+      "es": "Si la demande est urgente, nous la prioriserons.",
+      "es_alt": [
+        "Si la requête est urgente, nous lui donnerons la priorité."
+      ],
+      "nota": "Adjectif 'urgent' appliqué à une condition professionnelle.",
+      "nativa_es": "Si c'est urgent, nous allons l'accélérer."
+    },
+    {
+      "es": "Si nous utilisons ce mot de passe, notre compte sera en sécurité.",
+      "es_alt": [
+        "Si nous employons cette clé, notre compte sera à l'abri."
+      ],
+      "nota": "Adjectif 'safe' pour exprimer la sécurité ou la protection.",
+      "nativa_es": "Utilisez ce mot de passe et notre compte sera en sécurité."
+    },
+    {
+      "es": "Si les instructions sont claires, tout le monde comprendra.",
+      "es_alt": [
+        "Si les consignes sont claires, tout le monde comprendra."
+      ],
+      "nota": "Adjectif 'clear' pour décrire la transparence d'un processus.",
+      "nativa_es": "Si les instructions sont claires, personne ne sera confus."
+    },
+    {
+      "es": "Si vous êtes prêt, nous commencerons la réunion.",
+      "es_alt": [
+        "Si vous êtes prêts, nous commencerons la réunion."
+      ],
+      "nota": "Adjectif 'ready' pour vérifier l'état des participants.",
+      "nativa_es": "Si tout le monde est prêt, commençons la réunion."
+    },
+    {
+      "es": "Si la salle est disponible, nous pouvons l'utiliser.",
+      "es_alt": [
+        "Si l'espace est libre, nous pouvons l'employer."
+      ],
+      "nota": "Utilisation de 'available' avec le modal 'can'.",
+      "nativa_es": "Si la salle est libre, nous pouvons la réserver."
+    },
+    {
+      "es": "Si vous répondez à cet e-mail, vous confirmerez votre présence.",
+      "es_alt": [
+        "Si vous répondez à ce message, vous garantirez votre présence."
+      ],
+      "nota": "Verbe 'to confirm' pour valider les accords.",
+      "nativa_es": "Répondez à cet e-mail pour assurer votre participation."
+    },
+    {
+      "es": "Si nous pratiquons quotidiennement, nous améliorerons notre fluidité.",
+      "es_alt": [
+        "Si nous répétons chaque jour, nous améliorerons notre aisance."
+      ],
+      "nota": "Verbe 'to improve' appliqué à l'apprentissage des langues.",
+      "nativa_es": "Pratiquez tous les jours et votre fluidité montera en flèche."
+    },
+    {
+      "es": "Si vous mettez à jour le logiciel, il protégera vos données.",
+      "es_alt": [
+        "Si vous actualisez le programme, il gardera vos données en sécurité."
+      ],
+      "nota": "Verbe 'to protect' pour indiquer la sécurité informatique.",
+      "nativa_es": "Mettez à jour le logiciel et il protégera vos données."
+    },
+    {
+      "es": "Vous pouvez assister au cours, à condition de payer à l'avance.",
+      "es_alt": [
+        "Vous pourrez venir au cours à condition de payer avant."
+      ],
+      "nota": "Expression avancée 'provided that' pour des conditions strictes.",
+      "nativa_es": "Vous pouvez vous joindre au cours tant que vous payez à l'avance."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour 'you' au premier conditionnel",
+      "solucion_es": "Si vous signez le contrat, nous commencerons demain.",
+      "nota_gramatical": "Au premier conditionnel, la clause 'if' utilise le présent simple."
+    },
+    {
+      "prompt": "Conjuguez pour 'we' avec le verbe offrir",
+      "solucion_es": "Si nous offrons une réduction, plus de clients achèteront.",
+      "nota_gramatical": "Le sujet 'we' garde le verbe à sa base verbale au présent simple."
+    },
+    {
+      "prompt": "Conjuguez pour 'they' avec le verbe rater/manquer",
+      "solucion_es": "S'ils dépassent la date limite, nous annulerons le projet.",
+      "nota_gramatical": "La troisième personne du pluriel 'they' utilise le verbe sans modification."
+    },
+    {
+      "prompt": "Conjuguez pour 'she' avec le verbe fournir",
+      "solucion_es": "Si elle fournit des commentaires, nous améliorerons le produit.",
+      "nota_gramatical": "La troisième personne du singulier (she) nécessite d'ajouter '-s' au verbe au présent."
+    },
+    {
+      "prompt": "Conjuguez pour 'you' avec le verbe confirmer",
+      "solucion_es": "Si vous répondez à cet e-mail, vous confirmerez votre présence.",
+      "nota_gramatical": "Le pronom 'you' utilise le verbe sous sa forme de base."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Changement d'ordre",
+      "orden": "Placez la clause 'if' à la fin de la phrase.",
+      "solucion_es": "Nous commencerons demain si vous signez le contrat.",
+      "nota_gramatical": "Quand la clause 'if' est à la fin, on ne met pas de virgule avant celle-ci.",
+      "version_nativa_es": "Nous démarrerons demain si vous signez le contrat."
+    },
+    {
+      "etiqueta": "Unless → If not",
+      "orden": "Transformez la phrase en utilisant 'If' au lieu de 'Unless'.",
+      "solucion_es": "Si vous ne les appelez pas, ils ne répondront pas.",
+      "nota_gramatical": "'Unless' équivaut à 'if not', donc en passant à 'if', nous devons nier le verbe auxiliaire.",
+      "version_nativa_es": "Si vous ne leur donnez pas un coup de fil, ils ne répondront pas."
+    },
+    {
+      "etiqueta": "Substitution de sujet",
+      "orden": "Changez le sujet de la conséquence par 'revenue' (revenus).",
+      "solucion_es": "Si nous changeons notre stratégie, les revenus augmenteront.",
+      "nota_gramatical": "Le verbe de la conséquence ('will increase') ne change pas quel que soit le sujet.",
+      "version_nativa_es": "Si nous changeons notre stratégie, les revenus feront un bond."
+    },
+    {
+      "etiqueta": "Modal alternatif",
+      "orden": "Remplacez le modal 'can' par 'will be able to'.",
+      "solucion_es": "Si l'envoi arrive aujourd'hui, nous pourrons l'expédier.",
+      "nota_gramatical": "'Will be able to' exprime une capacité future de manière équivalente à 'can'.",
+      "version_nativa_es": "Si l'envoi arrive ici aujourd'hui, nous serons en mesure de l'envoyer."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Rafale verbale — changez la forme conditionnelle étape par étape :",
+      "pasos": [
+        {
+          "prompt_es": "Si tu signes, nous commencerons.",
+          "pista_es": "Utilisez 'you sign' et 'we will start'",
+          "version_nativa_es": "Si tu signes, on commence."
+        },
+        {
+          "prompt_es": "Si elle signe, nous commencerons.",
+          "pista_es": "Passez à 'she signs'",
+          "version_nativa_es": "Si elle signe, on commence."
+        },
+        {
+          "prompt_es": "Si elle signe, ils commenceront.",
+          "pista_es": "Passez à 'they will start'",
+          "version_nativa_es": "Si elle signe, ils commencent."
+        },
+        {
+          "prompt_es": "À moins qu'elle ne signe, ils ne commenceront pas.",
+          "pista_es": "Utilisez 'Unless' et la négation dans la conséquence",
+          "version_nativa_es": "À moins qu'elle ne signe, ils ne commenceront pas."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous négociez les termes d'un contrat et les conditions de livraison avec un partenaire commercial.",
+    "ejemplo_nativo_es": "Si vous signez la proposition aujourd'hui, nous offrirons une réduction et commencerons demain.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionnez une condition concernant la proposition ou le contrat."
+      },
+      {
+        "id": "m2",
+        "texto": "Établissez une conséquence ou un avertissement en utilisant une réduction ou la date limite."
+      },
+      {
+        "id": "m3",
+        "texto": "Confirmez votre disposition à conclure l'accord à condition que les conditions soient remplies."
+      }
+    ]
+  }
+}

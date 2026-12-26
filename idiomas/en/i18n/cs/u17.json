@@ -1,0 +1,432 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Lekce 17: Nákupy, peníze a ceny",
+  "descripcion": "Zeptej se na ceny pomocí How much does it cost?, zvládni čísla do 1000, oblečení, velikosti a způsoby platby.",
+  "teoria": {
+    "regla_clave": "Pro zeptání se na cenu něčeho v jednotném čísle použij 'How much does it cost?' a v množném čísle 'How much do they cost?'. Pro uvedení způsobu platby použij 'by card' (kartou) nebo 'in cash' (v hotovosti).",
+    "reglas_bloque": [
+      {
+        "titulo": "Ptát se na ceny pomocí slovesa to cost",
+        "formula": "How much does [Podmět] cost? / How much do [Podmět] cost?",
+        "ejemplos": [
+          "How much does this shirt cost? (Kolik stojí tato košile?)",
+          "How much do these shoes cost? (Kolik stojí tyto boty?)"
+        ],
+        "excepcion": "V kladných větách nezapomeň na -s u 3. osoby: 'It costs twenty pounds.'"
+      },
+      {
+        "titulo": "Oblečení, velikosti a ceny",
+        "formula": "cheap (levný) ↔ expensive (drahý) | size small / medium / large",
+        "ejemplos": [
+          "This jacket is expensive. (Tato bunda je drahá.)",
+          "I need a medium shirt. (Potřebuji střední košili.)"
+        ],
+        "excepcion": "shoes (boty) a pants (kalhoty) jsou vždy v množném čísle."
+      },
+      {
+        "titulo": "Nakupování a platba",
+        "formula": "to buy + [Předmět] | to pay by card / in cash",
+        "ejemplos": [
+          "I buy a new coat today. (Dnes kupuji nový kabát.)",
+          "Can /Můžu platit kartou?]"
+        ],
+        "excepcion": "Kartou je 'by card' a v hotovosti je 'in cash' (nebo jednoduše 'cash')."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "příliš (před přídavným jménem)"
+      },
+      {
+        "funcion": "dost"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "koupit",
+      "tiempo": "Přítomný",
+      "formas": [
+        {
+          "persona": "I (já)",
+          "ejemplo_es": "Kupuji dnes novou košili."
+        },
+        {
+          "persona": "you (ty)",
+          "ejemplo_es": "Tady kupuješ levné boty."
+        },
+        {
+          "persona": "he / she (on / ona)",
+          "ejemplo_es": "Ona kupuje teplou bundu."
+        },
+        {
+          "persona": "we (my)",
+          "ejemplo_es": "Kupujeme jídlo v tomto obchodě."
+        },
+        {
+          "persona": "they (oni)",
+          "ejemplo_es": "Oni kupují dárky v akcích."
+        }
+      ]
+    },
+    {
+      "traduccion": "platit",
+      "tiempo": "Přítomný",
+      "formas": [
+        {
+          "persona": "I (já)",
+          "ejemplo_es": "Tady platím kartou."
+        },
+        {
+          "persona": "you (ty)",
+          "ejemplo_es": "Dnes platíš v hotovosti."
+        },
+        {
+          "persona": "he / she (on / ona)",
+          "ejemplo_es": "On platí padesát liber."
+        },
+        {
+          "persona": "we (my)",
+          "ejemplo_es": "Platíme účet společně."
+        },
+        {
+          "persona": "they (oni)",
+          "ejemplo_es": "Oni platí v obchodě."
+        }
+      ]
+    },
+    {
+      "traduccion": "stát (cena)",
+      "tiempo": "Přítomný",
+      "formas": [
+        {
+          "persona": "it (ono - jednotné číslo)",
+          "ejemplo_es": "Tato košile stojí dvacet liber."
+        },
+        {
+          "persona": "they (oni - množné číslo)",
+          "ejemplo_es": "Tyto boty stojí sto liber."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "cena",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cena je velmi dobrá."
+    },
+    {
+      "traduccion": "levný / levná",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tato košile je velmi levná."
+    },
+    {
+      "traduccion": "drahý / drahá",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tamta bunda je příliš drahá."
+    },
+    {
+      "traduccion": "košile",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji dnes novou košili."
+    },
+    {
+      "traduccion": "bunda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato bunda stojí padesát liber."
+    },
+    {
+      "traduccion": "boty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tyto boty jsou velmi pohodlné."
+    },
+    {
+      "traduccion": "velikost / rozměr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jakou velikost potřebuješ?"
+    },
+    {
+      "traduccion": "střední / střední",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Potřebuji střední bundu."
+    },
+    {
+      "traduccion": "velký (velikost)",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Máte velkou velikost?"
+    },
+    {
+      "traduccion": "obchod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento obchod je blízko mého domu."
+    },
+    {
+      "traduccion": "výprodej / slevy",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Boty jsou dnes ve výprodeji."
+    },
+    {
+      "traduccion": "účtenka / lístek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dáš mi prosím účtenku?"
+    },
+    {
+      "traduccion": "libra (měna)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento pohled stojí jednu libru."
+    },
+    {
+      "traduccion": "dvacet",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Košile stojí dvacet liber."
+    },
+    {
+      "traduccion": "padesát",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "On platí padesát liber v hotovosti."
+    },
+    {
+      "traduccion": "sto / stovka",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Bunda stojí sto liber."
+    },
+    {
+      "traduccion": "tisíc",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "To auto stojí deset tisíc liber."
+    },
+    {
+      "traduccion": "dost",
+      "categoria": "Určovatel",
+      "ejemplo_es": "Teď mám dost peněz."
+    },
+    {
+      "traduccion": "stát (cena)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Zdá se, že to stojí deset liber."
+    },
+    {
+      "traduccion": "pohodlný / pohodlná",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tyto boty jsou velmi pohodlné."
+    }
+  ],
+  "glosario_extra": {
+    "how much": {
+      "traduccion": "kolik"
+    },
+    "by": {
+      "traduccion": "přes / s (prostředek)"
+    },
+    "warm": {
+      "traduccion": "teplý / hřejivý"
+    }
+  },
+  "frases": [
+    {
+      "es": "Kolik stojí tato košile?",
+      "es_alt": [
+        "Jaká je cena této košile?"
+      ],
+      "nota": "How much does... cost? pro jednotné číslo."
+    },
+    {
+      "es": "Tato košile stojí dvacet liber.",
+      "es_alt": [
+        "Košile stojí dvacet liber."
+      ],
+      "nota": "3. osoba jednotného čísla: costs."
+    },
+    {
+      "es": "Cena je dnes velmi levná.",
+      "es_alt": [
+        "Dnes je cena velmi levná."
+      ],
+      "nota": "cheap = levný."
+    },
+    {
+      "es": "Tamta bunda je příliš drahá.",
+      "es_alt": [
+        "Tamta bunda je moc drahá."
+      ],
+      "nota": "too + přídavné jméno = příliš."
+    },
+    {
+      "es": "V tomto obchodě kupuji novou košili.",
+      "es_alt": [
+        "Kupuji novou košili v tomto obchodě."
+      ],
+      "nota": "Použití to buy."
+    },
+    {
+      "es": "Jakou velikost potřebuješ?",
+      "es_alt": [
+        "Jaká je tvoje velikost?"
+      ],
+      "nota": "What size...? se ptá na velikost."
+    },
+    {
+      "es": "Potřebuji střední bundu, prosím.",
+      "es_alt": [
+        "Chci bundu střední velikosti."
+      ],
+      "nota": "medium = střední."
+    },
+    {
+      "es": "Máš velkou velikost?",
+      "es_alt": [
+        "Máte velkou velikost?"
+      ],
+      "nota": "large = velká velikost."
+    },
+    {
+      "es": "Tyto boty jsou velmi pohodlné.",
+      "es_alt": [
+        "Tyto boty jsou opravdu pohodlné."
+      ],
+      "nota": "shoes se shoduje s are."
+    },
+    {
+      "es": "Kolik stojí tyto boty?",
+      "es_alt": [
+        "Jakou cenu mají tyto boty?"
+      ],
+      "nota": "V množném čísle používáme do... cost?"
+    },
+    {
+      "es": "Tyto boty stojí padesát liber.",
+      "es_alt": [
+        "Stojí padesát liber."
+      ],
+      "nota": "V množném čísle sloveso cost nemá -s."
+    },
+    {
+      "es": "Tamta bunda stojí sto liber.",
+      "es_alt": [
+        "Bunda stojí sto liber."
+      ],
+      "nota": "one hundred = sto."
+    },
+    {
+      "es": "Košile jsou dnes ve výprodeji.",
+      "es_alt": [
+        "Dnes jsou košile zlevněné."
+      ],
+      "nota": "on sale = ve výprodeji / ve slevě."
+    },
+    {
+      "es": "Můžu tady platit kartou?",
+      "es_alt": [
+        "Platí se tady kartou?"
+      ],
+      "nota": "by card = kartou."
+    },
+    {
+      "es": "Dnes nemám dost hotovosti.",
+      "es_alt": [
+        "Dnes u sebe nemám dost hotovosti."
+      ],
+      "nota": "enough jde před podstatné jméno.",
+      "nativa_es": "Dnes nemám dost hotovosti."
+    },
+    {
+      "es": "Můžu dostat účtenku, prosím?",
+      "es_alt": [
+        "Dostanu lístek, prosím?"
+      ],
+      "nota": "receipt se vyslovuje bez p: /rɪˈsiːt/."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj sloveso to cost pro tuto košili",
+      "solucion_es": "Tato košile stojí dvacet liber.",
+      "nota_gramatical": "Jednotné číslo (it): costs."
+    },
+    {
+      "prompt": "Časuj sloveso to cost pro tyto boty",
+      "solucion_es": "Tyto boty stojí padesát liber.",
+      "nota_gramatical": "Množné číslo (they): cost."
+    },
+    {
+      "prompt": "Časuj sloveso to buy pro ni",
+      "solucion_es": "Ona kupuje střední bundu.",
+      "nota_gramatical": "3. osoba jednotného čísla: buys."
+    },
+    {
+      "prompt": "Časuj sloveso to pay pro něj",
+      "solucion_es": "On platí v obchodě kartou.",
+      "nota_gramatical": "3. osoba jednotného čísla: pays."
+    },
+    {
+      "prompt": "Časuj sloveso to pay pro nás",
+      "solucion_es": "Dnes platíme v hotovosti.",
+      "nota_gramatical": "S we se používá pay."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná věta → Otázka",
+      "orden": "Převeď kladnou větu na otázku pomocí 'How much'",
+      "solucion_es": "Kolik stojí tato košile?",
+      "nota_gramatical": "S does zácatek cost ztrácí -s."
+    },
+    {
+      "etiqueta": "Změna doplňku",
+      "orden": "Změň způsob platby na kartu",
+      "solucion_es": "Platím kartou.",
+      "nota_gramatical": "in cash ↔ by card."
+    },
+    {
+      "etiqueta": "Kontrast",
+      "orden": "Změň 'cheap' na 'too expensive'",
+      "solucion_es": "Tato bunda je příliš drahá.",
+      "nota_gramatical": "too + expensive."
+    },
+    {
+      "etiqueta": "Kladná → Záporná",
+      "orden": "Převeď větu do záporného tvaru",
+      "solucion_es": "Ona nekupuje nové boty.",
+      "nota_gramatical": "Použij does not + základní tvar slovesa buy.",
+      "version_nativa_es": "Ona nekupuje nové boty."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Nákupní rychlé kolo — ceny a platby:",
+      "pasos": [
+        {
+          "prompt_es": "Kupuji košili.",
+          "pista_es": "ja + buy"
+        },
+        {
+          "prompt_es": "Ona kupuje bundu.",
+          "pista_es": "ona + buys"
+        },
+        {
+          "prompt_es": "Stojí to padesát liber.",
+          "pista_es": "to + costs"
+        },
+        {
+          "prompt_es": "Platím kartou.",
+          "pista_es": "ja + pay by card"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Jsi v obchodě s oblečením a ptáš se, kolik stojí bunda, na svou velikost a jak zaplatit.",
+    "ejemplo_nativo_es": "Kolik stojí tato bunda? Potřebuji střední velikost a platím kartou.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Zeptej se, kolik stojí bunda nebo košile."
+      },
+      {
+        "id": "m2",
+        "texto": "Uveď svou velikost nebo zda preferuješ platbu kartou či hotovostí."
+      }
+    ]
+  }
+}
