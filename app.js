@@ -264,7 +264,16 @@ const UI_STRINGS = {
     write_followup_hint: "Pregunta por una palabra, el orden de la frase o una alternativa más natural.",
     write_followup_ph: "Escribe tu duda...",
     write_followup_send: "Preguntar",
-    write_followup_thinking: "Pensando..."
+    write_followup_thinking: "Pensando...",
+    write_save_notebook: "Cuaderno",
+    write_saved_notebook_badge: "En Cuaderno",
+    write_send_srs: "Repaso",
+    write_saved_srs_badge: "En Repaso",
+    write_toast_notebook_ok: "Guardado en Cuaderno",
+    write_toast_notebook_dup: "Ya está en tu Cuaderno",
+    write_toast_srs_ok: "Añadido a Repaso",
+    write_toast_srs_dup: "Ya está en tu cola de Repaso",
+    btn_clear_cache_reload: "Limpiar caché y recargar"
   },
   en: {
     tab_path: "Path",
@@ -493,7 +502,16 @@ const UI_STRINGS = {
     write_followup_hint: "Ask about a word choice, sentence order, or a more natural alternative.",
     write_followup_ph: "Ask a quick question...",
     write_followup_send: "Ask",
-    write_followup_thinking: "Thinking..."
+    write_followup_thinking: "Thinking...",
+    write_save_notebook: "Notebook",
+    write_saved_notebook_badge: "In Notebook",
+    write_send_srs: "Review",
+    write_saved_srs_badge: "In Review",
+    write_toast_notebook_ok: "Saved to Notebook",
+    write_toast_notebook_dup: "Already in your Notebook",
+    write_toast_srs_ok: "Added to Review",
+    write_toast_srs_dup: "Already in your Review queue",
+    btn_clear_cache_reload: "Clear cache & reload"
   },
   cs: {
     tab_path: "Trasa",
@@ -723,7 +741,16 @@ const UI_STRINGS = {
     write_followup_hint: "Zeptej se na rozdíl mezi slovy, slovosled nebo přirozenější variantu.",
     write_followup_ph: "Napiš svůj dotaz...",
     write_followup_send: "Zeptat se",
-    write_followup_thinking: "Přemýšlím..."
+    write_followup_thinking: "Přemýšlím...",
+    write_save_notebook: "Zápisník",
+    write_saved_notebook_badge: "V Zápisníku",
+    write_send_srs: "Opakování",
+    write_saved_srs_badge: "V opakování",
+    write_toast_notebook_ok: "Uloženo do Zápisníku",
+    write_toast_notebook_dup: "Už je v Zápisníku",
+    write_toast_srs_ok: "Přidáno do opakování",
+    write_toast_srs_dup: "Už je ve frontě opakování",
+    btn_clear_cache_reload: "Vyčistit cache a obnovit"
   },
   fr: {
     tab_path: "Parcours",
@@ -952,7 +979,16 @@ const UI_STRINGS = {
     write_followup_hint: "Demande la différence entre deux mots, l'ordre de la phrase ou une tournure plus naturelle.",
     write_followup_ph: "Pose ta question...",
     write_followup_send: "Demander",
-    write_followup_thinking: "Réflexion..."
+    write_followup_thinking: "Réflexion...",
+    write_save_notebook: "Carnet",
+    write_saved_notebook_badge: "Dans le Carnet",
+    write_send_srs: "Révision",
+    write_saved_srs_badge: "En Révision",
+    write_toast_notebook_ok: "Ajouté au Carnet",
+    write_toast_notebook_dup: "Déjà dans ton Carnet",
+    write_toast_srs_ok: "Ajouté à la Révision",
+    write_toast_srs_dup: "Déjà dans ta file de Révision",
+    btn_clear_cache_reload: "Vider le cache et recharger"
   }
 };
 
@@ -2116,6 +2152,35 @@ async function forceAppUpdate() {
       }));
     }
 
+    triggerReloadOnce();
+  } finally {
+    forceUpdateInProgress = false;
+    if (btn) btn.disabled = false;
+  }
+}
+
+async function clearCacheAndReload() {
+  if (forceUpdateInProgress) return;
+  forceUpdateInProgress = true;
+  const btn = document.getElementById("btn-clear-cache-reload");
+  if (btn) btn.disabled = true;
+
+  try {
+    // Limpia únicamente las cachés del Service Worker sin tocar localStorage
+    if ("caches" in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(k => caches.delete(k).catch(() => false)));
+    }
+    if ("serviceWorker" in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(async (reg) => {
+        try {
+          await reg.update();
+          const pending = reg.waiting || reg.installing;
+          if (pending) await waitForWorkerActivation(pending, 4000);
+        } catch (e) {}
+      }));
+    }
     triggerReloadOnce();
   } finally {
     forceUpdateInProgress = false;
@@ -7571,6 +7636,7 @@ function setupEventListeners() {
   });
 
   document.getElementById("btn-force-update")?.addEventListener("click", forceAppUpdate);
+  document.getElementById("btn-clear-cache-reload")?.addEventListener("click", clearCacheAndReload);
   document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
 
   updateTopbarStreak();
@@ -8403,6 +8469,53 @@ function renderWritingHistoryPanel(courseLang = getActiveCourseLang()) {
 }
 
 // === MINI-CHAT DE DUDAS RÁPIDAS ===
+function formatInlineMarkdown(text = "") {
+  let safe = escapeHtml(String(text || ""));
+  safe = safe.replace(/\*\*([^*\n]+?)\*\*/g, "<strong>$1</strong>");
+  safe = safe.replace(/(^|[^\w*])\*([^*\n]+?)\*(?=[^\w*]|$)/g, "$1<em>$2</em>");
+  return safe;
+}
+
+function renderFollowupMarkdown(text = "") {
+  const lines = String(text || "").replace(/\r\n?/g, "\n").split("\n");
+  const blocks = [];
+  let listItems = [];
+  let paraLines = [];
+
+  const flushList = () => {
+    if (!listItems.length) return;
+    blocks.push(`<ul class="write-followup-list">${listItems.map(li => `<li>${formatInlineMarkdown(li)}</li>`).join("")}</ul>`);
+    listItems = [];
+  };
+
+  const flushPara = () => {
+    if (!paraLines.length) return;
+    blocks.push(`<p>${paraLines.map(l => formatInlineMarkdown(l)).join("<br>")}</p>`);
+    paraLines = [];
+  };
+
+  lines.forEach(rawLine => {
+    const trimmed = rawLine.trim();
+    if (!trimmed) {
+      flushList();
+      flushPara();
+      return;
+    }
+    const bulletMatch = rawLine.match(/^\s*[*-]\s+(.+)$/);
+    if (bulletMatch) {
+      flushPara();
+      listItems.push(bulletMatch[1].trim());
+    } else {
+      flushList();
+      paraLines.push(trimmed);
+    }
+  });
+
+  flushList();
+  flushPara();
+  return blocks.join("");
+}
+
 function buildWritingFollowupContents({
   targetLangCode,
   targetLangName,
@@ -8427,6 +8540,7 @@ ${JSON.stringify(feedbackJson)}
 
 Rules for this follow-up Q&A:
 - Answer the student's specific doubt briefly and directly in ${nativeLangName} (2–5 sentences max unless they ask for more examples).
+- Stay strictly consistent with the corrections and "polished_version" already shown above; NEVER contradict the temporal context, tense, or facts of the student's text.
 - Do NOT re-evaluate the entire text from scratch or repeat the full JSON.
 - Give concrete examples in ${targetLangName} when explaining differences between words, word order, prepositions, or more natural alternatives.`;
 
@@ -8450,9 +8564,13 @@ Rules for this follow-up Q&A:
 function renderWritingFollowupThread() {
   const threadEl = document.getElementById("write-followup-thread");
   if (!threadEl) return;
-  threadEl.innerHTML = (state.writing.chatHistory || []).map(msg => `
-    <div class="write-followup-bubble ${msg.role === "user" ? "is-user" : "is-model"}">${escapeHtml(msg.text)}</div>
-  `).join("");
+  threadEl.innerHTML = (state.writing.chatHistory || []).map(msg => {
+    const isUser = msg.role === "user";
+    const bodyHtml = isUser
+      ? `<p>${escapeHtml(msg.text).replace(/\r\n?/g, "\n").replace(/\n/g, "<br>")}</p>`
+      : renderFollowupMarkdown(msg.text);
+    return `<div class="write-followup-msg ${isUser ? "is-user" : "is-model"}">${bodyHtml}</div>`;
+  }).join("");
   threadEl.scrollTop = threadEl.scrollHeight;
 }
 
@@ -8535,9 +8653,100 @@ function getWritingCategoryMeta(cat) {
   return { cls: "write-cat-grammar", label: t("write_cat_grammar") };
 }
 
+function buildWritingCorrectionKey(courseLang, original = "", fixed = "") {
+  const normPart = (s) => String(s || "")
+    .trim()
+    .toLowerCase()
+    .replace(/\s+/g, " ");
+  const lang = String(courseLang || getActiveCourseLang() || "en").slice(0, 2).toLowerCase();
+  return `write::${lang}::${normPart(original)}::${normPart(fixed)}`;
+}
+
+function isWritingCorrectionInNotebook(dedupKey) {
+  return (state.vocabList || []).some(v => v && (v.key === dedupKey || v.writeKey === dedupKey));
+}
+
+function isWritingCorrectionInSRS(dedupKey) {
+  return (state.srsCards || []).some(c => c && c.id === dedupKey);
+}
+
+function saveWritingCorrectionToNotebook(corr) {
+  if (!corr) return { added: false, key: "" };
+  const courseLang = getActiveCourseLang();
+  const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const dedupKey = buildWritingCorrectionKey(courseLang, corr.original, corr.fixed);
+
+  if (isWritingCorrectionInNotebook(dedupKey)) {
+    showToast(t("write_toast_notebook_dup"), "info", 1500);
+    return { added: false, key: dedupKey };
+  }
+
+  const targetPhrase = (corr.fixed || corr.original || "").trim();
+  if (!targetPhrase) return { added: false, key: dedupKey };
+
+  const catMeta = getWritingCategoryMeta(corr.category);
+  const meaning = (corr.explanation || corr.original || "").trim();
+  state.vocabList.unshift({
+    key: dedupKey,
+    writeKey: dedupKey,
+    idioma: state.course?.idioma_nombre || "",
+    langCode,
+    palabra: targetPhrase,
+    traduccion: meaning,
+    ipa: "",
+    aprox: "",
+    categoria: catMeta.label,
+    plural: "",
+    genero: "",
+    ejemplo: targetPhrase,
+    ejemplo_es: corr.original ? `${corr.original} → ${meaning}` : meaning,
+    source: "writing"
+  });
+
+  saveLanguageState();
+  updateBadges();
+  renderNotebook();
+  showToast(t("write_toast_notebook_ok"), "ok", 1600);
+  return { added: true, key: dedupKey };
+}
+
+function sendWritingCorrectionToSRS(corr) {
+  if (!corr) return { added: false, key: "" };
+  const courseLang = getActiveCourseLang();
+  const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const dedupKey = buildWritingCorrectionKey(courseLang, corr.original, corr.fixed);
+
+  if (isWritingCorrectionInSRS(dedupKey)) {
+    showToast(t("write_toast_srs_dup"), "info", 1500);
+    return { added: false, key: dedupKey };
+  }
+
+  const targetPhrase = (corr.fixed || corr.original || "").trim();
+  if (!targetPhrase) return { added: false, key: dedupKey };
+
+  const meaning = (corr.explanation || corr.original || "").trim();
+  upsertSRSCard({
+    id: dedupKey,
+    tipo: "frase",
+    langCode,
+    target: targetPhrase,
+    spanish: meaning,
+    ipa: "",
+    aprox: "",
+    ejemplo: targetPhrase,
+    ejemplo_es: meaning,
+    box: 1,
+    dueNow: true
+  }, false, true);
+
+  showToast(t("write_toast_srs_ok"), "ok", 1600);
+  return { added: true, key: dedupKey };
+}
+
 function renderWritingResult(resData) {
   if (!el.writeResultArea || !resData) return;
-  const courseCode = state.course?.idioma_codigo || UI_LANG_META[getActiveCourseLang()]?.tts || "en-GB";
+  const courseLang = getActiveCourseLang();
+  const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
 
   const transcribedHtml = resData.transcribed_text
     ? `
@@ -8572,8 +8781,11 @@ function renderWritingResult(resData) {
 
   const correctionsBody = resData.corrections.length
     ? `<div class="write-corrections-list">
-        ${resData.corrections.map(c => {
+        ${resData.corrections.map((c, idx) => {
           const meta = getWritingCategoryMeta(c.category);
+          const dedupKey = buildWritingCorrectionKey(courseLang, c.original, c.fixed);
+          const inNb = isWritingCorrectionInNotebook(dedupKey);
+          const inSrs = isWritingCorrectionInSRS(dedupKey);
           return `
             <div class="write-corr-item">
               <div class="write-corr-top">
@@ -8587,6 +8799,16 @@ function renderWritingResult(resData) {
                 </div>
               ` : ""}
               ${c.explanation ? `<p class="write-corr-expl">${escapeHtml(c.explanation)}</p>` : ""}
+              ${(c.fixed || c.original) ? `
+                <div class="write-corr-actions">
+                  <button type="button" class="write-corr-action-btn ${inNb ? "is-saved" : ""}" data-write-save-nb="${idx}">
+                    ${icon(inNb ? "check" : "book", "ui-icon-xs")}<span>${escapeHtml(inNb ? t("write_saved_notebook_badge") : t("write_save_notebook"))}</span>
+                  </button>
+                  <button type="button" class="write-corr-action-btn ${inSrs ? "is-saved" : ""}" data-write-send-srs="${idx}">
+                    ${icon(inSrs ? "check" : "layers", "ui-icon-xs")}<span>${escapeHtml(inSrs ? t("write_saved_srs_badge") : t("write_send_srs"))}</span>
+                  </button>
+                </div>
+              ` : ""}
             </div>
           `;
         }).join("")}
@@ -8645,6 +8867,26 @@ function renderWritingResult(resData) {
   el.writeResultArea.classList.remove("hidden");
 
   renderWritingFollowupThread();
+
+  el.writeResultArea.querySelectorAll("[data-write-save-nb]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const corr = resData.corrections[Number(btn.dataset.writeSaveNb)];
+      if (!corr) return;
+      saveWritingCorrectionToNotebook(corr);
+      btn.classList.add("is-saved");
+      btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_notebook_badge"))}</span>`;
+    });
+  });
+
+  el.writeResultArea.querySelectorAll("[data-write-send-srs]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const corr = resData.corrections[Number(btn.dataset.writeSendSrs)];
+      if (!corr) return;
+      sendWritingCorrectionToSRS(corr);
+      btn.classList.add("is-saved");
+      btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_srs_badge"))}</span>`;
+    });
+  });
 
   el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", () => {
     speakCustom(resData.polished_version, courseCode, 0.96);
