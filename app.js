@@ -3434,6 +3434,8 @@ function populateVoiceSelector() {
   el.ttsVoiceSelect.value = state.selectedVoicesByLang[base] || "";
 }
 
+const TTS_SLOW_RATE = 0.52;
+
 function speakCustom(text, langCode, rate = 0.92) {
   if (!("speechSynthesis" in window) || !text) return;
   const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
@@ -6292,7 +6294,7 @@ function renderCurrentExercise() {
       <button id="btn-intro-continue" type="button" class="btn-primary full-btn">${escapeHtml(t("btn_continue"))}</button>
     `;
     document.getElementById("btn-intro-normal").addEventListener("click", () => speakText(rawEx.palabra, 0.95));
-    document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(rawEx.palabra, 0.65));
+    document.getElementById("btn-intro-slow").addEventListener("click", () => speakText(rawEx.palabra, TTS_SLOW_RATE));
     document.getElementById("btn-intro-continue").addEventListener("click", nextExercise);
     speakText(rawEx.palabra, 0.95);
   } else if (rawEx.tipo === "oido_concepto") {
@@ -7605,7 +7607,7 @@ function renderSRSView(resetSession = false) {
       <div id="srs-feedback" class="feedback-panel hidden"></div>
     `;
     document.getElementById("btn-srs-play").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.95));
-    document.getElementById("btn-srs-slow").addEventListener("click", () => speakCustom(card.target, card.langCode, 0.68));
+    document.getElementById("btn-srs-slow").addEventListener("click", () => speakCustom(card.target, card.langCode, TTS_SLOW_RATE));
     if (document.getElementById("review-view")?.classList.contains("active") && el.activeLessonView.classList.contains("hidden")) {
       speakCustom(card.target, card.langCode, 0.95);
     }
@@ -7963,7 +7965,7 @@ function setupEventListeners() {
     const speakBtn = e.target.closest("[data-speak]");
     if (speakBtn) { e.stopPropagation(); speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.94); return; }
     const speakSlowBtn = e.target.closest("[data-speak-slow]");
-    if (speakSlowBtn) { e.stopPropagation(); speakCustom(speakSlowBtn.dataset.speakSlow, speakSlowBtn.dataset.lang, 0.68); return; }
+    if (speakSlowBtn) { e.stopPropagation(); speakCustom(speakSlowBtn.dataset.speakSlow, speakSlowBtn.dataset.lang, TTS_SLOW_RATE); return; }
     const accHeader = e.target.closest(".acc-header");
     if (accHeader) { accHeader.closest(".acc-item")?.classList.toggle("open"); return; }
     hideWordTooltip();
@@ -8186,7 +8188,7 @@ function setupEventListeners() {
 
   document.getElementById("btn-exit-lesson").addEventListener("click", () => exitLesson(false));
   el.btnPlayNormal.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 1.0));
-  el.btnPlaySlow.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), 0.7));
+  el.btnPlaySlow.addEventListener("click", () => speakText(getCurrentAudioText(getActiveExerciseStep()), TTS_SLOW_RATE));
 
   el.btnCantListen.addEventListener("click", () => {
     state.cantListenMode = !state.cantListenMode;
@@ -9699,7 +9701,7 @@ function renderWritingResult(resData) {
     speakCustom(resData.polished_version, courseCode, 0.96);
   });
   el.writeResultArea.querySelector("[data-write-speak='slow']")?.addEventListener("click", () => {
-    speakCustom(resData.polished_version, courseCode, 0.72);
+    speakCustom(resData.polished_version, courseCode, TTS_SLOW_RATE);
   });
   el.writeResultArea.querySelector("[data-write-copy='1']")?.addEventListener("click", async () => {
     try {
@@ -10383,7 +10385,7 @@ function setupTalkPractice() {
       speakCustom(turn.text, courseCode, 0.94);
     } else if (act === "slow") {
       stopAllSpeech();
-      speakCustom(turn.text, courseCode, 0.72);
+      speakCustom(turn.text, courseCode, TTS_SLOW_RATE);
     } else if (act === "translate") {
       translateTalkTurn(idx);
     } else if (act === "notebook") {
