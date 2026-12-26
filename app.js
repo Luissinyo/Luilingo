@@ -1424,21 +1424,23 @@ function getLocalizedNodeTitle(nodeMeta) {
 }
 
 function translateMetaTerm(text = "") {
-  if (!text || state.uiLang === "es") return text;
+  const lang = getEffectiveContentLang();
+  if (!text || lang === "es") return text;
   const low = String(text).trim().toLowerCase();
-  return GRAMMAR_META_I18N[low]?.[state.uiLang] || text;
+  return GRAMMAR_META_I18N[low]?.[lang] || text;
 }
 
 function translatePersonLabel(persona = "") {
-  if (!persona || state.uiLang === "es") return persona;
+  const lang = getEffectiveContentLang();
+  if (!persona || lang === "es") return persona;
   return persona.replace(/\(([^)]+)\)/g, (_, inner) => {
     const mapped = PERSON_GLOSS_I18N[inner.trim().toLowerCase()];
     if (!mapped) return `(${inner})`;
-    return state.uiLang === "en" ? "" : `(${mapped[state.uiLang]})`;
+    return lang === "en" ? "" : `(${mapped[lang] || inner})`;
   }).replace(/\s+/g, " ").trim();
 }
 
-function loadContentDict(lang = state.uiLang) {
+function loadContentDict(lang = getEffectiveContentLang()) {
   if (lang === "es") return {};
   try {
     return JSON.parse(localStorage.getItem(`lc_i18n_dict_${lang}`) || "{}");
@@ -1447,7 +1449,7 @@ function loadContentDict(lang = state.uiLang) {
   }
 }
 
-function saveContentDict(dict, lang = state.uiLang) {
+function saveContentDict(dict, lang = getEffectiveContentLang()) {
   if (lang === "es") return;
   try {
     localStorage.setItem(`lc_i18n_dict_${lang}`, JSON.stringify(dict));
@@ -1639,11 +1641,12 @@ async function fetchOverlayJson(basePath, lang, fileName) {
   }
 }
 
-function aplicarTraduccionCurso(rawCourse, overlayIndex) {
+function aplicarTraduccionCurso(rawCourse, overlayIndex, contentLang = "") {
   if (!rawCourse || typeof rawCourse !== "object") return rawCourse;
   const out = cloneJsonSafe(rawCourse);
   if (!overlayIndex || typeof overlayIndex !== "object") return out;
 
+  const ovLang = String(contentLang || overlayIndex.lang || "").toLowerCase();
   const ovSecs = Array.isArray(overlayIndex.secciones) ? overlayIndex.secciones : [];
   const ovUnitById = new Map();
   ovSecs.forEach(s => {
@@ -1654,12 +1657,24 @@ function aplicarTraduccionCurso(rawCourse, overlayIndex) {
 
   (out.secciones || []).forEach((sec, sIdx) => {
     const ovSec = ovSecs[sIdx] || ovSecs.find(s => s && s.id && s.id === sec.id);
-    if (ovSec?.titulo) sec.titulo = ovSec.titulo;
+    if (ovSec?.titulo) {
+      sec.titulo = ovSec.titulo;
+      if (ovLang) {
+        sec.etapa_titulo_i18n = { ...(sec.etapa_titulo_i18n || {}), [ovLang]: ovSec.titulo };
+      }
+    }
     (sec.unidades || []).forEach((u, uIdx) => {
       const ovU = ovUnitById.get(u.id) || ovSec?.unidades?.[uIdx];
       if (!ovU) return;
-      if (ovU.titulo) u.titulo = ovU.titulo;
-      if (ovU.descripcion || ovU.subtitulo) u.descripcion = ovU.descripcion || ovU.subtitulo;
+      if (ovU.titulo) {
+        u.titulo = ovU.titulo;
+        if (ovLang) u.titulo_i18n = { ...(u.titulo_i18n || {}), [ovLang]: ovU.titulo };
+      }
+      if (ovU.descripcion || ovU.subtitulo) {
+        const desc = ovU.descripcion || ovU.subtitulo;
+        u.descripcion = desc;
+        if (ovLang) u.descripcion_i18n = { ...(u.descripcion_i18n || {}), [ovLang]: desc };
+      }
     });
   });
 
@@ -1821,7 +1836,7 @@ async function refreshActiveCourseLocalization() {
   const overlayIndex = contentLang !== "es"
     ? await fetchOverlayJson(state.activeCourseBase, contentLang, "index.json")
     : null;
-  state.course = aplicarTraduccionCurso(state.rawCourse, overlayIndex);
+  state.course = aplicarTraduccionCurso(state.rawCourse, overlayIndex, contentLang);
   state.unitCache = {};
   state.contentDict = loadContentDict(contentLang);
 }
@@ -2321,15 +2336,18 @@ function openCourseSwitcherModal() {
 
 function updateImmersionBadgeUI() {
   const courseLang = getActiveCourseLang();
-  const saved = getSavedImmersionLang(courseLang);
-  const show = Boolean(state.course && state.uiLang === courseLang && saved);
-  const label = show ? t("immersion_badge", { lang: saved.toUpperCase() }) : "";
+  const activeSupport = getEffectiveContentLang();
+  const show = Boolean(state.course && state.uiLang === courseLang);
+  const label = show ? t("immersion_badge", { lang: activeSupport.toUpperCase() }) : "";
   const aria = t("immersion_change_aria");
+  const chipHtml = show
+    ? `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>${icon("chevron_down", "ui-icon-xs")}`
+    : "";
 
   if (el.nbImmersionBar && el.btnImmersionLangNb) {
     el.nbImmersionBar.classList.toggle("hidden", !show);
     if (show) {
-      el.btnImmersionLangNb.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      el.btnImmersionLangNb.innerHTML = chipHtml;
       el.btnImmersionLangNb.setAttribute("aria-label", aria);
       el.btnImmersionLangNb.title = aria;
     }
@@ -2338,7 +2356,7 @@ function updateImmersionBadgeUI() {
   if (el.writeImmersionBar && el.btnImmersionLangWrite) {
     el.writeImmersionBar.classList.toggle("hidden", !show);
     if (show) {
-      el.btnImmersionLangWrite.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      el.btnImmersionLangWrite.innerHTML = chipHtml;
       el.btnImmersionLangWrite.setAttribute("aria-label", aria);
       el.btnImmersionLangWrite.title = aria;
     }
@@ -2348,7 +2366,7 @@ function updateImmersionBadgeUI() {
   if (pathBtn) {
     pathBtn.classList.toggle("hidden", !show);
     if (show) {
-      pathBtn.innerHTML = `${icon("globe", "ui-icon-xs")}<span>${escapeHtml(label)}</span>`;
+      pathBtn.innerHTML = chipHtml;
       pathBtn.setAttribute("aria-label", aria);
       pathBtn.title = aria;
     }
@@ -2362,36 +2380,36 @@ function closeImmersionLangModal() {
 function openImmersionLangModal(courseLang = getActiveCourseLang(), isChangeMode = false) {
   if (!el.immersionLangModal || !el.immersionLangList) return;
   const targetCourseLang = String(courseLang || getActiveCourseLang()).toLowerCase();
-  const options = SUPPORTED_IMMERSION_LANGS.filter(l => l !== targetCourseLang);
-  const currentSaved = isChangeMode ? getSavedImmersionLang(targetCourseLang) : "";
+  const currentActive = isChangeMode ? getEffectiveContentLang() : "";
 
   if (el.immersionLangDesc) {
     el.immersionLangDesc.textContent = t("immersion_modal_desc");
   }
 
-  el.immersionLangList.innerHTML = options.map(langCode => {
-    const isCurrent = Boolean(isChangeMode && currentSaved === langCode);
+  el.immersionLangList.innerHTML = SUPPORTED_IMMERSION_LANGS.map(langCode => {
+    const isSameCourse = langCode === targetCourseLang;
+    const isCurrent = Boolean(isChangeMode && !isSameCourse && currentActive === langCode);
     const nativeName = IMMERSION_LANG_NATIVE_NAMES[langCode] || langCode.toUpperCase();
     return `
-      <button type="button" class="course-option-card ${isCurrent ? "active" : ""}" data-immersion-lang="${escapeHtml(langCode)}">
+      <button type="button" class="course-option-card ${isCurrent ? "active" : ""}" data-immersion-lang="${escapeHtml(langCode)}" ${isSameCourse ? "disabled aria-disabled=\"true\" style=\"opacity:0.45;cursor:not-allowed;\"" : ""}>
         <span class="course-option-left">
           <span class="course-option-flag">${courseFlagSvg(langCode)}</span>
           <span>
             <div class="course-option-name">${escapeHtml(nativeName)}</div>
-            <div class="course-option-meta">${escapeHtml(langCode.toUpperCase())}</div>
+            <div class="course-option-meta">${escapeHtml(langCode.toUpperCase())}${isSameCourse ? ` · ${escapeHtml(t("course_active_badge"))}` : ""}</div>
           </span>
         </span>
         ${isCurrent
           ? `<span class="course-option-check">${icon("check", "ui-icon-xs")}</span>`
-          : `<span class="course-option-arrow">${icon("arrow_right", "ui-icon-sm")}</span>`}
+          : (isSameCourse ? "" : `<span class="course-option-arrow">${icon("arrow_right", "ui-icon-sm")}</span>`)}
       </button>
     `;
   }).join("");
 
-  el.immersionLangList.querySelectorAll("[data-immersion-lang]").forEach(btn => {
+  el.immersionLangList.querySelectorAll("[data-immersion-lang]:not([disabled])").forEach(btn => {
     btn.addEventListener("click", async () => {
       const chosen = btn.dataset.immersionLang;
-      if (!chosen) return;
+      if (!chosen || chosen === targetCourseLang) return;
       saveImmersionLang(targetCourseLang, chosen);
       closeImmersionLangModal();
       await refreshActiveCourseLocalization();
@@ -3822,13 +3840,13 @@ function renderRoadmap() {
   const activeEntry = (state.catalog || []).find(c => c.ruta === state.activeCourseBase) || null;
   const courseDisplayName = getLocalizedCourseName(activeEntry || state.course);
   const immersionCourseLang = getActiveCourseLang();
-  const immersionSavedLang = getSavedImmersionLang(immersionCourseLang);
-  if (state.uiLang === immersionCourseLang && immersionSavedLang) {
+  const immersionActiveSupport = getEffectiveContentLang();
+  if (state.uiLang === immersionCourseLang) {
     const immBar = document.createElement("div");
     immBar.className = "immersion-bar";
-    const immLabel = t("immersion_badge", { lang: immersionSavedLang.toUpperCase() });
+    const immLabel = t("immersion_badge", { lang: immersionActiveSupport.toUpperCase() });
     const immAria = t("immersion_change_aria");
-    immBar.innerHTML = `<button id="btn-immersion-lang-path" type="button" class="pill-btn immersion-badge-btn" title="${escapeHtml(immAria)}" aria-label="${escapeHtml(immAria)}">${icon("globe", "ui-icon-xs")}<span>${escapeHtml(immLabel)}</span></button>`;
+    immBar.innerHTML = `<button id="btn-immersion-lang-path" type="button" class="pill-btn immersion-badge-btn" title="${escapeHtml(immAria)}" aria-label="${escapeHtml(immAria)}">${icon("globe", "ui-icon-xs")}<span>${escapeHtml(immLabel)}</span>${icon("chevron_down", "ui-icon-xs")}</button>`;
     el.roadmapContainer.appendChild(immBar);
     immBar.querySelector("#btn-immersion-lang-path")?.addEventListener("click", () => {
       openImmersionLangModal(immersionCourseLang, true);
@@ -4438,7 +4456,7 @@ function makeOidoFromVocab(v, allVocab) {
   const distractors = shuffle(
     allVocab.filter(x => x.palabra.toLowerCase() !== v.palabra.toLowerCase() && x.traduccion && !x.traduccion.startsWith("("))
   ).slice(0, 2);
-  const fallbacks = (SRS_FALLBACKS_BY_UI[state.uiLang] || SRS_FALLBACKS_BY_UI.es).words.map(w => ({ traduccion: w }));
+  const fallbacks = (SRS_FALLBACKS_BY_UI[getEffectiveContentLang()] || SRS_FALLBACKS_BY_UI.es).words.map(w => ({ traduccion: w }));
   while (distractors.length < 2) distractors.push(fallbacks[distractors.length]);
 
   const opciones = shuffle([
@@ -5850,7 +5868,7 @@ function renderCurrentExercise() {
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
   const expectsTargetLangInput = rawEx.tipo !== "traduccion_lectura";
-  el.userAnswer.setAttribute("lang", expectsTargetLangInput ? state.course.idioma_codigo : state.uiLang);
+  el.userAnswer.setAttribute("lang", expectsTargetLangInput ? state.course.idioma_codigo : getEffectiveContentLang());
   syncDiacriticsBar(
     el.lessonDiacriticsBar,
     el.userAnswer,
@@ -5986,7 +6004,11 @@ function renderCurrentExercise() {
     focusInputSmart(el.userAnswer);
   } else if (rawEx.tipo === "traduccion_lectura") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_translate"), state.isRetryPass ? "tag-retry" : "tag-audio");
-    el.exercisePrompt.textContent = t("prompt_translate_base");
+    const supportLang = getEffectiveContentLang();
+    const supportLangName = COURSE_LANG_NAMES[supportLang]?.[state.uiLang] || supportLang.toUpperCase();
+    el.exercisePrompt.textContent = isImmersionMode()
+      ? t("prompt_translate_to", { lang: supportLangName })
+      : t("prompt_translate_base");
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
@@ -6436,7 +6458,8 @@ async function evaluateWithGeminiAI(rawInput, ex) {
   const url = getGeminiUrl(state.aiModel);
   const isToUiLang = ex.tipo === "traduccion_lectura";
   const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
-  const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
+  const contentLang = getEffectiveContentLang();
+  const uiLangName = UI_LANG_META[contentLang]?.name || "Spanish";
   const strictDiacritics = !isToUiLang && Boolean(getLangRules().diacriticos_estrictos);
 
   let extraRules = "";
@@ -6506,7 +6529,7 @@ function getExerciseSpanishTranslation(ex) {
 }
 
 function renderSolAudioRow(text, langCode, hideAudio = false, translationText = "") {
-  const langTag = UI_LANG_META[state.uiLang]?.code || "ES";
+  const langTag = UI_LANG_META[getEffectiveContentLang()]?.code || "ES";
   const transHtml = (!hideAudio && translationText)
     ? `<div class="sol-translation-es"><span class="sol-lang-tag">${escapeHtml(langTag)}</span><span>${escapeHtml(trContent(translationText))}</span></div>`
     : "";
@@ -6890,7 +6913,7 @@ async function handleChatSubmit() {
 
   if (hasAI() && navigator.onLine) {
     el.btnSendChat.disabled = true;
-    const uiLangName = UI_LANG_META[state.uiLang]?.name || "Spanish";
+    const uiLangName = UI_LANG_META[getEffectiveContentLang()]?.name || "Spanish";
     try {
       const url = getGeminiUrl(state.aiModel);
       const prompt = `You are a native ${state.course.idioma_nombre} speaker in a brief practical chat.
@@ -7369,7 +7392,8 @@ function renderNotebook() {
 
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v => {
-      const locTrans = trContent(v.traduccion || "");
+      const glossHit = state.course?.glosario_base?.[String(v.palabra || "").toLowerCase()];
+      const locTrans = glossHit?.traduccion || trContent(v.traduccion || "");
       const matchesText = !query || v.palabra.toLowerCase().includes(query) || locTrans.toLowerCase().includes(query);
       if (!matchesText) return false;
       const box = boxMap.get(v.key) || 1;
@@ -7457,11 +7481,20 @@ function renderNotebook() {
       el.notebookEntries.innerHTML = `<p class="empty-state">${escapeHtml(t("nb_empty_grammar"))}</p>`;
       return;
     }
-    el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => `
+    const unitMetaById = new Map();
+    (state.course?.secciones || []).forEach(sec => {
+      (sec.unidades || []).forEach(u => {
+        if (u && u.id) unitMetaById.set(u.id, u);
+      });
+    });
+    el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => {
+      const matchedUnit = unitMetaById.get(entry.unitId || entry.id);
+      const displayTitle = matchedUnit ? getLocalizedUnitTitle(matchedUnit) : trContent(entry.titulo);
+      return `
       <div class="acc-item">
         <div class="acc-header">
           <div class="acc-title-group">
-            <span class="acc-main">${escapeHtml(trContent(entry.titulo))}</span>
+            <span class="acc-main">${escapeHtml(displayTitle)}</span>
             <span class="acc-sub">${entry.verbos?.length ? `· ${entry.verbos.map(v => escapeHtml(v.infinitivo)).join(", ")}` : (entry.teoria?.tabla_verbo?.infinitivo ? `· ${escapeHtml(entry.teoria.tabla_verbo.infinitivo)}` : "")}</span>
           </div>
           <div class="acc-right"><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
@@ -7472,7 +7505,8 @@ function renderNotebook() {
           ${entry.verbos?.length ? `<button type="button" class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}">${escapeHtml(t("drill_verbs_btn"))}</button>` : ""}
         </div>
       </div>
-    `).join("");
+    `;
+    }).join("");
 
     el.notebookEntries.querySelectorAll(".btn-drill-verbs").forEach(btn => {
       btn.addEventListener("click", () => {
