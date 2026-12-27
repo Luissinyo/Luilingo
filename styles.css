@@ -4853,6 +4853,77 @@ body {
   cursor: pointer;
 }
 
+/* ==========================================================================
+   TEST DE NIVEL INICIAL ADAPTATIVO (RESULTADO Y DESGLOSE)
+   ========================================================================== */
+.placement-level-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  border: 1.5px solid var(--border-strong);
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.45rem;
+}
+
+.placement-breakdown-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  width: 100%;
+  margin: 0.9rem 0;
+}
+
+.placement-breakdown-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 14px);
+  padding: 0.65rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.placement-breakdown-label {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.placement-breakdown-val {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+.placement-note-safe {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 0.85rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.placement-actions-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  width: 100%;
+}
+
+.placement-actions-col button {
+  min-height: 46px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

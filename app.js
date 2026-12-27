@@ -335,7 +335,17 @@ const UI_STRINGS = {
     nb_translate_done: "Traducciones actualizadas ({n})",
     nb_translate_err: "No se pudo traducir ahora",
     nb_delete_btn: "Eliminar",
-    nb_delete_ok: "Entrada eliminada del Cuaderno"
+    nb_delete_ok: "Entrada eliminada del Cuaderno",
+    btn_retake_placement: "Repetir test de nivel",
+    placement_est_level: "Nivel estimado: {level}",
+    placement_cat_vocab: "Vocabulario",
+    placement_cat_grammar: "Gramática",
+    placement_cat_translation: "Traducción",
+    placement_rec_summary: "Unidad recomendada: {unit} ({hits}/{total} aciertos).",
+    placement_safe_note: "Tu Cuaderno y tus tarjetas de Repaso no se modificarán.",
+    placement_btn_apply: "Aplicar unidad recomendada",
+    placement_btn_keep: "Mantener posición actual",
+    placement_applied_toast: "Ruta actualizada a {unit}"
   },
   en: {
     tab_path: "Path",
@@ -635,7 +645,17 @@ const UI_STRINGS = {
     nb_translate_done: "Translations updated ({n})",
     nb_translate_err: "Could not translate right now",
     nb_delete_btn: "Delete",
-    nb_delete_ok: "Removed from Notebook"
+    nb_delete_ok: "Removed from Notebook",
+    btn_retake_placement: "Retake placement test",
+    placement_est_level: "Estimated level: {level}",
+    placement_cat_vocab: "Vocabulary",
+    placement_cat_grammar: "Grammar",
+    placement_cat_translation: "Translation",
+    placement_rec_summary: "Recommended unit: {unit} ({hits}/{total} correct).",
+    placement_safe_note: "Your Notebook and Review cards will not be modified.",
+    placement_btn_apply: "Apply recommended unit",
+    placement_btn_keep: "Keep current position",
+    placement_applied_toast: "Path updated to {unit}"
   },
   cs: {
     tab_path: "Trasa",
@@ -936,7 +956,17 @@ const UI_STRINGS = {
     nb_translate_done: "Překlady aktualizovány ({n})",
     nb_translate_err: "Teď se nepodařilo přeložit",
     nb_delete_btn: "Smazat",
-    nb_delete_ok: "Odebráno ze Zápisníku"
+    nb_delete_ok: "Odebráno ze Zápisníku",
+    btn_retake_placement: "Zopakovat rozřazovací test",
+    placement_est_level: "Odhadovaná úroveň: {level}",
+    placement_cat_vocab: "Slovíčka",
+    placement_cat_grammar: "Gramatika",
+    placement_cat_translation: "Překlad",
+    placement_rec_summary: "Doporučená jednotka: {unit} ({hits}/{total} správně).",
+    placement_safe_note: "Tvůj Zápisník ani karty v Opakování se nezmění.",
+    placement_btn_apply: "Použít doporučenou jednotku",
+    placement_btn_keep: "Ponechat aktuální pozici",
+    placement_applied_toast: "Trasa nastavena na {unit}"
   },
   fr: {
     tab_path: "Parcours",
@@ -1236,7 +1266,17 @@ const UI_STRINGS = {
     nb_translate_done: "Traductions mises à jour ({n})",
     nb_translate_err: "Impossible de traduire pour le moment",
     nb_delete_btn: "Supprimer",
-    nb_delete_ok: "Supprimé du Carnet"
+    nb_delete_ok: "Supprimé du Carnet",
+    btn_retake_placement: "Refaire le test de niveau",
+    placement_est_level: "Niveau estimé : {level}",
+    placement_cat_vocab: "Vocabulaire",
+    placement_cat_grammar: "Grammaire",
+    placement_cat_translation: "Traduction",
+    placement_rec_summary: "Unité recommandée : {unit} ({hits}/{total} réussites).",
+    placement_safe_note: "Ton Carnet et tes cartes de Révision ne seront pas modifiés.",
+    placement_btn_apply: "Appliquer l'unité recommandée",
+    placement_btn_keep: "Garder ma position actuelle",
+    placement_applied_toast: "Parcours mis à jour vers {unit}"
   }
 };
 
@@ -5604,6 +5644,177 @@ async function finishPlacementTest() {
   document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
 }
 
+const PLACEMENT_CATEGORY_CYCLE = ["vocab", "grammar", "translation"];
+const PLACEMENT_AUDIO_TYPES = new Set(["oido_concepto", "dictado", "speaking"]);
+
+function buildAdaptivePlacementPool(loadedCheckpoints = []) {
+  const pool = [];
+  const seenSig = new Set();
+
+  const pushUnique = (ex, category, cp) => {
+    if (!ex || PLACEMENT_AUDIO_TYPES.has(ex.tipo) || !isValidExercise(ex)) return;
+    if (ex.tipo === "match" && ex.modo === "audio_texto") return;
+    const sig = exerciseSignature(ex);
+    if (!sig || seenSig.has(sig)) return;
+    seenSig.add(sig);
+    pool.push({
+      ...ex,
+      _placementCategory: category,
+      _placementUnitIndex: cp.unitIndex,
+      _placementTier: cp.tier,
+      _placementUnitData: cp.unitData
+    });
+  };
+
+  loadedCheckpoints.forEach(cp => {
+    const u = cp.unitData;
+    if (!u) return;
+
+    // 1) Vocabulario (clozes y emparejado texto-traducción, nunca audio obligatorio)
+    const vocabList = Array.isArray(u.vocabulario) ? u.vocabulario : [];
+    vocabList.forEach(v => {
+      const cloze = makeClozeFromVocab(v);
+      if (cloze) pushUnique(cloze, "vocab", cp);
+    });
+    if (vocabList.length >= 4) {
+      const matchEx = makeMatchExercise(vocabList.slice(0, 5), "texto_traduccion");
+      if (matchEx) pushUnique(matchEx, "vocab", cp);
+    }
+
+    // 2) Gramática (huecos verbales y transformaciones)
+    makeVerbClozesFromUnit(u).forEach(vc => pushUnique(vc, "grammar", cp));
+    (u.transformaciones || []).forEach(tr => pushUnique({ tipo: "transformacion", ...tr }, "grammar", cp));
+
+    // 3) Traducción corta (frases ordenadas de más corta a más larga)
+    const shortSentences = [...getUnitSentences(u)]
+      .sort((a, b) => String(a?.objetivo || "").length - String(b?.objetivo || "").length)
+      .slice(0, 6);
+    shortSentences.forEach((s, idx) => {
+      pushUnique(idx % 2 === 0 ? makeSentenceRead(s) : makeSentenceProduction(s), "translation", cp);
+    });
+  });
+
+  return pool;
+}
+
+function pickNextAdaptivePlacementExercise(ipState) {
+  if (!ipState || !Array.isArray(ipState.pool) || !ipState.pool.length) return null;
+  const desiredCat = PLACEMENT_CATEGORY_CYCLE[ipState.askedCount % PLACEMENT_CATEGORY_CYCLE.length];
+  const remaining = ipState.pool.filter((_, idx) => !ipState.usedPoolIndices.has(idx));
+  if (!remaining.length) return null;
+
+  const chooseClosest = (candidates) => {
+    let best = null;
+    let bestDist = Infinity;
+    for (const item of candidates) {
+      const dist = Math.abs(item._placementTier - ipState.currentTier);
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = item;
+      }
+    }
+    return best;
+  };
+
+  const catMatches = remaining.filter(ex => ex._placementCategory === desiredCat);
+  const picked = chooseClosest(catMatches.length ? catMatches : remaining);
+  if (!picked) return null;
+
+  const origIdx = ipState.pool.indexOf(picked);
+  if (origIdx !== -1) ipState.usedPoolIndices.add(origIdx);
+  return picked;
+}
+
+function estimateAdaptivePlacementResult(history = [], allUnits = []) {
+  const total = history.length;
+  const hits = history.filter(h => h.ok).length;
+  const byCat = {
+    vocab: { hits: 0, total: 0 },
+    grammar: { hits: 0, total: 0 },
+    translation: { hits: 0, total: 0 }
+  };
+
+  let weightedHits = 0;
+  let weightedTotal = 0;
+  let highestPassedUnitIdx = -1;
+
+  history.forEach(h => {
+    const cat = byCat[h.category] ? h.category : "translation";
+    byCat[cat].total++;
+    const weight = 1 + (Number(h.tier) || 0) * 0.35;
+    weightedTotal += weight;
+    if (h.ok) {
+      byCat[cat].hits++;
+      weightedHits += weight;
+      if (h.unitIndex > highestPassedUnitIdx) highestPassedUnitIdx = h.unitIndex;
+    }
+  });
+
+  const weightedRatio = weightedTotal > 0 ? (weightedHits / weightedTotal) : 0;
+  const rawRatio = total > 0 ? (hits / total) : 0;
+  const blended = (weightedRatio * 0.65) + (rawRatio * 0.35);
+
+  let recommendedUnitIndex = 0;
+  if (hits >= 3 && allUnits.length >= 2) {
+    const maxUnlock = allUnits.length - 1;
+    const byRatio = Math.floor(blended * maxUnlock);
+    const capByPassed = highestPassedUnitIdx >= 0 ? Math.min(maxUnlock, highestPassedUnitIdx + 1) : 0;
+    recommendedUnitIndex = Math.max(0, Math.min(maxUnlock, byRatio, capByPassed));
+  }
+
+  let cefr = "A1";
+  if (blended >= 0.86 && recommendedUnitIndex >= 12) cefr = "B2";
+  else if (blended >= 0.72 && recommendedUnitIndex >= 6) cefr = "B1";
+  else if (blended >= 0.55 && recommendedUnitIndex >= 2) cefr = "A2";
+  else if (blended >= 0.35 && recommendedUnitIndex >= 1) cefr = "A1+";
+
+  return {
+    total,
+    hits,
+    blended,
+    cefr,
+    recommendedUnitIndex,
+    byCat
+  };
+}
+
+function advanceInitialPlacementAdaptive() {
+  const ip = state.initialPlacement;
+  if (!ip) return false;
+  const currentEx = state.activeExercises[state.currentExerciseIndex];
+  const wasCorrect = state.sessionHits > ip.lastSeenHits;
+  ip.lastSeenHits = state.sessionHits;
+
+  if (currentEx) {
+    ip.history.push({
+      category: currentEx._placementCategory || "translation",
+      unitIndex: Number(currentEx._placementUnitIndex) || 0,
+      tier: Number(currentEx._placementTier) || 0,
+      ok: wasCorrect
+    });
+  }
+
+  if (wasCorrect) {
+    ip.streakHits = (ip.streakHits || 0) + 1;
+    const step = ip.streakHits >= 2 ? 2 : 1;
+    ip.currentTier = Math.min(ip.maxTier, ip.currentTier + step);
+  } else {
+    ip.streakHits = 0;
+    ip.currentTier = Math.max(0, ip.currentTier - 1);
+  }
+
+  ip.askedCount++;
+  if (ip.askedCount >= ip.targetCount) {
+    return false;
+  }
+
+  const nextEx = pickNextAdaptivePlacementExercise(ip);
+  if (!nextEx) return false;
+  state.activeExercises.push(nextEx);
+  state.activeUnit = nextEx._placementUnitData || state.activeUnit;
+  return true;
+}
+
 async function runInitialPlacementTest() {
   const allUnits = getFixedCourseUnitMetas();
   if (allUnits.length < 2) {
@@ -5616,41 +5827,48 @@ async function runInitialPlacementTest() {
   el.lessonLoadingText.textContent = t("loading_lesson");
 
   try {
-    const qCount = Math.min(6, allUnits.length);
+    const sampleCount = Math.min(10, allUnits.length);
     const sampledIndices = [];
-    for (let i = 0; i < qCount; i++) {
-      const idx = qCount === 1
+    for (let i = 0; i < sampleCount; i++) {
+      const idx = sampleCount === 1
         ? 0
-        : Math.round((i / (qCount - 1)) * (allUnits.length - 1));
+        : Math.round((i / (sampleCount - 1)) * (allUnits.length - 1));
       if (!sampledIndices.includes(idx)) sampledIndices.push(idx);
     }
 
     const loadedCheckpoints = await Promise.all(
-      sampledIndices.map(async (uIdx) => ({
+      sampledIndices.map(async (uIdx, tierIdx) => ({
         unitIndex: uIdx,
+        tier: tierIdx,
         unitMeta: allUnits[uIdx],
         unitData: await loadUnitData(allUnits[uIdx])
       }))
     );
 
-    const testExercises = [];
-    const used = new Set();
-    for (const cp of loadedCheckpoints) {
-      const u = cp.unitData;
-      const candidates = [
-        ...makeVerbClozesFromUnit(u),
-        ...(u.transformaciones || []).map(tr => ({ tipo: "transformacion", ...tr })),
-        ...getUnitSentences(u).map(makeSentenceProduction),
-        ...getUnitSentences(u).map(makeSentenceRead)
-      ];
-      const picked = candidates.find(ex => isValidExercise(ex) && !used.has(exerciseSignature(ex)));
-      if (picked) {
-        used.add(exerciseSignature(picked));
-        testExercises.push({ ...picked, _placementUnitIndex: cp.unitIndex });
-      }
+    const pool = buildAdaptivePlacementPool(loadedCheckpoints);
+    if (!pool.length) {
+      el.lessonLoading.classList.add("hidden");
+      showToast(t("placement_unavailable"), "warn");
+      exitLesson();
+      return;
     }
 
-    if (!testExercises.length) {
+    const maxTier = Math.max(0, loadedCheckpoints.length - 1);
+    const targetCount = Math.min(10, Math.max(8, Math.min(10, pool.length)));
+    const ipState = {
+      pool,
+      usedPoolIndices: new Set(),
+      history: [],
+      askedCount: 0,
+      targetCount: Math.min(targetCount, pool.length),
+      currentTier: Math.floor(maxTier * 0.25),
+      maxTier,
+      streakHits: 0,
+      lastSeenHits: 0
+    };
+
+    const firstEx = pickNextAdaptivePlacementExercise(ipState);
+    if (!firstEx) {
       el.lessonLoading.classList.add("hidden");
       showToast(t("placement_unavailable"), "warn");
       exitLesson();
@@ -5658,9 +5876,10 @@ async function runInitialPlacementTest() {
     }
 
     state.sessionMode = "initial_placement";
-    state.activeUnit = loadedCheckpoints[0]?.unitData || null;
+    state.initialPlacement = ipState;
+    state.activeUnit = firstEx._placementUnitData || loadedCheckpoints[0]?.unitData || null;
     state.activeNode = null;
-    state.activeExercises = testExercises;
+    state.activeExercises = [firstEx];
     state.currentExerciseIndex = 0;
     state.rafagaStepIndex = 0;
     state.sessionHits = 0;
@@ -5680,63 +5899,81 @@ async function runInitialPlacementTest() {
 }
 
 async function finishInitialPlacementTest() {
-  const total = state.activeExercises.length;
-  const hits = state.sessionHits;
-  const ratio = total > 0 ? hits / total : 0;
   const allUnits = getFixedCourseUnitMetas();
+  const ip = state.initialPlacement;
+  const history = Array.isArray(ip?.history) ? ip.history : [];
+  const res = estimateAdaptivePlacementResult(history, allUnits);
+
   const langKey = state.course?.idioma_codigo || state.activeCourseBase;
   localStorage.setItem(`lc_onboarding_dismissed_${langKey}`, "1");
 
   el.phaseExercise.classList.add("hidden");
   el.phaseSummary.classList.remove("hidden");
-  updateProgressBar(total, Math.max(1, total));
+  updateProgressBar(res.total || 1, Math.max(1, res.total || 1));
 
-  // Calcula cuántas unidades iniciales desbloquear según el nivel demostrado (siempre dejando al menos 1 unidad activa)
-  let unlockCount = 0;
-  if (hits >= 2 && allUnits.length >= 2) {
-    const maxUnlock = allUnits.length - 1;
-    if (ratio >= 0.9) unlockCount = maxUnlock;
-    else unlockCount = Math.min(maxUnlock, Math.max(1, Math.floor(ratio * maxUnlock)));
-  }
+  const recIndex = res.recommendedUnitIndex;
+  const priorUnitMetas = allUnits.slice(0, recIndex);
+  const startUnitMeta = allUnits[Math.min(recIndex, allUnits.length - 1)];
+  const startUnitTitle = startUnitMeta ? getLocalizedUnitTitle(startUnitMeta) : "";
 
-  const priorUnitMetas = allUnits.slice(0, unlockCount);
-  const startUnitMeta = allUnits[Math.min(unlockCount, allUnits.length - 1)];
+  const alreadyAtOrPastRecommended = priorUnitMetas.every(um =>
+    (um.nodos || []).every(n => state.completedNodes.includes(n.id))
+  );
+  const canApplyAdvance = recIndex > 0 && !alreadyAtOrPastRecommended;
 
-  if (unlockCount > 0) {
+  if (res.hits >= 3) {
     launchConfetti();
     playSfx("fanfare");
-    recordDailySession();
-    const vocabKeysSet = new Set();
+  }
+  recordDailySession();
 
-    for (const um of priorUnitMetas) {
-      try {
-        const fullU = await loadUnitData(um);
-        (fullU.vocabulario || []).forEach(v => { if (v.palabra) vocabKeysSet.add(v.palabra.toLowerCase()); });
-        saveUnitToNotebook(fullU, 2);
-      } catch (e) {}
+  const fmtCat = (c) => (c.total > 0 ? `${c.hits}/${c.total}` : "—");
+
+  el.phaseSummary.innerHTML = `
+    <div class="celebrate-trophy ${recIndex > 0 ? "is-success" : ""}">${icon(recIndex > 0 ? "compass" : "book")}</div>
+    <span class="placement-level-badge">${escapeHtml(t("placement_est_level", { level: res.cefr }))}</span>
+    <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${res.hits}/${res.total})</h3>
+    <p class="modal-desc">${escapeHtml(recIndex > 0 ? t("placement_rec_summary", { unit: startUnitTitle, hits: res.hits, total: res.total }) : t("initial_placement_from_u1"))}</p>
+    <div class="placement-breakdown-grid">
+      <div class="placement-breakdown-item">
+        <span class="placement-breakdown-label">${escapeHtml(t("placement_cat_vocab"))}</span>
+        <span class="placement-breakdown-val">${fmtCat(res.byCat.vocab)}</span>
+      </div>
+      <div class="placement-breakdown-item">
+        <span class="placement-breakdown-label">${escapeHtml(t("placement_cat_grammar"))}</span>
+        <span class="placement-breakdown-val">${fmtCat(res.byCat.grammar)}</span>
+      </div>
+      <div class="placement-breakdown-item">
+        <span class="placement-breakdown-label">${escapeHtml(t("placement_cat_translation"))}</span>
+        <span class="placement-breakdown-val">${fmtCat(res.byCat.translation)}</span>
+      </div>
+    </div>
+    <p class="placement-note-safe">${escapeHtml(t("placement_safe_note"))}</p>
+    <div class="placement-actions-col">
+      ${canApplyAdvance ? `<button id="btn-placement-apply" type="button" class="btn-primary full-btn">${escapeHtml(t("placement_btn_apply"))}</button>` : ""}
+      <button id="btn-placement-keep" type="button" class="${canApplyAdvance ? "btn-secondary" : "btn-primary"} full-btn">${escapeHtml(t("placement_btn_keep"))}</button>
+    </div>
+  `;
+
+  document.getElementById("btn-placement-apply")?.addEventListener("click", () => {
+    // Solo desbloquea la ruta hasta la unidad recomendada, sin tocar vocabList ni srsCards
+    priorUnitMetas.forEach(um => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
         if (!state.completedNodes.includes(n.id)) state.completedNodes.push(n.id);
       });
-    }
+    });
     saveLanguageState();
     updateBadges();
+    showToast(t("placement_applied_toast", { unit: startUnitTitle }), "ok", 2200);
+    state.initialPlacement = null;
+    exitLesson(false);
+  });
 
-    el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy is-success">${icon("compass")}</div>
-      <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
-      <p class="modal-desc">${escapeHtml(t("initial_placement_unlocked", { unit: getLocalizedUnitTitle(startUnitMeta), u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
-      <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
-    `;
-  } else {
-    el.phaseSummary.innerHTML = `
-      <div class="celebrate-trophy">${icon("book")}</div>
-      <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${hits}/${total})</h3>
-      <p class="modal-desc">${escapeHtml(t("initial_placement_from_u1"))}</p>
-      <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
-    `;
-  }
-  document.getElementById("btn-summary-done").addEventListener("click", () => exitLesson(false));
+  document.getElementById("btn-placement-keep")?.addEventListener("click", () => {
+    state.initialPlacement = null;
+    exitLesson(false);
+  });
 }
 
 // =========================================================================
@@ -6335,7 +6572,10 @@ function renderCurrentExercise() {
   state.clozeHintLevel = 0;
 
   triggerStepAnimation();
-  updateProgressBar(state.currentExerciseIndex + 1, list.length);
+  const progressTotal = (state.sessionMode === "initial_placement" && state.initialPlacement?.targetCount)
+    ? state.initialPlacement.targetCount
+    : list.length;
+  updateProgressBar(state.currentExerciseIndex + 1, progressTotal);
   setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_build"), state.isRetryPass ? "tag-retry" : "");
   el.exercisePrompt.textContent = "";
   el.feedbackPanel.classList.add("hidden");
@@ -7289,6 +7529,18 @@ function nextExercise() {
     return;
   }
   state.rafagaStepIndex = 0;
+
+  if (state.sessionMode === "initial_placement" && state.initialPlacement) {
+    const hasMore = advanceInitialPlacementAdaptive();
+    if (hasMore) {
+      state.currentExerciseIndex++;
+      renderCurrentExercise();
+    } else {
+      completeCurrentSession();
+    }
+    return;
+  }
+
   if (state.currentExerciseIndex + 1 < state.activeExercises.length) {
     state.currentExerciseIndex++;
     renderCurrentExercise();
@@ -8590,6 +8842,10 @@ function setupEventListeners() {
 
   document.getElementById("btn-force-update")?.addEventListener("click", forceAppUpdate);
   document.getElementById("btn-clear-cache-reload")?.addEventListener("click", clearCacheAndReload);
+  document.getElementById("btn-retake-placement")?.addEventListener("click", () => {
+    el.aiModal?.classList.add("hidden");
+    runInitialPlacementTest();
+  });
   document.getElementById("btn-download-offline")?.addEventListener("click", downloadCourseOffline);
 
   updateTopbarStreak();
