@@ -342,7 +342,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramática",
     placement_cat_translation: "Traducción",
     placement_rec_summary: "Unidad recomendada: {unit} ({hits}/{total} aciertos).",
-    placement_safe_note: "Tu Cuaderno y tus tarjetas de Repaso no se modificarán.",
+    placement_safe_note: "Al aplicar, las palabras y reglas saltadas se guardarán en tu Cuaderno sin saturar Repaso.",
     placement_btn_apply: "Aplicar unidad recomendada",
     placement_btn_keep: "Mantener posición actual",
     placement_applied_toast: "Ruta actualizada a {unit}",
@@ -654,7 +654,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammar",
     placement_cat_translation: "Translation",
     placement_rec_summary: "Recommended unit: {unit} ({hits}/{total} correct).",
-    placement_safe_note: "Your Notebook and Review cards will not be modified.",
+    placement_safe_note: "If applied, skipped words and rules will be saved to your Notebook without flooding Review.",
     placement_btn_apply: "Apply recommended unit",
     placement_btn_keep: "Keep current position",
     placement_applied_toast: "Path updated to {unit}",
@@ -967,7 +967,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramatika",
     placement_cat_translation: "Překlad",
     placement_rec_summary: "Doporučená jednotka: {unit} ({hits}/{total} správně).",
-    placement_safe_note: "Tvůj Zápisník ani karty v Opakování se nezmění.",
+    placement_safe_note: "Po použití se přeskočená slova a pravidla uloží do Zápisníku, aniž by zahltila Opakování.",
     placement_btn_apply: "Použít doporučenou jednotku",
     placement_btn_keep: "Ponechat aktuální pozici",
     placement_applied_toast: "Trasa nastavena na {unit}",
@@ -1279,7 +1279,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammaire",
     placement_cat_translation: "Traduction",
     placement_rec_summary: "Unité recommandée : {unit} ({hits}/{total} réussites).",
-    placement_safe_note: "Ton Carnet et tes cartes de Révision ne seront pas modifiés.",
+    placement_safe_note: "En appliquant, les mots et règles sautés seront ajoutés à ton Carnet sans surcharger la Révision.",
     placement_btn_apply: "Appliquer l'unité recommandée",
     placement_btn_keep: "Garder ma position actuelle",
     placement_applied_toast: "Parcours mis à jour vers {unit}",
@@ -4650,7 +4650,8 @@ function renderVerbsTablesHtml(unit) {
 }
 
 // === CUADERNO Y SRS ===
-function saveUnitToNotebook(unit, initialSrsBox = 1) {
+function saveUnitToNotebook(unit, initialSrsBox = 1, options = {}) {
+  const { addToSrs = true, shouldPersist = true } = options || {};
   const existingIdx = state.notebook.findIndex(item => item.id === unit.id);
   const entry = {
     id: unit.id,
@@ -4664,11 +4665,13 @@ function saveUnitToNotebook(unit, initialSrsBox = 1) {
   else if (unit.teoria || unit.verbos) state.notebook.push(entry);
 
   if (Array.isArray(unit.vocabulario)) {
-    unit.vocabulario.forEach(v => saveVocabItem(v, false, initialSrsBox));
+    unit.vocabulario.forEach(v => saveVocabItem(v, false, initialSrsBox, addToSrs));
   }
-  saveLanguageState();
-  updateBadges();
-  renderNotebook();
+  if (shouldPersist) {
+    saveLanguageState();
+    updateBadges();
+    renderNotebook();
+  }
 }
 
 function getBlockRelevantVerbs(unit, node) {
@@ -4733,7 +4736,7 @@ function saveProgressiveNodeContent(unit, node) {
   return newlyAdded;
 }
 
-function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
+function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1, addToSrs = true) {
   if (!item || !item.palabra) return;
   const langCode = state.course ? state.course.idioma_codigo : state.activeLangKey;
   const key = `${langCode}::${item.palabra.toLowerCase()}`;
@@ -4770,13 +4773,15 @@ function saveVocabItem(item, shouldPersist = true, initialSrsBox = 1) {
     };
   }
 
-  upsertSRSCard({
-    id: key, tipo: "vocab", langCode,
-    target: item.palabra, spanish: item.traduccion || "",
-    ipa: item.ipa || "", aprox: item.aprox || "",
-    ejemplo: item.ejemplo || "", ejemplo_es: item.ejemplo_es || "",
-    box: initialSrsBox, dueNow: false
-  }, false, false);
+  if (addToSrs) {
+    upsertSRSCard({
+      id: key, tipo: "vocab", langCode,
+      target: item.palabra, spanish: item.traduccion || "",
+      ipa: item.ipa || "", aprox: item.aprox || "",
+      ejemplo: item.ejemplo || "", ejemplo_es: item.ejemplo_es || "",
+      box: initialSrsBox, dueNow: false
+    }, false, false);
+  }
 
   if (shouldPersist) {
     saveLanguageState();
@@ -6046,7 +6051,18 @@ async function finishInitialPlacementTest() {
     </div>
   `;
 
-  document.getElementById("btn-placement-apply")?.addEventListener("click", () => {
+  document.getElementById("btn-placement-apply")?.addEventListener("click", async (ev) => {
+    const btn = ev.currentTarget;
+    if (btn) btn.disabled = true;
+    try {
+      const settled = await Promise.allSettled(priorUnitMetas.map(um => loadUnitData(um)));
+      settled.forEach((r) => {
+        if (r.status === "fulfilled" && r.value) {
+          saveUnitToNotebook(r.value, 2, { addToSrs: false, shouldPersist: false });
+        }
+      });
+    } catch (e) {}
+
     priorUnitMetas.forEach(um => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
@@ -6055,6 +6071,7 @@ async function finishInitialPlacementTest() {
     });
     saveLanguageState();
     updateBadges();
+    renderNotebook();
     showToast(t("placement_applied_toast", { unit: startUnitTitle }), "ok", 2200);
     state.initialPlacement = null;
     exitLesson(false);
