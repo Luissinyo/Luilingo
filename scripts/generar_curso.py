@@ -125,6 +125,36 @@ IDIOMAS_CONFIG = {
             ],
             "stop_words": ["je", "tu", "il", "elle", "on", "le", "la", "les", "un", "une", "de", "à", "et", "est", "en"]
         }
+    },
+    "es": {
+        "id": "es",
+        "nombre": "Español",
+        "bandera": "🇪🇸",
+        "codigo": "es-ES",
+        "objetivo_palabras": 1500,
+        "notas_idioma": "El sujeto suele omitirse porque la terminación verbal ya indica la persona. Dos géneros gramaticales (masculino/femenino) con concordancia en artículos y adjetivos. Diferencia esencial entre ser (identidad/origen) y estar (estado/ubicación). Tildes obligatorias (á, é, í, ó, ú, ñ, ü) y signos de apertura (¿, ¡).",
+        "pistas_idioma": [
+            "hola", "gracias", "por", "favor", "buenos", "días", "buenas", "tardes", "noches",
+            "soy", "eres", "es", "somos", "sois", "son", "estoy", "estás", "está", "estamos",
+            "tengo", "tienes", "tiene", "quiero", "necesito", "puedo", "voy", "tengo", "hay",
+            "pero", "porque", "también", "aquí", "allí", "dónde", "cómo", "cuándo", "quién"
+        ],
+        "reglas_motor": {
+            "sujeto_obligatorio": False,
+            "tiene_genero": True,
+            "diacriticos_estrictos": True,
+            "detectar_tiempos_en": False,
+            "contracciones": {"al": "a el", "del": "de el"},
+            "pronombres": ["yo", "tú", "él", "ella", "usted", "nosotros", "nosotras", "vosotros", "vosotras", "ellos", "ellas", "ustedes"],
+            "articulos": ["el", "la", "los", "las", "un", "una", "unos", "unas"],
+            "preposiciones": ["a", "de", "en", "con", "por", "para", "sin", "sobre", "desde", "hasta"],
+            "sufijos_flexion": ["o", "as", "es", "a", "e", "amos", "emos", "imos", "an", "en", "s"],
+            "pares_morfologicos": [
+                ["soy", "estoy"], ["eres", "estás"], ["es", "está"], ["somos", "estamos"], ["son", "están"],
+                ["el", "la"], ["un", "una"], ["los", "las"], ["por", "para"], ["mi", "mis"], ["tu", "tus"]
+            ],
+            "stop_words": ["el", "la", "los", "las", "un", "una", "de", "a", "en", "y", "o", "es", "no", "que"]
+        }
     }
 }
 
@@ -137,16 +167,17 @@ FASES_META = {
 }
 
 FASES_META_I18N = {
-    1: {"es": "Fase 1: Kit de Conversación Base", "en": "Phase 1: Core Conversation Kit", "cs": "Fáze 1: Základní konverzační sada"},
-    2: {"es": "Fase 2: Expansión de Vocabulario y Mundo Real", "en": "Phase 2: Vocabulary Expansion & Real World", "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"},
-    3: {"es": "Fase 3: Tiempos Verbales y Relatos", "en": "Phase 3: Verb Tenses & Storytelling", "cs": "Fáze 3: Slovesné časy a vyprávění"},
-    4: {"es": "Fase 4: Cohesión y Registro Nativo", "en": "Phase 4: Cohesion & Native Register", "cs": "Fáze 4: Soudržnost a přirozený styl"},
-    5: {"es": "Fase 5: Profundización Continua", "en": "Phase 5: Continuous Mastery", "cs": "Fáze 5: Pokračující prohlubování"},
+    1: {"es": "Fase 1: Kit de Conversación Base", "en": "Phase 1: Core Conversation Kit", "fr": "Phase 1 : Kit de conversation de base", "cs": "Fáze 1: Základní konverzační sada"},
+    2: {"es": "Fase 2: Expansión de Vocabulario y Mundo Real", "en": "Phase 2: Vocabulary Expansion & Real World", "fr": "Phase 2 : Vocabulaire et monde réel", "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"},
+    3: {"es": "Fase 3: Tiempos Verbales y Relatos", "en": "Phase 3: Verb Tenses & Storytelling", "fr": "Phase 3 : Temps verbaux et récits", "cs": "Fáze 3: Slovesné časy a vyprávění"},
+    4: {"es": "Fase 4: Cohesión y Registro Nativo", "en": "Phase 4: Cohesion & Native Register", "fr": "Phase 4 : Cohésion et registre natif", "cs": "Fáze 4: Soudržnost a přirozený styl"},
+    5: {"es": "Fase 5: Profundización Continua", "en": "Phase 5: Continuous Mastery", "fr": "Phase 5 : Approfondissement continu", "cs": "Fáze 5: Pokračující prohlubování"},
 }
 
 DIACRITICS_BY_LANG = {
     "cs": set("áčďéěíňóřšťúůýžÁČĎÉĚÍŇÓŘŠŤÚŮÝŽ"),
     "fr": set("àâæçéèêëîïôœùûüÿÀÂÆÇÉÈÊËÎÏÔŒÙÛÜŸ"),
+    "es": set("áéíóúüñÁÉÍÓÚÜÑ¿¡"),
 }
 
 TEMARIO_BASE = [
@@ -380,6 +411,78 @@ TEMARIO_FR = [
     (65, 4, "Maestría práctica: conversación abierta y síntesis", "síntesis integral de tiempos, pronombres y registros", "Sostener una charla completa sobre tu experiencia, valores y proyectos en francés."),
 ]
 
+TEMARIO_ES = [
+    # FASE 1 (U1-U12)
+    (1, 1, "Greetings, Politeness & Ser / Estar", "ser, estar (presente)", "Essential greetings, Spanish vowels, and the core difference between ser (identity) and estar (state/location)."),
+    (2, 1, "Introducing Yourself, Tener & Questions", "tener, llamarse (presente)", "Share your name, origin, and age with tener, and ask clear questions using ¿dónde?, ¿cómo?, and ¿quién?."),
+    (3, 1, "At the Café, Articles & Ordering", "querer, necesitar (presente)", "Order drinks and food with querer and necesitar, and master masculine/feminine articles (el/la, un/una)."),
+    (4, 1, "Numbers, Prices & Hay (There is / are)", "haber (hay), costar (presente)", "Count 1–100, ask prices, talk about what exists in a place with hay, and use basic possessives (mi, tu, su)."),
+    (5, 1, "Regular -ar Verbs & Daily Actions", "hablar, trabajar, estudiar, comprar", "Conjugate regular -ar verbs in the present tense, negate with no, and ask direct yes/no questions."),
+    (6, 1, "Regular -er / -ir Verbs & Preferences", "comer, beber, vivir, escribir, abrir", "Conjugate regular -er and -ir verbs, express likes/preferences, and connect ideas with y, o, pero, porque."),
+    (7, 1, "Going Places: Ir, Venir & Prepositions", "ir, venir (presente + a/de/en)", "Talk about everyday places (casa, trabajo, estación, tienda) and use contractions al and del."),
+    (8, 1, "Gustar & Talking About Likes", "gustar, encantar (me/te/le gusta/gustan)", "Express likes and dislikes naturally with gustar/encantar and indirect object pronouns."),
+    (9, 1, "Time, Days & Everyday Routine", "hacer, salir, empezar (presente)", "Tell the time, name days of the week, and describe your schedule with stem-changing verbs."),
+    (10, 1, "Can, Must & Know: Poder, Deber, Saber", "poder, deber, saber, conocer", "Express ability, obligation, and the difference between saber (facts/skills) and conocer (people/places)."),
+    (11, 1, "Family, People & Describing Appearance", "parecerse, llevar, tener", "Describe family members and friends with accurate gender/number agreement in adjectives."),
+    (12, 1, "Phase 1 Synthesis: Real-Life Dialogue", "ser/estar, tener, ir, querer, gustar", "Combine greetings, ordering, directions, routines, and likes in natural everyday conversations."),
+    # FASE 2 (U13-U30)
+    (13, 2, "Reflexive Verbs & Morning Routine", "levantarse, ducharse, vestirse, acostarse", "Describe daily personal habits using reflexive pronouns (me, te, se, nos, os, se)."),
+    (14, 2, "Home, Rooms & Furniture", "estar + preposiciones de lugar, limpiar, ordenar", "Describe apartments, rooms, and where objects are located (encima, debajo, al lado, enfrente)."),
+    (15, 2, "Food, Cooking & Supermarket Shopping", "cocinar, probar, pedir, traer", "Buy groceries, talk about ingredients, quantities, and order full meals at a restaurant."),
+    (16, 2, "Near Future: Ir a + Infinitive", "ir a + infinitivo, pensar + infinitivo", "Talk clearly about upcoming plans, intentions, and weekend arrangements."),
+    (17, 2, "Present Continuous: Estar + Gerundio", "estar + -ando / -iendo (leyendo, durmiendo)", "Describe actions happening right now and contrast them with habitual present tense."),
+    (18, 2, "Weather, Seasons & Outdoor Plans", "hacer (calor/frío), llover, nevar", "Discuss the forecast, seasons, and adapt plans depending on the weather."),
+    (19, 2, "Clothing, Colors & Shopping in Stores", "probarse, quedar bien, cambiar, pagar", "Shop for clothes, ask for sizes and colors, and express how something fits."),
+    (20, 2, "City, Directions & Public Transport", "seguir, girar, cruzar, bajar, subir", "Ask for and give clear street directions and navigate metro, bus, and train travel."),
+    (21, 2, "Health, Body Parts & At the Pharmacy", "doler (me duele/duelen), sentirse, descansar", "Explain common symptoms, aches, and ask for basic help at a doctor or pharmacy."),
+    (22, 2, "Direct Object Pronouns (lo, la, los, las)", "ver, comprar, buscar, entender + pronombres OD", "Avoid repeating nouns by placing direct object pronouns naturally before conjugated verbs or attached to infinitives."),
+    (23, 2, "Indirect Object Pronouns (me, te, le, nos)", "dar, decir, preguntar, regalar, enviar", "Talk about giving, telling, and asking things to people using indirect object pronouns."),
+    (24, 2, "Comparisons & Superlatives", "más... que, menos... que, tan... como, el más", "Compare places, prices, and habits, including irregulars mejor, peor, mayor, menor."),
+    (25, 2, "Hobbies, Sports & Free Time", "jugar, practicar, tocar, quedar con", "Talk about sports, music, and making social plans with friends."),
+    (26, 2, "Work, Professions & Office Life", "trabajar de, dedicarse a, reunirse, preparar", "Describe your job, workplace tasks, colleagues, and professional routines."),
+    (27, 2, "Technology, Phone & Online Communication", "enviar, descargar, conectar, buscar, apagar", "Handle everyday tech, messages, calls, and basic troubleshooting in Spanish."),
+    (28, 2, "Por vs. Para: Core Everyday Uses", "viajar por, trabajar para, gracias por, es para", "Master the essential difference between por (cause, exchange, route) and para (purpose, recipient, deadline)."),
+    (29, 2, "Affirmative Imperative & Giving Advice", "ven, haz, pon, di, sigue, escucha", "Give friendly instructions, recipes, and directions with tú and usted commands."),
+    (30, 2, "Phase 2 Synthesis: City & Daily Life", "ir a, estar + gerundio, por/para, pronombres", "Navigate real-world errands, plans, and social interactions smoothly."),
+    # FASE 3 (U31-U48)
+    (31, 3, "Present Perfect: Pretérito Perfecto", "haber (he, has, ha...) + participio (-ado/-ido)", "Talk about recent experiences and things you have done today, this week, or in your life."),
+    (32, 3, "Irregular Participles & Life Experiences", "hecho, dicho, visto, escrito, vuelto, abierto", "Use common irregular participles with ya, todavía no, alguna vez, and nunca."),
+    (33, 3, "Simple Past: Pretérito Indefinido (Regular)", "hablé, comí, viví (ayer, la semana pasada)", "Narrate completed past events clearly with time markers like ayer, anoche, and hace dos días."),
+    (34, 3, "Key Irregulars in Pretérito Indefinido", "fui, tuve, estuve, hice, pude, puse, vine, dije", "Master the highest-frequency irregular past stems in everyday storytelling."),
+    (35, 3, "Imperfect Tense: Pretérito Imperfecto", "hablaba, comía, era, iba, veía", "Describe childhood habits, ongoing past states, age, time, and background scenes."),
+    (36, 3, "Indefinido vs. Imperfecto in Stories", "cuando + indefinido / mientras + imperfecto", "Combine background descriptions (imperfecto) with interrupting events (indefinido) naturally."),
+    (37, 3, "Pluperfect: Pretérito Pluscuamperfecto", "había + participio", "Explain what had already happened before another past event in clear narratives."),
+    (38, 3, "Simple Future: Futuro Simple", "hablaré, tendré, haré, podré, saldré", "Make predictions, promises, and express probability about the present."),
+    (39, 3, "Simple Conditional: Condicional Simple", "me gustaría, podría, debería, haría", "Make polite requests, give advice, and talk about hypothetical wishes."),
+    (40, 3, "Double Object Pronouns (se lo / me la)", "dárselo, decírmelo, traértela", "Combine indirect and direct object pronouns naturally, including le/les -> se."),
+    (41, 3, "Negative Imperative & Prohibitions", "no hables, no vayas, no digas, no te preocupes", "Give warnings, set boundaries, and offer reassurance using negative commands."),
+    (42, 3, "Introduction to Present Subjunctive (Wishes)", "querer que, esperar que, ojalá + subjuntivo", "Express wishes, hopes, and preferences about what others do."),
+    (43, 3, "Subjunctive for Emotions & Value Judgments", "me alegra que, es importante que, siento que", "React emotionally and evaluate situations using subjunctive triggers."),
+    (44, 3, "Subjunctive for Doubt, Denial & Uncertainty", "no creo que, dudo que, puede que, quizás", "Contrast indicative certainty (creo que) with subjunctive doubt (no creo que)."),
+    (45, 3, "Time Clauses: Cuando, Hasta que, En cuanto", "cuando llegue, antes de que, después de que", "Link future events smoothly using subjunctive in forward-looking time clauses."),
+    (46, 3, "Relative Clauses (que, quien, donde, cuyo)", "el lugar donde, la persona que, lo que", "Connect ideas into richer sentences without choppy repetition."),
+    (47, 3, "Travel Stories, Anecdotes & Unexpected Events", "perder, retrasarse, equivocarse, solucionar", "Tell detailed travel stories mixing past tenses and natural reactions."),
+    (48, 3, "Phase 3 Synthesis: Past, Future & Subjunctive", "indefinido/imperfecto, futuro, condicional, subjuntivo", "Weave past narratives, future plans, and opinions into fluid conversation."),
+    # FASE 4 (U49-U65)
+    (49, 4, "Logical Connectors: Cause & Consequence", "ya que, puesto que, por eso, así que, por lo tanto", "Build nuanced explanations and structured arguments in speech and writing."),
+    (50, 4, "Contrast & Concession (Aunque + Ind./Subj.)", "aunque, sin embargo, a pesar de, no obstante", "Contrast viewpoints and master aunque with indicative vs. subjunctive."),
+    (51, 4, "Imperfect Subjunctive & Polite Requests", "quisiera, pudiera, si tuviera, como si fuera", "Form the imperfect subjunctive and use it for courtesy and unreal comparisons."),
+    (52, 4, "Conditional Sentences (Si + Imperfecto Subj.)", "si tuviera tiempo, viajaría; si pudiera, lo haría", "Discuss unlikely or imaginary scenarios fluently with type 2 conditionals."),
+    (53, 4, "Past Hypotheticals & Regrets", "si hubiera sabido, habría ido; deberías haber...", "Express past regrets, hindsight, and type 3 conditional scenarios."),
+    (54, 4, "Passive Voice & Impersonal 'Se'", "se vende, se dice que, fue construido por", "Use natural Spanish passive 'se' and impersonal structures instead of literal English passives."),
+    (55, 4, "Verbal Periphrases (Llevar, Seguir, Acabar de)", "llevar + gerundio, dejar de, volver a, ponerse a", "Express duration, change of state, and repetition like a native speaker."),
+    (56, 4, "Verbs of Change (Ponerse, Volverse, Hacerse)", "ponerse nervioso, hacerse rico, quedarse sorprendido", "Choose the right 'to become' verb depending on emotion, effort, or lasting change."),
+    (57, 4, "Reported Speech: Estilo Indirecto", "me dijo que vendría, preguntó si había llegado", "Relay what someone else said with accurate tense shifts and time references."),
+    (58, 4, "Colloquial vs. Formal Spanish Registers", "tú vs. usted, quedar, molar, dar igual, estimar", "Switch naturally between relaxed everyday Spanish and polished formal communication."),
+    (59, 4, "Work, Interviews & Professional Emails", "solicitar, gestionar, proponer, acordar, redactar", "Handle job interviews, meetings, and courteous professional emails in Spanish."),
+    (60, 4, "Housing, Contracts & Bureaucracy", "alquilar, firmar, empadronarse, renovar, reclamar", "Navigate leases, deposits, banking, and administrative procedures confidently."),
+    (61, 4, "Debate, Persuasion & Nuanced Opinions", "en mi opinión, conviene que, por un lado... por otro", "Defend positions, disagree diplomatically, and hedge claims naturally."),
+    (62, 4, "News, Society & Environment", "sostenibilidad, economía, medios, debatir, impulsar", "Discuss current events, social trends, and environmental challenges with precision."),
+    (63, 4, "Culture, Cinema, Gastronomy & Reviews", "recomendar, emocionar, criticar, saborear, destacar", "Review films, books, music, and Spanish/Latin American cuisine expressively."),
+    (64, 4, "Essential Spanish Idioms & Discourse Markers", "echar una mano, no pasa nada, en fin, o sea, por supuesto", "Sound genuinely natural with high-frequency idioms and conversational fillers."),
+    (65, 4, "Practical Mastery: Open Conversation & Synthesis", "síntesis integral de tiempos, subjuntivo y registros", "Hold an open, nuanced conversation about your background, values, and future goals in Spanish."),
+]
+
 # =========================================================================
 # DETECCIÓN DIFERENCIAL DE IDIOMA (es / fr / cs / en)
 # =========================================================================
@@ -599,21 +702,22 @@ def esta_invertido(
     vocab_objetivo: set[str] | None = None,
     lang_id: str = "",
 ) -> bool:
-    """Detecta inversión objetivo↔es por puntuación diferencial (matemáticamente idempotente)."""
+    """Detecta inversión objetivo↔soporte por puntuación diferencial (matemáticamente idempotente)."""
     if not texto_obj or not texto_es:
         return False
     target = (lang_id or "").lower()
-    if target not in ("fr", "cs", "en"):
+    if target not in ("fr", "cs", "en", "es"):
         return False
+    support = "en" if target == "es" else "es"
 
-    s_obj_target = puntuar_idioma(texto_obj, target, vocab_objetivo, idioma_contraste="es")
-    s_es_es = puntuar_idioma(texto_es, "es", idioma_contraste=target)
-    s_obj_es = puntuar_idioma(texto_obj, "es", idioma_contraste=target)
-    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste="es")
+    s_obj_target = puntuar_idioma(texto_obj, target, vocab_objetivo, idioma_contraste=support)
+    s_es_support = puntuar_idioma(texto_es, support, idioma_contraste=target)
+    s_obj_support = puntuar_idioma(texto_obj, support, idioma_contraste=target)
+    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste=support)
 
-    ajuste_actual = (s_obj_target + s_es_es) - (s_obj_es + s_es_target)
+    ajuste_actual = (s_obj_target + s_es_support) - (s_obj_support + s_es_target)
     ajuste_invertido = -ajuste_actual
-    return ajuste_invertido >= 3.0 and (s_es_target >= 2.0 or s_obj_es >= 2.0)
+    return ajuste_invertido >= 3.0 and (s_es_target >= 2.0 or s_obj_support >= 2.0)
 
 
 def _normalizar_para_igualdad(texto: str) -> str:
@@ -626,7 +730,7 @@ def es_sin_traducir(
     vocab_objetivo: set[str] | None = None,
     lang_id: str = "",
 ) -> bool:
-    """Marca error solo si `es` está vacío, copiado de `objetivo` o claramente en el idioma objetivo."""
+    """Marca error solo si el campo traducción está vacío, copiado de `objetivo` o claramente en el idioma objetivo."""
     if not texto_es or not str(texto_es).strip():
         return True
     if not texto_obj or not str(texto_obj).strip():
@@ -638,12 +742,13 @@ def es_sin_traducir(
         return True
 
     target = (lang_id or "").lower()
-    if target not in ("fr", "cs", "en"):
+    if target not in ("fr", "cs", "en", "es"):
         return False
+    support = "en" if target == "es" else "es"
 
-    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste="es")
-    s_es_es = puntuar_idioma(texto_es, "es", idioma_contraste=target)
-    return s_es_target >= 4.0 and (s_es_target - s_es_es) >= 2.0
+    s_es_target = puntuar_idioma(texto_es, target, vocab_objetivo, idioma_contraste=support)
+    s_es_support = puntuar_idioma(texto_es, support, idioma_contraste=target)
+    return s_es_target >= 4.0 and (s_es_target - s_es_support) >= 2.0
 
 
 MODELOS_RESPALDO = [
@@ -778,6 +883,13 @@ def obtener_spec_unidad(num: int, idioma: str = "en") -> tuple[int, int, str, st
         for item in TEMARIO_BASE:
             if item[0] == num:
                 return (num, item[1], item[2], "verbes et formes selon le thème", item[4])
+    elif idioma == "es":
+        for item in TEMARIO_ES:
+            if item[0] == num:
+                return item
+        for item in TEMARIO_BASE:
+            if item[0] == num:
+                return (num, item[1], item[2], "verbos y estructuras según el tema", item[4])
     else:
         for item in TEMARIO_BASE:
             if item[0] == num:
@@ -804,8 +916,14 @@ def construir_prompt_unidad(
     prev_vocab: list[str],
     feedback_reintento: str = "",
 ) -> str:
-    fase_titulo, color = FASES_META[fase]
-    fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"})
+    es_curso_espanol = cfg["id"] == "es"
+    fase_titulo_es, color = FASES_META[fase]
+    fase_i18n = FASES_META_I18N.get(fase, {"es": fase_titulo_es, "en": f"Phase {fase}", "fr": f"Phase {fase}", "cs": f"Fáze {fase}"})
+    fase_titulo = fase_i18n.get("en", fase_titulo_es) if es_curso_espanol else fase_titulo_es
+    soporte_nombre = "inglés" if es_curso_espanol else "español"
+    soporte_upper = "INGLÉS" if es_curso_espanol else "ESPAÑOL"
+    publico_meta = "angloparlantes" if es_curso_espanol else "hispanohablantes"
+    titulo_unidad_base = f"Unit {num}: {titulo}" if es_curso_espanol else f"Unidad {num}: {titulo}"
     misiones_cnt = 2 if fase == 1 and num <= 4 else 3
     total_prev = len(prev_vocab)
 
@@ -813,12 +931,12 @@ def construir_prompt_unidad(
     es_sintesis_o_gramatica = any(
         kw in texto_meta
         for kw in (
-            "síntesis", "sintesis", "repaso", "conversación completa", "conversacion completa",
-            "futuro", "pasado", "imparfait", "passé", "pronombre", "condicional",
-            "subjuntivo", "subjonctif", "imperativo", "comparativo", "superlativo",
+            "síntesis", "sintesis", "synthesis", "repaso", "conversación completa", "conversacion completa",
+            "futuro", "future", "pasado", "past", "imparfait", "passé", "pronombre", "pronoun", "condicional", "conditional",
+            "subjuntivo", "subjunctive", "subjonctif", "imperativo", "imperative", "comparativo", "comparison", "superlativo", "superlative",
             "acusativo", "genitivo", "dativo", "locativo", "instrumental",
-            "aspecto", "sintaxis", "voz pasiva", "relativo", "venir de", "aller +",
-            "en train de", "y / en", "y/en", "clítico", "clitico", "modo"
+            "aspecto", "sintaxis", "voz pasiva", "passive", "relativo", "relative", "venir de", "aller +",
+            "en train de", "y / en", "y/en", "clítico", "clitico", "modo", "por vs", "reflexive", "gerundio"
         )
     )
     bloque_sintesis = ""
@@ -845,6 +963,12 @@ def construir_prompt_unidad(
             "\n    - Verbos reflexivos (\"... se\" / \"... si\"): para evitar que el clítico salte a la 2.ª posición (\"Chci se zeptat\"), coloca el infinitivo al INICIO de la oración (ej. \"Zeptat se je snadné.\", \"Vybrat si není lehké.\")."
             "\n    - Verbos modales (\"chtít\", \"muset\", \"moci\"): usa el futuro con \"budu/budeš\" + infinitivo (ej. \"Budeš chtít kávu?\")."
         )
+    elif cfg["id"] == "es":
+        guia_cs = (
+            "\n    GUÍA OBLIGATORIA PARA ESPAÑOL (clozes y explicaciones en inglés):"
+            "\n    - Para verbos en infinitivo en \"vocabulario\", usa estructuras con modal/auxiliar que mantengan el infinitivo literal (ej. \"Quiero hablar contigo.\", \"Necesito comprar pan.\", \"Voy a llegar pronto.\")."
+            "\n    - Todas las explicaciones, títulos, notas y campos \"es\" / \"ejemplo_es\" / \"solucion_es\" / \"nativa_es\" / \"traduccion\" DEBEN ir en INGLÉS natural (nunca en español), manteniendo las claves JSON exactas."
+        )
 
     guia_nivel_positivo = (
         "Unidad 1 desde cero absoluto: introduce saludos y vocabulario de supervivencia inicial."
@@ -856,12 +980,12 @@ def construir_prompt_unidad(
         )
     )
 
-    return f"""Eres un diseñador curricular experto en adquisición de idiomas para hispanohablantes.
+    return f"""Eres un diseñador curricular experto en adquisición de idiomas para {publico_meta}.
 Diseña la Unidad {num} del curso de {cfg['nombre']} ({cfg['codigo']}) optimizada para conectar vocabulario, verbos/conjugaciones y FRASES COMPLETAS naturales en 3 bloques progresivos.
 
 CONTEXTO:
 - Fase: {fase_titulo}
-- Título: Unidad {num}: {titulo}
+- Título: {titulo_unidad_base}
 - Verbos / tiempo protagonista: {verbos_clave}
 - Foco pedagógico: {foco}
 - Notas del idioma: {cfg['notas_idioma']}
@@ -869,19 +993,19 @@ CONTEXTO:
 
 REGLAS CRÍTICAS DE CALIDAD:
 1. NATURALIDAD 100 %: Cada frase en {cfg['nombre']} debe sonar totalmente natural y gramatical para un nativo. PROHIBIDO frases rotas o traducciones literales artificiales.
-2. IDIOMA ESTRICTO POR CAMPO (NUNCA INVERTIR): "objetivo", "ejemplo", "solucion", "nativa", "version_nativa" y "ejemplo_nativo" van SIEMPRE en {cfg['nombre']}. "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" y "ejemplo_nativo_es" van SIEMPRE en español natural (sin notas entre paréntesis como "(primitivo)" o "(literal)").
+2. IDIOMA ESTRICTO POR CAMPO (NUNCA INVERTIR): "objetivo", "ejemplo", "solucion", "nativa", "version_nativa" y "ejemplo_nativo" van SIEMPRE en {cfg['nombre']}. "es", "es_alt", "ejemplo_es", "solucion_es", "nativa_es", "version_nativa_es" y "ejemplo_nativo_es" van SIEMPRE en {soporte_nombre} natural (sin notas entre paréntesis como "(primitivo)" o "(literal)").
 3. PROTOCOLO COHESIVO EN 3 BLOQUES: Genera 18-20 palabras/expresiones NUEVAS y específicas en "vocabulario" ordenadas en 3 bloques conectados (1-7 = Bloque 1, 8-14 = Bloque 2, 15-20 = Bloque 3), mezclando en CADA bloque vocabulario útil + algún verbo específico o conector para poder formar frases naturales.
-4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
-5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en español). Mantén SIEMPRE el mismo patrón sintáctico y semántico en todas las personas de cada tabla (p. ej. verbo + preposición/lugar, verbo + objeto o verbo + adjetivo), sin mezclar categorías distintas; PERO aplica siempre la concordancia gramatical obligatoria de género, número, reflexivos, casos y pronombres en cada persona (p. ej. "Soy estudiante / Somos estudiantes", "Je suis prêt / Nous sommes prêts", "Jsem připravený / Jsme připravení", "Me llamo Luis / Te llamas Ana"), sin forzar nunca una copia literal que rompa la gramática.
-6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN ESPAÑOL), "es_alt" (1-2 variantes EN ESPAÑOL), "nota" (EN ESPAÑOL), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL ESPAÑOL de "nativa", o "" si "nativa" está vacía).
-7. En "ejercicios_verbo", incluye 5 huecos de conjugación ("frase_con_hueco" con "___", "infinitivo", "palabra_objetivo", "solucion" = frase completa EN {cfg['nombre']}, "solucion_es" = traducción completa AL ESPAÑOL).
-8. En "transformaciones", incluye 4 transformaciones claras (con "solucion_es" y "version_nativa_es" en español).
+4. PALABRAS PUENTE CON GLOSARIO: Si alguna frase usa una palabra natural que NO está en "vocabulario" ni en las palabras ya conocidas, inclúyela en "glosario_extra" (clave en minúsculas) con su traducción en {soporte_nombre}, ipa y aprox para que el usuario pueda tocarla en ámbar y entenderla al instante.
+5. En "verbos", incluye 2 verbos protagonistas con todas sus formas relevantes (cada forma con ejemplo en {cfg['nombre']} y traducción en {soporte_nombre}). Mantén SIEMPRE el mismo patrón sintáctico y semántico en todas las personas de cada tabla (p. ej. verbo + preposición/lugar, verbo + objeto o verbo + adjetivo), sin mezclar categorías distintas; PERO aplica siempre la concordancia gramatical obligatoria de género, número, reflexivos, casos y pronombres en cada persona (p. ej. "Soy estudiante / Somos estudiantes", "Je suis prêt / Nous sommes prêts", "Jsem připravený / Jsme připravení", "Me llamo Luis / Te llamas Ana"), sin forzar nunca una copia literal que rompa la gramática.
+6. En "frases", incluye EXACTAMENTE 16 FRASES COMPLETAS etiquetadas con "bloque": 1 (5 frases), 2 (5 frases) o 3 (6 frases). Cada frase lleva "objetivo" (EN {cfg['nombre']}), "es" (EN {soporte_upper}), "es_alt" (1-2 variantes EN {soporte_upper}), "nota" (EN {soporte_upper}), "nativa" (variante coloquial EN {cfg['nombre']} o "") y "nativa_es" (traducción AL {soporte_upper} de "nativa", o "" si "nativa" está vacía).
+7. En "ejercicios_verbo", incluye 5 huecos de conjugación ("frase_con_hueco" con "___", "infinitivo", "palabra_objetivo", "solucion" = frase completa EN {cfg['nombre']}, "solucion_es" = traducción completa AL {soporte_upper}).
+8. En "transformaciones", incluye 4 transformaciones claras (con "solucion_es" y "version_nativa_es" en {soporte_nombre}).
 9. En "rafagas", incluye 1 ráfaga de 4 pasos cambiando persona, polaridad o tiempo del mismo verbo.
 10. En "conversacion", incluye una charla de {misiones_cnt} misiones adaptada a la Unidad {num} con 3 "turnos_locales", "ejemplo_nativo" y "ejemplo_nativo_es".
 11. AISLAMIENTO ESTRICTO POR BLOQUE (i+1): Las 5 frases con "bloque": 1 SOLO pueden usar las palabras 1-7 de "vocabulario" (más palabras ya conocidas de unidades anteriores). Las de "bloque": 2 solo usan 1-14, y las de "bloque": 3 usan 1-20. En Unidades 1 a 3, mantén las frases entre 2 y 5 palabras como máximo.
 12. MICRO-FÓRMULAS JUST-IN-TIME ("reglas_bloque"): En "teoria.reglas_bloque", incluye 1 tarjeta breve por cada bloque que introduzca una mecánica nueva (cómo negar, cómo preguntar, orden de palabras, cambio de terminación, etc.). Cada tarjeta debe leerse en 10 segundos: "titulo", "formula" (esquema visual corto), "ejemplos" (2 ejemplos claros con traducción) y "excepcion" (o "" si no hay).
-13. METADATOS MULTILINGÜES (i18n): Rellena "titulo_i18n" y "descripcion_i18n" con claves exactas "es", "en" y "cs" (en "en" usa el prefijo "Unit {num}: ..." y en "cs" usa "Jednotka {num}: ...").
-14. CLOZE LITERAL OBLIGATORIO EN "vocabulario[].ejemplo": La cadena exacta de "palabra" DEBE aparecer de forma LITERAL dentro de "ejemplo", sin conjugarla ni cambiarla de plural, género o caso (el motor crea un hueco literal buscando exactamente "palabra"). Para verbos en infinitivo, usa estructuras naturales con auxiliar/modal que conserven el infinitivo exacto (ej. en FR "Je veux partir demain.", "Il faut devoir...", "Je peux aider."; en CS "Chci jít domů.", "Musím mluvit česky."; en EN "I want to leave."). Además, "ejemplo" debe corresponder exactamente al significado de "traduccion" (nunca usar un homónimo de otra categoría).{guia_cs}
+13. METADATOS MULTILINGÜES (i18n): Rellena "titulo_i18n" y "descripcion_i18n" con claves exactas "es", "en", "fr" y "cs" (en "es" usa "Unidad {num}: ...", en "en" usa "Unit {num}: ...", en "fr" usa "Unité {num} : ..." y en "cs" usa "Jednotka {num}: ...").
+14. CLOZE LITERAL OBLIGATORIO EN "vocabulario[].ejemplo": La cadena exacta de "palabra" DEBE aparecer de forma LITERAL dentro de "ejemplo", sin conjugarla ni cambiarla de plural, género o caso (el motor crea un hueco literal buscando exactamente "palabra"). Para verbos en infinitivo, usa estructuras naturales con auxiliar/modal que conserven el infinitivo exacto (ej. en FR "Je veux partir demain.", "Il faut devoir...", "Je peux aider."; en CS "Chci jít domů.", "Musím mluvit česky."; en EN "I want to leave."; en ES "Quiero hablar contigo."). Además, "ejemplo" debe corresponder exactamente al significado de "traduccion" (nunca usar un homónimo de otra categoría).{guia_cs}
 
 Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
 {{
@@ -889,108 +1013,108 @@ Devuelve ÚNICAMENTE un JSON válido con esta estructura EXACTA:
   "etapa_num": {fase},
   "etapa_titulo": "{fase_titulo}",
   "etapa_titulo_i18n": {json.dumps(fase_i18n, ensure_ascii=False)},
-  "titulo": "Unidad {num}: {titulo}",
-  "titulo_i18n": {{ "es": "Unidad {num}: {titulo}", "en": "Unit {num}: ...", "cs": "Jednotka {num}: ..." }},
-  "descripcion": "1 frase concisa en español (máx 95 caracteres)",
-  "descripcion_i18n": {{ "es": "misma descripción en español", "en": "concise English description", "cs": "stručný popis v češtině" }},
+  "titulo": "{titulo_unidad_base}",
+  "titulo_i18n": {{ "es": "Unidad {num}: ...", "en": "Unit {num}: ...", "fr": "Unité {num} : ...", "cs": "Jednotka {num}: ..." }},
+  "descripcion": "1 frase concisa en {soporte_nombre} (máx 95 caracteres)",
+  "descripcion_i18n": {{ "es": "descripción en español", "en": "concise English description", "fr": "brève description en français", "cs": "stručný popis v češtině" }},
   "color": "{color}",
   "teoria": {{
-    "regla_clave": "Explicación práctica y clara en español (2-3 frases).",
+    "regla_clave": "Explicación práctica y clara en {soporte_nombre} (2-3 frases).",
     "reglas_bloque": [
       {{
         "bloque": 1,
-        "titulo": "Cómo funciona X en este bloque",
+        "titulo": "Cómo funciona X en este bloque (en {soporte_nombre})",
         "formula": "esquema visual corto (ej. ne- + verbo)",
-        "ejemplos": ["ejemplo 1 EN {cfg['nombre']} (traducción)", "ejemplo 2 EN {cfg['nombre']} (traducción)"],
-        "excepcion": "excepción clave en español o vacío"
+        "ejemplos": ["ejemplo 1 EN {cfg['nombre']} (traducción en {soporte_nombre})", "ejemplo 2 EN {cfg['nombre']} (traducción en {soporte_nombre})"],
+        "excepcion": "excepción clave en {soporte_nombre} o vacío"
       }}
     ],
     "conectores": [
-      {{ "palabra": "conector o marcador EN {cfg['nombre']}", "funcion": "función en español", "uso": "frase natural EN {cfg['nombre']}" }}
+      {{ "palabra": "conector o marcador EN {cfg['nombre']}", "funcion": "función en {soporte_nombre}", "uso": "frase natural EN {cfg['nombre']}" }}
     ]
   }},
   "verbos": [
     {{
       "infinitivo": "...",
-      "traduccion": "en español",
-      "tiempo": "Presente | Pasado | Futuro | ...",
+      "traduccion": "en {soporte_nombre}",
+      "tiempo": "{'Present | Past | Future | ...' if es_curso_espanol else 'Presente | Pasado | Futuro | ...'}",
       "formas": [
-        {{ "persona": "Já (yo)", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "traducción AL ESPAÑOL" }}
+        {{ "persona": "{'yo (I)' if es_curso_espanol else 'Já (yo)'}", "forma": "...", "ejemplo": "frase EN {cfg['nombre']}", "ejemplo_es": "traducción AL {soporte_upper}" }}
       ]
     }}
   ],
   "vocabulario": [
     {{
       "palabra": "palabra NUEVA EN {cfg['nombre']}",
-      "traduccion": "en español",
+      "traduccion": "en {soporte_nombre}",
       "ipa": "/.../",
-      "aprox": "suena así en español",
+      "aprox": "suena así en {soporte_nombre}",
       "categoria": "Verbo | Sustantivo | Adjetivo | Pronombre | Conector | Preposición | Expresión",
       "genero": "",
       "plural": "",
       "ejemplo": "frase natural EN {cfg['nombre']}",
-      "ejemplo_es": "traducción AL ESPAÑOL"
+      "ejemplo_es": "traducción AL {soporte_upper}"
     }}
   ],
   "glosario_extra": {{
-    "palabra_puente": {{ "traduccion": "en español", "ipa": "/.../", "aprox": "..." }}
+    "palabra_puente": {{ "traduccion": "en {soporte_nombre}", "ipa": "/.../", "aprox": "..." }}
   }},
   "frases": [
     {{
       "bloque": 1,
       "objetivo": "frase completa EN {cfg['nombre']}",
-      "es": "traducción natural AL ESPAÑOL",
-      "es_alt": ["otra traducción válida AL ESPAÑOL"],
-      "nota": "nota breve en español",
+      "es": "traducción natural AL {soporte_upper}",
+      "es_alt": ["otra traducción válida AL {soporte_upper}"],
+      "nota": "nota breve en {soporte_nombre}",
       "nativa": "variante más coloquial EN {cfg['nombre']} o vacío",
-      "nativa_es": "traducción natural AL ESPAÑOL de nativa (o vacío)"
+      "nativa_es": "traducción natural AL {soporte_upper} de nativa (o vacío)"
     }}
   ],
   "ejercicios_verbo": [
     {{
-      "prompt": "Conjuga para ... ('traducción en español')",
+      "prompt": "Conjuga para ... ('traducción en {soporte_nombre}')",
       "frase_con_hueco": "frase EN {cfg['nombre']} con ___",
       "infinitivo": "verbo base EN {cfg['nombre']}",
       "palabra_objetivo": "forma conjugada EN {cfg['nombre']}",
       "solucion": "frase completa EN {cfg['nombre']}",
-      "solucion_es": "traducción completa AL ESPAÑOL",
+      "solucion_es": "traducción completa AL {soporte_upper}",
       "soluciones_alternativas": [],
-      "nota_gramatical": "en español"
+      "nota_gramatical": "en {soporte_nombre}"
     }}
   ],
   "transformaciones": [
     {{
       "base": "frase base EN {cfg['nombre']}",
-      "orden": "orden clara en español",
+      "orden": "orden clara en {soporte_nombre}",
       "etiqueta": "ej. Afirmativo → Negativo | Singular → Plural",
       "solucion": "frase transformada EN {cfg['nombre']}",
-      "solucion_es": "traducción completa AL ESPAÑOL de solucion",
+      "solucion_es": "traducción completa AL {soporte_upper} de solucion",
       "soluciones_alternativas": [],
-      "nota_gramatical": "en español",
+      "nota_gramatical": "en {soporte_nombre}",
       "version_nativa": "variante natural EN {cfg['nombre']}",
-      "version_nativa_es": "traducción AL ESPAÑOL de version_nativa"
+      "version_nativa_es": "traducción AL {soporte_upper} de version_nativa"
     }}
   ],
   "rafagas": [
     {{
-      "titulo_rafaga": "Ráfaga verbal — cambia la forma cada vez:",
+      "titulo_rafaga": "{'Verb sprint — change the form each time:' if es_curso_espanol else 'Ráfaga verbal — cambia la forma cada vez:'}",
       "pasos": [
-        {{ "prompt_es": "frase 1 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
-        {{ "prompt_es": "frase 2 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
-        {{ "prompt_es": "frase 3 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
-        {{ "prompt_es": "frase 4 en español", "pista_es": "pista breve", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }}
+        {{ "prompt_es": "frase 1 en {soporte_nombre}", "pista_es": "pista breve en {soporte_nombre}", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 2 en {soporte_nombre}", "pista_es": "pista breve en {soporte_nombre}", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 3 en {soporte_nombre}", "pista_es": "pista breve en {soporte_nombre}", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }},
+        {{ "prompt_es": "frase 4 en {soporte_nombre}", "pista_es": "pista breve en {soporte_nombre}", "solucion": "EN {cfg['nombre']}", "soluciones_alternativas": [], "version_nativa": "", "version_nativa_es": "" }}
       ]
     }}
   ],
   "conversacion": {{
-    "contexto_es": "situación práctica en español",
+    "contexto_es": "situación práctica en {soporte_nombre}",
     "misiones": [
-      {{ "id": "m1", "texto": "objetivo claro en español", "keywords": ["palabras clave EN {cfg['nombre']}"] }}
+      {{ "id": "m1", "texto": "objetivo claro en {soporte_nombre}", "keywords": ["palabras clave EN {cfg['nombre']}"] }}
     ],
     "pregunta_inicial": "pregunta inicial natural EN {cfg['nombre']}",
     "turnos_locales": ["réplica 1 EN {cfg['nombre']}", "réplica 2 EN {cfg['nombre']}", "despedida EN {cfg['nombre']}"],
     "ejemplo_nativo": "respuesta modelo natural EN {cfg['nombre']}",
-    "ejemplo_nativo_es": "traducción AL ESPAÑOL de ejemplo_nativo"
+    "ejemplo_nativo_es": "traducción AL {soporte_upper} de ejemplo_nativo"
   }}
 }}"""
 
@@ -1004,28 +1128,35 @@ def validar_y_sanear_unidad(
     vocab_extra: set[str] | None = None,
     vocab_previo: set[str] | None = None,
 ) -> tuple[dict, int]:
-    fase_titulo, color = FASES_META[fase]
-    fase_i18n = dict(FASES_META_I18N.get(fase, {"es": fase_titulo, "en": f"Phase {fase}", "cs": f"Fáze {fase}"}))
+    es_curso_espanol = cfg["id"] == "es"
+    fase_titulo_es, color = FASES_META[fase]
+    fase_i18n = dict(FASES_META_I18N.get(fase, {"es": fase_titulo_es, "en": f"Phase {fase}", "fr": f"Phase {fase}", "cs": f"Fáze {fase}"}))
+    fase_titulo = fase_i18n.get("en", fase_titulo_es) if es_curso_espanol else fase_titulo_es
     uid = f"{cfg['id']}-u{num}"
     data["id"] = uid
     data["etapa_num"] = fase
     data["etapa_titulo"] = fase_titulo
     data["etapa_titulo_i18n"] = fase_i18n
     data["color"] = color
-    data["titulo"] = f"Unidad {num}: {titulo}"
+    data["titulo"] = f"Unit {num}: {titulo}" if es_curso_espanol else f"Unidad {num}: {titulo}"
 
     raw_tit_i18n = data.get("titulo_i18n") if isinstance(data.get("titulo_i18n"), dict) else {}
-    tit_i18n = {"es": data["titulo"]}
-    for lc in ("en", "cs"):
+    base_lang = "en" if es_curso_espanol else "es"
+    tit_i18n = {base_lang: data["titulo"]}
+    for lc in ("es", "en", "fr", "cs"):
+        if lc == base_lang:
+            continue
         val = (raw_tit_i18n.get(lc) or "").strip()
         if val:
             tit_i18n[lc] = val
     data["titulo_i18n"] = tit_i18n
 
-    desc_es = (data.get("descripcion") or "").strip()
+    desc_base = (data.get("descripcion") or "").strip()
     raw_desc_i18n = data.get("descripcion_i18n") if isinstance(data.get("descripcion_i18n"), dict) else {}
-    desc_i18n = {"es": desc_es} if desc_es else {}
-    for lc in ("en", "cs"):
+    desc_i18n = {base_lang: desc_base} if desc_base else {}
+    for lc in ("es", "en", "fr", "cs"):
+        if lc == base_lang:
+            continue
         val = (raw_desc_i18n.get(lc) or "").strip()
         if val:
             desc_i18n[lc] = val
