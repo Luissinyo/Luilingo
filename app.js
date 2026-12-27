@@ -346,6 +346,11 @@ const UI_STRINGS = {
     placement_btn_apply: "Aplicar unidad recomendada",
     placement_btn_keep: "Mantener posición actual",
     placement_applied_toast: "Ruta actualizada a {unit}",
+    placement_dont_know: "No lo sé",
+    placement_skipped_header: "Pasamos a la siguiente",
+    placement_large_jump_srs_note: "Como has saltado muchas unidades, las palabras se guardaron en tu Cuaderno sin saturar Repaso.",
+    placement_large_jump_add_srs_btn: "Añadir también a Repaso (Caja 2)",
+    placement_large_jump_srs_added: "{w} tarjetas añadidas a Repaso (Caja 2)",
     placement_ceiling_tag: "techo del curso",
     placement_ceiling_summary: "Dominas el contenido actual del curso ({hits}/{total}). Te situamos en la unidad más avanzada disponible: {unit}."
   },
@@ -658,6 +663,11 @@ const UI_STRINGS = {
     placement_btn_apply: "Apply recommended unit",
     placement_btn_keep: "Keep current position",
     placement_applied_toast: "Path updated to {unit}",
+    placement_dont_know: "I don't know",
+    placement_skipped_header: "Moving to the next one",
+    placement_large_jump_srs_note: "Since you skipped many units, words were saved to your Notebook without flooding Review.",
+    placement_large_jump_add_srs_btn: "Also add to Review (Box 2)",
+    placement_large_jump_srs_added: "{w} cards added to Review (Box 2)",
     placement_ceiling_tag: "course ceiling",
     placement_ceiling_summary: "You already master this course's current content ({hits}/{total}). We recommend the most advanced unit available: {unit}."
   },
@@ -971,6 +981,11 @@ const UI_STRINGS = {
     placement_btn_apply: "Použít doporučenou jednotku",
     placement_btn_keep: "Ponechat aktuální pozici",
     placement_applied_toast: "Trasa nastavena na {unit}",
+    placement_dont_know: "Nevím",
+    placement_skipped_header: "Jdeme na další",
+    placement_large_jump_srs_note: "Protože jsi přeskočil hodně jednotek, slova se uložila do Zápisníku, aniž by zahltila Opakování.",
+    placement_large_jump_add_srs_btn: "Přidat také do Opakování (Box 2)",
+    placement_large_jump_srs_added: "Do Opakování (Box 2) přidáno {w} karet",
     placement_ceiling_tag: "strop kurzu",
     placement_ceiling_summary: "Současný obsah kurzu už zvládáš ({hits}/{total}). Doporučujeme nejpokročilejší dostupnou jednotku: {unit}."
   },
@@ -1283,6 +1298,11 @@ const UI_STRINGS = {
     placement_btn_apply: "Appliquer l'unité recommandée",
     placement_btn_keep: "Garder ma position actuelle",
     placement_applied_toast: "Parcours mis à jour vers {unit}",
+    placement_dont_know: "Je ne sais pas",
+    placement_skipped_header: "On passe à la suivante",
+    placement_large_jump_srs_note: "Comme tu as sauté beaucoup d'unités, les mots ont été enregistrés dans ton Carnet sans surcharger la Révision.",
+    placement_large_jump_add_srs_btn: "Ajouter aussi à la Révision (Boîte 2)",
+    placement_large_jump_srs_added: "{w} cartes ajoutées à la Révision (Boîte 2)",
     placement_ceiling_tag: "plafond du cours",
     placement_ceiling_summary: "Tu maîtrises déjà le contenu actuel du cours ({hits}/{total}). Nous te plaçons sur l'unité la plus avancée disponible : {unit}."
   }
@@ -1687,6 +1707,7 @@ const el = {
   speechTranscript: document.getElementById("speech-transcript"),
   exerciseActionsBar: document.getElementById("exercise-actions-bar"),
   btnCheckAnswer: document.getElementById("btn-check-answer"),
+  btnPlacementDontKnow: document.getElementById("btn-placement-dont-know"),
   btnToggleNotebookPeek: document.getElementById("btn-toggle-notebook-peek"),
   feedbackPanel: document.getElementById("feedback-panel"),
   feedbackTitle: document.getElementById("feedback-title"),
@@ -5633,27 +5654,51 @@ async function finishPlacementTest() {
     playSfx("fanfare");
     recordDailySession();
     const vocabKeysSet = new Set();
+    const isLargeJump = priorUnitMetas.length > 10;
+    const loadedSkippedUnits = [];
 
-    for (const um of priorUnitMetas) {
-      try {
-        const fullU = await loadUnitData(um);
+    const settledUnits = await Promise.allSettled(priorUnitMetas.map(um => loadUnitData(um)));
+    settledUnits.forEach((r) => {
+      if (r.status === "fulfilled" && r.value) {
+        const fullU = r.value;
+        loadedSkippedUnits.push(fullU);
         (fullU.vocabulario || []).forEach(v => { if (v.palabra) vocabKeysSet.add(v.palabra.toLowerCase()); });
-        saveUnitToNotebook(fullU, 2);
-      } catch (e) {}
+        saveUnitToNotebook(fullU, 2, { addToSrs: !isLargeJump, shouldPersist: false });
+      }
+    });
+    priorUnitMetas.forEach((um) => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
         if (!state.completedNodes.includes(n.id)) state.completedNodes.push(n.id);
       });
-    }
+    });
     saveLanguageState();
     updateBadges();
+    renderNotebook();
+
+    const largeJumpOptInHtml = isLargeJump && loadedSkippedUnits.length
+      ? `<div class="placement-srs-optin">
+           <p class="placement-srs-optin-note">${escapeHtml(t("placement_large_jump_srs_note"))}</p>
+           <button id="btn-placement-add-srs" type="button" class="btn-secondary full-btn">${escapeHtml(t("placement_large_jump_add_srs_btn"))}</button>
+         </div>`
+      : "";
 
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy is-success">${icon("award")}</div>
       <h3 class="summary-title">${escapeHtml(t("placement_passed_title"))} (${state.sessionHits}/${total})</h3>
       <p class="modal-desc">${escapeHtml(t("placement_passed_desc", { u: priorUnitMetas.length, w: vocabKeysSet.size }))}</p>
+      ${largeJumpOptInHtml}
       <button id="btn-summary-done" type="button" class="btn-primary full-btn summary-cta-top">${escapeHtml(t("back_to_path"))}</button>
     `;
+
+    document.getElementById("btn-placement-add-srs")?.addEventListener("click", (ev) => {
+      const btn = ev.currentTarget;
+      if (btn) btn.disabled = true;
+      loadedSkippedUnits.forEach(fullU => saveUnitToNotebook(fullU, 2, { addToSrs: true, shouldPersist: false }));
+      saveLanguageState();
+      updateBadges();
+      showToast(t("placement_large_jump_srs_added", { w: vocabKeysSet.size }), "ok", 2200);
+    });
   } else {
     el.phaseSummary.innerHTML = `
       <div class="celebrate-trophy">${icon("target")}</div>
@@ -5892,6 +5937,52 @@ function advanceInitialPlacementAdaptive() {
   return true;
 }
 
+function buildInitialPlacementSampleEntries(allUnits = []) {
+  const playableEntries = allUnits
+    .map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }))
+    .filter(entry => Boolean(entry.unitMeta && entry.unitMeta.archivo));
+  const sampleSource = playableEntries.length >= 2
+    ? playableEntries
+    : allUnits.map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }));
+
+  const sampledEntries = [];
+  const seenIndices = new Set();
+  const pushUnique = (entry) => {
+    if (entry && !seenIndices.has(entry.unitIndex)) {
+      seenIndices.add(entry.unitIndex);
+      sampledEntries.push(entry);
+    }
+  };
+
+  if (sampleSource.length > 35) {
+    // Concentra 8 checkpoints entre U1 y U35 (alineado con el tope de salto U25)
+    // y reserva 2 sondas de tramo superior para distinguir B1 vs. B2.
+    const coreSlice = sampleSource.slice(0, 35);
+    const coreCount = 8;
+    for (let i = 0; i < coreCount; i++) {
+      const pos = Math.round((i / (coreCount - 1)) * (coreSlice.length - 1));
+      pushUnique(coreSlice[pos]);
+    }
+    const upperSlice = sampleSource.slice(35);
+    if (upperSlice.length === 1) {
+      pushUnique(upperSlice[0]);
+    } else if (upperSlice.length >= 2) {
+      pushUnique(upperSlice[Math.round((upperSlice.length - 1) * 0.45)]);
+      pushUnique(upperSlice[Math.round((upperSlice.length - 1) * 0.85)]);
+    }
+    return sampledEntries;
+  }
+
+  const sampleCount = Math.min(10, sampleSource.length);
+  for (let i = 0; i < sampleCount; i++) {
+    const pos = sampleCount === 1
+      ? 0
+      : Math.round((i / (sampleCount - 1)) * (sampleSource.length - 1));
+    pushUnique(sampleSource[pos]);
+  }
+  return sampledEntries;
+}
+
 async function runInitialPlacementTest() {
   const allUnits = getFixedCourseUnitMetas();
   if (allUnits.length < 2) {
@@ -5904,26 +5995,7 @@ async function runInitialPlacementTest() {
   el.lessonLoadingText.textContent = t("loading_lesson");
 
   try {
-    const playableEntries = allUnits
-      .map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }))
-      .filter(entry => Boolean(entry.unitMeta && entry.unitMeta.archivo));
-    const sampleSource = playableEntries.length >= 2
-      ? playableEntries
-      : allUnits.map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }));
-
-    const sampleCount = Math.min(10, sampleSource.length);
-    const sampledEntries = [];
-    const seenIndices = new Set();
-    for (let i = 0; i < sampleCount; i++) {
-      const pos = sampleCount === 1
-        ? 0
-        : Math.round((i / (sampleCount - 1)) * (sampleSource.length - 1));
-      const entry = sampleSource[pos];
-      if (entry && !seenIndices.has(entry.unitIndex)) {
-        seenIndices.add(entry.unitIndex);
-        sampledEntries.push(entry);
-      }
-    }
+    const sampledEntries = buildInitialPlacementSampleEntries(allUnits);
 
     const settled = await Promise.allSettled(
       sampledEntries.map(async (entry) => ({
@@ -6692,6 +6764,7 @@ function renderCurrentExercise() {
   el.feedbackPanel.classList.add("hidden");
   el.exerciseActionsBar.classList.remove("hidden");
   el.btnCheckAnswer.classList.remove("hidden");
+  el.btnPlacementDontKnow?.classList.toggle("hidden", state.sessionMode !== "initial_placement");
   el.btnToggleNotebookPeek.classList.toggle("hidden", state.sessionMode === "placement" || state.sessionMode === "initial_placement" || !state.activeUnit);
   el.userAnswer.value = "";
   el.userAnswer.setAttribute("autocapitalize", "sentences");
@@ -7394,6 +7467,43 @@ function normalizeSpokenNumbers(text) {
   return normalize(text).split(/\s+/).map(w => mapEn[w] || w).join(" ");
 }
 
+function skipInitialPlacementQuestion() {
+  if (state.sessionMode !== "initial_placement") return;
+  if (!el.feedbackPanel.classList.contains("hidden")) return;
+  hideWordTooltip();
+  stopSpeechRecognition();
+  const ex = getActiveExerciseStep();
+  if (!ex) return;
+
+  const isToUiLang = ex.tipo === "traduccion_lectura";
+  const isCloze = ex.tipo === "hueco_activo" || ex.tipo === "hueco_verbo";
+  const displaySol = isToUiLang
+    ? trContent(ex.solucion)
+    : (isCloze && ex.frase_con_hueco && String(ex.solucion || "").trim().split(/\s+/).length === 1)
+      ? buildClozeFilledSentence(ex, ex.solucion)
+      : (ex.solucion || "");
+  const solEs = getExerciseSpanishTranslation(ex);
+  const answerLang = isToUiLang ? (UI_LANG_META[getEffectiveContentLang()]?.tts || "es-ES") : state.course.idioma_codigo;
+
+  el.btnCheckAnswer.classList.add("hidden");
+  el.btnPlacementDontKnow?.classList.add("hidden");
+  el.speechInputArea.classList.add("hidden");
+  el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
+  el.feedbackPanel.classList.add("incorrect");
+
+  // Registra fallo adaptativo sin penalizar SRS ni Cuaderno
+  if (!state.isRetryPass) state.sessionErrors++;
+  setFeedbackHeader("incorrect", t("placement_skipped_header"));
+  el.diffOutput.innerHTML = displaySol
+    ? renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)
+    : "";
+  const generalRule = trContent(ex.nota_gramatical || ex.explicacion_error || "");
+  el.feedbackExplanation.innerHTML = generalRule
+    ? `<details class="rule-collapse"><summary>${escapeHtml(t("rule_summary"))}</summary><p>${escapeHtml(generalRule)}</p></details>`
+    : "";
+  renderNativeBox("", "");
+}
+
 async function checkAnswer() {
   hideWordTooltip();
   stopSpeechRecognition();
@@ -7431,6 +7541,7 @@ async function checkAnswer() {
   const answerLang = isToUiLang ? (UI_LANG_META[getEffectiveContentLang()]?.tts || "es-ES") : state.course.idioma_codigo;
 
   el.btnCheckAnswer.classList.add("hidden");
+  el.btnPlacementDontKnow?.classList.add("hidden");
   el.speechInputArea.classList.add("hidden");
   el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
 
@@ -9124,6 +9235,7 @@ function setupEventListeners() {
   el.btnClozeHint.addEventListener("click", showClozeHint);
   el.btnRecord.addEventListener("click", toggleSpeechRecognition);
   el.btnCheckAnswer.addEventListener("click", checkAnswer);
+  el.btnPlacementDontKnow?.addEventListener("click", skipInitialPlacementQuestion);
   el.btnNextExercise.addEventListener("click", nextExercise);
   el.btnPlayNative?.addEventListener("click", () => speakText(el.nativeText.textContent, 0.95));
   el.btnChatMic?.addEventListener("click", toggleChatMic);

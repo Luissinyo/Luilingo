@@ -4924,6 +4924,60 @@ body {
   min-height: 46px;
 }
 
+#exercise-actions-bar.actions-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.btn-placement-dont-know {
+  width: 100%;
+  min-height: 44px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.btn-placement-dont-know:hover,
+.btn-placement-dont-know:focus-visible {
+  color: var(--text);
+  border-color: var(--text-muted);
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+}
+
+:root[data-theme="light"] .btn-placement-dont-know:hover,
+:root[data-theme="light"] .btn-placement-dont-know:focus-visible {
+  background: rgba(15, 23, 42, 0.04);
+}
+
+.placement-srs-optin {
+  margin: 0.65rem 0 0.85rem;
+  padding: 0.75rem 0.9rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface-2, rgba(255, 255, 255, 0.03));
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.placement-srs-optin-note {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.placement-srs-optin .btn-secondary {
+  min-height: 44px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
