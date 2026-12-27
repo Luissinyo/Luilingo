@@ -351,18 +351,6 @@ button, input, select, textarea {
   transform: translateY(1px);
 }
 
-.icon-btn.ai-active-btn::after {
-  content: "";
-  position: absolute;
-  top: 7px;
-  right: 7px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--success);
-  box-shadow: 0 0 0 2px var(--surface-elevated);
-}
-
 .icon-btn.recording {
   border-color: var(--error);
   color: var(--error-ink);
@@ -4724,12 +4712,10 @@ body {
 /* ==========================================================================
    CUADERNO: AÑADIR MANUAL + TRADUCCIÓN DE PENDIENTES + ELIMINAR
    ========================================================================== */
-.nb-add-chip {
+.nb-filter-btn.nb-add-chip {
   margin-left: auto;
-  min-height: 44px;
-  padding: 0 0.85rem;
-  font-weight: 600;
-  border-style: dashed;
+  border-style: solid;
+  color: var(--text);
 }
 
 .nb-pending-inline-row {

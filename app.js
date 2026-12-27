@@ -3328,7 +3328,7 @@ function formatConjugationCell(raiz = "", terminacion = "") {
 
 function updateAiButtonUI() {
   if (!el.btnAiSettings) return;
-  el.btnAiSettings.classList.toggle("ai-active-btn", Boolean(hasAI()));
+  el.btnAiSettings.classList.remove("ai-active-btn");
 }
 
 function getLangRules() {
@@ -3695,9 +3695,9 @@ function setupTabs() {
     });
   });
 
-  document.querySelectorAll(".nb-filter-btn").forEach(btn => {
+  document.querySelectorAll(".nb-filter-btn[data-nbfilter]").forEach(btn => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".nb-filter-btn").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".nb-filter-btn[data-nbfilter]").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
       state.notebookFilter = btn.dataset.nbfilter;
       state.notebookLimit = 60;
