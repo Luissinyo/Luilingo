@@ -342,7 +342,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramática",
     placement_cat_translation: "Traducción",
     placement_rec_summary: "Unidad recomendada: {unit} ({hits}/{total} aciertos).",
-    placement_safe_note: "Al aplicar, las palabras y reglas saltadas se guardarán en tu Cuaderno sin saturar Repaso.",
+    placement_safe_note: "Tu Cuaderno y tus tarjetas de Repaso no se modificarán.",
     placement_btn_apply: "Aplicar unidad recomendada",
     placement_btn_keep: "Mantener posición actual",
     placement_applied_toast: "Ruta actualizada a {unit}",
@@ -659,7 +659,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammar",
     placement_cat_translation: "Translation",
     placement_rec_summary: "Recommended unit: {unit} ({hits}/{total} correct).",
-    placement_safe_note: "If applied, skipped words and rules will be saved to your Notebook without flooding Review.",
+    placement_safe_note: "Your Notebook and Review cards will not be modified.",
     placement_btn_apply: "Apply recommended unit",
     placement_btn_keep: "Keep current position",
     placement_applied_toast: "Path updated to {unit}",
@@ -977,7 +977,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramatika",
     placement_cat_translation: "Překlad",
     placement_rec_summary: "Doporučená jednotka: {unit} ({hits}/{total} správně).",
-    placement_safe_note: "Po použití se přeskočená slova a pravidla uloží do Zápisníku, aniž by zahltila Opakování.",
+    placement_safe_note: "Tvůj Zápisník ani karty v Opakování se nezmění.",
     placement_btn_apply: "Použít doporučenou jednotku",
     placement_btn_keep: "Ponechat aktuální pozici",
     placement_applied_toast: "Trasa nastavena na {unit}",
@@ -1294,7 +1294,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammaire",
     placement_cat_translation: "Traduction",
     placement_rec_summary: "Unité recommandée : {unit} ({hits}/{total} réussites).",
-    placement_safe_note: "En appliquant, les mots et règles sautés seront ajoutés à ton Carnet sans surcharger la Révision.",
+    placement_safe_note: "Ton Carnet et tes cartes de Révision ne seront pas modifiés.",
     placement_btn_apply: "Appliquer l'unité recommandée",
     placement_btn_keep: "Garder ma position actuelle",
     placement_applied_toast: "Parcours mis à jour vers {unit}",
@@ -4161,9 +4161,16 @@ function renderInteractiveSentence(container, sentence, glosario = {}, trackNew 
   appendInteractiveSegment(container, sentence, mergedGlossary, knownSet, trackNew, { index: 0 });
 }
 
-function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "") {
+function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "", targetAnswer = "") {
   container.innerHTML = "";
-  const cleanText = sentenceWithBlank.replace(/\s+([.,!?;:])/g, "$1");
+  let cleanText = String(sentenceWithBlank || "").replace(/\s+([.,!?;:])/g, "$1");
+  const infClean = String(infinitivo || "").trim();
+  if (infClean) {
+    const escapedInf = infClean.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    cleanText = cleanText.replace(new RegExp(`___\\s*\\(${escapedInf}\\)`, "gi"), "___");
+    cleanText = cleanText.replace(new RegExp(`\\(${escapedInf}\\)\\s*___`, "gi"), "___");
+  }
+  const hideInfChip = Boolean(infClean && targetAnswer && normalize(infClean) === normalize(targetAnswer));
   const segments = cleanText.split("___");
   const mergedGlossary = buildGlossaryForSentence(cleanText.replace(/___/g, " "));
   const knownSet = getKnownWordsSet();
@@ -4173,10 +4180,10 @@ function renderClozeInteractive(container, sentenceWithBlank, infinitivo = "") {
     appendInteractiveSegment(container, seg, mergedGlossary, knownSet, true, wordCounter);
 
     if (sIdx < segments.length - 1) {
-      if (infinitivo) {
+      if (infClean && !hideInfChip) {
         const chip = document.createElement("span");
         chip.className = "verb-inf-chip";
-        chip.textContent = `(${infinitivo})`;
+        chip.textContent = `(${infClean})`;
         container.appendChild(chip);
       }
       const blank = document.createElement("span");
@@ -5719,13 +5726,45 @@ async function finishPlacementTest() {
 const PLACEMENT_CATEGORY_CYCLE = ["vocab", "grammar", "translation"];
 const PLACEMENT_AUDIO_TYPES = new Set(["oido_concepto", "dictado", "speaking"]);
 
+function countWordsBasic(str) {
+  return String(str || "").trim().split(/\s+/).filter(Boolean).length;
+}
+
+function isUntranslatedDuplicate(targetText, transText) {
+  const a = String(targetText || "").trim();
+  const b = String(transText || "").trim();
+  if (!a || !b) return true;
+  if (a.toLowerCase() === b.toLowerCase()) return true;
+  const na = normalize(a);
+  const nb = normalize(b);
+  return Boolean(na && na === nb);
+}
+
+function isCleanPlacementVerbCloze(vc) {
+  if (!vc || !vc.frase_con_hueco || !vc.palabra_objetivo) return false;
+  const blankText = String(vc.frase_con_hueco);
+  const target = String(vc.palabra_objetivo).trim();
+  if (!blankText.includes("___") || !target) return false;
+  if (countWordsBasic(blankText) > 9 || blankText.length > 68) return false;
+  // Evita mostrar ya resuelto el hueco en la frase o revelar la respuesta exacta en (infinitivo)
+  const inf = String(vc.infinitivo || "").trim();
+  if (inf && normalize(inf) === normalize(target)) return false;
+  const stripped = blankText
+    .replace(/___/g, " ")
+    .replace(/\([^)]*\)/g, " ");
+  const rx = buildUnicodeWordRegex(target, false);
+  if (rx && rx.test(stripped)) return false;
+  if (vc.solucion_es && isUntranslatedDuplicate(vc.solucion || blankText, vc.solucion_es)) return false;
+  return true;
+}
+
 function buildAdaptivePlacementPool(loadedCheckpoints = []) {
   const pool = [];
   const seenSig = new Set();
 
   const pushUnique = (ex, category, cp) => {
     if (!ex || PLACEMENT_AUDIO_TYPES.has(ex.tipo) || !isValidExercise(ex)) return;
-    if (ex.tipo === "match" && ex.modo === "audio_texto") return;
+    if (ex.tipo === "emparejar" && ex.modo === "audio_texto") return;
     const sig = exerciseSignature(ex);
     if (!sig || seenSig.has(sig)) return;
     seenSig.add(sig);
@@ -5738,35 +5777,51 @@ function buildAdaptivePlacementPool(loadedCheckpoints = []) {
     });
   };
 
-  const maxTier = Math.max(0, loadedCheckpoints.length - 1);
   loadedCheckpoints.forEach(cp => {
     const u = cp.unitData;
     if (!u) return;
 
-    // 1) Vocabulario (clozes y emparejado texto-traducción, sin audio obligatorio)
-    const vocabList = Array.isArray(u.vocabulario) ? u.vocabulario : [];
-    vocabList.forEach(v => {
+    // 1) Vocabulario ligero: emparejado rápido (4 pares) + clozes cortos con traducción verificada
+    const cleanVocab = (Array.isArray(u.vocabulario) ? u.vocabulario : []).filter(v =>
+      v && v.palabra && v.traduccion &&
+      String(v.palabra).trim().length <= 16 &&
+      !isUntranslatedDuplicate(v.palabra, v.traduccion)
+    );
+    if (cleanVocab.length >= 4) {
+      const matchEx = makeMatchExercise(cleanVocab.slice(0, 4), "texto_traduccion");
+      if (matchEx) pushUnique(matchEx, "vocab", cp);
+    }
+    cleanVocab.forEach(v => {
+      if (!v.ejemplo || !v.ejemplo_es) return;
+      if (countWordsBasic(v.ejemplo) > 8 || String(v.ejemplo).length > 58) return;
+      if (isUntranslatedDuplicate(v.ejemplo, v.ejemplo_es)) return;
       const cloze = makeClozeFromVocab(v);
       if (cloze) pushUnique(cloze, "vocab", cp);
     });
-    if (vocabList.length >= 4) {
-      const matchEx = makeMatchExercise(vocabList.slice(0, 5), "texto_traduccion");
-      if (matchEx) pushUnique(matchEx, "vocab", cp);
-    }
 
-    // 2) Gramática (huecos verbales y transformaciones)
-    makeVerbClozesFromUnit(u).forEach(vc => pushUnique(vc, "grammar", cp));
-    (u.transformaciones || []).forEach(tr => pushUnique({ tipo: "transformacion", ...tr }, "grammar", cp));
+    // 2) Gramática básica: huecos verbales limpios y cortos (sin hueco resuelto ni respuesta filtrada)
+    makeVerbClozesFromUnit(u).forEach(vc => {
+      if (isCleanPlacementVerbCloze(vc)) pushUnique(vc, "grammar", cp);
+    });
 
-    // 3) Traducción representativa (en tiers bajos frases cortas; en tiers medios/altos frases completas)
-    const sentences = [...getUnitSentences(u)]
-      .sort((a, b) => String(a?.objetivo || "").length - String(b?.objetivo || "").length);
-    const tierRatio = maxTier > 0 ? (cp.tier / maxTier) : 0;
-    const pickedSentences = tierRatio >= 0.5
-      ? sentences.slice(-6)
-      : sentences.slice(0, 6);
-    pickedSentences.forEach((s, idx) => {
-      pushUnique(idx % 2 === 0 ? makeSentenceRead(s) : makeSentenceProduction(s), "translation", cp);
+    // 3) Reconocimiento y construcción ligera: banco de palabras corto y lectura/traducción breve
+    const shortSentences = [...getUnitSentences(u)]
+      .filter(s =>
+        s && s.objetivo && s.es &&
+        countWordsBasic(s.objetivo) >= 2 &&
+        countWordsBasic(s.objetivo) <= 7 &&
+        String(s.objetivo).length <= 54 &&
+        !isUntranslatedDuplicate(s.objetivo, s.es)
+      )
+      .sort((a, b) => String(a.objetivo).length - String(b.objetivo).length)
+      .slice(0, 6);
+
+    shortSentences.forEach((s, idx) => {
+      const wb = makeWordBankExercise(s, cleanVocab);
+      if (wb && countWordsBasic(s.objetivo) <= 6) {
+        pushUnique(wb, idx % 2 === 0 ? "grammar" : "translation", cp);
+      }
+      pushUnique(makeSentenceRead(s), "translation", cp);
     });
   });
 
@@ -5853,29 +5908,32 @@ function estimateAdaptivePlacementResult(history = [], allUnits = [], maxTierOve
 
   const unitCount = Array.isArray(allUnits) ? allUnits.length : 0;
   const maxUnlock = Math.max(0, unitCount - 1);
-  // Tope conservador para el test inicial: máximo Unidad 25 (índice 24) en cursos largos,
-  // escalado proporcionalmente si un curso tuviera menos de 25 unidades.
-  const maxInitialJump = unitCount >= 25
-    ? Math.min(maxUnlock, 24)
-    : (unitCount >= 2 ? Math.min(maxUnlock, Math.max(1, Math.round(maxUnlock * (24 / 64)))) : 0);
+  // Tope conservador estricto: como mucho el final de Fase 1 (p. ej. U12 -> índice 11, nunca U25 ni Fase 2+)
+  const phase1Units = Array.isArray(allUnits)
+    ? allUnits.filter(u => Number(u?.sectionIndex) === 0 || Number(u?.etapa_num) === 1)
+    : [];
+  const phase1Count = phase1Units.length > 0 ? phase1Units.length : Math.min(unitCount, 12);
+  const maxInitialJump = unitCount >= 2
+    ? Math.max(0, Math.min(maxUnlock, phase1Count - 1))
+    : 0;
 
   let recommendedUnitIndex = 0;
   let cefr = "A1";
 
   if (unitCount >= 2) {
     if (hits >= 3 && rawRatio >= 0.30) {
-      const sustainedUnitRatio = maxUnlock > 0 ? Math.min(1, sustainedUnitIdx / maxUnlock) : sustainedRatio;
+      const sustainedUnitRatio = maxInitialJump > 0
+        ? Math.min(1, sustainedUnitIdx / maxInitialJump)
+        : sustainedRatio;
       const placementProgress = Math.min(1, (performanceScore * 0.55) + (sustainedUnitRatio * 0.45));
       recommendedUnitIndex = Math.max(0, Math.min(maxInitialJump, Math.round(placementProgress * maxInitialJump)));
     }
-    // Nivel CEFR estimado independiente del tope conservador de salto de unidades
-    if (hits >= 3 && performanceScore >= 0.82 && highAccuracy >= 0.75 && sustainedRatio >= 0.65) {
-      cefr = "B2";
+    // Nivel CEFR orientativo basado en el rendimiento en Fase 1
+    if (hits >= 3 && performanceScore >= 0.85 && highAccuracy >= 0.75 && sustainedRatio >= 0.70) {
+      cefr = "A2+";
     } else if (hits >= 3 && performanceScore >= 0.65 && sustainedRatio >= 0.45) {
-      cefr = "B1";
-    } else if (hits >= 3 && performanceScore >= 0.48 && sustainedRatio >= 0.25) {
       cefr = "A2";
-    } else if (hits >= 3 && performanceScore >= 0.32) {
+    } else if (hits >= 3 && performanceScore >= 0.42) {
       cefr = "A1+";
     } else {
       cefr = "A1";
@@ -5938,47 +5996,29 @@ function advanceInitialPlacementAdaptive() {
 }
 
 function buildInitialPlacementSampleEntries(allUnits = []) {
-  const playableEntries = allUnits
-    .map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }))
-    .filter(entry => Boolean(entry.unitMeta && entry.unitMeta.archivo));
-  const sampleSource = playableEntries.length >= 2
-    ? playableEntries
-    : allUnits.map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }));
+  const indexed = allUnits.map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }));
+  const phase1Indexed = indexed.filter(
+    e => Number(e.unitMeta?.sectionIndex) === 0 || Number(e.unitMeta?.etapa_num) === 1
+  );
+  const scopeEntries = phase1Indexed.length >= 2
+    ? phase1Indexed
+    : indexed.slice(0, Math.min(12, indexed.length));
+
+  const playableEntries = scopeEntries.filter(entry => Boolean(entry.unitMeta && entry.unitMeta.archivo));
+  const sampleSource = playableEntries.length >= 2 ? playableEntries : scopeEntries;
 
   const sampledEntries = [];
   const seenIndices = new Set();
-  const pushUnique = (entry) => {
-    if (entry && !seenIndices.has(entry.unitIndex)) {
-      seenIndices.add(entry.unitIndex);
-      sampledEntries.push(entry);
-    }
-  };
-
-  if (sampleSource.length > 35) {
-    // Concentra 8 checkpoints entre U1 y U35 (alineado con el tope de salto U25)
-    // y reserva 2 sondas de tramo superior para distinguir B1 vs. B2.
-    const coreSlice = sampleSource.slice(0, 35);
-    const coreCount = 8;
-    for (let i = 0; i < coreCount; i++) {
-      const pos = Math.round((i / (coreCount - 1)) * (coreSlice.length - 1));
-      pushUnique(coreSlice[pos]);
-    }
-    const upperSlice = sampleSource.slice(35);
-    if (upperSlice.length === 1) {
-      pushUnique(upperSlice[0]);
-    } else if (upperSlice.length >= 2) {
-      pushUnique(upperSlice[Math.round((upperSlice.length - 1) * 0.45)]);
-      pushUnique(upperSlice[Math.round((upperSlice.length - 1) * 0.85)]);
-    }
-    return sampledEntries;
-  }
-
   const sampleCount = Math.min(10, sampleSource.length);
   for (let i = 0; i < sampleCount; i++) {
     const pos = sampleCount === 1
       ? 0
       : Math.round((i / (sampleCount - 1)) * (sampleSource.length - 1));
-    pushUnique(sampleSource[pos]);
+    const entry = sampleSource[pos];
+    if (entry && !seenIndices.has(entry.unitIndex)) {
+      seenIndices.add(entry.unitIndex);
+      sampledEntries.push(entry);
+    }
   }
   return sampledEntries;
 }
@@ -6123,18 +6163,7 @@ async function finishInitialPlacementTest() {
     </div>
   `;
 
-  document.getElementById("btn-placement-apply")?.addEventListener("click", async (ev) => {
-    const btn = ev.currentTarget;
-    if (btn) btn.disabled = true;
-    try {
-      const settled = await Promise.allSettled(priorUnitMetas.map(um => loadUnitData(um)));
-      settled.forEach((r) => {
-        if (r.status === "fulfilled" && r.value) {
-          saveUnitToNotebook(r.value, 2, { addToSrs: false, shouldPersist: false });
-        }
-      });
-    } catch (e) {}
-
+  document.getElementById("btn-placement-apply")?.addEventListener("click", () => {
     priorUnitMetas.forEach(um => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
@@ -6143,7 +6172,6 @@ async function finishInitialPlacementTest() {
     });
     saveLanguageState();
     updateBadges();
-    renderNotebook();
     showToast(t("placement_applied_toast", { unit: startUnitTitle }), "ok", 2200);
     state.initialPlacement = null;
     exitLesson(false);
@@ -6417,8 +6445,9 @@ function renderMatchExercise(ex) {
   const isAudioMode = ex.modo === "audio_texto";
   setBadgeStyle(isAudioMode ? t("badge_match_audio") : t("badge_match"), "tag-match");
   el.exercisePrompt.textContent = isAudioMode ? t("prompt_match_audio") : t("prompt_match_text");
-  el.exerciseActionsBar.classList.add("hidden");
+  el.exerciseActionsBar.classList.toggle("hidden", state.sessionMode !== "initial_placement");
   el.btnCheckAnswer.classList.add("hidden");
+  el.btnPlacementDontKnow?.classList.toggle("hidden", state.sessionMode !== "initial_placement");
   if (isAudioMode) el.btnCantListen.classList.remove("hidden");
 
   const leftItems = shuffle(ex.pares);
@@ -6482,6 +6511,7 @@ function handleMatchTileClick(ex, btn) {
       right.btn.disabled = true;
 
       if (state.matchSolvedIds.size >= ex.pares.length) {
+        el.btnPlacementDontKnow?.classList.add("hidden");
         if (!state.matchHadMistake) state.sessionHits++;
         else state.sessionErrors++;
         el.feedbackPanel.classList.remove("hidden", "correct", "almost", "incorrect");
@@ -6864,7 +6894,12 @@ function renderCurrentExercise() {
     el.exercisePrompt.textContent = hintText;
     el.clozeBox.classList.remove("hidden");
     el.clozeHintText.textContent = "";
-    renderClozeInteractive(el.clozeSentence, rawEx.frase_con_hueco, isVerb ? (rawEx.infinitivo || "") : "");
+    renderClozeInteractive(
+      el.clozeSentence,
+      rawEx.frase_con_hueco,
+      isVerb ? (rawEx.infinitivo || "") : "",
+      rawEx.palabra_objetivo || ""
+    );
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.setAttribute("autocapitalize", rawEx.frase_con_hueco.trim().startsWith("___") ? "sentences" : "off");
     el.userAnswer.placeholder = t("ph_write_here");
@@ -6880,7 +6915,7 @@ function renderCurrentExercise() {
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
     focusInputSmart(el.userAnswer);
-    speakText(rawEx.base, 0.98);
+    if (state.sessionMode !== "initial_placement") speakText(rawEx.base, 0.98);
   } else if (rawEx.tipo === "rafaga") {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_burst"), state.isRetryPass ? "tag-retry" : "tag-verb");
     el.exercisePrompt.textContent = trContent(rawEx.titulo_rafaga || "") || t("prompt_produce_in", { lang: targetLangName });
@@ -6907,9 +6942,7 @@ function renderCurrentExercise() {
     setBadgeStyle(state.isRetryPass ? t("badge_retry") : t("badge_translate"), state.isRetryPass ? "tag-retry" : "tag-audio");
     const supportLang = getEffectiveContentLang();
     const supportLangName = COURSE_LANG_NAMES[supportLang]?.[getEffectiveUiLang()] || supportLang.toUpperCase();
-    el.exercisePrompt.textContent = isImmersionMode()
-      ? t("prompt_translate_to", { lang: supportLangName })
-      : t("prompt_translate_base");
+    el.exercisePrompt.textContent = t("prompt_translate_to", { lang: supportLangName });
     el.targetSentenceBox.classList.remove("hidden");
     renderInteractiveSentence(el.targetSentenceBox, rawEx.frase_objetivo, rawEx.glosario, true);
     el.audioControls.classList.remove("hidden");
@@ -6917,7 +6950,7 @@ function renderCurrentExercise() {
     el.textInputArea.classList.remove("hidden");
     el.userAnswer.placeholder = t("ph_write_here");
     focusInputSmart(el.userAnswer);
-    speakText(rawEx.frase_objetivo, 1.0);
+    if (state.sessionMode !== "initial_placement") speakText(rawEx.frase_objetivo, 1.0);
   } else if (rawEx.tipo === "dictado") {
     if (state.cantListenMode) {
       setBadgeStyle(t("badge_cloze"), "tag-prod");
@@ -7109,9 +7142,35 @@ function stopSpeechRecognition() {
 // MOTOR DE REGLAS Y EVALUACIÓN MULTIIDIOMA
 // =========================================================================
 
-function expandContractions(str) {
+const BUILTIN_CONTRACTIONS_BY_LANG = {
+  en: {
+    "i'm": "i am", "you're": "you are", "he's": "he is", "she's": "she is",
+    "it's": "it is", "we're": "we are", "they're": "they are",
+    "i've": "i have", "you've": "you have", "we've": "we have", "they've": "they have",
+    "i'll": "i will", "you'll": "you will", "he'll": "he will", "she'll": "she will", "we'll": "we will", "they'll": "they will",
+    "i'd": "i would", "you'd": "you would", "he'd": "he would", "she'd": "she would", "we'd": "we would", "they'd": "they would",
+    "don't": "do not", "doesn't": "does not", "didn't": "did not",
+    "can't": "can not", "cannot": "can not", "won't": "will not",
+    "isn't": "is not", "aren't": "are not", "wasn't": "was not", "weren't": "were not",
+    "haven't": "have not", "hasn't": "has not", "hadn't": "had not",
+    "wouldn't": "would not", "couldn't": "could not", "shouldn't": "should not",
+    "let's": "let us", "that's": "that is", "there's": "there is", "what's": "what is", "who's": "who is", "where's": "where is", "here's": "here is"
+  },
+  es: { "al": "a el", "del": "de el" },
+  fr: {
+    "j'ai": "je ai", "j'aime": "je aime", "j'habite": "je habite",
+    "c'est": "ce est", "n'est": "ne est", "n'ai": "ne ai", "qu'est": "que est"
+  }
+};
+
+function expandContractions(str, langOverride = "") {
   let s = String(str || "").toLowerCase().replace(/[’']/g, "'");
-  const contractions = getLangRules().contracciones || {};
+  const targetShort = String(langOverride || "").toLowerCase().slice(0, 2);
+  const courseShort = String(state.course?.idioma_codigo || "").toLowerCase().slice(0, 2);
+  const effectiveLang = targetShort || courseShort;
+  const contractions = targetShort && targetShort !== courseShort
+    ? (BUILTIN_CONTRACTIONS_BY_LANG[effectiveLang] || {})
+    : { ...(BUILTIN_CONTRACTIONS_BY_LANG[effectiveLang] || {}), ...(getLangRules().contracciones || {}) };
   Object.entries(contractions).forEach(([shortForm, fullForm]) => {
     const rx = buildUnicodeWordRegex(shortForm, true);
     if (rx) s = s.replace(rx, `$1${fullForm}`);
@@ -7119,8 +7178,8 @@ function expandContractions(str) {
   return s;
 }
 
-function normalize(str) {
-  const expanded = expandContractions(str)
+function normalize(str, langOverride = "") {
+  const expanded = expandContractions(str, langOverride)
     .replace(/œ/g, "oe")
     .replace(/æ/g, "ae");
   return expanded
@@ -7131,8 +7190,8 @@ function normalize(str) {
     .trim();
 }
 
-function normalizeKeepDiacritics(str) {
-  const expanded = expandContractions(str).normalize("NFC");
+function normalizeKeepDiacritics(str, langOverride = "") {
+  const expanded = expandContractions(str, langOverride).normalize("NFC");
   return expanded
     .replace(/[¿?¡!.,;:'"«»()]/g, "")
     .replace(/\s+/g, " ")
@@ -7494,9 +7553,16 @@ function skipInitialPlacementQuestion() {
   // Registra fallo adaptativo sin penalizar SRS ni Cuaderno
   if (!state.isRetryPass) state.sessionErrors++;
   setFeedbackHeader("incorrect", t("placement_skipped_header"));
-  el.diffOutput.innerHTML = displaySol
-    ? renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)
-    : "";
+  if (ex.tipo === "emparejar" && Array.isArray(ex.pares)) {
+    el.matchBox.querySelectorAll(".match-tile").forEach(b => { b.disabled = true; });
+    el.diffOutput.innerHTML = ex.pares
+      .map(p => `<div class="match-summary-line"><strong>${escapeHtml(p.audio || p.izquierda)}</strong> — ${escapeHtml(trContent(p.traduccion || p.derecha))}</div>`)
+      .join("");
+  } else {
+    el.diffOutput.innerHTML = displaySol
+      ? renderSolAudioRow(displaySol, answerLang, isToUiLang, solEs)
+      : "";
+  }
   const generalRule = trContent(ex.nota_gramatical || ex.explicacion_error || "");
   el.feedbackExplanation.innerHTML = generalRule
     ? `<details class="rule-collapse"><summary>${escapeHtml(t("rule_summary"))}</summary><p>${escapeHtml(generalRule)}</p></details>`
@@ -7535,10 +7601,11 @@ async function checkAnswer() {
     : [displaySol, ex.solucion, ...(ex.soluciones_alternativas || [])];
   if (isCloze && ex.palabra_objetivo) candidates.unshift(ex.palabra_objetivo);
 
-  const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput);
-  const matchingCandidates = candidates.filter(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand)) === userNorm);
-  const matchedCandidate = matchingCandidates.sort((a, b) => countDiacriticMismatches(rawInput, a) - countDiacriticMismatches(rawInput, b))[0];
   const answerLang = isToUiLang ? (UI_LANG_META[getEffectiveContentLang()]?.tts || "es-ES") : state.course.idioma_codigo;
+  const evalLangShort = isToUiLang ? getEffectiveContentLang() : String(state.course?.idioma_codigo || "").slice(0, 2);
+  const userNorm = isVoice ? normalizeSpokenNumbers(rawInput) : normalize(rawInput, evalLangShort);
+  const matchingCandidates = candidates.filter(cand => cand && (isVoice ? normalizeSpokenNumbers(cand) : normalize(cand, evalLangShort)) === userNorm);
+  const matchedCandidate = matchingCandidates.sort((a, b) => countDiacriticMismatches(rawInput, a) - countDiacriticMismatches(rawInput, b))[0];
 
   el.btnCheckAnswer.classList.add("hidden");
   el.btnPlacementDontKnow?.classList.add("hidden");
