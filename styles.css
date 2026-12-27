@@ -4722,90 +4722,47 @@ body {
 }
 
 /* ==========================================================================
-   CUADERNO: AÑADIR MANUAL + TRADUCCIÓN DE PENDIENTES
+   CUADERNO: AÑADIR MANUAL + TRADUCCIÓN DE PENDIENTES + ELIMINAR
    ========================================================================== */
-.nb-header-row {
+.nb-add-chip {
+  margin-left: auto;
+  min-height: 44px;
+  padding: 0 0.85rem;
+  font-weight: 600;
+  border-style: dashed;
+}
+
+.nb-pending-inline-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-bottom: 0.55rem;
 }
 
-.nb-header-row .nb-subtabs {
-  flex: 1;
-  min-width: 0;
-  margin-bottom: 0;
-}
-
-.nb-add-btn {
+.nb-pending-inline-btn {
   min-height: 44px;
-  padding: 0 0.9rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
   gap: 0.35rem;
-  font-size: 0.86rem;
-  font-weight: 700;
-  flex-shrink: 0;
-  border-color: rgba(168, 85, 247, 0.42);
-  color: #D8B4FE;
-  background: rgba(168, 85, 247, 0.14);
 }
 
-.nb-add-btn:hover {
-  border-color: #A855F7;
-  background: rgba(168, 85, 247, 0.22);
-}
-
-:root[data-theme="light"] .nb-add-btn {
-  color: #7E22CE;
-  background: #F3E8FF;
-  border-color: #D8B4FE;
-}
-
-:root[data-theme="light"] .nb-add-btn:hover {
-  background: #E9D5FF;
-}
-
-.nb-pending-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.6rem;
-  padding: 0.65rem 0.85rem;
-  margin-bottom: 0.65rem;
-  border-radius: var(--radius-md, 14px);
-  background: rgba(168, 85, 247, 0.1);
-  border: 1px solid rgba(168, 85, 247, 0.32);
-  flex-wrap: wrap;
-}
-
-:root[data-theme="light"] .nb-pending-bar {
-  background: #FAF5FF;
-  border-color: #E9D5FF;
-}
-
-.nb-pending-bar-text {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-  overflow-wrap: anywhere;
-}
-
-.nb-pending-batch-btn {
-  min-height: 44px;
-  padding: 0 0.9rem;
-  font-size: 0.84rem;
-  font-weight: 700;
+.nb-pending-inline-btn:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
 }
 
 .acc-sub.is-pending {
-  color: #F59E0B;
+  color: var(--text-muted);
   font-style: italic;
-}
-
-:root[data-theme="light"] .acc-sub.is-pending {
-  color: #B45309;
 }
 
 .nb-item-actions {
@@ -4815,7 +4772,8 @@ body {
   margin-top: 0.55rem;
 }
 
-.nb-item-translate-btn {
+.nb-item-translate-btn,
+.nb-item-delete-btn {
   min-height: 44px;
   padding: 0.35rem 0.8rem;
   border-radius: 10px;
@@ -4833,7 +4791,22 @@ body {
 }
 
 .nb-item-translate-btn:hover {
-  border-color: var(--section-accent, #A855F7);
+  border-color: var(--text-muted);
+}
+
+.nb-item-delete-btn {
+  color: var(--text-secondary);
+  margin-left: auto;
+}
+
+.nb-item-delete-btn:hover {
+  color: #F87171;
+  border-color: rgba(239, 68, 68, 0.45);
+}
+
+:root[data-theme="light"] .nb-item-delete-btn:hover {
+  color: #DC2626;
+  border-color: #FCA5A5;
 }
 
 .nb-add-form {

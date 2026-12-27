@@ -333,7 +333,9 @@ const UI_STRINGS = {
     nb_translating_btn: "Traduciendo...",
     nb_translate_one_btn: "Traducir a {lang}",
     nb_translate_done: "Traducciones actualizadas ({n})",
-    nb_translate_err: "No se pudo traducir ahora"
+    nb_translate_err: "No se pudo traducir ahora",
+    nb_delete_btn: "Eliminar",
+    nb_delete_ok: "Entrada eliminada del Cuaderno"
   },
   en: {
     tab_path: "Path",
@@ -631,7 +633,9 @@ const UI_STRINGS = {
     nb_translating_btn: "Translating...",
     nb_translate_one_btn: "Translate to {lang}",
     nb_translate_done: "Translations updated ({n})",
-    nb_translate_err: "Could not translate right now"
+    nb_translate_err: "Could not translate right now",
+    nb_delete_btn: "Delete",
+    nb_delete_ok: "Removed from Notebook"
   },
   cs: {
     tab_path: "Trasa",
@@ -930,7 +934,9 @@ const UI_STRINGS = {
     nb_translating_btn: "Překládám...",
     nb_translate_one_btn: "Přeložit do {lang}",
     nb_translate_done: "Překlady aktualizovány ({n})",
-    nb_translate_err: "Teď se nepodařilo přeložit"
+    nb_translate_err: "Teď se nepodařilo přeložit",
+    nb_delete_btn: "Smazat",
+    nb_delete_ok: "Odebráno ze Zápisníku"
   },
   fr: {
     tab_path: "Parcours",
@@ -1228,7 +1234,9 @@ const UI_STRINGS = {
     nb_translating_btn: "Traduction...",
     nb_translate_one_btn: "Traduire en {lang}",
     nb_translate_done: "Traductions mises à jour ({n})",
-    nb_translate_err: "Impossible de traduire pour le moment"
+    nb_translate_err: "Impossible de traduire pour le moment",
+    nb_delete_btn: "Supprimer",
+    nb_delete_ok: "Supprimé du Carnet"
   }
 };
 
@@ -7976,36 +7984,104 @@ function applyNotebookTranslationToItem(v, translatedText, supportLang = getEffe
   return true;
 }
 
+function parseNotebookTranslationResponse(rawText = "", list = []) {
+  const out = {};
+  const cleaned = String(rawText || "")
+    .trim()
+    .replace(/^```(?:json)?\s*/i, "")
+    .replace(/\s*```$/i, "")
+    .trim();
+  if (!cleaned || !list.length) return out;
+
+  let parsed = null;
+  try {
+    parsed = JSON.parse(cleaned);
+  } catch {
+    const objStart = cleaned.indexOf("{");
+    const objEnd = cleaned.lastIndexOf("}");
+    const arrStart = cleaned.indexOf("[");
+    const arrEnd = cleaned.lastIndexOf("]");
+    try {
+      if (objStart !== -1 && objEnd > objStart) {
+        parsed = JSON.parse(cleaned.slice(objStart, objEnd + 1));
+      } else if (arrStart !== -1 && arrEnd > arrStart) {
+        parsed = JSON.parse(cleaned.slice(arrStart, arrEnd + 1));
+      }
+    } catch {
+      parsed = null;
+    }
+  }
+
+  if (Array.isArray(parsed)) {
+    list.forEach((orig, idx) => {
+      const val = parsed[idx];
+      if (typeof val === "string" && val.trim()) out[orig] = val.trim();
+    });
+    return out;
+  }
+
+  if (parsed && typeof parsed === "object") {
+    list.forEach((orig, idx) => {
+      const direct = parsed[String(idx)] ?? parsed[idx] ?? parsed[orig];
+      if (typeof direct === "string" && direct.trim()) {
+        out[orig] = direct.trim();
+      }
+    });
+    if (!Object.keys(out).length && list.length === 1) {
+      const firstStr = Object.values(parsed).find(v => typeof v === "string" && v.trim());
+      if (firstStr) out[list[0]] = firstStr.trim();
+    }
+    return out;
+  }
+
+  // Fallback limpio para 1 solo ítem cuando el modelo responde en texto plano
+  if (list.length === 1) {
+    const singleLine = cleaned.split(/\r?\n/).map(s => s.trim()).find(Boolean) || "";
+    const unquoted = singleLine.replace(/^["'«»“”]+|["'«»“”]+$/g, "").trim();
+    if (unquoted) out[list[0]] = unquoted;
+  }
+  return out;
+}
+
 async function translateNotebookTextsBatch(words = [], supportLang = getEffectiveContentLang()) {
   const list = (words || []).map(w => String(w || "").trim()).filter(Boolean);
-  if (!list.length || !navigator.onLine) return {};
+  if (!list.length) return {};
+  if (!navigator.onLine) {
+    const err = new Error("Offline");
+    err.detail = "Sin conexión";
+    throw err;
+  }
   const courseLang = getActiveCourseLang();
   const targetLang = String(supportLang || getEffectiveContentLang() || "es").slice(0, 2).toLowerCase();
   const srcName = COURSE_LANG_NAMES[courseLang]?.en || state.course?.idioma_nombre || courseLang;
   const destName = UI_LANG_META[targetLang]?.name || targetLang;
   const payload = Object.fromEntries(list.map((txt, idx) => [String(idx), txt]));
 
-  const prompt = `Translate each ${srcName} word or phrase in this JSON object into concise, natural ${destName}.
+  const prompt = list.length === 1
+    ? `Translate this ${srcName} word or phrase into concise, natural ${destName}.
+Return ONLY strict valid JSON: {"0": "<translation>"} (no markdown, no extra commentary).
+Input: ${JSON.stringify(payload)}`
+    : `Translate each ${srcName} word or phrase in this JSON object into concise, natural ${destName}.
 Return ONLY strict valid JSON with the exact same numeric keys ("0", "1", ...). Do not add labels, notes, or markdown:
 ${JSON.stringify(payload)}`;
 
-  const parsed = await callWritingGemini({
+  // expectJson: false evita parseGeminiJsonResponse (específico del esquema de Escribir)
+  const rawText = await callWritingGemini({
     contents: [{ role: "user", parts: [{ text: prompt }] }],
     temperature: 0.15,
-    expectJson: true,
+    expectJson: false,
     maxOutputTokens: 2048
   });
 
-  const out = {};
-  if (parsed && typeof parsed === "object") {
-    list.forEach((orig, idx) => {
-      const val = parsed[String(idx)];
-      if (typeof val === "string" && val.trim()) {
-        out[orig] = val.trim();
-      }
-    });
+  const mapped = parseNotebookTranslationResponse(rawText, list);
+  if (!Object.keys(mapped).length) {
+    console.warn("[Luilingo Notebook Translate] Respuesta sin traducciones parseables:", rawText);
+    const err = new Error("Unparseable translation response");
+    err.code = "INVALID_JSON";
+    err.detail = "JSON inválido";
+    throw err;
   }
-  return out;
+  return mapped;
 }
 
 let isNotebookBatchTranslating = false;
@@ -8029,16 +8105,34 @@ async function translateNotebookItems(items = [], supportLang = getEffectiveCont
       saveLanguageState();
       showToast(t("nb_translate_done", { n: updatedCount }), "ok", 1800);
     } else {
-      showToast(t("nb_translate_err"), "warn", 2000);
+      console.warn("[Luilingo Notebook Translate] Ninguna entrada aceptada tras validar:", { words, resultMap });
+      showToast(`${t("nb_translate_err")} (sin cambios)`, "warn", 2400);
     }
   } catch (err) {
-    console.error("[Luilingo Notebook Translate]", err);
-    showToast(t("nb_translate_err"), "warn", 2000);
+    const detail = err?.detail || (err?.status ? `HTTP ${err.status}` : (err?.message || "Error"));
+    console.warn("[Luilingo Notebook Translate] Fallo:", { status: err?.status, code: err?.code, detail, err });
+    showToast(`${t("nb_translate_err")} (${detail})`, "warn", 2800);
   } finally {
     isNotebookBatchTranslating = false;
     renderNotebook();
   }
   return updatedCount;
+}
+
+function deleteNotebookEntry(itemKey) {
+  if (!itemKey) return false;
+  const idx = (state.vocabList || []).findIndex(v => v && (v.key === itemKey || v.writeKey === itemKey));
+  if (idx === -1) return false;
+  const [removed] = state.vocabList.splice(idx, 1);
+  if (removed) {
+    const keysToClean = new Set([removed.key, removed.writeKey, itemKey].filter(Boolean));
+    state.srsCards = (state.srsCards || []).filter(c => c && !keysToClean.has(c.id));
+  }
+  saveLanguageState();
+  updateBadges();
+  renderNotebook();
+  showToast(t("nb_delete_ok"), "info", 1500);
+  return true;
 }
 
 function buildManualNotebookKey(courseLang, word = "") {
@@ -8187,9 +8281,8 @@ function renderNotebook() {
     const pendingItems = filtered.filter(v => !getNotebookResolvedTranslation(v, supportLang));
     const pendingBarHtml = pendingItems.length > 0
       ? `
-        <div class="nb-pending-bar">
-          <span class="nb-pending-bar-text">${escapeHtml(t("nb_pending_banner", { n: pendingItems.length, lang: supportLang.toUpperCase() }))}</span>
-          <button id="btn-nb-translate-pending" type="button" class="pill-btn nb-pending-batch-btn" ${isNotebookBatchTranslating ? "disabled" : ""}>
+        <div class="nb-pending-inline-row">
+          <button id="btn-nb-translate-pending" type="button" class="nb-pending-inline-btn" ${isNotebookBatchTranslating ? "disabled" : ""}>
             ${escapeHtml(isNotebookBatchTranslating ? t("nb_translating_btn") : t("nb_translate_batch_btn", { n: Math.min(25, pendingItems.length) }))}
           </button>
         </div>
@@ -8217,7 +8310,9 @@ function renderNotebook() {
       const isPending = !displayTrans;
       const displayEjemploEs = (glossHit?.ejemplo_es) ? glossHit.ejemplo_es : trContent(v.ejemplo_es || "");
       const showExample = shouldShowNotebookExample(v, displayTrans, displayEjemploEs);
-      const showTranslateBtn = isPending || isUserSavedNotebookEntry(v);
+      const isUserEntry = isUserSavedNotebookEntry(v);
+      const showTranslateBtn = isPending || isUserEntry;
+      const showActions = showTranslateBtn || isUserEntry;
       return `
         <div class="acc-item">
           <div class="acc-header">
@@ -8239,7 +8334,7 @@ function renderNotebook() {
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
             </div>
             ${showExample ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(displayEjemploEs)}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
-            ${showTranslateBtn ? `<div class="nb-item-actions"><button type="button" class="nb-item-translate-btn" data-nb-translate-key="${escapeHtml(v.key)}" ${isNotebookBatchTranslating ? "disabled" : ""}>${escapeHtml(isNotebookBatchTranslating ? t("nb_translating_btn") : t("nb_translate_one_btn", { lang: supportLang.toUpperCase() }))}</button></div>` : ""}
+            ${showActions ? `<div class="nb-item-actions">${showTranslateBtn ? `<button type="button" class="nb-item-translate-btn" data-nb-translate-key="${escapeHtml(v.key)}" ${isNotebookBatchTranslating ? "disabled" : ""}>${escapeHtml(isNotebookBatchTranslating ? t("nb_translating_btn") : t("nb_translate_one_btn", { lang: supportLang.toUpperCase() }))}</button>` : ""}${isUserEntry ? `<button type="button" class="nb-item-delete-btn" data-nb-delete-key="${escapeHtml(v.key)}">${escapeHtml(t("nb_delete_btn"))}</button>` : ""}</div>` : ""}
           </div>
         </div>
       `;
@@ -8255,6 +8350,13 @@ function renderNotebook() {
         const itemKey = btn.dataset.nbTranslateKey;
         const targetItem = state.vocabList.find(v => v && v.key === itemKey);
         if (targetItem) translateNotebookItems([targetItem], supportLang);
+      });
+    });
+
+    el.notebookEntries.querySelectorAll("[data-nb-delete-key]").forEach(btn => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        deleteNotebookEntry(btn.dataset.nbDeleteKey);
       });
     });
 

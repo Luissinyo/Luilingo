@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=65" />
+  <link rel="stylesheet" href="styles.css?v=66" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -362,13 +362,10 @@
       <div id="nb-immersion-bar" class="immersion-bar hidden">
         <button id="btn-immersion-lang-nb" class="pill-btn immersion-badge-btn" type="button"></button>
       </div>
-      <div class="nb-header-row">
-        <div class="nb-subtabs">
-          <button class="nb-tab-btn active" type="button" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
-          <button class="nb-tab-btn" type="button" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
-          <button class="nb-tab-btn" type="button" data-nbtab="connectors" data-i18n="nb_connectors">Conectores</button>
-        </div>
-        <button id="btn-nb-add" class="pill-btn nb-add-btn" type="button" data-i18n="nb_add_btn">+ Añadir</button>
+      <div class="nb-subtabs">
+        <button class="nb-tab-btn active" type="button" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
+        <button class="nb-tab-btn" type="button" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
+        <button class="nb-tab-btn" type="button" data-nbtab="connectors" data-i18n="nb_connectors">Conectores</button>
       </div>
 
       <div id="nb-search-wrapper" class="nb-search-wrapper">
@@ -379,6 +376,7 @@
         <button class="nb-filter-btn active" type="button" data-nbfilter="all" data-i18n="filter_all">Todas</button>
         <button class="nb-filter-btn" type="button" data-nbfilter="weak" data-i18n="filter_weak">Débiles</button>
         <button class="nb-filter-btn" type="button" data-nbfilter="mastered" data-i18n="filter_mastered">Dominadas</button>
+        <button id="btn-nb-add" class="nb-filter-btn nb-add-chip" type="button" data-i18n="nb_add_btn">+ Añadir</button>
       </div>
 
       <div id="notebook-entries" class="accordion-list"></div>
@@ -793,6 +791,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=65"></script>
+  <script src="app.js?v=66"></script>
 </body>
 </html>
