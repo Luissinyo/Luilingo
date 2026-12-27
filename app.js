@@ -345,7 +345,9 @@ const UI_STRINGS = {
     placement_safe_note: "Tu Cuaderno y tus tarjetas de Repaso no se modificarán.",
     placement_btn_apply: "Aplicar unidad recomendada",
     placement_btn_keep: "Mantener posición actual",
-    placement_applied_toast: "Ruta actualizada a {unit}"
+    placement_applied_toast: "Ruta actualizada a {unit}",
+    placement_ceiling_tag: "techo del curso",
+    placement_ceiling_summary: "Dominas el contenido actual del curso ({hits}/{total}). Te situamos en la unidad más avanzada disponible: {unit}."
   },
   en: {
     tab_path: "Path",
@@ -655,7 +657,9 @@ const UI_STRINGS = {
     placement_safe_note: "Your Notebook and Review cards will not be modified.",
     placement_btn_apply: "Apply recommended unit",
     placement_btn_keep: "Keep current position",
-    placement_applied_toast: "Path updated to {unit}"
+    placement_applied_toast: "Path updated to {unit}",
+    placement_ceiling_tag: "course ceiling",
+    placement_ceiling_summary: "You already master this course's current content ({hits}/{total}). We recommend the most advanced unit available: {unit}."
   },
   cs: {
     tab_path: "Trasa",
@@ -966,7 +970,9 @@ const UI_STRINGS = {
     placement_safe_note: "Tvůj Zápisník ani karty v Opakování se nezmění.",
     placement_btn_apply: "Použít doporučenou jednotku",
     placement_btn_keep: "Ponechat aktuální pozici",
-    placement_applied_toast: "Trasa nastavena na {unit}"
+    placement_applied_toast: "Trasa nastavena na {unit}",
+    placement_ceiling_tag: "strop kurzu",
+    placement_ceiling_summary: "Současný obsah kurzu už zvládáš ({hits}/{total}). Doporučujeme nejpokročilejší dostupnou jednotku: {unit}."
   },
   fr: {
     tab_path: "Parcours",
@@ -1276,7 +1282,9 @@ const UI_STRINGS = {
     placement_safe_note: "Ton Carnet et tes cartes de Révision ne seront pas modifiés.",
     placement_btn_apply: "Appliquer l'unité recommandée",
     placement_btn_keep: "Garder ma position actuelle",
-    placement_applied_toast: "Parcours mis à jour vers {unit}"
+    placement_applied_toast: "Parcours mis à jour vers {unit}",
+    placement_ceiling_tag: "plafond du cours",
+    placement_ceiling_summary: "Tu maîtrises déjà le contenu actuel du cours ({hits}/{total}). Nous te plaçons sur l'unité la plus avancée disponible : {unit}."
   }
 };
 
@@ -2922,15 +2930,29 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
 
     await refreshActiveCourseLocalization();
 
-    // Si cambió version_curso respecto a la última versión cacheada, purga u*.json obsoletas en SWR
+    // Si cambió version_curso o el total real de unidades cargadas respecto a lo cacheado, purga metadatos y u*.json obsoletas
     const cacheVerKey = `lc_swr_ver_${state.activeCourseBase}`;
+    const cacheCountKey = `lc_course_unit_count_${state.activeCourseBase}`;
+    const offlineVerKey = `lc_offline_ver_${state.activeCourseBase}`;
     const remoteVer = state.course.version_curso || "";
+    const loadedUnitCount = getFixedCourseUnitMetas().length;
     const prevSwrVer = localStorage.getItem(cacheVerKey) || "";
-    if (remoteVer && prevSwrVer && prevSwrVer !== remoteVer) {
+    const prevUnitCount = Number(localStorage.getItem(cacheCountKey) || "0");
+    const unitCountChanged = prevUnitCount > 0 && loadedUnitCount > 0 && prevUnitCount !== loadedUnitCount;
+    const versionChanged = Boolean(remoteVer && prevSwrVer && prevSwrVer !== remoteVer);
+    if (versionChanged || unitCountChanged) {
+      state.rawUnitCache = {};
+      state.unitCache = {};
+      if (unitCountChanged) {
+        localStorage.removeItem(offlineVerKey);
+      }
       await purgeCourseUnitCache(state.activeCourseBase);
     }
     if (remoteVer) {
       localStorage.setItem(cacheVerKey, remoteVer);
+    }
+    if (loadedUnitCount > 0) {
+      localStorage.setItem(cacheCountKey, String(loadedUnitCount));
     }
 
     const langKey = state.course.idioma_codigo || state.activeCourseBase;
@@ -5666,11 +5688,12 @@ function buildAdaptivePlacementPool(loadedCheckpoints = []) {
     });
   };
 
+  const maxTier = Math.max(0, loadedCheckpoints.length - 1);
   loadedCheckpoints.forEach(cp => {
     const u = cp.unitData;
     if (!u) return;
 
-    // 1) Vocabulario (clozes y emparejado texto-traducción, nunca audio obligatorio)
+    // 1) Vocabulario (clozes y emparejado texto-traducción, sin audio obligatorio)
     const vocabList = Array.isArray(u.vocabulario) ? u.vocabulario : [];
     vocabList.forEach(v => {
       const cloze = makeClozeFromVocab(v);
@@ -5685,11 +5708,14 @@ function buildAdaptivePlacementPool(loadedCheckpoints = []) {
     makeVerbClozesFromUnit(u).forEach(vc => pushUnique(vc, "grammar", cp));
     (u.transformaciones || []).forEach(tr => pushUnique({ tipo: "transformacion", ...tr }, "grammar", cp));
 
-    // 3) Traducción corta (frases ordenadas de más corta a más larga)
-    const shortSentences = [...getUnitSentences(u)]
-      .sort((a, b) => String(a?.objetivo || "").length - String(b?.objetivo || "").length)
-      .slice(0, 6);
-    shortSentences.forEach((s, idx) => {
+    // 3) Traducción representativa (en tiers bajos frases cortas; en tiers medios/altos frases completas)
+    const sentences = [...getUnitSentences(u)]
+      .sort((a, b) => String(a?.objetivo || "").length - String(b?.objetivo || "").length);
+    const tierRatio = maxTier > 0 ? (cp.tier / maxTier) : 0;
+    const pickedSentences = tierRatio >= 0.5
+      ? sentences.slice(-6)
+      : sentences.slice(0, 6);
+    pickedSentences.forEach((s, idx) => {
       pushUnique(idx % 2 === 0 ? makeSentenceRead(s) : makeSentenceProduction(s), "translation", cp);
     });
   });
@@ -5725,7 +5751,7 @@ function pickNextAdaptivePlacementExercise(ipState) {
   return picked;
 }
 
-function estimateAdaptivePlacementResult(history = [], allUnits = []) {
+function estimateAdaptivePlacementResult(history = [], allUnits = [], maxTierOverride = null) {
   const total = history.length;
   const hits = history.filter(h => h.ok).length;
   const byCat = {
@@ -5734,45 +5760,87 @@ function estimateAdaptivePlacementResult(history = [], allUnits = []) {
     translation: { hits: 0, total: 0 }
   };
 
-  let weightedHits = 0;
-  let weightedTotal = 0;
-  let highestPassedUnitIdx = -1;
+  let maxObservedTier = 0;
+  const passedTiers = [];
+  const passedUnitIndices = [];
 
   history.forEach(h => {
     const cat = byCat[h.category] ? h.category : "translation";
     byCat[cat].total++;
-    const weight = 1 + (Number(h.tier) || 0) * 0.35;
-    weightedTotal += weight;
+    const tVal = Math.max(0, Number(h.tier) || 0);
+    if (tVal > maxObservedTier) maxObservedTier = tVal;
     if (h.ok) {
       byCat[cat].hits++;
-      weightedHits += weight;
-      if (h.unitIndex > highestPassedUnitIdx) highestPassedUnitIdx = h.unitIndex;
+      passedTiers.push(tVal);
+      passedUnitIndices.push(Math.max(0, Number(h.unitIndex) || 0));
     }
   });
 
-  const weightedRatio = weightedTotal > 0 ? (weightedHits / weightedTotal) : 0;
+  const maxTier = Math.max(1, Number.isFinite(maxTierOverride) ? maxTierOverride : maxObservedTier);
   const rawRatio = total > 0 ? (hits / total) : 0;
-  const blended = (weightedRatio * 0.65) + (rawRatio * 0.35);
+
+  // Nivel máximo sostenido: mediana de los 3 aciertos de mayor dificultad (evita hundirse por 1-2 fallos)
+  const topPassedTiers = [...passedTiers].sort((a, b) => b - a).slice(0, 3);
+  const sustainedTier = topPassedTiers.length
+    ? topPassedTiers[Math.floor(topPassedTiers.length / 2)]
+    : 0;
+  const sustainedRatio = Math.min(1, sustainedTier / maxTier);
+
+  const topPassedUnits = [...passedUnitIndices].sort((a, b) => b - a).slice(0, 3);
+  const sustainedUnitIdx = topPassedUnits.length
+    ? topPassedUnits[Math.floor(topPassedUnits.length / 2)]
+    : 0;
+
+  // Precisión en la mitad superior de dificultad
+  const highThreshold = Math.max(1, Math.floor(maxTier * 0.5));
+  const highItems = history.filter(h => (Number(h.tier) || 0) >= highThreshold);
+  const highHits = highItems.filter(h => h.ok).length;
+  const highAccuracy = highItems.length >= 2 ? (highHits / highItems.length) : rawRatio;
+
+  const performanceScore = highItems.length >= 2
+    ? (rawRatio * 0.40) + (sustainedRatio * 0.35) + (highAccuracy * 0.25)
+    : (rawRatio * 0.65) + (sustainedRatio * 0.35);
+
+  const unitCount = Array.isArray(allUnits) ? allUnits.length : 0;
+  const maxUnlock = Math.max(0, unitCount - 1);
+  // Tope conservador para el test inicial: máximo Unidad 25 (índice 24) en cursos largos,
+  // escalado proporcionalmente si un curso tuviera menos de 25 unidades.
+  const maxInitialJump = unitCount >= 25
+    ? Math.min(maxUnlock, 24)
+    : (unitCount >= 2 ? Math.min(maxUnlock, Math.max(1, Math.round(maxUnlock * (24 / 64)))) : 0);
 
   let recommendedUnitIndex = 0;
-  if (hits >= 3 && allUnits.length >= 2) {
-    const maxUnlock = allUnits.length - 1;
-    const byRatio = Math.floor(blended * maxUnlock);
-    const capByPassed = highestPassedUnitIdx >= 0 ? Math.min(maxUnlock, highestPassedUnitIdx + 1) : 0;
-    recommendedUnitIndex = Math.max(0, Math.min(maxUnlock, byRatio, capByPassed));
-  }
-
   let cefr = "A1";
-  if (blended >= 0.86 && recommendedUnitIndex >= 12) cefr = "B2";
-  else if (blended >= 0.72 && recommendedUnitIndex >= 6) cefr = "B1";
-  else if (blended >= 0.55 && recommendedUnitIndex >= 2) cefr = "A2";
-  else if (blended >= 0.35 && recommendedUnitIndex >= 1) cefr = "A1+";
+
+  if (unitCount >= 2) {
+    if (hits >= 3 && rawRatio >= 0.30) {
+      const sustainedUnitRatio = maxUnlock > 0 ? Math.min(1, sustainedUnitIdx / maxUnlock) : sustainedRatio;
+      const placementProgress = Math.min(1, (performanceScore * 0.55) + (sustainedUnitRatio * 0.45));
+      recommendedUnitIndex = Math.max(0, Math.min(maxInitialJump, Math.round(placementProgress * maxInitialJump)));
+    }
+    // Nivel CEFR estimado independiente del tope conservador de salto de unidades
+    if (hits >= 3 && performanceScore >= 0.82 && highAccuracy >= 0.75 && sustainedRatio >= 0.65) {
+      cefr = "B2";
+    } else if (hits >= 3 && performanceScore >= 0.65 && sustainedRatio >= 0.45) {
+      cefr = "B1";
+    } else if (hits >= 3 && performanceScore >= 0.48 && sustainedRatio >= 0.25) {
+      cefr = "A2";
+    } else if (hits >= 3 && performanceScore >= 0.32) {
+      cefr = "A1+";
+    } else {
+      cefr = "A1";
+    }
+  }
 
   return {
     total,
     hits,
-    blended,
+    rawRatio,
+    sustainedTier,
+    highAccuracy,
+    performanceScore,
     cefr,
+    maxInitialJump,
     recommendedUnitIndex,
     byCat
   };
@@ -5796,11 +5864,15 @@ function advanceInitialPlacementAdaptive() {
 
   if (wasCorrect) {
     ip.streakHits = (ip.streakHits || 0) + 1;
+    ip.streakMisses = 0;
     const step = ip.streakHits >= 2 ? 2 : 1;
     ip.currentTier = Math.min(ip.maxTier, ip.currentTier + step);
   } else {
     ip.streakHits = 0;
-    ip.currentTier = Math.max(0, ip.currentTier - 1);
+    ip.streakMisses = (ip.streakMisses || 0) + 1;
+    // Evita desplomar el nivel por un único fallo tras varios aciertos; baja 1 tier en fallo normal o 2 si encadena fallos
+    const drop = ip.streakMisses >= 2 ? 2 : 1;
+    ip.currentTier = Math.max(0, ip.currentTier - drop);
   }
 
   ip.askedCount++;
@@ -5827,23 +5899,37 @@ async function runInitialPlacementTest() {
   el.lessonLoadingText.textContent = t("loading_lesson");
 
   try {
-    const sampleCount = Math.min(10, allUnits.length);
-    const sampledIndices = [];
+    const playableEntries = allUnits
+      .map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }))
+      .filter(entry => Boolean(entry.unitMeta && entry.unitMeta.archivo));
+    const sampleSource = playableEntries.length >= 2
+      ? playableEntries
+      : allUnits.map((unitMeta, unitIndex) => ({ unitMeta, unitIndex }));
+
+    const sampleCount = Math.min(10, sampleSource.length);
+    const sampledEntries = [];
+    const seenIndices = new Set();
     for (let i = 0; i < sampleCount; i++) {
-      const idx = sampleCount === 1
+      const pos = sampleCount === 1
         ? 0
-        : Math.round((i / (sampleCount - 1)) * (allUnits.length - 1));
-      if (!sampledIndices.includes(idx)) sampledIndices.push(idx);
+        : Math.round((i / (sampleCount - 1)) * (sampleSource.length - 1));
+      const entry = sampleSource[pos];
+      if (entry && !seenIndices.has(entry.unitIndex)) {
+        seenIndices.add(entry.unitIndex);
+        sampledEntries.push(entry);
+      }
     }
 
-    const loadedCheckpoints = await Promise.all(
-      sampledIndices.map(async (uIdx, tierIdx) => ({
-        unitIndex: uIdx,
-        tier: tierIdx,
-        unitMeta: allUnits[uIdx],
-        unitData: await loadUnitData(allUnits[uIdx])
+    const settled = await Promise.allSettled(
+      sampledEntries.map(async (entry) => ({
+        unitIndex: entry.unitIndex,
+        unitMeta: entry.unitMeta,
+        unitData: await loadUnitData(entry.unitMeta)
       }))
     );
+    const loadedCheckpoints = settled
+      .filter(r => r.status === "fulfilled" && r.value && r.value.unitData)
+      .map((r, tierIdx) => ({ ...r.value, tier: tierIdx }));
 
     const pool = buildAdaptivePlacementPool(loadedCheckpoints);
     if (!pool.length) {
@@ -5854,16 +5940,17 @@ async function runInitialPlacementTest() {
     }
 
     const maxTier = Math.max(0, loadedCheckpoints.length - 1);
-    const targetCount = Math.min(10, Math.max(8, Math.min(10, pool.length)));
+    const desiredCount = 10;
     const ipState = {
       pool,
       usedPoolIndices: new Set(),
       history: [],
       askedCount: 0,
-      targetCount: Math.min(targetCount, pool.length),
-      currentTier: Math.floor(maxTier * 0.25),
+      targetCount: Math.min(desiredCount, pool.length),
+      currentTier: Math.floor(maxTier * 0.35),
       maxTier,
       streakHits: 0,
+      streakMisses: 0,
       lastSeenHits: 0
     };
 
@@ -5902,7 +5989,7 @@ async function finishInitialPlacementTest() {
   const allUnits = getFixedCourseUnitMetas();
   const ip = state.initialPlacement;
   const history = Array.isArray(ip?.history) ? ip.history : [];
-  const res = estimateAdaptivePlacementResult(history, allUnits);
+  const res = estimateAdaptivePlacementResult(history, allUnits, ip?.maxTier);
 
   const langKey = state.course?.idioma_codigo || state.activeCourseBase;
   localStorage.setItem(`lc_onboarding_dismissed_${langKey}`, "1");
@@ -5928,12 +6015,16 @@ async function finishInitialPlacementTest() {
   recordDailySession();
 
   const fmtCat = (c) => (c.total > 0 ? `${c.hits}/${c.total}` : "—");
+  const levelBadgeText = t("placement_est_level", { level: res.cefr });
+  const summaryDesc = recIndex > 0
+    ? t("placement_rec_summary", { unit: startUnitTitle, hits: res.hits, total: res.total })
+    : t("initial_placement_from_u1");
 
   el.phaseSummary.innerHTML = `
     <div class="celebrate-trophy ${recIndex > 0 ? "is-success" : ""}">${icon(recIndex > 0 ? "compass" : "book")}</div>
-    <span class="placement-level-badge">${escapeHtml(t("placement_est_level", { level: res.cefr }))}</span>
+    <span class="placement-level-badge">${escapeHtml(levelBadgeText)}</span>
     <h3 class="summary-title">${escapeHtml(t("initial_placement_title"))} (${res.hits}/${res.total})</h3>
-    <p class="modal-desc">${escapeHtml(recIndex > 0 ? t("placement_rec_summary", { unit: startUnitTitle, hits: res.hits, total: res.total }) : t("initial_placement_from_u1"))}</p>
+    <p class="modal-desc">${escapeHtml(summaryDesc)}</p>
     <div class="placement-breakdown-grid">
       <div class="placement-breakdown-item">
         <span class="placement-breakdown-label">${escapeHtml(t("placement_cat_vocab"))}</span>
@@ -5956,7 +6047,6 @@ async function finishInitialPlacementTest() {
   `;
 
   document.getElementById("btn-placement-apply")?.addEventListener("click", () => {
-    // Solo desbloquea la ruta hasta la unidad recomendada, sin tocar vocabList ni srsCards
     priorUnitMetas.forEach(um => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
@@ -5982,6 +6072,10 @@ async function finishInitialPlacementTest() {
 
 function isPlacementSessionMode() {
   return state.sessionMode === "placement" || state.sessionMode === "initial_placement";
+}
+
+function isStrictUnitJumpPlacement() {
+  return state.sessionMode === "placement";
 }
 
 function openLessonContainer() {
@@ -7162,7 +7256,7 @@ function runLocalPedagogicalEval(rawInput, bestSol, ex) {
     }
   });
 
-  if (diacriticCount >= 2 || (diacriticCount >= 1 && isPlacementSessionMode())) {
+  if (diacriticCount >= 2 || (diacriticCount >= 1 && isStrictUnitJumpPlacement())) {
     onlyMinorTypos = false;
   }
 
@@ -7194,7 +7288,7 @@ If the student's answer completes the blank naturally, grammatically AND matches
   }
 
   if (strictDiacritics) {
-    extraRules += `\nSTRICT DIACRITICS: ${state.course.idioma_nombre} requires accurate diacritics. Missing diacritics in 1 word -> "veredicto": "casi". Missing diacritics in 2 or more words${isPlacementSessionMode() ? " (or any missing diacritic in this placement test)" : ""} -> "veredicto": "incorrecto".`;
+    extraRules += `\nSTRICT DIACRITICS: ${state.course.idioma_nombre} requires accurate diacritics. Missing diacritics in 1 word -> "veredicto": "casi". Missing diacritics in 2 or more words${isStrictUnitJumpPlacement() ? " (or any missing diacritic in this placement test)" : ""} -> "veredicto": "incorrecto".`;
   }
 
   const systemPrompt = `You are a concise language tutor. Evaluate ONLY the "Student answer" for a ${uiLangName} speaker learning ${state.course.idioma_nombre}.
@@ -7350,14 +7444,14 @@ async function checkAnswer() {
 
     if (diacriticCount > 0) {
       const localDiag = runLocalPedagogicalEval(rawInput, matchedCandidate, ex);
-      const isStrictFail = diacriticCount >= 2 || isPlacementSessionMode();
+      const isStrictFail = diacriticCount >= 2 || isStrictUnitJumpPlacement();
       if (isStrictFail) {
         playSfx("err");
         if (!state.isRetryPass) state.sessionErrors++;
         queueMissedExerciseForRetry(rawEx);
         if (!isPlacementSessionMode()) registerFailedExerciseSRS(ex);
         el.feedbackPanel.classList.add("incorrect");
-        setFeedbackHeader("incorrect", isPlacementSessionMode() ? t("almost_accents") : t("almost_accents_retry"));
+        setFeedbackHeader("incorrect", isStrictUnitJumpPlacement() ? t("almost_accents") : t("almost_accents_retry"));
       } else {
         playSfx("ok");
         if (!state.isRetryPass) state.sessionHits++;
@@ -7405,7 +7499,7 @@ async function checkAnswer() {
       let effectiveVerdict = ai.veredicto;
       if (!isToUiLang && getLangRules().diacriticos_estrictos && effectiveVerdict !== "incorrecto") {
         const dc = countDiacriticMismatches(rawInput, finalSol);
-        if (dc >= 2 || (dc >= 1 && isPlacementSessionMode())) effectiveVerdict = "incorrecto";
+        if (dc >= 2 || (dc >= 1 && isStrictUnitJumpPlacement())) effectiveVerdict = "incorrecto";
         else if (dc === 1 && effectiveVerdict === "correcto") effectiveVerdict = "casi";
       }
 
