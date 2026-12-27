@@ -342,7 +342,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramática",
     placement_cat_translation: "Traducción",
     placement_rec_summary: "Unidad recomendada: {unit} ({hits}/{total} aciertos).",
-    placement_safe_note: "Tu Cuaderno y tus tarjetas de Repaso no se modificarán.",
+    placement_safe_note: "Al aplicar, las palabras, verbos y conectores saltados se guardarán en tu Cuaderno sin saturar Repaso.",
     placement_btn_apply: "Aplicar unidad recomendada",
     placement_btn_keep: "Mantener posición actual",
     placement_applied_toast: "Ruta actualizada a {unit}",
@@ -659,7 +659,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammar",
     placement_cat_translation: "Translation",
     placement_rec_summary: "Recommended unit: {unit} ({hits}/{total} correct).",
-    placement_safe_note: "Your Notebook and Review cards will not be modified.",
+    placement_safe_note: "If applied, skipped words, verbs, and connectors will be saved to your Notebook without flooding Review.",
     placement_btn_apply: "Apply recommended unit",
     placement_btn_keep: "Keep current position",
     placement_applied_toast: "Path updated to {unit}",
@@ -977,7 +977,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Gramatika",
     placement_cat_translation: "Překlad",
     placement_rec_summary: "Doporučená jednotka: {unit} ({hits}/{total} správně).",
-    placement_safe_note: "Tvůj Zápisník ani karty v Opakování se nezmění.",
+    placement_safe_note: "Po použití se přeskočená slova, slovesa a spojky uloží do Zápisníku, aniž by zahltily Opakování.",
     placement_btn_apply: "Použít doporučenou jednotku",
     placement_btn_keep: "Ponechat aktuální pozici",
     placement_applied_toast: "Trasa nastavena na {unit}",
@@ -1294,7 +1294,7 @@ const UI_STRINGS = {
     placement_cat_grammar: "Grammaire",
     placement_cat_translation: "Traduction",
     placement_rec_summary: "Unité recommandée : {unit} ({hits}/{total} réussites).",
-    placement_safe_note: "Ton Carnet et tes cartes de Révision ne seront pas modifiés.",
+    placement_safe_note: "En appliquant, les mots, verbes et connecteurs sautés seront enregistrés dans ton Carnet sans surcharger la Révision.",
     placement_btn_apply: "Appliquer l'unité recommandée",
     placement_btn_keep: "Garder ma position actuelle",
     placement_applied_toast: "Parcours mis à jour vers {unit}",
@@ -3012,6 +3012,7 @@ async function loadCourseIndex(basePath, preloadedCourse = null) {
       if (state.activeCourseBase === loadedBase) updateOfflineButtonDOM();
     });
     scheduleActiveUnitsPrefetch();
+    syncCompletedUnitsToNotebook();
   } catch (e) {
     el.roadmapContainer.innerHTML = `<p class="empty-state">${escapeHtml(t("err_load_index"))}</p>`;
   }
@@ -4687,7 +4688,8 @@ function saveUnitToNotebook(unit, initialSrsBox = 1, options = {}) {
     langCode: state.course.idioma_codigo,
     titulo: unit.titulo,
     teoria: unit.teoria || {},
-    verbos: unit.verbos || []
+    verbos: unit.verbos || [],
+    fullSaved: true
   };
   if (existingIdx >= 0) state.notebook[existingIdx] = entry;
   else if (unit.teoria || unit.verbos) state.notebook.push(entry);
@@ -4700,6 +4702,49 @@ function saveUnitToNotebook(unit, initialSrsBox = 1, options = {}) {
     updateBadges();
     renderNotebook();
   }
+}
+
+async function syncCompletedUnitsToNotebook() {
+  if (!state.course) return;
+  const courseBaseAtStart = state.activeCourseBase;
+  const allUnits = getFixedCourseUnitMetas();
+  if (!allUnits.length) return;
+
+  const nbById = new Map();
+  (state.notebook || []).forEach(entry => {
+    if (entry && entry.id) nbById.set(entry.id, entry);
+  });
+
+  const missingCompleted = allUnits.filter(um => {
+    const nodes = Array.isArray(um?.nodos) ? um.nodos : [];
+    if (!nodes.length) return false;
+    const isUnitDone = nodes.every(n => state.completedNodes.includes(n.id));
+    if (!isUnitDone) return false;
+    const existing = nbById.get(um.id);
+    if (!existing || !existing.fullSaved) return true;
+    const hasVerbs = Array.isArray(existing.verbos) && existing.verbos.length > 0;
+    const hasConnectors = Array.isArray(existing.teoria?.conectores) && existing.teoria.conectores.length > 0;
+    return !hasVerbs && !hasConnectors;
+  });
+
+  if (!missingCompleted.length) return;
+
+  try {
+    const settled = await Promise.allSettled(missingCompleted.map(um => loadUnitData(um)));
+    if (state.activeCourseBase !== courseBaseAtStart) return;
+    let synced = 0;
+    settled.forEach(r => {
+      if (r.status === "fulfilled" && r.value) {
+        saveUnitToNotebook(r.value, 2, { addToSrs: false, shouldPersist: false });
+        synced++;
+      }
+    });
+    if (synced > 0) {
+      saveLanguageState();
+      updateBadges();
+      renderNotebook();
+    }
+  } catch (e) {}
 }
 
 function getBlockRelevantVerbs(unit, node) {
@@ -6163,7 +6208,18 @@ async function finishInitialPlacementTest() {
     </div>
   `;
 
-  document.getElementById("btn-placement-apply")?.addEventListener("click", () => {
+  document.getElementById("btn-placement-apply")?.addEventListener("click", async (ev) => {
+    const btn = ev.currentTarget;
+    if (btn) btn.disabled = true;
+    try {
+      const settled = await Promise.allSettled(priorUnitMetas.map(um => loadUnitData(um)));
+      settled.forEach((r) => {
+        if (r.status === "fulfilled" && r.value) {
+          saveUnitToNotebook(r.value, 2, { addToSrs: false, shouldPersist: false });
+        }
+      });
+    } catch (e) {}
+
     priorUnitMetas.forEach(um => {
       (um.nodos || []).forEach(n => {
         state.nodeProgress[n.id] = getNodeTotalRounds(n);
@@ -6172,6 +6228,7 @@ async function finishInitialPlacementTest() {
     });
     saveLanguageState();
     updateBadges();
+    renderNotebook();
     showToast(t("placement_applied_toast", { unit: startUnitTitle }), "ok", 2200);
     state.initialPlacement = null;
     exitLesson(false);
@@ -8830,21 +8887,40 @@ function renderNotebook() {
       `
       : "";
 
-    const limit = Math.max(60, state.notebookLimit || 60);
-    const visibleItems = filtered.slice(0, limit);
-    const remainingCount = Math.max(0, filtered.length - visibleItems.length);
+    const sortLocale = String(state.course?.idioma_codigo || getEffectiveContentLang() || "es").slice(0, 2);
+    const sortedFiltered = [...filtered].sort((a, b) => {
+      const boxA = boxMap.get(a.key) || 1;
+      const boxB = boxMap.get(b.key) || 1;
+      if (boxA !== boxB) return boxA - boxB;
+      return String(a.palabra || "").localeCompare(String(b.palabra || ""), sortLocale, { sensitivity: "base" });
+    });
 
-    const drillBtnHtml = (state.notebookFilter === "weak" && filtered.length >= 3)
-      ? `<button id="btn-drill-weak-vocab" type="button" class="btn-primary full-btn nb-drill-btn">${icon("bolt", "ui-icon-sm")}<span>${escapeHtml(t("drill_weak_btn", { n: Math.min(8, filtered.length) }))}</span></button>`
+    const boxTotals = new Map();
+    sortedFiltered.forEach(v => {
+      const b = boxMap.get(v.key) || 1;
+      boxTotals.set(b, (boxTotals.get(b) || 0) + 1);
+    });
+
+    const limit = Math.max(60, state.notebookLimit || 60);
+    const visibleItems = sortedFiltered.slice(0, limit);
+    const remainingCount = Math.max(0, sortedFiltered.length - visibleItems.length);
+
+    const drillBtnHtml = (state.notebookFilter === "weak" && sortedFiltered.length >= 3)
+      ? `<button id="btn-drill-weak-vocab" type="button" class="btn-primary full-btn nb-drill-btn">${icon("bolt", "ui-icon-sm")}<span>${escapeHtml(t("drill_weak_btn", { n: Math.min(8, sortedFiltered.length) }))}</span></button>`
       : "";
 
     const moreBtnHtml = remainingCount > 0
       ? `<button id="btn-nb-show-more" type="button" class="btn-secondary full-btn nb-more-btn">${escapeHtml(t("nb_show_more", { n: remainingCount }))}</button>`
       : "";
 
+    let lastRenderedBox = null;
     el.notebookEntries.innerHTML = pendingBarHtml + drillBtnHtml + visibleItems.map(v => {
       const box = boxMap.get(v.key) || 1;
       const boxCls = box >= 4 ? "b45" : box >= 2 ? "b23" : "b1";
+      const groupHeaderHtml = box !== lastRenderedBox
+        ? `<div class="nb-box-group-header ${boxCls}"><span>${escapeHtml(t("box_label", { n: box }))}</span><span class="nb-box-group-count">${boxTotals.get(box) || 0}</span></div>`
+        : "";
+      lastRenderedBox = box;
       const showGender = getLangRules().tiene_genero !== false && !(v.langCode || "").toLowerCase().startsWith("en");
       const glossHit = state.course?.glosario_base?.[normalizeNotebookText(v.palabra)];
       const displayTrans = getNotebookResolvedTranslation(v, supportLang);
@@ -8854,7 +8930,7 @@ function renderNotebook() {
       const isUserEntry = isUserSavedNotebookEntry(v);
       const showTranslateBtn = isPending || isUserEntry;
       const showActions = showTranslateBtn || isUserEntry;
-      return `
+      return `${groupHeaderHtml}
         <div class="acc-item">
           <div class="acc-header">
             <div class="acc-title-group">
@@ -8931,12 +9007,24 @@ function renderNotebook() {
       return;
     }
     const unitMetaById = new Map();
+    const unitOrderById = new Map();
+    let orderPos = 0;
     (state.course?.secciones || []).forEach(sec => {
       (sec.unidades || []).forEach(u => {
-        if (u && u.id) unitMetaById.set(u.id, u);
+        if (u && u.id) {
+          unitMetaById.set(u.id, u);
+          unitOrderById.set(u.id, orderPos++);
+        }
       });
     });
-    el.notebookEntries.innerHTML = state.notebook.map((entry, idx) => {
+    const orderedEntries = state.notebook
+      .map((entry, origIdx) => ({ entry, origIdx }))
+      .sort((a, b) => {
+        const ordA = unitOrderById.has(a.entry.unitId || a.entry.id) ? unitOrderById.get(a.entry.unitId || a.entry.id) : 9999 + a.origIdx;
+        const ordB = unitOrderById.has(b.entry.unitId || b.entry.id) ? unitOrderById.get(b.entry.unitId || b.entry.id) : 9999 + b.origIdx;
+        return ordA - ordB;
+      });
+    el.notebookEntries.innerHTML = orderedEntries.map(({ entry, origIdx }) => {
       const matchedUnit = unitMetaById.get(entry.unitId || entry.id);
       const displayTitle = matchedUnit ? getLocalizedUnitTitle(matchedUnit) : trContent(entry.titulo);
       return `
@@ -8951,7 +9039,7 @@ function renderNotebook() {
         <div class="acc-body">
           <p class="nb-rule-summary">${escapeHtml(trContent(entry.teoria?.regla_clave || ""))}</p>
           ${renderVerbsTablesHtml(entry)}
-          ${entry.verbos?.length ? `<button type="button" class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${idx}">${escapeHtml(t("drill_verbs_btn"))}</button>` : ""}
+          ${entry.verbos?.length ? `<button type="button" class="btn-secondary full-btn btn-drill-verbs" data-nb-idx="${origIdx}">${escapeHtml(t("drill_verbs_btn"))}</button>` : ""}
         </div>
       </div>
     `;
@@ -8969,11 +9057,19 @@ function renderNotebook() {
   }
 
   if (state.notebookTab === "connectors") {
-    const allConnectors = [];
+    const connMap = new Map();
     state.notebook.forEach(entry => {
       const langCode = entry.langCode || (state.course ? state.course.idioma_codigo : "en-GB");
-      (entry.teoria?.conectores || []).forEach(c => allConnectors.push({ ...c, langCode }));
+      (entry.teoria?.conectores || []).forEach(c => {
+        if (!c || !c.palabra) return;
+        const key = String(c.palabra).trim().toLowerCase();
+        if (!connMap.has(key)) connMap.set(key, { ...c, langCode });
+      });
     });
+    const sortLocale = String(state.course?.idioma_codigo || getEffectiveContentLang() || "es").slice(0, 2);
+    const allConnectors = Array.from(connMap.values()).sort((a, b) =>
+      String(a.palabra || "").localeCompare(String(b.palabra || ""), sortLocale, { sensitivity: "base" })
+    );
     if (!allConnectors.length) {
       el.notebookEntries.innerHTML = `<p class="empty-state">${escapeHtml(t("nb_empty_connectors"))}</p>`;
       return;

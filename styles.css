@@ -4978,6 +4978,43 @@ body {
   min-height: 44px;
 }
 
+.nb-box-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.4rem 0.65rem;
+  margin: 0.75rem 0 0.35rem;
+  border-radius: 10px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--border);
+}
+
+.nb-box-group-header:first-child {
+  margin-top: 0.15rem;
+}
+
+.nb-box-group-header.b1 {
+  border-left: 3px solid var(--danger, #ef4444);
+}
+
+.nb-box-group-header.b23 {
+  border-left: 3px solid var(--warning, #f59e0b);
+}
+
+.nb-box-group-header.b45 {
+  border-left: 3px solid var(--success, #10b981);
+}
+
+.nb-box-group-count {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.85;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
