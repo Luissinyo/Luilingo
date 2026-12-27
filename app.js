@@ -310,7 +310,30 @@ const UI_STRINGS = {
     talk_toast_srs_dup: "Ya estaba en tu Repaso",
     tab_practice: "Practicar",
     practice_write_sub: "Redacción, foto y corrección IA",
-    practice_talk_sub: "Chat multi-turno y voz con IA"
+    practice_talk_sub: "Chat multi-turno y voz con IA",
+    nb_add_btn: "+ Añadir",
+    nb_add_modal_title: "Añadir al Cuaderno",
+    nb_add_word_label: "Palabra o frase",
+    nb_add_word_ph: "Ej. Estoy despierto",
+    nb_add_meaning_label: "Traducción / significado (opcional)",
+    nb_add_meaning_ph: "Déjalo vacío para traducir automáticamente",
+    nb_add_meaning_hint: "Si lo dejas vacío, se traducirá al idioma de apoyo activo.",
+    nb_add_cat_label: "Categoría / etiqueta (opcional)",
+    nb_add_cat_ph: "Vocabulario, Frase, Verbo...",
+    nb_add_to_srs: "Enviar también a Repaso",
+    nb_add_save: "Guardar",
+    nb_add_saving: "Guardando...",
+    nb_add_empty_err: "Escribe una palabra o frase.",
+    nb_add_dup: "Ya estaba en tu Cuaderno",
+    nb_add_ok: "Guardado en tu Cuaderno",
+    nb_add_ok_pending: "Guardado (traducción pendiente)",
+    nb_pending_label: "Traducción pendiente",
+    nb_pending_banner: "{n} entrada(s) sin traducir a {lang}",
+    nb_translate_batch_btn: "Traducir pendientes ({n})",
+    nb_translating_btn: "Traduciendo...",
+    nb_translate_one_btn: "Traducir a {lang}",
+    nb_translate_done: "Traducciones actualizadas ({n})",
+    nb_translate_err: "No se pudo traducir ahora"
   },
   en: {
     tab_path: "Path",
@@ -585,7 +608,30 @@ const UI_STRINGS = {
     talk_toast_srs_dup: "Already in your Review",
     tab_practice: "Practice",
     practice_write_sub: "Free writing, photo & AI feedback",
-    practice_talk_sub: "Multi-turn voice & AI chat"
+    practice_talk_sub: "Multi-turn voice & AI chat",
+    nb_add_btn: "+ Add",
+    nb_add_modal_title: "Add to Notebook",
+    nb_add_word_label: "Word or phrase",
+    nb_add_word_ph: "e.g. Estoy despierto",
+    nb_add_meaning_label: "Translation / meaning (optional)",
+    nb_add_meaning_ph: "Leave blank to translate automatically",
+    nb_add_meaning_hint: "If left blank, it will be translated to your active support language.",
+    nb_add_cat_label: "Category / tag (optional)",
+    nb_add_cat_ph: "Vocabulary, Phrase, Verb...",
+    nb_add_to_srs: "Also send to Review",
+    nb_add_save: "Save",
+    nb_add_saving: "Saving...",
+    nb_add_empty_err: "Enter a word or phrase.",
+    nb_add_dup: "Already in your Notebook",
+    nb_add_ok: "Saved to your Notebook",
+    nb_add_ok_pending: "Saved (translation pending)",
+    nb_pending_label: "Translation pending",
+    nb_pending_banner: "{n} item(s) missing translation in {lang}",
+    nb_translate_batch_btn: "Translate pending ({n})",
+    nb_translating_btn: "Translating...",
+    nb_translate_one_btn: "Translate to {lang}",
+    nb_translate_done: "Translations updated ({n})",
+    nb_translate_err: "Could not translate right now"
   },
   cs: {
     tab_path: "Trasa",
@@ -861,7 +907,30 @@ const UI_STRINGS = {
     talk_toast_srs_dup: "Už je v tvém Opakování",
     tab_practice: "Procvičovat",
     practice_write_sub: "Psaní, fotka a korekce s AI",
-    practice_talk_sub: "Konverzace a hlas s AI"
+    practice_talk_sub: "Konverzace a hlas s AI",
+    nb_add_btn: "+ Přidat",
+    nb_add_modal_title: "Přidat do Zápisníku",
+    nb_add_word_label: "Slovo nebo věta",
+    nb_add_word_ph: "Např. Estoy despierto",
+    nb_add_meaning_label: "Překlad / význam (volitelné)",
+    nb_add_meaning_ph: "Nech prázdné pro automatický překlad",
+    nb_add_meaning_hint: "Pokud zůstane prázdné, přeloží se do aktivního jazyka podpory.",
+    nb_add_cat_label: "Kategorie / štítek (volitelné)",
+    nb_add_cat_ph: "Slovíčko, Věta, Sloveso...",
+    nb_add_to_srs: "Odeslat také do Opakování",
+    nb_add_save: "Uložit",
+    nb_add_saving: "Ukládám...",
+    nb_add_empty_err: "Zadej slovo nebo větu.",
+    nb_add_dup: "Už je v tvém Zápisníku",
+    nb_add_ok: "Uloženo do Zápisníku",
+    nb_add_ok_pending: "Uloženo (čeká na překlad)",
+    nb_pending_label: "Čeká na překlad",
+    nb_pending_banner: "{n} položek bez překladu do {lang}",
+    nb_translate_batch_btn: "Přeložit čekající ({n})",
+    nb_translating_btn: "Překládám...",
+    nb_translate_one_btn: "Přeložit do {lang}",
+    nb_translate_done: "Překlady aktualizovány ({n})",
+    nb_translate_err: "Teď se nepodařilo přeložit"
   },
   fr: {
     tab_path: "Parcours",
@@ -1136,7 +1205,30 @@ const UI_STRINGS = {
     talk_toast_srs_dup: "Déjà dans votre Révision",
     tab_practice: "Pratiquer",
     practice_write_sub: "Rédaction, photo et correction IA",
-    practice_talk_sub: "Chat multi-tour et voix avec l'IA"
+    practice_talk_sub: "Chat multi-tour et voix avec l'IA",
+    nb_add_btn: "+ Ajouter",
+    nb_add_modal_title: "Ajouter au Carnet",
+    nb_add_word_label: "Mot ou phrase",
+    nb_add_word_ph: "Ex. Estoy despierto",
+    nb_add_meaning_label: "Traduction / sens (facultatif)",
+    nb_add_meaning_ph: "Laissez vide pour traduire automatiquement",
+    nb_add_meaning_hint: "Si laissé vide, sera traduit dans votre langue d'appui active.",
+    nb_add_cat_label: "Catégorie / étiquette (facultatif)",
+    nb_add_cat_ph: "Vocabulaire, Phrase, Verbe...",
+    nb_add_to_srs: "Envoyer aussi en Révision",
+    nb_add_save: "Enregistrer",
+    nb_add_saving: "Enregistrement...",
+    nb_add_empty_err: "Saisissez un mot ou une phrase.",
+    nb_add_dup: "Déjà dans votre Carnet",
+    nb_add_ok: "Enregistré dans votre Carnet",
+    nb_add_ok_pending: "Enregistré (traduction en attente)",
+    nb_pending_label: "Traduction en attente",
+    nb_pending_banner: "{n} entrée(s) sans traduction en {lang}",
+    nb_translate_batch_btn: "Traduire en attente ({n})",
+    nb_translating_btn: "Traduction...",
+    nb_translate_one_btn: "Traduire en {lang}",
+    nb_translate_done: "Traductions mises à jour ({n})",
+    nb_translate_err: "Impossible de traduire pour le moment"
   }
 };
 
@@ -1618,6 +1710,16 @@ const el = {
   practicePopover: document.getElementById("practice-popover"),
   tabPracticeLabel: document.getElementById("tab-practice-label"),
   tabPracticeSubdot: document.getElementById("tab-practice-subdot"),
+  btnNbAdd: document.getElementById("btn-nb-add"),
+  nbAddModal: document.getElementById("nb-add-modal"),
+  btnCloseNbAdd: document.getElementById("btn-close-nb-add"),
+  nbAddForm: document.getElementById("nb-add-form"),
+  nbAddDiacriticsBar: document.getElementById("nb-add-diacritics-bar"),
+  nbAddWord: document.getElementById("nb-add-word"),
+  nbAddMeaning: document.getElementById("nb-add-meaning"),
+  nbAddCategory: document.getElementById("nb-add-category"),
+  nbAddToSrs: document.getElementById("nb-add-to-srs"),
+  btnNbAddSave: document.getElementById("btn-nb-add-save"),
   uiThemeSelect: document.getElementById("ui-theme-select"),
   ttsVoiceSelect: document.getElementById("tts-voice-select"),
   aiApiKeyInput: document.getElementById("ai-api-key"),
@@ -7752,15 +7854,323 @@ function startNotebookMiniDrill(title, customExercises) {
   renderCurrentExercise();
 }
 
+const LEGACY_NOTEBOOK_MEANING_LABELS = new Set([
+  "versión natural pulida",
+  "version natural pulida",
+  "natural polished version",
+  "version naturelle peaufinée",
+  "version naturelle peaufinee",
+  "přirozená verze",
+  "prirozena verze",
+  "corrección",
+  "correccion",
+  "correction",
+  "oprava",
+  "hablar",
+  "talk",
+  "parler",
+  "mluvit",
+  "escribir",
+  "write",
+  "écrire",
+  "ecrire",
+  "psát",
+  "psat",
+  "gramática",
+  "gramatica",
+  "grammar",
+  "grammaire",
+  "gramatika",
+  "sintaxis",
+  "syntax",
+  "syntaxe",
+  "calco",
+  "calque",
+  "kalk"
+]);
+
+function normalizeNotebookText(str = "") {
+  return String(str || "").trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+function isPlaceholderNotebookMeaning(meaning = "", word = "") {
+  const norm = normalizeNotebookText(meaning);
+  if (!norm) return true;
+  if (LEGACY_NOTEBOOK_MEANING_LABELS.has(norm)) return true;
+  if (word && norm === normalizeNotebookText(word)) return true;
+  if (norm.includes("→")) {
+    const right = norm.split("→").pop().trim();
+    if (!right || LEGACY_NOTEBOOK_MEANING_LABELS.has(right)) return true;
+  }
+  return false;
+}
+
+function isUserSavedNotebookEntry(v) {
+  if (!v) return false;
+  return v.source === "writing" || v.source === "talk" || v.source === "manual" ||
+    String(v.key || "").startsWith("write::") ||
+    String(v.key || "").startsWith("talk::") ||
+    String(v.key || "").startsWith("manual::");
+}
+
+function getNotebookResolvedTranslation(v, supportLang = getEffectiveContentLang()) {
+  if (!v) return "";
+  const lang = String(supportLang || getEffectiveContentLang() || "es").slice(0, 2).toLowerCase();
+  const glossHit = state.course?.glosario_base?.[normalizeNotebookText(v.palabra)];
+  if (glossHit?.traduccion && !isPlaceholderNotebookMeaning(glossHit.traduccion, v.palabra)) {
+    return glossHit.traduccion;
+  }
+  const cachedByLang = v.translations && typeof v.translations === "object" ? v.translations[lang] : "";
+  if (cachedByLang && !isPlaceholderNotebookMeaning(cachedByLang, v.palabra)) {
+    return String(cachedByLang).trim();
+  }
+  if (isUserSavedNotebookEntry(v)) {
+    const raw = String(v.traduccion || "").trim();
+    if (!isPlaceholderNotebookMeaning(raw, v.palabra)) {
+      if (!v.translationLang || v.translationLang === lang) {
+        return raw;
+      }
+    }
+    return "";
+  }
+  const baseTrans = trContent(v.traduccion || "");
+  return isPlaceholderNotebookMeaning(baseTrans, v.palabra) ? "" : baseTrans;
+}
+
+function shouldShowNotebookExample(v, displayTrans = "", displayEjemploEs = "") {
+  const ej = String(v?.ejemplo || "").trim();
+  if (!ej) return false;
+  const sameAsWord = normalizeNotebookText(ej) === normalizeNotebookText(v?.palabra || "");
+  if (!sameAsWord) return true;
+  const ejEs = String(displayEjemploEs || "").trim();
+  if (!ejEs) return false;
+  if (isPlaceholderNotebookMeaning(ejEs, v?.palabra || "")) return false;
+  if (displayTrans && normalizeNotebookText(ejEs) === normalizeNotebookText(displayTrans)) return false;
+  return true;
+}
+
+function applyNotebookTranslationToItem(v, translatedText, supportLang = getEffectiveContentLang()) {
+  if (!v) return false;
+  const clean = String(translatedText || "").trim();
+  if (!clean || isPlaceholderNotebookMeaning(clean, v.palabra)) return false;
+  const lang = String(supportLang || getEffectiveContentLang() || "es").slice(0, 2).toLowerCase();
+  const prevTranslations = (v.translations && typeof v.translations === "object") ? v.translations : {};
+  v.translations = { ...prevTranslations, [lang]: clean };
+
+  if (isPlaceholderNotebookMeaning(v.traduccion, v.palabra)) {
+    v.traduccion = clean;
+    v.translationLang = lang;
+  }
+  if (isPlaceholderNotebookMeaning(v.ejemplo_es, v.palabra)) {
+    v.ejemplo_es = "";
+  }
+
+  // Sincroniza tarjeta SRS asociada si tenía significado vacío o placeholder
+  const srsCard = (state.srsCards || []).find(c => c && (c.id === v.key || c.id === v.writeKey));
+  if (srsCard && isPlaceholderNotebookMeaning(srsCard.spanish, srsCard.target)) {
+    srsCard.spanish = clean;
+    if (isPlaceholderNotebookMeaning(srsCard.ejemplo_es, srsCard.target)) {
+      srsCard.ejemplo_es = clean;
+    }
+  }
+  return true;
+}
+
+async function translateNotebookTextsBatch(words = [], supportLang = getEffectiveContentLang()) {
+  const list = (words || []).map(w => String(w || "").trim()).filter(Boolean);
+  if (!list.length || !navigator.onLine) return {};
+  const courseLang = getActiveCourseLang();
+  const targetLang = String(supportLang || getEffectiveContentLang() || "es").slice(0, 2).toLowerCase();
+  const srcName = COURSE_LANG_NAMES[courseLang]?.en || state.course?.idioma_nombre || courseLang;
+  const destName = UI_LANG_META[targetLang]?.name || targetLang;
+  const payload = Object.fromEntries(list.map((txt, idx) => [String(idx), txt]));
+
+  const prompt = `Translate each ${srcName} word or phrase in this JSON object into concise, natural ${destName}.
+Return ONLY strict valid JSON with the exact same numeric keys ("0", "1", ...). Do not add labels, notes, or markdown:
+${JSON.stringify(payload)}`;
+
+  const parsed = await callWritingGemini({
+    contents: [{ role: "user", parts: [{ text: prompt }] }],
+    temperature: 0.15,
+    expectJson: true,
+    maxOutputTokens: 2048
+  });
+
+  const out = {};
+  if (parsed && typeof parsed === "object") {
+    list.forEach((orig, idx) => {
+      const val = parsed[String(idx)];
+      if (typeof val === "string" && val.trim()) {
+        out[orig] = val.trim();
+      }
+    });
+  }
+  return out;
+}
+
+let isNotebookBatchTranslating = false;
+
+async function translateNotebookItems(items = [], supportLang = getEffectiveContentLang()) {
+  if (isNotebookBatchTranslating || !items.length) return 0;
+  isNotebookBatchTranslating = true;
+  renderNotebook();
+  let updatedCount = 0;
+  try {
+    const batch = items.slice(0, 25);
+    const words = batch.map(v => v.palabra);
+    const resultMap = await translateNotebookTextsBatch(words, supportLang);
+    batch.forEach(v => {
+      const translated = resultMap[v.palabra];
+      if (translated && applyNotebookTranslationToItem(v, translated, supportLang)) {
+        updatedCount++;
+      }
+    });
+    if (updatedCount > 0) {
+      saveLanguageState();
+      showToast(t("nb_translate_done", { n: updatedCount }), "ok", 1800);
+    } else {
+      showToast(t("nb_translate_err"), "warn", 2000);
+    }
+  } catch (err) {
+    console.error("[Luilingo Notebook Translate]", err);
+    showToast(t("nb_translate_err"), "warn", 2000);
+  } finally {
+    isNotebookBatchTranslating = false;
+    renderNotebook();
+  }
+  return updatedCount;
+}
+
+function buildManualNotebookKey(courseLang, word = "") {
+  const lang = String(courseLang || getActiveCourseLang() || "en").slice(0, 2).toLowerCase();
+  return `manual::${lang}::${normalizeNotebookText(word)}`;
+}
+
+function findDuplicateNotebookEntry(word = "", dedupKey = "") {
+  const normWord = normalizeNotebookText(word);
+  return (state.vocabList || []).find(v =>
+    v && (
+      (dedupKey && (v.key === dedupKey || v.writeKey === dedupKey)) ||
+      (normWord && normalizeNotebookText(v.palabra) === normWord)
+    )
+  );
+}
+
+function openNotebookAddModal() {
+  if (!el.nbAddModal) return;
+  const courseCode = state.course?.idioma_codigo || "en-GB";
+  if (el.nbAddWord) el.nbAddWord.value = "";
+  if (el.nbAddMeaning) el.nbAddMeaning.value = "";
+  if (el.nbAddCategory) el.nbAddCategory.value = "";
+  if (el.nbAddToSrs) el.nbAddToSrs.checked = true;
+  if (el.btnNbAddSave) {
+    el.btnNbAddSave.disabled = false;
+    el.btnNbAddSave.textContent = t("nb_add_save");
+  }
+  syncDiacriticsBar(el.nbAddDiacriticsBar, el.nbAddWord, courseCode);
+  el.nbAddModal.classList.remove("hidden");
+  setTimeout(() => el.nbAddWord?.focus(), 60);
+}
+
+function closeNotebookAddModal() {
+  el.nbAddModal?.classList.add("hidden");
+}
+
+async function handleNotebookAddSubmit(e) {
+  e?.preventDefault();
+  const word = String(el.nbAddWord?.value || "").trim();
+  if (!word) {
+    showToast(t("nb_add_empty_err"), "warn", 1600);
+    el.nbAddWord?.focus();
+    return;
+  }
+
+  const courseLang = getActiveCourseLang();
+  const supportLang = getEffectiveContentLang();
+  const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
+  const dedupKey = buildManualNotebookKey(courseLang, word);
+
+  if (findDuplicateNotebookEntry(word, dedupKey)) {
+    showToast(t("nb_add_dup"), "info", 1700);
+    return;
+  }
+
+  let meaning = String(el.nbAddMeaning?.value || "").trim();
+  const category = String(el.nbAddCategory?.value || "").trim() || t("nb_vocab");
+  const sendToSrs = Boolean(el.nbAddToSrs?.checked);
+
+  if (el.btnNbAddSave) {
+    el.btnNbAddSave.disabled = true;
+    el.btnNbAddSave.textContent = t("nb_add_saving");
+  }
+
+  if (!meaning) {
+    try {
+      const autoMap = await translateNotebookTextsBatch([word], supportLang);
+      const autoVal = autoMap[word];
+      if (autoVal && !isPlaceholderNotebookMeaning(autoVal, word)) {
+        meaning = autoVal;
+      }
+    } catch { /* fallback limpio a traducción pendiente */ }
+  }
+
+  const hasValidMeaning = !isPlaceholderNotebookMeaning(meaning, word);
+  const entry = {
+    key: dedupKey,
+    writeKey: dedupKey,
+    idioma: state.course?.idioma_nombre || "",
+    langCode,
+    palabra: word,
+    traduccion: hasValidMeaning ? meaning : "",
+    translationLang: hasValidMeaning ? supportLang : "",
+    translations: hasValidMeaning ? { [supportLang]: meaning } : {},
+    ipa: "",
+    aprox: "",
+    categoria: category,
+    plural: "",
+    genero: "",
+    ejemplo: "",
+    ejemplo_es: "",
+    source: "manual"
+  };
+
+  state.vocabList.unshift(entry);
+
+  if (sendToSrs) {
+    const dupSrs = (state.srsCards || []).some(c => c && (c.id === dedupKey || normalizeNotebookText(c.target) === normalizeNotebookText(word)));
+    if (!dupSrs) {
+      upsertSRSCard({
+        id: dedupKey,
+        tipo: word.includes(" ") ? "frase" : "vocab",
+        langCode,
+        target: word,
+        spanish: hasValidMeaning ? meaning : t("nb_pending_label"),
+        ipa: "",
+        aprox: "",
+        ejemplo: word,
+        ejemplo_es: hasValidMeaning ? meaning : "",
+        box: 1,
+        dueNow: true
+      }, false, true);
+    }
+  }
+
+  saveLanguageState();
+  updateBadges();
+  closeNotebookAddModal();
+  renderNotebook();
+  showToast(hasValidMeaning ? t("nb_add_ok") : t("nb_add_ok_pending"), hasValidMeaning ? "ok" : "info", 1700);
+}
+
 function renderNotebook() {
   if (state.notebookTab === "vocab") {
+    const supportLang = getEffectiveContentLang();
     const boxMap = new Map();
     state.srsCards.forEach(c => boxMap.set(c.id, c.box || 1));
 
     const query = state.notebookSearch.toLowerCase().trim();
     const filtered = state.vocabList.filter(v => {
-      const glossHit = state.course?.glosario_base?.[String(v.palabra || "").toLowerCase()];
-      const locTrans = glossHit?.traduccion || trContent(v.traduccion || "");
+      const locTrans = getNotebookResolvedTranslation(v, supportLang);
       const matchesText = !query || v.palabra.toLowerCase().includes(query) || locTrans.toLowerCase().includes(query);
       if (!matchesText) return false;
       const box = boxMap.get(v.key) || 1;
@@ -7774,6 +8184,18 @@ function renderNotebook() {
       return;
     }
 
+    const pendingItems = filtered.filter(v => !getNotebookResolvedTranslation(v, supportLang));
+    const pendingBarHtml = pendingItems.length > 0
+      ? `
+        <div class="nb-pending-bar">
+          <span class="nb-pending-bar-text">${escapeHtml(t("nb_pending_banner", { n: pendingItems.length, lang: supportLang.toUpperCase() }))}</span>
+          <button id="btn-nb-translate-pending" type="button" class="pill-btn nb-pending-batch-btn" ${isNotebookBatchTranslating ? "disabled" : ""}>
+            ${escapeHtml(isNotebookBatchTranslating ? t("nb_translating_btn") : t("nb_translate_batch_btn", { n: Math.min(25, pendingItems.length) }))}
+          </button>
+        </div>
+      `
+      : "";
+
     const limit = Math.max(60, state.notebookLimit || 60);
     const visibleItems = filtered.slice(0, limit);
     const remainingCount = Math.max(0, filtered.length - visibleItems.length);
@@ -7786,13 +8208,16 @@ function renderNotebook() {
       ? `<button id="btn-nb-show-more" type="button" class="btn-secondary full-btn nb-more-btn">${escapeHtml(t("nb_show_more", { n: remainingCount }))}</button>`
       : "";
 
-    el.notebookEntries.innerHTML = drillBtnHtml + visibleItems.map(v => {
+    el.notebookEntries.innerHTML = pendingBarHtml + drillBtnHtml + visibleItems.map(v => {
       const box = boxMap.get(v.key) || 1;
       const boxCls = box >= 4 ? "b45" : box >= 2 ? "b23" : "b1";
       const showGender = getLangRules().tiene_genero !== false && !(v.langCode || "").toLowerCase().startsWith("en");
-      const glossHit = state.course?.glosario_base?.[String(v.palabra || "").toLowerCase()];
-      const displayTrans = (glossHit?.traduccion) ? glossHit.traduccion : trContent(v.traduccion);
+      const glossHit = state.course?.glosario_base?.[normalizeNotebookText(v.palabra)];
+      const displayTrans = getNotebookResolvedTranslation(v, supportLang);
+      const isPending = !displayTrans;
       const displayEjemploEs = (glossHit?.ejemplo_es) ? glossHit.ejemplo_es : trContent(v.ejemplo_es || "");
+      const showExample = shouldShowNotebookExample(v, displayTrans, displayEjemploEs);
+      const showTranslateBtn = isPending || isUserSavedNotebookEntry(v);
       return `
         <div class="acc-item">
           <div class="acc-header">
@@ -7801,7 +8226,7 @@ function renderNotebook() {
                 <span class="acc-main">${escapeHtml(v.palabra)}</span>
                 <span class="box-pill ${boxCls}">${escapeHtml(t("box_label", { n: box }))} ${renderBoxMeter(box)}</span>
               </div>
-              <span class="acc-sub">${escapeHtml(displayTrans)}</span>
+              <span class="acc-sub ${isPending ? "is-pending" : ""}">${escapeHtml(isPending ? t("nb_pending_label") : displayTrans)}</span>
             </div>
             <div class="acc-right"><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.palabra)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button><span class="acc-chevron">${icon("chevron_down", "ui-icon-sm")}</span></div>
           </div>
@@ -7813,11 +8238,25 @@ function renderNotebook() {
               ${v.ipa ? `<span class="ipa-code">${escapeHtml(v.ipa)}</span>` : ""}
               ${v.aprox ? `<span class="aprox-sound">"${escapeHtml(v.aprox)}"</span>` : ""}
             </div>
-            ${v.ejemplo ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(displayEjemploEs)}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
+            ${showExample ? `<div class="acc-example"><div><strong>${escapeHtml(v.ejemplo)}</strong><small>${escapeHtml(displayEjemploEs)}</small></div><button type="button" class="btn-audio-mini" data-speak="${escapeHtml(v.ejemplo)}" data-lang="${escapeHtml(v.langCode)}" aria-label="${escapeHtml(t("btn_listen"))}">${icon("speaker", "ui-icon-sm")}</button></div>` : ""}
+            ${showTranslateBtn ? `<div class="nb-item-actions"><button type="button" class="nb-item-translate-btn" data-nb-translate-key="${escapeHtml(v.key)}" ${isNotebookBatchTranslating ? "disabled" : ""}>${escapeHtml(isNotebookBatchTranslating ? t("nb_translating_btn") : t("nb_translate_one_btn", { lang: supportLang.toUpperCase() }))}</button></div>` : ""}
           </div>
         </div>
       `;
     }).join("") + moreBtnHtml;
+
+    document.getElementById("btn-nb-translate-pending")?.addEventListener("click", () => {
+      translateNotebookItems(pendingItems, supportLang);
+    });
+
+    el.notebookEntries.querySelectorAll("[data-nb-translate-key]").forEach(btn => {
+      btn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        const itemKey = btn.dataset.nbTranslateKey;
+        const targetItem = state.vocabList.find(v => v && v.key === itemKey);
+        if (targetItem) translateNotebookItems([targetItem], supportLang);
+      });
+    });
 
     document.getElementById("btn-nb-show-more")?.addEventListener("click", () => {
       state.notebookLimit = (state.notebookLimit || 60) + 60;
@@ -7836,7 +8275,7 @@ function renderNotebook() {
         else exercises.push(makeOidoFromVocab(v, allKnown));
       });
       slice.slice(0, 3).forEach(v => {
-        exercises.push(makeSentenceProduction({ objetivo: v.palabra, es: v.traduccion }));
+        exercises.push(makeSentenceProduction({ objetivo: v.palabra, es: getNotebookResolvedTranslation(v, supportLang) || v.traduccion }));
       });
       startNotebookMiniDrill(t("filter_weak"), exercises.filter(isValidExercise));
     });
@@ -7924,6 +8363,10 @@ function closeTopModal(allowConfirm = true) {
     if (allowConfirm) document.getElementById("btn-confirm-cancel")?.click();
     return true;
   }
+  if (el.nbAddModal && !el.nbAddModal.classList.contains("hidden")) {
+    closeNotebookAddModal();
+    return true;
+  }
   if (el.courseSwitcherModal && !el.courseSwitcherModal.classList.contains("hidden")) {
     el.courseSwitcherModal.classList.add("hidden");
     return true;
@@ -7943,6 +8386,7 @@ function isAnyModalOpen() {
   const confirmModal = document.getElementById("confirm-modal");
   return Boolean(
     (confirmModal && !confirmModal.classList.contains("hidden")) ||
+    (el.nbAddModal && !el.nbAddModal.classList.contains("hidden")) ||
     (el.courseSwitcherModal && !el.courseSwitcherModal.classList.contains("hidden")) ||
     (el.guideModal && !el.guideModal.classList.contains("hidden")) ||
     (el.aiModal && !el.aiModal.classList.contains("hidden"))
@@ -7952,6 +8396,12 @@ function isAnyModalOpen() {
 // === EVENTOS ===
 let nbSearchDebounceId = 0;
 function setupEventListeners() {
+  el.btnNbAdd?.addEventListener("click", openNotebookAddModal);
+  el.btnCloseNbAdd?.addEventListener("click", closeNotebookAddModal);
+  el.nbAddModal?.addEventListener("click", (e) => {
+    if (e.target === el.nbAddModal) closeNotebookAddModal();
+  });
+  el.nbAddForm?.addEventListener("submit", handleNotebookAddSubmit);
   window.addEventListener("resize", () => {
     const currentWidth = window.innerWidth;
     if (currentWidth === lastViewportWidth) return;
@@ -9102,6 +9552,7 @@ function isWritingCorrectionInSRS(dedupKey) {
 function saveWritingCorrectionToNotebook(corr) {
   if (!corr) return { added: false, key: "" };
   const courseLang = getActiveCourseLang();
+  const supportLang = getEffectiveContentLang();
   const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
   const dedupKey = buildWritingCorrectionKey(courseLang, corr.original, corr.fixed);
 
@@ -9114,21 +9565,26 @@ function saveWritingCorrectionToNotebook(corr) {
   if (!targetPhrase) return { added: false, key: dedupKey };
 
   const catMeta = getWritingCategoryMeta(corr.category);
-  const meaning = (corr.explanation || corr.original || "").trim();
+  const rawMeaning = (corr.explanation || "").trim();
+  const hasRealMeaning = !isPlaceholderNotebookMeaning(rawMeaning, targetPhrase);
+  const origDiffers = Boolean(corr.original && normalizeNotebookText(corr.original) !== normalizeNotebookText(targetPhrase));
+
   state.vocabList.unshift({
     key: dedupKey,
     writeKey: dedupKey,
     idioma: state.course?.idioma_nombre || "",
     langCode,
     palabra: targetPhrase,
-    traduccion: meaning,
+    traduccion: hasRealMeaning ? rawMeaning : "",
+    translationLang: hasRealMeaning ? supportLang : "",
+    translations: hasRealMeaning ? { [supportLang]: rawMeaning } : {},
     ipa: "",
     aprox: "",
     categoria: catMeta.label,
     plural: "",
     genero: "",
-    ejemplo: targetPhrase,
-    ejemplo_es: corr.original ? `${corr.original} → ${meaning}` : meaning,
+    ejemplo: origDiffers ? corr.original.trim() : "",
+    ejemplo_es: (origDiffers && hasRealMeaning) ? rawMeaning : "",
     source: "writing"
   });
 
@@ -9953,6 +10409,7 @@ function buildTalkPhraseKey(courseLang, text = "") {
 function saveTalkPhraseToNotebook(turn) {
   if (!turn || !turn.text) return { added: false, key: "" };
   const courseLang = getActiveCourseLang();
+  const supportLang = getEffectiveContentLang();
   const langCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
   const targetPhrase = String(turn.text || "").trim();
   const dedupKey = buildTalkPhraseKey(courseLang, targetPhrase);
@@ -9962,21 +10419,24 @@ function saveTalkPhraseToNotebook(turn) {
     return { added: false, key: dedupKey };
   }
 
-  const meaning = String(turn.translation || "").trim() || t("tab_talk");
+  const rawMeaning = String(turn.translation || "").trim();
+  const hasRealMeaning = !isPlaceholderNotebookMeaning(rawMeaning, targetPhrase);
   state.vocabList.unshift({
     key: dedupKey,
     writeKey: dedupKey,
     idioma: state.course?.idioma_nombre || "",
     langCode,
     palabra: targetPhrase,
-    traduccion: meaning,
+    traduccion: hasRealMeaning ? rawMeaning : "",
+    translationLang: hasRealMeaning ? supportLang : "",
+    translations: hasRealMeaning ? { [supportLang]: rawMeaning } : {},
     ipa: "",
     aprox: "",
     categoria: t("tab_talk"),
     plural: "",
     genero: "",
-    ejemplo: targetPhrase,
-    ejemplo_es: meaning,
+    ejemplo: "",
+    ejemplo_es: "",
     source: "talk"
   });
 

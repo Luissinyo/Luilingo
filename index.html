@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" />
-  <link rel="stylesheet" href="styles.css?v=63" />
+  <link rel="stylesheet" href="styles.css?v=65" />
 </head>
 <body data-active-tab="path-view">
   <header class="topbar">
@@ -362,10 +362,13 @@
       <div id="nb-immersion-bar" class="immersion-bar hidden">
         <button id="btn-immersion-lang-nb" class="pill-btn immersion-badge-btn" type="button"></button>
       </div>
-      <div class="nb-subtabs">
-        <button class="nb-tab-btn active" type="button" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
-        <button class="nb-tab-btn" type="button" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
-        <button class="nb-tab-btn" type="button" data-nbtab="connectors" data-i18n="nb_connectors">Conectores</button>
+      <div class="nb-header-row">
+        <div class="nb-subtabs">
+          <button class="nb-tab-btn active" type="button" data-nbtab="vocab" data-i18n="nb_vocab">Vocabulario</button>
+          <button class="nb-tab-btn" type="button" data-nbtab="grammar" data-i18n="nb_grammar">Verbos y Reglas</button>
+          <button class="nb-tab-btn" type="button" data-nbtab="connectors" data-i18n="nb_connectors">Conectores</button>
+        </div>
+        <button id="btn-nb-add" class="pill-btn nb-add-btn" type="button" data-i18n="nb_add_btn">+ Añadir</button>
       </div>
 
       <div id="nb-search-wrapper" class="nb-search-wrapper">
@@ -754,6 +757,42 @@
     </div>
   </div>
 
-  <script src="app.js?v=64"></script>
+  <!-- MODAL: AÑADIR PALABRA O FRASE MANUAL AL CUADERNO -->
+  <div id="nb-add-modal" class="modal modal-sheet hidden" role="dialog" aria-modal="true" aria-labelledby="nb-add-modal-title">
+    <div class="modal-content">
+      <div class="sheet-grabber" aria-hidden="true"></div>
+      <div class="modal-header">
+        <h3 id="nb-add-modal-title" data-i18n="nb_add_modal_title">Añadir al Cuaderno</h3>
+        <button id="btn-close-nb-add" class="btn-close" type="button" aria-label="Cerrar" data-i18n-aria="btn_close">
+          <svg class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <form id="nb-add-form" class="nb-add-form" novalidate>
+        <div class="nb-form-field">
+          <label for="nb-add-word" data-i18n="nb_add_word_label">Palabra o frase</label>
+          <div id="nb-add-diacritics-bar" class="diacritics-bar hidden" role="toolbar"></div>
+          <input type="text" id="nb-add-word" class="nb-form-input" autocomplete="off" autocorrect="off" spellcheck="false" required placeholder="Ej. Estoy despierto" data-i18n-placeholder="nb_add_word_ph" />
+        </div>
+        <div class="nb-form-field">
+          <label for="nb-add-meaning" data-i18n="nb_add_meaning_label">Traducción / significado (opcional)</label>
+          <input type="text" id="nb-add-meaning" class="nb-form-input" autocomplete="off" placeholder="Déjalo vacío para traducir automáticamente" data-i18n-placeholder="nb_add_meaning_ph" />
+          <span class="nb-form-hint" data-i18n="nb_add_meaning_hint">Si lo dejas vacío, se traducirá al idioma de apoyo activo.</span>
+        </div>
+        <div class="nb-form-field">
+          <label for="nb-add-category" data-i18n="nb_add_cat_label">Categoría / etiqueta (opcional)</label>
+          <input type="text" id="nb-add-category" class="nb-form-input" autocomplete="off" placeholder="Vocabulario, Frase, Verbo..." data-i18n-placeholder="nb_add_cat_ph" />
+        </div>
+        <label class="nb-checkbox-row" for="nb-add-to-srs">
+          <input type="checkbox" id="nb-add-to-srs" checked />
+          <span data-i18n="nb_add_to_srs">Enviar también a Repaso</span>
+        </label>
+        <button id="btn-nb-add-save" class="btn-primary full-btn" type="submit" data-i18n="nb_add_save">Guardar</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js?v=65"></script>
 </body>
 </html>
