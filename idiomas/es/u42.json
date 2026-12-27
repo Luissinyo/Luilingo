@@ -1,0 +1,745 @@
+{
+  "id": "es-u42",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 42: Introduction to Present Subjunctive (Wishes)",
+  "titulo_i18n": {
+    "en": "Unit 42: Introduction to Present Subjunctive (Wishes)",
+    "es": "Unidad 42: Introducción al Presente de Subjuntivo (Deseos)",
+    "fr": "Unité 42 : Introduction au subjonctif présent (Souhaits)",
+    "cs": "Jednotka 42: Úvod do přítomného subjunktyvu (Přání)"
+  },
+  "descripcion": "Master expressions of desire and hope using 'querer que', 'esperar que', and 'ojalá'.",
+  "descripcion_i18n": {
+    "en": "Master expressions of desire and hope using 'querer que', 'esperar que', and 'ojalá'.",
+    "es": "Domina expresiones de deseo y esperanza usando querer que, esperar que y ojalá.",
+    "fr": "Maîtrisez l'expression des souhaits avec querer que, esperar que et ojalá.",
+    "cs": "Zvládněte vyjadřování přání a naděje pomocí querer que, esperar que a ojalá."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "The present subjunctive is triggered when a main clause expresses a wish, hope, or influence (e.g., quiero que, espero que) affecting a different subject in the dependent clause, often linked by 'que'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing direct wishes with 'Querer que'",
+        "formula": "Querer (conjugated) + que + Subject 2 + Subjunctive verb",
+        "ejemplos": [
+          "Quiero que vengas pronto. (I want you to come soon.)",
+          "Quieren que hablemos mañana. (They want us to speak tomorrow.)"
+        ],
+        "excepcion": "If there is only one subject, use the infinitive instead of 'que + subjunctive' (e.g., 'Quiero viajar')."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing hope and expectations with 'Esperar que'",
+        "formula": "Esperar (conjugated) + que + Subject 2 + Subjunctive verb",
+        "ejemplos": [
+          "Espero que tengas un buen viaje. (I hope you have a good trip.)",
+          "Esperamos que aprueben el examen. (We hope they pass the exam.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expressing yearning with 'Ojalá' (God willing / I hope)",
+        "formula": "Ojalá + Subjunctive (que is optional)",
+        "ejemplos": [
+          "Ojalá haga buen tiempo mañana. (I hope the weather is nice tomorrow.)",
+          "Ojalá comprendas mi decisión. (I hope you understand my decision.)"
+        ],
+        "excepcion": "'Ojalá' can be followed directly by the subjunctive without 'que'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ojalá",
+        "funcion": "Expressing ardent hope or desire",
+        "uso": "Ojalá llueva esta tarde para regar las plantas."
+      },
+      {
+        "palabra": "quizá",
+        "funcion": "Expressing possibility",
+        "uso": "Quizá alcancemos la meta antes del anochecer."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "desear",
+      "traduccion": "to desire / to wish",
+      "tiempo": "Present Subjunctive",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "desee",
+          "ejemplo": "Espero que tú desees el éxito tanto como yo.",
+          "ejemplo_es": "I hope that you desire success as much as I do."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "desees",
+          "ejemplo": "No quiero que desees cambiar de opinión ahora.",
+          "ejemplo_es": "I don't want you to wish to change your mind now."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "desee",
+          "ejemplo": "Ojalá el director desee aprobar nuestro proyecto.",
+          "ejemplo_es": "I hope the director wishes to approve our project."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "deseemos",
+          "ejemplo": "Es necesario que deseemos mejorar cada día.",
+          "ejemplo_es": "It is necessary that we wish to improve every day."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "deseen",
+          "ejemplo": "Quiero que todos deseen participar en la feria.",
+          "ejemplo_es": "I want everyone to wish to participate in the fair."
+        }
+      ]
+    },
+    {
+      "infinitivo": "preferir",
+      "traduccion": "to prefer",
+      "tiempo": "Present Subjunctive",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "prefiera",
+          "ejemplo": "Dudo que tú prefieras trabajar en este turno.",
+          "ejemplo_es": "I doubt that you prefer to work on this shift."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "prefieras",
+          "ejemplo": "Espero que prefieras descansar este fin de semana.",
+          "ejemplo_es": "I hope you prefer to rest this weekend."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "prefiera",
+          "ejemplo": "Ojalá el cliente prefiera la opción ecológica.",
+          "ejemplo_es": "I hope the customer prefers the ecological option."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "prefiramos",
+          "ejemplo": "Buscan que nosotros prefiramos su marca local.",
+          "ejemplo_es": "They want us to prefer their local brand."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "prefieran",
+          "ejemplo": "Exijo que los empleados prefieran la puntualidad.",
+          "ejemplo_es": "I demand that the employees prefer punctuality."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "el anochecer",
+      "traduccion": "nightfall / dusk",
+      "ipa": "/el anoteˈθer/",
+      "aprox": "el ah-no-teh-SAIR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los anocheceres",
+      "ejemplo": "El anochecer es el momento más tranquilo del día.",
+      "ejemplo_es": "Nightfall is the quietest time of the day."
+    },
+    {
+      "palabra": "el éxito",
+      "traduccion": "success",
+      "ipa": "/el ˈeksito/",
+      "aprox": "el EK-see-to",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los éxitos",
+      "ejemplo": "Quiero que alcances el éxito en tu carrera.",
+      "ejemplo_es": "I want you to achieve success in your career."
+    },
+    {
+      "palabra": "la meta",
+      "traduccion": "goal / target",
+      "ipa": "/la ˈmeta/",
+      "aprox": "lah MEH-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las metas",
+      "ejemplo": "Ojalá cumplamos la meta establecida este mes.",
+      "ejemplo_es": "I hope we meet the established goal this month."
+    },
+    {
+      "palabra": "la paciencia",
+      "traduccion": "patience",
+      "ipa": "/la paˈsjensja/",
+      "aprox": "lah pah-SYEN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "",
+      "ejemplo": "La paciencia es fundamental para aprender un nuevo idioma.",
+      "ejemplo_es": "Patience is essential to learn a new language."
+    },
+    {
+      "palabra": "lograr",
+      "traduccion": "to achieve / to attain",
+      "ipa": "/loˈɣɾaɾ/",
+      "aprox": "lo-GRAIR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Espero lograr mis metas este año.",
+      "ejemplo_es": "I hope to achieve my goals this year."
+    },
+    {
+      "palabra": "apoyar",
+      "traduccion": "/a.poˈjaɾ/",
+      "ipa": "/a.poˈjaɾ/",
+      "aprox": "ah-po-YAIR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero apoyar a mi equipo en la final.",
+      "ejemplo_es": "I want to support my team in the final."
+    },
+    {
+      "palabra": "sorprender",
+      "traduccion": "to surprise",
+      "ipa": "/soɾpɾenˈdeɾ/",
+      "aprox": "sor-pren-DAIR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a sorprender a mis padres hoy.",
+      "ejemplo_es": "I am going to surprise my parents today."
+    },
+    {
+      "palabra": "valioso",
+      "traduccion": "valuable",
+      "ipa": "/baˈljoso/",
+      "aprox": "bah-LYOH-so",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "valiosos",
+      "ejemplo": "Encuentro un objeto muy valioso en la oficina.",
+      "ejemplo_es": "I find a very valuable object in the office."
+    },
+    {
+      "palabra": "sincero",
+      "traduccion": "sincere",
+      "ipa": "/sinˈseɾo/",
+      "aprox": "sin-SEH-ro",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "sinceros",
+      "ejemplo": "Busco un amigo sincero y leal.",
+      "ejemplo_es": "I look for a sincere and loyal friend."
+    },
+    {
+      "palabra": "frecuente",
+      "traduccion": "frequent",
+      "ipa": "/fɾeˈkwente/",
+      "aprox": "freh-KWEN-teh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "frecuentes",
+      "ejemplo": "Notamos un error frecuente en el informe.",
+      "ejemplo_es": "We notice a frequent error in the report."
+    },
+    {
+      "palabra": "ojalá",
+      "traduccion": "God willing / I hope",
+      "ipa": "/oxaˈla/",
+      "aprox": "oh-hah-LAH",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Ojalá haga buen tiempo mañana.",
+      "ejemplo_es": "I hope the weather is nice tomorrow."
+    },
+    {
+      "palabra": "mediante",
+      "traduccion": "by means of / through",
+      "ipa": "/meˈdjante/",
+      "aprox": "meh-DYAN-teh",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Enviamos el paquete mediante un servicio express.",
+      "ejemplo_es": "We send the package through an express service."
+    },
+    {
+      "palabra": "además",
+      "traduccion": "furthermore / besides",
+      "ipa": "/aðeˈmas/",
+      "aprox": "ah-deh-MAHS",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Además, necesitamos comprar más material.",
+      "ejemplo_es": "Furthermore, we need to buy more material."
+    },
+    {
+      "palabra": "a menos que",
+      "traduccion": "unless",
+      "ipa": "/a ˈmenos ke/",
+      "aprox": "ah MEH-nos keh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Iremos al parque a menos que llueva.",
+      "ejemplo_es": "We will go to the park unless it rains."
+    }
+  ],
+  "glosario_extra": {
+    "regresar": {
+      "traduccion": "to return",
+      "ipa": "/reɣɾeˈsaɾ/",
+      "aprox": "reh-greh-SAIR"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Quiero que regreses antes del anochecer.",
+      "es": "I want you to return before nightfall.",
+      "es_alt": [
+        "I want you to come back before dusk."
+      ],
+      "nota": "Uses querer que + subjunctive (regreses).",
+      "nativa": "Quiero que vuelvas antes de que oscurezca.",
+      "nativa_es": "I want you to be back before it gets dark."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero que alcances el éxito.",
+      "es": "I want you to achieve success.",
+      "es_alt": [
+        "I want you to reach success."
+      ],
+      "nota": "Direct wish for another person.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero que valores el esfuerzo.",
+      "es": "I want you to value the effort.",
+      "es_alt": [
+        "I want you to appreciate the effort."
+      ],
+      "nota": "Valores is present subjunctive of valorar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero que tengas paciencia.",
+      "es": "I want you to have patience.",
+      "es_alt": [
+        "I need you to be patient."
+      ],
+      "nota": "Tengas is the subjunctive form of tener.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero que sigas mi consejo.",
+      "es": "I want you to follow my advice.",
+      "es_alt": [
+        "I wish you would follow my advice."
+      ],
+      "nota": "Sigas is subjunctive of seguir.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Espero que cumplas la meta.",
+      "es": "I hope you meet the goal.",
+      "es_alt": [
+        "I hope you achieve the target."
+      ],
+      "nota": "Esperar que + subjunctive (cumplas).",
+      "nativa": "Ojalá cumplas la meta.",
+      "nativa_es": "Hopefully you meet the goal."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Espero que termines el proyecto.",
+      "es": "I hope you finish the project.",
+      "es_alt": [
+        "I hope you get the project done."
+      ],
+      "nota": "Termines is subjunctive of terminar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Espero lograr mis metas este año.",
+      "es": "I hope to achieve my goals this year.",
+      "es_alt": [
+        "I hope to attain my targets this year."
+      ],
+      "nota": "Same subject uses infinitive (lograr) instead of subjunctive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Espero apoyar a mi equipo.",
+      "es": "I hope to support my team.",
+      "es_alt": [
+        "I expect to back my team."
+      ],
+      "nota": "Infinitive after esperar because subjects match.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Espero resolver este problema.",
+      "es": "I hope to solve this problem.",
+      "es_alt": [
+        "I hope to resolve this issue."
+      ],
+      "nota": "Infinitive structure.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ojalá haga buen tiempo mañana.",
+      "es": "I hope the weather is nice tomorrow.",
+      "es_alt": [
+        "God willing the weather will be good tomorrow."
+      ],
+      "nota": "Ojalá + subjunctive (haga).",
+      "nativa": "Ojalá que haga buen tiempo.",
+      "nativa_es": "Hopefully the weather is nice."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quizá lleguemos tarde a la reunión.",
+      "es": "Perhaps we will arrive late to the meeting.",
+      "es_alt": [
+        "Maybe we'll be late for the meeting."
+      ],
+      "nota": "Quizá triggers subjunctive in formal contexts.",
+      "nativa": "Tal vez lleguemos tarde.",
+      "nativa_es": "Maybe we'll arrive late."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Iremos al parque a menos que llueva.",
+      "es": "We will go to the park unless it rains.",
+      "es_alt": [
+        "We'll go to the park unless it's raining."
+      ],
+      "nota": "'A menos que' always triggers subjunctive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Busco un amigo sincero y leal.",
+      "es": "I look for a sincere and loyal friend.",
+      "es_alt": [
+        "I'm searching for a sincere and loyal friend."
+      ],
+      "nota": "Indefinite antecedent with indicative if certain, subjunctive if hypothetical.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Además, necesitamos comprar más material.",
+      "es": "Furthermore, we need to buy more material.",
+      "es_alt": [
+        "Besides, we need to buy more supplies."
+      ],
+      "nota": "Connector además introducing a supporting point.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Trabajamos durante toda la noche.",
+      "es": "We work during the entire night.",
+      "es_alt": [
+        "We work all through the night."
+      ],
+      "nota": "Preposition durante indicating duration.",
+      "nativa": "Curramos toda la noche.",
+      "nativa_es": "We busted our chops all night."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para tú ('you want')",
+      "frase_con_hueco": "Quiero que tú ___ (venir) temprano.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "vengas",
+      "solucion": "Quiero que tú vengas temprano.",
+      "solucion_es": "I want you to come early.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem-changing verb in subjunctive (e -> ie)."
+    },
+    {
+      "prompt": "Conjuga para él ('he hopes')",
+      "frase_con_hueco": "Espero que él ___ (tener) suerte.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "tenga",
+      "solucion": "Espero que él tenga suerte.",
+      "solucion_es": "I hope he has luck.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular subjunctive form based on 'tengo'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we speak')",
+      "frase_con_hueco": "Ojalá que nosotros ___ (hablar) pronto.",
+      "infinitivo": "hablar",
+      "palabra_objetivo": "hablemos",
+      "solucion": "Ojalá que nosotros hablemos pronto.",
+      "solucion_es": "I hope we speak soon.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar subjunctive ending (-emos)."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they do')",
+      "frase_con_hueco": "Quieren que ellos ___ (hacer) el trabajo.",
+      "infinitivo": "hacer",
+      "palabra_objetivo": "hagan",
+      "solucion": "Quieren que ellos hagan el trabajo.",
+      "solucion_es": "They want them to do the work.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular subjunctive stem based on 'hago'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you understand')",
+      "frase_con_hueco": "Espero que tú ___ (comprender) la lección.",
+      "infinitivo": "comprender",
+      "palabra_objetivo": "comprendas",
+      "solucion": "Espero que tú comprendas la lección.",
+      "solucion_es": "I hope you understand the lesson.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -er subjunctive ending (-as)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Quiero que vengas mañana.",
+      "orden": "Change the subject from tú to nosotros.",
+      "etiqueta": "Tú → Nosotros",
+      "solucion": "Quiero que vengamos mañana.",
+      "solucion_es": "I want us to come tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Subjunctive changes to vengamos for nosotros.",
+      "version_nativa": "Quiero que vengamos mañana.",
+      "version_nativa_es": "I want us to come tomorrow."
+    },
+    {
+      "base": "Espero que tengas éxito.",
+      "orden": "Change to plural ustedes.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Espero que tengáis éxito.",
+      "solucion_es": "I hope you all have success.",
+      "soluciones_alternativas": [
+        "Espero que tengan éxito."
+      ],
+      "nota_gramatical": "Tengáis (Spain) or tengan (Latin America).",
+      "version_nativa": "Espero que tengan éxito.",
+      "version_nativa_es": "I hope you all have success."
+    },
+    {
+      "base": "Ojalá llueva esta tarde.",
+      "orden": "Make the sentence negative.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Ojalá no llueva esta tarde.",
+      "solucion_es": "I hope it doesn't rain this afternoon.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' immediately before the subjunctive verb.",
+      "version_nativa": "Ojalá que no llueva esta tarde.",
+      "version_nativa_es": "Hopefully it won't rain this afternoon."
+    },
+    {
+      "base": "Quiero que estudies.",
+      "orden": "Change the verb to 'trabajar'.",
+      "etiqueta": "Substitución de verbo",
+      "solucion": "Quiero que trabajes.",
+      "solucion_es": "I want you to work.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Maintains the same second person singular subjunctive.",
+      "version_nativa": "Quiero que trabajes.",
+      "version_nativa_es": "I want you to work."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I want you to speak (hablar)",
+          "pista_es": "tú form",
+          "solucion": "Quiero que hables",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "I want us to speak",
+          "pista_es": "nosotros form",
+          "solucion": "Quiero que hablemos",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "I hope we speak",
+          "pista_es": "change verb to esperar",
+          "solucion": "Espero que hablemos",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Hopefully we speak",
+          "pista_es": "change to ojalá",
+          "solucion": "Ojalá hablemos",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Expressing wishes and hopes for a shared project with a colleague.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Express what you want your colleague to do.",
+        "keywords": [
+          "quiero que",
+          "proyecto"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Share your hopes for the upcoming success.",
+        "keywords": [
+          "espero que",
+          "éxito"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Use ojalá to wish for good weather or timing.",
+        "keywords": [
+          "ojalá",
+          "anochecer"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué esperas de nuestro nuevo proyecto este mes?",
+    "turnos_locales": [
+      "Espero que alcancemos todas las metas antes del anochecer.",
+      "Quiero que todo el equipo apoye el esfuerzo común.",
+      "¡Ojalá logremos un gran éxito juntos!"
+    ],
+    "ejemplo_nativo": "Espero que alcancemos todas las metas antes del anochecer y que el equipo apoye el esfuerzo.",
+    "ejemplo_nativo_es": "I hope we reach all the goals before nightfall and that the team supports the effort."
+  },
+  "nodos": [
+    {
+      "id": "es-u42-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u42-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u42-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u42-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u42-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Expressing wishes and hopes for a shared project with a colleague.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Express what you want your colleague to do.",
+            "keywords": [
+              "quiero que",
+              "proyecto"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Share your hopes for the upcoming success.",
+            "keywords": [
+              "espero que",
+              "éxito"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Use ojalá to wish for good weather or timing.",
+            "keywords": [
+              "ojalá",
+              "anochecer"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué esperas de nuestro nuevo proyecto este mes?",
+        "turnos_locales": [
+          "Espero que alcancemos todas las metas antes del anochecer.",
+          "Quiero que todo el equipo apoye el esfuerzo común.",
+          "¡Ojalá logremos un gran éxito juntos!"
+        ],
+        "ejemplo_nativo": "Espero que alcancemos todas las metas antes del anochecer y que el equipo apoye el esfuerzo.",
+        "ejemplo_nativo_es": "I hope we reach all the goals before nightfall and that the team supports the effort."
+      }
+    }
+  ]
+}

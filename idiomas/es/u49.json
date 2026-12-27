@@ -1,0 +1,802 @@
+{
+  "id": "es-u49",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 49: Logical Connectors: Cause & Consequence",
+  "titulo_i18n": {
+    "en": "Unit 49: Logical Connectors: Cause & Consequence",
+    "es": "Unidad 49: Conectores lógicos: Causa y consecuencia",
+    "fr": "Unité 49 : Connecteurs logiques : Cause et conséquence",
+    "cs": "Jednotka 49: Logické spojky: Příčina a důsledek"
+  },
+  "descripcion": "Master cause and consequence connectors for nuanced arguments.",
+  "descripcion_i18n": {
+    "en": "Master cause and consequence connectors for nuanced arguments.",
+    "es": "Domina los conectores de causa y consecuencia para argumentos matizados.",
+    "fr": "Maîtrisez les connecteurs de cause et de conséquence pour des arguments nuancés.",
+    "cs": "Zvládněte spojky příčiny a důsledku pro strukturované argumenty."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Use 'ya que' and 'puesto que' to introduce known causes and background explanations. Use 'por eso', 'así que', and 'por lo tanto' to state direct consequences and logical conclusions in speech and writing.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Explaining causes with 'ya que'",
+        "formula": "Main clause + ya que + known cause",
+        "ejemplos": [
+          "No voy, ya que estoy cansado. (I'm not going, since I'm tired.)",
+          "Aprueba, ya que estudia mucho. (He passes, given that he studies a lot.)"
+        ],
+        "excepcion": "Ya que is interchangeable with puesto que in most formal contexts."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Stating consequences with 'por eso' and 'así que'",
+        "formula": "Cause + por eso / así que + consequence",
+        "ejemplos": [
+          "Llueve, por eso no salgo. (It's raining, that's why I'm not going out.)",
+          "Tengo prisa, así que voy corriendo. (I'm in a hurry, so I'm running.)"
+        ],
+        "excepcion": "Así que is slightly more conversational than por lo tanto."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Formal deduction with 'por lo tanto'",
+        "formula": "Argument + por lo tanto + formal conclusion",
+        "ejemplos": [
+          "Faltan datos, por lo tanto cancelamos. (Data is missing, therefore we cancel.)",
+          "Es culpable, por lo tanto paga multa. (He is guilty, therefore he pays a fine.)"
+        ],
+        "excepcion": "Por lo tanto frequently starts a new sentence in formal registers."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ya que",
+        "funcion": "since / given that",
+        "uso": "No salgo ya que llueve."
+      },
+      {
+        "palabra": "puesto que",
+        "funcion": "seeing that / inasmuch as",
+        "uso": "Puesto que sabes, explícalo."
+      },
+      {
+        "palabra": "por eso",
+        "funcion": "that's why",
+        "uso": "Tengo frío, por eso abrigo."
+      },
+      {
+        "palabra": "así que",
+        "funcion": "so",
+        "uso": "Es tarde, así que salgo."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "Ganamos, por lo tanto celebramos."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "demostrar",
+      "traduccion": "to demonstrate / to prove",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "demuestro",
+          "ejemplo": "Demuestro mi talento cada día.",
+          "ejemplo_es": "I demonstrate my talent every day."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "demuestras",
+          "ejemplo": "Demuestras interés por el proyecto.",
+          "ejemplo_es": "You demonstrate interest in the project."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "demuestra",
+          "ejemplo": "Demuestra paciencia con los clientes.",
+          "ejemplo_es": "He demonstrates patience with customers."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "demostramos",
+          "ejemplo": "Demostramos unidad ante la crisis.",
+          "ejemplo_es": "We demonstrate unity in the face of the crisis."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "demostráis",
+          "ejemplo": "Demostráis valentía en la prueba.",
+          "ejemplo_es": "You all demonstrate courage in the test."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "demuestran",
+          "ejemplo": "Demuestran profesionalidad en su trabajo.",
+          "ejemplo_es": "They demonstrate professionalism in their work."
+        }
+      ]
+    },
+    {
+      "infinitivo": "justificar",
+      "traduccion": "to justify",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "justifico",
+          "ejemplo": "Justifico mi ausencia con un papel.",
+          "ejemplo_es": "I justify my absence with a document."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "justificas",
+          "ejemplo": "Justificas tus errores con excusas.",
+          "ejemplo_es": "You justify your mistakes with excuses."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "justifica",
+          "ejemplo": "Justifica su retraso con el tráfico.",
+          "ejemplo_es": "He justifies his delay with traffic."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "justificamos",
+          "ejemplo": "Justificamos el gasto con facturas.",
+          "ejemplo_es": "We justify the expense with invoices."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "justificáis",
+          "ejemplo": "Justificáis la decisión en el pleno.",
+          "ejemplo_es": "You all justify the decision in the plenary session."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "justifican",
+          "ejemplo": "Justifican el cambio con razones válidas.",
+          "ejemplo_es": "They justify the change with valid reasons."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "ya que",
+      "traduccion": "since",
+      "ipa": "/ˈʝa ke/",
+      "aprox": "yah keh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No voy ya que llueve mucho hoy.",
+      "ejemplo_es": "I am not going since it is raining a lot today."
+    },
+    {
+      "palabra": "puesto que",
+      "traduccion": "given that",
+      "ipa": "/ˈpwes.to ke/",
+      "aprox": "pwes-toh keh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Acepto puesto que es justa la oferta.",
+      "ejemplo_es": "I accept given that the offer is fair."
+    },
+    {
+      "palabra": "por eso",
+      "traduccion": "that's why",
+      "ipa": "/poɾ ˈe.so/",
+      "aprox": "por eh-so",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tengo frío, por eso cierro la ventana.",
+      "ejemplo_es": "I am cold, that's why I am closing the window."
+    },
+    {
+      "palabra": "así que",
+      "traduccion": "so",
+      "ipa": "/aˈsi ke/",
+      "aprox": "ah-see keh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Es tarde, así que salgo ahora mismo.",
+      "ejemplo_es": "It is late, so I am leaving right now."
+    },
+    {
+      "palabra": "por lo tanto",
+      "traduccion": "therefore",
+      "ipa": "/poɾ lo ˈtan.to/",
+      "aprox": "por lo tan-toh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Faltan pruebas, por lo tanto suspendemos.",
+      "ejemplo_es": "Evidence is missing, therefore we suspend."
+    },
+    {
+      "palabra": "consecuencia",
+      "traduccion": "consequence",
+      "ipa": "/kon.seˈkwen.sja/",
+      "aprox": "kon-seh-kwen-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "consecuencias",
+      "ejemplo": "Asumo cada consecuencia de mis actos.",
+      "ejemplo_es": "I assume every consequence of my actions."
+    },
+    {
+      "palabra": "origen",
+      "traduccion": "origin",
+      "ipa": "/oˈɾi.xen/",
+      "aprox": "oh-ree-hen",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "orígenes",
+      "ejemplo": "Investigo el origen exacto del problema.",
+      "ejemplo_es": "I investigate the exact origin of the problem."
+    },
+    {
+      "palabra": "causa",
+      "traduccion": "cause",
+      "ipa": "/ˈkaw.sa/",
+      "aprox": "kow-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "causas",
+      "ejemplo": "Desconozco la causa real del incendio.",
+      "ejemplo_es": "I do not know the real cause of the fire."
+    },
+    {
+      "palabra": "efecto",
+      "traduccion": "effect",
+      "ipa": "/eˈfek.to/",
+      "aprox": "eh-fek-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "efectos",
+      "ejemplo": "Observo un efecto positivo en la salud.",
+      "ejemplo_es": "I observe a positive effect on health."
+    },
+    {
+      "palabra": "factor",
+      "traduccion": "factor",
+      "ipa": "/fakˈtoɾ/",
+      "aprox": "fak-tor",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "factores",
+      "ejemplo": "Considero un factor clave el precio.",
+      "ejemplo_es": "I consider the price a key factor."
+    },
+    {
+      "palabra": "explicación",
+      "traduccion": "explanation",
+      "ipa": "/eks.pli.kaˈsjon/",
+      "aprox": "eks-plee-kah-syohn",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "explicaciones",
+      "ejemplo": "Exijo una explicación lógica del retraso.",
+      "ejemplo_es": "I demand a logical explanation for the delay."
+    },
+    {
+      "palabra": "argumento",
+      "traduccion": "argument",
+      "ipa": "/aɾ.ɣuˈmen.to/",
+      "aprox": "ar-goo-men-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "argumentos",
+      "ejemplo": "Presento un argumento sólido en el juicio.",
+      "ejemplo_es": "I present a solid argument in the trial."
+    },
+    {
+      "palabra": "deducción",
+      "traduccion": "deduction",
+      "ipa": "/de.dukˈsjon/",
+      "aprox": "deh-duk-syohn",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "deducciones",
+      "ejemplo": "Hago una deducción lógica del caso.",
+      "ejemplo_es": "I make a logical deduction of the case."
+    },
+    {
+      "palabra": "premisa",
+      "traduccion": "premise",
+      "ipa": "/pɾeˈmi.sa/",
+      "aprox": "preh-mee-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "premisas",
+      "ejemplo": "Parto de una premisa falsa en el debate.",
+      "ejemplo_es": "I start from a false premise in the debate."
+    },
+    {
+      "palabra": "conclusión",
+      "traduccion": "conclusion",
+      "ipa": "/koŋ.kluˈsjon/",
+      "aprox": "kon-kloo-syohn",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "conclusiones",
+      "ejemplo": "Llego a una conclusión clara al fin.",
+      "ejemplo_es": "I reach a clear conclusion at last."
+    },
+    {
+      "palabra": "inferencia",
+      "traduccion": "inference",
+      "ipa": "/iɱ.feˈɾen.sja/",
+      "aprox": "eem-feh-ren-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "inferencias",
+      "ejemplo": "Extraigo una inferencia útil de los datos.",
+      "ejemplo_es": "I extract a useful inference from the data."
+    }
+  ],
+  "glosario_extra": {
+    "informe": {
+      "traduccion": "report",
+      "ipa": "/iɱˈfoɾ.me/",
+      "aprox": "eem-for-meh"
+    },
+    "juicio": {
+      "traduccion": "trial",
+      "ipa": "/ˈxwju.sjo/",
+      "aprox": "hwee-syoh"
+    },
+    "multa": {
+      "traduccion": "fine",
+      "ipa": "/ˈmul.ta/",
+      "aprox": "mool-tah"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "No voy ya que llueve mucho hoy.",
+      "es": "I am not going since it is raining a lot today.",
+      "es_alt": [
+        "I'm not going because it's raining a lot today."
+      ],
+      "nota": "Using 'ya que' for a known cause.",
+      "nativa": "No voy, ya que llueve de lo lindo.",
+      "nativa_es": "I'm not going, since it's pouring down."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Acepto puesto que es justa la oferta.",
+      "es": "I accept given that the offer is fair.",
+      "es_alt": [
+        "I accept seeing that the offer is fair."
+      ],
+      "nota": "Using 'puesto que' in formal acceptance.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Busco el origen de la noticia falsa.",
+      "es": "I look for the source of the fake news.",
+      "es_alt": [
+        "I am looking for the origin of the fake news."
+      ],
+      "nota": "Using specific noun 'origen'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Desconozco la causa real del incendio.",
+      "es": "I do not know the real cause of the fire.",
+      "es_alt": [
+        "I am unaware of the real cause of the fire."
+      ],
+      "nota": "Using 'causa' for explanation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Exijo una explicación lógica del retraso.",
+      "es": "I demand a logical explanation for the delay.",
+      "es_alt": [
+        "I demand a logical explanation regarding the delay."
+      ],
+      "nota": "Using 'explicación' with adjective.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tengo frío, por eso cierro la ventana.",
+      "es": "I am cold, that's why I am closing the window.",
+      "es_alt": [
+        "I'm cold, that's why I'm shutting the window."
+      ],
+      "nota": "Using 'por eso' to show consequence.",
+      "nativa": "Tengo frío, por eso tranco la ventana.",
+      "nativa_es": "I'm cold, that's why I'm locking the window."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Es tarde, así que salgo ahora mismo.",
+      "es": "It is late, so I am leaving right now.",
+      "es_alt": [
+        "It's late, so I'm heading out right now."
+      ],
+      "nota": "Using 'así que' for conversational result.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Asumo cada consecuencia de mis actos.",
+      "es": "I assume every consequence of my actions.",
+      "es_alt": [
+        "I take responsibility for every consequence of my actions."
+      ],
+      "nota": "Using 'consecuencia'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Analizo el resultado final del proyecto.",
+      "es": "I analyze the final result of the project.",
+      "es_alt": [
+        "I am analyzing the final outcome of the project."
+      ],
+      "nota": "Using 'resultado'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Considero un factor clave el precio.",
+      "es": "I consider the price a key factor.",
+      "es_alt": [
+        "I consider price to be a key factor."
+      ],
+      "nota": "Using 'factor'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Faltan pruebas, por lo tanto suspendemos.",
+      "es": "Evidence is missing, therefore we suspend.",
+      "es_alt": [
+        "Proof is lacking, therefore we suspend."
+      ],
+      "nota": "Using 'por lo tanto' in formal contexts.",
+      "nativa": "Faltan pruebas, así que suspendemos.",
+      "nativa_es": "Evidence is missing, so we suspend."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Presento un argumento sólido en el juicio.",
+      "es": "I present a solid argument in the trial.",
+      "es_alt": [
+        "I am presenting a sound argument in court."
+      ],
+      "nota": "Using 'argumento'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hago una deducción lógica del caso.",
+      "es": "I make a logical deduction of the case.",
+      "es_alt": [
+        "I am making a logical deduction of the case."
+      ],
+      "nota": "Using 'deducción'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Parto de una premisa falsa en el debate.",
+      "es": "I start from a false premise in the debate.",
+      "es_alt": [
+        "I am starting from a false premise in the debate."
+      ],
+      "nota": "Using 'premisa'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Llego a una conclusión clara al fin.",
+      "es": "I reach a clear conclusion at last.",
+      "es_alt": [
+        "I am arriving at a clear conclusion at last."
+      ],
+      "nota": "Using 'conclusión'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Extraigo una inferencia útil de los datos.",
+      "es": "I extract a useful inference from the data.",
+      "es_alt": [
+        "I am extracting a useful inference from the data."
+      ],
+      "nota": "Using 'inferencia'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I demonstrate')",
+      "frase_con_hueco": "___ mi talento cada día.",
+      "infinitivo": "demostrar",
+      "palabra_objetivo": "Demuestro",
+      "solucion": "Demuestro mi talento cada día.",
+      "solucion_es": "I demonstrate my talent every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular of demostrar."
+    },
+    {
+      "prompt": "Conjuga para tú ('you demonstrate')",
+      "frase_con_hueco": "___ interés por el proyecto.",
+      "infinitivo": "demostrar",
+      "palabra_objetivo": "Demuestras",
+      "solucion": "Demuestras interés por el proyecto.",
+      "solucion_es": "You demonstrate interest in the project.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular with stem change o->ue."
+    },
+    {
+      "prompt": "Conjuga para él ('he demonstrates')",
+      "frase_con_hueco": "___ paciencia con los clientes.",
+      "infinitivo": "demostrar",
+      "palabra_objetivo": "Demuestra",
+      "solucion": "Demuestra paciencia con los clientes.",
+      "solucion_es": "He demonstrates patience with customers.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular."
+    },
+    {
+      "prompt": "Conjuga para yo ('I justify')",
+      "frase_con_hueco": "___ mi ausencia con un papel.",
+      "infinitivo": "justificar",
+      "palabra_objetivo": "Justifico",
+      "solucion": "Justifico mi ausencia con un papel.",
+      "solucion_es": "I justify my absence with a document.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular of justificar (c->qu)."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they justify')",
+      "frase_con_hueco": "___ el cambio con razones válidas.",
+      "infinitivo": "justificar",
+      "palabra_objetivo": "Justifican",
+      "solucion": "Justifican el cambio con razones válidas.",
+      "solucion_es": "They justify the change with valid reasons.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "No voy ya que llueve mucho hoy.",
+      "orden": "Change 'ya que' to 'puesto que'",
+      "etiqueta": "Conector Swap",
+      "solucion": "No voy puesto que llueve mucho hoy.",
+      "solucion_es": "I am not going given that it is raining a lot today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Interchangeable cause connectors.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Tengo frío, por eso cierro la ventana.",
+      "orden": "Change 'por eso' to 'así que'",
+      "etiqueta": "Conector Swap",
+      "solucion": "Tengo frío, así que cierro la ventana.",
+      "solucion_es": "I am cold, so I am closing the window.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Swapping consequence connectors.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Faltan pruebas, por lo tanto suspendemos.",
+      "orden": "Change 'por lo tanto' to 'así que'",
+      "etiqueta": "Register Shift",
+      "solucion": "Faltan pruebas, así que suspendemos.",
+      "solucion_es": "Evidence is missing, so we suspend.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Shifting from formal to conversational consequence.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Demuestro mi talento cada día.",
+      "orden": "Change subject to 'nosotros'",
+      "etiqueta": "Pronoun & Verb Shift",
+      "solucion": "Demostramos nuestro talento cada día.",
+      "solucion_es": "We demonstrate our talent every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural adjustment.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I demonstrate my talent",
+          "pista_es": "demostrar (yo)",
+          "solucion": "Demuestro mi talento",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You demonstrate interest",
+          "pista_es": "demostrar (tú)",
+          "solucion": "Demuestras interés",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We justify the expense",
+          "pista_es": "justificar (nosotros)",
+          "solucion": "Justificamos el gasto",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They justify the change",
+          "pista_es": "justificar (ellos)",
+          "solucion": "Justifican el cambio",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing logical arguments and project results with a colleague.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Explain a cause using 'ya que'",
+        "keywords": [
+          "ya que",
+          "causa"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "State a consequence using 'por eso'",
+        "keywords": [
+          "por eso",
+          "resultado"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Conclude formally using 'por lo tanto'",
+        "keywords": [
+          "por lo tanto",
+          "conclusión"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Cuál es el motivo del retraso en el informe?",
+    "turnos_locales": [
+      "Faltan datos, ya que el sistema falló.",
+      "Por eso no tenemos el resultado final.",
+      "Por lo tanto, pedimos una prórroga."
+    ],
+    "ejemplo_nativo": "Faltan datos ya que el sistema falló; por eso no tenemos el resultado final y, por lo tanto, pedimos una prórroga.",
+    "ejemplo_nativo_es": "Data is missing since the system failed; that's why we don't have the final result and, therefore, we are asking for an extension."
+  },
+  "nodos": [
+    {
+      "id": "es-u49-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u49-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u49-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u49-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u49-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing logical arguments and project results with a colleague.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Explain a cause using 'ya que'",
+            "keywords": [
+              "ya que",
+              "causa"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "State a consequence using 'por eso'",
+            "keywords": [
+              "por eso",
+              "resultado"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Conclude formally using 'por lo tanto'",
+            "keywords": [
+              "por lo tanto",
+              "conclusión"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Cuál es el motivo del retraso en el informe?",
+        "turnos_locales": [
+          "Faltan datos, ya que el sistema falló.",
+          "Por eso no tenemos el resultado final.",
+          "Por lo tanto, pedimos una prórroga."
+        ],
+        "ejemplo_nativo": "Faltan datos ya que el sistema falló; por eso no tenemos el resultado final y, por lo tanto, pedimos una prórroga.",
+        "ejemplo_nativo_es": "Data is missing since the system failed; that's why we don't have the final result and, therefore, we are asking for an extension."
+      }
+    }
+  ]
+}

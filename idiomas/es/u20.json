@@ -1,0 +1,726 @@
+{
+  "id": "es-u20",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 20: City, Directions & Public Transport",
+  "titulo_i18n": {
+    "en": "Unit 20: City, Directions & Public Transport",
+    "es": "Unidad 20: Ciudad, direcciones y transporte público",
+    "fr": "Unité 20 : Ville, directions et transports en commun",
+    "cs": "Jednotka 20: Město, směry a veřejná doprava"
+  },
+  "descripcion": "Master street navigation, give clear directions, and travel by metro, bus, and train.",
+  "descripcion_i18n": {
+    "en": "Master street navigation, give clear directions, and travel by metro, bus, and train.",
+    "es": "Domina la navegación urbana, da direcciones claras y viaja en metro, autobús y tren.",
+    "fr": "Maîtrisez la navigation urbaine, donnez des directions et voyagez en métro, bus et train.",
+    "cs": "Zvládněte orientaci ve městě, dejte jasné pokyny a cestujte metrem, autobusem a vlakem."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Use movement verbs combined with prepositions and directional markers to guide people accurately through the city.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Urban landmarks and basic street orientation",
+        "formula": "landmark + preposición + ubicación",
+        "ejemplos": [
+          "La farmacia está cerca del semáforo. (The pharmacy is near the traffic light.)",
+          "Cruzo la plaza para buscar la parada. (I cross the square to look for the stop.)"
+        ],
+        "excepcion": "Always match the grammatical gender of masculine and feminine nouns with articles."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Giving directions with imperative verbs",
+        "formula": "verbo imperativo + conector de dirección",
+        "ejemplos": [
+          "Gira a la izquierda en la esquina. (Turn left at the corner.)",
+          "Sigue recto hasta la próxima rotonda. (Go straight until the next roundabout.)"
+        ],
+        "excepcion": "Use specific movement verbs like 'seguir' and 'girar' instead of generic ones."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Navigating public transport systems",
+        "formula": "verbo de transporte + medio + destino",
+        "ejemplos": [
+          "Bajo en la estación central. (I get off at the central station.)",
+          "Subo al metro con mi billete válido. (I get on the metro with my valid ticket.)"
+        ],
+        "excepcion": "Remember the distinction between 'bajar' (get off/down) and 'subir' (get on/up)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hasta",
+        "funcion": "Indicates limit or destination in distance and time",
+        "uso": "Sigue recto hasta el semáforo."
+      },
+      {
+        "palabra": "hacia",
+        "funcion": "Indicates direction towards a specific point",
+        "uso": "Camina hacia la salida del metro."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "seguir",
+      "traduccion": "to follow / to continue / to go straight",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "sigo",
+          "ejemplo": "Sigo recto por esta calle.",
+          "ejemplo_es": "I go straight down this street."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "sigues",
+          "ejemplo": "Sigues recto por esta calle.",
+          "ejemplo_es": "You go straight down this street."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "sigue",
+          "ejemplo": "Sigue recto por esta calle.",
+          "ejemplo_es": "He goes straight down this street."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "seguimos",
+          "ejemplo": "Seguimos recto por esta calle.",
+          "ejemplo_es": "We go straight down this street."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "siguen",
+          "ejemplo": "Siguen recto por esta calle.",
+          "ejemplo_es": "They go straight down this street."
+        }
+      ]
+    },
+    {
+      "infinitivo": "cruzar",
+      "traduccion": "to cross",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "cruzo",
+          "ejemplo": "Cruzo la avenida con cuidado.",
+          "ejemplo_es": "I cross the avenue carefully."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "cruzas",
+          "ejemplo": "Cruzas la avenida con cuidado.",
+          "ejemplo_es": "You cross the avenue carefully."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "cruza",
+          "ejemplo": "Cruza la avenida con cuidado.",
+          "ejemplo_es": "He crosses the avenue carefully."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "cruzamos",
+          "ejemplo": "Cruzamos la avenida con cuidado.",
+          "ejemplo_es": "We cross the avenue carefully."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "cruzan",
+          "ejemplo": "Cruzan la avenida con cuidado.",
+          "ejemplo_es": "They cross the avenue carefully."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "esquina",
+      "traduccion": "corner",
+      "ipa": "/esˈki.na/",
+      "aprox": "eh-KEE-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "esquinas",
+      "ejemplo": "La farmacia está en la esquina.",
+      "ejemplo_es": "The pharmacy is on the corner."
+    },
+    {
+      "palabra": "semáforo",
+      "traduccion": "traffic light",
+      "ipa": "/seˈma.fo.ɾo/",
+      "aprox": "seh-MAH-fo-ro",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "semáforos",
+      "ejemplo": "Debes parar en el semáforo rojo.",
+      "ejemplo_es": "You must stop at the red traffic light."
+    },
+    {
+      "palabra": "rotonda",
+      "traduccion": "roundabout",
+      "ipa": "/roˈton.da/",
+      "aprox": "ro-TOHN-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "rotondas",
+      "ejemplo": "Toma la segunda salida en la rotonda.",
+      "ejemplo_es": "Take the second exit at the roundabout."
+    },
+    {
+      "palabra": "avenida",
+      "traduccion": "avenue",
+      "ipa": "/a.βeˈni.ða/",
+      "aprox": "ah-veh-NEE-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "avenidas",
+      "ejemplo": "Esta avenida es muy ancha.",
+      "ejemplo_es": "This avenue is very wide."
+    },
+    {
+      "palabra": "puente",
+      "traduccion": "bridge",
+      "ipa": "/ˈpwen.te/",
+      "aprox": "PWEN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "puentes",
+      "ejemplo": "Cruzamos el puente sobre el río.",
+      "ejemplo_es": "We cross the bridge over the river."
+    },
+    {
+      "palabra": "cruce",
+      "traduccion": "crossroads / intersection",
+      "ipa": "/ˈkɾu.θe/",
+      "aprox": "KROO-tseh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cruces",
+      "ejemplo": "Hay mucho tráfico en este cruce.",
+      "ejemplo_es": "There is a lot of traffic at this intersection."
+    },
+    {
+      "palabra": "girar",
+      "traduccion": "to turn",
+      "ipa": "/xiˈɾaɾ/",
+      "aprox": "hee-RAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito girar a la derecha aquí.",
+      "ejemplo_es": "I need to turn right here."
+    },
+    {
+      "palabra": "cruzar",
+      "traduccion": "to cross",
+      "ipa": "/kɾuˈsaɾ/",
+      "aprox": "kroo-SAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a cruzar la calle ahora.",
+      "ejemplo_es": "I am going to cross the street now."
+    },
+    {
+      "palabra": "seguir",
+      "traduccion": "to follow / to continue",
+      "ipa": "/seˈgiɾ/",
+      "aprox": "seh-GEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puedes seguir todo recto.",
+      "ejemplo_es": "You can go straight ahead."
+    },
+    {
+      "palabra": "bajar",
+      "traduccion": "to get off / to go down",
+      "ipa": "/baˈxaɾ/",
+      "aprox": "bah-HAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero bajar en la próxima parada.",
+      "ejemplo_es": "I want to get off at the next stop."
+    },
+    {
+      "palabra": "subir",
+      "traduccion": "to get on / to go up",
+      "ipa": "/suˈbiɾ/",
+      "aprox": "soo-BEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a subir al autobús.",
+      "ejemplo_es": "I am going to get on the bus."
+    },
+    {
+      "palabra": "dirección",
+      "traduccion": "direction / address",
+      "ipa": "/di.ɾekˈθjon/",
+      "aprox": "dee-rek-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "direcciones",
+      "ejemplo": "Busco la dirección correcta.",
+      "ejemplo_es": "I am looking for the correct address."
+    }
+  ],
+  "glosario_extra": {
+    "derecha": {
+      "traduccion": "right",
+      "ipa": "/deˈɾe.tʃa/",
+      "aprox": "deh-REH-chah"
+    },
+    "izquierda": {
+      "traduccion": "left",
+      "ipa": "/iθˈkweɾ.da/",
+      "aprox": "eeth-KWEHR-dah"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "La farmacia está en la esquina.",
+      "es": "The pharmacy is on the corner.",
+      "es_alt": [
+        "The drugstore is at the corner."
+      ],
+      "nota": "Basic location with 'esquina'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El semáforo está rojo.",
+      "es": "The traffic light is red.",
+      "es_alt": [
+        "The traffic light is showing red."
+      ],
+      "nota": "Describing urban elements.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Cruzo la gran plaza.",
+      "es": "I cross the large square.",
+      "es_alt": [
+        "I am crossing the big plaza."
+      ],
+      "nota": "Using 'cruzar' with 'plaza'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El puente cruza el río.",
+      "es": "The bridge crosses the river.",
+      "es_alt": [
+        "The bridge goes across the river."
+      ],
+      "nota": "Describing physical layout.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hay mucho tráfico en el cruce.",
+      "es": "There is a lot of traffic at the intersection.",
+      "es_alt": [
+        "There is heavy traffic at the crossroads."
+      ],
+      "nota": "Using 'cruce'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Gira a la derecha en la esquina.",
+      "es": "Turn right at the corner.",
+      "es_alt": [
+        "Make a right turn at the corner."
+      ],
+      "nota": "Giving directional instructions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sigue recto por esta avenida.",
+      "es": "Go straight down this avenue.",
+      "es_alt": [
+        "Keep going straight along this avenue."
+      ],
+      "nota": "Using 'seguir' for navigation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Toma la segunda salida en la rotonda.",
+      "es": "Take the second exit at the roundabout.",
+      "es_alt": [
+        "Take the second turn at the roundabout."
+      ],
+      "nota": "Navigating roundabouts.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Busco la dirección correcta en el mapa.",
+      "es": "I look for the correct address on the map.",
+      "es_alt": [
+        "I'm searching for the right address on the map."
+      ],
+      "nota": "Combining 'dirección' and 'mapa'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Gira a la izquierda después del semáforo.",
+      "es": "Turn left after the traffic light.",
+      "es_alt": [
+        "Make a left after the traffic light."
+      ],
+      "nota": "Combining turn and landmark.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero bajar en la próxima estación.",
+      "es": "I want to get off at the next station.",
+      "es_alt": [
+        "I'd like to get off at the next stop."
+      ],
+      "nota": "Using 'bajar' for public transport.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voy a subir al autobús ahora.",
+      "es": "I am going to get on the bus now.",
+      "es_alt": [
+        "I'm getting on the bus right now."
+      ],
+      "nota": "Using 'subir' with 'autobús'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Compro un billete para el metro.",
+      "es": "I buy a ticket for the metro.",
+      "es_alt": [
+        "I'm purchasing a ticket for the subway."
+      ],
+      "nota": "Buying transport tickets.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El metro llega a la estación central.",
+      "es": "The metro arrives at the central station.",
+      "es_alt": [
+        "The subway gets to the central station."
+      ],
+      "nota": "Transport status.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Bajo del autobús y cruzo la calle.",
+      "es": "I get off the bus and cross the street.",
+      "es_alt": [
+        "I step off the bus and cross the road."
+      ],
+      "nota": "Combining transport and crossing.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Subimos juntos al tren rápido.",
+      "es": "We get on the fast train together.",
+      "es_alt": [
+        "We board the express train together."
+      ],
+      "nota": "Plural transport action.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I go straight')",
+      "frase_con_hueco": "___ recto por esta avenida.",
+      "infinitivo": "seguir",
+      "palabra_objetivo": "Sigo",
+      "solucion": "Sigo recto por esta avenida.",
+      "solucion_es": "I go straight down this avenue.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular irregular 'yo sigo'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you turn')",
+      "frase_con_hueco": "___ a la izquierda en la esquina.",
+      "infinitivo": "girar",
+      "palabra_objetivo": "Giras",
+      "solucion": "Giras a la izquierda en la esquina.",
+      "solucion_es": "You turn left at the corner.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular regular '-ar' verb."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we cross')",
+      "frase_con_hueco": "___ la plaza con cuidado.",
+      "infinitivo": "cruzar",
+      "palabra_objetivo": "Cruzamos",
+      "solucion": "Cruzamos la plaza con cuidado.",
+      "solucion_es": "We cross the square carefully.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural regular '-ar' verb."
+    },
+    {
+      "prompt": "Conjuga para él ('he gets off')",
+      "frase_con_hueco": "Él quiere ___ en la próxima estación.",
+      "infinitivo": "bajar",
+      "palabra_objetivo": "bajar",
+      "solucion": "Él quiere bajar en la próxima estación.",
+      "solucion_es": "He wants to get off at the next station.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Infinitive form after modal verb 'querer'."
+    },
+    {
+      "prompt": "Conjuga para yo ('I get on')",
+      "frase_con_hueco": "___ al autobús ahora mismo.",
+      "infinitivo": "subir",
+      "palabra_objetivo": "Subo",
+      "solucion": "Subo al autobús ahora mismo.",
+      "solucion_es": "I get on the bus right now.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular regular '-ir' verb."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Sigo recto por la avenida.",
+      "orden": "Change to second person singular (tú)",
+      "etiqueta": "Persona 1 → Persona 2",
+      "solucion": "Sigues recto por la avenida.",
+      "solucion_es": "You go straight down the avenue.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate 'seguir' for 'tú'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Cruzo la calle en el semáforo.",
+      "orden": "Change to plural (nosotros)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Cruzamos la calle en el semáforo.",
+      "solucion_es": "We cross the street at the traffic light.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate 'cruzar' for 'nosotros'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Giro a la derecha en la esquina.",
+      "orden": "Change to negative instruction (No...)",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No giro a la derecha en la esquina.",
+      "solucion_es": "I do not turn right at the corner.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add 'no' before the conjugated verb.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Bajo en la estación de metro.",
+      "orden": "Change to future intent (Voy a...)",
+      "etiqueta": "Presente → Futuro próximo",
+      "solucion": "Voy a bajar en la estación de metro.",
+      "solucion_es": "I am going to get off at the metro station.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'ir a' + infinitive.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I go straight",
+          "pista_es": "seguir (yo)",
+          "solucion": "Sigo recto",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You go straight",
+          "pista_es": "seguir (tú)",
+          "solucion": "Sigues recto",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We go straight",
+          "pista_es": "seguir (nosotros)",
+          "solucion": "Seguimos recto",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They go straight",
+          "pista_es": "seguir (ellos)",
+          "solucion": "Siguen recto",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Asking a pedestrian for directions to the metro station in the city center.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask where the metro station is located.",
+        "keywords": [
+          "estación",
+          "dónde"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Understand the directions involving turning and crossing.",
+        "keywords": [
+          "gira",
+          "cruza"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirm that you need a ticket to get on.",
+        "keywords": [
+          "billete",
+          "subir"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Disculpa, ¿dónde está la estación de metro más cercana?",
+    "turnos_locales": [
+      "Sigue recto hasta el semáforo y gira a la derecha.",
+      "Cruza la avenida y verás la entrada en la esquina.",
+      "Recuerda comprar tu billete antes de subir."
+    ],
+    "ejemplo_nativo": "Muchas gracias, voy a seguir tus indicaciones ahora mismo.",
+    "ejemplo_nativo_es": "Thank you very much, I am going to follow your directions right now."
+  },
+  "nodos": [
+    {
+      "id": "es-u20-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u20-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u20-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u20-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u20-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Asking a pedestrian for directions to the metro station in the city center.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask where the metro station is located.",
+            "keywords": [
+              "estación",
+              "dónde"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Understand the directions involving turning and crossing.",
+            "keywords": [
+              "gira",
+              "cruza"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirm that you need a ticket to get on.",
+            "keywords": [
+              "billete",
+              "subir"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Disculpa, ¿dónde está la estación de metro más cercana?",
+        "turnos_locales": [
+          "Sigue recto hasta el semáforo y gira a la derecha.",
+          "Cruza la avenida y verás la entrada en la esquina.",
+          "Recuerda comprar tu billete antes de subir."
+        ],
+        "ejemplo_nativo": "Muchas gracias, voy a seguir tus indicaciones ahora mismo.",
+        "ejemplo_nativo_es": "Thank you very much, I am going to follow your directions right now."
+      }
+    }
+  ]
+}

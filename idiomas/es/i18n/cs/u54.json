@@ -1,0 +1,426 @@
+{
+  "etapa_titulo": "Fáze 4: Koheze & Nativní registr",
+  "titulo": "Lekce 54: Trpný rod & Neosobní 'Se'",
+  "descripcion": "Zvládněte přirozené španělské neosobní a pasivní konstrukce namísto doslovných překladů.",
+  "teoria": {
+    "regla_clave": "Španělština se v každodenní mluvě vyhýbá doslovnému trpnému rodu 'ser + příčestí'. Místo toho používá zvratné 'se' s podstatnými jmény v jednotném nebo množném čísle, případně neosobní 'se' pro obecná tvrzení.",
+    "reglas_bloque": [
+      {
+        "titulo": "Neosobní 'Se' pro obecné činnosti",
+        "formula": "se + sloveso v 3. osobě jednotného čísla",
+        "ejemplos": [
+          "Se habla español aquí. (Tady se mluví španělsky.)",
+          "Se vive muy bien en esta ciudad. (V tomto městě se žije velmi dobře.)"
+        ],
+        "excepcion": "V neosobní konstrukci nikdy neurčujte původce pomocí 'por'."
+      },
+      {
+        "titulo": "Trpné 'Se' s věcmi",
+        "formula": "se + sloveso (jednotné/množné číslo se shoduje s podstatným jménem)",
+        "ejemplos": [
+          "Se vende coche usado. (Prodává se ojeté auto.)",
+          "Se venden pisos reformados. (Prodávají se zrekonstruované byty.)"
+        ],
+        "excepcion": "Sloveso se shoduje mluvnickým číslem s předmětem, který následuje."
+      },
+      {
+        "titulo": "Trpný rod s činitelem pomocí 'Ser'",
+        "formula": "podmět + ser + minulé příčestí + por + činitel",
+        "ejemplos": [
+          "El cuadro fue pintado por un artista famoso. (Obraz namaloval slavný umělec.)",
+          "La ley fue aprobada ayer. (Zákon byl schválen včera.)"
+        ],
+        "excepcion": "Vyhrazeno většinou pro formální, novinářské nebo historické kontexty."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "říká se, že"
+      },
+      {
+        "funcion": "proto"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "prodat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I sell this old car."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You sell fresh fruit."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "She sells exclusive clothing."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We sell rare books."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You sell local art."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They sell luxury houses."
+        }
+      ]
+    },
+    {
+      "traduccion": "postavit / konstruovat",
+      "tiempo": "Minulý čas prostý",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I built this table."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You built a cabin."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He built a new bridge."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We built a shelter."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You built the wall."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They built the building."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "plakát / nápis",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I need to read the informative poster.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "vchod / vstupenka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I am going to buy the ticket now.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "zakázat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I want to ban smoking here."
+    },
+    {
+      "traduccion": "bezplatný / zdarma",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I am looking for a free service.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "jazyk",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I want to learn the official language.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "aktuálně / v současnosti",
+      "categoria": "Příslovce",
+      "ejemplo_es": "I prefer to live here currently."
+    },
+    {
+      "traduccion": "oznámit / Inzerovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I am going to announce the news."
+    },
+    {
+      "traduccion": "byt / podlaha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I need to rent the central apartment.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "rekonstrukce / reforma",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "We must finish the renovation soon.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "komerční",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I prefer to visit a commercial center.",
+      "genero": "mužský/ženský rod"
+    },
+    {
+      "traduccion": "veřejný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "We must use public transport.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "památka / monument",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I want to visit the ancient monument.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "architektonický",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I admire the architectural style.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "dílo / stavba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "We can admire the master work.",
+      "genero": "ženský rod"
+    },
+    {
+      "traduccion": "historický",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I am looking for a historical archive.",
+      "genero": "mužský rod"
+    },
+    {
+      "traduccion": "objevovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I want to discover a secret."
+    },
+    {
+      "traduccion": "slavný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I want to meet the famous author.",
+      "genero": "mužský rod"
+    }
+  ],
+  "glosario_extra": {
+    "el arte": {
+      "traduccion": "umění"
+    }
+  },
+  "frases": [
+    {
+      "es": "Smoking is prohibited here.",
+      "es_alt": [
+        "It is forbidden to smoke here."
+      ],
+      "nota": "Neosobní 'se' se slovesem v jednotném čísle.",
+      "nativa_es": "You can't smoke here."
+    },
+    {
+      "es": "Spanish is spoken in the office.",
+      "es_alt": [
+        "People speak Spanish in the office."
+      ],
+      "nota": "Neosobní 'se' pro obecná tvrzení."
+    },
+    {
+      "es": "An informative poster is wanted.",
+      "es_alt": [
+        "They are looking for an informative poster."
+      ],
+      "nota": "Trpné 'se' v jednotném čísle."
+    },
+    {
+      "es": "A free ticket is needed.",
+      "es_alt": [
+        "Free entry is required."
+      ],
+      "nota": "Trpné 'se' s podstatným jménem ženského rodu."
+    },
+    {
+      "es": "The official language is announced.",
+      "es_alt": [
+        "They announce the official language."
+      ],
+      "nota": "Trpné 'se' s podstatným jménem v jednotném čísle."
+    },
+    {
+      "es": "Renovated apartments are for sale.",
+      "es_alt": [
+        "Renovated apartments are sold here."
+      ],
+      "nota": "Trpné 'se' v množném čísle shodující se s 'pisos'.",
+      "nativa_es": "There are renovated apartments for sale."
+    },
+    {
+      "es": "The commercial contracts were signed.",
+      "es_alt": [
+        "They signed the commercial contracts."
+      ],
+      "nota": "Trpné 'se' v minulém čase v množném čísle."
+    },
+    {
+      "es": "An available apartment is for rent.",
+      "es_alt": [
+        "They are renting an available apartment."
+      ],
+      "nota": "Trpné 'se' v jednotném čísle pro pronájmy."
+    },
+    {
+      "es": "Public payments are accepted.",
+      "es_alt": [
+        "They accept public payments."
+      ],
+      "nota": "Trpné 'se' v množném čísle."
+    },
+    {
+      "es": "A commercial renovation is needed.",
+      "es_alt": [
+        "They need a commercial renovation."
+      ],
+      "nota": "Neosobní konstrukce s podstatným jménem ženského rodu."
+    },
+    {
+      "es": "The monument was built by a famous architect.",
+      "es_alt": [
+        "A famous architect built the monument."
+      ],
+      "nota": "Trpný rod s činitelem pomocí 'fue construido por'.",
+      "nativa_es": "A famous architect built the monument."
+    },
+    {
+      "es": "The historical work was discovered yesterday.",
+      "es_alt": [
+        "They discovered the historical work yesterday."
+      ],
+      "nota": "Trpný rod ženského rodu s 'fue descubierta'."
+    },
+    {
+      "es": "The architectural design was approved by everyone.",
+      "es_alt": [
+        "Everyone approved the architectural design."
+      ],
+      "nota": "Trpný rod s činitelem."
+    },
+    {
+      "es": "The masterpiece was painted by an artist.",
+      "es_alt": [
+        "An artist painted the masterpiece."
+      ],
+      "nota": "Běžný trpný rod s činitelem."
+    },
+    {
+      "es": "The contract was signed by the director.",
+      "es_alt": [
+        "The director signed the contract."
+      ],
+      "nota": "Trpný rod vyjadřující dokončenou akci."
+    },
+    {
+      "es": "It is said that the historical monument was destroyed.",
+      "es_alt": [
+        "They say the historical monument was destroyed."
+      ],
+      "nota": "Kombinace neosobního 'se' a trpného rodu.",
+      "nativa_es": "They report that they destroyed the historical monument."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro neosobní 'se' ('Spanish is spoken')",
+      "solucion_es": "Spanish is spoken in this city.",
+      "nota_gramatical": "Použijte 'Se' k vytvoření neosobních výrazů."
+    },
+    {
+      "prompt": "Časujte pro trpné 'se' v množném čísle ('apartments are sold')",
+      "solucion_es": "Renovated apartments are sold.",
+      "nota_gramatical": "Sloveso se shoduje s podstatným jménem v množném čísle 'pisos'."
+    },
+    {
+      "prompt": "Časujte s trpným 'ser' ('was built')",
+      "solucion_es": "The building was built by the architect.",
+      "nota_gramatical": "Pro minulý trpný rod použijte 'fue'."
+    },
+    {
+      "prompt": "Časujte pro trpné 'se' v jednotném čísle ('an apartment is rented')",
+      "solucion_es": "A central apartment is for rent.",
+      "nota_gramatical": "Jednotné číslo 'se' se shoduje s 'un piso'."
+    },
+    {
+      "prompt": "Časujte pro minulé trpné s 'ser' ('were signed')",
+      "solucion_es": "The contracts were signed yesterday.",
+      "nota_gramatical": "Množné číslo 'fueron' se shoduje s 'Los contratos'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Aktivní → Trpná s 'se'",
+      "orden": "Změňte na strukturu trpného 'se'.",
+      "solucion_es": "Renovated apartments are rented.",
+      "nota_gramatical": "Vynechte aktivní podmět a použijte 'se alquilan' v množném čísle.",
+      "version_nativa_es": "There are renovated apartments for rent."
+    },
+    {
+      "etiqueta": "Aktivní → Trpná s činitelem",
+      "orden": "Změňte na trpný rod s činitelem pomocí 'ser'.",
+      "solucion_es": "The painting was painted by a famous artist.",
+      "nota_gramatical": "Předmět se stane podmětem, za nímž následuje 'fue pintado por'."
+    },
+    {
+      "etiqueta": "Aktivní → Neosobní s 'se'",
+      "orden": "Změňte na neosobní 'se'.",
+      "solucion_es": "Smoking is prohibited in the shopping center.",
+      "nota_gramatical": "Použijte 'Se' + sloveso v 3. osobě jednotného čísla.",
+      "version_nativa_es": "Smoking is forbidden in the shopping center."
+    },
+    {
+      "etiqueta": "Aktivní → Trpná s 'se'",
+      "orden": "Změňte na trpné 'se'.",
+      "solucion_es": "The official language is announced.",
+      "nota_gramatical": "Použijte jednotné číslo 'se' s podstatným jménem v jednotném čísle."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Spanish is spoken here.",
+          "pista_es": "Neosobní 'se' (hablar)"
+        },
+        {
+          "prompt_es": "Apartments are sold here.",
+          "pista_es": "Trpné 'se' v množném čísle (vender)"
+        },
+        {
+          "prompt_es": "The monument was built.",
+          "pista_es": "Trpný rod s 'ser' (construir)"
+        },
+        {
+          "prompt_es": "The contracts were signed.",
+          "pista_es": "Trpný rod v množném čísle s 'ser' (firmar)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about real estate and local history with a guide or agent.",
+    "ejemplo_nativo_es": "Yes, I would like to know what is sold around here and if smoking is prohibited in the monuments.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Zeptejte se, co se v okolí prodává nebo pronajímá, pomocí trpného 'se'."
+      },
+      {
+        "id": "m2",
+        "texto": "Ptejte se na historické památky a na to, kdo je postavil."
+      },
+      {
+        "id": "m3",
+        "texto": "Potvrďte obecná pravidla pomocí neosobního 'se'."
+      }
+    ]
+  }
+}

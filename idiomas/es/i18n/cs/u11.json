@@ -1,0 +1,441 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Lekce 11: Rodina, lidé a popis vzhledu",
+  "descripcion": "Popište členy rodiny a přátele se správnou shodou rodu a čísla.",
+  "teoria": {
+    "regla_clave": "Přídavná jména se musí shodovat v rodu a čísle s podstatným jménem, které popisují. Použijte 'parecerse' pro fyzickou podobu, 'llevar' pro oblečení nebo doplňky a 'tener' pro obecné rysy.",
+    "reglas_bloque": [
+      {
+        "titulo": "Základy shody přídavných jmen",
+        "formula": "Podstatné jméno (muž./žen.) + Přídavné jméno (-o/-a, -e, -ista)",
+        "ejemplos": [
+          "Mi tío es alto. (Můj strýc je vysoký.)",
+          "Mi tía es alta. (Moje teta je vysoká.)"
+        ],
+        "excepcion": "Přídavná jména končící na -e nebo souhlásku (jako 'joven') se nemění podle rodu."
+      },
+      {
+        "titulo": "Vyjádření podoby pomocí Parecerse",
+        "formula": "Me parezco a + osoba / Te pareces a + osoba",
+        "ejemplos": [
+          "Me parezco a mi padre. (Vypadám jako můj otec.)",
+          "Te pareces mucho a tu hermana. (Vypadáš hodně jako tvoje sestra.)"
+        ],
+        "excepcion": "Vyžaduje předložku 'a' před osobou, které se podobáte."
+      },
+      {
+        "titulo": "Popis rysů pomocí Llevar a Tener",
+        "formula": "Llevar (oblečení/vlasy) / Tener (oči/vlasové rysy)",
+        "ejemplos": [
+          "Lleva gafas oscuras. (Nosí tmavé brýle.)",
+          "Tiene los ojos azules. (Má modré oči.)"
+        ],
+        "excepcion": "U částí těla používejte určité členy (los ojos, el pelo)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Kromě toho / Navíc"
+      },
+      {
+        "funcion": "Nicméně / Avšak"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vypadat jako / podobat se",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I look like my mother."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You look like your brother."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He/She looks like his/her father."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We look a lot alike."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all look alike in your smile."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They look alike physically."
+        }
+      ]
+    },
+    {
+      "traduccion": "nosit / mít na sobě",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I wear sunglasses."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You wear your hair short."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He wears a long beard."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We wear comfortable clothing."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all wear dark jackets."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They wear elegant hats."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "strýc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My uncle is very tall.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "teta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My aunt has blonde hair.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "bratranec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My cousin lives in Madrid.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sestřenice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My cousin is very nice.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "dědeček",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My grandfather has a white beard.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "babička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My grandmother wears glasses.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "blonďatý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My brother is blond.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "tmavovlasý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My father is dark-haired.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "zrzavý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My friend is a redhead.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "vysoký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "The boy is very tall.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "nízký / malý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My neighbor is short.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "mladý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My aunt is very young."
+    },
+    {
+      "traduccion": "starší",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My grandfather is elderly."
+    },
+    {
+      "traduccion": "vousy / plnovous",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "He wears a thick beard.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "brýle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "She wears new glasses.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "vlasy",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "He has long hair.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "oči",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "He has green eyes.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sympatický / milý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My cousin is very nice.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "vážný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "My teacher is serious.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "espesa": {
+      "traduccion": "hustý"
+    },
+    "nueva": {
+      "traduccion": "nový"
+    }
+  },
+  "frases": [
+    {
+      "es": "My uncle is tall.",
+      "es_alt": [
+        "My uncle's tall."
+      ],
+      "nota": "Základní shoda mužského přídavného jména."
+    },
+    {
+      "es": "My aunt is blond.",
+      "es_alt": [
+        "My aunt is blonde."
+      ],
+      "nota": "Shoda ženského přídavného jména (-a)."
+    },
+    {
+      "es": "My cousin is short.",
+      "es_alt": [
+        "My male cousin is short."
+      ],
+      "nota": "Shoda mužského přídavného jména."
+    },
+    {
+      "es": "My grandmother is young.",
+      "es_alt": [
+        "My grandma is young."
+      ],
+      "nota": "Přídavná jména končící na -e se nemění podle rodu."
+    },
+    {
+      "es": "My grandfather is elderly.",
+      "es_alt": [
+        "My grandad is older."
+      ],
+      "nota": "Přídavné jméno končící na souhlásku."
+    },
+    {
+      "es": "I look like my father.",
+      "es_alt": [
+        "I resemble my dad."
+      ],
+      "nota": "Používá zvratné sloveso 'parecerse' + 'a'.",
+      "nativa_es": "I'm the spitting image of my dad."
+    },
+    {
+      "es": "You look like your mother.",
+      "es_alt": [
+        "You resemble your mum."
+      ],
+      "nota": "Tvar pro 2. osobu jednotného čísla."
+    },
+    {
+      "es": "My brother is very nice.",
+      "es_alt": [
+        "My brother is really friendly."
+      ],
+      "nota": "Osobnostní přídavné jméno se slovesem 'ser'.",
+      "nativa_es": "My brother is a sweetheart."
+    },
+    {
+      "es": "My cousin is serious and kind.",
+      "es_alt": [
+        "My female cousin is serious and nice."
+      ],
+      "nota": "Spojení přídavných jmen pomocí 'y'."
+    },
+    {
+      "es": "We look alike physically.",
+      "es_alt": [
+        "We resemble each other physically."
+      ],
+      "nota": "1. osoba množného čísla slovesa 'parecerse'."
+    },
+    {
+      "es": "He/She wears sunglasses.",
+      "es_alt": [
+        "He/She is wearing sunglasses."
+      ],
+      "nota": "Použití 'llevar' pro doplňky."
+    },
+    {
+      "es": "He/She has long, dark hair.",
+      "es_alt": [
+        "He/She has long dark hair."
+      ],
+      "nota": "Použití 'tener' + určitý člen pro vlasy.",
+      "nativa_es": "She has a long mane of hair."
+    },
+    {
+      "es": "He wears a thick beard.",
+      "es_alt": [
+        "He has a thick beard."
+      ],
+      "nota": "Použití 'llevar' pro vousy."
+    },
+    {
+      "es": "He/She has big green eyes.",
+      "es_alt": [
+        "He/She has large green eyes."
+      ],
+      "nota": "Shoda množného čísla přídavného jména s 'ojos'."
+    },
+    {
+      "es": "My redheaded friend wears glasses.",
+      "es_alt": [
+        "My red-haired friend wears spectacles."
+      ],
+      "nota": "Kombinace podstatného jména, přídavného jména a slovesa."
+    },
+    {
+      "es": "She is brunette and wears short hair.",
+      "es_alt": [
+        "She has dark hair and wears it short."
+      ],
+      "nota": "Úplný popis míchající 'ser' a 'llevar'.",
+      "nativa_es": "She's short-haired and dark."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro yo ('Vypadám jako')",
+      "solucion_es": "I look like my father.",
+      "nota_gramatical": "Vyžaduje zvratné zájmeno 'me' a předložku 'a'."
+    },
+    {
+      "prompt": "Časujte pro tú ('nosíš')",
+      "solucion_es": "You wear dark glasses.",
+      "nota_gramatical": "Pravidelné sloveso na -ar ve 2. osobě jednotného čísla."
+    },
+    {
+      "prompt": "Časujte pro él ('vypadá jako')",
+      "solucion_es": "He looks like his grandfather.",
+      "nota_gramatical": "3. osoba jednotného čísla se zvratným zájmenem 'se'."
+    },
+    {
+      "prompt": "Časujte pro nosotros ('nosíme')",
+      "solucion_es": "We wear comfortable clothing.",
+      "nota_gramatical": "Pravidelný tvar 1. osoby množného čísla."
+    },
+    {
+      "prompt": "Časujte pro ellos ('vypadají jako')",
+      "solucion_es": "They look a lot alike.",
+      "nota_gramatical": "Zvratný tvar 3. osoby množného čísla."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Mužský → Ženský",
+      "orden": "Změnit na ženský tvar",
+      "solucion_es": "My aunt is tall.",
+      "nota_gramatical": "Změňte podstatné jméno 'tío' na 'tía' a přídavné jméno 'alto' na 'alta'."
+    },
+    {
+      "etiqueta": "Yo → Tú",
+      "orden": "Změnit na 2. osobu (tú)",
+      "solucion_es": "You look like your father.",
+      "nota_gramatical": "Změňte zvratné zájmeno 'me' na 'te' a sloveso na 'pareces'."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změnit na množné číslo (ellos)",
+      "solucion_es": "They wear sunglasses.",
+      "nota_gramatical": "Změňte sloveso 'lleva' na množné číslo 'llevan'."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změnit na množné číslo",
+      "solucion_es": "My brothers are blond.",
+      "nota_gramatical": "Převeďte přivlastňovací zájmeno, podstatné jméno, sloveso a přídavné jméno do množného čísla."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "I look like my father",
+          "pista_es": "Použijte 'parecerse' (yo)"
+        },
+        {
+          "prompt_es": "You look like your father",
+          "pista_es": "Použijte 'parecerse' (tú)"
+        },
+        {
+          "prompt_es": "He looks like his father",
+          "pista_es": "Použijte 'parecerse' (él)"
+        },
+        {
+          "prompt_es": "We look like our father",
+          "pista_es": "Použijte 'parecerse' (nosotros)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Popis členů rodiny a jejich fyzického vzhledu příteli.",
+    "ejemplo_nativo_es": "I look like my father; he is tall, wears a beard, and always wears glasses.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Popište výšku nebo vlasy člena rodiny."
+      },
+      {
+        "id": "m2",
+        "texto": "Zmiňte, komu se podobáte."
+      },
+      {
+        "id": "m3",
+        "texto": "Popište, jaké doplňky nosí."
+      }
+    ]
+  }
+}

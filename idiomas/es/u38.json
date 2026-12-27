@@ -1,0 +1,804 @@
+{
+  "id": "es-u38",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 38: Simple Future: Futuro Simple",
+  "titulo_i18n": {
+    "en": "Unit 38: Simple Future: Futuro Simple",
+    "es": "Unidad 38: Futuro Simple",
+    "fr": "Unité 38 : Futur simple",
+    "cs": "Jednotka 38: Jednoduchý budoucí čas"
+  },
+  "descripcion": "Master the simple future tense to make predictions, promises, and express probability.",
+  "descripcion_i18n": {
+    "en": "Master the simple future tense to make predictions, promises, and express probability.",
+    "es": "Domina el futuro simple para hacer predicciones, promesas y expresar probabilidad.",
+    "fr": "Maîtrisez le futur simple pour faire des prédictions, des promesses et exprimer la probabilité.",
+    "cs": "Zvládněte jednoduchý budoucí čas pro tvoření předpovědí, slibů a vyjádření pravděpodobnosti."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "The simple future is formed by adding endings (-é, -ás, -á, -emos, -éis, -án) directly to the full infinitive verb. Most verbs are regular, but key irregulars have modified stems like 'tendr-', 'harr-' (har-), 'podr-', and 'saldr-'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Regular Future Endings",
+        "formula": "infinitive + -é / -ás / -á / -emos / -éis / -án",
+        "ejemplos": [
+          "Halaré con el director mañana. (I will speak with the director tomorrow.)",
+          "Estudiarás la lección más tarde. (You will study the lesson later.)"
+        ],
+        "excepcion": "The entire infinitive remains intact before adding the ending."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Common Irregular Stems",
+        "formula": "irregular stem + future endings",
+        "ejemplos": [
+          "Tendré tiempo la próxima semana. (I will have time next week.)",
+          "Haré un informe completo pronto. (I will make a complete report soon.)"
+        ],
+        "excepcion": "Stems change (tener -> tendr-, hacer -> har-, poder -> podr-, salir -> saldr-)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expressing Probability in the Present",
+        "formula": "future tense for present supposition",
+        "ejemplos": [
+          "¿Qué hora será ahora? (What time can it be right now?)",
+          "Estarán en la reunión principal. (They are probably in the main meeting.)"
+        ],
+        "excepcion": "Used to speculate about a current situation rather than a future event."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "mañana",
+        "funcion": "tomorrow",
+        "uso": "Mañana tendré una reunión importante."
+      },
+      {
+        "palabra": "pronto",
+        "funcion": "soon",
+        "uso": "Lo haré pronto sin falta."
+      },
+      {
+        "palabra": "quizá",
+        "funcion": "perhaps",
+        "uso": "Quizá saldré más tarde."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "tener",
+      "traduccion": "to have",
+      "tiempo": "Future",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "tendré",
+          "ejemplo": "Tendré tiempo para revisar el documento.",
+          "ejemplo_es": "I will have time to review the document."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "tendrás",
+          "ejemplo": "Tendrás noticias mías muy pronto.",
+          "ejemplo_es": "You will have news from me very soon."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "tendrá",
+          "ejemplo": "Tendrá éxito en su nuevo proyecto.",
+          "ejemplo_es": "He will have success in his new project."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "tendremos",
+          "ejemplo": "Tendremos una respuesta definitiva el lunes.",
+          "ejemplo_es": "We will have a definitive answer on Monday."
+        },
+        {
+          "persona": "vosotros / vosotras (you all)",
+          "forma": "tendréis",
+          "ejemplo": "Tendréis que esperar un momento.",
+          "ejemplo_es": "You all will have to wait a moment."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "tendrán",
+          "ejemplo": "Tendrán acceso a toda la información.",
+          "ejemplo_es": "They will have access to all the information."
+        }
+      ]
+    },
+    {
+      "infinitivo": "hacer",
+      "traduccion": "to do / to make",
+      "tiempo": "Future",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "haré",
+          "ejemplo": "Haré una reserva para la cena.",
+          "ejemplo_es": "I will make a reservation for dinner."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "harás",
+          "ejemplo": "Harás un gran trabajo en la oficina.",
+          "ejemplo_es": "You will do a great job at the office."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "hará",
+          "ejemplo": "Hará frío durante la noche.",
+          "ejemplo_es": "It will be cold during the night."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "haremos",
+          "ejemplo": "Haremos lo posible para ayudar.",
+          "ejemplo_es": "We will do everything possible to help."
+        },
+        {
+          "persona": "vosotros / vosotras (you all)",
+          "forma": "haréis",
+          "ejemplo": "Haréis una presentación excelente.",
+          "ejemplo_es": "You all will give an excellent presentation."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "harán",
+          "ejemplo": "Harán cambios en el diseño final.",
+          "ejemplo_es": "They will make changes to the final design."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "quizá",
+      "traduccion": "perhaps",
+      "ipa": "/kiˈsa/",
+      "aprox": "kee-SAH",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quizá saldré temprano de trabajar.",
+      "ejemplo_es": "Perhaps I will leave work early."
+    },
+    {
+      "palabra": "promesa",
+      "traduccion": "promise",
+      "ipa": "/pɾoˈmesa/",
+      "aprox": "proh-MEH-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "promesas",
+      "ejemplo": "Haré una promesa sincera hoy.",
+      "ejemplo_es": "I will make a sincere promise today."
+    },
+    {
+      "palabra": "futuro",
+      "traduccion": "future",
+      "ipa": "/fuˈtuɾo/",
+      "aprox": "foo-TOO-roh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "futuros",
+      "ejemplo": "Pensaré en mi futuro con calma.",
+      "ejemplo_es": "I will think about my future calmly."
+    },
+    {
+      "palabra": "esperanza",
+      "traduccion": "hope",
+      "ipa": "/espeˈɾansa/",
+      "aprox": "ehs-peh-RAHN-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "esperanzas",
+      "ejemplo": "Mantendré la esperanza viva siempre.",
+      "ejemplo_es": "I will keep hope alive always."
+    },
+    {
+      "palabra": "probabilidad",
+      "traduccion": "probability",
+      "ipa": "/pɾobabiliˈdad/",
+      "aprox": "proh-bah-bee-lee-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "probabilidades",
+      "ejemplo": "Habrá una alta probabilidad de lluvia.",
+      "ejemplo_es": "There will be a high probability of rain."
+    },
+    {
+      "palabra": "sospecha",
+      "traduccion": "suspicion",
+      "ipa": "/sosˈpetʃa/",
+      "aprox": "sohs-PEH-chah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sospechas",
+      "ejemplo": "Tendré una sospecha sobre el caso.",
+      "ejemplo_es": "I will have a suspicion about the case."
+    },
+    {
+      "palabra": "evidencia",
+      "traduccion": "evidence",
+      "ipa": "/eβiˈdenθja/",
+      "aprox": "eh-bee-DEHN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "evidencias",
+      "ejemplo": "Analizaremos toda la evidencia disponible.",
+      "ejemplo_es": "We will analyze all available evidence."
+    },
+    {
+      "palabra": "suposición",
+      "traduccion": "supposition / guess",
+      "ipa": "/suposiˈsjon/",
+      "aprox": "soo-poh-see-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "suposiciones",
+      "ejemplo": "Haré una suposición basada en datos.",
+      "ejemplo_es": "I will make a supposition based on data."
+    },
+    {
+      "palabra": "apuesta",
+      "traduccion": "bet / wager",
+      "ipa": "/aˈpwes-ta/",
+      "aprox": "ah-PWES-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "apuestas",
+      "ejemplo": "Ganaré la apuesta sin problema.",
+      "ejemplo_es": "I will win the bet without any problem."
+    },
+    {
+      "palabra": "horizonte",
+      "traduccion": "horizon",
+      "ipa": "/oɾiˈsonte/",
+      "aprox": "oh-ree-SOHN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "horizontes",
+      "ejemplo": "Miraré hacia el horizonte lejano.",
+      "ejemplo_es": "I will look toward the distant horizon."
+    },
+    {
+      "palabra": "plazos",
+      "traduccion": "deadlines / time limits",
+      "ipa": "/ˈpla.θos/",
+      "aprox": "PLAH-sos",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "plazos",
+      "ejemplo": "El director establecerá los plazos para finalizar el proyecto de ingeniería.",
+      "ejemplo_es": "El director establecerá los plazos para finalizar el proyecto de ingeniería."
+    },
+    {
+      "palabra": "automatizar",
+      "traduccion": "to automate",
+      "ipa": "/aw.to.ma.tiˈθar/",
+      "aprox": "ow-toh-mah-tee-SAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La empresa va a automatizar toda la línea de producción el próximo mes.",
+      "ejemplo_es": "La empresa va a automatizar toda la línea de producción el próximo mes."
+    },
+    {
+      "palabra": "expediente",
+      "traduccion": "case file / dossier",
+      "ipa": "/eks.peˈðjen.te/",
+      "aprox": "eks-peh-DHYEN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "expedientes",
+      "ejemplo": "El abogado examinará el expediente antes de la vista judicial de mañana.",
+      "ejemplo_es": "El abogado examinará el expediente antes de la vista judicial de mañana."
+    },
+    {
+      "palabra": "garantizar",
+      "traduccion": "to guarantee",
+      "ipa": "/ɡa.ɾan.tiˈθar/",
+      "aprox": "gah-rahn-tee-SAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Este nuevo contrato va a garantizar la estabilidad financiera de la firma.",
+      "ejemplo_es": "Este nuevo contrato va a garantizar la estabilidad financiera de la firma."
+    },
+    {
+      "palabra": "próximamente",
+      "traduccion": "soon / coming soon",
+      "ipa": "/ˈprok.si.ma.men.te/",
+      "aprox": "PROK-see-mah-men-teh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Publicaremos los resultados de la auditoría fiscal próximamente.",
+      "ejemplo_es": "Publicaremos los resultados de la auditoría fiscal próximamente."
+    },
+    {
+      "palabra": "presupuesto",
+      "traduccion": "budget / estimate",
+      "ipa": "/pɾe.suˈpwes.to/",
+      "aprox": "preh-soo-PWES-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "presupuestos",
+      "ejemplo": "El departamento calculará el presupuesto detallado para el ejercicio fiscal.",
+      "ejemplo_es": "El departamento calculará el presupuesto detallado para el ejercicio fiscal."
+    },
+    {
+      "palabra": "monitorear",
+      "traduccion": "to monitor",
+      "ipa": "/mo.ni.to.ɾeˈar/",
+      "aprox": "moh-nee-toh-reh-AHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Los técnicos van a monitorear los servidores centrales durante toda la madrugada.",
+      "ejemplo_es": "Los técnicos van a monitorear los servidores centrales durante toda la madrugada."
+    },
+    {
+      "palabra": "posteriormente",
+      "traduccion": "subsequently / later on",
+      "ipa": "/pos.te.ɾjoɾˈmen.te/",
+      "aprox": "pos-teh-ryor-MEN-teh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Analizaremos primero los datos y posteriormente firmaremos el acuerdo comercial.",
+      "ejemplo_es": "Analizaremos primero los datos y posteriormente firmaremos el acuerdo comercial."
+    },
+    {
+      "palabra": "infraestructura",
+      "traduccion": "infrastructure",
+      "ipa": "/in.fɾas.tɾukˈtuɾ.ta/",
+      "aprox": "een-frahs-trook-TOO-trah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "infraestructuras",
+      "ejemplo": "El ayuntamiento renovará la infraestructura urbana de la zona norte.",
+      "ejemplo_es": "El ayuntamiento renovará la infraestructura urbana de la zona norte."
+    }
+  ],
+  "glosario_extra": {
+    "director": {
+      "traduccion": "director / manager",
+      "ipa": "/diˈɾektoɾ/",
+      "aprox": "dee-REHK-tohr"
+    },
+    "cliente": {
+      "traduccion": "client",
+      "ipa": "/kliˈente/",
+      "aprox": "klee-EHN-teh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Hablaré pronto con el director.",
+      "es": "I will speak with the director soon.",
+      "es_alt": [
+        "I'll talk to the manager shortly."
+      ],
+      "nota": "Uses regular future ending on hablar.",
+      "nativa": "Hablare en breve con él.",
+      "nativa_es": "I'll chat with him shortly."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mañana tendré una reunión importante.",
+      "es": "Tomorrow I will have an important meeting.",
+      "es_alt": [
+        "I'll have a major meeting tomorrow."
+      ],
+      "nota": "Uses irregular stem tendr- for tener.",
+      "nativa": "Mañana me toca reunión clave.",
+      "nativa_es": "Tomorrow I've got a key meeting."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Haré un informe completo pronto.",
+      "es": "I will make a complete report soon.",
+      "es_alt": [
+        "I'll do a full report shortly."
+      ],
+      "nota": "Uses irregular stem har- for hacer.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quizá saldré temprano de trabajar.",
+      "es": "Perhaps I will leave work early.",
+      "es_alt": [
+        "Maybe I'll get off work early."
+      ],
+      "nota": "Uses irregular stem saldr- for salir.",
+      "nativa": "A lo mejor salgo temprano.",
+      "nativa_es": "Maybe I'll head out early."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Podré terminar el proyecto mañana.",
+      "es": "I will be able to finish the project tomorrow.",
+      "es_alt": [
+        "I'll be able to wrap up the project tomorrow."
+      ],
+      "nota": "Uses irregular stem podr- for poder.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tomaremos una decisión sobre el futuro.",
+      "es": "We will make a decision about the future.",
+      "es_alt": [
+        "We'll take a decision regarding the future."
+      ],
+      "nota": "First person plural regular future.",
+      "nativa": "Tomaremos una decisión pronto.",
+      "nativa_es": "We'll make a decision soon."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Veremos el resultado final muy pronto.",
+      "es": "We will see the final result very soon.",
+      "es_alt": [
+        "We'll see the final outcome shortly."
+      ],
+      "nota": "Regular future of ver.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Habrá un cambio importante en la directiva.",
+      "es": "There will be an important change in the board.",
+      "es_alt": [
+        "There'll be a major change in management."
+      ],
+      "nota": "Haber in future is habrá (impersonal).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mantendré la esperanza en este proyecto.",
+      "es": "I will keep hope in this project.",
+      "es_alt": [
+        "I'll keep hope alive in this project."
+      ],
+      "nota": "Compound irregular future based on tener.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Encontraremos una solución adecuada hoy.",
+      "es": "We will find an adequate solution today.",
+      "es_alt": [
+        "We'll find a proper solution today."
+      ],
+      "nota": "Regular future ending for -ar verbs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Qué hora será en este momento?",
+      "es": "What time can it be right now?",
+      "es_alt": [
+        "What time might it be right now?"
+      ],
+      "nota": "Expressing probability in the present using future tense.",
+      "nativa": "¿Qué horas serán?",
+      "nativa_es": "What time could it be?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Estarán en la reunión principal ahora.",
+      "es": "They are probably in the main meeting now.",
+      "es_alt": [
+        "They must be in the main meeting now."
+      ],
+      "nota": "Future of estar expressing present supposition.",
+      "nativa": "Deben de estar en la reunión.",
+      "nativa_es": "They must be in the meeting."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hará mucho frío en la calle hoy.",
+      "es": "It is probably very cold outside today.",
+      "es_alt": [
+        "It must be very cold out on the street today."
+      ],
+      "nota": "Future of hacer for atmospheric probability.",
+      "nativa": "Seguro que hace frío fuera.",
+      "nativa_es": "It's surely cold outside."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tendrá unos treinta años de edad.",
+      "es": "He is probably around thirty years old.",
+      "es_alt": [
+        "He must be about thirty years old."
+      ],
+      "nota": "Future of tener for estimating age.",
+      "nativa": "Debe de tener unos treinta.",
+      "nativa_es": "He must be around thirty."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ganaré la apuesta sin ningún problema.",
+      "es": "I will win the bet without any problem.",
+      "es_alt": [
+        "I'll win the wager with no trouble at all."
+      ],
+      "nota": "Making a confident promise/prediction.",
+      "nativa": "Gano la apuesta fijo.",
+      "nativa_es": "I'm totally winning that bet."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Miraré hacia el horizonte con confianza.",
+      "es": "I will look toward the horizon with confidence.",
+      "es_alt": [
+        "I'll look toward the horizon confidently."
+      ],
+      "nota": "Regular future tense with prepositional phrase.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I will have')",
+      "frase_con_hueco": "Mañana ___ tiempo para todo.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "tendré",
+      "solucion": "Mañana tendré tiempo para todo.",
+      "solucion_es": "Tomorrow I will have time for everything.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular stem tendr- plus -é."
+    },
+    {
+      "prompt": "Conjuga para tú ('you will do')",
+      "frase_con_hueco": "Tú ___ un gran trabajo aquí.",
+      "infinitivo": "hacer",
+      "palabra_objetivo": "harás",
+      "solucion": "Tú harás un gran trabajo aquí.",
+      "solucion_es": "You will do a great job here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular stem har- plus -ás."
+    },
+    {
+      "prompt": "Conjuga para él ('he will be able')",
+      "frase_con_hueco": "Él ___ salir más tarde hoy.",
+      "infinitivo": "poder",
+      "palabra_objetivo": "podrá",
+      "solucion": "Él podrá salir más tarde hoy.",
+      "solucion_es": "He will be able to leave later today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular stem podr- plus -á."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we will leave')",
+      "frase_con_hueco": "Nosotros ___ temprano hacia el destino.",
+      "infinitivo": "salir",
+      "palabra_objetivo": "saldremos",
+      "solucion": "Nosotros saldremos temprano hacia el destino.",
+      "solucion_es": "We will leave early toward the destination.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular stem saldr- plus -emos."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they will speak')",
+      "frase_con_hueco": "Ellos ___ con el cliente mañana.",
+      "infinitivo": "hablar",
+      "palabra_objetivo": "hablarán",
+      "solucion": "Ellos hablarán con el cliente mañana.",
+      "solucion_es": "They will speak with the client tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular future ending -án on full infinitive."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Hablé con el director ayer.",
+      "orden": "Change from past to future tense (yo).",
+      "etiqueta": "Pasado → Futuro",
+      "solucion": "Hablaré con el director mañana.",
+      "solucion_es": "I will speak with the director tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Swapped preterite for simple future.",
+      "version_nativa": "Hablaré con él mañana.",
+      "version_nativa_es": "I'll talk to him tomorrow."
+    },
+    {
+      "base": "Tengo tiempo libre.",
+      "orden": "Change from present to future tense (yo).",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Tendré tiempo libre.",
+      "solucion_es": "I will have free time.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Used irregular stem tendr-.",
+      "version_nativa": "Tendré un rato libre.",
+      "version_nativa_es": "I'll have some free time."
+    },
+    {
+      "base": "Hago el informe hoy.",
+      "orden": "Change from present to future tense (yo).",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Haré el informe mañana.",
+      "solucion_es": "I will make the report tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Used irregular stem har-.",
+      "version_nativa": "Haré el informe luego.",
+      "version_nativa_es": "I'll do the report later."
+    },
+    {
+      "base": "Salgo temprano de trabajar.",
+      "orden": "Change from present to future tense (yo).",
+      "etiqueta": "Presente → Futuro",
+      "solucion": "Saldré temprano de trabajar.",
+      "solucion_es": "I will leave work early.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Used irregular stem saldr-.",
+      "version_nativa": "Saldré antes.",
+      "version_nativa_es": "I'll head out sooner."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I will have time",
+          "pista_es": "tener (yo)",
+          "solucion": "Tendré tiempo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You will have time",
+          "pista_es": "tener (tú)",
+          "solucion": "Tendrás tiempo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We will have time",
+          "pista_es": "tener (nosotros)",
+          "solucion": "Tendremos tiempo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They will have time",
+          "pista_es": "tener (ellos)",
+          "solucion": "Tendrán tiempo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing future plans and making professional predictions with a colleague.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State what you will do tomorrow regarding the report.",
+        "keywords": [
+          "haré",
+          "informe"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that you will have a meeting with the client soon.",
+        "keywords": [
+          "tendré",
+          "pronto"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué harás mañana en la oficina?",
+    "turnos_locales": [
+      "Mañana tendré una reunión importante con el cliente.",
+      "Haré el informe financiero antes del mediodía.",
+      "¡Perfecto! Nos vemos pronto entonces."
+    ],
+    "ejemplo_nativo": "Haré el informe completo y tendré una reunión con el cliente pronto.",
+    "ejemplo_nativo_es": "I will make the complete report and I will have a meeting with the client soon."
+  },
+  "nodos": [
+    {
+      "id": "es-u38-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u38-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u38-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u38-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u38-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing future plans and making professional predictions with a colleague.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State what you will do tomorrow regarding the report.",
+            "keywords": [
+              "haré",
+              "informe"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that you will have a meeting with the client soon.",
+            "keywords": [
+              "tendré",
+              "pronto"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué harás mañana en la oficina?",
+        "turnos_locales": [
+          "Mañana tendré una reunión importante con el cliente.",
+          "Haré el informe financiero antes del mediodía.",
+          "¡Perfecto! Nos vemos pronto entonces."
+        ],
+        "ejemplo_nativo": "Haré el informe completo y tendré una reunión con el cliente pronto.",
+        "ejemplo_nativo_es": "I will make the complete report and I will have a meeting with the client soon."
+      }
+    }
+  ]
+}

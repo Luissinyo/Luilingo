@@ -1,26 +1,349 @@
 {
   "curso": "es",
   "lang": "cs",
-  "version_curso": "es-4a60a74d0a90",
+  "version_curso": "18e1bc8990",
   "secciones": [
     {
-      "id": "sec-1",
+      "id": "es-fase-1",
       "titulo": "Fáze 1: Základní konverzační sada",
       "unidades": [
         {
           "id": "es-u1",
-          "titulo": "Jednotka 1: Pozdravy, zdvořilost a ser / estar",
-          "descripcion": "Základní pozdravy, španělské samohlásky a klíčový rozdíl mezi ser (identita) a estar (stav/místo)."
+          "titulo": "Lekce 1: Pozdravy, slušnost a slovesa ser / estar",
+          "descripcion": "Základní pozdravy, španělské samohlásky a hlavní rozdíl mezi ser (identita) a estar (stav/poloha)."
         },
         {
           "id": "es-u2",
-          "titulo": "Jednotka 2: Představení se, tener a otázky",
-          "descripcion": "Řekněte své jméno, původ a věk se slovesem tener a ptejte se pomocí ¿dónde?, ¿cómo? a ¿quién?."
+          "titulo": "Lekce 2: Představení se, sloveso tener a otázky",
+          "descripcion": "Sdílejte své jméno, původ a věk pomocí slovesa tener a kladejte jasné otázky pomocí ¿dónde?, ¿cómo? a ¿quién?."
         },
         {
           "id": "es-u3",
-          "titulo": "Jednotka 3: V kavárně, členy a objednávání",
-          "descripcion": "Objednávejte nápoje a jídlo se slovesy querer a necesitar a zvládněte členy (el/la, un/una)."
+          "titulo": "Lekce 3: V kavárně, členy a objednávání",
+          "descripcion": "Objednávejte nápoje a jídlo pomocí querer a necesitar a zvládněte mužské/ženské členy (el/la, un/una)."
+        },
+        {
+          "id": "es-u4",
+          "titulo": "Lekce 4: Čísla, ceny a hay (existuje / jsou)",
+          "descripcion": "Počítejte do 100, zeptejte se na ceny a popisujte existující věci."
+        },
+        {
+          "id": "es-u5",
+          "titulo": "Lekce 5: Pravidelná slovesa na -ar a každodenní činnosti",
+          "descripcion": "Zvládněte koncovky pravidelných sloves na -ar, tvořte přímé otázky a vyjadřujte každodenní činnosti."
+        },
+        {
+          "id": "es-u6",
+          "titulo": "Lekce 6: Pravidelná slovesa na -er / -ir a preference",
+          "descripcion": "Zvládněte koncovky pravidelných sloves na -er a -ir, vyjadřujte preference a přirozeně spojujte myšlenky."
+        },
+        {
+          "id": "es-u7",
+          "titulo": "Lekce 7: Cesty na místa: ir, venir a předložky",
+          "descripcion": "Zvládněte slovesa pohybu ir a venir v kombinaci s předložkami a místy."
+        },
+        {
+          "id": "es-u8",
+          "titulo": "Lekce 8: Sloveso gustar a mluvení o tom, co máme rádi",
+          "descripcion": "Přirozeně vyjadřujte oblíbené věci a nechuť pomocí slovesa gustar a zájmen nepřímého předmětu."
+        },
+        {
+          "id": "es-u9",
+          "titulo": "Lekce 9: Čas, dny a každodenní rutina",
+          "descripcion": "Zvládněte udávání času, dny v týdnu a popis svého denního harmonogramu pomocí sloves s kmenovou změnou."
+        },
+        {
+          "id": "es-u10",
+          "titulo": "Lekce 10: Moci, muset a vědět: poder, deber, saber",
+          "descripcion": "Zvládněte modální slovesa pro schopnost a povinnost a vyberte si mezi saber a conocer."
+        },
+        {
+          "id": "es-u11",
+          "titulo": "Lekce 11: Rodina, lidé a popis vzhledu",
+          "descripcion": "Popisujte členy rodiny a přátele s přesnou shodou rodu a čísla."
+        },
+        {
+          "id": "es-u12",
+          "titulo": "Lekce 12: Syntéza fáze 1: Dialogy ze skutečného života",
+          "descripcion": "Syntetizujte klíčová slovesa, rutiny a každodenní fráze do přirozených, plynulých konverzací."
+        }
+      ]
+    },
+    {
+      "id": "es-fase-2",
+      "titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+      "unidades": [
+        {
+          "id": "es-u13",
+          "titulo": "Lekce 13: Zvratná slovesa a ranní rutina",
+          "descripcion": "Zvládněte každodenní osobní návyky pomocí zvratných zájmen a ranních rutin."
+        },
+        {
+          "id": "es-u14",
+          "titulo": "Lekce 14: Domov, místnosti a nábytek",
+          "descripcion": "Popisujte byty, místnosti a to, kde se nacházejí předměty, pomocí předložek."
+        },
+        {
+          "id": "es-u15",
+          "titulo": "Lekce 15: Jídlo, vaření a nákupy v supermarketu",
+          "descripcion": "Zvládněte uličky v supermarketu, ingredience a objednávání lahodných jídel v restauracích."
+        },
+        {
+          "id": "es-u16",
+          "titulo": "Lekce 16: Blízká budoucnost: ir a + infinitiv",
+          "descripcion": "Zvládněte nadcházející plány, záměry a víkendové uspořádání v přirozené španělštině."
+        },
+        {
+          "id": "es-u17",
+          "titulo": "Lekce 17: Průběhový čas: estar + gerundio",
+          "descripcion": "Zvládněte průběhový čas pomocí 'estar' plus '-ando' nebo '-iendo' pro probíhající děje."
+        },
+        {
+          "id": "es-u18",
+          "titulo": "Lekce 18: Počasí, roční období a venkovní plány",
+          "descripcion": "Zvládněte výrazy pro počasí, sezónní aktivity a přizpůsobení venkovních plánů."
+        },
+        {
+          "id": "es-u19",
+          "titulo": "Lekce 19: Oblečení, barvy a nákupy v obchodech",
+          "descripcion": "Zvládněte kousky oblečení, zářivé barvy, velikosti a přirozené dialogy v obchodě."
+        },
+        {
+          "id": "es-u20",
+          "titulo": "Lekce 20: Město, směr a veřejná doprava",
+          "descripcion": "Zvládněte navigaci po ulicích, dávejte jasné pokyny a cestujte metrem, autobusem a vlakem."
+        },
+        {
+          "id": "es-u21",
+          "titulo": "Lekce 21: Zdraví, části těla a v lékárně",
+          "descripcion": "Mluvte o fyzických příznacích, bolestech těla a vyžadujte základní položky v lékárně."
+        },
+        {
+          "id": "es-u22",
+          "titulo": "Lekce 22: Zájmena přímého předmětu (lo, la, los, las)",
+          "descripcion": "Zvládněte zájmena přímého předmětu k nahrazení podstatných jmen a zamezení opakování."
+        },
+        {
+          "id": "es-u23",
+          "titulo": "Lekce 23: Zájmena nepřímého předmětu (me, te, le, nos)",
+          "descripcion": "Zvládněte zájmena nepřímého předmětu k vyjádření toho, kdo přijímá akci v každodenních dialogu."
+        },
+        {
+          "id": "es-u24",
+          "titulo": "Lekce 24: Srovnávání a superlativy",
+          "descripcion": "Zvládněte srovnávání nerovnosti, rovnosti a nepravidelná přídavná jména jako mejor a peor."
+        },
+        {
+          "id": "es-u26",
+          "titulo": "Lekce 26: Práce, profese a kancelářský život",
+          "descripcion": "Zvládněte profesionální rutiny, kancelářský život a každodenní úkoly ve španělštině."
+        },
+        {
+          "id": "es-u27",
+          "titulo": "Lekce 27: Technologie, telefon a online komunikace",
+          "descripcion": "Zvládněte každodenní technologické termíny, posílejte zprávy a řešte základní problémy."
+        },
+        {
+          "id": "es-u28",
+          "titulo": "Lekce 28: Por vs. para: Základní každodenní použití",
+          "descripcion": "Zvládněte zásadní rozdíl mezi por a para v běžných kontextech."
+        },
+        {
+          "id": "es-u29",
+          "titulo": "Lekce 29: Kladný rozkazovací způsob a udílení rad",
+          "descripcion": "Zvládněte přátelské rozkazy s tú a usted pro udávání směrů, pokynů a rad."
+        },
+        {
+          "id": "es-u30",
+          "titulo": "Lekce 30: Syntéza fáze 2: Město a každodenní život",
+          "descripcion": "Zvládněte městské pochůzky, cestovní logistiku a rutinní sociální interakce."
+        }
+      ]
+    },
+    {
+      "id": "es-fase-3",
+      "titulo": "Fáze 3: Slovesné časy a vyprávění příběhů",
+      "unidades": [
+        {
+          "id": "es-u31",
+          "titulo": "Lekce 31: Předpřítomný čas: Pretérito Perfecto",
+          "descripcion": "Mluvte o nedávných životních zkušenostech a dokončených dějích pomocí pomocného slovesa haber."
+        },
+        {
+          "id": "es-u32",
+          "titulo": "Lekce 32: Nepravidelná příčestí a životní zkušenosti",
+          "descripcion": "Zvládněte základní nepravidelná příčestí a diskutujte o životních zkušenostech s ya a nunca."
+        },
+        {
+          "id": "es-u33",
+          "titulo": "Lekce 33: Jednoduchý minulý čas: Pretérito Indefinido (pravidelný)",
+          "descripcion": "Zvládněte koncovky pravidelného španělského minulého času a vyprávějte dokončené minulé události."
+        },
+        {
+          "id": "es-u34",
+          "titulo": "Lekce 34: Klíčová nepravidelná slovesa v Pretérito Indefinido",
+          "descripcion": "Zvládněte základní nepravidelné minulé kmeny jako fui, tuve a hice pro každodenní vyprávění příběhů."
+        },
+        {
+          "id": "es-u35",
+          "titulo": "Lekce 35: Minulý čas nedokonavý: Pretérito Imperfecto",
+          "descripcion": "Zvládněte minulý čas nedokonavý k popisu dětských návyků, probíhajících minulých stavů a pozadí scén."
+        },
+        {
+          "id": "es-u36",
+          "titulo": "Lekce 36: Indefinido vs. Imperfecto v příbězích",
+          "descripcion": "Zvládněte popisy pozadí pomocí imperfecto a přerušující události pomocí indefinido."
+        },
+        {
+          "id": "es-u37",
+          "titulo": "Lekce 37: Předpředminulý čas: Pretérito Pluscuamperfecto",
+          "descripcion": "Zvládněte předpředminulý čas (había + minulé příčestí) k mluvení o dřívějších minulých dějích."
+        },
+        {
+          "id": "es-u38",
+          "titulo": "Lekce 38: Budoucí čas jednoduchý: Futuro Simple",
+          "descripcion": "Zvládněte jednoduchý budoucí čas k vytváření předpovědí, slibů a vyjadřování pravděpodobnosti."
+        },
+        {
+          "id": "es-u39",
+          "titulo": "Lekce 39: Podmiňovací způsob jednoduchý: Condicional Simple",
+          "descripcion": "Zvládněte zdvořilé žádosti, rady a hypotetická přání pomocí jednoduchého kondicionálu."
+        },
+        {
+          "id": "es-u40",
+          "titulo": "Lekce 40: Dvojitá zájmena předmětu (se lo / me la)",
+          "descripcion": "Zvládněte kombinování nepřímých a přímých zájmen předmětu a změnu le na se."
+        },
+        {
+          "id": "es-u41",
+          "titulo": "Lekce 41: Záporný rozkazovací způsob a zákaz",
+          "descripcion": "Zvládněte záporné příkazy k nastavení hranic, varování a nabízení ujištění."
+        },
+        {
+          "id": "es-u42",
+          "titulo": "Lekce 42: Úvod do přítomného konjunktivu (přání)",
+          "descripcion": "Zvládněte výrazy touhy a naděje pomocí 'querer que', 'esperar que' a 'ojalá'."
+        },
+        {
+          "id": "es-u43",
+          "titulo": "Lekce 43: Konjunktiv pro emoce a hodnotové soudy",
+          "descripcion": "Zvládněte přítomný konjunktiv po emočních spouštěčích a neosobních hodnotových soudech."
+        },
+        {
+          "id": "es-u44",
+          "titulo": "Lekce 44: Konjunktiv pro pochybnosti, popření a nejistotu",
+          "descripcion": "Zvládněte vyjadřování pochybností a popření pomocí přítomného konjunktivu po slovesech záporné jistoty."
+        },
+        {
+          "id": "es-u45",
+          "titulo": "Lekce 45: Časové věty: Cuando, Hasta que, En cuanto",
+          "descripcion": "Zvládněte budoucí časové věty pomocí konjunktivu po cuando, hasta que a en cuanto."
+        },
+        {
+          "id": "es-u46",
+          "titulo": "Lekce 46: Vztažné věty (que, quien, donde, cuyo)",
+          "descripcion": "Zvládněte vztažná zájmena jako que, quien, donde a cuyo pro plynulé propojení myšlenek."
+        },
+        {
+          "id": "es-u47",
+          "titulo": "Lekce 47: Cestovatelské příběhy, anekdoty a nečekané události",
+          "descripcion": "Zvládněte minulé časy pro vyprávění příběhů a zvládněte nečekané cestovní incidenty."
+        },
+        {
+          "id": "es-u48",
+          "titulo": "Lekce 48: Syntéza fáze 3: Minulost, budoucnost a konjunktiv",
+          "descripcion": "Zvládněte plynulou integraci minulých vyprávění, budoucích plánů a názorů v konjunktivu."
+        }
+      ]
+    },
+    {
+      "id": "es-fase-4",
+      "titulo": "Fáze 4: Soudržnost a rodilá mluva",
+      "unidades": [
+        {
+          "id": "es-u49",
+          "titulo": "Lekce 49: Logické spojky: Příčina a důsledek",
+          "descripcion": "Zvládněte spojky příčiny a důsledku pro nuancované argumenty."
+        },
+        {
+          "id": "es-u50",
+          "titulo": "Lekce 50: Kontrast a ústupek (Aunque + ind./subj.)",
+          "descripcion": "Zvládněte kontrast a ústupek pomocí aunque s indikativem a konjunktivem."
+        },
+        {
+          "id": "es-u51",
+          "titulo": "Lekce 51: Minulý konjunktiv a zdvořilé žádosti",
+          "descripcion": "Zvládněte minulý konjunktiv k vyjádření zdvořilých přání, hypotéz a neskutečných podmínek."
+        },
+        {
+          "id": "es-u52",
+          "titulo": "Lekce 52: Podmínkové věty (Si + imperfecto subj.)",
+          "descripcion": "Zvládněte podmínkové věty 2. typu k diskusi o hypotetických a nepravděpodobných scénářích."
+        },
+        {
+          "id": "es-u53",
+          "titulo": "Lekce 53: Minulé hypotézy a výčitky",
+          "descripcion": "Zvládněte minulé kontrafaktuály s předpředminulým konjunktivem a strukturami kondicionálu perfektu."
+        },
+        {
+          "id": "es-u54",
+          "titulo": "Lekce 54: Trpný rod a neosobní 'Se'",
+          "descripcion": "Zvládněte přirozené španělské neosobní a trpné struktury namísto doslovných překladů."
+        },
+        {
+          "id": "es-u55",
+          "titulo": "Lekce 55: Slovesné perifráze (Llevar, Seguir, Acabar de)",
+          "descripcion": "Zvládněte slovesné perifráze k vyjádření trvání, kontinuity a nedávných dějů."
+        },
+        {
+          "id": "es-u56",
+          "titulo": "Lekce 56: Slovesa změny (Ponerse, Volverse, Hacerse)",
+          "descripcion": "Zvládněte španělská slovesa změny k vyjádření emocionálních, náhlých nebo hlubokých životních zvratů."
+        },
+        {
+          "id": "es-u57",
+          "titulo": "Lekce 57: Nepřímá řeč: Estilo Indirecto",
+          "descripcion": "Zvládněte nepřímou řeč, posun časů a přesné odkazování ve sděleních a otázkách."
+        },
+        {
+          "id": "es-u58",
+          "titulo": "Lekce 58: Hovorová vs. formální španělská úroveň",
+          "descripcion": "Zvládněte přechod mezi běžnou hovorovou mluvou a vytříbenou profesionální mluvou."
+        },
+        {
+          "id": "es-u59",
+          "titulo": "Lekce 59: Práce, pohovory a profesionální e-maily",
+          "descripcion": "Zvládněte profesionální komunikaci, pohovory a formální korespondenci ve španělštině."
+        },
+        {
+          "id": "es-u60",
+          "titulo": "Lekce 60: Bydlení, smlouvy a byrokracie",
+          "descripcion": "Navigujte s jistotou nájmy, zálohy, bankovnictví a administrativní postupy."
+        },
+        {
+          "id": "es-u61",
+          "titulo": "Lekce 61: Debata, přesvědčování a nuancované názory",
+          "descripcion": "Zvládněte diplomatický nesouhlas, braňte pozice a přirozeně zmírňujte svá tvrzení."
+        },
+        {
+          "id": "es-u62",
+          "titulo": "Lekce 62: Zprávy, společnost a životní prostředí",
+          "descripcion": "Zvládněte slovní zásobu ze současného dění a struktury debat o životním prostředí."
+        },
+        {
+          "id": "es-u63",
+          "titulo": "Lekce 63: Kultura, film, gastronomie a recenze",
+          "descripcion": "Zvládněte expresivní jazyk k recenzování filmů, literatury, hudby a latinskoamerické kuchyně."
+        },
+        {
+          "id": "es-u64",
+          "titulo": "Lekce 64: Základní španělské idiomů a diskurzní markery",
+          "descripcion": "Zvládněte vysoce frekventované konverzační idiomy, diskurzní markery a přirozené vycpávkové slova."
+        },
+        {
+          "id": "es-u65",
+          "titulo": "Lekce 65: Praktické zvládnutí: Otevřená konverzace a syntéza",
+          "descripcion": "Zvládněte otevřenou konverzaci syntézou složitých časů, konjunktivních nálad a rodilých mluv."
         }
       ]
     }
@@ -32,7 +355,7 @@
       "ejemplo_es": "Ahoj, jsem tady!"
     },
     "buenos días": {
-      "traduccion": "dobré ráno / dobrý den",
+      "traduccion": "dobré ráno",
       "categoria": "Pozdrav",
       "ejemplo_es": "Dobré ráno, jak se máš?"
     },
@@ -44,27 +367,27 @@
     "adiós": {
       "traduccion": "na shledanou",
       "categoria": "Pozdrav",
-      "ejemplo_es": "Na shledanou, mockrát děkuji!"
+      "ejemplo_es": "Na shledanou, moc děkuji!"
     },
     "gracias": {
       "traduccion": "děkuji",
-      "categoria": "Zdvořilost",
+      "categoria": "Slušnost",
       "ejemplo_es": "Děkuji, mám se velmi dobře."
     },
     "por favor": {
       "traduccion": "prosím",
-      "categoria": "Zdvořilost",
-      "ejemplo_es": "Tady, prosím."
+      "categoria": "Slušnost",
+      "ejemplo_es": "Tady to je, prosím."
     },
     "perdón": {
-      "traduccion": "promiň / promiňte",
-      "categoria": "Zdvořilost",
-      "ejemplo_es": "Promiň, jsi unavený?"
+      "traduccion": "pardon / promiňte",
+      "categoria": "Slušnost",
+      "ejemplo_es": "Promiňte, jste unavený?"
     },
     "sí": {
       "traduccion": "ano",
       "categoria": "Příslovce",
-      "ejemplo_es": "Ano, jsem připravený."
+      "ejemplo_es": "Ano, jsem připraven."
     },
     "no": {
       "traduccion": "ne",
@@ -77,7 +400,7 @@
       "ejemplo_es": "Mám se velmi dobře, děkuji."
     },
     "contento": {
-      "traduccion": "spokojený / šťastný",
+      "traduccion": "šťastný / spokojený",
       "categoria": "Přídavné jméno",
       "ejemplo_es": "Jsem tady velmi spokojený."
     },
@@ -87,19 +410,19 @@
       "ejemplo_es": "Dnes jsem unavený, ale v pořádku."
     },
     "aquí": {
-      "traduccion": "tady / zde",
+      "traduccion": "tady",
       "categoria": "Příslovce",
       "ejemplo_es": "Jsme teď tady."
     },
     "amable": {
-      "traduccion": "milý / laskavý",
+      "traduccion": "laskavý / milý",
       "categoria": "Přídavné jméno",
-      "ejemplo_es": "Jsi velmi milý, děkuji."
+      "ejemplo_es": "Jsi velmi laskavý, děkuji."
     },
     "hasta luego": {
-      "traduccion": "uvidíme se později",
+      "traduccion": "zatím ahoj / na viděnou",
       "categoria": "Pozdrav",
-      "ejemplo_es": "Děkuji, uvidíme se později!"
+      "ejemplo_es": "Děkuji, zatím ahoj!"
     },
     "nombre": {
       "traduccion": "jméno",
@@ -107,9 +430,9 @@
       "ejemplo_es": "Moje jméno je Luis."
     },
     "amigo": {
-      "traduccion": "kamarád / přítel",
+      "traduccion": "přítel",
       "categoria": "Podstatné jméno",
-      "ejemplo_es": "Mám kamaráda v Madridu."
+      "ejemplo_es": "Mám přítele v Madridu."
     },
     "familia": {
       "traduccion": "rodina",
@@ -119,10 +442,10 @@
     "ciudad": {
       "traduccion": "město",
       "categoria": "Podstatné jméno",
-      "ejemplo_es": "Toto město je velmi hezké."
+      "ejemplo_es": "Toto město je velmi pěkné."
     },
     "país": {
-      "traduccion": "země / stát",
+      "traduccion": "země",
       "categoria": "Podstatné jméno",
       "ejemplo_es": "Španělsko je velmi velká země."
     },
@@ -132,7 +455,7 @@
       "ejemplo_es": "Můj dům je blízko."
     },
     "años": {
-      "traduccion": "roky / let (věk)",
+      "traduccion": "roky (věk)",
       "categoria": "Podstatné jméno",
       "ejemplo_es": "Je mi třicet let."
     },
@@ -152,17 +475,17 @@
       "ejemplo_es": "Jsem tady student."
     },
     "trabajo": {
-      "traduccion": "práce / zaměstnání",
+      "traduccion": "práce",
       "categoria": "Podstatné jméno",
       "ejemplo_es": "Mám dobrou práci."
     },
     "tiempo": {
-      "traduccion": "čas",
+      "traduccion": "čas / počasí",
       "categoria": "Podstatné jméno",
       "ejemplo_es": "Máš dnes čas?"
     },
     "dónde": {
-      "traduccion": "kde / kam",
+      "traduccion": "kde",
       "categoria": "Příslovce",
       "ejemplo_es": "Odkud jsi?"
     },
@@ -174,7 +497,7 @@
     "quién": {
       "traduccion": "kdo",
       "categoria": "Zájmeno",
-      "ejemplo_es": "Kdo je tvůj kamarád?"
+      "ejemplo_es": "Kdo je tvůj přítel?"
     },
     "café": {
       "traduccion": "káva",
@@ -197,9 +520,9 @@
       "ejemplo_es": "Kávu s mlékem, prosím."
     },
     "pan": {
-      "traduccion": "chléb / pečivo",
+      "traduccion": "chléb",
       "categoria": "Podstatné jméno",
-      "ejemplo_es": "Chceme trochu chleba."
+      "ejemplo_es": "Chceme nějaký chléb."
     },
     "mesa": {
       "traduccion": "stůl",
@@ -242,14 +565,3741 @@
       "ejemplo_es": "Chci čaj bez cukru."
     },
     "ahora": {
-      "traduccion": "teď / nyní",
+      "traduccion": "teď",
       "categoria": "Příslovce",
-      "ejemplo_es": "Chceme teď účet."
+      "ejemplo_es": "Chceme účet teď."
     },
     "otro": {
       "traduccion": "další / jiný",
-      "categoria": "Determinant",
-      "ejemplo_es": "Chci další kávu, prosím."
+      "categoria": "Zájmeno / Určovatel",
+      "ejemplo_es": "Chci ještě jednu kávu, prosím."
+    },
+    "diez": {
+      "traduccion": "deset",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na stole je deset knih."
+    },
+    "veinte": {
+      "traduccion": "dvacet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V kapse je dvacet eur."
+    },
+    "cincuenta": {
+      "traduccion": "padesát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V parku je padesát lidí."
+    },
+    "cien": {
+      "traduccion": "sto",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V této knize je sto stran."
+    },
+    "euro": {
+      "traduccion": "euro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lístek stojí jedno euro."
+    },
+    "precio": {
+      "traduccion": "cena",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cena je dnes velmi vysoká."
+    },
+    "billete": {
+      "traduccion": "jízdenka / bankovka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jízdenka stojí dvacet eur."
+    },
+    "silla": {
+      "traduccion": "židle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tam je rozbitá židle."
+    },
+    "tienda": {
+      "traduccion": "obchod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Teď je tu otevřený obchod."
+    },
+    "mercado": {
+      "traduccion": "trh / tržiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes je tu velké tržiště."
+    },
+    "reloj": {
+      "traduccion": "hodinky / hodiny",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hodinky stojí sto eur."
+    },
+    "libro": {
+      "traduccion": "kniha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kniha stojí deset eur."
+    },
+    "cuaderno": {
+      "traduccion": "sešit",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Sešit stojí pět eur."
+    },
+    "mi": {
+      "traduccion": "můj",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Moje kniha je na stole."
+    },
+    "tu": {
+      "traduccion": "tvůj",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Tvůj sešit stojí deset eur."
+    },
+    "su": {
+      "traduccion": "jeho / její / váš",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Jeho hodinky jsou velmi drahé."
+    },
+    "bolsillo": {
+      "traduccion": "kapsa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V kapse je dvacet eur."
+    },
+    "cinco": {
+      "traduccion": "pět",
+      "categoria": "Slovní zásoba"
+    },
+    "oficina": {
+      "traduccion": "kancelář",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zítra musím navštívit kancelář."
+    },
+    "proyecto": {
+      "traduccion": "projekt",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes chci dokončit projekt."
+    },
+    "informe": {
+      "traduccion": "zpráva / report",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nyní musíš zkontrolovat zprávu."
+    },
+    "reunión": {
+      "traduccion": "schůzka / porada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš připravit týdenní poradu."
+    },
+    "horario": {
+      "traduccion": "harmonogram / jízdní řád",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podívám se na harmonogram."
+    },
+    "correo": {
+      "traduccion": "pošta / e-mail",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chystám se poslat e-mail."
+    },
+    "mensaje": {
+      "traduccion": "zpráva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš si přečíst tuto naléhavou zprávu."
+    },
+    "cliente": {
+      "traduccion": "klient / zákazník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci pozdravit nového klienta."
+    },
+    "estudio": {
+      "traduccion": "studie / ateliér",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci začít novou studii."
+    },
+    "examen": {
+      "traduccion": "zkouška",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš udělat tuto obtížnou zkoušku."
+    },
+    "lección": {
+      "traduccion": "lekce",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chystám se zopakovat lekci."
+    },
+    "libreta": {
+      "traduccion": "zápisník / sešit",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím si koupit zápisník."
+    },
+    "factura": {
+      "traduccion": "faktura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes musíš zaplatit fakturu."
+    },
+    "regalo": {
+      "traduccion": "dárek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci koupit speciální dárek."
+    },
+    "bolso": {
+      "traduccion": "taška / kabelka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím si koupit novou tašku."
+    },
+    "estudiar": {
+      "traduccion": "studovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci každý den studovat španělštinu."
+    },
+    "comprar": {
+      "traduccion": "koupit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji si koupit nový sešit."
+    },
+    "hoy": {
+      "traduccion": "dnes",
+      "categoria": "Slovní zásoba"
+    },
+    "beber": {
+      "traduccion": "pít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci teď pít studenou vodu."
+    },
+    "jugo": {
+      "traduccion": "džus",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Přírodní džus má vitamíny."
+    },
+    "fruta": {
+      "traduccion": "ovoce",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každý den jíš čerstvé ovoce."
+    },
+    "sopa": {
+      "traduccion": "polévka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Horká polévka velmi zahřeje."
+    },
+    "restaurante": {
+      "traduccion": "restaurace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Italská restaurace otevírá pozdě."
+    },
+    "escribir": {
+      "traduccion": "psát",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji napsat formální dopis."
+    },
+    "abrir": {
+      "traduccion": "otevřít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se otevřít hlavní dveře."
+    },
+    "carta": {
+      "traduccion": "dopis / jídelní lístek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes píšeš dlouhý dopis."
+    },
+    "ventana": {
+      "traduccion": "okno",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ráno otevíráš okno."
+    },
+    "puerta": {
+      "traduccion": "dveře",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hlavní dveře se samy zavírají."
+    },
+    "piso": {
+      "traduccion": "byt / podlaha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bydlím ve velmi centrálním bytě."
+    },
+    "preferir": {
+      "traduccion": "upřednostňovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci upřednostňovat zdravé možnosti."
+    },
+    "gustar": {
+      "traduccion": "mít rád / chutnat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Bude se mi líbit toto speciální jídlo."
+    },
+    "interesante": {
+      "traduccion": "zajímavý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Čteš velmi zajímavou knihu."
+    },
+    "tranquilo": {
+      "traduccion": "klidný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Obytná čtvrť je klidná."
+    },
+    "moderno": {
+      "traduccion": "moderní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kupujeme velmi moderní auto."
+    },
+    "luminoso": {
+      "traduccion": "světlý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Máme velmi světlý ateliér."
+    },
+    "banco": {
+      "traduccion": "banka / lavička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji najít nejbližší banku."
+    },
+    "estación": {
+      "traduccion": "nádraží / stanice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám vlakové nádraží."
+    },
+    "parque": {
+      "traduccion": "park",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději navštěvuji tento klidný park."
+    },
+    "farmacia": {
+      "traduccion": "lékárna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš hledat otevřenou lékárnu."
+    },
+    "hospital": {
+      "traduccion": "nemocnice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji najít hlavní nemocnici."
+    },
+    "supermercado": {
+      "traduccion": "supermarket",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci navštívit velký supermarket."
+    },
+    "aeropuerto": {
+      "traduccion": "letiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš dorazit na letiště včas."
+    },
+    "museo": {
+      "traduccion": "muzeum",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Rád navštěvuji historické muzeum."
+    },
+    "calle": {
+      "traduccion": "ulice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději chodím po této ulici."
+    },
+    "plaza": {
+      "traduccion": "náměstí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můžeme přejít centrální náměstí."
+    },
+    "hotel": {
+      "traduccion": "hotel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chystám se rezervovat elegantní hotel."
+    },
+    "metro": {
+      "traduccion": "metro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději jezdím rychlým metrem."
+    },
+    "autobús": {
+      "traduccion": "autobus",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tady musíš počkat na autobus."
+    },
+    "taxi": {
+      "traduccion": "taxík",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chystám se zavolat žlutý taxík."
+    },
+    "maleta": {
+      "traduccion": "kufr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chystám se sbalit si lehký kufr."
+    },
+    "mapa": {
+      "traduccion": "mapa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš se podívat na mapu města."
+    },
+    "cercano": {
+      "traduccion": "blízký",
+      "categoria": "Slovní zásoba"
+    },
+    "rápido": {
+      "traduccion": "rychlý",
+      "categoria": "Slovní zásoba"
+    },
+    "cine": {
+      "traduccion": "kino",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V pátek chodím raději do kina."
+    },
+    "música": {
+      "traduccion": "hudba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ke studiu poslouchám vážnou hudbu."
+    },
+    "arte": {
+      "traduccion": "umění",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moderní umění je velmi zajímavé."
+    },
+    "deporte": {
+      "traduccion": "sport",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každý měsíc provozuji nový sport."
+    },
+    "viaje": {
+      "traduccion": "výlet / cesta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento výlet do Španělska je nezapomenutelný."
+    },
+    "fotografía": {
+      "traduccion": "fotografie",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Urbánní fotografie vyžaduje hodně trpělivosti."
+    },
+    "lectura": {
+      "traduccion": "četba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Noční četba mi uvolňuje mysl."
+    },
+    "arquitectura": {
+      "traduccion": "architektura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Gotická architektura ohromuje každého."
+    },
+    "literatura": {
+      "traduccion": "literatura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na univerzitě studuji současnou literaturu."
+    },
+    "teatro": {
+      "traduccion": "divadlo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji lístky do centrálního divadla."
+    },
+    "paseo": {
+      "traduccion": "procházka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dávám si dlouhou procházku parkem."
+    },
+    "cocina": {
+      "traduccion": "vaření / kuchyně",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Učím se tradiční španělské vaření."
+    },
+    "pintura": {
+      "traduccion": "malba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Obdivuji tuto olejomalbu."
+    },
+    "naturaleza": {
+      "traduccion": "příroda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Užívám si pozorování přírody."
+    },
+    "fascinante": {
+      "traduccion": "fascinující",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tento dokument mi připadá fascinující."
+    },
+    "aburrido": {
+      "traduccion": "nudný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Považuji tuto knihu za velmi nudnou."
+    },
+    "divertido": {
+      "traduccion": "zábavný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Zdá se mi to jako velmi zábavná hra."
+    },
+    "odiar": {
+      "traduccion": "nenávidět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Umím nenávidět brzké vstávání v neděli."
+    },
+    "ruido": {
+      "traduccion": "hluk",
+      "categoria": "Slovní zásoba"
+    },
+    "madrugar": {
+      "traduccion": "vstávat brzy",
+      "categoria": "Slovní zásoba"
+    },
+    "hora": {
+      "traduccion": "hodina / čas",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nemám pevnou hodinu na oběd."
+    },
+    "minuto": {
+      "traduccion": "minuta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Čekám minutu u dveří."
+    },
+    "mediodía": {
+      "traduccion": "poledne",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V poledne sním něco lehkého."
+    },
+    "medianoche": {
+      "traduccion": "půlnoc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "O půlnoci hluboce spím."
+    },
+    "temprano": {
+      "traduccion": "brzy",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Raději vstávám brzy."
+    },
+    "tarde": {
+      "traduccion": "pozdě / odpoledne",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Přicházím pozdě kvůli provozu."
+    },
+    "lunes": {
+      "traduccion": "pondělí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pondělí začíná můj pracovní týden."
+    },
+    "martes": {
+      "traduccion": "úterý",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V úterý mám důležitou schůzku."
+    },
+    "miércoles": {
+      "traduccion": "středa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ve středu odpoledne odpočívám."
+    },
+    "jueves": {
+      "traduccion": "čtvrtek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ve čtvrtek studuji pokročilou gramatiku."
+    },
+    "viernes": {
+      "traduccion": "pátek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V pátek oslavuji víkend."
+    },
+    "sábado": {
+      "traduccion": "sobota",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V sobotu navštěvuji centrální trh."
+    },
+    "domingo": {
+      "traduccion": "neděle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V neděli vařím pro svou rodinu."
+    },
+    "hacer": {
+      "traduccion": "dělat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci dnes cvičit."
+    },
+    "salir": {
+      "traduccion": "jít ven / odejít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš odejít před osmou."
+    },
+    "empezar": {
+      "traduccion": "začít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystáme se začít lekci."
+    },
+    "rutina": {
+      "traduccion": "rutina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každý den dodržuji přísnou rutinu."
+    },
+    "agenda": {
+      "traduccion": "diář / harmonogram",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zapisuji si své úkoly do diáře."
+    },
+    "semana": {
+      "traduccion": "týden",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento týden mám hodně práce."
+    },
+    "clase": {
+      "traduccion": "třída / hodina",
+      "categoria": "Slovní zásoba"
+    },
+    "poder": {
+      "traduccion": "moci",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci umět mluvit bez strachu."
+    },
+    "deber": {
+      "traduccion": "muset / měl by",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš bance dlužit peníze."
+    },
+    "saber": {
+      "traduccion": "vědět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji hned znát pravdu."
+    },
+    "conocer": {
+      "traduccion": "znát / poznat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci letos poznat Madrid."
+    },
+    "habilidad": {
+      "traduccion": "dovednost / schopnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tohle je velmi užitečná dovednost."
+    },
+    "obligación": {
+      "traduccion": "povinnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám důležitou povinnost."
+    },
+    "secreto": {
+      "traduccion": "tajemství",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona drží velmi velké tajemství."
+    },
+    "norma": {
+      "traduccion": "pravidlo / normy",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš dodržovat toto přísné pravidlo."
+    },
+    "respuesta": {
+      "traduccion": "odpověď",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes hledám jasnou odpověď."
+    },
+    "información": {
+      "traduccion": "informace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji relevantnější informace."
+    },
+    "motivo": {
+      "traduccion": "důvod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Neznám přesný důvod."
+    },
+    "problema": {
+      "traduccion": "problém",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento problém můžeme vyřešit společně."
+    },
+    "solución": {
+      "traduccion": "řešení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíme najít rychlé řešení."
+    },
+    "verdad": {
+      "traduccion": "pravda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci znát celou pravdu."
+    },
+    "experiencia": {
+      "traduccion": "zkušenost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tuto jedinečnou zkušenost dobře znám."
+    },
+    "decisión": {
+      "traduccion": "rozhodnutí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš učinit pevné rozhodnutí."
+    },
+    "oportunidad": {
+      "traduccion": "příležitost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můžeme využít této skvělé příležitosti."
+    },
+    "situación": {
+      "traduccion": "situace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíme tuto obtížnou situaci kontrolovat."
+    },
+    "resultado": {
+      "traduccion": "výsledek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můžeme očekávat dobrý výsledek."
+    },
+    "fluidez": {
+      "traduccion": "plynulost",
+      "categoria": "Slovní zásoba"
+    },
+    "tío": {
+      "traduccion": "strýc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj strýc je velmi vysoký."
+    },
+    "tía": {
+      "traduccion": "teta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje teta má blond vlasy."
+    },
+    "primo": {
+      "traduccion": "bratranec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj bratranec žije v Madridu."
+    },
+    "prima": {
+      "traduccion": "sestřenice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje sestřenice je velmi milá."
+    },
+    "abuelo": {
+      "traduccion": "dědeček",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj dědeček má bílý plnovous."
+    },
+    "abuela": {
+      "traduccion": "babička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Moje babička nosí brýle."
+    },
+    "rubio": {
+      "traduccion": "blond",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj bratr je blond."
+    },
+    "moreno": {
+      "traduccion": "tmavovlasý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj otec je tmavovlasý."
+    },
+    "pelirrojo": {
+      "traduccion": "zrzavý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj přítel je zrzavý."
+    },
+    "alto": {
+      "traduccion": "vysoký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Ten chlapec je velmi vysoký."
+    },
+    "bajo": {
+      "traduccion": "nízký / malý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj soused je malý."
+    },
+    "joven": {
+      "traduccion": "mladý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Moje teta je velmi mladá."
+    },
+    "mayor": {
+      "traduccion": "starší",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj dědeček je starší pán."
+    },
+    "barba": {
+      "traduccion": "vousy",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nosí hustý plnovous."
+    },
+    "gafas": {
+      "traduccion": "brýle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona nosí nové brýle."
+    },
+    "pelo": {
+      "traduccion": "vlasy",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Má dlouhé vlasy."
+    },
+    "ojos": {
+      "traduccion": "oči",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Má zelené oči."
+    },
+    "simpático": {
+      "traduccion": "sympatický / milý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj bratranec je velmi milý."
+    },
+    "serio": {
+      "traduccion": "vážný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Můj učitel je vážný."
+    },
+    "espesa": {
+      "traduccion": "hustý",
+      "categoria": "Slovní zásoba"
+    },
+    "nueva": {
+      "traduccion": "nový",
+      "categoria": "Slovní zásoba"
+    },
+    "siempre": {
+      "traduccion": "vždy",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Na schůzky chci vždycky přijít brzy."
+    },
+    "a veces": {
+      "traduccion": "někdy",
+      "categoria": "Výraz",
+      "ejemplo_es": "Někdy chci změnit každodenní rutinu."
+    },
+    "pronto": {
+      "traduccion": "brzy",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Brzy se vrátím do kanceláře."
+    },
+    "mañana": {
+      "traduccion": "zítra / ráno",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zítra máme důležitou schůzku."
+    },
+    "ayer": {
+      "traduccion": "včera",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Chci si vzpomenout, co se stalo včera."
+    },
+    "ocupado": {
+      "traduccion": "zaneprázdněný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Jsem zaneprázdněný novým projektem."
+    },
+    "libre": {
+      "traduccion": "volný (dostupný)",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Teď mám čas si popovídat."
+    },
+    "enfermo": {
+      "traduccion": "nemocný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Jsem nemocný a potřebuji si odpočinout."
+    },
+    "urgente": {
+      "traduccion": "naléhavý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Mám k vyřešení naléhavou záležitost."
+    },
+    "bastante": {
+      "traduccion": "docela / dost",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Tato příjemná atmosféra se mi docela líbí."
+    },
+    "demasiado": {
+      "traduccion": "příliš mnoho / moc",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Tento týden mám příliš mnoho práce."
+    },
+    "algo": {
+      "traduccion": "něco / poněkud",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Chci teď říct něco důležitého."
+    },
+    "nada": {
+      "traduccion": "nic",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Nemám k tomu co říct."
+    },
+    "quizás": {
+      "traduccion": "možná",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Možná pojedu příští měsíc na cestu."
+    },
+    "entonces": {
+      "traduccion": "takže / potom",
+      "categoria": "Spojka",
+      "ejemplo_es": "Pak chci požádat o účet."
+    },
+    "cita": {
+      "traduccion": "schůzka",
+      "categoria": "Slovní zásoba"
+    },
+    "asunto": {
+      "traduccion": "záležitost / problém",
+      "categoria": "Slovní zásoba"
+    },
+    "despertador": {
+      "traduccion": "budík",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budík zvoní."
+    },
+    "ducha": {
+      "traduccion": "sprcha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Sprcha je připravena."
+    },
+    "toalla": {
+      "traduccion": "ručník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám čistý ručník."
+    },
+    "cepillo": {
+      "traduccion": "kartáček / kartáč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Používám nový kartáček."
+    },
+    "espejo": {
+      "traduccion": "zrcadlo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dívám se do velkého zrcadla."
+    },
+    "vestirse": {
+      "traduccion": "obléknout se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím se rychle obléknout."
+    },
+    "ropa": {
+      "traduccion": "oblečení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vybírám si oblečení."
+    },
+    "camisa": {
+      "traduccion": "košile",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám na sobě bílou košili."
+    },
+    "pantalones": {
+      "traduccion": "kalhoty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám pohodlné kalhoty."
+    },
+    "zapatos": {
+      "traduccion": "boty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Čistím si boty."
+    },
+    "desayuno": {
+      "traduccion": "snídaně",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Připravuji snídani."
+    },
+    "acostarse": {
+      "traduccion": "jít spát",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Teď jdu spát."
+    },
+    "cama": {
+      "traduccion": "postel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Stelu postel."
+    },
+    "almohada": {
+      "traduccion": "polštář",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Narovnávám polštář."
+    },
+    "sueño": {
+      "traduccion": "spánek / sen",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jsem velmi ospalý."
+    },
+    "noche": {
+      "traduccion": "noc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Čtu v noci."
+    },
+    "luz": {
+      "traduccion": "světlo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zháším světlo."
+    },
+    "salón": {
+      "traduccion": "obývací pokoj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Obývací pokoj je velmi světlý."
+    },
+    "habitación": {
+      "traduccion": "ložnice / pokoj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V ložnici je postel."
+    },
+    "baño": {
+      "traduccion": "koupelna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Koupelna je vzadu."
+    },
+    "pasillo": {
+      "traduccion": "chodba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chodba je úzká."
+    },
+    "limpiar": {
+      "traduccion": "uklidit / čistit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji uklidit kuchyň."
+    },
+    "ordenar": {
+      "traduccion": "upridit / uspořádat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se uklidit obývák."
+    },
+    "sofá": {
+      "traduccion": "pohovka / gauč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pohovka je pohodlná."
+    },
+    "armario": {
+      "traduccion": "šatní skříň",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Skříň je velká."
+    },
+    "lámpara": {
+      "traduccion": "lampa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lampa je na stolu."
+    },
+    "alfombra": {
+      "traduccion": "koberce / koberec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Koberec je pod pohovkou."
+    },
+    "encima": {
+      "traduccion": "na / nahoře",
+      "categoria": "Předložka",
+      "ejemplo_es": "Kniha je na stole."
+    },
+    "debajo": {
+      "traduccion": "pod",
+      "categoria": "Předložka",
+      "ejemplo_es": "Kočka je pod postelí."
+    },
+    "al lado": {
+      "traduccion": "vedle",
+      "categoria": "Předložka",
+      "ejemplo_es": "Židle je vedle stolu."
+    },
+    "enfrente": {
+      "traduccion": "naproti",
+      "categoria": "Předložka",
+      "ejemplo_es": "Pohovka je naproti televizi."
+    },
+    "estantería": {
+      "traduccion": "knihovna / regál",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Regál je v obývacím pokoji."
+    },
+    "televisión": {
+      "traduccion": "televize",
+      "categoria": "Slovní zásoba"
+    },
+    "harina": {
+      "traduccion": "mouka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím koupit balíček bílé mouky."
+    },
+    "aceite": {
+      "traduccion": "olej",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Půjdeme hledat lahev olivového oleje."
+    },
+    "pimienta": {
+      "traduccion": "pepř",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Přidejte do vývaru trochu černého pepře."
+    },
+    "cebolla": {
+      "traduccion": "cibule",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nakrájím bílou cibuli do polévky."
+    },
+    "ajo": {
+      "traduccion": "česnek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Česnek dodává masu neuvěřitelnou chuť."
+    },
+    "sal": {
+      "traduccion": "sůl",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Polévka potřebuje trochu víc jemné soli."
+    },
+    "sartén": {
+      "traduccion": "pánev",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dejte horkou pánev na sporák."
+    },
+    "receta": {
+      "traduccion": "recept",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento tradiční recept vyžaduje mnoho koření."
+    },
+    "horno": {
+      "traduccion": "trouba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zapnu troubu, abych upekl chleba."
+    },
+    "fuego": {
+      "traduccion": "oheň / žár / sporák",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ztlumte plamen, aby se omáčka nepřipálila."
+    },
+    "cortar": {
+      "traduccion": "krájet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím opatrně nakrájet zeleninu."
+    },
+    "mezclar": {
+      "traduccion": "smíchat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Všechny ingredience musíte dobře promíchat."
+    },
+    "hervir": {
+      "traduccion": "vařit / přivést k varu",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budu vařit vodu v hrnci."
+    },
+    "menú": {
+      "traduccion": "jídelní lístek / menu",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podívejme se na denní menu."
+    },
+    "plato": {
+      "traduccion": "jídlo / talíř",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Toto hlavní jídlo obsahuje čerstvé plody moře."
+    },
+    "propina": {
+      "traduccion": "propitné",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Necháme obsluze dobré propitné."
+    },
+    "reserva": {
+      "traduccion": "rezervace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Máme rezervaci pro dvě osoby na devátou."
+    },
+    "caldo": {
+      "traduccion": "vývar",
+      "categoria": "Slovní zásoba"
+    },
+    "el fin de semana": {
+      "traduccion": "víkend",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Užiji si víkend s přáteli."
+    },
+    "descansar": {
+      "traduccion": "odpočívat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Po práci budu odpočívat doma."
+    },
+    "quedar": {
+      "traduccion": "se sejít / domluvit si schůzku",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Plánujeme se sejít v centru s rodinou."
+    },
+    "el billete": {
+      "traduccion": "jízdenka / lístek (doprava)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím koupit vlakovou jízdenku online."
+    },
+    "este viernes": {
+      "traduccion": "tento pátek",
+      "categoria": "Výraz",
+      "ejemplo_es": "Tento pátek večer půjdu ven."
+    },
+    "visitar": {
+      "traduccion": "navštívit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tento měsíc chceme navštívit staré město."
+    },
+    "organizar": {
+      "traduccion": "zorganizovat / uspořádat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tento pátek uspořádáme klidnou večeři."
+    },
+    "la exposición": {
+      "traduccion": "výstava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Plánujeme vidět výstavu moderního umění."
+    },
+    "apuntarse": {
+      "traduccion": "přihlásit se / zúčastnit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Je zábavné přihlásit se na organizovaný výlet."
+    },
+    "este sábado": {
+      "traduccion": "tuto sobotu",
+      "categoria": "Výraz",
+      "ejemplo_es": "Tuto sobotu ráno pojedeš na výlet."
+    },
+    "la escapada": {
+      "traduccion": "víkendový útěk / krátký výlet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceme naplánovat dokonalý výlet do přírody."
+    },
+    "asistir": {
+      "traduccion": "zúčastnit se / navštívit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Plánuji se zúčastnit zahajovací události."
+    },
+    "el concierto": {
+      "traduccion": "koncert",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budou poslouchat koncert v auditoriu."
+    },
+    "alquilar": {
+      "traduccion": "pronajmout si",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pronajmeme si auto, abychom mohli cestovat společně."
+    },
+    "este domingo": {
+      "traduccion": "tuto neděli",
+      "categoria": "Výraz",
+      "ejemplo_es": "Tuto neděli nechci pracovat."
+    },
+    "cancelar": {
+      "traduccion": "zrušit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Kvůli dešti musí výlet zrušit."
+    },
+    "la reserva": {
+      "traduccion": "rezervace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zkontroluji rezervaci v restauraci."
+    },
+    "trasnochar": {
+      "traduccion": "ponocovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Ponocovat před prací je vyčerpávající."
+    },
+    "aprovechar": {
+      "traduccion": "využít (naplno)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chceme dnešního pěkného počasí maximálně využít."
+    },
+    "coche": {
+      "traduccion": "auto",
+      "categoria": "Slovní zásoba"
+    },
+    "tren": {
+      "traduccion": "vlak",
+      "categoria": "Slovní zásoba"
+    },
+    "furgoneta": {
+      "traduccion": "dodávka",
+      "categoria": "Slovní zásoba"
+    },
+    "directo": {
+      "traduccion": "živě / přímý",
+      "categoria": "Slovní zásoba"
+    },
+    "sitio": {
+      "traduccion": "místo / sedadlo",
+      "categoria": "Slovní zásoba"
+    },
+    "trabajando": {
+      "traduccion": "pracující / pracující",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pracuji v kanceláři."
+    },
+    "leyendo": {
+      "traduccion": "čtoucí",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Ona čte zajímavý román."
+    },
+    "escribiendo": {
+      "traduccion": "píšící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Píši rychlou zprávu."
+    },
+    "durmiendo": {
+      "traduccion": "spící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pes spí na podlaze."
+    },
+    "comiendo": {
+      "traduccion": "jedící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Jíme čerstvé ovoce."
+    },
+    "bebiendo": {
+      "traduccion": "pijící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Pijí studenou vodu."
+    },
+    "escuchando": {
+      "traduccion": "poslouchající",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Poslouchám vážnou hudbu."
+    },
+    "hablando": {
+      "traduccion": "mluvící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Mluvíš velmi nahlas."
+    },
+    "limpiando": {
+      "traduccion": "uklízející",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Moje matka uklízí kuchyň."
+    },
+    "cocinando": {
+      "traduccion": "vařící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Vaříme spolu večeři."
+    },
+    "buscando": {
+      "traduccion": "hledající",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Hledám své ztracené klíče."
+    },
+    "esperando": {
+      "traduccion": "čekající / doufající",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Čekáme na zelený autobus."
+    },
+    "comprando": {
+      "traduccion": "nakupující",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Ona kupuje nové oblečení."
+    },
+    "viajando": {
+      "traduccion": "cestující",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Moji přátelé cestují po Evropě."
+    },
+    "jugando": {
+      "traduccion": "hrající si",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Děti hrají fotbal."
+    },
+    "bailando": {
+      "traduccion": "tančící",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tančí na večírku."
+    },
+    "cantando": {
+      "traduccion": "zpívající",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Ona zpívá veselou písničku."
+    },
+    "pensando": {
+      "traduccion": "přemýšlející",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Přemýšlím o svém příštím výletu."
+    },
+    "novela": {
+      "traduccion": "román",
+      "categoria": "Slovní zásoba"
+    },
+    "calor": {
+      "traduccion": "vedro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději se vyhýbám intenzivnímu vedru."
+    },
+    "tormenta": {
+      "traduccion": "bouře",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Blíží se silná bouře."
+    },
+    "pronóstico": {
+      "traduccion": "předpověď",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Předpověď hlásí déšť."
+    },
+    "cielo": {
+      "traduccion": "nebe",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nebe je úplně čisté."
+    },
+    "niebla": {
+      "traduccion": "mlha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na dálnici je hodně mlhy."
+    },
+    "humedad": {
+      "traduccion": "vlhkost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vlhkost je dnes velmi vysoká."
+    },
+    "primavera": {
+      "traduccion": "jaro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám tady jaro opravdu rád."
+    },
+    "verano": {
+      "traduccion": "léto",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Plánujeme výlet v létě."
+    },
+    "otoño": {
+      "traduccion": "podzim",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na podzim padají listy."
+    },
+    "invierno": {
+      "traduccion": "zima",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Minulá zima byla velmi studená."
+    },
+    "paraguas": {
+      "traduccion": "deštník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím si koupit nový deštník."
+    },
+    "abrigo": {
+      "traduccion": "kabát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím si vzít tlustý kabát."
+    },
+    "caminata": {
+      "traduccion": "túra / procházka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Uspořádáme dlouhou túru."
+    },
+    "refugio": {
+      "traduccion": "útočiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledáme bezpečné útočiště."
+    },
+    "paisaje": {
+      "traduccion": "krajina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Horská krajina je krásná."
+    },
+    "excursión": {
+      "traduccion": "výlet / exkurze",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Rušíme výlet do lesa."
+    },
+    "brisa": {
+      "traduccion": "vánek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pociťuj chladný odpolední vánek."
+    },
+    "cambio": {
+      "traduccion": "změna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Očekáváme změnu počasí."
+    },
+    "fuerte": {
+      "traduccion": "silný",
+      "categoria": "Slovní zásoba"
+    },
+    "soleado": {
+      "traduccion": "slunečný",
+      "categoria": "Slovní zásoba"
+    },
+    "chaqueta": {
+      "traduccion": "bunda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji si černou bundu."
+    },
+    "vestido": {
+      "traduccion": "šaty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mít na sobě elegantní šaty."
+    },
+    "bufanda": {
+      "traduccion": "šála",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji měkkou šálu."
+    },
+    "suéter": {
+      "traduccion": "svetr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám vlněný svetr."
+    },
+    "rojo": {
+      "traduccion": "červený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Klobouk je červený."
+    },
+    "azul": {
+      "traduccion": "modrý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kupuji si modrou sukně."
+    },
+    "probarse": {
+      "traduccion": "vyzkoušet si",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci si vyzkoušet nový kabát."
+    },
+    "quedar bien": {
+      "traduccion": "dobře padnout",
+      "categoria": "Výraz",
+      "ejemplo_es": "Kalhoty by měly dobře padnout."
+    },
+    "cambiar": {
+      "traduccion": "vyměnit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se vyměnit tuto košili."
+    },
+    "pagar": {
+      "traduccion": "zaplatit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Raději platím kartou."
+    },
+    "efectivo": {
+      "traduccion": "hotovost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Platím v hotovosti."
+    },
+    "descuento": {
+      "traduccion": "sleva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes je sleva."
+    },
+    "probador": {
+      "traduccion": "zkušební kabinka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kde je zkušební kabinka?"
+    },
+    "verde": {
+      "traduccion": "zelený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Zelená blůza je pěkná."
+    },
+    "amarillo": {
+      "traduccion": "žlutý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kapesník je žlutý."
+    },
+    "negro": {
+      "traduccion": "černý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Černá kočka spí na pohovce."
+    },
+    "blanco": {
+      "traduccion": "bílý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Sníh je bílý."
+    },
+    "grande": {
+      "traduccion": "velký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tento kabát je velmi velký."
+    },
+    "pequeño": {
+      "traduccion": "malý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám malou velikost."
+    },
+    "sombrero": {
+      "traduccion": "klobouk",
+      "categoria": "Slovní zásoba"
+    },
+    "esquina": {
+      "traduccion": "roh",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lékárna je na rohu."
+    },
+    "semáforo": {
+      "traduccion": "semafor",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíte zastavit na červené na semaforu."
+    },
+    "rotonda": {
+      "traduccion": "kruhový objezd",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na kruhovém objezdu odbočte druhým výjezdem."
+    },
+    "avenida": {
+      "traduccion": "třída / alej",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato třída je velmi široká."
+    },
+    "puente": {
+      "traduccion": "most",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Přejdeme most přes řeku."
+    },
+    "cruce": {
+      "traduccion": "křižovatka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na této křižovatce je velký provoz."
+    },
+    "girar": {
+      "traduccion": "odbočit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tady musím odbočit doprava."
+    },
+    "cruzar": {
+      "traduccion": "přejít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Právě se chystám přejít ulici."
+    },
+    "seguir": {
+      "traduccion": "pokračovat / jít dál",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Můžete jít rovně."
+    },
+    "bajar": {
+      "traduccion": "vystoupit / jít dolů",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci vystoupit na příští zastávce."
+    },
+    "subir": {
+      "traduccion": "nastoupit / jít nahoru",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se nastoupit do autobusu."
+    },
+    "dirección": {
+      "traduccion": "směr / adresa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám správnou adresu."
+    },
+    "derecha": {
+      "traduccion": "vpravo",
+      "categoria": "Slovní zásoba"
+    },
+    "izquierda": {
+      "traduccion": "vlevo",
+      "categoria": "Slovní zásoba"
+    },
+    "cabeza": {
+      "traduccion": "hlava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hrozně mě bolí hlava."
+    },
+    "garganta": {
+      "traduccion": "krk",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám v krku sucho."
+    },
+    "estómago": {
+      "traduccion": "žaludek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cítím bolest v žaludku."
+    },
+    "fiebre": {
+      "traduccion": "horečka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes večer mám vysokou horečku."
+    },
+    "tos": {
+      "traduccion": "kašel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Trápí mě suchý kašel."
+    },
+    "mareado": {
+      "traduccion": "s pocitem závratě / omámený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Z vedra se mi točí hlava."
+    },
+    "pastilla": {
+      "traduccion": "pilulka / tableta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vezmu si prášek na bolest."
+    },
+    "jarabe": {
+      "traduccion": "sirup",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Piju tento sirup proti kašli."
+    },
+    "analgésico": {
+      "traduccion": "lék proti bolesti",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji si mírný lék proti bolesti."
+    },
+    "vitamina": {
+      "traduccion": "vitamín",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Beru vitamín pro energii."
+    },
+    "venda": {
+      "traduccion": "obvaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Používám elastický obvaz."
+    },
+    "pastillero": {
+      "traduccion": "dávkovač léků",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Svoje prášky si organizuji v dávkovači."
+    },
+    "síntoma": {
+      "traduccion": "příznak",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každý příznak popisuji klidně."
+    },
+    "recuperar": {
+      "traduccion": "uzdravit se / zotavit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci získat zpět své zdraví."
+    },
+    "dolor": {
+      "traduccion": "bolest",
+      "categoria": "Slovní zásoba"
+    },
+    "médico": {
+      "traduccion": "lékař",
+      "categoria": "Slovní zásoba"
+    },
+    "mochila": {
+      "traduccion": "batoh",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nosím batoh."
+    },
+    "tarjeta": {
+      "traduccion": "karta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám kartu."
+    },
+    "dinero": {
+      "traduccion": "peníze",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám peníze."
+    },
+    "paquete": {
+      "traduccion": "balíček",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji balíček."
+    },
+    "llave": {
+      "traduccion": "klíč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám klíč."
+    },
+    "necesitar": {
+      "traduccion": "potřebovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budu s tím potřebovat pomoci."
+    },
+    "buscar": {
+      "traduccion": "hledat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budu si hledat práci."
+    },
+    "entender": {
+      "traduccion": "rozumět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Začínám všemu rozumět."
+    },
+    "difícil": {
+      "traduccion": "obtížný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Vidím obtížné cvičení."
+    },
+    "archivador": {
+      "traduccion": "šanon / pořadač",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš uspořádat šanon dříve, než přijde ředitel."
+    },
+    "perforadora": {
+      "traduccion": "děrovačka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Použiju děrovačku k přípravě těchto zpráv."
+    },
+    "grapadora": {
+      "traduccion": "sešívačka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Sešívačku najdeš na stole."
+    },
+    "fotocopiar": {
+      "traduccion": "kopírovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Dnes odpoledne potřebuji zkopírovat všechny smlouvy."
+    },
+    "etiquetar": {
+      "traduccion": "označit štítkem",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Lahvičky musíš před uložením do police označit štítkem."
+    },
+    "archivar": {
+      "traduccion": "založit / archivovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Zítra ráno půjdu archivovat daňové doklady."
+    },
+    "simultáneamente": {
+      "traduccion": "současně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Systém zpracovává platby současně, aby se předešlo chybám."
+    },
+    "paulatinamente": {
+      "traduccion": "postupně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Každý měsíc musíme manuály postupně aktualizovat."
+    },
+    "rigurosamente": {
+      "traduccion": "přísně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Tento týden musíš rozpočty zkontrolovat přísně."
+    },
+    "inmediatamente": {
+      "traduccion": "okamžitě",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Finanční zprávu pošlu okamžitě po jejím dokončení."
+    },
+    "la llave": {
+      "traduccion": "klíč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona hledá klíč na stole."
+    },
+    "la carta": {
+      "traduccion": "dopis",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Píšeš dopis pro Juana."
+    },
+    "el documento": {
+      "traduccion": "dokument",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Teď podepisujeme dokument."
+    },
+    "dar": {
+      "traduccion": "dát",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci dát dárek."
+    },
+    "decir": {
+      "traduccion": "říci / říct",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím říct pravdu."
+    },
+    "la maleta": {
+      "traduccion": "kufr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ona zavírá velký kufr."
+    },
+    "el mapa": {
+      "traduccion": "mapa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Díváš se na podrobnou mapu."
+    },
+    "el coche": {
+      "traduccion": "auto",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupujeme červené auto."
+    },
+    "preguntar": {
+      "traduccion": "zeptat se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Zeptám se na cenu."
+    },
+    "regalar": {
+      "traduccion": "darovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci darovat květinu."
+    },
+    "enviar": {
+      "traduccion": "poslat / odeslat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji poslat e-mail."
+    },
+    "frecuentemente": {
+      "traduccion": "často",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Často cestujeme na jih."
+    },
+    "la oficina": {
+      "traduccion": "kancelář",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pracuji v moderní kanceláři."
+    },
+    "el edificio": {
+      "traduccion": "budova",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vidíme vysokou budovu."
+    },
+    "la calle": {
+      "traduccion": "ulice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Krátíme si chvíli chůzí po hlavní ulici."
+    },
+    "la ciudad": {
+      "traduccion": "město",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Navštěvujeme historické město."
+    },
+    "calidad": {
+      "traduccion": "kvalita",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději si připlatím za dobrou kvalitu."
+    },
+    "distancia": {
+      "traduccion": "vzdálenost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vzdálenost mezi oběma městy je krátká."
+    },
+    "tamaño": {
+      "traduccion": "velikost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji větší kufr."
+    },
+    "eficaz": {
+      "traduccion": "účinný / efektivní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tato metoda je pro učení velmi účinná."
+    },
+    "antiguo": {
+      "traduccion": "starý / starobylý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tato budova je starší než katedrála."
+    },
+    "barrio": {
+      "traduccion": "čtvrť",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato čtvrť je klidnější než centrum."
+    },
+    "habitacion": {
+      "traduccion": "pokoj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tento pokoj je velmi světlý."
+    },
+    "servicio": {
+      "traduccion": "služba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Služba je zde horší než včera."
+    },
+    "gasto": {
+      "traduccion": "výdaj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci snížit měsíční výdaje za elektřinu."
+    },
+    "ventaja": {
+      "traduccion": "výhoda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V této hře se počítá každá výhoda."
+    },
+    "cómodo": {
+      "traduccion": "pohodlný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Toto křeslo je pohodlnější než pohovka."
+    },
+    "ligero": {
+      "traduccion": "lehký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám mnohem lehčí zavazadlo."
+    },
+    "preferible": {
+      "traduccion": "preferovaný / lepší",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je lepší vyrazit brzy ráno."
+    },
+    "imprescindible": {
+      "traduccion": "nezbytný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Dobrá mapa je pro cestování nezbytná."
+    },
+    "excepcional": {
+      "traduccion": "výjimečný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Toto víno má výjimečnou kvalitu."
+    },
+    "máximo": {
+      "traduccion": "maximální",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Maximální čekací doba je jedna hodina."
+    },
+    "arquitecto": {
+      "traduccion": "architekt",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci být architektem v Madridu."
+    },
+    "abogada": {
+      "traduccion": "právnička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji se poradit s odbornou právničkou."
+    },
+    "ingeniero": {
+      "traduccion": "inženýr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Najmu si nového inženýra."
+    },
+    "contador": {
+      "traduccion": "účetní",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám efektivního účetního."
+    },
+    "empleado": {
+      "traduccion": "zaměstnanec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každý zaměstnanec má kancelář."
+    },
+    "empresa": {
+      "traduccion": "firma",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci řídit mezinárodní firmu."
+    },
+    "revisar": {
+      "traduccion": "zkontrolovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se zkontrolovat e-mail."
+    },
+    "redactar": {
+      "traduccion": "sepsat / napsat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Potřebuji sepsat novou smlouvu."
+    },
+    "presentación": {
+      "traduccion": "prezentace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci připravit vynikající prezentaci."
+    },
+    "documento": {
+      "traduccion": "dokument",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím podepsat tento oficiální dokument."
+    },
+    "contrato": {
+      "traduccion": "smlouva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci si přečíst každou klauzuli smlouvy."
+    },
+    "colega": {
+      "traduccion": "kolega",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci pozdravit svého oblíbeného kolegu."
+    },
+    "junta": {
+      "traduccion": "schůze",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím se zúčastnit schůze vedení."
+    },
+    "tarea": {
+      "traduccion": "úkol",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím dokončit tento naléhavý úkol."
+    },
+    "departamento": {
+      "traduccion": "oddělení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pracuji v právním oddělení."
+    },
+    "director": {
+      "traduccion": "ředitel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci mluvit s generálním ředitelem."
+    },
+    "financiero": {
+      "traduccion": "finanční",
+      "categoria": "Slovní zásoba"
+    },
+    "legal": {
+      "traduccion": "právní / legální",
+      "categoria": "Slovní zásoba"
+    },
+    "pantalla": {
+      "traduccion": "obrazovka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji vyčistit špinavou obrazovku."
+    },
+    "batería": {
+      "traduccion": "baterie",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám externí baterii."
+    },
+    "móvil": {
+      "traduccion": "mobilní telefon",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci si koupit moderní mobil."
+    },
+    "apagar": {
+      "traduccion": "vypnout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se vypnout počítač."
+    },
+    "ordenador": {
+      "traduccion": "počítač",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám laptop."
+    },
+    "archivo": {
+      "traduccion": "soubor",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš otevřít soubor PDF."
+    },
+    "descargar": {
+      "traduccion": "stáhnout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se stáhnout tento dokument."
+    },
+    "conectar": {
+      "traduccion": "připojit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci připojit telefon."
+    },
+    "red": {
+      "traduccion": "síť",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám rychlou Wi-Fi síť."
+    },
+    "clave": {
+      "traduccion": "heslo / klíč",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zapomněl jsem tajné heslo."
+    },
+    "enlace": {
+      "traduccion": "odkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Klikni na modrý odkaz."
+    },
+    "contraseña": {
+      "traduccion": "heslo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zadej své nové heslo."
+    },
+    "aplicación": {
+      "traduccion": "aplikace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Otevřu bankovní aplikaci."
+    },
+    "audio": {
+      "traduccion": "zvuková zpráva / audio",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Poslouchám dlouhou hlasovou zprávu."
+    },
+    "portátil": {
+      "traduccion": "přenosný počítač / notebook",
+      "categoria": "Slovní zásoba"
+    },
+    "el trayecto": {
+      "traduccion": "cesta / dojíždění",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cesta trvá jednu hodinu."
+    },
+    "el motivo": {
+      "traduccion": "důvod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Neznám přesný důvod."
+    },
+    "la ruta": {
+      "traduccion": "trasa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Trasa k pobřeží je velmi krásná."
+    },
+    "el intercambio": {
+      "traduccion": "výměna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kulturní výměna byla skvělá."
+    },
+    "firmar": {
+      "traduccion": "podepsat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci smlouvu podepsat dnes."
+    },
+    "la empresa": {
+      "traduccion": "firma",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Firma hledá nové talenty."
+    },
+    "el destino": {
+      "traduccion": "cíl",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Destinace tohoto letu je Madrid."
+    },
+    "la entrega": {
+      "traduccion": "doručení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Doručení je dopoledne."
+    },
+    "beneficioso": {
+      "traduccion": "prospěšný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tato dohoda je velmi prospěšná."
+    },
+    "preparar": {
+      "traduccion": "připravit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš připravit prezentaci."
+    },
+    "el plazo": {
+      "traduccion": "lhůta / termín",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lhůta končí tento týden."
+    },
+    "el esfuerzo": {
+      "traduccion": "úsilí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "To úsilí za to stojí."
+    },
+    "proponer": {
+      "traduccion": "navrhnout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci navrhnout nový nápad."
+    },
+    "la solución": {
+      "traduccion": "řešení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Našli jsme řešení problému."
+    },
+    "definitivo": {
+      "traduccion": "konečný / definitivní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Toto je konečný plán."
+    },
+    "agradecer": {
+      "traduccion": "poděkovat / ocenit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci vám poděkovat za veškerou podporu."
+    },
+    "primero": {
+      "traduccion": "nejprve / první",
+      "categoria": "Spojka",
+      "ejemplo_es": "Nejprve si musím přečíst tento důležitý dokument."
+    },
+    "luego": {
+      "traduccion": "potom / pak",
+      "categoria": "Spojka",
+      "ejemplo_es": "Později dokončím veškerou nedokončenou práci."
+    },
+    "instrucción": {
+      "traduccion": "pokyn / instrukce",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš si dobře přečíst každý pokyn k testu."
+    },
+    "consejo": {
+      "traduccion": "rada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci požádat o dobrou odbornou radu."
+    },
+    "cuidado": {
+      "traduccion": "péče / opatrnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Při řízení musíš být velmi opatrný."
+    },
+    "destino": {
+      "traduccion": "cíl / destinace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci brzy dorazit do našeho konečného cíle."
+    },
+    "atención": {
+      "traduccion": "pozornost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím dávat pozor na učitele."
+    },
+    "atento": {
+      "traduccion": "pozorný / zdvořilý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Během hodiny musíš zůstat pozorný."
+    },
+    "paciente": {
+      "traduccion": "trpělivý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "S tímto pomalým procesem musíš být trpělivý."
+    },
+    "seguro": {
+      "traduccion": "bezpečný / jistý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám bezpečné místo k zaparkování."
+    },
+    "breve": {
+      "traduccion": "stručný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Dnes pronesu krátký projev."
+    },
+    "constante": {
+      "traduccion": "stálý / konstantní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Při běhu udržuji stálý rytmus."
+    },
+    "momento": {
+      "traduccion": "okamžik",
+      "categoria": "Slovní zásoba"
+    },
+    "acera": {
+      "traduccion": "chodník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Krátím si chvíli chůzí po úzkém chodníku."
+    },
+    "parada": {
+      "traduccion": "zastávka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Čekám na autobusové zastávce."
+    },
+    "cajero": {
+      "traduccion": "bankomat / pokladní",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám blízký bankomat."
+    },
+    "retraso": {
+      "traduccion": "zpoždění",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vlak má zpoždění."
+    },
+    "andén": {
+      "traduccion": "nástupiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vlak přijíždí na třetí nástupiště."
+    },
+    "lejos": {
+      "traduccion": "daleko",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Nádraží je velmi daleko."
+    },
+    "cerca": {
+      "traduccion": "blízko",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Bankomat je blízko odsud."
+    },
+    "derecho": {
+      "traduccion": "rovně / vpravo",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Jděte rovně touto alejí."
+    },
+    "adoquín": {
+      "traduccion": "dlažební kostka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Každá dlažební kostka této historické ulice skrývá stará tajemství."
+    },
+    "consignar": {
+      "traduccion": "odbavit / uložit (zavazadla)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se odbavit kufry na nádraží, než se půjdeme projít."
+    },
+    "concurrido": {
+      "traduccion": "plný lidí / rušný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Centrální trh je v sobotu dopoledne velmi rušný."
+    },
+    "apremiar": {
+      "traduccion": "naléhat / tlačit (čas)",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Čas začíná tlačit, pokud chceme dorazit před zavírací dobou."
+    },
+    "parquímetro": {
+      "traduccion": "parkovací hodiny / parkovací automat",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vhoďte mince do parkovacího automatu, abyste zaplatili parkovné."
+    },
+    "callejón": {
+      "traduccion": "ulička / slepá ulička",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "GPS selhala a vjeli jsme do slepé uličky."
+    },
+    "pesada": {
+      "traduccion": "těžká",
+      "categoria": "Slovní zásoba"
+    },
+    "el informe": {
+      "traduccion": "zpráva / report",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji si přečíst kompletní zprávu."
+    },
+    "el contrato": {
+      "traduccion": "smlouva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíte si v klidu projít smlouvu."
+    },
+    "resolver": {
+      "traduccion": "vyřešit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci tento problém vyřešit hned teď."
+    },
+    "el problema": {
+      "traduccion": "problém",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíme vysvětlit hlavní problém."
+    },
+    "la reunión": {
+      "traduccion": "schůzka / porada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji připravit týdenní poradu."
+    },
+    "terminar": {
+      "traduccion": "skončit / dokončit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci tento projekt dokončit dnes."
+    },
+    "el proyecto": {
+      "traduccion": "projekt",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zítra musíš prezentovat projekt."
+    },
+    "explicar": {
+      "traduccion": "vysvětlit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se vysvětlit gramatické pravidlo."
+    },
+    "la decisión": {
+      "traduccion": "rozhodnutí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji udělat správné rozhodnutí."
+    },
+    "el museo": {
+      "traduccion": "muzeum",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš navštívit národní muzeum."
+    },
+    "entregar": {
+      "traduccion": "doručit / odevzdat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Dnes doručím balík."
+    },
+    "el paquete": {
+      "traduccion": "balík",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji převzít ten těžký balík."
+    },
+    "comprobar": {
+      "traduccion": "zkontrolovat / ověřit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci zkontrolovat nové informace."
+    },
+    "la información": {
+      "traduccion": "informace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš si přečíst všechny užitečné informace."
+    },
+    "completar": {
+      "traduccion": "vyplnit / dokončit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Nyní vyplním formulář."
+    },
+    "el formulario": {
+      "traduccion": "formulář",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji podepsat oficiální formulář."
+    },
+    "hecho": {
+      "traduccion": "udělaný / hotový",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Upekl jsem dort (udělal jsem)."
+    },
+    "dicho": {
+      "traduccion": "řečený",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Řekl jsi pravdu."
+    },
+    "visto": {
+      "traduccion": "viděný",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Viděl jsem divadelní hru."
+    },
+    "ya": {
+      "traduccion": "už",
+      "categoria": "Spojka",
+      "ejemplo_es": "Už jsem skončil."
+    },
+    "nunca": {
+      "traduccion": "nikdy",
+      "categoria": "Spojka",
+      "ejemplo_es": "Nikdy jsem tam nebyl."
+    },
+    "alguna": {
+      "traduccion": "nějaká",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám nějaký časopis."
+    },
+    "vez": {
+      "traduccion": "krát (příležitost)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Je zase pozdě."
+    },
+    "escrito": {
+      "traduccion": "napsaný",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Napsal jsem dopis."
+    },
+    "vuelto": {
+      "traduccion": "vrácený",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Vrátili jsme se brzy."
+    },
+    "abierto": {
+      "traduccion": "otevřený",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Otevřel jsi dveře."
+    },
+    "todavía": {
+      "traduccion": "ještě",
+      "categoria": "Spojka",
+      "ejemplo_es": "Dnes ještě prší."
+    },
+    "noticia": {
+      "traduccion": "zpráva / novinka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "To je novinka."
+    },
+    "terminado": {
+      "traduccion": "skončený / dokončený",
+      "categoria": "Slovní zásoba"
+    },
+    "anoche": {
+      "traduccion": "včera v noci",
+      "categoria": "Spojka",
+      "ejemplo_es": "Včera v noci jsem spal osm hodin."
+    },
+    "la semana pasada": {
+      "traduccion": "minulý týden",
+      "categoria": "Výraz",
+      "ejemplo_es": "Minulý týden jsem měl hodně práce."
+    },
+    "cenar": {
+      "traduccion": "večeřet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Dnes raději večeřím dříve."
+    },
+    "el descanso": {
+      "traduccion": "přestávka / odpočinek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Přestávka byla velmi krátká."
+    },
+    "hace dos días": {
+      "traduccion": "před dvěma dny",
+      "categoria": "Výraz",
+      "ejemplo_es": "Před dvěma dny dorazil balík."
+    },
+    "el mes pasado": {
+      "traduccion": "minulý měsíc",
+      "categoria": "Výraz",
+      "ejemplo_es": "Kurz jsem začal minulý měsíc."
+    },
+    "aprender": {
+      "traduccion": "učit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci se učit nová slova."
+    },
+    "responder": {
+      "traduccion": "odpovědět",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musím odpovědět na všechny zprávy."
+    },
+    "el correo": {
+      "traduccion": "e-mail / pošta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ráno jsem zkontroloval e-mail."
+    },
+    "la receta": {
+      "traduccion": "recept",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tohle je recept mé maminky."
+    },
+    "completo": {
+      "traduccion": "kompletní / úplný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Přečetl jsem celý článek."
+    },
+    "por fin": {
+      "traduccion": "konečně",
+      "categoria": "Výraz",
+      "ejemplo_es": "Konečně jsem dokončil celou práci."
+    },
+    "recibir": {
+      "traduccion": "dostat / obdržet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Doufám, že dnes dostanu hovor."
+    },
+    "durante": {
+      "traduccion": "během",
+      "categoria": "Slovní zásoba"
+    },
+    "oficial": {
+      "traduccion": "oficiální",
+      "categoria": "Slovní zásoba"
+    },
+    "jefe": {
+      "traduccion": "šéf",
+      "categoria": "Slovní zásoba"
+    },
+    "el acontecimiento": {
+      "traduccion": "událost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Historická událost všechny překvapila."
+    },
+    "el imprevisto": {
+      "traduccion": "neočekávaná událost / nečekaná komplikace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na poslední chvíli jsme museli řešit nečekanou komplikaci."
+    },
+    "la gestión": {
+      "traduccion": "vyřizování / administrativa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Úspěšně jsem dokončil bankovní záležitosti."
+    },
+    "decisivo": {
+      "traduccion": "rozhodující",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Ten okamžik byl rozhodující."
+    },
+    "inesperado": {
+      "traduccion": "neočekávaný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Dostal jsem neočekávaný balíček."
+    },
+    "brevemente": {
+      "traduccion": "stručně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Mluvili jsme spolu stručně po telefonu."
+    },
+    "aquel entonces": {
+      "traduccion": "tehdy",
+      "categoria": "Výraz",
+      "ejemplo_es": "Tehdy jsem žil tam."
+    },
+    "la diligencia": {
+      "traduccion": "pohotovost / vyřizování záležitostí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Úspěch tohoto projektu závisí na pohotovosti celého týmu."
+    },
+    "el obstáculo": {
+      "traduccion": "překážka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Než budeme pokračovat, musíme překonat překážku."
+    },
+    "laborioso": {
+      "traduccion": "pracný / zdlouhavý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Projekt byl velmi pracný."
+    },
+    "oportuno": {
+      "traduccion": "vhodný / příhodný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Jeho komentář byl velmi trefný."
+    },
+    "eficazmente": {
+      "traduccion": "efektivně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Problém jsem vyřešil efektivně."
+    },
+    "por consiguiente": {
+      "traduccion": "následně / proto",
+      "categoria": "Výraz",
+      "ejemplo_es": "Zmeškal jsem vlak a v důsledku toho jsem přijel pozdě."
+    },
+    "el testimonio": {
+      "traduccion": "svědectví",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Poslouchal jsem svědkovu výpověď."
+    },
+    "la resolución": {
+      "traduccion": "vyřešení / rozlišení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vyřešení případu bylo rychlé."
+    },
+    "categórico": {
+      "traduccion": "kategorický / rázný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Řekl rázné „ne“."
+    },
+    "a fin de cuentas": {
+      "traduccion": "koneckonců",
+      "categoria": "Výraz",
+      "ejemplo_es": "Koneckonců všechno dopadlo dobře."
+    },
+    "testigo": {
+      "traduccion": "svědek",
+      "categoria": "Slovní zásoba"
+    },
+    "antiguamente": {
+      "traduccion": "dříve / v minulosti",
+      "categoria": "Spojka",
+      "ejemplo_es": "Dříve byla tato oblast lesem."
+    },
+    "infancia": {
+      "traduccion": "dětství",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na své dětství vzpomínám s velkou radostí."
+    },
+    "recuerdo": {
+      "traduccion": "vzppomínka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mám na toto léto hezkou vzpomínku."
+    },
+    "costumbre": {
+      "traduccion": "zvyk",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bývalo jeho zvykem číst si před spaním."
+    },
+    "pueblo": {
+      "traduccion": "vesnice / městečko",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bydlel jsem v malé vesnici v horách."
+    },
+    "vecino": {
+      "traduccion": "soused",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Můj soused odpoledne hrával na klavír."
+    },
+    "mientras": {
+      "traduccion": "zatímco",
+      "categoria": "Spojka",
+      "ejemplo_es": "Zatímco pršelo, poslouchal jsem vážnou hudbu."
+    },
+    "frecuencia": {
+      "traduccion": "frekvence",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Navštěvoval jsem prarodiče často."
+    },
+    "colegio": {
+      "traduccion": "škola",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chodíval jsem do školy pěšky každý den."
+    },
+    "maestro": {
+      "traduccion": "učitel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Učitel klidně vysvětlil látku."
+    },
+    "asignatura": {
+      "traduccion": "předmět",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mým oblíbeným předmětem byl dějepis."
+    },
+    "recreo": {
+      "traduccion": "přestávka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "O školní přestávce jsme jedli ovoce."
+    },
+    "juventud": {
+      "traduccion": "mládí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Svou mladost strávil cestováním po Evropě."
+    },
+    "época": {
+      "traduccion": "doba / období",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "To období pro mě bylo velmi šťastné."
+    },
+    "solía": {
+      "traduccion": "míval ve zvyku / obvykle",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Každé odpoledne jsem chodíval na procházku do parku."
+    },
+    "recordar": {
+      "traduccion": "pamatovat si / vzpomenout si",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci si vzpomenout na ty zvláštní okamžiky."
+    },
+    "sombra": {
+      "traduccion": "stín",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Po zdi přejel stín."
+    },
+    "viajero": {
+      "traduccion": "cestovatel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Cestovatel kráčel pomalu."
+    },
+    "bosque": {
+      "traduccion": "les",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Les se zdál nekonečný."
+    },
+    "repentinamente": {
+      "traduccion": "náhle",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Náhle začalo pršet."
+    },
+    "silencio": {
+      "traduccion": "ticho",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V noci vládlo ticho."
+    },
+    "misterio": {
+      "traduccion": "záhada / tajemství",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději to tajemství prozkoumám."
+    },
+    "camino": {
+      "traduccion": "cesta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musím jít po cestě."
+    },
+    "historia": {
+      "traduccion": "příběh / historie",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budu vyprávět příběh."
+    },
+    "candado": {
+      "traduccion": "visací zámek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zatímco strážný spal, někdo vypáčil visací zámek na zadní brance."
+    },
+    "desvanecerse": {
+      "traduccion": "rozplynout se / zmizet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tajemná postava se obvykle rozplynula, jakmile jsme rozsvítili baterku."
+    },
+    "tragaluz": {
+      "traduccion": "střešní okno / světlík",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Začalo silně pršet zrovna, když jsem se díval střešním oknem."
+    },
+    "pertinaz": {
+      "traduccion": "vytrvalý / úporný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Vytrvalé mrholení nám promáčelo kabáty, když jsme se bezcílně procházeli."
+    },
+    "crujido": {
+      "traduccion": "skřípění / křupnutí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pod botami jsem uslyšel suché křupnutí a okamžitě jsem se zastavil."
+    },
+    "desplumar": {
+      "traduccion": "oškubat / ošidit o peníze",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Podvodníkům se podařilo v té hře nic netušícího cizince ošidit o peníze."
+    },
+    "antaño": {
+      "traduccion": "dávné doby / dříve",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Velký starý dům si zachoval stejnou temnou eleganci jako v dobách minulých."
+    },
+    "porfiar": {
+      "traduccion": "trvat na čem / zarputile trvat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Svědek trval na své verzi, dokud ho soudce nepřerušil."
+    },
+    "a hurtadillas": {
+      "traduccion": "potají / kradmo",
+      "categoria": "Výraz",
+      "ejemplo_es": "Prošel halou potají, aby jeho plán nikdo neodhalil."
+    },
+    "alboroto": {
+      "traduccion": "ruch / pozdvižení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na náměstí nastalo náhlé pozdvižení, když zvony zazvonily na požární poplach."
+    },
+    "oscuro": {
+      "traduccion": "tmavý",
+      "categoria": "Slovní zásoba"
+    },
+    "empezó": {
+      "traduccion": "začal",
+      "categoria": "Slovní zásoba"
+    },
+    "la autorización": {
+      "traduccion": "povolení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji získat oficiální povolení."
+    },
+    "el paisaje": {
+      "traduccion": "krajina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci vyfotografovat horskou krajinu."
+    },
+    "olvidar": {
+      "traduccion": "zapomenout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Nechci zapomenout klíče doma."
+    },
+    "bloquear": {
+      "traduccion": "zablokovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Kvůli stavbě se chystají zablokovat ulici."
+    },
+    "árido": {
+      "traduccion": "suchopárný / vyprahlý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Raději prozkoumám vyprahlý a odlehlý terén."
+    },
+    "remoto": {
+      "traduccion": "odlehlý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Chceme navštívit odlehlou vesnici v horách."
+    },
+    "anterior": {
+      "traduccion": "předchozí",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Přečetli jsme předchozí kapitolu knihy."
+    },
+    "el salvoconducto": {
+      "traduccion": "propustka / volná vstupenka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Špion už padělal propustku, než stráž zavřela hranice."
+    },
+    "el engranaje": {
+      "traduccion": "soukolí / převod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mechanik rozebral hlavní soukolí, když dorazil náhradní díl."
+    },
+    "la compuerta": {
+      "traduccion": "stavidlo / vrata",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dělníci už otevřeli hydraulické stavidlo, když začala bouřka."
+    },
+    "desmantelar": {
+      "traduccion": "demontovat / rozložit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Policii se po měsících vyšetřování podařilo rozložit pašeráckou síť."
+    },
+    "clausurar": {
+      "traduccion": "uzavřít / zapečetit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Úřady už nařídily uzavřít provinilý podnik, když se objevil majitel."
+    },
+    "esculpir": {
+      "traduccion": "vytvořit sochu / vyřezat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Umělec už před výstavou dokončil vyřezávání mramorové sochy."
+    },
+    "laberíntico": {
+      "traduccion": "labyrintový / spletitý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Turisté už se ztratili ve spletitém uspořádání starého města."
+    },
+    "incandescente": {
+      "traduccion": "žhavý / rozžhavený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kov v peci se před tvarováním již rozžhavil."
+    },
+    "inopinadamente": {
+      "traduccion": "neočekávaně / znenadání",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Ředitel neočekávaně rezignoval hodinu před začátkem zasedání správní rady."
+    },
+    "previamente": {
+      "traduccion": "předem / dříve",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Svědek již dříve vypovídal před soudcem, než změnil svou verzi."
+    },
+    "llegaste": {
+      "traduccion": "přijel jsi / přišel jsi",
+      "categoria": "Slovní zásoba"
+    },
+    "quizá": {
+      "traduccion": "možná",
+      "categoria": "Spojka",
+      "ejemplo_es": "Možná odejdu z práce dříve."
+    },
+    "promesa": {
+      "traduccion": "slib",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes dám upřímný slib."
+    },
+    "futuro": {
+      "traduccion": "budoucnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budu klidně přemýšlet o své budoucnosti."
+    },
+    "esperanza": {
+      "traduccion": "naděje",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vždycky udržím naději naživu."
+    },
+    "probabilidad": {
+      "traduccion": "pravděpodobnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bude vysoká pravděpodobnost deště."
+    },
+    "sospecha": {
+      "traduccion": "podezření",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budu mít podezření ohledně tohoto případu."
+    },
+    "evidencia": {
+      "traduccion": "důkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Analyzujeme všechny dostupné důkazy."
+    },
+    "suposición": {
+      "traduccion": "domněnka / předpoklad",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vytvořím předpoklad založený na datech."
+    },
+    "apuesta": {
+      "traduccion": "sázka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vyhraju sázku bez jakéhokoliv problému."
+    },
+    "horizonte": {
+      "traduccion": "obzor",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podívám se směrem k vzdálenému obzoru."
+    },
+    "plazos": {
+      "traduccion": "lhůty / termíny",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ředitel stanoví lhůty pro dokončení inženýrského projektu."
+    },
+    "automatizar": {
+      "traduccion": "automatizovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Společnost příští měsíc automatizuje celou výrobní linku."
+    },
+    "expediente": {
+      "traduccion": "spis / složka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Právník prostuduje spis před zítřejším soudním jednáním."
+    },
+    "garantizar": {
+      "traduccion": "zaručit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Tato nová smlouva zaručí finanční stabilitu firmy."
+    },
+    "próximamente": {
+      "traduccion": "brzy / již brzy",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Výsledky daňové auditu zveřejníme již brzy."
+    },
+    "presupuesto": {
+      "traduccion": "rozpočet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Oddělení spočítá podrobný rozpočet pro rozpočtové období."
+    },
+    "monitorear": {
+      "traduccion": "monitorovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Technici budou monitorovat centrální servery po celou noc."
+    },
+    "posteriormente": {
+      "traduccion": "následně / potom",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Nejprve analyzujeme data a následně podepíšeme obchodní smlouvu."
+    },
+    "infraestructura": {
+      "traduccion": "infrastruktura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Radnice obnoví městskou infrastrukturu v severní oblasti."
+    },
+    "el consejo": {
+      "traduccion": "rada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Vážím si rady, kterou jsi mi včera dal."
+    },
+    "el horario": {
+      "traduccion": "jízdní řád / rozvrh",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mohli bychom zkontrolovat jízdní řád vlaků."
+    },
+    "la sugerencia": {
+      "traduccion": "návrh / doporučení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Přijímám tvůj návrh na vylepšení projektu."
+    },
+    "el ambiente": {
+      "traduccion": "atmosféra / prostředí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V této kavárně si atmosféru užíváme odpoledne."
+    },
+    "imposible": {
+      "traduccion": "nemožný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Bylo by nemožné dokončit celou tuto práci dnes."
+    },
+    "la opinión": {
+      "traduccion": "názor",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pro mě je názor mé rodiny velmi důležitý."
+    },
+    "finalmente": {
+      "traduccion": "nakonec",
+      "categoria": "Spojka",
+      "ejemplo_es": "Nakonec jsme si mohli o tomto víkendu odpočinout."
+    },
+    "derivar": {
+      "traduccion": "odvodit / směrovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Kdybys studoval architekturu, mohl bys svou kariéru směřovat k udržitelnému urbanismu."
+    },
+    "presupuestar": {
+      "traduccion": "ocenit rozpočtem / zkalkulovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chtěl bych tento měsíc zkalkulovat kompletní rekonstrukci kuchyně."
+    },
+    "caucho": {
+      "traduccion": "kaučuk / guma",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pryžová podlaha by v posilovně lépe tlumila pády."
+    },
+    "andamio": {
+      "traduccion": "lešení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bez toho bezpečnostního lešení by dělníci na fasádě nepracovali."
+    },
+    "pestillo": {
+      "traduccion": "zápora / západka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato rozbitá západka by propouštěla nepříjemný průvan."
+    },
+    "previsiblemente": {
+      "traduccion": "předvídatelně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "S touto dopravou dorazí balíček předvídatelně zítra odpoledne."
+    },
+    "contingente": {
+      "traduccion": "podmíněný / nečekaný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Jakýkoliv nečekaný výdaj by rozbil náš roční rozpočet."
+    },
+    "vulnerable": {
+      "traduccion": "zranitelný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Systém bez firewallu by byl vůči kybernetickým útokům krajně zranitelný."
+    },
+    "la cita": {
+      "traduccion": "schůzka",
+      "categoria": "Slovní zásoba"
+    },
+    "recientemente": {
+      "traduccion": "nedávno",
+      "categoria": "Spojka",
+      "ejemplo_es": "Nedávno jsem cestoval."
+    },
+    "prudentemente": {
+      "traduccion": "obezřetně",
+      "categoria": "Spojka",
+      "ejemplo_es": "Jednali jsme obezřetně."
+    },
+    "demostrar": {
+      "traduccion": "dokázat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci dokázat svůj talent."
+    },
+    "conceder": {
+      "traduccion": "udělit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš udělit povolení."
+    },
+    "la factura": {
+      "traduccion": "faktura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zaplatil fakturu."
+    },
+    "el mensaje": {
+      "traduccion": "zpráva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Poslal jsem zprávu."
+    },
+    "detallado": {
+      "traduccion": "podrobný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je to podrobný plán."
+    },
+    "confidencial": {
+      "traduccion": "důvěrný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Informace je důvěrná."
+    },
+    "pendiente": {
+      "traduccion": "vyřízený / nevyřízený / probíhající",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Mám nevyřízenou platbu."
+    },
+    "el presupuesto": {
+      "traduccion": "rozpočet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš odevzdat rozpočet do pátku."
+    },
+    "provisionalmente": {
+      "traduccion": "prozatímně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Plán expanze schválili prozatímně."
+    },
+    "la subvención": {
+      "traduccion": "dotace",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíš o dotaci požádat včas."
+    },
+    "remitir": {
+      "traduccion": "odeslat / přeposlat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Technickou zprávu odešlu e-mailem."
+    },
+    "el expediente": {
+      "traduccion": "spis",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci si spis před podpisem zkontrolovat."
+    },
+    "custodiar": {
+      "traduccion": "střežit / uschovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Hlavní klíč musíš bezpečně střežit."
+    },
+    "minuciosamente": {
+      "traduccion": "pečlivě / detailně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Každou klauzuli smlouvy rozebrali detailně."
+    },
+    "la credencial": {
+      "traduccion": "pověření / průkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Předložte průkaz u hlavního vchodu."
+    },
+    "exito": {
+      "traduccion": "úspěch",
+      "categoria": "Slovní zásoba"
+    },
+    "advertencia": {
+      "traduccion": "varování",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Toto varování je velmi důležité."
+    },
+    "peligro": {
+      "traduccion": "nebezpečí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "V té tmavé oblasti je nebezpečí."
+    },
+    "mentira": {
+      "traduccion": "lež",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato lež nedává vůbec žádný smysl."
+    },
+    "prisa": {
+      "traduccion": "spěch",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nemusíš tolik spěchat s odchodem."
+    },
+    "evitar": {
+      "traduccion": "vyhnout se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš se vyhnout zbytečným problémům."
+    },
+    "equivocación": {
+      "traduccion": "omyl / chyba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato chyba stála hodně."
+    },
+    "duda": {
+      "traduccion": "pochybnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "O tomhle neměj žádné pochybnosti."
+    },
+    "calma": {
+      "traduccion": "klid",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Najdi si dnes trochu klidu."
+    },
+    "riesgo": {
+      "traduccion": "riziko",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději se vyhnu jakémukoliv riziku."
+    },
+    "limite": {
+      "traduccion": "limit / hranice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Rychlostní limit je důležitý."
+    },
+    "confianza": {
+      "traduccion": "důvěra",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Důvěra se získává časem."
+    },
+    "tranquilidad": {
+      "traduccion": "duševní klid",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Na tomto výletě hledám klid."
+    },
+    "seguridad": {
+      "traduccion": "bezpečnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Bezpečnost je to nejdůležitější."
+    },
+    "zona": {
+      "traduccion": "oblast",
+      "categoria": "Slovní zásoba"
+    },
+    "el anochecer": {
+      "traduccion": "soumrak",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Soumrak je nejklidnější část dne."
+    },
+    "el éxito": {
+      "traduccion": "úspěch",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci, aby ses ve své kariéře dočkal úspěchu."
+    },
+    "la meta": {
+      "traduccion": "cíl",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Doufám, že tento měsíc splníme stanovený cíl."
+    },
+    "la paciencia": {
+      "traduccion": "trpělivost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Trpělivost je pro učení se novému jazyku nezbytná."
+    },
+    "lograr": {
+      "traduccion": "dosáhnout",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Doufám, že letos dosáhnu svých cílů."
+    },
+    "apoyar": {
+      "traduccion": "podpořit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci podpořit svůj tým ve finále."
+    },
+    "sorprender": {
+      "traduccion": "překvapit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Dnes chci překvapit své rodiče."
+    },
+    "valioso": {
+      "traduccion": "cenný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Našel jsem v kanceláři velmi cenný předmět."
+    },
+    "sincero": {
+      "traduccion": "upřímný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám upřímného a loajálního přítele."
+    },
+    "frecuente": {
+      "traduccion": "častý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "V zprávě jsme si všimli časté chyby."
+    },
+    "ojalá": {
+      "traduccion": "Bůh dá / kéž by",
+      "categoria": "Výraz",
+      "ejemplo_es": "Kéž by zítra bylo pěkné počasí."
+    },
+    "mediante": {
+      "traduccion": "pomocí / prostřednictvím",
+      "categoria": "Předložka",
+      "ejemplo_es": "Balík posíláme expresní službou."
+    },
+    "además": {
+      "traduccion": "navíc / kromě toho",
+      "categoria": "Konektor",
+      "ejemplo_es": "Navíc musíme koupit více materiálu."
+    },
+    "a menos que": {
+      "traduccion": "pokud ne / ledaže",
+      "categoria": "Konektor",
+      "ejemplo_es": "Půjdeme do parku, pokud nebude pršet."
+    },
+    "regresar": {
+      "traduccion": "vrátit se",
+      "categoria": "Slovní zásoba"
+    },
+    "sorpresa": {
+      "traduccion": "překvapení",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Oslava byla velké překvapení."
+    },
+    "emoción": {
+      "traduccion": "emoce",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Při pohledu na moře jsem ucítil velkou emoci."
+    },
+    "disgusto": {
+      "traduccion": "rozmrzelost / mrzutost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zpráva ve mně vyvolala mrzutost."
+    },
+    "temor": {
+      "traduccion": "strach / obava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Jeho největší obava je neúspěch v projektu."
+    },
+    "alegría": {
+      "traduccion": "radost / štěstí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Její přítomnost přinesla do domu spoustu radosti."
+    },
+    "lamentar": {
+      "traduccion": "litovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budu litovat, že jsem nabídku nepřijal."
+    },
+    "necesario": {
+      "traduccion": "nutný / potřebný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je nutné, abyste dnes odevzdali zprávu."
+    },
+    "importante": {
+      "traduccion": "důležitý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je důležité, abychom zachovali klid."
+    },
+    "fantástico": {
+      "traduccion": "fantastický",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je fantastické, že jsme vyhráli cenu."
+    },
+    "injusto": {
+      "traduccion": "nespravedlivý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Připadá mi nespravedlivé, že s anděly zacházejí takto."
+    },
+    "evidente": {
+      "traduccion": "očividný / evidentní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Je evidentní, že se trh změnil."
+    },
+    "aconsejar": {
+      "traduccion": "radit / doporučit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Raději svým klientům radím opatrně."
+    },
+    "dudar": {
+      "traduccion": "pochybovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Začínám pochybovat, že strategie funguje."
+    },
+    "negar": {
+      "traduccion": "popřít / odepřít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budou popírat, že znali podrobnosti."
+    },
+    "sospechar": {
+      "traduccion": "pozdřet / mít podezření",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Mám podezření, že něco tají."
+    },
+    "creer": {
+      "traduccion": "věřit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Obvykle nevěřím, že je všechno tak snadné."
+    },
+    "opinión": {
+      "traduccion": "názor",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hluboce respektuji jeho odborný názor."
+    },
+    "certeza": {
+      "traduccion": "jistota",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nemám o výsledku žádnou jistotu."
+    },
+    "comité": {
+      "traduccion": "výbor",
+      "categoria": "Slovní zásoba"
+    },
+    "el rechazo": {
+      "traduccion": "odmítnutí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Odmítnutí návrhu vyvolalo debatu."
+    },
+    "la sospecha": {
+      "traduccion": "podezření",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Podezření ohledně plánu je zjevné."
+    },
+    "el temor": {
+      "traduccion": "strach",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Strach z neúspěchu tým paralyzuje."
+    },
+    "la ambigüedad": {
+      "traduccion": "nejednoznačnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nejednoznačnost zprávy je matoucí."
+    },
+    "la certeza": {
+      "traduccion": "jistota",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Naprostá jistota zde neexistuje."
+    },
+    "la probabilidad": {
+      "traduccion": "pravděpodobnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Pravděpodobnost deště je vysoká."
+    },
+    "el indicio": {
+      "traduccion": "známka / stopa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Známka podvodu všechny překvapila."
+    },
+    "el misterio": {
+      "traduccion": "záhada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Záhada zůstává nevyřešena."
+    },
+    "la perspectiva": {
+      "traduccion": "perspektiva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Perspektiva se úplně změnila."
+    },
+    "el trasfondo": {
+      "traduccion": "pozadí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Politické pozadí je složité."
+    },
+    "cuestionar": {
+      "traduccion": "zpochybnit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš zpochybnit každé stanovené pravidlo."
+    },
+    "aparentemente": {
+      "traduccion": "očividně / zdánlivě",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Zdánlivě jde všechno velmi dobře."
+    },
+    "la falsedad": {
+      "traduccion": "nepravda / faleš",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Nepravda v jeho slovech bolí."
+    },
+    "el asombro": {
+      "traduccion": "údiv",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Údiv v místnosti byl všeobecný."
+    },
+    "la paradoja": {
+      "traduccion": "paradox",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Paradox této situace je jasný."
+    },
+    "verificar": {
+      "traduccion": "ověřit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Hned teď si ověřím data."
+    },
+    "presumiblemente": {
+      "traduccion": "pravděpodobně",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Pravděpodobně dorazí před polednem."
+    },
+    "propuesta": {
+      "traduccion": "návrh",
+      "categoria": "Slovní zásoba"
+    },
+    "el requisito": {
+      "traduccion": "požadavek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes musím splnit hlavní požadavek."
+    },
+    "la expectativa": {
+      "traduccion": "očekávání",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Musíme překonat očekávání klienta."
+    },
+    "averiguar": {
+      "traduccion": "zjistit / vyšetřit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Brzy zjistím pravdu."
+    },
+    "immediato": {
+      "traduccion": "okamžitý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Okamžitý dopad opatření všechny překvapil."
+    },
+    "la alternativa": {
+      "traduccion": "alternativa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tato možnost je pro nás perfektní alternativa."
+    },
+    "la estrategia": {
+      "traduccion": "strategie",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chci změnit obchodní strategii."
+    },
+    "el recurso": {
+      "traduccion": "zdroj / prostředek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Použití vhodného prostředku je klíčem k úspěchu."
+    },
+    "analizar": {
+      "traduccion": "analyzovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se podrobně analyzovat zprávu."
+    },
+    "la tendencia": {
+      "traduccion": "trend",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději studuji tržní trend."
+    },
+    "el impacto": {
+      "traduccion": "dopad",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Chceme změřit dopad na životní prostředí."
+    },
+    "implementar": {
+      "traduccion": "zavedení / implementovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíme zavést nová opatření."
+    },
+    "viable": {
+      "traduccion": "životaschopný / proveditelný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Vypadá to jako docela proveditelný plán."
+    },
+    "global": {
+      "traduccion": "globální",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Analyzujeme globální ekonomiku."
+    },
+    "el cliente": {
+      "traduccion": "klient",
+      "categoria": "Slovní zásoba"
+    },
+    "la herramienta": {
+      "traduccion": "nástroj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji koupit vhodný nástroj."
+    },
+    "el rincón": {
+      "traduccion": "roh / kout",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Raději uklidím ten tmavý kout."
+    },
+    "el testigo": {
+      "traduccion": "svědek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Soudce si pozorně vyslechl svědkovu výpověď."
+    },
+    "recolectar": {
+      "traduccion": "sbírat / shromažďovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Budu shromažďovat důležitá data."
+    },
+    "simplemente": {
+      "traduccion": "prostě / jednoduše",
+      "categoria": "Výraz",
+      "ejemplo_es": "Vysvětlím to jednoduše."
+    },
+    "el colega": {
+      "traduccion": "kolega",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zítra mám důležitou schůzku s kolegou."
+    },
+    "la propuesta": {
+      "traduccion": "návrh",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Analyzuji podrobný návrh."
+    },
+    "el despacho": {
+      "traduccion": "kancelář",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji uklidit manažerskou kancelář."
+    },
+    "desarrollar": {
+      "traduccion": "vyvinout / rozvíjet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci vyvíjet mobilní aplikace."
+    },
+    "creativo": {
+      "traduccion": "kreativní",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám kreativní design."
+    },
+    "asimismo": {
+      "traduccion": "taktéž / rovněž",
+      "categoria": "Konektor",
+      "ejemplo_es": "Taktéž musím zkontrolovat tuto zprávu."
+    },
+    "el pintor": {
+      "traduccion": "malíř",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Obraz vytvořil místní malíř."
+    },
+    "la escultura": {
+      "traduccion": "socha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Budu obdivovat moderní sochu."
+    },
+    "el talento": {
+      "traduccion": "talent",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Uznávám přirozený talent."
+    },
+    "inspirar": {
+      "traduccion": "inspirovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci inspirovat mládež."
+    },
+    "cuyo": {
+      "traduccion": "jehož / jejíž",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Známe umělce, jehož obraz jsem koupil."
+    },
+    "histórico": {
+      "traduccion": "historický",
+      "categoria": "Slovní zásoba"
+    },
+    "el retraso": {
+      "traduccion": "zpoždění",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zpoždění vlaku způsobilo mnoho problémů."
+    },
+    "el equipaje": {
+      "traduccion": "zavazadlo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Zapomněl jsem zavazadlo v hotelu."
+    },
+    "la aduana": {
+      "traduccion": "celnice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Prošel jsem celnicí bez jakýchkoliv komplikací."
+    },
+    "el pasaporte": {
+      "traduccion": "cestovní pas",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Ukázal jsem pas na celnici."
+    },
+    "perder": {
+      "traduccion": "ztratit / zmeškat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Můžeš zmeškat let, když odejdeš pozdě."
+    },
+    "equivocarse": {
+      "traduccion": "mýlit se / splést se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Můžeš si snadno vybrat špatnou trasu."
+    },
+    "retrasarse": {
+      "traduccion": "mít zpoždění",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Vlak má ráno tendenci mít zpoždění."
+    },
+    "solucionar": {
+      "traduccion": "vyřešit / napravit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Musíš tento problém hned vyřešit."
+    },
+    "perdido": {
+      "traduccion": "ztracený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Cítil jsem se ve městě úplně ztracený."
+    },
+    "angustioso": {
+      "traduccion": "úzkostný / stresující",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Byla to pro každého velmi stresující chvíle."
+    },
+    "la anécdota": {
+      "traduccion": "příhoda / anegdota",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Poslouchal jsem příhodu velmi pozorně."
+    },
+    "afortunadamente": {
+      "traduccion": "naštěstí",
+      "categoria": "Konektor",
+      "ejemplo_es": "Naštěstí jsem našel peněženku včas."
+    },
+    "de repente": {
+      "traduccion": "náhle",
+      "categoria": "Konektor",
+      "ejemplo_es": "Náhle zhasla všechna světla."
+    },
+    "la taquilla": {
+      "traduccion": "pokladna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Lístky jsem koupil v hlavní pokladně."
+    },
+    "aquel día": {
+      "traduccion": "onoho dne / toho dne",
+      "categoria": "Výraz",
+      "ejemplo_es": "Toho dne se změnil směr naší historie."
+    },
+    "mientras tanto": {
+      "traduccion": "mezitím",
+      "categoria": "Konektor",
+      "ejemplo_es": "Mezitím jsem připravil potřebné dokumenty."
+    },
+    "el dilema": {
+      "traduccion": "dilema",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dilema tohoto projektu je velmi složité."
+    },
+    "profundo": {
+      "traduccion": "hluboký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Po dokončení zkoušky jsem pocítil hlubokou úlevu."
+    },
+    "en consecuencia": {
+      "traduccion": "v důsledku toho / proto",
+      "categoria": "Konektor",
+      "ejemplo_es": "Udělal vážnou chybu, a v důsledku toho podal demisi."
+    },
+    "el pronóstico": {
+      "traduccion": "předpověď / prognóza",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Předpověď počasí ukazuje silné bouřky."
+    },
+    "eventualmente": {
+      "traduccion": "případně / nakonec",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Nakonec najdeme cestu ven z tohoto bludiště."
+    },
+    "es dable que": {
+      "traduccion": "je možné, že",
+      "categoria": "Výraz",
+      "ejemplo_es": "Je možné, že cíl dosáhneme ještě tento týden."
+    },
+    "esencialmente": {
+      "traduccion": "v podstatě",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Plán je v podstatě stejný jako loni."
+    },
+    "contundente": {
+      "traduccion": "pádný / přesvědčivý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Předložil soudci pádné důkazy."
+    },
+    "subsanar": {
+      "traduccion": "napravit / odstranit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Technickou chybu napravím, jakmile obdržím aktualizovanou zprávu."
+    },
+    "huraño": {
+      "traduccion": "nespolečenský / uzavřený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Ačkoliv působil jako mrzoutský soused, když jsme ho poznali, ukázalo se, že je velmi milý."
+    },
+    "retroactivamente": {
+      "traduccion": "zpětně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Novou vyhlášku uplatnili zpětně, aby zlegalizovali všechny dosud nevyřízené případy."
     }
   }
 }

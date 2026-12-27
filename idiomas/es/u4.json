@@ -1,0 +1,771 @@
+{
+  "id": "es-u4",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 4: Numbers, Prices & Hay (There is / are)",
+  "titulo_i18n": {
+    "en": "Unit 4: Numbers, Prices & Hay (There is / are)",
+    "es": "Unidad 4: Números, Precios y Hay",
+    "fr": "Unité 4 : Nombres, prix et Hay",
+    "cs": "Jednotka 4: Čísla, ceny a Hay"
+  },
+  "descripcion": "Count up to 100, ask about prices, and describe existing things.",
+  "descripcion_i18n": {
+    "en": "Count up to 100, ask about prices, and describe existing things.",
+    "es": "Cuenta hasta 100, pregunta precios y describe cosas existentes.",
+    "fr": "Comptez jusqu'à 100, demandez des prix et décrivez ce qui existe.",
+    "cs": "Počítejte do 100, zeptejte se na ceny a popište, co existuje."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Use 'hay' for both singular and plural existence ('there is' or 'there are'). Use 'costar' (ue) to ask or state prices, changing to 'cuesta' for singular items and 'cuestan' for plural items.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Numbers 10-100 & Quantity with Hay",
+        "formula": "hay + [number] + [noun]",
+        "ejemplos": [
+          "Hay veinte libros. (There are twenty books.)",
+          "Hay cincuenta euros. (There are fifty euros.)"
+        ],
+        "excepcion": "'Hay' never changes form for singular or plural nouns."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Asking Prices with Costar",
+        "formula": "¿Cuánto cuesta / cuestan + [noun]?",
+        "ejemplos": [
+          "¿Cuánto cuesta el café? (How much does the coffee cost?)",
+          "¿Cuánto cuestan los zapatos? (How much do the shoes cost?)"
+        ],
+        "excepcion": "Use 'cuesta' for singular and 'cuestan' for plural subjects."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Basic Possessives (mi, tu, su)",
+        "formula": "mi/tu/su + [singular noun] | mis/tus/sus + [plural noun]",
+        "ejemplos": [
+          "Mi coche es rápido. (My car is fast.)",
+          "Tus llaves están aquí. (Your keys are here.)"
+        ],
+        "excepcion": "Possessives match in pluralization with the noun, not the owner."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "también",
+        "funcion": "also / too",
+        "uso": "El billete también cuesta diez euros."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "costar",
+      "traduccion": "to cost",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "cuesto",
+          "ejemplo": "Yo cuesto mucho esfuerzo.",
+          "ejemplo_es": "I cost a lot of effort."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "cuestas",
+          "ejemplo": "Tú cuestas demasiado.",
+          "ejemplo_es": "You cost too much."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you formal)",
+          "forma": "cuesta",
+          "ejemplo": "El billete cuesta veinte euros.",
+          "ejemplo_es": "The ticket costs twenty euros."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "costamos",
+          "ejemplo": "Nosotros costamos caro al club.",
+          "ejemplo_es": "We cost the club dearly."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "costáis",
+          "ejemplo": "Vosotros costáis mucho dinero.",
+          "ejemplo_es": "You all cost a lot of money."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you plural)",
+          "forma": "cuestan",
+          "ejemplo": "Los billetes cuestan cuarenta euros.",
+          "ejemplo_es": "The tickets cost forty euros."
+        }
+      ]
+    },
+    {
+      "infinitivo": "haber",
+      "traduccion": "to exist / there to be",
+      "tiempo": "Present (Impersonal)",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "hay",
+          "ejemplo": "Hay un problema hoy.",
+          "ejemplo_es": "There is a problem today."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "hay",
+          "ejemplo": "Hay muchas personas aquí.",
+          "ejemplo_es": "There are many people here."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you formal)",
+          "forma": "hay",
+          "ejemplo": "Hay una mesa libre.",
+          "ejemplo_es": "There is a free table."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "hay",
+          "ejemplo": "Hay dos coches en la calle.",
+          "ejemplo_es": "There are two cars on the street."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "hay",
+          "ejemplo": "Hay diez euros en la mesa.",
+          "ejemplo_es": "There are ten euros on the table."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you plural)",
+          "forma": "hay",
+          "ejemplo": "Hay cincuenta sillas en la sala.",
+          "ejemplo_es": "There are fifty chairs in the room."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "diez",
+      "traduccion": "ten",
+      "ipa": "/djes/",
+      "aprox": "dyeth",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "dieces",
+      "ejemplo": "Hay diez libros en la mesa.",
+      "ejemplo_es": "There are ten books on the table."
+    },
+    {
+      "palabra": "veinte",
+      "traduccion": "twenty",
+      "ipa": "/ˈbein.te/",
+      "aprox": "bayn-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "veintes",
+      "ejemplo": "Hay veinte euros en el bolsillo.",
+      "ejemplo_es": "There are twenty euros in the pocket."
+    },
+    {
+      "palabra": "cincuenta",
+      "traduccion": "fifty",
+      "ipa": "/θiŋˈkwan.ta/",
+      "aprox": "theen-kwan-tah",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cincuentas",
+      "ejemplo": "Hay cincuenta personas en el parque.",
+      "ejemplo_es": "There are fifty people in the park."
+    },
+    {
+      "palabra": "cien",
+      "traduccion": "one hundred",
+      "ipa": "/sjen/",
+      "aprox": "syen",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cientos",
+      "ejemplo": "Hay cien páginas en este libro.",
+      "ejemplo_es": "There are one hundred pages in this book."
+    },
+    {
+      "palabra": "euro",
+      "traduccion": "euro",
+      "ipa": "/ˈew.ɾo/",
+      "aprox": "eh-oo-roh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "euros",
+      "ejemplo": "El billete cuesta un euro.",
+      "ejemplo_es": "The ticket costs one euro."
+    },
+    {
+      "palabra": "precio",
+      "traduccion": "price",
+      "ipa": "/ˈpɾe.θjo/",
+      "aprox": "preh-thyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "precios",
+      "ejemplo": "El precio es muy alto hoy.",
+      "ejemplo_es": "The price is very high today."
+    },
+    {
+      "palabra": "billete",
+      "traduccion": "ticket / banknote",
+      "ipa": "/biˈʎe.te/",
+      "aprox": "bee-lyeh-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "billetes",
+      "ejemplo": "El billete cuesta veinte euros.",
+      "ejemplo_es": "The ticket costs twenty euros."
+    },
+    {
+      "palabra": "silla",
+      "traduccion": "chair",
+      "ipa": "/ˈsi.ʎa/",
+      "aprox": "see-lyah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sillas",
+      "ejemplo": "Hay una silla rota allí.",
+      "ejemplo_es": "There is a broken chair there."
+    },
+    {
+      "palabra": "tienda",
+      "traduccion": "shop / store",
+      "ipa": "/ˈtjen.da/",
+      "aprox": "tyen-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tiendas",
+      "ejemplo": "Hay una tienda abierta ahora.",
+      "ejemplo_es": "There is an open shop now."
+    },
+    {
+      "palabra": "mercado",
+      "traduccion": "market",
+      "ipa": "/meɾˈka.ðo/",
+      "aprox": "mer-kah-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "mercados",
+      "ejemplo": "Hay un mercado grande hoy.",
+      "ejemplo_es": "There is a big market today."
+    },
+    {
+      "palabra": "reloj",
+      "traduccion": "watch / clock",
+      "ipa": "/reˈlox/",
+      "aprox": "reh-lohch",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "relojes",
+      "ejemplo": "El reloj cuesta cien euros.",
+      "ejemplo_es": "The watch costs one hundred euros."
+    },
+    {
+      "palabra": "libro",
+      "traduccion": "book",
+      "ipa": "/ˈli.bɾo/",
+      "aprox": "lee-broh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "libros",
+      "ejemplo": "El libro cuesta diez euros.",
+      "ejemplo_es": "The book costs ten euros."
+    },
+    {
+      "palabra": "cuaderno",
+      "traduccion": "notebook",
+      "ipa": "/kwaˈdeɾ.no/",
+      "aprox": "kwah-der-noh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cuadernos",
+      "ejemplo": "El cuaderno cuesta cinco euros.",
+      "ejemplo_es": "The notebook costs five euros."
+    },
+    {
+      "palabra": "mi",
+      "traduccion": "my",
+      "ipa": "/mi/",
+      "aprox": "mee",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "mis",
+      "ejemplo": "Mi libro está en la mesa.",
+      "ejemplo_es": "My book is on the table."
+    },
+    {
+      "palabra": "tu",
+      "traduccion": "your",
+      "ipa": "/tu/",
+      "aprox": "too",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "tus",
+      "ejemplo": "Tu cuaderno cuesta diez euros.",
+      "ejemplo_es": "Your notebook costs ten euros."
+    },
+    {
+      "palabra": "su",
+      "traduccion": "his / her / your",
+      "ipa": "/su/",
+      "aprox": "soo",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "sus",
+      "ejemplo": "Su reloj es muy caro.",
+      "ejemplo_es": "His watch is very expensive."
+    },
+    {
+      "palabra": "bolsillo",
+      "traduccion": "pocket",
+      "ipa": "/bolˈsi.ʎo/",
+      "aprox": "bohl-see-lyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "bolsillos",
+      "ejemplo": "Hay veinte euros en el bolsillo.",
+      "ejemplo_es": "There are twenty euros in the pocket."
+    }
+  ],
+  "glosario_extra": {
+    "cinco": {
+      "traduccion": "five",
+      "ipa": "/ˈθiŋ.ko/",
+      "aprox": "theen-koh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Hay diez euros.",
+      "es": "There are ten euros.",
+      "es_alt": [
+        "There's ten euros."
+      ],
+      "nota": "Using impersonal hay with numbers.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hay veinte libros.",
+      "es": "There are twenty books.",
+      "es_alt": [
+        "There's twenty books."
+      ],
+      "nota": "Plural existence with hay.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hay cincuenta personas.",
+      "es": "There are fifty people.",
+      "es_alt": [
+        "There's fifty people here."
+      ],
+      "nota": "Using hay with larger quantities.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hay cien páginas.",
+      "es": "There are one hundred pages.",
+      "es_alt": [
+        "There are a hundred pages."
+      ],
+      "nota": "Using cien for exact count.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hay un euro.",
+      "es": "There is one euro.",
+      "es_alt": [
+        "There's a euro."
+      ],
+      "nota": "Singular use of hay.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El billete cuesta veinte euros.",
+      "es": "The ticket costs twenty euros.",
+      "es_alt": [
+        "The banknote costs twenty euros."
+      ],
+      "nota": "Using costar with singular subject.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Cuánto cuesta el reloj?",
+      "es": "How much does the watch cost?",
+      "es_alt": [
+        "How much is the watch?"
+      ],
+      "nota": "Asking price for singular items.",
+      "nativa": "¿A cómo está el reloj?",
+      "nativa_es": "How much is the watch going for?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Cuánto cuestan los libros?",
+      "es": "How much do the books cost?",
+      "es_alt": [
+        "How much are the books?"
+      ],
+      "nota": "Using plural cuestan.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hay una mesa en la tienda.",
+      "es": "There is a table in the shop.",
+      "es_alt": [
+        "There's a table in the store."
+      ],
+      "nota": "Combining hay with location nouns.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El mercado cuesta mucho dinero.",
+      "es": "The market costs a lot of money.",
+      "es_alt": [
+        "The market costs a lot."
+      ],
+      "nota": "Descriptive cost statement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mi libro está en la mesa.",
+      "es": "My book is on the table.",
+      "es_alt": [
+        "My book is on the desk."
+      ],
+      "nota": "Using possessive mi with singular noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu cuaderno cuesta diez euros.",
+      "es": "Your notebook costs ten euros.",
+      "es_alt": [
+        "Your notebook is ten euros."
+      ],
+      "nota": "Using possessive tu.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Su reloj es muy caro.",
+      "es": "His watch is very expensive.",
+      "es_alt": [
+        "Her watch is very expensive."
+      ],
+      "nota": "Using possessive su for formal or third person.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hay veinte euros en mi bolsillo.",
+      "es": "There are twenty euros in my pocket.",
+      "es_alt": [
+        "There's twenty euros in my pocket."
+      ],
+      "nota": "Combining hay, numbers, and possessives.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tus sillas están en el mercado.",
+      "es": "Your chairs are in the market.",
+      "es_alt": [
+        "Your chairs are at the market."
+      ],
+      "nota": "Using plural possessive tus.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hay cien tiendas en la ciudad.",
+      "es": "There are one hundred shops in the city.",
+      "es_alt": [
+        "There are a hundred shops in town."
+      ],
+      "nota": "Combining hay and large numbers.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'el billete' ('the ticket')",
+      "frase_con_hueco": "El billete ___ veinte euros.",
+      "infinitivo": "costar",
+      "palabra_objetivo": "cuesta",
+      "solucion": "El billete cuesta veinte euros.",
+      "solucion_es": "The ticket costs twenty euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third-person singular present of costar."
+    },
+    {
+      "prompt": "Conjuga para 'los libros' ('the books')",
+      "frase_con_hueco": "Los libros ___ diez euros.",
+      "infinitivo": "costar",
+      "palabra_objetivo": "cuestan",
+      "solucion": "Los libros cuestan diez euros.",
+      "solucion_es": "The books cost ten euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third-person plural present of costar."
+    },
+    {
+      "prompt": "Conjuga para existencia singular ('there is')",
+      "frase_con_hueco": "___ una mesa libre.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "Hay",
+      "solucion": "Hay una mesa libre.",
+      "solucion_es": "There is a free table.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Impersonal hay used for existence."
+    },
+    {
+      "prompt": "Conjuga para existencia plural ('there are')",
+      "frase_con_hueco": "___ veinte euros aquí.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "Hay",
+      "solucion": "Hay veinte euros aquí.",
+      "solucion_es": "There are twenty euros here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Hay remains unchanges for plural quantities."
+    },
+    {
+      "prompt": "Conjuga para 'el reloj' ('the watch')",
+      "frase_con_hueco": "El reloj ___ cien euros.",
+      "infinitivo": "costar",
+      "palabra_objetivo": "cuesta",
+      "solucion": "El reloj cuesta cien euros.",
+      "solucion_es": "The watch costs one hundred euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third-person singular present of costar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "El billete cuesta diez euros.",
+      "orden": "Change to plural (billete → billetes, cuesta → cuestan, diez → veinte)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Los billetes cuestan veinte euros.",
+      "solucion_es": "The tickets cost twenty euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pluralization of subject, verb, and number.",
+      "version_nativa": "Los billetes valen veinte euros.",
+      "version_nativa_es": "The tickets are worth twenty euros."
+    },
+    {
+      "base": "Hay una mesa.",
+      "orden": "Change quantity to twenty (una mesa → veinte mesas)",
+      "etiqueta": "Quantity Change",
+      "solucion": "Hay veinte mesas.",
+      "solucion_es": "There are twenty tables.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Hay does not change when quantity increases.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Mi libro cuesta diez euros.",
+      "orden": "Change possessive to your (mi → tu)",
+      "etiqueta": "Possessive Switch",
+      "solucion": "Tu libro cuesta diez euros.",
+      "solucion_es": "Your book costs ten euros.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switching first-person possessive to second-person.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Hay cincuenta personas.",
+      "orden": "Change number to one hundred (cincuenta → cien)",
+      "etiqueta": "Number Switch",
+      "solucion": "Hay cien personas.",
+      "solucion_es": "There are one hundred people.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Substituting fifty for one hundred.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Say 'There is a book'",
+          "pista_es": "Use hay + un libro",
+          "solucion": "Hay un libro",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to twenty books",
+          "pista_es": "Use veinte libros",
+          "solucion": "Hay veinte libros",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to fifty books",
+          "pista_es": "Use cincuenta libros",
+          "solucion": "Hay cincuenta libros",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to one hundred books",
+          "pista_es": "Use cien libros",
+          "solucion": "Hay cien libros",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a shop asking for prices and checking what items are available.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask how much the watch costs",
+        "keywords": [
+          "cuánto",
+          "cuesta",
+          "reloj"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "State that there are twenty books in the shop",
+        "keywords": [
+          "hay",
+          "veinte",
+          "libros"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué busca en la tienda?",
+    "turnos_locales": [
+      "Busco un reloj bueno.",
+      "El reloj cuesta cien euros.",
+      "Perfecto, gracias."
+    ],
+    "ejemplo_nativo": "Busco un reloj y hay veinte libros aquí también.",
+    "ejemplo_nativo_es": "I am looking for a watch and there are twenty books here too."
+  },
+  "nodos": [
+    {
+      "id": "es-u4-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u4-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u4-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u4-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u4-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are at a shop asking for prices and checking what items are available.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask how much the watch costs",
+            "keywords": [
+              "cuánto",
+              "cuesta",
+              "reloj"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "State that there are twenty books in the shop",
+            "keywords": [
+              "hay",
+              "veinte",
+              "libros"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué busca en la tienda?",
+        "turnos_locales": [
+          "Busco un reloj bueno.",
+          "El reloj cuesta cien euros.",
+          "Perfecto, gracias."
+        ],
+        "ejemplo_nativo": "Busco un reloj y hay veinte libros aquí también.",
+        "ejemplo_nativo_es": "I am looking for a watch and there are twenty books here too."
+      }
+    }
+  ]
+}

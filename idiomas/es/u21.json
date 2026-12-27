@@ -1,0 +1,746 @@
+{
+  "id": "es-u21",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 21: Health, Body Parts & At the Pharmacy",
+  "titulo_i18n": {
+    "en": "Unit 21: Health, Body Parts & At the Pharmacy",
+    "es": "Unidad 21: Salud, partes del cuerpo y en la farmacia",
+    "fr": "Unité 21 : Santé, parties du corps et à la pharmacie",
+    "cs": "Jednotka 21: Zdraví, části těla a v lékárně"
+  },
+  "descripcion": "Talk about physical symptoms, body aches, and request basic items at the pharmacy.",
+  "descripcion_i18n": {
+    "en": "Talk about physical symptoms, body aches, and request basic items at the pharmacy.",
+    "es": "Habla de síntomas físicos, dolores corporales y pide productos básicos en la farmacia.",
+    "fr": "Parlez des symptômes physiques, des courbatures et demandez des articles de base à la pharmacie.",
+    "cs": "Mluvte o fyzických příznacích, bolestech těla a žádejte o základní věci v lékárně."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Use 'doler' with indirect object pronouns (me, te, le) to express localized pain. The noun experiencing pain determines whether it is singular ('duele') or plural ('duelen'). Use reflexive verbs like 'sentirse' to describe general physical states.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing pain with 'doler'",
+        "formula": "Pronoun (me/te/le) + duele/duelen + body part",
+        "ejemplos": [
+          "Me duele la cabeza. (My head hurts.)",
+          "Me duelen los ojos. (My eyes hurt.)"
+        ],
+        "excepcion": "Use 'duele' for singular nouns and 'duelen' for plural nouns."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Describing feelings with 'sentirse'",
+        "formula": "Reflexive pronoun (me/te/se) + siento/sientes/siente + adjective",
+        "ejemplos": [
+          "Me siento muy mal hoy. (I feel very bad today.)",
+          "Te sientes cansado. (You feel tired.)"
+        ],
+        "excepcion": "Stem-changing verb: e -> ie in present forms except nosotros/vosotros."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Pharmacy requests and recovery",
+        "formula": "Necesito / Quiero + noun or infinitive + para descansar",
+        "ejemplos": [
+          "Necesito una receta para esto. (I need a prescription for this.)",
+          "Debes descansar en casa. (You must rest at home.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "hoy",
+        "funcion": "Indicates current time frame",
+        "uso": "Me siento muy mal hoy."
+      },
+      {
+        "palabra": "también",
+        "funcion": "Adds matching information",
+        "uso": "Me duele la garganta también."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "doler",
+      "traduccion": "to hurt / to ache",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me duele",
+          "ejemplo": "Me duele la espalda al levantar peso.",
+          "ejemplo_es": "My back hurts when lifting weight."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te duele",
+          "ejemplo": "Te duele la cabeza por el ruido.",
+          "ejemplo_es": "Your head hurts because of the noise."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "le duele",
+          "ejemplo": "Le duele el estómago después de comer.",
+          "ejemplo_es": "His stomach hurts after eating."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos duele",
+          "ejemplo": "Nos duele el cuerpo entero hoy.",
+          "ejemplo_es": "Our whole body hurts today."
+        },
+        {
+          "persona": "ellos (they)",
+          "forma": "les duele",
+          "ejemplo": "Les duele la garganta a los niños.",
+          "ejemplo_es": "The children's throats hurt."
+        }
+      ]
+    },
+    {
+      "infinitivo": "sentirse",
+      "traduccion": "to feel",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me siento",
+          "ejemplo": "Me siento mareado por la mañana.",
+          "ejemplo_es": "I feel dizzy in the morning."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te sientes",
+          "ejemplo": "Te sientes débil sin desayunar.",
+          "ejemplo_es": "You feel weak without eating breakfast."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "se siente",
+          "ejemplo": "Se siente mejor con esta medicina.",
+          "ejemplo_es": "She feels better with this medicine."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos sentimos",
+          "ejemplo": "Nos sentimos cansados tras el viaje.",
+          "ejemplo_es": "We feel tired after the trip."
+        },
+        {
+          "persona": "ellos (they)",
+          "forma": "se sienten",
+          "ejemplo": "Se sienten mal por la gripe.",
+          "ejemplo_es": "They feel bad because of the flu."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cabeza",
+      "traduccion": "head",
+      "ipa": "/kaˈβe.sa/",
+      "aprox": "cah-BEH-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cabezas",
+      "ejemplo": "Me duele mucho la cabeza.",
+      "ejemplo_es": "My head hurts a lot."
+    },
+    {
+      "palabra": "garganta",
+      "traduccion": "throat",
+      "ipa": "/ɡaɾˈɣan.ta/",
+      "aprox": "gahr-GAHN-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "gargantas",
+      "ejemplo": "Tengo seca la garganta.",
+      "ejemplo_es": "My throat is dry."
+    },
+    {
+      "palabra": "estómago",
+      "traduccion": "stomach",
+      "ipa": "/esˈto.ma.ɣo/",
+      "aprox": "es-TOH-mah-go",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "estómagos",
+      "ejemplo": "Siento un dolor en el estómago.",
+      "ejemplo_es": "I feel a pain in my stomach."
+    },
+    {
+      "palabra": "fiebre",
+      "traduccion": "fever",
+      "ipa": "/ˈfje.βɾe/",
+      "aprox": "FYEH-breh",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fiebres",
+      "ejemplo": "Tengo fiebre alta esta noche.",
+      "ejemplo_es": "I have a high fever tonight."
+    },
+    {
+      "palabra": "tos",
+      "traduccion": "cough",
+      "ipa": "/tos/",
+      "aprox": "tos",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tos",
+      "ejemplo": "Me molesta una tos seca.",
+      "ejemplo_es": "A dry cough bothers me."
+    },
+    {
+      "palabra": "mareado",
+      "traduccion": "dizzy",
+      "ipa": "/ma.ɾeˈa.ðo/",
+      "aprox": "mah-reh-AH-doh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "mareados",
+      "ejemplo": "Estoy mareado por el calor.",
+      "ejemplo_es": "I am dizzy from the heat."
+    },
+    {
+      "palabra": "pastilla",
+      "traduccion": "pill / tablet",
+      "ipa": "/pasˈti.ʎa/",
+      "aprox": "pahs-TEE-yah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pastillas",
+      "ejemplo": "Tomo una pastilla para el dolor.",
+      "ejemplo_es": "I take a pill for the pain."
+    },
+    {
+      "palabra": "jarabe",
+      "traduccion": "/hæˈræ.bi/ syrup",
+      "ipa": "/xaˈɾa.βe/",
+      "aprox": "hah-RAH-beh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "jarabes",
+      "ejemplo": "Bebo este jarabe para la tos.",
+      "ejemplo_es": "I drink this cough syrup."
+    },
+    {
+      "palabra": "analgésico",
+      "traduccion": "painkiller",
+      "ipa": "/a.nalˈxe.si.ko/",
+      "aprox": "ah-nahl-HEH-see-koh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "analgésicos",
+      "ejemplo": "Compro un analgésico suave.",
+      "ejemplo_es": "I buy a mild painkiller."
+    },
+    {
+      "palabra": "vitamina",
+      "traduccion": "vitamin",
+      "ipa": "/bi.taˈmi.na/",
+      "aprox": "bee-tah-MEE-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vitaminas",
+      "ejemplo": "Tomo vitamina para la energía.",
+      "ejemplo_es": "I take vitamin for energy."
+    },
+    {
+      "palabra": "venda",
+      "traduccion": "bandage",
+      "ipa": "/ˈben.da/",
+      "aprox": "BEHN-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "vendas",
+      "ejemplo": "Uso una venda elástica.",
+      "ejemplo_es": "I use an elastic bandage."
+    },
+    {
+      "palabra": "pastillero",
+      "traduccion": "pill box",
+      "ipa": "/pas.tiˈʎe.ɾo/",
+      "aprox": "pahs-tee-YEH-roh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pastilleros",
+      "ejemplo": "Organizo mis pastillas en el pastillero.",
+      "ejemplo_es": "I organize my pills in the pill box."
+    },
+    {
+      "palabra": "síntoma",
+      "traduccion": "symptom",
+      "ipa": "/ˈsin.to.ma/",
+      "aprox": "SEEN-toh-mah",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "síntomas",
+      "ejemplo": "Describo cada síntoma con calma.",
+      "ejemplo_es": "I describe each symptom calmly."
+    },
+    {
+      "palabra": "recuperar",
+      "traduccion": "to recover",
+      "ipa": "/re.ku.peˈɾaɾ/",
+      "aprox": "reh-koo-peh-RAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero recuperar mi salud.",
+      "ejemplo_es": "I want to recover my health."
+    }
+  ],
+  "glosario_extra": {
+    "dolor": {
+      "traduccion": "pain",
+      "ipa": "/doˈloɾ/",
+      "aprox": "doh-LOHR"
+    },
+    "médico": {
+      "traduccion": "doctor",
+      "ipa": "/ˈme.ði.ko/",
+      "aprox": "MEH-dee-koh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Me duele mucho la cabeza hoy.",
+      "es": "My head hurts a lot today.",
+      "es_alt": [
+        "I have a severe headache today."
+      ],
+      "nota": "Expressing head pain",
+      "nativa": "Tengo un dolor de cabeza terrible.",
+      "nativa_es": "I have a terrible headache."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me duele la garganta también.",
+      "es": "My throat hurts as well.",
+      "es_alt": [
+        "My throat hurts too."
+      ],
+      "nota": "Adding another symptom",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Siento fiebre y tengo tos.",
+      "es": "I feel a fever and I have a cough.",
+      "es_alt": [
+        "I have a fever and a cough."
+      ],
+      "nota": "Combining symptoms",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Estoy muy cansado y mareado.",
+      "es": "I am very tired and dizzy.",
+      "es_alt": [
+        "I feel very tired and dizzy."
+      ],
+      "nota": "Describing physical state",
+      "nativa": "Me siento supermareado.",
+      "nativa_es": "I feel super dizzy."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me duele el estómago ahora.",
+      "es": "My stomach hurts now.",
+      "es_alt": [
+        "My stomach aches now."
+      ],
+      "nota": "Stomach pain expression",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Busco una farmacia cerca de aquí.",
+      "es": "I am looking for a pharmacy near here.",
+      "es_alt": [
+        "I'm looking for a pharmacy nearby."
+      ],
+      "nota": "Finding a pharmacy",
+      "nativa": "Busco una farmacia por aquí.",
+      "nativa_es": "I'm looking for a pharmacy around here."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Necesito una pastilla para el dolor.",
+      "es": "I need a pill for the pain.",
+      "es_alt": [
+        "I need a painkiller."
+      ],
+      "nota": "Asking for medication",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Este jarabe es para la tos.",
+      "es": "This syrup is for the cough.",
+      "es_alt": [
+        "This is cough syrup."
+      ],
+      "nota": "Identifying medicine purpose",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No tengo receta médica para esto.",
+      "es": "I don't have a medical prescription for this.",
+      "es_alt": [
+        "I lack a prescription for this."
+      ],
+      "nota": "Explaining lack of prescription",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Compro un analgésico y una venda.",
+      "es": "I buy a painkiller and a bandage.",
+      "es_alt": [
+        "I'm buying a painkiller and a bandage."
+      ],
+      "nota": "Purchasing basic supplies",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Debes descansar en casa hoy.",
+      "es": "You must rest at home today.",
+      "es_alt": [
+        "You should rest at home today."
+      ],
+      "nota": "Giving health advice",
+      "nativa": "Quédate en casa descansando.",
+      "nativa_es": "Stay home resting."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Organizo mis pastillas en el pastillero.",
+      "es": "I organize my pills in the pill box.",
+      "es_alt": [
+        "I arrange my pills in the pill organizer."
+      ],
+      "nota": "Daily routine with medication",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cada síntoma es muy importante.",
+      "es": "Each symptom is very important.",
+      "es_alt": [
+        "Every symptom matters a lot."
+      ],
+      "nota": "Talking about symptoms",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Es un caso urgente para el médico.",
+      "es": "It is an urgent case for the doctor.",
+      "es_alt": [
+        "This is an urgent case for the doctor."
+      ],
+      "nota": "Urgent medical reference",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Me siento enfermo pero quiero recuperar.",
+      "es": "I feel sick but I want to recover.",
+      "es_alt": [
+        "I feel ill but I want to get better."
+      ],
+      "nota": "Expressing recovery hope",
+      "nativa": "Estoy malito pero quiero curarme.",
+      "nativa_es": "I'm a bit sick but I want to heal."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tomo esta vitamina para la energía.",
+      "es": "I take this vitamin for energy.",
+      "es_alt": [
+        "I'm taking this vitamin for energy."
+      ],
+      "nota": "Health maintenance",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' ('I')",
+      "frase_con_hueco": "___ duele la cabeza hoy.",
+      "infinitivo": "doler",
+      "palabra_objetivo": "Me",
+      "solucion": "Me duele la cabeza hoy.",
+      "solucion_es": "My head hurts today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use indirect object pronoun 'me' with 'duele'."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('you')",
+      "frase_con_hueco": "___ duele el estómago.",
+      "infinitivo": "doler",
+      "palabra_objetivo": "Te",
+      "solucion": "Te duele el estómago.",
+      "solucion_es": "Your stomach hurts.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use indirect object pronoun 'te' with 'duele'."
+    },
+    {
+      "prompt": "Conjuga para 'yo' ('I')",
+      "frase_con_hueco": "___ siento muy cansado.",
+      "infinitivo": "sentirse",
+      "palabra_objetivo": "Me",
+      "solucion": "Me siento muy cansado.",
+      "solucion_es": "I feel very tired.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive verb 'sentirse' takes 'me' for yo."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('you')",
+      "frase_con_hueco": "___ sientes mareado.",
+      "infinitivo": "sentirse",
+      "palabra_objetivo": "Te",
+      "solucion": "Te sientes mareado.",
+      "solucion_es": "You feel dizzy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive verb 'sentirse' takes 'te' for tú."
+    },
+    {
+      "prompt": "Conjuga en infinitivo para 'descansar' ('to rest')",
+      "frase_con_hueco": "Debes ___ en casa.",
+      "infinitivo": "descansar",
+      "palabra_objetivo": "descansar",
+      "solucion": "Debes descansar en casa.",
+      "solucion_es": "You must rest at home.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Modal verbs are followed by the infinitive form."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Me duele la cabeza.",
+      "orden": "Change to plural body part: cabeza -> cabezas (plural)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Me duelen las cabezas.",
+      "solucion_es": "My heads hurt.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "When the subject noun is plural, 'duele' becomes 'duelen'.",
+      "version_nativa": "Me duelen las cabezas.",
+      "version_nativa_es": "My heads hurt."
+    },
+    {
+      "base": "Me siento cansado.",
+      "orden": "Change subject pronoun to plural: yo -> nosotros",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nos sentimos cansados.",
+      "solucion_es": "We feel tired.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'nos' and verb form 'sentimos' for nosotros.",
+      "version_nativa": "Nos sentimos cansados.",
+      "version_nativa_es": "We feel tired."
+    },
+    {
+      "base": "Tengo fiebre.",
+      "orden": "Make the sentence negative",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No tengo fiebre.",
+      "solucion_es": "I don't have a fever.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' before the conjugated verb.",
+      "version_nativa": "No tengo nada de fiebre.",
+      "version_nativa_es": "I don't have any fever at all."
+    },
+    {
+      "base": "Busco una farmacia.",
+      "orden": "Change to second person singular (tú)",
+      "etiqueta": "Persona 1ª → Persona 2ª",
+      "solucion": "Buscas una farmacia.",
+      "solucion_es": "You look for a pharmacy.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "-ar verb ending for tú is -as.",
+      "version_nativa": "Buscas una farmacia.",
+      "version_nativa_es": "You look for a pharmacy."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "My head hurts",
+          "pista_es": "Use 'duele' (singular head)",
+          "solucion": "Me duele la cabeza",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Your head hurts",
+          "pista_es": "Change pronoun to 'te'",
+          "solucion": "Te duele la cabeza",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "I feel tired",
+          "pista_es": "Use 'sentirse' -> 'me siento'",
+          "solucion": "Me siento cansado",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You feel tired",
+          "pista_es": "Change to 'te sientes'",
+          "solucion": "Te sientes cansado",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You visit a pharmacy to buy medication for a headache and a cold.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Greet the pharmacist and state your symptom.",
+        "keywords": [
+          "duele",
+          "cabeza"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask for a pill or cough syrup.",
+        "keywords": [
+          "pastilla",
+          "jarabe"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Thank the pharmacist and mention resting.",
+        "keywords": [
+          "descansar"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Buenos días, ¿qué le duele hoy?",
+    "turnos_locales": [
+      "Buenos días, me duele mucho la cabeza y tengo tos.",
+      "Comprendo, aquí tiene una pastilla y un jarabe.",
+      "Muchas gracias, voy a descansar en casa."
+    ],
+    "ejemplo_nativo": "Buenos días, me duele la cabeza y tengo tos. Necesito una pastilla y un jarabe, por favor.",
+    "ejemplo_nativo_es": "Good morning, my head hurts and I have a cough. I need a pill and a syrup, please."
+  },
+  "nodos": [
+    {
+      "id": "es-u21-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u21-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u21-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u21-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u21-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You visit a pharmacy to buy medication for a headache and a cold.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Greet the pharmacist and state your symptom.",
+            "keywords": [
+              "duele",
+              "cabeza"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask for a pill or cough syrup.",
+            "keywords": [
+              "pastilla",
+              "jarabe"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Thank the pharmacist and mention resting.",
+            "keywords": [
+              "descansar"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Buenos días, ¿qué le duele hoy?",
+        "turnos_locales": [
+          "Buenos días, me duele mucho la cabeza y tengo tos.",
+          "Comprendo, aquí tiene una pastilla y un jarabe.",
+          "Muchas gracias, voy a descansar en casa."
+        ],
+        "ejemplo_nativo": "Buenos días, me duele la cabeza y tengo tos. Necesito una pastilla y un jarabe, por favor.",
+        "ejemplo_nativo_es": "Good morning, my head hurts and I have a cough. I need a pill and a syrup, please."
+      }
+    }
+  ]
+}

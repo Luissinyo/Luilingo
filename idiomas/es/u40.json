@@ -1,0 +1,787 @@
+{
+  "id": "es-u40",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 40: Double Object Pronouns (se lo / me la)",
+  "titulo_i18n": {
+    "en": "Unit 40: Double Object Pronouns (se lo / me la)",
+    "es": "Unidad 40: Pronombres de doble objeto (se lo / me la)",
+    "fr": "Unité 40 : Pronoms objets doubles (se lo / me la)",
+    "cs": "Jednotka 40: Dvojitá zájmena předmětu (se lo / me la)"
+  },
+  "descripcion": "Master combining indirect and direct object pronouns and changing le to se.",
+  "descripcion_i18n": {
+    "en": "Master combining indirect and direct object pronouns and changing le to se.",
+    "es": "Domina la combinación de pronombres de objeto indirecto y directo y el cambio de le a se.",
+    "fr": "Maîtrisez la combinaison des pronoms objets et le changement de le en se.",
+    "cs": "Zvládněte kombinaci nepřímých a přímých zájmen a změnu le na se."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "When combining indirect object pronouns (me, te, le, nos, os, les) with direct object pronouns (lo, la, los, las), the indirect pronoun always comes first. If both begin with 'l' (le lo, les las), change the first one to 'se'.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "First and second person combinations",
+        "formula": "Indirect (me/te/nos) + Direct (lo/la/los/las) + Verb",
+        "ejemplos": [
+          "Quiero dártelo ahora mismo. (I want to give it to you right now.)",
+          "Prefiero explicártelo con calma. (I prefer to explain it to you calmly.)"
+        ],
+        "excepcion": "Pronouns can attach to infinitives or go before conjugated verbs."
+      },
+      {
+        "bloque": 2,
+        "titulo": "The rule of 'se' for third person",
+        "formula": "le/les + lo/la/los/las -> se + lo/la/los/las + Verb",
+        "ejemplos": [
+          "Voy a dárselo mañana sin falta. (I am going to give it to him/her tomorrow without fail.)",
+          "Necesito comprárselo en la tienda. (I need to buy it for them at the store.)"
+        ],
+        "excepcion": "Use clarification like 'a él' or 'a ella' if 'se' is ambiguous."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Placement with conjugated verbs and negative commands",
+        "formula": "No + se lo + Verb (before) / Verb + sélo (attached with accent)",
+        "ejemplos": [
+          "No me lo digas nunca más. (Don't ever tell it to me again.)",
+          "Tráemela por favor. (Bring it to me please.)"
+        ],
+        "excepcion": "Written accent is added when attaching pronouns to maintain original stress."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en cuanto",
+        "funcion": "as soon as",
+        "uso": "Te lo daré en cuanto llegue."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "Por lo tanto, se lo explicamos ayer."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "dárselo",
+      "traduccion": "to give it to him/her/them",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "se lo doy",
+          "ejemplo": "Siempre se lo doy con mucho cuidado.",
+          "ejemplo_es": "I always give it to him/her very carefully."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "se lo das",
+          "ejemplo": "Siempre se lo das con mucho cuidado.",
+          "ejemplo_es": "You always give it to him/her very carefully."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "se lo da",
+          "ejemplo": "Siempre se lo da con mucho cuidado.",
+          "ejemplo_es": "He/She always gives it to him/her very carefully."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "se lo damos",
+          "ejemplo": "Siempre se lo damos con mucho cuidado.",
+          "ejemplo_es": "We always give it to him/her very carefully."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "se lo dais",
+          "ejemplo": "Siempre se lo dais con mucho cuidado.",
+          "ejemplo_es": "You all always give it to him/her very carefully."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "se lo dan",
+          "ejemplo": "Siempre se lo dan con mucho cuidado.",
+          "ejemplo_es": "They always give it to him/her very carefully."
+        }
+      ]
+    },
+    {
+      "infinitivo": "decírmelo",
+      "traduccion": "to tell it to me",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me lo dices",
+          "ejemplo": "Nunca me lo dices con la verdad.",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "me lo dices",
+          "ejemplo": "Nunca me lo dices con la verdad.",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "me lo dice",
+          "ejemplo": "Nunca me lo dice con la verdad.",
+          "ejemplo_es": "He/She never tells it to me truthfully."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "me lo decís",
+          "ejemplo": "Nunca me lo decís con la verdad.",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "me lo decís",
+          "ejemplo": "Nunca me lo decís con la verdad.",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "me lo dicen",
+          "ejemplo": "Nunca me lo dicen con la verdad.",
+          "ejemplo_es": "They never tell it to me truthfully."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "recientemente",
+      "traduccion": "recently",
+      "ipa": "/resienteˈmente/",
+      "aprox": "reh-syen-teh-men-teh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "He viajado recientemente.",
+      "ejemplo_es": "I have traveled recently."
+    },
+    {
+      "palabra": "prudentemente",
+      "traduccion": "prudently",
+      "ipa": "/pɾudentemente/",
+      "aprox": "pru-den-teh-men-teh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Actuamos prudentemente.",
+      "ejemplo_es": "We acted prudently."
+    },
+    {
+      "palabra": "demostrar",
+      "traduccion": "to demonstrate",
+      "ipa": "/demosˈtɾaɾ/",
+      "aprox": "deh-mos-trar",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero demostrar mi talento.",
+      "ejemplo_es": "I want to demonstrate my talent."
+    },
+    {
+      "palabra": "conceder",
+      "traduccion": "to grant",
+      "ipa": "/konseˈdeɾ/",
+      "aprox": "kon-seh-der",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes conceder el permiso.",
+      "ejemplo_es": "You must grant the permission."
+    },
+    {
+      "palabra": "la factura",
+      "traduccion": "the invoice",
+      "ipa": "/la fakˈtuɾa/",
+      "aprox": "lah fak-too-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las facturas",
+      "ejemplo": "Pagó la factura.",
+      "ejemplo_es": "He paid the invoice."
+    },
+    {
+      "palabra": "el mensaje",
+      "traduccion": "the message",
+      "ipa": "/el menˈsaxe/",
+      "aprox": "el men-sah-heh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los mensajes",
+      "ejemplo": "Envié el mensaje.",
+      "ejemplo_es": "I sent the message."
+    },
+    {
+      "palabra": "la cita",
+      "traduccion": "the appointment",
+      "ipa": "/la ˈsita/",
+      "aprox": "lah see-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las citas",
+      "ejemplo": "Tengo la cita.",
+      "ejemplo_es": "I have the appointment."
+    },
+    {
+      "palabra": "detallado",
+      "traduccion": "detailed",
+      "ipa": "/detaˈʎado/",
+      "aprox": "deh-tah-yah-doh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "detallados",
+      "ejemplo": "Es un plan detallado.",
+      "ejemplo_es": "It is a detailed plan."
+    },
+    {
+      "palabra": "confidencial",
+      "traduccion": "confidential",
+      "ipa": "/konfidenˈsjal/",
+      "aprox": "kon-fee-den-syal",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "confidenciales",
+      "ejemplo": "La información es confidencial.",
+      "ejemplo_es": "The information is confidential."
+    },
+    {
+      "palabra": "pendiente",
+      "traduccion": "pending",
+      "ipa": "/penˈdiente/",
+      "aprox": "pen-dyen-teh",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "pendientes",
+      "ejemplo": "Tengo un pago pendiente.",
+      "ejemplo_es": "I have a pending payment."
+    },
+    {
+      "palabra": "el presupuesto",
+      "traduccion": "the budget",
+      "ipa": "/el pɾepuˈsjeto/",
+      "aprox": "el preh-poo-SJEH-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los presupuestos",
+      "ejemplo": "Tienes que entregar el presupuesto antes del viernes.",
+      "ejemplo_es": "Tienes que entregar el presupuesto antes del viernes."
+    },
+    {
+      "palabra": "provisionalmente",
+      "traduccion": "provisionally",
+      "ipa": "/pɾobiʃonalˈmente/",
+      "aprox": "proh-bee-syoh-nal-MEN-teh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Han aprobado provisionalmente el plan de expansión.",
+      "ejemplo_es": "Han aprobado provisionalmente el plan de expansión."
+    },
+    {
+      "palabra": "la subvención",
+      "traduccion": "the subsidy / grant",
+      "ipa": "/la subβenˈsjon/",
+      "aprox": "lah soov-en-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las subvenciones",
+      "ejemplo": "Debes solicitar la subvención a tiempo.",
+      "ejemplo_es": "Debes solicitar la subvención a tiempo."
+    },
+    {
+      "palabra": "remitir",
+      "traduccion": "to remit / to forward",
+      "ipa": "/remiˈtiɾ/",
+      "aprox": "reh-mee-TEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a remitir el informe técnico por correo electrónico.",
+      "ejemplo_es": "Voy a remitir el informe técnico por correo electrónico."
+    },
+    {
+      "palabra": "el expediente",
+      "traduccion": "the file / dossier",
+      "ipa": "/el ekspedˈjente/",
+      "aprox": "el eks-peh-DYEHN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los expedientes",
+      "ejemplo": "Quiero revisar el expediente antes de firmarlo.",
+      "ejemplo_es": "Quiero revisar el expediente antes de firmarlo."
+    },
+    {
+      "palabra": "custodiar",
+      "traduccion": "to guard / to keep safely",
+      "ipa": "/kustodˈjaɾ/",
+      "aprox": "koos-toh-DYAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes custodiar la llave maestra con seguridad.",
+      "ejemplo_es": "Debes custodiar la llave maestra con seguridad."
+    },
+    {
+      "palabra": "minuciosamente",
+      "traduccion": "meticulously",
+      "ipa": "/minusjozaˈmente/",
+      "aprox": "mee-noo-syoh-sah-MEN-teh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Analizaron minuciosamente cada cláusula del contrato.",
+      "ejemplo_es": "Analizaron minuciosamente cada cláusula del contrato."
+    },
+    {
+      "palabra": "la credencial",
+      "traduccion": "the credential / badge",
+      "ipa": "/la kɾeðenˈsjal/",
+      "aprox": "lah kreh-dehn-SYAL",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las credenciales",
+      "ejemplo": "Presenta la credencial en la entrada principal.",
+      "ejemplo_es": "Presenta la credencial en la entrada principal."
+    }
+  ],
+  "glosario_extra": {
+    "exito": {
+      "traduccion": "success",
+      "ipa": "/ekˈsito/",
+      "aprox": "ek-see-toh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Quiero comprobar los datos recientemente.",
+      "es": "I want to check the data recently.",
+      "es_alt": [
+        "I want to verify the data recently."
+      ],
+      "nota": "Using Block 1 adverb and verb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Voy a garantizar el éxito frecuentemente.",
+      "es": "I am going to guarantee the success frequently.",
+      "es_alt": [
+        "I'll guarantee success frequently."
+      ],
+      "nota": "Future periphrasis with adverb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Debes actuar prudentemente y demostrar tu talento.",
+      "es": "You must act prudently and demonstrate your talent.",
+      "es_alt": [
+        "You have to act prudently and show your talent."
+      ],
+      "nota": "Modal verb structure.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Necesito conceder el permiso prudentemente.",
+      "es": "I need to grant the permission prudently.",
+      "es_alt": [
+        "I need to give permission prudently."
+      ],
+      "nota": "Infinitive with adverb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero comprobar todo recientemente.",
+      "es": "I want to check everything recently.",
+      "es_alt": [
+        "I want to verify everything recently."
+      ],
+      "nota": "Basic Block 1 sentence.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a dárselo a Juan mañana.",
+      "es": "I am going to give it to Juan tomorrow.",
+      "es_alt": [
+        "I'll give it to Juan tomorrow."
+      ],
+      "nota": "Using 'se lo' for indirect object.",
+      "nativa": "Se lo voy a dar a Juan mañana.",
+      "nativa_es": "I'm going to give it to Juan tomorrow."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Necesito firmar el contrato detallado.",
+      "es": "I need to sign the detailed contract.",
+      "es_alt": [
+        "I have to sign the detailed contract."
+      ],
+      "nota": "Noun and adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Quiero enviarle el paquete confidencial.",
+      "es": "I want to send him/her the confidential package.",
+      "es_alt": [
+        "I want to send the confidential package to him/her."
+      ],
+      "nota": "Indirect object with specific noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debes revisar la factura pendiente.",
+      "es": "You must review the pending invoice.",
+      "es_alt": [
+        "You have to check the pending invoice."
+      ],
+      "nota": "Feminine noun and adjective.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a explicarle el informe detallado.",
+      "es": "I am going to explain the detailed report to him/her.",
+      "es_alt": [
+        "I'll explain the detailed report to him/her."
+      ],
+      "nota": "Indirect object pronoun 'le'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No me lo digas nunca.",
+      "es": "Don't ever tell it to me.",
+      "es_alt": [
+        "Never tell it to me."
+      ],
+      "nota": "Negative command with double pronouns.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tráemela por favor.",
+      "es": "Bring it to me please.",
+      "es_alt": [
+        "Bring me that please."
+      ],
+      "nota": "Affirmative command with attached pronouns.",
+      "nativa": "Tráemela ya.",
+      "nativa_es": "Bring it to me already."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero comprárselo ahora.",
+      "es": "I want to buy it for him/her right now.",
+      "es_alt": [
+        "I want to buy it for them now."
+      ],
+      "nota": "Infinitive with 'se lo'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No se lo entregues todavía.",
+      "es": "Don't hand it over to him/her yet.",
+      "es_alt": [
+        "Don't deliver it to them yet."
+      ],
+      "nota": "Negative command with 'se lo'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Debes explicárselo claramente.",
+      "es": "You must explain it to him/her clearly.",
+      "es_alt": [
+        "You have to explain it to them clearly."
+      ],
+      "nota": "Infinitive attached with accent.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cómpraselo en la tienda.",
+      "es": "Buy it for him/her at the store.",
+      "es_alt": [
+        "Purchase it for them at the shop."
+      ],
+      "nota": "Affirmative command with 'se lo'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para dar (to give)",
+      "frase_con_hueco": "Yo siempre se lo ___ a María.",
+      "infinitivo": "dar",
+      "palabra_objetivo": "doy",
+      "solucion": "Yo siempre se lo doy a María.",
+      "solucion_es": "I always give it to Maria.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense first person singular."
+    },
+    {
+      "prompt": "Conjuga para decir (to tell)",
+      "frase_con_hueco": "Tú me lo ___ todos los días.",
+      "infinitivo": "decir",
+      "palabra_objetivo": "dices",
+      "solucion": "Tú me lo dices todos los días.",
+      "solucion_es": "You tell it to me every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense second person singular with stem change."
+    },
+    {
+      "prompt": "Conjuga para explicar (to explain)",
+      "frase_con_hueco": "Nosotros se lo ___ al cliente.",
+      "infinitivo": "explicar",
+      "palabra_objetivo": "explicamos",
+      "solucion": "Nosotros se lo explicamos al cliente.",
+      "solucion_es": "We explain it to the client.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense first person plural."
+    },
+    {
+      "prompt": "Conjuga para traer (to bring)",
+      "frase_con_hueco": "Ella me lo ___ mañana.",
+      "infinitivo": "traer",
+      "palabra_objetivo": "trae",
+      "solucion": "Ella me lo trae mañana.",
+      "solucion_es": "She brings it to me tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense third person singular."
+    },
+    {
+      "prompt": "Conjuga para comprar (to buy)",
+      "frase_con_hueco": "Ellos se lo ___ en el mercado.",
+      "infinitivo": "comprar",
+      "palabra_objetivo": "compran",
+      "solucion": "Ellos se lo compran en el mercado.",
+      "solucion_es": "They buy it for him/her at the market.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense third person plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Quiero dar el paquete a Juan.",
+      "orden": "Replace the indirect object with 'se lo' attached to the infinitive",
+      "etiqueta": "Noun Object → Double Pronoun",
+      "solucion": "Quiero dárselo.",
+      "solucion_es": "I want to give it to him.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Le becomes se before lo.",
+      "version_nativa": "Se lo quiero dar.",
+      "version_nativa_es": "I want to give it to him."
+    },
+    {
+      "base": "Explica la factura a Ana.",
+      "orden": "Replace direct and indirect objects with double pronouns attached to the imperative",
+      "etiqueta": "Command Modification",
+      "solucion": "Explícasela.",
+      "solucion_es": "Explain it to her.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Accent mark required on the antepenultimate syllable.",
+      "version_nativa": "Explícasela ahora.",
+      "version_nativa_es": "Explain it to her right now."
+    },
+    {
+      "base": "No digas el secreto a tus amigos.",
+      "orden": "Use negative command with double pronouns",
+      "etiqueta": "Negative Command",
+      "solucion": "No se lo digas.",
+      "solucion_es": "Don't tell it to them.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pronouns precede the conjugated verb in negative commands.",
+      "version_nativa": "No se lo digas nunca.",
+      "version_nativa_es": "Never tell it to them."
+    },
+    {
+      "base": "Voy a traer la llave a ti.",
+      "orden": "Replace objects with pronouns before the periphrasis",
+      "etiqueta": "Future Periphrasis Pronouns",
+      "solucion": "Te la voy a traer.",
+      "solucion_es": "I'm going to bring it to you.",
+      "soluciones_alternativas": [
+        "Voy a traértela."
+      ],
+      "nota_gramatical": "Me/te/nos can go before conjugated verbs or attach to infinitives.",
+      "version_nativa": "Te la voy a traer ya.",
+      "version_nativa_es": "I'm going to bring it to you right now."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Give it to me",
+          "pista_es": "imperative for tú",
+          "solucion": "Dámelo",
+          "soluciones_alternativas": [],
+          "version_nativa": "Dámelo ya",
+          "version_nativa_es": "Give it to me already"
+        },
+        {
+          "prompt_es": "Don't give it to me",
+          "pista_es": "negative imperative",
+          "solucion": "No me lo des",
+          "soluciones_alternativas": [],
+          "version_nativa": "No me des nada",
+          "version_nativa_es": "Don't give me anything"
+        },
+        {
+          "prompt_es": "Give it to him",
+          "pista_es": "using se lo with imperative",
+          "solucion": "Dáselo",
+          "soluciones_alternativas": [],
+          "version_nativa": "Dáselo tú",
+          "version_nativa_es": "You give it to him"
+        },
+        {
+          "prompt_es": "Don't give it to him",
+          "pista_es": "negative imperative with se lo",
+          "solucion": "No se lo des",
+          "soluciones_alternativas": [],
+          "version_nativa": "No se lo des nunca",
+          "version_nativa_es": "Never give it to him"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing office paperwork and delivering documents to colleagues.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mention that you need to give the detailed report to the manager.",
+        "keywords": [
+          "informe",
+          "detallado",
+          "dar"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask if you should explain it to him right now.",
+        "keywords": [
+          "explicar",
+          "ahora"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Tienes el informe detallado para el director?",
+    "turnos_locales": [
+      "Sí, lo tengo aquí mismo.",
+      "¿Quieres dárselo tú o prefieres que se lo dé yo?",
+      "Perfecto, hazlo cuando puedas."
+    ],
+    "ejemplo_nativo": "Prefiero dárselo yo mismo en cuanto llegue a la oficina.",
+    "ejemplo_nativo_es": "I prefer to give it to him myself as soon as I arrive at the office."
+  },
+  "nodos": [
+    {
+      "id": "es-u40-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u40-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u40-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u40-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u40-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing office paperwork and delivering documents to colleagues.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Mention that you need to give the detailed report to the manager.",
+            "keywords": [
+              "informe",
+              "detallado",
+              "dar"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask if you should explain it to him right now.",
+            "keywords": [
+              "explicar",
+              "ahora"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Tienes el informe detallado para el director?",
+        "turnos_locales": [
+          "Sí, lo tengo aquí mismo.",
+          "¿Quieres dárselo tú o prefieres que se lo dé yo?",
+          "Perfecto, hazlo cuando puedas."
+        ],
+        "ejemplo_nativo": "Prefiero dárselo yo mismo en cuanto llegue a la oficina.",
+        "ejemplo_nativo_es": "I prefer to give it to him myself as soon as I arrive at the office."
+      }
+    }
+  ]
+}

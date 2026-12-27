@@ -1,0 +1,409 @@
+{
+  "etapa_titulo": "Phase 2: Expansion du vocabulaire et monde réel",
+  "titulo": "Unit 21: Santé, parties du corps et à la pharmacie",
+  "descripcion": "Parlez des symptômes physiques, des douleurs corporelles et demandez des articles de base à la pharmacie.",
+  "teoria": {
+    "regla_clave": "Utilisez 'doler' avec les pronoms objets indirects (me, te, le) pour exprimer une douleur localisée. Le nom qui ressent la douleur détermine s'il est au singulier ('duele') ou au pluriel ('duelen'). Utilisez des verbes pronominaux comme 'sentirse' pour décrire les états physiques généraux.",
+    "reglas_bloque": [
+      {
+        "titulo": "Exprimer la douleur avec 'doler'",
+        "formula": "Pronom (me/te/le) + duele/duelen + partie du corps",
+        "ejemplos": [
+          "Me duele la cabeza. (J'ai mal à la tête.)",
+          "Me duelen los ojos. (J'ai mal aux yeux.)"
+        ],
+        "excepcion": "Utilisez 'duele' pour les noms au singulier et 'duelen' pour les noms au pluriel."
+      },
+      {
+        "titulo": "Décrire ses sensations avec 'sentirse'",
+        "formula": "Pronom réfléchi (me/te/se) + siento/sientes/siente + adjectif",
+        "ejemplos": [
+          "Me siento muy mal hoy. (Je me sens très mal aujourd'hui.)",
+          "Te sientes cansado. (Tu te sens fatigué.)"
+        ],
+        "excepcion": "Verbe à diphtongue : e -> ie au présent sauf pour nosotros/vosotros."
+      },
+      {
+        "titulo": "Demandes à la pharmacie et rétablissement",
+        "formula": "Necesito / Quiero + nom ou infinitif + para descansar",
+        "ejemplos": [
+          "Necesito una receta para esto. (J'ai besoin d'une ordonnance pour ceci.)",
+          "Debes descansar en casa. (Tu dois te reposer à la maison.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Indique le cadre temporel actuel"
+      },
+      {
+        "funcion": "Ajoute des informations correspondantes"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "faire mal / avoir mal",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "My back hurts when lifting weight."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "Your head hurts because of the noise."
+        },
+        {
+          "persona": "él/ella (il/elle)",
+          "ejemplo_es": "His stomach hurts after eating."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "Our whole body hurts today."
+        },
+        {
+          "persona": "ellos (ils/elles)",
+          "ejemplo_es": "The children's throats hurt."
+        }
+      ]
+    },
+    {
+      "traduccion": "se sentir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "I feel dizzy in the morning."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You feel weak without eating breakfast."
+        },
+        {
+          "persona": "él/ella (il/elle)",
+          "ejemplo_es": "She feels better with this medicine."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We feel tired after the trip."
+        },
+        {
+          "persona": "ellos (ils/elles)",
+          "ejemplo_es": "They feel bad because of the flu."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "tête",
+      "categoria": "Nom",
+      "ejemplo_es": "My head hurts a lot.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "gorge",
+      "categoria": "Nom",
+      "ejemplo_es": "My throat is dry.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "estomac",
+      "categoria": "Nom",
+      "ejemplo_es": "I feel a pain in my stomach.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "fièvre",
+      "categoria": "Nom",
+      "ejemplo_es": "I have a high fever tonight.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "toux",
+      "categoria": "Nom",
+      "ejemplo_es": "A dry cough bothers me.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "étourdi",
+      "categoria": "Adjectif",
+      "ejemplo_es": "I am dizzy from the heat.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "pilule / comprimé",
+      "categoria": "Nom",
+      "ejemplo_es": "I take a pill for the pain.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "/hæˈræ.bi/ sirop",
+      "categoria": "Nom",
+      "ejemplo_es": "I drink this cough syrup.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "analgésique",
+      "categoria": "Nom",
+      "ejemplo_es": "I buy a mild painkiller.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "vitamine",
+      "categoria": "Nom",
+      "ejemplo_es": "I take vitamin for energy.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "bandage",
+      "categoria": "Nom",
+      "ejemplo_es": "I use an elastic bandage.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "pilulier",
+      "categoria": "Nom",
+      "ejemplo_es": "I organize my pills in the pill box.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "symptôme",
+      "categoria": "Nom",
+      "ejemplo_es": "I describe each symptom calmly.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "récupérer",
+      "categoria": "Verbe",
+      "ejemplo_es": "I want to recover my health."
+    }
+  ],
+  "glosario_extra": {
+    "dolor": {
+      "traduccion": "douleur"
+    },
+    "médico": {
+      "traduccion": "médecin"
+    }
+  },
+  "frases": [
+    {
+      "es": "My head hurts a lot today.",
+      "es_alt": [
+        "I have a severe headache today."
+      ],
+      "nota": "Exprimer une douleur à la tête",
+      "nativa_es": "I have a terrible headache."
+    },
+    {
+      "es": "My throat hurts as well.",
+      "es_alt": [
+        "My throat hurts too."
+      ],
+      "nota": "Ajouter un autre symptôme"
+    },
+    {
+      "es": "I feel a fever and I have a cough.",
+      "es_alt": [
+        "I have a fever and a cough."
+      ],
+      "nota": "Combiner des symptômes"
+    },
+    {
+      "es": "I am very tired and dizzy.",
+      "es_alt": [
+        "I feel very tired and dizzy."
+      ],
+      "nota": "Décrire l'état physique",
+      "nativa_es": "I feel super dizzy."
+    },
+    {
+      "es": "My stomach hurts now.",
+      "es_alt": [
+        "My stomach aches now."
+      ],
+      "nota": "Expression de la douleur à l'estomac"
+    },
+    {
+      "es": "I am looking for a pharmacy near here.",
+      "es_alt": [
+        "I'm looking for a pharmacy nearby."
+      ],
+      "nota": "Trouver une pharmacie",
+      "nativa_es": "I'm looking for a pharmacy around here."
+    },
+    {
+      "es": "I need a pill for the pain.",
+      "es_alt": [
+        "I need a painkiller."
+      ],
+      "nota": "Demander un médicament"
+    },
+    {
+      "es": "This syrup is for the cough.",
+      "es_alt": [
+        "This is cough syrup."
+      ],
+      "nota": "Identifier l'usage du médicament"
+    },
+    {
+      "es": "I don't have a medical prescription for this.",
+      "es_alt": [
+        "I lack a prescription for this."
+      ],
+      "nota": "Expliquer l'absence d'ordonnance"
+    },
+    {
+      "es": "I buy a painkiller and a bandage.",
+      "es_alt": [
+        "I'm buying a painkiller and a bandage."
+      ],
+      "nota": "Acheter des fournitures de base"
+    },
+    {
+      "es": "You must rest at home today.",
+      "es_alt": [
+        "You should rest at home today."
+      ],
+      "nota": "Donner des conseils de santé",
+      "nativa_es": "Stay home resting."
+    },
+    {
+      "es": "I organize my pills in the pill box.",
+      "es_alt": [
+        "I arrange my pills in the pill organizer."
+      ],
+      "nota": "Routine quotidienne avec les médicaments"
+    },
+    {
+      "es": "Each symptom is very important.",
+      "es_alt": [
+        "Every symptom matters a lot."
+      ],
+      "nota": "Parler des symptômes"
+    },
+    {
+      "es": "It is an urgent case for the doctor.",
+      "es_alt": [
+        "This is an urgent case for the doctor."
+      ],
+      "nota": "Référence médicale urgente"
+    },
+    {
+      "es": "I feel sick but I want to recover.",
+      "es_alt": [
+        "I feel ill but I want to get better."
+      ],
+      "nota": "Exprimer l'espoir de guérison",
+      "nativa_es": "I'm a bit sick but I want to heal."
+    },
+    {
+      "es": "I take this vitamin for energy.",
+      "es_alt": [
+        "I'm taking this vitamin for energy."
+      ],
+      "nota": "Maintien de la santé"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguer pour 'yo' ('je')",
+      "solucion_es": "My head hurts today.",
+      "nota_gramatical": "Utilisez le pronom objet indirect 'me' avec 'duele'."
+    },
+    {
+      "prompt": "Conjuguer pour 'tú' ('tu')",
+      "solucion_es": "Your stomach hurts.",
+      "nota_gramatical": "Utilisez le pronom objet indirect 'te' avec 'duele'."
+    },
+    {
+      "prompt": "Conjuguer pour 'yo' ('je')",
+      "solucion_es": "I feel very tired.",
+      "nota_gramatical": "Le verbe pronominal 'sentirse' prend 'me' pour yo."
+    },
+    {
+      "prompt": "Conjuguer pour 'tú' ('tu')",
+      "solucion_es": "You feel dizzy.",
+      "nota_gramatical": "Le verbe pronominal 'sentirse' prend 'te' pour tú."
+    },
+    {
+      "prompt": "Conjuguer à l'infinitif pour 'descansar' ('se reposer')",
+      "solucion_es": "You must rest at home.",
+      "nota_gramatical": "Les verbes modaux sont suivis de la forme infinitive."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Changer la partie du corps au pluriel : cabeza -> cabezas (pluriel)",
+      "solucion_es": "My heads hurt.",
+      "nota_gramatical": "Quand le nom sujet est au pluriel, 'duele' devient 'duelen'.",
+      "version_nativa_es": "My heads hurt."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Changer le pronom sujet au pluriel : yo -> nosotros",
+      "solucion_es": "We feel tired.",
+      "nota_gramatical": "Pronom réfléchi 'nos' et forme verbale 'sentimos' pour nosotros.",
+      "version_nativa_es": "We feel tired."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Rendre la phrase négative",
+      "solucion_es": "I don't have a fever.",
+      "nota_gramatical": "Placez 'no' avant le verbe conjugué.",
+      "version_nativa_es": "I don't have any fever at all."
+    },
+    {
+      "etiqueta": "1ère personne → 2e personne",
+      "orden": "Changer à la deuxième personne du singulier (tú)",
+      "solucion_es": "You look for a pharmacy.",
+      "nota_gramatical": "La terminaison du verbe en -ar pour tú est -as.",
+      "version_nativa_es": "You look for a pharmacy."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint de verbes — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "My head hurts",
+          "pista_es": "Utilisez 'duele' (tête au singulier)"
+        },
+        {
+          "prompt_es": "Your head hurts",
+          "pista_es": "Changez le pronom pour 'te'"
+        },
+        {
+          "prompt_es": "I feel tired",
+          "pista_es": "Utilisez 'sentirse' -> 'me siento'"
+        },
+        {
+          "prompt_es": "You feel tired",
+          "pista_es": "Changez pour 'te sientes'"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous visitez une pharmacie pour acheter des médicaments pour un mal de tête et un rhume.",
+    "ejemplo_nativo_es": "Good morning, my head hurts and I have a cough. I need a pill and a syrup, please.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Saluez le pharmacien et indiquez votre symptôme."
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez une pilule ou du sirop pour la toux."
+      },
+      {
+        "id": "m3",
+        "texto": "Remerciez le pharmacien et mentionnez le repos."
+      }
+    ]
+  }
+}

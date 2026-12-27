@@ -1,0 +1,402 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Lekce 14: Domov, místnosti a nábytek",
+  "descripcion": "Popisujte byty, místnosti a umístění předmětů pomocí předložek.",
+  "teoria": {
+    "regla_clave": "Používejte sloveso 'estar' s předložkami místa (encima, debajo, al lado, enfrente) k vyjádření dočasného umístění předmětů a lidí. Kombinujte s názvy nábytku a místností.",
+    "reglas_bloque": [
+      {
+        "titulo": "Blok 1: Místnosti a základní umístění",
+        "formula": "Podstatné jméno + es + přídavné jméno / estar + v + místnost",
+        "ejemplos": [
+          "El salón es grande. (Obývací pokoj je velký.)",
+          "La cocina está limpia. (Kuchyň je čistá.)"
+        ],
+        "excepcion": "Room names are feminine except for 'el pasillo' and 'el estudio'."
+      },
+      {
+        "titulo": "Blok 2: Nábytek a prostorové vztahy",
+        "formula": "Předmět + estar + předložka + de + nábytek",
+        "ejemplos": [
+          "La lámpara está encima de la mesa. (Lampa je na stole.)",
+          "Los libros están debajo de la cama. (Knihy jsou pod postelí.)"
+        ],
+        "excepcion": "Remember 'encima de' and 'debajo de' contract with 'el' to 'del'."
+      },
+      {
+        "titulo": "Blok 3: Údržba domu a složitější uspořádání",
+        "formula": "Sloveso akce (čistit/uklízet) + přímý předmět",
+        "ejemplos": [
+          "Voy a limpiar la alfombra hoy. (Dnes vyčistím koberec.)",
+          "Necesito ordenar el armario antes de salir. (Před odchodem si musím uklidit skříň.)"
+        ],
+        "excepcion": "Direct objects representing people or pets take 'a', but furniture does not."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "také"
+      },
+      {
+        "funcion": "zde"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "čistit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "já (I)",
+          "ejemplo_es": "I need to clean the kitchen."
+        },
+        {
+          "persona": "ty (you)",
+          "ejemplo_es": "You need to clean the kitchen."
+        },
+        {
+          "persona": "on / ona / vy (he / she / you)",
+          "ejemplo_es": "He needs to clean the kitchen."
+        },
+        {
+          "persona": "my (we)",
+          "ejemplo_es": "We need to clean the kitchen."
+        },
+        {
+          "persona": "oni / ony / vy (they / you)",
+          "ejemplo_es": "They need to clean the kitchen."
+        }
+      ]
+    },
+    {
+      "traduccion": "uklízet / uspořádat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "já (I)",
+          "ejemplo_es": "I am going to tidy up the living room."
+        },
+        {
+          "persona": "ty (you)",
+          "ejemplo_es": "You are going to tidy up the living room."
+        },
+        {
+          "persona": "on / ona / vy (he / she / you)",
+          "ejemplo_es": "He is going to tidy up the living room."
+        },
+        {
+          "persona": "my (we)",
+          "ejemplo_es": "We are going to tidy up the living room."
+        },
+        {
+          "persona": "oni / ony / vy (they / you)",
+          "ejemplo_es": "They are going to tidy up the living room."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "obývací pokoj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The living room is very bright.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "ložnice / pokoj",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The bedroom has a bed.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "koupelna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The bathroom is at the back.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "chodba",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The hallway is narrow.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "čistit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I need to clean the kitchen."
+    },
+    {
+      "traduccion": "uklízet",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I am going to tidy up the living room."
+    },
+    {
+      "traduccion": "pohovka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The sofa is comfortable.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "šatní skříň",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The wardrobe is big.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "lampa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The lamp is on top of the table.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "koberec",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The rug is under the sofa.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "na / nahoře",
+      "categoria": "Předložka",
+      "ejemplo_es": "The book is on top of the table."
+    },
+    {
+      "traduccion": "pod",
+      "categoria": "Předložka",
+      "ejemplo_es": "The cat is under the bed."
+    },
+    {
+      "traduccion": "vedle",
+      "categoria": "Předložka",
+      "ejemplo_es": "The chair is next to the table."
+    },
+    {
+      "traduccion": "naproti",
+      "categoria": "Předložka",
+      "ejemplo_es": "The sofa is in front of the television."
+    },
+    {
+      "traduccion": "knihovna (regál)",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The bookshelf is in the living room.",
+      "genero": "ženský"
+    }
+  ],
+  "glosario_extra": {
+    "televisión": {
+      "traduccion": "televize"
+    }
+  },
+  "frases": [
+    {
+      "es": "The living room is big.",
+      "es_alt": [
+        "The living room is large."
+      ],
+      "nota": "Popis místnosti."
+    },
+    {
+      "es": "The kitchen is clean.",
+      "es_alt": [
+        "The kitchen is tidy."
+      ],
+      "nota": "Použití slovesa estar pro stav."
+    },
+    {
+      "es": "The bathroom is at the back.",
+      "es_alt": [
+        "The bathroom is down the hall."
+      ],
+      "nota": "Označení polohy."
+    },
+    {
+      "es": "The bedroom has a bed.",
+      "es_alt": [
+        "The room has a bed."
+      ],
+      "nota": "Použití slovesa tener."
+    },
+    {
+      "es": "The hallway is narrow.",
+      "es_alt": [
+        "The corridor is narrow."
+      ],
+      "nota": "Popis chodby."
+    },
+    {
+      "es": "The lamp is on top of the table.",
+      "es_alt": [
+        "The lamp is on the table."
+      ],
+      "nota": "Předložkové spojení 'encima de'."
+    },
+    {
+      "es": "The rug is under the sofa.",
+      "es_alt": [
+        "The carpet is underneath the couch."
+      ],
+      "nota": "Složenina del (de + el)."
+    },
+    {
+      "es": "The chair is next to the table.",
+      "es_alt": [
+        "The chair is beside the table."
+      ],
+      "nota": "Použití 'al lado de'."
+    },
+    {
+      "es": "The sofa is in front of the television.",
+      "es_alt": [
+        "The couch faces the television."
+      ],
+      "nota": "Použití 'enfrente de'."
+    },
+    {
+      "es": "The big wardrobe is in the bedroom.",
+      "es_alt": [
+        "The large closet is in the bedroom."
+      ],
+      "nota": "Umístění přídavného jména za podstatným jménem."
+    },
+    {
+      "es": "I need to clean the kitchen today.",
+      "es_alt": [
+        "I have to clean the kitchen today."
+      ],
+      "nota": "Kombinace slovesa 'necesitar' s infinitivem."
+    },
+    {
+      "es": "I am going to tidy up the living room now.",
+      "es_alt": [
+        "I'm going to clean up the living room now."
+      ],
+      "nota": "Použití 'ir a' + infinitiv."
+    },
+    {
+      "es": "The bookshelf is clean and tidy.",
+      "es_alt": [
+        "The shelving unit is neat and clean."
+      ],
+      "nota": "Popisná přídavná jména se slovesem estar."
+    },
+    {
+      "es": "The mirror is in front of the wardrobe.",
+      "es_alt": [
+        "The mirror faces the closet."
+      ],
+      "nota": "Složenina del s mužským podstatným jménem."
+    },
+    {
+      "es": "You clean the bedroom and I tidy up the living room.",
+      "es_alt": [
+        "You clean the room and I tidy the living room."
+      ],
+      "nota": "Souřadné spojení dvou činností."
+    },
+    {
+      "es": "The lamp is on top of the bookshelf.",
+      "es_alt": [
+        "The lamp is upon the shelving unit."
+      ],
+      "nota": "Pokročilá předložková struktura."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro yo ('I clean')",
+      "solucion_es": "I clean the kitchen.",
+      "nota_gramatical": "1. osoba jednotného čísla, přítomný čas od limpiar."
+    },
+    {
+      "prompt": "Časujte pro tú ('you tidy up')",
+      "solucion_es": "You tidy up the living room.",
+      "nota_gramatical": "2. osoba jednotného čísla, přítomný čas od ordenar."
+    },
+    {
+      "prompt": "Časujte pro nosotros ('we clean')",
+      "solucion_es": "We clean the bedroom.",
+      "nota_gramatical": "1. osoba množného čísla, přítomný čas od limpiar."
+    },
+    {
+      "prompt": "Časujte pro él ('he tidies up')",
+      "solucion_es": "He tidies up the hallway.",
+      "nota_gramatical": "3. osoba jednotného čísla, přítomný čas od ordenar."
+    },
+    {
+      "prompt": "Časujte pro ustedes ('you all clean')",
+      "solucion_es": "You all clean the bathroom.",
+      "nota_gramatical": "3. osoba množného čísla, přítomný čas od limpiar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná věta → Záporná věta",
+      "orden": "Změňte větu z kladné na zápornou",
+      "solucion_es": "The kitchen is not clean.",
+      "nota_gramatical": "Umístěte 'no' před sloveso 'está'.",
+      "version_nativa_es": "The kitchen is not clean."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Převeďte větu do množného čísla",
+      "solucion_es": "The living rooms are big.",
+      "nota_gramatical": "Převeďte členy, podstatná a přídavná jména do množného čísla.",
+      "version_nativa_es": "The living rooms are big."
+    },
+    {
+      "etiqueta": "Já → My",
+      "orden": "Změňte podmět z yo na nosotros",
+      "solucion_es": "We clean the kitchen.",
+      "nota_gramatical": "Vyčasujte sloveso pro 'nosotros'.",
+      "version_nativa_es": "We clean the kitchen."
+    },
+    {
+      "etiqueta": "Na → Pod",
+      "orden": "Změňte předložku místa na debajo de",
+      "solucion_es": "The lamp is under the table.",
+      "nota_gramatical": "Nahraďte 'encima' za 'debajo'.",
+      "version_nativa_es": "The lamp is under the table."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "I clean the kitchen",
+          "pista_es": "limpiar (yo)"
+        },
+        {
+          "prompt_es": "You clean the kitchen",
+          "pista_es": "limpiar (tú)"
+        },
+        {
+          "prompt_es": "You tidy up the salon",
+          "pista_es": "ordenar (tú)"
+        },
+        {
+          "prompt_es": "We tidy up the salon",
+          "pista_es": "ordenar (nosotros)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Rozhovor s přáteli o uspořádání vašeho bytu a úklidových povinnostech.",
+    "ejemplo_nativo_es": "My living room is big, the sofa is in front of the television, the kitchen is clean and I need to tidy up the bedroom.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Popište, kde se v obývacím pokoji nachází pohovka."
+      },
+      {
+        "id": "m2",
+        "texto": "Zmiňte, že kuchyň je čistá."
+      },
+      {
+        "id": "m3",
+        "texto": "Řekněte, co musíte uklidit."
+      }
+    ]
+  }
+}

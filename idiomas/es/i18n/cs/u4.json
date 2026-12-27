@@ -1,0 +1,415 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Lekce 4: Čísla, ceny a Hay (Existuje / Jsou)",
+  "descripcion": "Počítejte do 100, zeptejte se na ceny a popište existující věci.",
+  "teoria": {
+    "regla_clave": "Použijte 'hay' pro vyjádření existence v jednotném i množném čísle ('there is' nebo 'there are'). Použijte 'costar' (ue) k dotazu na cenu nebo jejímu uvedení, přičemž se mění na 'cuesta' pro jednotné číslo a 'cuestan' pro množné číslo.",
+    "reglas_bloque": [
+      {
+        "titulo": "Čísla 10-100 a množství s Hay",
+        "formula": "hay + [číslo] + [podstatné jméno]",
+        "ejemplos": [
+          "Hay veinte libros. (Je zde dvacet knih.)",
+          "Hay cincuenta euros. (Je zde padesát eur.)"
+        ],
+        "excepcion": "'Hay' nikdy nemění tvar pro podstatná jména v jednotném nebo množném čísle."
+      },
+      {
+        "titulo": "Zjišťování cen pomocí Costar",
+        "formula": "¿Cuánto cuesta / cuestan + [podstatné jméno]?",
+        "ejemplos": [
+          "¿Cuánto cuesta el café? (Kolik stojí káva?)",
+          "¿Cuánto cuestan los zapatos? (Kolik stojí boty?)"
+        ],
+        "excepcion": "Použijte 'cuesta' pro jednotné číslo a 'cuestan' pro množné číslo podmětu."
+      },
+      {
+        "titulo": "Základní přivlastňovací zájmena (mi, tu, su)",
+        "formula": "mi/tu/su + [podstatné jméno v jednotném čísle] | mis/tus/sus + [podstatné jméno v množném čísle]",
+        "ejemplos": [
+          "Mi coche es rápido. (Moje auto je rychlé.)",
+          "Tus llaves están aquí. (Tvoje klíče jsou tady.)"
+        ],
+        "excepcion": "Přivlastňovací zájmena se shodují v množném čísle s podstatným jménem, nikoli s vlastníkem."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "také"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "stát (cena)",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I cost a lot of effort."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You cost too much."
+        },
+        {
+          "persona": "él / ella / usted (on / ona / vy vykání)",
+          "ejemplo_es": "The ticket costs twenty euros."
+        },
+        {
+          "persona": "nosotros / nosotras (my)",
+          "ejemplo_es": "We cost the club dearly."
+        },
+        {
+          "persona": "vosotros / vosotras (vy)",
+          "ejemplo_es": "You all cost a lot of money."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (oni / ony / vy)",
+          "ejemplo_es": "The tickets cost forty euros."
+        }
+      ]
+    },
+    {
+      "traduccion": "existovat / existovat tu je",
+      "tiempo": "Přítomný čas (neosobní)",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "There is a problem today."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "There are many people here."
+        },
+        {
+          "persona": "él / ella / usted (on / ona / vy vykání)",
+          "ejemplo_es": "There is a free table."
+        },
+        {
+          "persona": "nosotros / nosotras (my)",
+          "ejemplo_es": "There are two cars on the street."
+        },
+        {
+          "persona": "vosotros / vosotras (vy)",
+          "ejemplo_es": "There are ten euros on the table."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (oni / ony / vy)",
+          "ejemplo_es": "There are fifty chairs in the room."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "deset",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There are ten books on the table.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "dvacet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There are twenty euros in the pocket.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "padesát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There are fifty people in the park.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sto",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There are one hundred pages in this book.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "euro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The ticket costs one euro.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "cena",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The price is very high today.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "lístek / jízdenka / bankovka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The ticket costs twenty euros.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "židle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There is a broken chair there.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "obchod",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There is an open shop now.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "trh",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There is a big market today.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "hodinky / hodiny",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The watch costs one hundred euros.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "kniha",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The book costs ten euros.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sešit",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The notebook costs five euros.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "můj",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "My book is on the table."
+    },
+    {
+      "traduccion": "tvůj",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "Your notebook costs ten euros."
+    },
+    {
+      "traduccion": "jeho / její / váš",
+      "categoria": "Zájmeno",
+      "ejemplo_es": "His watch is very expensive."
+    },
+    {
+      "traduccion": "kapsa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "There are twenty euros in the pocket.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "cinco": {
+      "traduccion": "pět"
+    }
+  },
+  "frases": [
+    {
+      "es": "There are ten euros.",
+      "es_alt": [
+        "There's ten euros."
+      ],
+      "nota": "Použití neosobního hay s čísly."
+    },
+    {
+      "es": "There are twenty books.",
+      "es_alt": [
+        "There's twenty books."
+      ],
+      "nota": "Množná existence s hay."
+    },
+    {
+      "es": "There are fifty people.",
+      "es_alt": [
+        "There's fifty people here."
+      ],
+      "nota": "Použití hay s větším množstvím."
+    },
+    {
+      "es": "There are one hundred pages.",
+      "es_alt": [
+        "There are a hundred pages."
+      ],
+      "nota": "Použití cien pro přesný počet."
+    },
+    {
+      "es": "There is one euro.",
+      "es_alt": [
+        "There's a euro."
+      ],
+      "nota": "Použití v jednotném čísle s hay."
+    },
+    {
+      "es": "The ticket costs twenty euros.",
+      "es_alt": [
+        "The banknote costs twenty euros."
+      ],
+      "nota": "Použití costar s podmětem v jednotném čísle."
+    },
+    {
+      "es": "How much does the watch cost?",
+      "es_alt": [
+        "How much is the watch?"
+      ],
+      "nota": "Dotaz na cenu pro věci v jednotném čísle.",
+      "nativa_es": "How much is the watch going for?"
+    },
+    {
+      "es": "How much do the books cost?",
+      "es_alt": [
+        "How much are the books?"
+      ],
+      "nota": "Použití množného čísla cuestan."
+    },
+    {
+      "es": "There is a table in the shop.",
+      "es_alt": [
+        "There's a table in the store."
+      ],
+      "nota": "Kombinace hay s podstatnými jmény místa."
+    },
+    {
+      "es": "The market costs a lot of money.",
+      "es_alt": [
+        "The market costs a lot."
+      ],
+      "nota": "Popisné vyjádření nákladů."
+    },
+    {
+      "es": "My book is on the table.",
+      "es_alt": [
+        "My book is on the desk."
+      ],
+      "nota": "Použití přivlastňovacího zájmena mi s podstatným jménem v jednotném čísle."
+    },
+    {
+      "es": "Your notebook costs ten euros.",
+      "es_alt": [
+        "Your notebook is ten euros."
+      ],
+      "nota": "Použití přivlastňovacího zájmena tu."
+    },
+    {
+      "es": "His watch is very expensive.",
+      "es_alt": [
+        "Her watch is very expensive."
+      ],
+      "nota": "Použití přivlastňovacího zájmena su pro formální nebo třetí osobu."
+    },
+    {
+      "es": "There are twenty euros in my pocket.",
+      "es_alt": [
+        "There's twenty euros in my pocket."
+      ],
+      "nota": "Kombinace hay, čísel a přivlastňovacích zájmen."
+    },
+    {
+      "es": "Your chairs are in the market.",
+      "es_alt": [
+        "Your chairs are at the market."
+      ],
+      "nota": "Použití přivlastňovacího zájmena v množném čísle tus."
+    },
+    {
+      "es": "There are one hundred shops in the city.",
+      "es_alt": [
+        "There are a hundred shops in town."
+      ],
+      "nota": "Kombinace hay a velkých čísel."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro 'el billete' ('lístek')",
+      "solucion_es": "The ticket costs twenty euros.",
+      "nota_gramatical": "Třetí osoba jednotného čísla přítomného času slovesa costar."
+    },
+    {
+      "prompt": "Časujte pro 'los libros' ('knihy')",
+      "solucion_es": "The books cost ten euros.",
+      "nota_gramatical": "Třetí osoba množného čísla přítomného času slovesa costar."
+    },
+    {
+      "prompt": "Časujte pro existenci v jednotném čísle ('existuje')",
+      "solucion_es": "There is a free table.",
+      "nota_gramatical": "Neosobní hay používané k vyjádření existence."
+    },
+    {
+      "prompt": "Časujte pro existenci v množném čísle ('existují')",
+      "solucion_es": "There are twenty euros here.",
+      "nota_gramatical": "Hay zůstává pro množství v množném čísle nezměněno."
+    },
+    {
+      "prompt": "Časujte pro 'el reloj' ('hodinky')",
+      "solucion_es": "The watch costs one hundred euros.",
+      "nota_gramatical": "Třetí osoba jednotného čísla přítomného času slovesa costar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Jednotné → Množné číslo",
+      "orden": "Změnit na množné číslo (billete → billetes, cuesta → cuestan, diez → veinte)",
+      "solucion_es": "The tickets cost twenty euros.",
+      "nota_gramatical": "Převedení podmětu, slovesa a čísla do množného čísla.",
+      "version_nativa_es": "The tickets are worth twenty euros."
+    },
+    {
+      "etiqueta": "Změna množství",
+      "orden": "Změnit množství na dvacet (una mesa → veinte mesas)",
+      "solucion_es": "There are twenty tables.",
+      "nota_gramatical": "Hay se při navýšení množství nemění."
+    },
+    {
+      "etiqueta": "Změna přivlastnění",
+      "orden": "Změnit přivlastňovací zájmeno na tvůj (mi → tu)",
+      "solucion_es": "Your book costs ten euros.",
+      "nota_gramatical": "Přechod od přivlastňovacího zájmena první osoby k druhé osobě."
+    },
+    {
+      "etiqueta": "Změna čísla",
+      "orden": "Změnit číslo na sto (cincuenta → cien)",
+      "solucion_es": "There are one hundred people.",
+      "nota_gramatical": "Nahrazení padesáti stovkou."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Řekněte 'There is a book'",
+          "pista_es": "Použijte hay + un libro"
+        },
+        {
+          "prompt_es": "Změňte na dvacet knih",
+          "pista_es": "Použijte veinte libros"
+        },
+        {
+          "prompt_es": "Změňte na padesát knih",
+          "pista_es": "Použijte cincuenta libros"
+        },
+        {
+          "prompt_es": "Změňte na sto knih",
+          "pista_es": "Použijte cien libros"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "ejemplo_nativo_es": "I am looking for a watch and there are twenty books here too.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Zeptejte se, kolik stojí hodinky"
+      },
+      {
+        "id": "m2",
+        "texto": "Uveďte, že v obchodě je dvacet knih"
+      }
+    ]
+  }
+}

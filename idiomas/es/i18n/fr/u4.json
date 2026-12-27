@@ -1,0 +1,416 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unit 4 : Nombres, prix et Hay (Il y a)",
+  "descripcion": "Comptez jusqu'à 100, posez des questions sur les prix et décrivez des choses existantes.",
+  "teoria": {
+    "regla_clave": "Utilisez 'hay' à la fois pour l'existence singulière et plurielle (« il y a »). Utilisez 'costar' (ue) pour demander ou indiquer les prix, en changeant pour 'cuesta' pour les articles au singulier et 'cuestan' pour les articles au pluriel.",
+    "reglas_bloque": [
+      {
+        "titulo": "Nombres 10-100 et quantité avec Hay",
+        "formula": "hay + [Nombre] + [Nom]",
+        "ejemplos": [
+          "Hay veinte libros. (Il y a vingt livres.)",
+          "Hay cincuenta euros. (Il y a cinquante euros.)"
+        ],
+        "excepcion": "'Hay' ne change jamais de forme pour les noms singuliers ou pluriels."
+      },
+      {
+        "titulo": "Demander les prix avec Costar",
+        "formula": "¿Cuánto cuesta / cuestan + [Nom]?",
+        "ejemplos": [
+          "¿Cuánto cuesta el café? (Combien coûte le café ?)",
+          "¿Cuánto cuestan los zapatos? (Combien coûtent les chaussures ?)"
+        ],
+        "excepcion": "Utilisez 'cuesta' pour le singulier et 'cuestan' pour les sujets au pluriel."
+      },
+      {
+        "titulo": "Possessifs de base (mi, tu, su)",
+        "formula": "mi/tu/su + [Nom singulier] | mis/tus/sus + [Nom pluriel]",
+        "ejemplos": [
+          "Mi coche es rápido. (Ma voiture est rapide.)",
+          "Tus llaves están aquí. (Tes clés sont ici.)"
+        ],
+        "excepcion": "Les possessifs s'accordent en nombre avec le nom, pas avec le propriétaire."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "aussi"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "coûter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "I cost a total of twenty euros."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You cost a lot of money."
+        },
+        {
+          "persona": "él / ella / usted (il / elle / vous formel)",
+          "ejemplo_es": "The ticket costs twenty euros."
+        },
+        {
+          "persona": "nosotros / nosotras (nous)",
+          "ejemplo_es": "We cost the club dearly."
+        },
+        {
+          "persona": "vosotros / vosotras (vous pluriel)",
+          "ejemplo_es": "You all cost a lot of money."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (ils / elles / vous pluriel)",
+          "ejemplo_es": "The tickets cost forty euros."
+        }
+      ]
+    },
+    {
+      "traduccion": "exister / il y a",
+      "tiempo": "Présent (Impersonnel)",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "There is a problem today."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "There are many people here."
+        },
+        {
+          "persona": "él / ella / usted (il / elle / vous formel)",
+          "ejemplo_es": "There is a free table."
+        },
+        {
+          "persona": "nosotros / nosotras (nous)",
+          "ejemplo_es": "There are two cars on the street."
+        },
+        {
+          "persona": "vosotros / vosotras (vous pluriel)",
+          "ejemplo_es": "There are ten euros on the table."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (ils / elles / vous pluriel)",
+          "ejemplo_es": "There are fifty chairs in the room."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "dix",
+      "categoria": "Nom",
+      "ejemplo_es": "There are ten books on the table.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "vingt",
+      "categoria": "Nom",
+      "ejemplo_es": "There are twenty euros in the pocket.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "cinquante",
+      "categoria": "Nom",
+      "ejemplo_es": "There are fifty people in the park.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "cent",
+      "categoria": "Nom",
+      "ejemplo_es": "There are one hundred pages in this book.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "euro",
+      "categoria": "Nom",
+      "ejemplo_es": "The ticket costs one euro.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "prix",
+      "categoria": "Nom",
+      "ejemplo_es": "The price is very high today.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "billet",
+      "categoria": "Nom",
+      "ejemplo_es": "The ticket costs twenty euros.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "chaise",
+      "categoria": "Nom",
+      "ejemplo_es": "There is a broken chair there.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "magasin",
+      "categoria": "Nom",
+      "ejemplo_es": "There is an open shop now.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "marché",
+      "categoria": "Nom",
+      "ejemplo_es": "There is a big market today.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "montre",
+      "categoria": "Nom",
+      "ejemplo_es": "The watch costs one hundred euros.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "livre",
+      "categoria": "Nom",
+      "ejemplo_es": "The book costs ten euros.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "cahier",
+      "categoria": "Nom",
+      "ejemplo_es": "The notebook costs five euros.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "mon",
+      "categoria": "Pronom",
+      "ejemplo_es": "My book is on the table."
+    },
+    {
+      "traduccion": "ton",
+      "categoria": "Pronom",
+      "ejemplo_es": "Your notebook costs ten euros."
+    },
+    {
+      "traduccion": "son",
+      "categoria": "Pronom",
+      "ejemplo_es": "His watch is very expensive."
+    },
+    {
+      "traduccion": "poche",
+      "categoria": "Nom",
+      "ejemplo_es": "There are twenty euros in the pocket.",
+      "genero": "masculino"
+    }
+  ],
+  "glosario_extra": {
+    "cinco": {
+      "traduccion": "cinq"
+    }
+  },
+  "frases": [
+    {
+      "es": "There are ten euros.",
+      "es_alt": [
+        "There's ten euros."
+      ],
+      "nota": "Utilisation de hay impersonnel avec des nombres."
+    },
+    {
+      "es": "There are twenty books.",
+      "es_alt": [
+        "There's twenty books."
+      ],
+      "nota": "Existence plurielle avec hay."
+    },
+    {
+      "es": "There are fifty people.",
+      "es_alt": [
+        "There's fifty people here."
+      ],
+      "nota": "Utilisation de hay avec de plus grandes quantités."
+    },
+    {
+      "es": "There are one hundred pages.",
+      "es_alt": [
+        "There are a hundred pages."
+      ],
+      "nota": "Utilisation de cien pour un compte exact."
+    },
+    {
+      "es": "There is one euro.",
+      "es_alt": [
+        "There's a euro."
+      ],
+      "nota": "Utilisation au singulier de hay."
+    },
+    {
+      "es": "The ticket costs twenty euros.",
+      "es_alt": [
+        "The banknote costs twenty euros."
+      ],
+      "nota": "Utilisation de costar avec un sujet singulier."
+    },
+    {
+      "es": "How much does the watch cost?",
+      "es_alt": [
+        "How much is the watch?"
+      ],
+      "nota": "Demande de prix pour des articles au singulier.",
+      "nativa_es": "How much is the watch going for?"
+    },
+    {
+      "es": "How much do the books cost?",
+      "es_alt": [
+        "How much are the books?"
+      ],
+      "nota": "Utilisation de cuestan au pluriel."
+    },
+    {
+      "es": "There is a table in the shop.",
+      "es_alt": [
+        "There's a table in the store."
+      ],
+      "nota": "Combinaison de hay avec des noms de lieu."
+    },
+    {
+      "es": "The market costs a lot of money.",
+      "es_alt": [
+        "The market costs a lot."
+      ],
+      "nota": "Énoncé de coût descriptif."
+    },
+    {
+      "es": "My book is on the table.",
+      "es_alt": [
+        "My book is on the desk."
+      ],
+      "nota": "Utilisation du possessif mi avec un nom singulier."
+    },
+    {
+      "es": "Your notebook costs ten euros.",
+      "es_alt": [
+        "Your notebook is ten euros."
+      ],
+      "nota": "Utilisation du possessif tu."
+    },
+    {
+      "es": "His watch is very expensive.",
+      "es_alt": [
+        "Her watch is very expensive."
+      ],
+      "nota": "Utilisation du possessif su pour le vouvoiement ou la troisième personne."
+    },
+    {
+      "es": "There are twenty euros in my pocket.",
+      "es_alt": [
+        "There's twenty euros in my pocket."
+      ],
+      "nota": "Combinaison de hay, des nombres et des possessifs."
+    },
+    {
+      "es": "Your chairs are in the market.",
+      "es_alt": [
+        "Your chairs are at the market."
+      ],
+      "nota": "Utilisation du possessif pluriel tus."
+    },
+    {
+      "es": "There are one hundred shops in the city.",
+      "es_alt": [
+        "There are a hundred shops in town."
+      ],
+      "nota": "Combinaison de hay et de grands nombres."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'el billete' ('le billet')",
+      "solucion_es": "The ticket costs twenty euros.",
+      "nota_gramatical": "Présent à la troisième personne du singulier de costar."
+    },
+    {
+      "prompt": "Conjuga para 'los libros' ('les livres')",
+      "solucion_es": "The books cost ten euros.",
+      "nota_gramatical": "Présent à la troisième personne du pluriel de costar."
+    },
+    {
+      "prompt": "Conjuga para existencia singular (« il y a »)",
+      "solucion_es": "There is a free table.",
+      "nota_gramatical": "Hay impersonnel utilisé pour l'existence."
+    },
+    {
+      "prompt": "Conjuga para existencia plural (« il y a »)",
+      "solucion_es": "There are twenty euros here.",
+      "nota_gramatical": "Hay reste inchangé pour les quantités plurielles."
+    },
+    {
+      "prompt": "Conjuga para 'el reloj' ('la montre')",
+      "solucion_es": "The watch costs one hundred euros.",
+      "nota_gramatical": "Présent à la troisième personne du singulier de costar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Change to plural (billete → billetes, cuesta → cuestan, diez → veinte)",
+      "solucion_es": "The tickets cost twenty euros.",
+      "nota_gramatical": "Pluralisation du sujet, du verbe et du nombre.",
+      "version_nativa_es": "The tickets are worth twenty euros."
+    },
+    {
+      "etiqueta": "Changement de quantité",
+      "orden": "Change quantity to twenty (una mesa → veinte mesas)",
+      "solucion_es": "There are twenty tables.",
+      "nota_gramatical": "Hay ne change pas lorsque la quantité augmente."
+    },
+    {
+      "etiqueta": "Changement de possessif",
+      "orden": "Change possessive to your (mi → tu)",
+      "solucion_es": "Your book costs ten euros.",
+      "nota_gramatical": "Passage du possessif de la première personne à la deuxième personne."
+    },
+    {
+      "etiqueta": "Changement de nombre",
+      "orden": "Change number to one hundred (cincuenta → cien)",
+      "solucion_es": "There are one hundred people.",
+      "nota_gramatical": "Substitution de cinquante par cent."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint verbe — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Dites « Il y a un livre »",
+          "pista_es": "Utilisez hay + un libro"
+        },
+        {
+          "prompt_es": "Changez pour vingt livres",
+          "pista_es": "Utilisez veinte libros"
+        },
+        {
+          "prompt_es": "Changez pour cinquante livres",
+          "pista_es": "Utilisez cincuenta libros"
+        },
+        {
+          "prompt_es": "Changez pour cent livres",
+          "pista_es": "Utilisez cien libros"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Vous êtes dans un magasin pour demander les prix et vérifier quels articles sont disponibles.",
+    "ejemplo_nativo_es": "I am looking for a watch and there are twenty books here too.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Demandez combien coûte la montre"
+      },
+      {
+        "id": "m2",
+        "texto": "Déclarez qu'il y a vingt livres dans le magasin"
+      }
+    ]
+  }
+}

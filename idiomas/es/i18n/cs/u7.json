@@ -1,0 +1,415 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Lekce 7: Cesty: Ir, Venir a předložky",
+  "descripcion": "Zvládněte slovesa pohybu ir a venir v kombinaci s předložkami a místy.",
+  "teoria": {
+    "regla_clave": "Použijte 'ir' (jít) s cílem cesty za použití 'a' (ir a la tienda, ir al parque). Použijte 'venir' (přijít/přijet) pro pohyb směrem k mluvčímu. Pamatujte, že 'a + el' se automaticky stahuje na 'al'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Vyjádření cíle cesty pomocí 'ir a'",
+        "formula": "ir + a + místo",
+        "ejemplos": [
+          "Voy a la oficina. (Jedu do kanceláře.)",
+          "Vas al banco hoy. (Dnes jdeš do banky.)"
+        ],
+        "excepcion": "Ženské podstatné jméno přibírá 'a la', mužské jednotného čísla přibírá 'al'."
+      },
+      {
+        "titulo": "Označení původu a pohybu pomocí 'venir'",
+        "formula": "venir + de + místo",
+        "ejemplos": [
+          "Vengo del trabajo ahora. (Teď přicházím z práce.)",
+          "Vienes de la estación. (Přicházíš ze stanice.)"
+        ],
+        "excepcion": "'de + el' se stahuje na 'del', ale 'de + la' zůstává beze změny."
+      },
+      {
+        "titulo": "Přidání podrobností o dopravě a umístění",
+        "formula": "ir/venir + en + dopravní prostředek / estar + en + místo",
+        "ejemplos": [
+          "Voy en metro al centro. (Jedu metrem do centra.)",
+          "Estamos en la farmacia. (Jsme v lékárně.)"
+        ],
+        "excepcion": "Pro chůzi pěšky použijte 'a pie' namísto 'en pie'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "označuje přítomný čas"
+      },
+      {
+        "funcion": "označuje pozdní příchod"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "jít / jet",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I go to work early."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You go to the market today."
+        },
+        {
+          "persona": "él / ella (on / ona)",
+          "ejemplo_es": "She goes to the pharmacy."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We go to the shopping mall."
+        },
+        {
+          "persona": "ellos / ellas (oni / ony)",
+          "ejemplo_es": "They go to the station."
+        }
+      ]
+    },
+    {
+      "traduccion": "přijít / přijet",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I am coming from work now."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You come from the office late."
+        },
+        {
+          "persona": "él / ella (on / ona)",
+          "ejemplo_es": "He is coming from the bank."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We come from the station together."
+        },
+        {
+          "persona": "ellos / ellas (oni / ony)",
+          "ejemplo_es": "They come from downtown."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "banka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I need to find a nearby bank.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "stanice / nádraží",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I am looking for the train station.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "park",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I prefer to visit this quiet park.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "lékárna",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "You must look for an open pharmacy.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "nemocnice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I need to locate the main hospital.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "supermarket",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I want to visit the big supermarket.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "letiště",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "You must reach the airport on time.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "muzeum",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I like to visit the historical museum.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "ulice",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I prefer to walk along this street.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "náměstí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "We can cross the central square.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "hotel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I am going to book the elegant hotel.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "metro",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I prefer to take the fast subway.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "autobus",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "You must wait for the bus here.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "taxislužba / taxi",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I am going to call a yellow taxi.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "kufr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I am going to pack my light suitcase.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "mapa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "You must check the city map.",
+      "genero": "masculino"
+    }
+  ],
+  "glosario_extra": {
+    "cercano": {
+      "traduccion": "blízký"
+    },
+    "rápido": {
+      "traduccion": "rychlý"
+    }
+  },
+  "frases": [
+    {
+      "es": "I am going to the office.",
+      "es_alt": [
+        "I go to the office."
+      ],
+      "nota": "Použití 'ir a la' u míst ženského rodu.",
+      "nativa_es": "I'm heading to the office."
+    },
+    {
+      "es": "You are going to the bank today.",
+      "es_alt": [
+        "You go to the bank today."
+      ],
+      "nota": "Stažení a + el se mění na al."
+    },
+    {
+      "es": "She goes to the shop.",
+      "es_alt": [
+        "She is going to the shop."
+      ],
+      "nota": "Konstrukce s podstatným jménem ženského rodu v jednotném čísle."
+    },
+    {
+      "es": "We are going to the park together.",
+      "es_alt": [
+        "We go to the park together."
+      ],
+      "nota": "Sloveso ir v 1. osobě množného čísla + al."
+    },
+    {
+      "es": "They go to the station.",
+      "es_alt": [
+        "They are going to the station."
+      ],
+      "nota": "Množné číslo podmětu s cílem v jednotném čísle."
+    },
+    {
+      "es": "I am coming from work now.",
+      "es_alt": [
+        "I come from work now."
+      ],
+      "nota": "Použití 'venir de' se staženým tvarem del."
+    },
+    {
+      "es": "You are coming from the pharmacy late.",
+      "es_alt": [
+        "You come from the pharmacy late."
+      ],
+      "nota": "Původ u ženského rodu využívá 'de la'."
+    },
+    {
+      "es": "He is coming from the hospital.",
+      "es_alt": [
+        "He comes from the hospital."
+      ],
+      "nota": "Stažení podstatného jména mužského rodu del."
+    },
+    {
+      "es": "We are coming from the supermarket.",
+      "es_alt": [
+        "We come from the supermarket."
+      ],
+      "nota": "Zájmeno v množném čísle se slovesem venir del."
+    },
+    {
+      "es": "They are coming from the airport.",
+      "es_alt": [
+        "They come from the airport."
+      ],
+      "nota": "Vyjádření původu z místa mužského rodu."
+    },
+    {
+      "es": "I go by subway downtown.",
+      "es_alt": [
+        "I am going downtown by subway."
+      ],
+      "nota": "Použití 'en' pro dopravní prostředek a 'al' pro cíl."
+    },
+    {
+      "es": "You are coming by bus.",
+      "es_alt": [
+        "You come by bus."
+      ],
+      "nota": "Předložka pro dopravu en."
+    },
+    {
+      "es": "I buy a ticket at the station.",
+      "es_alt": [
+        "I am buying a ticket at the station."
+      ],
+      "nota": "Kombinace slovní zásoby billete a estación."
+    },
+    {
+      "es": "I am packing my suitcase for the trip.",
+      "es_alt": [
+        "I pack my suitcase for the trip."
+      ],
+      "nota": "Použití maleta a akce balení."
+    },
+    {
+      "es": "I check the map in the square.",
+      "es_alt": [
+        "I am checking the map in the square."
+      ],
+      "nota": "Použití mapa a plaza."
+    },
+    {
+      "es": "We take a taxi to the hotel.",
+      "es_alt": [
+        "We are taking a taxi to the hotel."
+      ],
+      "nota": "Kombinace taxi, al a hotel."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro yo ('I go to the office')",
+      "solucion_es": "I go to the office.",
+      "nota_gramatical": "První osoba jednotného čísla slovesa ir je voy."
+    },
+    {
+      "prompt": "Časujte pro tú ('You go to the bank')",
+      "solucion_es": "You go to the bank.",
+      "nota_gramatical": "Druhá osoba jednotného čísla slovesa ir je vas."
+    },
+    {
+      "prompt": "Časujte pro nosotros ('We go to the park')",
+      "solucion_es": "We go to the park.",
+      "nota_gramatical": "První osoba množného čísla slovesa ir je vamos."
+    },
+    {
+      "prompt": "Časujte pro yo ('I come from work')",
+      "solucion_es": "I come from work.",
+      "nota_gramatical": "První osoba jednotného čísla slovesa venir je vengo."
+    },
+    {
+      "prompt": "Časujte pro ellos ('They come from the station')",
+      "solucion_es": "They come from the station.",
+      "nota_gramatical": "Třetí osoba množného čísla slovesa venir je vienen."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte zájmeno na nosotros",
+      "solucion_es": "We go to the office.",
+      "nota_gramatical": "Změňte voy na vamos.",
+      "version_nativa_es": "We're heading to the office."
+    },
+    {
+      "etiqueta": "První osoba → Druhá osoba",
+      "orden": "Změňte zájmeno na tú",
+      "solucion_es": "You come from work.",
+      "nota_gramatical": "Změňte vengo na vienes."
+    },
+    {
+      "etiqueta": "Druhá osoba → Třetí osoba",
+      "orden": "Změňte zájmeno na él",
+      "solucion_es": "He goes to the bank today.",
+      "nota_gramatical": "Změňte vas na va."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte zájmeno na nosotros",
+      "solucion_es": "We come from the station.",
+      "nota_gramatical": "Změňte viene na venimos."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "I go to the bank",
+          "pista_es": "Použijte ir (yo)"
+        },
+        {
+          "prompt_es": "You go to the bank",
+          "pista_es": "Použijte ir (tú)"
+        },
+        {
+          "prompt_es": "He comes from the bank",
+          "pista_es": "Použijte venir (él)"
+        },
+        {
+          "prompt_es": "We come from the bank",
+          "pista_es": "Použijte venir (nosotros)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Hovor o tom, kam ve městě jdete a odkud přicházíte.",
+    "ejemplo_nativo_es": "I am going to the bank and then I am coming to the office.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Uveďte, kam jdete, za použití ir"
+      },
+      {
+        "id": "m2",
+        "texto": "Uveďte, odkud přicházíte, za použití venir"
+      },
+      {
+        "id": "m3",
+        "texto": "Zmiňte dopravní prostředek nebo místo ve městě"
+      }
+    ]
+  }
+}

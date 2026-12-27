@@ -1,0 +1,426 @@
+{
+  "etapa_titulo": "Fáze 4: Koheze & Nativní registr",
+  "titulo": "Lekce 60: Bydlení, smlouvy a administrativa",
+  "descripcion": "Orientujte se s jistotou v nájemních smlouvách, kaucích, bankovnictví a administrativních úkonech.",
+  "teoria": {
+    "regla_clave": "Osvojte si pokročilou terminologii pro smlouvy a administrativní postupy kombinací přesných podstatných jmen s vyhrazenými slovesy, jako jsou alquilar, firmar, empadronarse, renovar a reclamar.",
+    "reglas_bloque": [
+      {
+        "titulo": "Slovní zásoba pro nájem a nemovitosti",
+        "formula": "alquilar / firmar + smlouva / kauce",
+        "ejemplos": [
+          "Quiero alquilar un piso luminoso. (Chci si pronajmout světlý bytu.)",
+          "Debes firmar el contrato hoy. (Musíš dnes podepsat smlouvu.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Administrativní úkony a registrace",
+        "formula": "empadronarse / renovar + certifikát / dokument",
+        "ejemplos": [
+          "Voy a empadronarme en el ayuntamiento. (Chci se přihlásit k trvalému pobytu na radnici.)",
+          "Necesitamos renovar el visado. (Potřebujeme obnovit vízum.)"
+        ],
+        "excepcion": "Zvratná slovesa jako empadronarse vyžadují shodná podmětová zájmena."
+      },
+      {
+        "titulo": "Finanční pohledávky a spory",
+        "formula": "reclamar / avalar + záruka / faktura",
+        "ejemplos": [
+          "Puedo reclamar la fianza al propietario. (Můžu po pronajímateli požadovat vrácení kauce.)",
+          "Es necesario presentar el aval bancario. (Je nutné předložit bankovní záruku.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "jakmile"
+      },
+      {
+        "funcion": "proto"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "pronajmout si",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I rent a centrally located apartment."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You rent a modern office."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He/She rents a furnished studio."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We rent a large house."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all rent a commercial space."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They rent a tourist apartment."
+        }
+      ]
+    },
+    {
+      "traduccion": "podepsat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I sign the contract today."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You sign the official document."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He/She signs the insurance policy."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We sign the mutual agreement."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all sign the new conditions."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They sign the public deed."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "nájemník",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The new tenant pays punctually.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "kauce / jistina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "You must hand over the deposit to the landlord.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "pronajímatel / majitel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The landlord checks the condition of the apartment.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "nájemní smlouva / pronájem",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The lease agreement lasts one year.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "záruka / garance",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The bank requires a financial guarantee.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "přihlásit se k trvalému pobytu",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I am going to register at the city census."
+    },
+    {
+      "traduccion": "obnovit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "We must renew the residence permit."
+    },
+    {
+      "traduccion": "přihlášení k trvalému pobytu",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "The municipal registration certificate is mandatory.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "certifikát",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I present the valid digital certificate.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "schůzka / termín",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I have a prior appointment at the office.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "poplatky / daně",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I pay the administrative fees today.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "inkaso / trvalý příkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I set up the monthly direct debit.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "reklamovat / žádat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I am going to claim the lost money."
+    },
+    {
+      "traduccion": "reklamace / stížnost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I submit a formal complaint to the bank.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "hypotéka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I request a fixed mortgage from the bank.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "odškodnění / náhrada",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I demand compensation for damages.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "záruka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I offer an additional signed guarantee.",
+      "genero": "ženský"
+    }
+  ],
+  "glosario_extra": {
+    "piso": {
+      "traduccion": "byt"
+    }
+  },
+  "frases": [
+    {
+      "es": "The tenant must hand over the deposit to the landlord.",
+      "es_alt": [
+        "The tenant has to give the security deposit to the owner."
+      ],
+      "nota": "Základní terminologie pronájmu kombinující nájemníka a pronajímatele.",
+      "nativa_es": "The tenant has to drop the deposit to the owner."
+    },
+    {
+      "es": "We are going to rent a centrally located apartment.",
+      "es_alt": [
+        "We will rent a central flat."
+      ],
+      "nota": "Použití opisného budoucího času se slovesem alquilar."
+    },
+    {
+      "es": "I need to sign the lease agreement today.",
+      "es_alt": [
+        "I have to sign the tenancy contract today."
+      ],
+      "nota": "Kombinace modálního slovesa se slovesem firmar a slovem arrendamiento."
+    },
+    {
+      "es": "The bank requires a financial guarantee for the rent.",
+      "es_alt": [
+        "The bank demands a financial endorsement for the rental."
+      ],
+      "nota": "Základní bankovní požadavek pro pronájem."
+    },
+    {
+      "es": "When are you all signing the new contract?",
+      "es_alt": [
+        "When do you sign the new contract?"
+      ],
+      "nota": "Struktura otázky ve 2. osobě množného čísla."
+    },
+    {
+      "es": "I am going to register at the city hall tomorrow.",
+      "es_alt": [
+        "I will do my municipal census registration at city hall tomorrow."
+      ],
+      "nota": "Zvratné sloveso empadronarse s administrativním umístěním.",
+      "nativa_es": "I am going to register at city hall tomorrow."
+    },
+    {
+      "es": "We need to renew the digital certificate at the office.",
+      "es_alt": [
+        "We have to renew the digital certificate at the office."
+      ],
+      "nota": "Kombinace slovesa renovar s oficiálními dokumenty."
+    },
+    {
+      "es": "I have a prior appointment to process the municipal registration.",
+      "es_alt": [
+        "I have an advance appointment to handle the census registration."
+      ],
+      "nota": "Klíčová byrokratická fráze pro schůzky."
+    },
+    {
+      "es": "You must pay the administrative fees before the appointment.",
+      "es_alt": [
+        "You have to pay the administrative taxes prior to the appointment."
+      ],
+      "nota": "Kombinace modální povinnosti s oficiálními poplatky."
+    },
+    {
+      "es": "I set up the direct debit for the monthly payment.",
+      "es_alt": [
+        "I configure the bank direct debit for the monthly payment."
+      ],
+      "nota": "Finanční nastavení pro opakující se platby."
+    },
+    {
+      "es": "I am going to claim the deposit because the landlord does not respond.",
+      "es_alt": [
+        "I will claim the deposit because the owner is not answering."
+      ],
+      "nota": "Fráze pro řešení konfliktů se slovesem reclamar.",
+      "nativa_es": "I'm going to claim the deposit from the owner because he ignores me."
+    },
+    {
+      "es": "I submit a formal complaint for the incorrect bill.",
+      "es_alt": [
+        "I am filing a formal claim for the incorrect invoice."
+      ],
+      "nota": "Výraz pro podání byrokratické stížnosti."
+    },
+    {
+      "es": "I request a fixed mortgage respecting the established deadlines.",
+      "es_alt": [
+        "I apply for a fixed mortgage respecting the set deadlines."
+      ],
+      "nota": "Pokročilý bankovní postup."
+    },
+    {
+      "es": "We demand compensation for the damages in the dwelling.",
+      "es_alt": [
+        "We require compensation for the damage in the home."
+      ],
+      "nota": "Terminologie pro právní nároky."
+    },
+    {
+      "es": "I offer an additional guarantee signed before a notary.",
+      "es_alt": [
+        "I provide an extra warranty signed before a notary public."
+      ],
+      "nota": "Formální právní zajištění."
+    },
+    {
+      "es": "The contract has expired, therefore we must renew it.",
+      "es_alt": [
+        "The agreement has lapsed, thus we need to renew it."
+      ],
+      "nota": "Použití důsledkové spojky por lo tanto."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro yo ('I rent')",
+      "solucion_es": "I rent a bright apartment in the center.",
+      "nota_gramatical": "První osoba jednotného čísla přítomného času oznamovacího způsobu."
+    },
+    {
+      "prompt": "Časuj pro tú ('you sign')",
+      "solucion_es": "You sign the lease agreement today.",
+      "nota_gramatical": "Druhá osoba jednotného čísla přítomného času oznamovacího způsobu."
+    },
+    {
+      "prompt": "Časuj pro nosotros ('we register')",
+      "solucion_es": "Nosotros nos empadronamos en el ayuntamiento.",
+      "nota_gramatical": "První osoba množného čísla zvratného přítomného času oznamovacího způsobu."
+    },
+    {
+      "prompt": "Časuj pro él/ella ('she renews')",
+      "solucion_es": "She renews the digital certificate at the office.",
+      "nota_gramatical": "Třetí osoba jednotného čísla přítomného času oznamovacího způsobu (kmenová hlásková změna o>ue)."
+    },
+    {
+      "prompt": "Časuj pro ellos ('they claim')",
+      "solucion_es": "They claim the deposit from the landlord.",
+      "nota_gramatical": "Třetí osoba množného čísla přítomného času oznamovacího způsobu."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Kladná věta → Záporná věta",
+      "orden": "Změnit na záporný tvar",
+      "solucion_es": "I do not rent a centrally located apartment.",
+      "nota_gramatical": "Umístěte 'no' přímo před časované sloveso.",
+      "version_nativa_es": "I don't rent any central apartment at all."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změnit podmět na nosotros",
+      "solucion_es": "We sign the contract today.",
+      "nota_gramatical": "Změňte koncovku slovesa na první osobu množného čísla (-amos)."
+    },
+    {
+      "etiqueta": "Yo → Tú",
+      "orden": "Změnit podmět na tú",
+      "solucion_es": "You are going to register at the city hall.",
+      "nota_gramatical": "Přizpůsobte pomocné sloveso 'ir' a zvratné zájmeno tvaru tú.",
+      "version_nativa_es": "You are going to register at city hall."
+    },
+    {
+      "etiqueta": "Přítomný čas → Minulý čas",
+      "orden": "Změnit na minulý čas (pretérito indefinido)",
+      "solucion_es": "We claimed the deposit from the landlord.",
+      "nota_gramatical": "Pravidelná slovesa zakončená na -ar si zachovávají stejný tvar v první osobě množného čísla pro přítomný i minulý čas."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "I rent an apartment",
+          "pista_es": "alquilar (yo)"
+        },
+        {
+          "prompt_es": "You rent an apartment",
+          "pista_es": "alquilar (tú)"
+        },
+        {
+          "prompt_es": "We rent an apartment",
+          "pista_es": "alquilar (nosotros)"
+        },
+        {
+          "prompt_es": "They rent an apartment",
+          "pista_es": "alquilar (ellos)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at the real estate agency discussing your new lease contract and municipal registration.",
+    "ejemplo_nativo_es": "I want to rent the bright apartment and sign the lease agreement right today.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Uveďte, že si chcete pronajmout byt a podepsat smlouvu."
+      },
+      {
+        "id": "m2",
+        "texto": "Zeptejte se na kauci a nastavení trvalého příkazu."
+      },
+      {
+        "id": "m3",
+        "texto": "Zmiňte svou nadcházející schůzku kvůli přihlášení k trvalému pobytu na radnici."
+      }
+    ]
+  }
+}

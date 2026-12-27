@@ -1,0 +1,786 @@
+{
+  "id": "es-u8",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 8: Gustar & Talking About Likes",
+  "titulo_i18n": {
+    "en": "Unit 8: Gustar & Talking About Likes",
+    "es": "Unidad 8: Gustar y hablar de preferencias",
+    "fr": "Unité 8 : Gustar et parler de ses goûts",
+    "cs": "Jednotka 8: Gustar a mluvení o zálibách"
+  },
+  "descripcion": "Master express likes and dislikes naturally with gustar and indirect object pronouns.",
+  "descripcion_i18n": {
+    "en": "Master express likes and dislikes naturally with gustar and indirect object pronouns.",
+    "es": "Domina la expresión de gustos y preferencias de forma natural usando gustar.",
+    "fr": "Maîtrisez l'expression des goûts et des préférences naturellement avec gustar.",
+    "cs": "Zvládněte přirozené vyjadřování zálib a nelibosti pomocí slovesa gustar."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "The verb gustar works backwards compared to English: the thing liked is actually the grammatical subject, and the person who likes it is the indirect object pronoun (me, te, le, nos, os, les). Use gusta for singular nouns/infinitives, and gustan for plural nouns.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing basic likes with me gusta / me gustan",
+        "formula": "me + gusta (singular) / gustan (plural) + noun",
+        "ejemplos": [
+          "Me gusta el café. (I like coffee.)",
+          "Me gustan los libros. (I like books.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing dislikes and adding emphasis with a mí",
+        "formula": "no me gusta / A mí me gusta",
+        "ejemplos": [
+          "No me gusta el ruido. (I don't like noise.)",
+          "A mí me encanta viajar. (I love traveling.)"
+        ],
+        "excepcion": "Always use the infinitive verb after gustar when talking about liking an action."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Involving others: te gusta, le gusta, nos gusta",
+        "formula": "te / le / nos + gusta / gustan + noun",
+        "ejemplos": [
+          "¿Te gusta bailar? (Do you like to dance?)",
+          "Nos gusta esta ciudad. (We like this city.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "también",
+        "funcion": "expressing agreement or similarity",
+        "uso": "A mí también me gusta."
+      },
+      {
+        "palabra": "tampoco",
+        "funcion": "expressing shared dislikes",
+        "uso": "A mí tampoco me gusta."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "gustar",
+      "traduccion": "to like",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me gusta",
+          "ejemplo": "Me gusta el cine.",
+          "ejemplo_es": "I like the cinema."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te gusta",
+          "ejemplo": "Te gusta el cine.",
+          "ejemplo_es": "You like the cinema."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "le gusta",
+          "ejemplo": "Le gusta el cine.",
+          "ejemplo_es": "He likes the cinema."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos gusta",
+          "ejemplo": "Nos gusta el cine.",
+          "ejemplo_es": "We like the cinema."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "os gusta",
+          "ejemplo": "Os gusta el cine.",
+          "ejemplo_es": "You all like the cinema."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "les gusta",
+          "ejemplo": "Les gusta el cine.",
+          "ejemplo_es": "They like the cinema."
+        }
+      ]
+    },
+    {
+      "infinitivo": "encantar",
+      "traduccion": "to love / to delight",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me encanta",
+          "ejemplo": "Me encanta viajar.",
+          "ejemplo_es": "I love to travel."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te encanta",
+          "ejemplo": "Te encanta viajar.",
+          "ejemplo_es": "You love to travel."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "le encanta",
+          "ejemplo": "Le encanta viajar.",
+          "ejemplo_es": "He loves to travel."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos encanta",
+          "ejemplo": "Nos encanta viajar.",
+          "ejemplo_es": "We love to travel."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "os encanta",
+          "ejemplo": "Os encanta viajar.",
+          "ejemplo_es": "You all love to travel."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "les encanta",
+          "ejemplo": "Les encanta viajar.",
+          "ejemplo_es": "They love to travel."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "cine",
+      "traduccion": "cinema / movies",
+      "ipa": "/ˈsine/",
+      "aprox": "SEE-neh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cines",
+      "ejemplo": "Prefiero ir al cine los viernes.",
+      "ejemplo_es": "I prefer to go to the cinema on Fridays."
+    },
+    {
+      "palabra": "música",
+      "traduccion": "music",
+      "ipa": "/ˈmusika/",
+      "aprox": "MOO-see-kah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "músicas",
+      "ejemplo": "Escucho música clásica para estudiar.",
+      "ejemplo_es": "I listen to classical music to study."
+    },
+    {
+      "palabra": "arte",
+      "traduccion": "art",
+      "ipa": "/ˈaɾte/",
+      "aprox": "AHR-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "artes",
+      "ejemplo": "El arte moderno es muy interesante.",
+      "ejemplo_es": "Modern art is very interesting."
+    },
+    {
+      "palabra": "deporte",
+      "traduccion": "sport",
+      "ipa": "/deˈpoɾte/",
+      "aprox": "deh-POR-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "deportes",
+      "ejemplo": "Practico un deporte nuevo cada mes.",
+      "ejemplo_es": "I practice a new sport every month."
+    },
+    {
+      "palabra": "viaje",
+      "traduccion": "trip / travel",
+      "ipa": "/ˈbjaxe/",
+      "aprox": "BYAH-heh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "viajes",
+      "ejemplo": "Este viaje a España es inolvidable.",
+      "ejemplo_es": "This trip to Spain is unforgettable."
+    },
+    {
+      "palabra": "fotografía",
+      "traduccion": "photography",
+      "ipa": "/fotoɣɾaˈfia/",
+      "aprox": "fo-toh-grah-FEE-ah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fotografías",
+      "ejemplo": "La fotografía urbana requiere mucha paciencia.",
+      "ejemplo_es": "Urban photography requires a lot of patience."
+    },
+    {
+      "palabra": "lectura",
+      "traduccion": "reading",
+      "ipa": "/lekˈtuɾa/",
+      "aprox": "lek-TOO-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lecturas",
+      "ejemplo": "La lectura nocturna relaja mi mente.",
+      "ejemplo_es": "Nighttime reading relaxes my mind."
+    },
+    {
+      "palabra": "arquitectura",
+      "traduccion": "architecture",
+      "ipa": "/aɾkitektˈuɾa/",
+      "aprox": "ahr-kee-tek-TOO-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "arquitecturas",
+      "ejemplo": "La arquitectura gótica impresiona a todos.",
+      "ejemplo_es": "Gothic architecture impresses everyone."
+    },
+    {
+      "palabra": "literatura",
+      "traduccion": "literature",
+      "ipa": "/liteɾaˈtuɾa/",
+      "aprox": "lee-teh-rah-TOO-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "literaturas",
+      "ejemplo": "Estudio literatura contemporánea en la universidad.",
+      "ejemplo_es": "I study contemporary literature at the university."
+    },
+    {
+      "palabra": "teatro",
+      "traduccion": "theater",
+      "ipa": "/teˈatɾo/",
+      "aprox": "teh-AH-troh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "teatros",
+      "ejemplo": "Compro entradas para el teatro central.",
+      "ejemplo_es": "I buy tickets for the central theater."
+    },
+    {
+      "palabra": "paseo",
+      "traduccion": "walk / stroll",
+      "ipa": "/paˈseo/",
+      "aprox": "pah-SEH-oh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paseos",
+      "ejemplo": "Doy un paseo largo por el parque.",
+      "ejemplo_es": "I take a long walk through the park."
+    },
+    {
+      "palabra": "cocina",
+      "traduccion": "cooking / kitchen",
+      "ipa": "/koˈsina/",
+      "aprox": "koh-SEE-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cocinas",
+      "ejemplo": "Aprendo cocina tradicional española.",
+      "ejemplo_es": "I am learning traditional Spanish cooking."
+    },
+    {
+      "palabra": "pintura",
+      "traduccion": "painting",
+      "ipa": "/pinˈtuɾa/",
+      "aprox": "peen-TOO-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pinturas",
+      "ejemplo": "Admiro esta pintura al óleo.",
+      "ejemplo_es": "I admire this oil painting."
+    },
+    {
+      "palabra": "naturaleza",
+      "traduccion": "nature",
+      "ipa": "/natuɾaˈlesa/",
+      "aprox": "nah-too-rah-LEH-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "naturalezas",
+      "ejemplo": "Disfruto observar la naturaleza.",
+      "ejemplo_es": "I enjoy observing nature."
+    },
+    {
+      "palabra": "fascinante",
+      "traduccion": "fascinating",
+      "ipa": "/fasiˈnante/",
+      "aprox": "fah-see-NAHN-teh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "fascinantes",
+      "ejemplo": "Encuentro este documental fascinante.",
+      "ejemplo_es": "I find this documentary fascinating."
+    },
+    {
+      "palabra": "aburrido",
+      "traduccion": "boring",
+      "ipa": "/abuˈriðo/",
+      "aprox": "ah-boo-RREE-doh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "aburridos",
+      "ejemplo": "Considero ese libro muy aburrido.",
+      "ejemplo_es": "I consider that book very boring."
+    },
+    {
+      "palabra": "divertido",
+      "traduccion": "fun / amusing",
+      "ipa": "/diβeɾˈtiðo/",
+      "aprox": "dee-vehr-TEE-doh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "divertidos",
+      "ejemplo": "Me parece un juego muy divertido.",
+      "ejemplo_es": "It seems like a very fun game to me."
+    },
+    {
+      "palabra": "odiar",
+      "traduccion": "to hate",
+      "ipa": "/oˈdjaɾ/",
+      "aprox": "oh-DYAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puedo odiar madrugar los domingos.",
+      "ejemplo_es": "I can hate waking up early on Sundays."
+    }
+  ],
+  "glosario_extra": {
+    "ruido": {
+      "traduccion": "noise",
+      "ipa": "/ˈruiðo/",
+      "aprox": "RWEE-doh"
+    },
+    "madrugar": {
+      "traduccion": "to wake up early",
+      "ipa": "/maðɾuˈɣaɾ/",
+      "aprox": "mah-droo-GAHR"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Me gusta mucho el cine.",
+      "es": "I really like the cinema.",
+      "es_alt": [
+        "I like movies a lot."
+      ],
+      "nota": "Use 'mucho' after the verb to emphasize liking.",
+      "nativa": "Me chifla el cine.",
+      "nativa_es": "I'm crazy about movies."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me gustan los viajes largos.",
+      "es": "I like long trips.",
+      "es_alt": [
+        "I like long journeys."
+      ],
+      "nota": "Use 'gustan' because 'viajes' is plural.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me encanta la música clásica.",
+      "es": "I love classical music.",
+      "es_alt": [
+        "Classical music delights me."
+      ],
+      "nota": "'Encantar' is stronger than 'gustar'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No me gusta el deporte aburrido.",
+      "es": "I don't like boring sport.",
+      "es_alt": [
+        "I don't like boring sports."
+      ],
+      "nota": "Place 'no' right before the indirect pronoun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me apasiona la fotografía urbana.",
+      "es": "I am passionate about urban photography.",
+      "es_alt": [
+        "Urban photography captivates me."
+      ],
+      "nota": "'Apasionar' follows the exact same structure as 'gustar'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "A mí me interesa la arquitectura.",
+      "es": "I am interested in architecture.",
+      "es_alt": [
+        "Architecture interests me."
+      ],
+      "nota": "Use 'A mí' for extra emphasis or contrast.",
+      "nativa": "A mí me mola la arquitectura.",
+      "nativa_es": "I'm really into architecture."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Prefiero la literatura contemporánea.",
+      "es": "I prefer contemporary literature.",
+      "es_alt": [
+        "I like contemporary literature better."
+      ],
+      "nota": "Direct verb conjugation for 'preferir' (ie stem change).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No me gusta nada el ruido.",
+      "es": "I don't like noise at all.",
+      "es_alt": [
+        "I dislike noise completely."
+      ],
+      "nota": "'No... nada' means 'not... at all'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Me encanta cocinar platos tradicionales.",
+      "es": "I love cooking traditional dishes.",
+      "es_alt": [
+        "I love to cook traditional meals."
+      ],
+      "nota": "Infinitive verb used after 'encanta'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "A mí tampoco me gusta madrugar.",
+      "es": "I don't like waking up early either.",
+      "es_alt": [
+        "Neither do I like waking up early."
+      ],
+      "nota": "'Tampoco' is used to agree with a negative statement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Te gusta el teatro moderno?",
+      "es": "Do you like modern theater?",
+      "es_alt": [
+        "Do you enjoy modern theater?"
+      ],
+      "nota": "Use 'te' for the informal 'you'.",
+      "nativa": "¿Te mola el teatro moderno?",
+      "nativa_es": "Are you into modern theater?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "A ella le fascina la naturaleza.",
+      "es": "She is fascinated by nature.",
+      "es_alt": [
+        "Nature fascinates her."
+      ],
+      "nota": "Clarify 'le' with 'a ella' for emphasis or clarity.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nos gusta dar un paseo por el parque.",
+      "es": "We like to take a walk through the park.",
+      "es_alt": [
+        "We enjoy strolling in the park."
+      ],
+      "nota": "'Nos' indicates 'we' as the indirect object.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Qué te parece esta pintura?",
+      "es": "What do you think of this painting?",
+      "es_alt": [
+        "How does this painting seem to you?"
+      ],
+      "nota": "'Parecer' works similarly to 'gustar' for opinions.",
+      "nativa": "¿Qué tal ves esta pintura?",
+      "nativa_es": "How do you see this painting?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "A mis amigos les divierte viajar.",
+      "es": "My friends find traveling fun.",
+      "es_alt": [
+        "Traveling amuses my friends."
+      ],
+      "nota": "Plural indirect object 'les' matches 'mis amigos'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Nosotros también preferimos la lectura.",
+      "es": "We also prefer reading.",
+      "es_alt": [
+        "We prefer reading as well."
+      ],
+      "nota": "'También' expresses affirmative agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para expresar que a mí me gusta el cine",
+      "frase_con_hueco": "___ gusta el cine.",
+      "infinitivo": "gustar",
+      "palabra_objetivo": "Me",
+      "solucion": "Me gusta el cine.",
+      "solucion_es": "I like the cinema.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'me' for first-person singular indirect object."
+    },
+    {
+      "prompt": "Conjuga para expresar que a ti te gustan los viajes",
+      "frase_con_hueco": "___ gustan los viajes.",
+      "infinitivo": "gustar",
+      "palabra_objetivo": "Te",
+      "solucion": "Te gustan los viajes.",
+      "solucion_es": "You like trips.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'te' for informal second-person singular."
+    },
+    {
+      "prompt": "Conjuga para expresar que a él le encanta el arte",
+      "frase_con_hueco": "___ encanta el arte.",
+      "infinitivo": "encantar",
+      "palabra_objetivo": "Le",
+      "solucion": "Le encanta el arte.",
+      "solucion_es": "He loves art.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'le' for third-person singular."
+    },
+    {
+      "prompt": "Conjuga para expresar que a nosotros nos interesa la música",
+      "frase_con_hueco": "___ interesa la música.",
+      "infinitivo": "interesar",
+      "palabra_objetivo": "Nos",
+      "solucion": "Nos interesa la música.",
+      "solucion_es": "We are interested in music.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'nos' for first-person plural."
+    },
+    {
+      "prompt": "Conjuga para expresar que a ellos les aburre el ruido",
+      "frase_con_hueco": "___ aburre el ruido.",
+      "infinitivo": "aburrir",
+      "palabra_objetivo": "Les",
+      "solucion": "Les aburre el ruido.",
+      "solucion_es": "Noise bores them.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'les' for third-person plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Me gusta el cine.",
+      "orden": "Change to plural subject (cine -> cines)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Me gustan los cines.",
+      "solucion_es": "I like cinemas.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change 'gusta' to 'gustan' when the liked item becomes plural.",
+      "version_nativa": "Me chiflan los cines.",
+      "version_nativa_es": "I'm crazy about cinemas."
+    },
+    {
+      "base": "Me encanta viajar.",
+      "orden": "Make the sentence negative",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No me encanta viajar.",
+      "solucion_es": "I don't love traveling.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' right before the indirect object pronoun.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Te gusta la música.",
+      "orden": "Change person from 'you' to 'we' (te -> nos)",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Nos gusta la música.",
+      "solucion_es": "We like music.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switch 'te' to 'nos' to reflect first-person plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "A mí me interesa el arte.",
+      "orden": "Add emphasis with 'también'",
+      "etiqueta": "Afirmación compartida",
+      "solucion": "A mí también me interesa el arte.",
+      "solucion_es": "I am also interested in art.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'también' right after 'a mí'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Say 'I like cinema'",
+          "pista_es": "Use singular me gusta",
+          "solucion": "Me gusta el cine",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'You like cinema'",
+          "pista_es": "Use te gusta",
+          "solucion": "Te gusta el cine",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'We like cinema'",
+          "pista_es": "Use nos gusta",
+          "solucion": "Nos gusta el cine",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'They like cinema'",
+          "pista_es": "Use les gusta",
+          "solucion": "Les gusta el cine",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Chatting about hobbies, likes, and cultural preferences with a friend.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Express what you like using gustar or encantar",
+        "keywords": [
+          "gusta",
+          "encanta"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention something you prefer",
+        "keywords": [
+          "prefiero"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué te gusta hacer en tu tiempo libre?",
+    "turnos_locales": [
+      "¡Hola! Me alegro de hablar contigo hoy.",
+      "A mí me encanta la literatura y el cine.",
+      "¡Qué tengas un día excelente!"
+    ],
+    "ejemplo_nativo": "A mí me gusta mucho viajar y conocer la naturaleza.",
+    "ejemplo_nativo_es": "I really like traveling and experiencing nature."
+  },
+  "nodos": [
+    {
+      "id": "es-u8-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u8-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u8-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u8-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u8-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Chatting about hobbies, likes, and cultural preferences with a friend.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Express what you like using gustar or encantar",
+            "keywords": [
+              "gusta",
+              "encanta"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention something you prefer",
+            "keywords": [
+              "prefiero"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué te gusta hacer en tu tiempo libre?",
+        "turnos_locales": [
+          "¡Hola! Me alegro de hablar contigo hoy.",
+          "A mí me encanta la literatura y el cine.",
+          "¡Qué tengas un día excelente!"
+        ],
+        "ejemplo_nativo": "A mí me gusta mucho viajar y conocer la naturaleza.",
+        "ejemplo_nativo_es": "I really like traveling and experiencing nature."
+      }
+    }
+  ]
+}

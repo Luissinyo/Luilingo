@@ -1,0 +1,792 @@
+{
+  "id": "es-u54",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 54: Passive Voice & Impersonal 'Se'",
+  "titulo_i18n": {
+    "en": "Unit 54: Passive Voice & Impersonal 'Se'",
+    "es": "Unidad 54: Voz pasiva y 'se' impersonal",
+    "fr": "Unité 54 : Voix passive et 'se' impersonnel",
+    "cs": "Jednotka 54: Trpný rod a neosobní 'se'"
+  },
+  "descripcion": "Master natural Spanish impersonal and passive structures instead of literal translations.",
+  "descripcion_i18n": {
+    "en": "Master natural Spanish impersonal and passive structures instead of literal translations.",
+    "es": "Domina las estructuras impersonales y pasivas naturales en español.",
+    "fr": "Maîtrisez les structures impersonnelles et passives naturelles en espagnol.",
+    "cs": "Zvládněte přirozené španělské neosobní a pasivní struktury."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Spanish avoids the literal 'ser + participle' passive voice in everyday speech. Instead, use the reflexive 'se' with singular or plural nouns, or impersonal 'se' for general statements.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "The Impersonal 'Se' for General Actions",
+        "formula": "se + 3rd person singular verb",
+        "ejemplos": [
+          "Se habla español aquí. (Spanish is spoken here.)",
+          "Se vive muy bien en esta ciudad. (People live very well in this city.)"
+        ],
+        "excepcion": "Never specify an agent with 'por' in the impersonal structure."
+      },
+      {
+        "bloque": 2,
+        "titulo": "The Passive 'Se' with Things",
+        "formula": "se + verb (singular/plural agrees with the noun)",
+        "ejemplos": [
+          "Se vende coche usado. (Used car for sale.)",
+          "Se venden pisos reformados. (Renovated apartments for sale.)"
+        ],
+        "excepcion": "The verb matches the grammatical number of the object that follows."
+      },
+      {
+        "bloque": 3,
+        "titulo": "The Agentive Passive with 'Ser'",
+        "formula": "subject + ser + past participle + por + agent",
+        "ejemplos": [
+          "El cuadro fue pintado por un artista famoso. (The painting was painted by a famous artist.)",
+          "La ley fue aprobada ayer. (The law was approved yesterday.)"
+        ],
+        "excepcion": "Reserved mostly for formal, journalistic, or historical contexts."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "se dice que",
+        "funcion": "it is said that",
+        "uso": "Se dice que lloverá mañana."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "Se canceló el vuelo, por lo tanto no viajamos."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "vender",
+      "traduccion": "to sell",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "vendo",
+          "ejemplo": "Yo vendo este coche viejo.",
+          "ejemplo_es": "I sell this old car."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "vendes",
+          "ejemplo": "Tú vendes fruta fresca.",
+          "ejemplo_es": "You sell fresh fruit."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "vende",
+          "ejemplo": "Ella vende ropa exclusiva.",
+          "ejemplo_es": "She sells exclusive clothing."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "vendemos",
+          "ejemplo": "Nosotros vendemos libros raros.",
+          "ejemplo_es": "We sell rare books."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "vendéis",
+          "ejemplo": "Vosotros vendéis arte local.",
+          "ejemplo_es": "You sell local art."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "venden",
+          "ejemplo": "Ellos venden casas de lujo.",
+          "ejemplo_es": "They sell luxury houses."
+        }
+      ]
+    },
+    {
+      "infinitivo": "construir",
+      "traduccion": "to construct / to build",
+      "tiempo": "Preterite",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "construí",
+          "ejemplo": "Yo construí esta mesa.",
+          "ejemplo_es": "I built this table."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "construiste",
+          "ejemplo": "Tú construiste una cabaña.",
+          "ejemplo_es": "You built a cabin."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "construyó",
+          "ejemplo": "Él construyó un puente nuevo.",
+          "ejemplo_es": "He built a new bridge."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "construimos",
+          "ejemplo": "Nosotros construimos un refugio.",
+          "ejemplo_es": "We built a shelter."
+        },
+        {
+          "persona": "vosotros (you pl.)",
+          "forma": "construisteis",
+          "ejemplo": "Vosotros construisteis el muro.",
+          "ejemplo_es": "You built the wall."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "construyeron",
+          "ejemplo": "Ellos construyeron el edificio.",
+          "ejemplo_es": "They built the building."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "el cartel",
+      "traduccion": "the poster / the sign",
+      "ipa": "/el karˈtel/",
+      "aprox": "el kar-TEL",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los carteles",
+      "ejemplo": "Necesito leer el cartel informativo.",
+      "ejemplo_es": "I need to read the informative poster."
+    },
+    {
+      "palabra": "la entrada",
+      "traduccion": "the entrance / the ticket",
+      "ipa": "/la enˈtɾada/",
+      "aprox": "la en-TRA-da",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las entradas",
+      "ejemplo": "Voy a comprar la entrada ahora.",
+      "ejemplo_es": "I am going to buy the ticket now."
+    },
+    {
+      "palabra": "prohibir",
+      "traduccion": "to prohibit / to ban",
+      "ipa": "/pɾo.iˈbiɾ/",
+      "aprox": "pro-ee-BEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero prohibir fumar aquí.",
+      "ejemplo_es": "I want to ban smoking here."
+    },
+    {
+      "palabra": "gratuito",
+      "traduccion": "free (of charge)",
+      "ipa": "/ɡɾatuˈito/",
+      "aprox": "gra-too-EE-to",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "gratuitos",
+      "ejemplo": "Busco un servicio gratuito.",
+      "ejemplo_es": "I am looking for a free service."
+    },
+    {
+      "palabra": "el idioma",
+      "traduccion": "the language",
+      "ipa": "/el iˈðoma/",
+      "aprox": "el ee-THO-ma",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los idiomas",
+      "ejemplo": "Quiero aprender el idioma oficial.",
+      "ejemplo_es": "I want to learn the official language."
+    },
+    {
+      "palabra": "actualmente",
+      "traduccion": "currently / nowadays",
+      "ipa": "/aktwalˈmente/",
+      "aprox": "ak-twal-MEN-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero vivir actualmente aquí.",
+      "ejemplo_es": "I prefer to live here currently."
+    },
+    {
+      "palabra": "anunciar",
+      "traduccion": "to announce / to advertise",
+      "ipa": "/anunˈsjaɾ/",
+      "aprox": "a-noon-SYAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a anunciar la noticia.",
+      "ejemplo_es": "I am going to announce the news."
+    },
+    {
+      "palabra": "el piso",
+      "traduccion": "the apartment / the floor",
+      "ipa": "/el ˈpiso/",
+      "aprox": "el PEE-so",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los pisos",
+      "ejemplo": "Necesito alquilar el piso céntrico.",
+      "ejemplo_es": "I need to rent the central apartment."
+    },
+    {
+      "palabra": "la reforma",
+      "traduccion": "the renovation / the reform",
+      "ipa": "/la reˈfoɾma/",
+      "aprox": "la re-FOR-ma",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las reformas",
+      "ejemplo": "Debemos terminar la reforma pronto.",
+      "ejemplo_es": "We must finish the renovation soon."
+    },
+    {
+      "palabra": "comercial",
+      "traduccion": "commercial",
+      "ipa": "/komeɾˈsjal/",
+      "aprox": "ko-mer-SYAL",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "comerciales",
+      "ejemplo": "Prefiero visitar un centro comercial.",
+      "ejemplo_es": "I prefer to visit a commercial center."
+    },
+    {
+      "palabra": "público",
+      "traduccion": "public",
+      "ipa": "/ˈpuβliko/",
+      "aprox": "POO-blee-ko",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "públicos",
+      "ejemplo": "Debemos usar el transporte público.",
+      "ejemplo_es": "We must use public transport."
+    },
+    {
+      "palabra": "el monumento",
+      "traduccion": "the monument",
+      "ipa": "/el monuˈmento/",
+      "aprox": "el mo-noo-MEN-to",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los monumentos",
+      "ejemplo": "Quiero visitar el monumento antiguo.",
+      "ejemplo_es": "I want to visit the ancient monument."
+    },
+    {
+      "palabra": "arquitectónico",
+      "traduccion": "architectural",
+      "ipa": "/aɾkiteɣˈtoniko/",
+      "aprox": "ar-kee-tek-TO-nee-ko",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "arquitectónicos",
+      "ejemplo": "Admiro el estilo arquitectónico.",
+      "ejemplo_es": "I admire the architectural style."
+    },
+    {
+      "palabra": "la obra",
+      "traduccion": "the work / the construction",
+      "ipa": "/la ˈoβɾa/",
+      "aprox": "la O-bra",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las obras",
+      "ejemplo": "Podemos admirar la obra maestra.",
+      "ejemplo_es": "We can admire the master work."
+    },
+    {
+      "palabra": "histórico",
+      "traduccion": "historical",
+      "ipa": "/isˈtoɾiko/",
+      "aprox": "ees-TO-ree-ko",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "históricos",
+      "ejemplo": "Busco un archivo histórico.",
+      "ejemplo_es": "I am looking for a historical archive."
+    },
+    {
+      "palabra": "descubrir",
+      "traduccion": "to discover",
+      "ipa": "/deskuˈbɾiɾ/",
+      "aprox": "des-koo-BREER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero descubrir un secreto.",
+      "ejemplo_es": "I want to discover a secret."
+    },
+    {
+      "palabra": "famoso",
+      "traduccion": "famous",
+      "ipa": "/faˈmoso/",
+      "aprox": "fa-MO-so",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "famosos",
+      "ejemplo": "Quiero conocer al autor famoso.",
+      "ejemplo_es": "I want to meet the famous author."
+    }
+  ],
+  "glosario_extra": {
+    "el arte": {
+      "traduccion": "art",
+      "ipa": "/el ˈaɾte/",
+      "aprox": "el AR-te"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Se prohíbe fumar aquí.",
+      "es": "Smoking is prohibited here.",
+      "es_alt": [
+        "It is forbidden to smoke here."
+      ],
+      "nota": "Impersonal 'se' with singular verb.",
+      "nativa": "Aquí no se puede fumar.",
+      "nativa_es": "You can't smoke here."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Se habla español en la oficina.",
+      "es": "Spanish is spoken in the office.",
+      "es_alt": [
+        "People speak Spanish in the office."
+      ],
+      "nota": "Impersonal 'se' for general statements.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Se busca un cartel informativo.",
+      "es": "An informative poster is wanted.",
+      "es_alt": [
+        "They are looking for an informative poster."
+      ],
+      "nota": "Singular passive 'se'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Se necesita una entrada gratuita.",
+      "es": "A free ticket is needed.",
+      "es_alt": [
+        "Free entry is required."
+      ],
+      "nota": "Passive 'se' with feminine noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Se anuncia el idioma oficial.",
+      "es": "The official language is announced.",
+      "es_alt": [
+        "They announce the official language."
+      ],
+      "nota": "Passive 'se' with singular noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Se venden pisos reformados.",
+      "es": "Renovated apartments are for sale.",
+      "es_alt": [
+        "Renovated apartments are sold here."
+      ],
+      "nota": "Plural passive 'se' agreeing with 'pisos'.",
+      "nativa": "Hay pisos reformados en venta.",
+      "nativa_es": "There are renovated apartments for sale."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Se firmaron los contratos comerciales.",
+      "es": "The commercial contracts were signed.",
+      "es_alt": [
+        "They signed the commercial contracts."
+      ],
+      "nota": "Preterite plural passive 'se'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Se alquila un piso disponible.",
+      "es": "An available apartment is for rent.",
+      "es_alt": [
+        "They are renting an available apartment."
+      ],
+      "nota": "Singular passive 'se' for rentals.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Se aceptan pagos públicos.",
+      "es": "Public payments are accepted.",
+      "es_alt": [
+        "They accept public payments."
+      ],
+      "nota": "Plural passive 'se'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Se necesita una reforma comercial.",
+      "es": "A commercial renovation is needed.",
+      "es_alt": [
+        "They need a commercial renovation."
+      ],
+      "nota": "Impersonal structure with feminine noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El monumento fue construido por un arquitecto famoso.",
+      "es": "The monument was built by a famous architect.",
+      "es_alt": [
+        "A famous architect built the monument."
+      ],
+      "nota": "Agentive passive voice with 'fue construido por'.",
+      "nativa": "Un arquitecto famoso construyó el monumento.",
+      "nativa_es": "A famous architect built the monument."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La obra histórica fue descubierta ayer.",
+      "es": "The historical work was discovered yesterday.",
+      "es_alt": [
+        "They discovered the historical work yesterday."
+      ],
+      "nota": "Feminine passive voice with 'fue descubierta'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El diseño arquitectónico fue aprobado por todos.",
+      "es": "The architectural design was approved by everyone.",
+      "es_alt": [
+        "Everyone approved the architectural design."
+      ],
+      "nota": "Passive voice with agent.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La obra maestra fue pintada por un artista.",
+      "es": "The masterpiece was painted by an artist.",
+      "es_alt": [
+        "An artist painted the masterpiece."
+      ],
+      "nota": "Standard agentive passive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El contrato fue firmado por el director.",
+      "es": "The contract was signed by the director.",
+      "es_alt": [
+        "The director signed the contract."
+      ],
+      "nota": "Passive voice expressing completed action.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Se dice que el monumento histórico fue destruido.",
+      "es": "It is said that the historical monument was destroyed.",
+      "es_alt": [
+        "They say the historical monument was destroyed."
+      ],
+      "nota": "Combination of impersonal 'se' and passive voice.",
+      "nativa": "Cuentan que destruyeron el monumento histórico.",
+      "nativa_es": "They report that they destroyed the historical monument."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para impersonal 'se' ('Spanish is spoken')",
+      "frase_con_hueco": "___ habla español en esta ciudad.",
+      "infinitivo": "hablar",
+      "palabra_objetivo": "Se",
+      "solucion": "Se habla español en esta ciudad.",
+      "solucion_es": "Spanish is spoken in this city.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'Se' to form impersonal expressions."
+    },
+    {
+      "prompt": "Conjuga para plural passive 'se' ('apartments are sold')",
+      "frase_con_hueco": "___ venden pisos reformados.",
+      "infinitivo": "vender",
+      "palabra_objetivo": "Se",
+      "solucion": "Se venden pisos reformados.",
+      "solucion_es": "Renovated apartments are sold.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "The verb matches the plural noun 'pisos'."
+    },
+    {
+      "prompt": "Conjuga con 'ser' pasivo ('was built')",
+      "frase_con_hueco": "El edificio ___ construido por el arquitecto.",
+      "infinitivo": "ser",
+      "palabra_objetivo": "fue",
+      "solucion": "El edificio fue construido por el arquitecto.",
+      "solucion_es": "The building was built by the architect.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'fue' for the preterite passive voice."
+    },
+    {
+      "prompt": "Conjuga para singular passive 'se' ('an apartment is rented')",
+      "frase_con_hueco": "___ alquila un piso céntrico.",
+      "infinitivo": "alquilar",
+      "palabra_objetivo": "Se",
+      "solucion": "Se alquila un piso céntrico.",
+      "solucion_es": "A central apartment is for rent.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Singular 'se' agrees with 'un piso'."
+    },
+    {
+      "prompt": "Conjuga para pasado pasivo con 'ser' ('were signed')",
+      "frase_con_hueco": "Los contratos ___ firmados ayer.",
+      "infinitivo": "ser",
+      "palabra_objetivo": "fueron",
+      "solucion": "Los contratos fueron firmados ayer.",
+      "solucion_es": "The contracts were signed yesterday.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Plural 'fueron' agrees with 'Los contratos'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Alquilan pisos reformados.",
+      "orden": "Change to passive 'se' structure.",
+      "etiqueta": "Activa → Pasiva con 'se'",
+      "solucion": "Se alquilan pisos reformados.",
+      "solucion_es": "Renovated apartments are rented.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Drop the active subject and use plural 'se alquilan'.",
+      "version_nativa": "Hay pisos reformados en alquiler.",
+      "version_nativa_es": "There are renovated apartments for rent."
+    },
+    {
+      "base": "Un artista famoso pintó el cuadro.",
+      "orden": "Change to agentive passive voice with 'ser'.",
+      "etiqueta": "Activa → Pasiva con agente",
+      "solucion": "El cuadro fue pintado por un artista famoso.",
+      "solucion_es": "The painting was painted by a famous artist.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "The direct object becomes the subject, followed by 'fue pintado por'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Prohíben fumar en el centro comercial.",
+      "orden": "Change to impersonal 'se'.",
+      "etiqueta": "Activa → Impersonal con 'se'",
+      "solucion": "Se prohíbe fumar en el centro comercial.",
+      "solucion_es": "Smoking is prohibited in the shopping center.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'Se' + 3rd person singular verb.",
+      "version_nativa": "Está prohibido fumar en el centro comercial.",
+      "version_nativa_es": "Smoking is forbidden in the shopping center."
+    },
+    {
+      "base": "Anuncian el idioma oficial.",
+      "orden": "Change to passive 'se'.",
+      "etiqueta": "Activa → Pasiva con 'se'",
+      "solucion": "Se anuncia el idioma oficial.",
+      "solucion_es": "The official language is announced.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use singular 'se' with singular noun.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Spanish is spoken here.",
+          "pista_es": "Impersonal 'se' (hablar)",
+          "solucion": "Se habla aquí.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Apartments are sold here.",
+          "pista_es": "Plural passive 'se' (vender)",
+          "solucion": "Se venden aquí.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "The monument was built.",
+          "pista_es": "Passive voice with 'ser' (construir)",
+          "solucion": "El monumento fue construido.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "The contracts were signed.",
+          "pista_es": "Plural passive voice with 'ser' (firmar)",
+          "solucion": "Los contratos fueron firmados.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about real estate and local history with a guide or agent.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask what is sold or rented in the area using passive 'se'.",
+        "keywords": [
+          "se vende",
+          "se alquila",
+          "piso"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Inquire about historical monuments and who built them.",
+        "keywords": [
+          "monumento",
+          "construido",
+          "por"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirm general rules using impersonal 'se'.",
+        "keywords": [
+          "se prohíbe",
+          "se habla"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! ¿Qué buscas en esta zona histórica?",
+    "turnos_locales": [
+      "Aquí tenemos muchos edificios antiguos.",
+      "Este palacio fue construido por un arquitecto muy famoso hace siglos.",
+      "¿Te gustaría ver los pisos disponibles?"
+    ],
+    "ejemplo_nativo": "Sí, me gustaría saber qué se vende por aquí y si se prohíbe fumar en los monumentos.",
+    "ejemplo_nativo_es": "Yes, I would like to know what is sold around here and if smoking is prohibited in the monuments."
+  },
+  "nodos": [
+    {
+      "id": "es-u54-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u54-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u54-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u54-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u54-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Talking about real estate and local history with a guide or agent.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask what is sold or rented in the area using passive 'se'.",
+            "keywords": [
+              "se vende",
+              "se alquila",
+              "piso"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Inquire about historical monuments and who built them.",
+            "keywords": [
+              "monumento",
+              "construido",
+              "por"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirm general rules using impersonal 'se'.",
+            "keywords": [
+              "se prohíbe",
+              "se habla"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! ¿Qué buscas en esta zona histórica?",
+        "turnos_locales": [
+          "Aquí tenemos muchos edificios antiguos.",
+          "Este palacio fue construido por un arquitecto muy famoso hace siglos.",
+          "¿Te gustaría ver los pisos disponibles?"
+        ],
+        "ejemplo_nativo": "Sí, me gustaría saber qué se vende por aquí y si se prohíbe fumar en los monumentos.",
+        "ejemplo_nativo_es": "Yes, I would like to know what is sold around here and if smoking is prohibited in the monuments."
+      }
+    }
+  ]
+}

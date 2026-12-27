@@ -1,0 +1,435 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unit 9 : Heure, jours et routine quotidienne",
+  "descripcion": "Maîtrisez l'indication de l'heure, les jours de la semaine et la description de votre emploi du temps quotidien avec des verbes à alternance vocalique.",
+  "teoria": {
+    "regla_clave": "Utilisez 'es la' pour une heure et 'son las' pour toutes les autres heures. Associez les jours de la semaine avec 'el' (singulier) ou 'los' (pluriel) pour indiquer des actions de routine.",
+    "reglas_bloque": [
+      {
+        "titulo": "Dire l'heure en espagnol",
+        "formula": "Es la una / Son las [Heure] + y + [Minutes]",
+        "ejemplos": [
+          "Es la una y diez. (Il est une heure dix.)",
+          "Son las tres y media. (Il est trois heures et demie.)"
+        ],
+        "excepcion": "Utilisez 'menos' pour les minutes après la demi-heure (par ex., Son las cuatro menos diez)."
+      },
+      {
+        "titulo": "Jours de la semaine et emploi du temps",
+        "formula": "el [Jour] (le [Jour]) / los [Jour]s (les [Jour]s)",
+        "ejemplos": [
+          "El lunes tengo clase. (Lundi, j'ai cours.)",
+          "Los martes salgo tarde. (Le mardi, je sors tard.)"
+        ],
+        "excepcion": "Les jours se terminant par -s (lunes, martes, miércoles, jueves, viernes) ne changent pas au pluriel ; seul l'article change."
+      },
+      {
+        "titulo": "Verbes à alternance vocalique dans la routine quotidienne",
+        "formula": "e->ie ou o->ue à l'intérieur du radical (sauf nosotros/vosotros)",
+        "ejemplos": [
+          "Empiezo a trabajar temprano. (Je commence à travailler tôt.)",
+          "Hago ejercicio por la mañana. (Je fais de l'exercice le matin.)"
+        ],
+        "excepcion": "La première personne du singulier de 'hacer' est irrégulière : 'hago'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "d'abord / premièrement"
+      },
+      {
+        "funcion": "ensuite / après"
+      },
+      {
+        "funcion": "tard"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "commencer / débuter",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (je)",
+          "ejemplo_es": "I start work at eight."
+        },
+        {
+          "persona": "tu (tu)",
+          "ejemplo_es": "You start classes very early."
+        },
+        {
+          "persona": "él / ella (il / elle)",
+          "ejemplo_es": "The meeting starts at noon."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We start the project on Monday."
+        },
+        {
+          "persona": "ellos (ils)",
+          "ejemplo_es": "They start the shift in the afternoon."
+        }
+      ]
+    },
+    {
+      "traduccion": "sortir / partir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (je)",
+          "ejemplo_es": "I leave the office at six."
+        },
+        {
+          "persona": "tu (tu)",
+          "ejemplo_es": "You go out with your friends on Fridays."
+        },
+        {
+          "persona": "él / ella (il / elle)",
+          "ejemplo_es": "The train leaves for Madrid."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We go out for dinner on Saturdays."
+        },
+        {
+          "persona": "ellos (ils)",
+          "ejemplo_es": "They leave work late."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "heure",
+      "categoria": "Nom",
+      "ejemplo_es": "I don't have a fixed hour to have lunch.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "minute",
+      "categoria": "Nom",
+      "ejemplo_es": "I wait a minute at the door.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "midi",
+      "categoria": "Nom",
+      "ejemplo_es": "I eat something light at noon.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "minuit",
+      "categoria": "Nom",
+      "ejemplo_es": "I sleep deeply at midnight.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "tôt",
+      "categoria": "Adjectif",
+      "ejemplo_es": "I prefer to get up early."
+    },
+    {
+      "traduccion": "tard / après-midi",
+      "categoria": "Adjectif",
+      "ejemplo_es": "I arrive late because of the traffic."
+    },
+    {
+      "traduccion": "lundi",
+      "categoria": "Nom",
+      "ejemplo_es": "Monday starts my work week.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "mardi",
+      "categoria": "Nom",
+      "ejemplo_es": "On Tuesday I have an important appointment.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "mercredi",
+      "categoria": "Nom",
+      "ejemplo_es": "On Wednesday I rest in the afternoon.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "jeudi",
+      "categoria": "Nom",
+      "ejemplo_es": "On Thursday I study advanced grammar.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "vendredi",
+      "categoria": "Nom",
+      "ejemplo_es": "On Friday I celebrate the weekend.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "samedi",
+      "categoria": "Nom",
+      "ejemplo_es": "On Saturday I visit the central market.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "dimanche",
+      "categoria": "Nom",
+      "ejemplo_es": "On Sunday I cook for my family.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "faire",
+      "categoria": "Verbe",
+      "ejemplo_es": "I want to do exercise today."
+    },
+    {
+      "traduccion": "sortir / partir",
+      "categoria": "Verbe",
+      "ejemplo_es": "You must leave before eight."
+    },
+    {
+      "traduccion": "commencer / débuter",
+      "categoria": "Verbe",
+      "ejemplo_es": "We are going to start the lesson."
+    },
+    {
+      "traduccion": "routine",
+      "categoria": "Nom",
+      "ejemplo_es": "I follow a strict routine every day.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "agenda / emploi du temps",
+      "categoria": "Nom",
+      "ejemplo_es": "I note down my tasks in the planner.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "semaine",
+      "categoria": "Nom",
+      "ejemplo_es": "This week I have a lot of work.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "clase": {
+      "traduccion": "cours"
+    }
+  },
+  "frases": [
+    {
+      "es": "It is exactly one o'clock.",
+      "es_alt": [
+        "It is one o'clock sharp."
+      ],
+      "nota": "Utilisez 'Es la una' pour 1h00.",
+      "nativa_es": "It's one on the dot."
+    },
+    {
+      "es": "It is half past two.",
+      "es_alt": [
+        "It is two thirty."
+      ],
+      "nota": "Utilisez 'y media' pour et demie."
+    },
+    {
+      "es": "It is quarter past four.",
+      "es_alt": [
+        "It is four fifteen."
+      ],
+      "nota": "Utilisez 'y cuarto' pour et quart."
+    },
+    {
+      "es": "It is ten to six.",
+      "es_alt": [
+        "It is five fifty."
+      ],
+      "nota": "Utilisez 'menos' pour soustraire des minutes de l'heure suivante."
+    },
+    {
+      "es": "The clock shows eight o'clock.",
+      "es_alt": [
+        "The clock strikes eight."
+      ],
+      "nota": "Marcar signifie montrer ou marquer l'heure."
+    },
+    {
+      "es": "On Monday I have an important meeting.",
+      "es_alt": [
+        "I have an important meeting on Monday."
+      ],
+      "nota": "Utilisez 'el' devant les jours de la semaine pour signifier 'le [jour]' ou 'chaque [jour]'.",
+      "nativa_es": "I've got a meeting on Monday."
+    },
+    {
+      "es": "On Tuesdays I go out with my colleagues.",
+      "es_alt": [
+        "I go out with my coworkers on Tuesdays."
+      ],
+      "nota": "Utilisez le pluriel 'los' pour indiquer les jours habituels."
+    },
+    {
+      "es": "On Wednesday I rest in the afternoon.",
+      "es_alt": [
+        "I rest on Wednesday afternoon."
+      ],
+      "nota": "Miércoles ne change pas au pluriel."
+    },
+    {
+      "es": "On Thursday I study at the library.",
+      "es_alt": [
+        "I study at the library on Thursdays."
+      ],
+      "nota": "Description des habitudes hebdomadaires régulières."
+    },
+    {
+      "es": "The work week ends on Friday.",
+      "es_alt": [
+        "The working week finishes on Friday."
+      ],
+      "nota": "Terminar signifie finir ou se terminer.",
+      "nativa_es": "Finally the week ends on Friday."
+    },
+    {
+      "es": "I do exercise early in the morning.",
+      "es_alt": [
+        "I work out early in the morning."
+      ],
+      "nota": "La première personne du singulier de hacer est 'hago'.",
+      "nativa_es": "I work out early."
+    },
+    {
+      "es": "I start working at nine.",
+      "es_alt": [
+        "I begin work at nine o'clock."
+      ],
+      "nota": "Empezar est un verbe à alternance vocalique e->ie.",
+      "nativa_es": "I start grafting at nine."
+    },
+    {
+      "es": "I leave the office at six.",
+      "es_alt": [
+        "I exit the office at six."
+      ],
+      "nota": "Salir est irrégulier à la première personne : 'salgo'.",
+      "nativa_es": "I fly out of the office."
+    },
+    {
+      "es": "I follow my daily routine with the planner.",
+      "es_alt": [
+        "I stick to my daily routine using the planner."
+      ],
+      "nota": "Seguir est un autre verbe à alternance vocalique."
+    },
+    {
+      "es": "On Saturday and Sunday I rest at home.",
+      "es_alt": [
+        "I rest at home on Saturdays and Sundays."
+      ],
+      "nota": "Les jours de week-end nécessitent des articles masculins.",
+      "nativa_es": "I chill at home for the weekend."
+    },
+    {
+      "es": "I organize my week in the planner.",
+      "es_alt": [
+        "I plan my week using my schedule."
+      ],
+      "nota": "Organizar est un verbe régulier en -ar."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour yo ('je fais')",
+      "solucion_es": "I do exercise in the morning.",
+      "nota_gramatical": "Hacer est irrégulier à la première personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour tú ('tu commences')",
+      "solucion_es": "You start working very early.",
+      "nota_gramatical": "Alternance vocalique e -> ie à la personne tú."
+    },
+    {
+      "prompt": "Conjuguez pour él ('il sort')",
+      "solucion_es": "He leaves the office at six.",
+      "nota_gramatical": "Salir est régulier à la troisième personne du singulier."
+    },
+    {
+      "prompt": "Conjuguez pour nosotros ('nous commençons')",
+      "solucion_es": "We start the project on Monday.",
+      "nota_gramatical": "Nosotros n'a pas d'alternance vocalique dans les verbes en -ar."
+    },
+    {
+      "prompt": "Conjuguez pour ellos ('ils sortent')",
+      "solucion_es": "They go out with their friends on Fridays.",
+      "nota_gramatical": "Terminaison régulière de la troisième personne du pluriel pour les verbes en -ir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Changez le sujet de 'yo' à 'nosotros'.",
+      "solucion_es": "We start working early.",
+      "nota_gramatical": "Forme de la première personne du pluriel du verbe empezar.",
+      "version_nativa_es": "We start grafting early."
+    },
+    {
+      "etiqueta": "1ère personne → 2ème personne",
+      "orden": "Changez le sujet de 'yo' à 'tú'.",
+      "solucion_es": "You leave the house at eight.",
+      "nota_gramatical": "Forme de la deuxième personne du singulier du verbe salir.",
+      "version_nativa_es": "You head out at eight."
+    },
+    {
+      "etiqueta": "Jour singulier → Habitude au pluriel",
+      "orden": "Passez du mardi au singulier aux mardis au pluriel.",
+      "solucion_es": "I do exercise on Tuesdays.",
+      "nota_gramatical": "Martes reste inchangé ; l'article passe de el à los."
+    },
+    {
+      "etiqueta": "Remplacer le jour",
+      "orden": "Changez le jour de lundi à mercredi.",
+      "solucion_es": "On Wednesday I have a meeting.",
+      "nota_gramatical": "Miércoles remplace lunes."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint de verbes — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "I start work",
+          "pista_es": "empezar (yo)"
+        },
+        {
+          "prompt_es": "You start work",
+          "pista_es": "empezar (tú)"
+        },
+        {
+          "prompt_es": "We start work",
+          "pista_es": "empezar (nosotros)"
+        },
+        {
+          "prompt_es": "They start work",
+          "pista_es": "empezar (ellos)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Parler de sa routine quotidienne et de son emploi du temps avec un collègue.",
+    "ejemplo_nativo_es": "I start work at half past eight and I leave late on Tuesdays.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dites à quelle heure vous commencez à travailler"
+      },
+      {
+        "id": "m2",
+        "texto": "Mentionnez votre routine un jour particulier"
+      },
+      {
+        "id": "m3",
+        "texto": "Dites quand vous quittez le bureau"
+      }
+    ]
+  }
+}

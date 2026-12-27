@@ -1,0 +1,756 @@
+{
+  "id": "es-u14",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 14: Home, Rooms & Furniture",
+  "titulo_i18n": {
+    "en": "Unit 14: Home, Rooms & Furniture",
+    "es": "Unidad 14: Hogar, habitaciones y muebles",
+    "fr": "Unité 14 : Maison, pièces et meubles",
+    "cs": "Jednotka 14: Domov, místnosti a nábytek"
+  },
+  "descripcion": "Describe apartments, rooms, and where objects are located using prepositions.",
+  "descripcion_i18n": {
+    "en": "Describe apartments, rooms, and where objects are located using prepositions.",
+    "es": "Describe apartamentos, habitaciones y dónde se ubican los objetos usando preposiciones.",
+    "fr": "Décrivez des appartements, des pièces et l'emplacement des objets avec des prépositions.",
+    "cs": "Popište apartmány, místnosti a umístění předmětů pomocí předložek."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Use 'estar' with prepositions of place (encima, debajo, al lado, enfrente) to express temporary locations of objects and people. Combine with furniture and room vocabulary.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Block 1: Rooms & Basic Location",
+        "formula": "Sustantivo + es + adjetivo / estar + en + habitación",
+        "ejemplos": [
+          "El salón es grande. (The living room is big.)",
+          "La cocina está limpia. (The kitchen is clean.)"
+        ],
+        "excepcion": "Room names are feminine except for 'el pasillo' and 'el estudio'."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Block 2: Furniture & Spatial Relations",
+        "formula": "Objeto + estar + preposición + de + mueble",
+        "ejemplos": [
+          "La lámpara está encima de la mesa. (The lamp is on top of the table.)",
+          "Los libros están debajo de la cama. (The books are under the bed.)"
+        ],
+        "excepcion": "Remember 'encima de' and 'debajo de' contract with 'el' to 'del'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Block 3: House Maintenance & Complex Layout",
+        "formula": "Verbo de acción (limpiar/ordenar) + objeto directo",
+        "ejemplos": [
+          "Voy a limpiar la alfombra hoy. (I am going to clean the rug today.)",
+          "Necesito ordenar el armario antes de salir. (I need to tidy up the closet before leaving.)"
+        ],
+        "excepcion": "Direct objects representing people or pets take 'a', but furniture does not."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "también",
+        "funcion": "also / too",
+        "uso": "El baño está limpio y también ordenado."
+      },
+      {
+        "palabra": "aquí",
+        "funcion": "here",
+        "uso": "El sillón está aquí."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "limpiar",
+      "traduccion": "to clean",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "limpio",
+          "ejemplo": "Necesito limpiar la cocina.",
+          "ejemplo_es": "I need to clean the kitchen."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "limpias",
+          "ejemplo": "Necesitas limpiar la cocina.",
+          "ejemplo_es": "You need to clean the kitchen."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "limpia",
+          "ejemplo": "Necesita limpiar la cocina.",
+          "ejemplo_es": "He needs to clean the kitchen."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "limpiamos",
+          "ejemplo": "Necesitamos limpiar la cocina.",
+          "ejemplo_es": "We need to clean the kitchen."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "limpian",
+          "ejemplo": "Necesitan limpiar la cocina.",
+          "ejemplo_es": "They need to clean the kitchen."
+        }
+      ]
+    },
+    {
+      "infinitivo": "ordenar",
+      "traduccion": "to tidy up / to order",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "ordeno",
+          "ejemplo": "Voy a ordenar el salón.",
+          "ejemplo_es": "I am going to tidy up the living room."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "ordenas",
+          "ejemplo": "Vas a ordenar el salón.",
+          "ejemplo_es": "You are going to tidy up the living room."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "ordena",
+          "ejemplo": "Va a ordenar el salón.",
+          "ejemplo_es": "He is going to tidy up the living room."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "ordenamos",
+          "ejemplo": "Vamos a ordenar el salón.",
+          "ejemplo_es": "We are going to tidy up the living room."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "ordenan",
+          "ejemplo": "Van a ordenar el salón.",
+          "ejemplo_es": "They are going to tidy up the living room."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "salón",
+      "traduccion": "living room",
+      "ipa": "/saˈlon/",
+      "aprox": "sah-LOHN",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "salones",
+      "ejemplo": "El salón es muy luminoso.",
+      "ejemplo_es": "The living room is very bright."
+    },
+    {
+      "palabra": "habitación",
+      "traduccion": "bedroom / room",
+      "ipa": "/a.βi.taˈsjon/",
+      "aprox": "ah-bee-tah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "habitaciones",
+      "ejemplo": "La habitación tiene una cama.",
+      "ejemplo_es": "The bedroom has a bed."
+    },
+    {
+      "palabra": "baño",
+      "traduccion": "bathroom",
+      "ipa": "/ˈba.ɲo/",
+      "aprox": "BAH-nyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "baños",
+      "ejemplo": "El baño está al fondo.",
+      "ejemplo_es": "The bathroom is at the back."
+    },
+    {
+      "palabra": "pasillo",
+      "traduccion": "hallway",
+      "ipa": "/paˈsi.ʎo/",
+      "aprox": "pah-SEE-lyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pasillos",
+      "ejemplo": "El pasillo es estrecho.",
+      "ejemplo_es": "The hallway is narrow."
+    },
+    {
+      "palabra": "limpiar",
+      "traduccion": "to clean",
+      "ipa": "/limˈpjaɾ/",
+      "aprox": "leem-PYAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito limpiar la cocina.",
+      "ejemplo_es": "I need to clean the kitchen."
+    },
+    {
+      "palabra": "ordenar",
+      "traduccion": "to tidy up",
+      "ipa": "/oɾ.deˈnaɾ/",
+      "aprox": "or-deh-NAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a ordenar el salón.",
+      "ejemplo_es": "I am going to tidy up the living room."
+    },
+    {
+      "palabra": "sofá",
+      "traduccion": "sofa / couch",
+      "ipa": "/soˈfa/",
+      "aprox": "soh-FAH",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "sofás",
+      "ejemplo": "El sofá es cómodo.",
+      "ejemplo_es": "The sofa is comfortable."
+    },
+    {
+      "palabra": "armario",
+      "traduccion": "wardrobe / closet",
+      "ipa": "/aɾˈma.ɾjo/",
+      "aprox": "ar-MAH-ryoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "armarios",
+      "ejemplo": "El armario es grande.",
+      "ejemplo_es": "The wardrobe is big."
+    },
+    {
+      "palabra": "lámpara",
+      "traduccion": "lamp",
+      "ipa": "/ˈlam.pa.ɾa/",
+      "aprox": "LAHM-pah-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "lámparas",
+      "ejemplo": "La lámpara está encima de la mesa.",
+      "ejemplo_es": "The lamp is on top of the table."
+    },
+    {
+      "palabra": "alfombra",
+      "traduccion": "rug / carpet",
+      "ipa": "/alˈfom.bɾa/",
+      "aprox": "al-FOHM-brah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "alfombras",
+      "ejemplo": "La alfombra está debajo del sofá.",
+      "ejemplo_es": "The rug is under the sofa."
+    },
+    {
+      "palabra": "encima",
+      "traduccion": "on top / above",
+      "ipa": "/enˈsi.ma/",
+      "aprox": "en-SEE-mah",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El libro está encima de la mesa.",
+      "ejemplo_es": "The book is on top of the table."
+    },
+    {
+      "palabra": "debajo",
+      "traduccion": "under / underneath",
+      "ipa": "/deˈβa.xo/",
+      "aprox": "deh-BAH-hoh",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El gato está debajo de la cama.",
+      "ejemplo_es": "The cat is under the bed."
+    },
+    {
+      "palabra": "al lado",
+      "traduccion": "next to",
+      "ipa": "/al ˈla.ðo/",
+      "aprox": "ahl LAH-doh",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "La silla está al lado de la mesa.",
+      "ejemplo_es": "The chair is next to the table."
+    },
+    {
+      "palabra": "enfrente",
+      "traduccion": "in front of",
+      "ipa": "/enˈfɾen.te/",
+      "aprox": "en-FREN-teh",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El sofá está enfrente de la televisión.",
+      "ejemplo_es": "The sofa is in front of the television."
+    },
+    {
+      "palabra": "estantería",
+      "traduccion": "bookshelf / shelving unit",
+      "ipa": "/es.tan.teˈɾi.a/",
+      "aprox": "es-tan-teh-REE-ah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "estanterías",
+      "ejemplo": "La estantería está en el salón.",
+      "ejemplo_es": "The bookshelf is in the living room."
+    }
+  ],
+  "glosario_extra": {
+    "televisión": {
+      "traduccion": "television",
+      "ipa": "/te.le.βiˈsjon/",
+      "aprox": "teh-leh-bee-SYOHN"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "El salón es grande.",
+      "es": "The living room is big.",
+      "es_alt": [
+        "The living room is large."
+      ],
+      "nota": "Describing a room.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La cocina está limpia.",
+      "es": "The kitchen is clean.",
+      "es_alt": [
+        "The kitchen is tidy."
+      ],
+      "nota": "Using estar for state.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El baño está al fondo.",
+      "es": "The bathroom is at the back.",
+      "es_alt": [
+        "The bathroom is down the hall."
+      ],
+      "nota": "Indicating location.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La habitación tiene una cama.",
+      "es": "The bedroom has a bed.",
+      "es_alt": [
+        "The room has a bed."
+      ],
+      "nota": "Using tener.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El pasillo es estrecho.",
+      "es": "The hallway is narrow.",
+      "es_alt": [
+        "The corridor is narrow."
+      ],
+      "nota": "Describing the hallway.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La lámpara está encima de la mesa.",
+      "es": "The lamp is on top of the table.",
+      "es_alt": [
+        "The lamp is on the table."
+      ],
+      "nota": "Prepositional phrase 'encima de'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La alfombra está debajo del sofá.",
+      "es": "The rug is under the sofa.",
+      "es_alt": [
+        "The carpet is underneath the couch."
+      ],
+      "nota": "Contraction del (de + el).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La silla está al lado de la mesa.",
+      "es": "The chair is next to the table.",
+      "es_alt": [
+        "The chair is beside the table."
+      ],
+      "nota": "Using 'al lado de'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El sofá está enfrente de la televisión.",
+      "es": "The sofa is in front of the television.",
+      "es_alt": [
+        "The couch faces the television."
+      ],
+      "nota": "Using 'enfrente de'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El armario grande está en la habitación.",
+      "es": "The big wardrobe is in the bedroom.",
+      "es_alt": [
+        "The large closet is in the bedroom."
+      ],
+      "nota": "Adjective placement after noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Necesito limpiar la cocina hoy.",
+      "es": "I need to clean the kitchen today.",
+      "es_alt": [
+        "I have to clean the kitchen today."
+      ],
+      "nota": "Combining verb 'necesitar' with infinitive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voy a ordenar el salón ahora.",
+      "es": "I am going to tidy up the living room now.",
+      "es_alt": [
+        "I'm going to clean up the living room now."
+      ],
+      "nota": "Using 'ir a' + infinitive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La estantería está limpia y ordenada.",
+      "es": "The bookshelf is clean and tidy.",
+      "es_alt": [
+        "The shelving unit is neat and clean."
+      ],
+      "nota": "Descriptive adjectives with estar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El espejo está enfrente del armario.",
+      "es": "The mirror is in front of the wardrobe.",
+      "es_alt": [
+        "The mirror faces the closet."
+      ],
+      "nota": "Contraction del with masculine noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tú limpias la habitación y yo ordeno el salón.",
+      "es": "You clean the bedroom and I tidy up the living room.",
+      "es_alt": [
+        "You clean the room and I tidy the living room."
+      ],
+      "nota": "Coordinating two actions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La lámpara está encima de la estantería.",
+      "es": "The lamp is on top of the bookshelf.",
+      "es_alt": [
+        "The lamp is upon the shelving unit."
+      ],
+      "nota": "Advanced prepositional structure.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I clean')",
+      "frase_con_hueco": "Yo ___ la cocina.",
+      "infinitivo": "limpiar",
+      "palabra_objetivo": "limpio",
+      "solucion": "Yo limpio la cocina.",
+      "solucion_es": "I clean the kitchen.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1st person singular present of limpiar."
+    },
+    {
+      "prompt": "Conjuga para tú ('you tidy up')",
+      "frase_con_hueco": "Tú ___ el salón.",
+      "infinitivo": "ordenar",
+      "palabra_objetivo": "ordenas",
+      "solucion": "Tú ordenas el salón.",
+      "solucion_es": "You tidy up the living room.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "2nd person singular present of ordenar."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we clean')",
+      "frase_con_hueco": "Nosotros ___ la habitación.",
+      "infinitivo": "limpiar",
+      "palabra_objetivo": "limpiamos",
+      "solucion": "Nosotros limpiamos la habitación.",
+      "solucion_es": "We clean the bedroom.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "1st person plural present of limpiar."
+    },
+    {
+      "prompt": "Conjuga para él ('he tidies up')",
+      "frase_con_hueco": "Él ___ el pasillo.",
+      "infinitivo": "ordenar",
+      "palabra_objetivo": "ordena",
+      "solucion": "Él ordena el pasillo.",
+      "solucion_es": "He tidies up the hallway.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3rd person singular present of ordenar."
+    },
+    {
+      "prompt": "Conjuga para ustedes ('you all clean')",
+      "frase_con_hueco": "Ustedes ___ el baño.",
+      "infinitivo": "limpiar",
+      "palabra_objetivo": "limpian",
+      "solucion": "Ustedes limpian el baño.",
+      "solucion_es": "You all clean the bathroom.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "3rd person plural present of limpiar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "La cocina está limpia.",
+      "orden": "Change from affirmative to negative",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "La cocina no está limpia.",
+      "solucion_es": "The kitchen is not clean.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' before the verb 'está'.",
+      "version_nativa": "La cocina no está limpia.",
+      "version_nativa_es": "The kitchen is not clean."
+    },
+    {
+      "base": "El salón es grande.",
+      "orden": "Make the sentence plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Los salones son grandes.",
+      "solucion_es": "The living rooms are big.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Make articles, nouns, and adjectives plural.",
+      "version_nativa": "Los salones son grandes.",
+      "version_nativa_es": "The living rooms are big."
+    },
+    {
+      "base": "Limpio la cocina.",
+      "orden": "Change subject from yo to nosotros",
+      "etiqueta": "Yo → Nosotros",
+      "solucion": "Limpiamos la cocina.",
+      "solucion_es": "We clean the kitchen.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate verb for 'nosotros'.",
+      "version_nativa": "Limpiamos la cocina.",
+      "version_nativa_es": "We clean the kitchen."
+    },
+    {
+      "base": "La lámpara está encima de la mesa.",
+      "orden": "Change position preposition to debajo de",
+      "etiqueta": "Encima → Debajo",
+      "solucion": "La lámpara está debajo de la mesa.",
+      "solucion_es": "The lamp is under the table.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replace 'encima' with 'debajo'.",
+      "version_nativa": "La lámpara está debajo de la mesa.",
+      "version_nativa_es": "The lamp is under the table."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I clean the kitchen",
+          "pista_es": "limpiar (yo)",
+          "solucion": "Limpio la cocina",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You clean the kitchen",
+          "pista_es": "limpiar (tú)",
+          "solucion": "Limpias la cocina",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You tidy up the salon",
+          "pista_es": "ordenar (tú)",
+          "solucion": "Ordenas el salón",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We tidy up the salon",
+          "pista_es": "ordenar (nosotros)",
+          "solucion": "Ordenamos el salón",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about your apartment layout and cleaning tasks with a friend.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Describe where the sofa is located in the living room.",
+        "keywords": [
+          "salón",
+          "sofá",
+          "enfrente"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that the kitchen is clean.",
+        "keywords": [
+          "cocina",
+          "limpia"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Say what you need to tidy up.",
+        "keywords": [
+          "ordenar",
+          "habitación"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Cómo es tu apartamento y dónde está el sofá?",
+    "turnos_locales": [
+      "Mi apartamento tiene un salón grande y una cocina limpia.",
+      "El sofá está enfrente de la televisión y la lámpara está encima de la mesa.",
+      "Necesito ordenar la habitación ahora. ¡Adiós!"
+    ],
+    "ejemplo_nativo": "Mi salón es grande, el sofá está enfrente de la televisión, la cocina está limpia y necesito ordenar la habitación.",
+    "ejemplo_nativo_es": "My living room is big, the sofa is in front of the television, the kitchen is clean and I need to tidy up the bedroom."
+  },
+  "nodos": [
+    {
+      "id": "es-u14-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u14-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u14-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u14-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u14-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Talking about your apartment layout and cleaning tasks with a friend.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Describe where the sofa is located in the living room.",
+            "keywords": [
+              "salón",
+              "sofá",
+              "enfrente"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that the kitchen is clean.",
+            "keywords": [
+              "cocina",
+              "limpia"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Say what you need to tidy up.",
+            "keywords": [
+              "ordenar",
+              "habitación"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Cómo es tu apartamento y dónde está el sofá?",
+        "turnos_locales": [
+          "Mi apartamento tiene un salón grande y una cocina limpia.",
+          "El sofá está enfrente de la televisión y la lámpara está encima de la mesa.",
+          "Necesito ordenar la habitación ahora. ¡Adiós!"
+        ],
+        "ejemplo_nativo": "Mi salón es grande, el sofá está enfrente de la televisión, la cocina está limpia y necesito ordenar la habitación.",
+        "ejemplo_nativo_es": "My living room is big, the sofa is in front of the television, the kitchen is clean and I need to tidy up the bedroom."
+      }
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "etapa_titulo": "Phase 3 : Temps des verbes et Récit",
+  "titulo": "Unit 40 : Pronoms objets doubles (se lo / me la)",
+  "descripcion": "Maîtrisez la combinaison des pronoms objets indirects et directs, et le changement de le en se.",
+  "teoria": {
+    "regla_clave": "Lors de la combinaison de pronoms objets indirects (me, te, le, nos, os, les) avec des pronoms objets directs (lo, la, los, las), le pronom indirect vient toujours en premier. Si les deux commencent par 'l' (le lo, les las), changez le premier en 'se'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Combinaisons de première et deuxième personne",
+        "formula": "Indirect (me/te/nos) + Direct (lo/la/los/las) + Verbe",
+        "ejemplos": [
+          "Quiero dártelo ahora mismo. (Je veux te le donner tout de suite.)",
+          "Prefiero explicártelo con calma. (Je préfère te l'expliquer calmement.)"
+        ],
+        "excepcion": "Les pronoms peuvent se rattacher aux infinitifs ou se placer avant les verbes conjugués."
+      },
+      {
+        "titulo": "La règle du 'se' pour la troisième personne",
+        "formula": "le/les + lo/la/los/las -> se + lo/la/los/las + Verbe",
+        "ejemplos": [
+          "Voy a dárselo mañana sin falta. (Je vais le lui donner demain sans faute.)",
+          "Necesito comprárselo en la tienda. (J'ai besoin de le lui acheter au magasin.)"
+        ],
+        "excepcion": "Utilisez une clarification comme 'a él' ou 'a ella' si 'se' est ambigu."
+      },
+      {
+        "titulo": "Placement avec les verbes conjugués et les impératifs négatifs",
+        "formula": "No + se lo + Verbe (avant) / Verbe + sélo (attaché avec accent)",
+        "ejemplos": [
+          "No me lo digas nunca más. (Ne me le redis plus jamais.)",
+          "Tráemela por favor. (Apporte-la-moi s'il te plaît.)"
+        ],
+        "excepcion": "Un accent écrit est ajouté lors de l'attachement des pronoms pour maintenir l'accentuation d'origine."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "dès que"
+      },
+      {
+        "funcion": "par conséquent"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "le/la lui donner",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "I always give it to him/her very carefully."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You always give it to him/her very carefully."
+        },
+        {
+          "persona": "él/ella (il/elle)",
+          "ejemplo_es": "He/She always gives it to him/her very carefully."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We always give it to him/her very carefully."
+        },
+        {
+          "persona": "vosotros (vous)",
+          "ejemplo_es": "You all always give it to him/her very carefully."
+        },
+        {
+          "persona": "ellos/ellas (ils/elles)",
+          "ejemplo_es": "They always give it to him/her very carefully."
+        }
+      ]
+    },
+    {
+      "traduccion": "me le/la dire",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "él/ella (il/elle)",
+          "ejemplo_es": "He/She never tells it to me truthfully."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "vosotros (vous)",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "ellos/ellas (ils/elles)",
+          "ejemplo_es": "They never tell it to me truthfully."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "récemment",
+      "categoria": "Connecteur",
+      "ejemplo_es": "I have traveled recently."
+    },
+    {
+      "traduccion": "prudemment",
+      "categoria": "Connecteur",
+      "ejemplo_es": "We acted prudently."
+    },
+    {
+      "traduccion": "démontrer",
+      "categoria": "Verbe",
+      "ejemplo_es": "I want to demonstrate my talent."
+    },
+    {
+      "traduccion": "accorder",
+      "categoria": "Verbe",
+      "ejemplo_es": "You must grant the permission."
+    },
+    {
+      "traduccion": "la facture",
+      "categoria": "Nom",
+      "ejemplo_es": "He paid the invoice.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "le message",
+      "categoria": "Nom",
+      "ejemplo_es": "I sent the message.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "le rendez-vous",
+      "categoria": "Nom",
+      "ejemplo_es": "I have the appointment.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "détaillé",
+      "categoria": "Adjectif",
+      "ejemplo_es": "It is a detailed plan.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "confidentiel",
+      "categoria": "Adjectif",
+      "ejemplo_es": "The information is confidential.",
+      "genero": "masculin/féminin"
+    },
+    {
+      "traduccion": "en attente",
+      "categoria": "Adjectif",
+      "ejemplo_es": "I have a pending payment.",
+      "genero": "masculin/féminin"
+    },
+    {
+      "traduccion": "le budget",
+      "categoria": "Nom",
+      "ejemplo_es": "Tienes que entregar el presupuesto antes del viernes.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "provisoirement",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Han aprobado provisionalmente el plan de expansión."
+    },
+    {
+      "traduccion": "la subvention",
+      "categoria": "Nom",
+      "ejemplo_es": "Debes solicitar la subvención a tiempo.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "transmettre / faire suivre",
+      "categoria": "Verbe",
+      "ejemplo_es": "Voy a remitir el informe técnico por correo electrónico."
+    },
+    {
+      "traduccion": "le dossier",
+      "categoria": "Nom",
+      "ejemplo_es": "Quiero revisar el expediente antes de firmarlo.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "garder / conserver",
+      "categoria": "Verbe",
+      "ejemplo_es": "Debes custodiar la llave maestra con seguridad."
+    },
+    {
+      "traduccion": "minutieusement",
+      "categoria": "Adverbe",
+      "ejemplo_es": "Analizaron minuciosamente cada cláusula del contrato."
+    },
+    {
+      "traduccion": "le badge / le justificatif",
+      "categoria": "Nom",
+      "ejemplo_es": "Presenta la credencial en la entrada principal.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "exito": {
+      "traduccion": "succès"
+    }
+  },
+  "frases": [
+    {
+      "es": "I want to check the data recently.",
+      "es_alt": [
+        "I want to verify the data recently."
+      ],
+      "nota": "Using Block 1 adverb and verb."
+    },
+    {
+      "es": "I am going to guarantee the success frequently.",
+      "es_alt": [
+        "I'll guarantee success frequently."
+      ],
+      "nota": "Future periphrasis with adverb."
+    },
+    {
+      "es": "You must act prudently and demonstrate your talent.",
+      "es_alt": [
+        "You have to act prudently and show your talent."
+      ],
+      "nota": "Modal verb structure."
+    },
+    {
+      "es": "I need to grant the permission prudently.",
+      "es_alt": [
+        "I need to give permission prudently."
+      ],
+      "nota": "Infinitive with adverb."
+    },
+    {
+      "es": "I want to check everything recently.",
+      "es_alt": [
+        "I want to verify everything recently."
+      ],
+      "nota": "Basic Block 1 sentence."
+    },
+    {
+      "es": "I am going to give it to Juan tomorrow.",
+      "es_alt": [
+        "I'll give it to Juan tomorrow."
+      ],
+      "nota": "Using 'se lo' for indirect object.",
+      "nativa_es": "I'm going to give it to Juan tomorrow."
+    },
+    {
+      "es": "I need to sign the detailed contract.",
+      "es_alt": [
+        "I have to sign the detailed contract."
+      ],
+      "nota": "Noun and adjective agreement."
+    },
+    {
+      "es": "I want to send him/her the confidential package.",
+      "es_alt": [
+        "I want to send the confidential package to him/her."
+      ],
+      "nota": "Indirect object with specific noun."
+    },
+    {
+      "es": "You must review the pending invoice.",
+      "es_alt": [
+        "You have to check the pending invoice."
+      ],
+      "nota": "Feminine noun and adjective."
+    },
+    {
+      "es": "I am going to explain the detailed report to him/her.",
+      "es_alt": [
+        "I'll explain the detailed report to him/her."
+      ],
+      "nota": "Indirect object pronoun 'le'."
+    },
+    {
+      "es": "Don't ever tell it to me.",
+      "es_alt": [
+        "Never tell it to me."
+      ],
+      "nota": "Negative command with double pronouns."
+    },
+    {
+      "es": "Bring it to me please.",
+      "es_alt": [
+        "Bring me that please."
+      ],
+      "nota": "Affirmative command with attached pronouns.",
+      "nativa_es": "Bring it to me already."
+    },
+    {
+      "es": "I want to buy it for him/her right now.",
+      "es_alt": [
+        "I want to buy it for them now."
+      ],
+      "nota": "Infinitive with 'se lo'."
+    },
+    {
+      "es": "Don't hand it over to him/her yet.",
+      "es_alt": [
+        "Don't deliver it to them yet."
+      ],
+      "nota": "Negative command with 'se lo'."
+    },
+    {
+      "es": "You must explain it to him/her clearly.",
+      "es_alt": [
+        "You have to explain it to them clearly."
+      ],
+      "nota": "Infinitive attached with accent."
+    },
+    {
+      "es": "Buy it for him/her at the store.",
+      "es_alt": [
+        "Purchase it for them at the shop."
+      ],
+      "nota": "Affirmative command with 'se lo'."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour dar (donner)",
+      "solucion_es": "I always give it to Maria.",
+      "nota_gramatical": "Present tense first person singular."
+    },
+    {
+      "prompt": "Conjuguez pour decir (dire)",
+      "solucion_es": "You tell it to me every day.",
+      "nota_gramatical": "Present tense second person singular with stem change."
+    },
+    {
+      "prompt": "Conjuguez pour explicar (expliquer)",
+      "solucion_es": "We explain it to the client.",
+      "nota_gramatical": "Present tense first person plural."
+    },
+    {
+      "prompt": "Conjuguez pour traer (apporter)",
+      "solucion_es": "She brings it to me tomorrow.",
+      "nota_gramatical": "Present tense third person singular."
+    },
+    {
+      "prompt": "Conjuguez pour comprar (acheter)",
+      "solucion_es": "They buy it for him/her at the market.",
+      "nota_gramatical": "Present tense third person plural."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Objet nom → Pronom double",
+      "orden": "Remplacez l'objet indirect par 'se lo' attaché à l'infinitif",
+      "solucion_es": "I want to give it to him.",
+      "nota_gramatical": "Le devient se avant lo.",
+      "version_nativa_es": "I want to give it to him."
+    },
+    {
+      "etiqueta": "Modification de l'impératif",
+      "orden": "Remplacez les objets directs et indirects par des pronoms doubles attachés à l'impératif",
+      "solucion_es": "Explain it to her.",
+      "nota_gramatical": "Accent requis sur l'avant-avant-dernière syllabe.",
+      "version_nativa_es": "Explain it to her right now."
+    },
+    {
+      "etiqueta": "Impératif négatif",
+      "orden": "Utilisez l'impératif négatif avec des pronoms doubles",
+      "solucion_es": "Don't tell it to them.",
+      "nota_gramatical": "Les pronoms précèdent le verbe conjugué dans les ordres négatifs.",
+      "version_nativa_es": "Never tell it to them."
+    },
+    {
+      "etiqueta": "Pronoms en périphrase du futur",
+      "orden": "Remplacez les objets par des pronoms avant la périphrase",
+      "solucion_es": "I'm going to bring it to you.",
+      "nota_gramatical": "Me/te/nos peuvent se placer avant les verbes conjugués ou s'attacher aux infinitifs.",
+      "version_nativa_es": "I'm going to bring it to you right now."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint de verbes — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Give it to me",
+          "pista_es": "impératif pour tú",
+          "version_nativa_es": "Give it to me already"
+        },
+        {
+          "prompt_es": "Don't give it to me",
+          "pista_es": "impératif négatif",
+          "version_nativa_es": "Don't give me anything"
+        },
+        {
+          "prompt_es": "Give it to him",
+          "pista_es": "utiliser se lo avec l'impératif",
+          "version_nativa_es": "You give it to him"
+        },
+        {
+          "prompt_es": "Don't give it to him",
+          "pista_es": "impératif négatif avec se lo",
+          "version_nativa_es": "Never give it to him"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing office paperwork and delivering documents to colleagues.",
+    "ejemplo_nativo_es": "I prefer to give it to him myself as soon as I arrive at the office.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionnez que vous devez donner le rapport détaillé au directeur."
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez si vous devez le lui expliquer tout de suite."
+      }
+    ]
+  }
+}

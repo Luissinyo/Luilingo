@@ -1,0 +1,433 @@
+{
+  "etapa_titulo": "Phase 2 : Extension du vocabulaire et monde réel",
+  "titulo": "Unit 15 : Nourriture, cuisine et courses au supermarché",
+  "descripcion": "Maîtrisez les allées des supermarchés, les ingrédients et commandez de délicieux repas au restaurant.",
+  "teoria": {
+    "regla_clave": "Lorsque vous discutez de recettes, d'ingrédients et de sorties au restaurant, des noms précis et des marqueurs de quantité sont essentiels. Utilisez correctement les pronoms objets directs lorsque vous commandez de la nourriture.",
+    "reglas_bloque": [
+      {
+        "titulo": "Allées de supermarché et quantités",
+        "formula": "un kilo de + [nom] / una bolsa de + [nom]",
+        "ejemplos": [
+          "Necesito comprar un kilo de harina blanca. (J'ai besoin d'acheter un kilo de farine blanche.)",
+          "Voy a buscar una bolsa de arroz fresco. (Je vais chercher un sac de riz frais.)"
+        ],
+        "excepcion": "Accordez toujours le genre du modificateur avec le nom de l'aliment spécifique."
+      },
+      {
+        "titulo": "Préparation en cuisine et verbes de cuisson",
+        "formula": "[verbe modal] + cocinar / probar / picar",
+        "ejemplos": [
+          "Me gusta cocinar con aceite de oliva virgen. (J'aime cuisiner avec de l'huile d'olive vierge.)",
+          "Debes probar esta salsa picante ahora mismo. (Tu dois goûter cette sauce piquante dès maintenant.)"
+        ],
+        "excepcion": "Les verbes à alternance vocalique comme probar changent le 'o' en 'ue' au présent."
+      },
+      {
+        "titulo": "Commande au restaurant et préférences de menu",
+        "formula": "pedir + [plat] / traer + [boisson]",
+        "ejemplos": [
+          "Quiero pedir un filete jugoso con patatas fritas. (Je veux commander un steak juteux avec des frites.)",
+          "¿Puede traer un vaso de vino tinto, por favor? (Pouvez-vous apporter un verre de vin rouge, s'il vous plaît ?)"
+        ],
+        "excepcion": "Pedir change le 'e' en 'i' dans les formes de radical (pide, piden)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "de plus / en outre"
+      },
+      {
+        "funcion": "ensuite / après"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "cuisiner",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "ejemplo_es": "I cook a delicious dinner for my friends."
+        },
+        {
+          "persona": "tu (tú)",
+          "ejemplo_es": "You cook very well with fresh spices."
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "ejemplo_es": "She cooks hot soup in winter."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "ejemplo_es": "We cook together on Sundays."
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "ejemplo_es": "They cook fresh fish for dinner."
+        }
+      ]
+    },
+    {
+      "traduccion": "goûter / essayer",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "ejemplo_es": "I taste the sauce before serving it."
+        },
+        {
+          "persona": "tu (tú)",
+          "ejemplo_es": "You taste a piece of sweet cake."
+        },
+        {
+          "persona": "il/elle (él/ella)",
+          "ejemplo_es": "He tastes the red wine from the cellar."
+        },
+        {
+          "persona": "nous (nosotros)",
+          "ejemplo_es": "We try new exotic dishes."
+        },
+        {
+          "persona": "ils/elles (ellos/ellas)",
+          "ejemplo_es": "They taste the fruits from the market."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "farine",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to buy a packet of white flour.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "huile",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to look for a bottle of olive oil.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "poivre",
+      "categoria": "Nom",
+      "ejemplo_es": "Add a little bit of black pepper to the broth.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "oignon",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to chop a white onion for the soup.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "ail",
+      "categoria": "Nom",
+      "ejemplo_es": "Garlic gives an incredible flavor to the meat.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "sel",
+      "categoria": "Nom",
+      "ejemplo_es": "The soup needs a little more fine salt.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "poêle",
+      "categoria": "Nom",
+      "ejemplo_es": "Put the hot frying pan on the stove.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "recette",
+      "categoria": "Nom",
+      "ejemplo_es": "This traditional recipe takes many spices.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "four",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to turn on the oven to bake the bread.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "feu / chaleur / cuisinière",
+      "categoria": "Nom",
+      "ejemplo_es": "Lower the heat so the sauce does not burn.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "couper",
+      "categoria": "Verbe",
+      "ejemplo_es": "I need to cut the vegetables carefully."
+    },
+    {
+      "traduccion": "mélanger",
+      "categoria": "Verbe",
+      "ejemplo_es": "You must mix all the ingredients well."
+    },
+    {
+      "traduccion": "faire bouillir",
+      "categoria": "Verbe",
+      "ejemplo_es": "I am going to boil the water in the pot."
+    },
+    {
+      "traduccion": "menu",
+      "categoria": "Nom",
+      "ejemplo_es": "Let's look at the daily menu.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "plat / assiette",
+      "categoria": "Nom",
+      "ejemplo_es": "This main dish has fresh seafood.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "pourboire",
+      "categoria": "Nom",
+      "ejemplo_es": "We leave a good tip for the service.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "réservation",
+      "categoria": "Nom",
+      "ejemplo_es": "We have a reservation for two people at nine.",
+      "genero": "féminin"
+    }
+  ],
+  "glosario_extra": {
+    "caldo": {
+      "traduccion": "bouillon"
+    }
+  },
+  "frases": [
+    {
+      "es": "I need to buy a kilo of white flour.",
+      "es_alt": [
+        "I need to purchase one kilo of white flour."
+      ],
+      "nota": "Exprimer ses besoins pour faire les courses.",
+      "nativa_es": "I have to buy a kilo of white flour."
+    },
+    {
+      "es": "I am going to look for a bottle of oil.",
+      "es_alt": [
+        "I'll search for a bottle of oil."
+      ],
+      "nota": "Utiliser ir a + infinitif pour des projets dans un futur immédiat.",
+      "nativa_es": "I am going to look for a bottle of oil."
+    },
+    {
+      "es": "Add a little bit of pepper and salt.",
+      "es_alt": [
+        "Add some pepper and salt."
+      ],
+      "nota": "Forme impérative pour les instructions de cuisine.",
+      "nativa_es": "Throw in a bit of pepper and salt."
+    },
+    {
+      "es": "I am going to chop an onion and a garlic clove.",
+      "es_alt": [
+        "I will chop an onion and garlic."
+      ],
+      "nota": "Associer des ingrédients frais.",
+      "nativa_es": "I am going to chop an onion and a garlic clove."
+    },
+    {
+      "es": "I do not want to add more sugar.",
+      "es_alt": [
+        "I don't wish to add more sugar."
+      ],
+      "nota": "Exprimer une préférence concernant les ingrédients.",
+      "nativa_es": "I do not want to add more sugar."
+    },
+    {
+      "es": "Put the hot frying pan on the stove.",
+      "es_alt": [
+        "Place the hot pan over the heat."
+      ],
+      "nota": "Instruction pour installer le matériel de cuisine.",
+      "nativa_es": "Put the hot frying pan on the stove."
+    },
+    {
+      "es": "This traditional recipe takes many spices.",
+      "es_alt": [
+        "This traditional recipe features many spices."
+      ],
+      "nota": "Décrire des caractéristiques culinaires.",
+      "nativa_es": "This traditional recipe takes many spices."
+    },
+    {
+      "es": "I am going to turn on the oven right now.",
+      "es_alt": [
+        "I'll switch on the oven right away."
+      ],
+      "nota": "Préparer les appareils de cuisine.",
+      "nativa_es": "I'm turning on the oven right now."
+    },
+    {
+      "es": "You must mix all the ingredients well.",
+      "es_alt": [
+        "You need to blend all the ingredients thoroughly."
+      ],
+      "nota": "Le verbe modal debe pour exprimer l'obligation.",
+      "nativa_es": "You must mix all the ingredients well."
+    },
+    {
+      "es": "I am going to boil the water.",
+      "es_alt": [
+        "I'll set the water to boil."
+      ],
+      "nota": "Expression de préparation culinaire.",
+      "nativa_es": "I am going to boil the water."
+    },
+    {
+      "es": "The waiter brings the menu with a smile.",
+      "es_alt": [
+        "The server brings the menu smilingly."
+      ],
+      "nota": "Introduction à la scène du restaurant.",
+      "nativa_es": "The waiter brings the menu with a smile."
+    },
+    {
+      "es": "Can you bring the bill, please?",
+      "es_alt": [
+        "Could you bring the check, please?"
+      ],
+      "nota": "Demande polie au restaurant.",
+      "nativa_es": "Could you charge me, please?"
+    },
+    {
+      "es": "Let's look at the daily menu.",
+      "es_alt": [
+        "We are going to check the daily menu."
+      ],
+      "nota": "Examiner les options du repas.",
+      "nativa_es": "Let's look at the daily menu."
+    },
+    {
+      "es": "This main dish has fresh seafood.",
+      "es_alt": [
+        "This main course features fresh seafood."
+      ],
+      "nota": "Décrire les plats du restaurant.",
+      "nativa_es": "This main dish has fresh seafood."
+    },
+    {
+      "es": "We leave a good tip for the service.",
+      "es_alt": [
+        "We're leaving a nice tip for the service."
+      ],
+      "nota": "Coutumes liées au pourboire.",
+      "nativa_es": "We leave a good tip for the service."
+    },
+    {
+      "es": "We have a reservation for two people at nine.",
+      "es_alt": [
+        "We have a table booked for two at nine o'clock."
+      ],
+      "nota": "Arrivée dans un restaurant.",
+      "nativa_es": "We have a reservation for two people at nine."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguer pour yo ('je cuisine')",
+      "solucion_es": "I cook a delicious dinner for my friends.",
+      "nota_gramatical": "Terminaison régulière en -ar pour 'yo'."
+    },
+    {
+      "prompt": "Conjuguer pour tú ('tu cuisines')",
+      "solucion_es": "You cook very well with fresh spices.",
+      "nota_gramatical": "Terminaison régulière en -ar pour 'tú'."
+    },
+    {
+      "prompt": "Conjuguer pour nosotros ('nous cuisinons')",
+      "solucion_es": "We cook together on Sundays.",
+      "nota_gramatical": "Terminaison régulière en -ar pour 'nosotros'."
+    },
+    {
+      "prompt": "Conjuguer pour yo ('je goûte')",
+      "solucion_es": "I taste the sauce before serving it.",
+      "nota_gramatical": "Verbe à alternance vocalique o -> ue au présent."
+    },
+    {
+      "prompt": "Conjuguer pour tú ('tu goûtes')",
+      "solucion_es": "You taste a piece of sweet cake.",
+      "nota_gramatical": "Verbe à alternance vocalique o -> ue pour 'tú'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Passer de 'yo' à 'nosotros'",
+      "solucion_es": "We cook a delicious dinner for my friends.",
+      "nota_gramatical": "Le sujet et le verbe passent à la première personne du pluriel.",
+      "version_nativa_es": "We cook a delicious dinner for my friends."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer de l'affirmatif au négatif",
+      "solucion_es": "You do not taste the sauce before serving it.",
+      "nota_gramatical": "Placer 'no' avant le verbe conjugué.",
+      "version_nativa_es": "You do not taste the sauce before serving it."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Passer de 'yo' à 'nosotros'",
+      "solucion_es": "We need to buy a kilo of white flour.",
+      "nota_gramatical": "Conjuguer 'necesitar' pour nosotros.",
+      "version_nativa_es": "We need to buy a kilo of white flour."
+    },
+    {
+      "etiqueta": "Formel → Informel",
+      "orden": "Remplacer le 'puede' formel par le 'puedes' informel",
+      "solucion_es": "Can you bring the bill, please?",
+      "nota_gramatical": "Passer de la forme usted à la forme tú.",
+      "version_nativa_es": "Bring the bill, please?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint de verbes — changez de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "Dites 'Je cuisine' avec des ingrédients",
+          "pista_es": "Utilisez cocinar (yo)"
+        },
+        {
+          "prompt_es": "Changez pour 'Nous cuisinons'",
+          "pista_es": "Utilisez cocinar (nosotros)"
+        },
+        {
+          "prompt_es": "Changez pour 'Je goûte la nourriture'",
+          "pista_es": "Utilisez probar (yo)"
+        },
+        {
+          "prompt_es": "Changez pour 'Tu goûtes la nourriture'",
+          "pista_es": "Utilisez probar (tú)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a local restaurant. You have a reservation, you order a dish, and you ask for the check.",
+    "ejemplo_nativo_es": "Good evening, we have a reservation for two people, we are going to look at the menu and ask for the check when finishing.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mentionnez votre réservation pour deux personnes."
+      },
+      {
+        "id": "m2",
+        "texto": "Commandez un plat principal sur le menu."
+      },
+      {
+        "id": "m3",
+        "texto": "Demandez l'addition à la fin du repas."
+      }
+    ]
+  }
+}

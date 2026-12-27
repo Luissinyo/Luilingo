@@ -1,0 +1,693 @@
+{
+  "id": "es-u41",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 41: Negative Imperative & Prohibitions",
+  "titulo_i18n": {
+    "en": "Unit 41: Negative Imperative & Prohibitions",
+    "es": "Unidad 41: Imperativo Negativo y Prohibiciones",
+    "fr": "Unité 41 : Impératif négatif et interdictions",
+    "cs": "Jednotka 41: Záporkový imperativ a zákazy"
+  },
+  "descripcion": "Master negative commands to set boundaries, give warnings, and offer reassurance.",
+  "descripcion_i18n": {
+    "en": "Master negative commands to set boundaries, give warnings, and offer reassurance.",
+    "es": "Domina los mandatos negativos para poner límites, advertir y tranquilizar.",
+    "fr": "Maîtrisez les ordres négatifs pour fixer des limites et rassurer.",
+    "cs": "Zvládněte záporné rozkazy pro stanovení hranic a uklidnění."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "To tell someone not to do something, use 'no' followed by the subjunctive form of the verb for 'tú' (e.g., 'no hables', 'no corras'). Stem-changing and irregular verbs follow their own subjunctive patterns.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Forming basic negative commands (tú)",
+        "formula": "no + [subjunctive verb (-es/-as)]",
+        "ejemplos": [
+          "No hables tan alto. (Don't speak so loudly.)",
+          "No corras por aquí. (Don't run around here.)"
+        ],
+        "excepcion": "-ar verbs take -es, and -er/-ir verbs take -as."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Irregular negative commands",
+        "formula": "no + [irregular subjunctive stem]",
+        "ejemplos": [
+          "No vayas tarde. (Don't go late.)",
+          "No digas mentiras. (Don't tell lies.)"
+        ],
+        "excepcion": "Verbs like ir, ser, and decir have entirely irregular subjunctive forms."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Reflexive negative commands & reassurance",
+        "formula": "no + [pronoun] + [subjunctive verb]",
+        "ejemplos": [
+          "No te preocupes por eso. (Don't worry about that.)",
+          "No te olvides de las llaves. (Don't forget the keys.)"
+        ],
+        "excepcion": "Reflexive pronouns precede the verb and follow the 'no'."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "de repente",
+        "funcion": "suddenly",
+        "uso": "De repente, empezó a llover con fuerza."
+      },
+      {
+        "palabra": "por si acaso",
+        "funcion": "just in case",
+        "uso": "Lleva un paraguas por si acaso."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "hablar",
+      "traduccion": "to speak",
+      "tiempo": "Negative Imperative (Tú)",
+      "formas": [
+        {
+          "persona": "tú (you)",
+          "forma": "no hables",
+          "ejemplo": "No hables durante la película.",
+          "ejemplo_es": "Don't speak during the movie."
+        }
+      ]
+    },
+    {
+      "infinitivo": "decir",
+      "traduccion": "to say / to tell",
+      "tiempo": "Negative Imperative (Tú)",
+      "formas": [
+        {
+          "persona": "tú (you)",
+          "forma": "no digas",
+          "ejemplo": "No digas tonterías ahora.",
+          "ejemplo_es": "Don't say nonsense now."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "advertencia",
+      "traduccion": "warning",
+      "ipa": "/ad.beɾˈten.sja/",
+      "aprox": "ad-ber-TEN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "advertencias",
+      "ejemplo": "Esta advertencia es muy importante.",
+      "ejemplo_es": "This warning is very important."
+    },
+    {
+      "palabra": "peligro",
+      "traduccion": "danger",
+      "ipa": "/peˈli.ɣɾo/",
+      "aprox": "peh-LEE-groh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "peligros",
+      "ejemplo": "Hay peligro en esa zona oscura.",
+      "ejemplo_es": "There is danger in that dark area."
+    },
+    {
+      "palabra": "mentira",
+      "traduccion": "lie",
+      "ipa": "/menˈti.ɾa/",
+      "aprox": "men-TEE-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mentiras",
+      "ejemplo": "Esa mentira no tiene ningún sentido.",
+      "ejemplo_es": "That lie makes no sense at all."
+    },
+    {
+      "palabra": "prisa",
+      "traduccion": "hurry / rush",
+      "ipa": "/ˈpɾi.sa/",
+      "aprox": "PREE-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "prisas",
+      "ejemplo": "No tengas prisa para salir.",
+      "ejemplo_es": "Don't be in a hurry to leave."
+    },
+    {
+      "palabra": "evitar",
+      "traduccion": "to avoid",
+      "ipa": "/e.βiˈtaɾ/",
+      "aprox": "eh-bee-TAAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes evitar problemas innecesarios.",
+      "ejemplo_es": "You must avoid unnecessary problems."
+    },
+    {
+      "palabra": "equivocación",
+      "traduccion": "mistake / error",
+      "ipa": "/e.ki.βo.kaˈsjon/",
+      "aprox": "eh-kee-voh-kah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "equivocaciones",
+      "ejemplo": "Esa equivocación costó muy cara.",
+      "ejemplo_es": "That mistake cost a lot."
+    },
+    {
+      "palabra": "duda",
+      "traduccion": "doubt",
+      "ipa": "/ˈdu.ða/",
+      "aprox": "DOO-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "dudas",
+      "ejemplo": "No tengas ninguna duda sobre esto.",
+      "ejemplo_es": "Don't have any doubt about this."
+    },
+    {
+      "palabra": "calma",
+      "traduccion": "calm / tranquility",
+      "ipa": "/ˈkal.ma/",
+      "aprox": "KAAL-mah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "calmas",
+      "ejemplo": "Busca un poco de calma hoy.",
+      "ejemplo_es": "Look for a little calm today."
+    },
+    {
+      "palabra": "riesgo",
+      "traduccion": "risk",
+      "ipa": "/ˈrjes.ɣo/",
+      "aprox": "RYEZ-goh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "riesgos",
+      "ejemplo": "Prefiero evitar cualquier riesgo.",
+      "ejemplo_es": "I prefer to avoid any risk."
+    },
+    {
+      "palabra": "limite",
+      "traduccion": "limit",
+      "ipa": "/ˈli.mi.te/",
+      "aprox": "LEE-mee-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "límites",
+      "ejemplo": "El limite de velocidad es importante.",
+      "ejemplo_es": "The speed limit is important."
+    },
+    {
+      "palabra": "confianza",
+      "traduccion": "trust / confidence",
+      "ipa": "/komˈfjan.sa/",
+      "aprox": "kom-FYAN-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "confianzas",
+      "ejemplo": "La confianza se gana con tiempo.",
+      "ejemplo_es": "Trust is earned with time."
+    },
+    {
+      "palabra": "tranquilidad",
+      "traduccion": "peace of mind",
+      "ipa": "/tɾan.ki.liˈðað/",
+      "aprox": "trahn-kee-lee-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tranquilidades",
+      "ejemplo": "Busco tranquilidad en este viaje.",
+      "ejemplo_es": "I look for peace of mind on this trip."
+    },
+    {
+      "palabra": "seguridad",
+      "traduccion": "security / safety",
+      "ipa": "/se.ɣu.ɾiˈðað/",
+      "aprox": "seh-goo-ree-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "seguridades",
+      "ejemplo": "La seguridad es lo más importante.",
+      "ejemplo_es": "Safety is the most important thing."
+    }
+  ],
+  "glosario_extra": {
+    "zona": {
+      "traduccion": "area",
+      "ipa": "/ˈso.na/",
+      "aprox": "SOH-nah"
+    },
+    "calle": {
+      "traduccion": "street",
+      "ipa": "/ˈka.ʎe/",
+      "aprox": "KAH-yeh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "No hables tan alto en la biblioteca.",
+      "es": "Don't speak so loudly in the library.",
+      "es_alt": [
+        "Don't talk so loud in the library."
+      ],
+      "nota": "Using basic negative command with -ar verb.",
+      "nativa": "No hables tan fuerte aquí.",
+      "nativa_es": "Don't speak so loudly here."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No hagas ruido por la noche.",
+      "es": "Don't make noise at night.",
+      "es_alt": [
+        "Don't make any noise during the night."
+      ],
+      "nota": "Hacer has an irregular subjunctive stem for 'tú' (no hagas).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No tengas prisa para salir.",
+      "es": "Don't be in a hurry to leave.",
+      "es_alt": [
+        "Don't rush to go out."
+      ],
+      "nota": "Tener forms 'no tengas' in negative imperative.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No pongas límites a tus sueños.",
+      "es": "Don't set limits on your dreams.",
+      "es_alt": [
+        "Don't place limits on your dreams."
+      ],
+      "nota": "Poner becomes 'no pongas'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No salgas sin la advertencia.",
+      "es": "Don't go out without the warning.",
+      "es_alt": [
+        "Don't leave without the warning."
+      ],
+      "nota": "Salir becomes 'no salgas'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No vayas al peligro sin cuidado.",
+      "es": "Don't go into danger without caution.",
+      "es_alt": [
+        "Don't go toward danger without care."
+      ],
+      "nota": "Ir is completely irregular: 'no vayas'.",
+      "nativa": "No te metas en líos.",
+      "nativa_es": "Don't get into trouble."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No digas mentiras a tus amigos.",
+      "es": "Don't tell lies to your friends.",
+      "es_alt": [
+        "Don't say lies to your friends."
+      ],
+      "nota": "Decir becomes 'no digas'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No seas tan impaciente con el secreto.",
+      "es": "Don't be so impatient with the secret.",
+      "es_alt": [
+        "Don't be so restless about the secret."
+      ],
+      "nota": "Ser is irregular: 'no seas'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No estés triste por esa equivocación.",
+      "es": "Don't be sad about that mistake.",
+      "es_alt": [
+        "Don't feel sad regarding that error."
+      ],
+      "nota": "Estar uses 'no estés'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No des nada por sentado.",
+      "es": "Don't take anything for granted.",
+      "es_alt": [
+        "Don't give anything as guaranteed."
+      ],
+      "nota": "Dar becomes 'no des'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te preocupes por el riesgo.",
+      "es": "Don't worry about the risk.",
+      "es_alt": [
+        "Don't fret over the risk."
+      ],
+      "nota": "Reflexive negative command for pre occupation.",
+      "nativa": "Tranquilo, no pasa nada.",
+      "nativa_es": "Relax, it's no big deal."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te olvides de prestar atención.",
+      "es": "Don't forget to pay attention.",
+      "es_alt": [
+        "Don't forget to focus."
+      ],
+      "nota": "Olvidarse becomes 'no te olvides'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te arriesgues sin necesidad.",
+      "es": "Don't take risks needlessly.",
+      "es_alt": [
+        "Don't put yourself at risk without need."
+      ],
+      "nota": "Arriesgarse takes reflexive pronoun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te apartes de la seguridad.",
+      "es": "Don't stray away from safety.",
+      "es_alt": [
+        "Don't move away from security."
+      ],
+      "nota": "Apartarse in negative form.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te calles si tienes una duda.",
+      "es": "Don't stay silent if you have a doubt.",
+      "es_alt": [
+        "Don't keep quiet if you have a question."
+      ],
+      "nota": "Callarse used as negative command.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No te detengas ante la primera dificultad.",
+      "es": "Don't stop in front of the first difficulty.",
+      "es_alt": [
+        "Don't halt at the first obstacle."
+      ],
+      "nota": "Detenerse uses irregular stem for negative command.",
+      "nativa": "Sigue adelante.",
+      "nativa_es": "Keep going."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para tú (don't speak)",
+      "frase_con_hueco": "No ___ tan alto en clase.",
+      "infinitivo": "hablar",
+      "palabra_objetivo": "hables",
+      "solucion": "No hables tan alto en clase.",
+      "solucion_es": "Don't speak so loudly in class.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar subjunctive in negative command."
+    },
+    {
+      "prompt": "Conjuga para tú (don't have)",
+      "frase_con_hueco": "No ___ prisa por llegar.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "tengas",
+      "solucion": "No tengas prisa por llegar.",
+      "solucion_es": "Don't be in a hurry to arrive.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Tener forms an irregular 'tengas'."
+    },
+    {
+      "prompt": "Conjuga para tú (don't go)",
+      "frase_con_hueco": "No ___ a ese lugar oscuro.",
+      "infinitivo": "ir",
+      "palabra_objetivo": "vayas",
+      "solucion": "No vayas a ese lugar oscuro.",
+      "solucion_es": "Don't go to that dark place.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ir is completely irregular: vayas."
+    },
+    {
+      "prompt": "Conjuga para tú (don't say)",
+      "frase_con_hueco": "No ___ mentiras a tus padres.",
+      "infinitivo": "decir",
+      "palabra_objetivo": "digas",
+      "solucion": "No digas mentiras a tus padres.",
+      "solucion_es": "Don't tell lies to your parents.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Decir uses the 'digas' stem."
+    },
+    {
+      "prompt": "Conjuga para tú (don't worry)",
+      "frase_con_hueco": "No te ___ por el resultado.",
+      "infinitivo": "preocuparse",
+      "palabra_objetivo": "preocupes",
+      "solucion": "No te preocupes por el resultado.",
+      "solucion_es": "Don't worry about the result.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive verb with pronoun 'te'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Hablas muy alto.",
+      "orden": "Change to a negative command (tú).",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No hables muy alto.",
+      "solucion_es": "Don't speak very loudly.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Converts indicative statement to negative imperative.",
+      "version_nativa": "No grites tanto.",
+      "version_nativa_es": "Don't shout so much."
+    },
+    {
+      "base": "Vas tarde.",
+      "orden": "Change to a negative command using 'ir'.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No vayas tarde.",
+      "solucion_es": "Don't go late.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uses irregular 'vayas'.",
+      "version_nativa": "No llegues tarde.",
+      "version_nativa_es": "Don't arrive late."
+    },
+    {
+      "base": "Te preocupas demasiado.",
+      "orden": "Change to a negative reflexive command.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No te preocupes demasiado.",
+      "solucion_es": "Don't worry too much.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun moves before the verb.",
+      "version_nativa": "No te agobies.",
+      "version_nativa_es": "Don't stress out."
+    },
+    {
+      "base": "Dices la verdad.",
+      "orden": "Change to a negative command using 'decir'.",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No digas mentiras.",
+      "solucion_es": "Don't tell lies.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Uses irregular stem 'digas'.",
+      "version_nativa": "No cuentes mentiras.",
+      "version_nativa_es": "Don't tell lies."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Don't speak",
+          "pista_es": "hablar (tú)",
+          "solucion": "No hables",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Don't go",
+          "pista_es": "ir (tú)",
+          "solucion": "No vayas",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Don't say",
+          "pista_es": "decir (tú)",
+          "solucion": "No digas",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Don't worry",
+          "pista_es": "preocuparse (tú)",
+          "solucion": "No te preocupes",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Giving advice and warnings to a friend who is about to start a new adventure.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Tell your friend not to worry about the risk.",
+        "keywords": [
+          "no",
+          "preocupes",
+          "riesgo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Warn your friend not to make mistakes.",
+        "keywords": [
+          "no",
+          "cometas",
+          "equivocación"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Offer reassurance and wish them peace of mind.",
+        "keywords": [
+          "tranquilidad",
+          "confianza"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Tienes alguna duda sobre el viaje de mañana?",
+    "turnos_locales": [
+      "No te preocupes por el riesgo, todo saldrá bien.",
+      "Evita cualquier equivocación prestando mucha atención.",
+      "Busca tranquilidad y confianza en cada paso."
+    ],
+    "ejemplo_nativo": "No te preocupes por el riesgo, no cometas errores y mantén la tranquilidad.",
+    "ejemplo_nativo_es": "Don't worry about the risk, don't make mistakes, and keep your peace of mind."
+  },
+  "nodos": [
+    {
+      "id": "es-u41-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u41-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u41-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u41-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u41-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Giving advice and warnings to a friend who is about to start a new adventure.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Tell your friend not to worry about the risk.",
+            "keywords": [
+              "no",
+              "preocupes",
+              "riesgo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Warn your friend not to make mistakes.",
+            "keywords": [
+              "no",
+              "cometas",
+              "equivocación"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Offer reassurance and wish them peace of mind.",
+            "keywords": [
+              "tranquilidad",
+              "confianza"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Tienes alguna duda sobre el viaje de mañana?",
+        "turnos_locales": [
+          "No te preocupes por el riesgo, todo saldrá bien.",
+          "Evita cualquier equivocación prestando mucha atención.",
+          "Busca tranquilidad y confianza en cada paso."
+        ],
+        "ejemplo_nativo": "No te preocupes por el riesgo, no cometas errores y mantén la tranquilidad.",
+        "ejemplo_nativo_es": "Don't worry about the risk, don't make mistakes, and keep your peace of mind."
+      }
+    }
+  ]
+}

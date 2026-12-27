@@ -1,0 +1,793 @@
+{
+  "id": "es-u39",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 39: Simple Conditional: Condicional Simple",
+  "titulo_i18n": {
+    "en": "Unit 39: Simple Conditional: Condicional Simple",
+    "es": "Unidad 39: Condicional Simple",
+    "fr": "Unité 39 : Conditionnel simple",
+    "cs": "Jednotka 39: Jednoduchý kondicionál"
+  },
+  "descripcion": "Master polite requests, advice, and hypothetical wishes with the simple conditional.",
+  "descripcion_i18n": {
+    "en": "Master polite requests, advice, and hypothetical wishes with the simple conditional.",
+    "es": "Domina peticiones, consejos y deseos hipotéticos con el condicional.",
+    "fr": "Maîtrisez les demandes polies et les souhaits hypothétiques.",
+    "cs": "Zvládněte zdvořilé žádosti a hypotetická přání pomocí kondicionálu."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "The simple conditional is formed by adding -ía, -ías, -ía, -íamos, -íais, -ían directly to the full infinitive verb. It is used to express polite requests, hypothetical scenarios, and advice.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing Polite Wishes",
+        "formula": "me gustaría + infinitive",
+        "ejemplos": [
+          "Me gustaría viajar a España este verano. (I would like to travel to Spain this summer.)",
+          "Me gustaría pedir un café, por favor. (I would like to order a coffee, please.)"
+        ],
+        "excepcion": "The verb gustar uses indirect object pronouns (me, te, le, nos, os, les)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Making Polite Requests and Abilities",
+        "formula": "podría / podrías + infinitive",
+        "ejemplos": [
+          "¿Podría ayudarme con este documento? (Could you help me with this document?)",
+          "Podríamos salir más temprano hoy. (We could leave earlier today.)"
+        ],
+        "excepcion": "Irregular stems like poder become podr- in the conditional."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Giving Advice and Hypothetical Actions",
+        "formula": "debería / haría + infinitive",
+        "ejemplos": [
+          "Deberías descansar un poco más. (You should rest a bit more.)",
+          "¿Qué harías en mi situación? (What would you do in my situation?)"
+        ],
+        "excepcion": "Hacer is irregular and changes its stem to har- in all conditional forms."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en caso de que",
+        "funcion": "in case that",
+        "uso": "Llámame en caso de que necesites ayuda."
+      },
+      {
+        "palabra": "sin embargo",
+        "funcion": "however",
+        "uso": "Me gustaría ir; sin embargo, tengo mucho trabajo."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "Deberías estudiar más; por lo tanto, aprobarás el examen."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "poder",
+      "traduccion": "to be able to (could)",
+      "tiempo": "Conditional",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "podría",
+          "ejemplo": "Podría terminar este informe mañana.",
+          "ejemplo_es": "I could finish this report tomorrow."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "podrías",
+          "ejemplo": "Podrías comprar un billete nuevo.",
+          "ejemplo_es": "You could buy a new ticket."
+        },
+        {
+          "persona": "él / ella / usted (he / she / you formal)",
+          "forma": "podría",
+          "ejemplo": "Usted podría explicar la regla otra vez.",
+          "ejemplo_es": "You could explain the rule again."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": " podríamos",
+          "ejemplo": "Podríamos reservar una mesa cerca de la ventana.",
+          "ejemplo_es": "We could reserve a table near the window."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "podríaís",
+          "ejemplo": "Podríais venir a la reunión más tarde.",
+          "ejemplo_es": "You could come to the meeting later."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you plural)",
+          "forma": "podrían",
+          "ejemplo": "Ellos podrían traer los documentos firmados.",
+          "ejemplo_es": "They could bring the signed documents."
+        }
+      ]
+    },
+    {
+      "infinitivo": "hacer",
+      "traduccion": "to do / to make",
+      "tiempo": "Conditional",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "haría",
+          "ejemplo": "Yo haría una reserva para esta noche.",
+          "ejemplo_es": "I would make a reservation for tonight."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "harías",
+          "ejemplo": "¿Qué harías tú en este caso?",
+          "ejemplo_es": "What would you do in this case?"
+        },
+        {
+          "persona": "él / ella / usted (he / she / you formal)",
+          "forma": "haría",
+          "ejemplo": "Ella haría un pastel de chocolate excelente.",
+          "ejemplo_es": "She would make an excellent chocolate cake."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "haríamos",
+          "ejemplo": "Haríamos un viaje largo por Sudamérica.",
+          "ejemplo_es": "We would take a long trip through South America."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "haríais",
+          "ejemplo": "Vosotros haríais el trabajo con más cuidado.",
+          "ejemplo_es": "You would do the work with more care."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you plural)",
+          "forma": "harían",
+          "ejemplo": "Ellos harían cualquier cosa por sus amigos.",
+          "ejemplo_es": "They would do anything for their friends."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "el consejo",
+      "traduccion": "advice",
+      "ipa": "/konˈsexo/",
+      "aprox": "kohn-SEH-hoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los consejos",
+      "ejemplo": "Agradezco el consejo que me diste ayer.",
+      "ejemplo_es": "I appreciate the advice you gave me yesterday."
+    },
+    {
+      "palabra": "el horario",
+      "traduccion": "schedule / timetable",
+      "ipa": "/oˈɾaɾjo/",
+      "aprox": "oh-RAH-ryoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los horarios",
+      "ejemplo": "Podríamos consultar el horario de los trenes.",
+      "ejemplo_es": "We could check the train schedule."
+    },
+    {
+      "palabra": "la sugerencia",
+      "traduccion": "suggestion",
+      "ipa": "/suxeˈɾensja/",
+      "aprox": "soo-heh-REHN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las sugerencias",
+      "ejemplo": "Acepto la sugerencia que me diste para mejorar el proyecto.",
+      "ejemplo_es": "I accept the suggestion you gave me to improve the project."
+    },
+    {
+      "palabra": "durante",
+      "traduccion": "during",
+      "ipa": "/duˈɾante/",
+      "aprox": "doo-RAHN-teh",
+      "categoria": "Preposición",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Podríamos descansar durante el viaje largo.",
+      "ejemplo_es": "We could rest during the long trip."
+    },
+    {
+      "palabra": "el ambiente",
+      "traduccion": "atmosphere / environment",
+      "ipa": "/amˈbjente/",
+      "aprox": "ahm-BYEHN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los ambientes",
+      "ejemplo": "En este café se disfruta el ambiente por las tardes.",
+      "ejemplo_es": "In this café, the atmosphere is enjoyed in the afternoons."
+    },
+    {
+      "palabra": "imposible",
+      "traduccion": "impossible",
+      "ipa": "/impoˈsible/",
+      "aprox": "eem-poh-SEE-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "imposibles",
+      "ejemplo": "Sería imposible terminar todo este trabajo hoy.",
+      "ejemplo_es": "It would be impossible to finish all this work today."
+    },
+    {
+      "palabra": "la opinión",
+      "traduccion": "opinion",
+      "ipa": "/opiˈnjon/",
+      "aprox": "oh-pee-NYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las opiniones",
+      "ejemplo": "Para mí, la opinión de mi familia es muy importante.",
+      "ejemplo_es": "For me, my family's opinion is very important."
+    },
+    {
+      "palabra": "finalmente",
+      "traduccion": "finally",
+      "ipa": "/finaˈmente/",
+      "aprox": "fee-nahl-MEHN-teh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Finalmente podríamos descansar este fin de semana.",
+      "ejemplo_es": "Finally we could rest this weekend."
+    },
+    {
+      "palabra": "derivar",
+      "traduccion": "to derive / to branch off",
+      "ipa": "/de.ɾiˈβaɾ/",
+      "aprox": "deh-ree-VAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si estudiaras arquitectura, podrías derivar tu carrera hacia el urbanismo sostenible.",
+      "ejemplo_es": "Si estudiaras arquitectura, podrías derivar tu carrera hacia el urbanismo sostenible."
+    },
+    {
+      "palabra": "presupuestar",
+      "traduccion": "to budget / to estimate",
+      "ipa": "/pɾe.su.pwesˈtaɾ/",
+      "aprox": "preh-soo-pwes-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Me gustaría presupuestar la reforma integral de la cocina este mes.",
+      "ejemplo_es": "Me gustaría presupuestar la reforma integral de la cocina este mes."
+    },
+    {
+      "palabra": "caucho",
+      "traduccion": "rubber",
+      "ipa": "/ˈkaw.tʃo/",
+      "aprox": "KOW-choh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cauchos",
+      "ejemplo": "Un suelo de caucho amortiguaría mejor las caídas en el gimnasio.",
+      "ejemplo_es": "Un suelo de caucho amortiguaría mejor las caídas en el gimnasio."
+    },
+    {
+      "palabra": "andamio",
+      "traduccion": "scaffolding",
+      "ipa": "/anˈda.mjo/",
+      "aprox": "ahn-DAH-myoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "andamios",
+      "ejemplo": "Sin aquel andamio de seguridad, los operarios no trabajarían en la fachada.",
+      "ejemplo_es": "Sin aquel andamio de seguridad, los operarios no trabajarían en la fachada."
+    },
+    {
+      "palabra": "pestillo",
+      "traduccion": "bolt / latch",
+      "ipa": "/pesˈti.ʎo/",
+      "aprox": "pes-TEE-yoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pestillos",
+      "ejemplo": "Ese pestillo roto dejaría entrar una corriente de aire molesta.",
+      "ejemplo_es": "Ese pestillo roto dejaría entrar una corriente de aire molesta."
+    },
+    {
+      "palabra": "previsiblemente",
+      "traduccion": "predictably",
+      "ipa": "/pɾe.βiˈsi.ble.men.te/",
+      "aprox": "preh-vee-SEE-bleh-men-teh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Con este tráfico, el paquete llegaría previsiblemente mañana por la tarde.",
+      "ejemplo_es": "Con este tráfico, el paquete llegaría previsiblemente mañana por la tarde."
+    },
+    {
+      "palabra": "contingente",
+      "traduccion": "contingent",
+      "ipa": "/kon.tinˈxen.te/",
+      "aprox": "kohn-tin-HEN-teh",
+      "categoria": "Adjetivo",
+      "genero": "femenino y masculino",
+      "plural": "contingentes",
+      "ejemplo": "Cualquier gasto contingente desequilibraría nuestro presupuesto anual.",
+      "ejemplo_es": "Cualquier gasto contingente desequilibraría nuestro presupuesto anual."
+    },
+    {
+      "palabra": "vulnerable",
+      "traduccion": "vulnerable",
+      "ipa": "/bul.neˈɾa.ble/",
+      "aprox": "bool-neh-RAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "femenino y masculino",
+      "plural": "vulnerables",
+      "ejemplo": "Un sistema sin cortafuegos sería sumamente vulnerable ante ciberataques.",
+      "ejemplo_es": "Un sistema sin cortafuegos sería sumamente vulnerable ante ciberataques."
+    }
+  ],
+  "glosario_extra": {
+    "firmar": {
+      "traduccion": "to sign",
+      "ipa": "/fiɾˈmaɾ/",
+      "aprox": "feer-MAHR"
+    },
+    "la cita": {
+      "traduccion": "appointment",
+      "ipa": "/la ˈsita/",
+      "aprox": "lah SEE-tah"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Me gustaría comprar un billete para Madrid.",
+      "es": "I would like to buy a ticket for Madrid.",
+      "es_alt": [
+        "I'd like to purchase a ticket to Madrid."
+      ],
+      "nota": "Using 'me gustaría' for polite desires.",
+      "nativa": "Quisiera comprar un billete para Madrid.",
+      "nativa_es": "I would like to buy a ticket for Madrid."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me gustaría confirmar la reserva hoy.",
+      "es": "I would like to confirm the reservation today.",
+      "es_alt": [
+        "I'd like to confirm the booking today."
+      ],
+      "nota": "Expressing a polite personal wish.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quizá nos gustaría cambiar de destino.",
+      "es": "Perhaps we would like to change destination.",
+      "es_alt": [
+        "Maybe we'd like to change our destination."
+      ],
+      "nota": "Combining 'quizá' with conditional desire.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me gustaría escuchar tu opinión sincera.",
+      "es": "I would like to hear your sincere opinion.",
+      "es_alt": [
+        "I'd love to hear your honest opinion."
+      ],
+      "nota": "Polite request for feedback.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Me gustaría preferir el asiento junto a la ventana.",
+      "es": "I would like to prefer the window seat.",
+      "es_alt": [
+        "I'd prefer the seat by the window."
+      ],
+      "nota": "Expressing preference politely.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Podría ayudarme con este documento?",
+      "es": "Could you help me with this document?",
+      "es_alt": [
+        "Would you be able to help me with this document?"
+      ],
+      "nota": "Polite request using 'podría' with formal 'usted'.",
+      "nativa": "¿Me podría echar una mano con esto?",
+      "nativa_es": "Could you give me a hand with this?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Podríamos consultar el horario de los trenes.",
+      "es": "We could check the train schedule.",
+      "es_alt": [
+        "We might be able to check the train timetable."
+      ],
+      "nota": "First-person plural conditional suggestion.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Podrías cerrar bien la maleta antes de salir.",
+      "es": "You could close your suitcase tightly before leaving.",
+      "es_alt": [
+        "You should zip up your suitcase well before leaving."
+      ],
+      "nota": "Giving a suggestion to a peer ('tú').",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Podríamos resolver este problema juntos.",
+      "es": "We could solve this problem together.",
+      "es_alt": [
+        "We would be able to resolve this issue together."
+      ],
+      "nota": "Collaborative proposal.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Podrías darme un buen consejo?",
+      "es": "Could you give me some good advice?",
+      "es_alt": [
+        "Would you be able to give me a good piece of advice?"
+      ],
+      "nota": "Asking for guidance informally.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Deberías revisar este documento antes de firmar.",
+      "es": "You should review this document before signing.",
+      "es_alt": [
+        "You ought to check this paper before signing it."
+      ],
+      "nota": "Giving advice using 'deberías'.",
+      "nativa": "Te convendría echarle un vistazo a esto antes de firmar.",
+      "nativa_es": "It would suit you to take a look at this before signing."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Sería imposible terminar todo este trabajo hoy.",
+      "es": "It would be impossible to finish all this work today.",
+      "es_alt": [
+        "It'd be impossible to complete all this work today."
+      ],
+      "nota": "Hypothetical statement using 'sería'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Qué harías tú en esta situación?",
+      "es": "What would you do in this situation?",
+      "es_alt": [
+        "What would you do in such a situation?"
+      ],
+      "nota": "Hypothetical question with irregular verb 'harías'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Un buen camarero sería muy atento con los clientes.",
+      "es": "A good waiter would be very attentive to the customers.",
+      "es_alt": [
+        "A great server would be very polite to patrons."
+      ],
+      "nota": "Describing hypothetical characteristics.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Haría demasiado ruido en la biblioteca.",
+      "es": "It would make too much noise in the library.",
+      "es_alt": [
+        "It would cause too much noise inside the library."
+      ],
+      "nota": "Expressing hypothetical consequences.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Finalmente podríamos descansar durante el fin de semana.",
+      "es": "Finally we could rest during the weekend.",
+      "es_alt": [
+        "At last we would be able to rest over the weekend."
+      ],
+      "nota": "Combining connector and conditional action.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I would like')",
+      "frase_con_hueco": "___ gustaría comprar un billete para Madrid.",
+      "infinitivo": "gustar",
+      "palabra_objetivo": "Me",
+      "solucion": "Me gustaría comprar un billete para Madrid.",
+      "solucion_es": "I would like to buy a ticket for Madrid.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Gustar requires the indirect object pronoun 'me'."
+    },
+    {
+      "prompt": "Conjuga para usted ('Could you help')",
+      "frase_con_hueco": "¿___ ayudarme con este documento?",
+      "infinitivo": "poder",
+      "palabra_objetivo": "Podría",
+      "solucion": "¿Podría ayudarme con este documento?",
+      "solucion_es": "Could you help me with this document?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use the third-person conditional 'podría' for formal requests."
+    },
+    {
+      "prompt": "Conjuga para tú ('You should review')",
+      "frase_con_hueco": "___ revisar este documento antes de firmar.",
+      "infinitivo": "deber",
+      "palabra_objetivo": "Deberías",
+      "solucion": "Deberías revisar este documento antes de firmar.",
+      "solucion_es": "You should review this document before signing.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add -ías to the infinitive of -er verbs for 'tú'."
+    },
+    {
+      "prompt": "Conjuga para tú ('What would you do')",
+      "frase_con_hueco": "¿Qué ___ tú en esta situación?",
+      "infinitivo": "hacer",
+      "palabra_objetivo": "harías",
+      "solucion": "¿Qué harías tú en esta situación?",
+      "solucion_es": "What would you do in this situation?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Hacer has an irregular stem 'har-' in the conditional."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('We could solve')",
+      "frase_con_hueco": "___ resolver este problema juntos.",
+      "infinitivo": "poder",
+      "palabra_objetivo": "Podríamos",
+      "solucion": "Podríamos resolver este problema juntos.",
+      "solucion_es": "We could solve this problem together.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First-person plural conditional ends in '-íamos'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Podría ayudarme con este documento.",
+      "orden": "Change the pronoun from usted to tú (formal to informal).",
+      "etiqueta": "Formal → Informal",
+      "solucion": "Podrías ayudarme con este documento.",
+      "solucion_es": "Could you help me with this document?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switch 'podría' to 'podrías' for informal address.",
+      "version_nativa": "¿Me podrías echar una mano con esto?",
+      "version_nativa_es": "Could you give me a hand with this?"
+    },
+    {
+      "base": "Me gustaría comprar un billete.",
+      "orden": "Make the sentence plural for 'we' (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nos gustaría comprar unos billetes.",
+      "solucion_es": "We would like to buy some tickets.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change 'me' to 'nos' and pluralize the nouns.",
+      "version_nativa": "Nos apetecería comprar unos billetes.",
+      "version_nativa_es": "We would feel like buying some tickets."
+    },
+    {
+      "base": "Deberías revisar este documento.",
+      "orden": "Change the subject to plural 'vosotros'.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Deberíais revisar este documento.",
+      "solucion_es": "You should review this document.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change 'deberías' to 'deberíais'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "¿Qué harías tú en esta situación?",
+      "orden": "Change the subject from tú to usted.",
+      "etiqueta": "Informal → Formal",
+      "solucion": "¿Qué haría usted en esta situación?",
+      "solucion_es": "What would you do in this situation?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change 'harías' to 'haría' for formal address.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the conditional form of poder:",
+      "pasos": [
+        {
+          "prompt_es": "I could help",
+          "pista_es": "Use yo",
+          "solucion": "Podría ayudar",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You could help",
+          "pista_es": "Use tú",
+          "solucion": "Podrías ayudar",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We could help",
+          "pista_es": "Use nosotros",
+          "solucion": "Podríamos ayudar",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They could help",
+          "pista_es": "Use ellos",
+          "solucion": "Podrían ayudar",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are talking to a travel agent to plan a trip and make polite requests.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Express what you would like to buy or book.",
+        "keywords": [
+          "gustaría",
+          "billete",
+          "reserva"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask for assistance politely using 'could'.",
+        "keywords": [
+          "podría",
+          "ayudarme",
+          "horario"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Ask for advice or a suggestion.",
+        "keywords": [
+          "deberías",
+          "sugerencia",
+          "destino"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! Buenos días. ¿En qué le gustaría que le ayude hoy?",
+    "turnos_locales": [
+      "Claro, tenemos varias opciones para ese destino.",
+      "Perfecto, he anotado su petición en el documento.",
+      "¡Que tenga un excelente viaje!"
+    ],
+    "ejemplo_nativo": "Me gustaría comprar un billete y confirmar la reserva para nuestro viaje.",
+    "ejemplo_nativo_es": "I would like to buy a ticket and confirm the reservation for our trip."
+  },
+  "nodos": [
+    {
+      "id": "es-u39-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u39-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u39-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u39-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u39-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are talking to a travel agent to plan a trip and make polite requests.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Express what you would like to buy or book.",
+            "keywords": [
+              "gustaría",
+              "billete",
+              "reserva"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask for assistance politely using 'could'.",
+            "keywords": [
+              "podría",
+              "ayudarme",
+              "horario"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Ask for advice or a suggestion.",
+            "keywords": [
+              "deberías",
+              "sugerencia",
+              "destino"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! Buenos días. ¿En qué le gustaría que le ayude hoy?",
+        "turnos_locales": [
+          "Claro, tenemos varias opciones para ese destino.",
+          "Perfecto, he anotado su petición en el documento.",
+          "¡Que tenga un excelente viaje!"
+        ],
+        "ejemplo_nativo": "Me gustaría comprar un billete y confirmar la reserva para nuestro viaje.",
+        "ejemplo_nativo_es": "I would like to buy a ticket and confirm the reservation for our trip."
+      }
+    }
+  ]
+}

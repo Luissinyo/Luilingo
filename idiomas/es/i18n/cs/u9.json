@@ -1,0 +1,435 @@
+{
+  "etapa_titulo": "Fáze 1: Základní konverzační sada",
+  "titulo": "Lekce 9: Čas, dny a každodenní rutina",
+  "descripcion": "Zvládněte udávání času, dny v týdnu a popis svého denního harmonogramu pomocí sloves s kmenovou změnou.",
+  "teoria": {
+    "regla_clave": "Použijte 'es la' pro jednu hodinu a 'son las' pro všechny ostatní hodiny. Kombinujte dny v týdnu s 'el' (jednotné číslo) nebo 'los' (množné číslo) pro vyjádření rutinních činností.",
+    "reglas_bloque": [
+      {
+        "titulo": "Udávání času ve španělštině",
+        "formula": "Es la una / Son las [hour] + y + [minutes]",
+        "ejemplos": [
+          "Es la una y diez. (Je deset minut po jedné.)",
+          "Son las tres y media. (Je půl čtvrté.)"
+        ],
+        "excepcion": "Použijte 'menos' pro minuty po půl hodině (např. Son las cuatro menos diez)."
+      },
+      {
+        "titulo": "Dny v týdnu a harmonogram",
+        "formula": "el [day] (v [day]) / los [day]s (v [day]i)",
+        "ejemplos": [
+          "El lunes tengo clase. (V pondělí mám hodinu.)",
+          "Los martes salgo tarde. (V úterý chodím ven pozdě.)"
+        ],
+        "excepcion": "Dny končící na -s (lunes, martes, miércoles, jueves, viernes) se v množném čísle nemění; mění se pouze člen."
+      },
+      {
+        "titulo": "Slovesa s kmenovou změnou v denní rutině",
+        "formula": "e->ie nebo o->ue uvnitř kořene (kromě nosotros/vosotros)",
+        "ejemplos": [
+          "Empiezo a trabajar temprano. (Začínám pracovat brzy.)",
+          "Hago ejercicio por la mañana. (Ráno cvičím.)"
+        ],
+        "excepcion": "První osoba jednotného čísla slovesa 'hacer' je nepravidelná: 'hago'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "první / nejprve"
+      },
+      {
+        "funcion": "poté / potom"
+      },
+      {
+        "funcion": "pozdě"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "začít / začínat",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I start work at eight."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You start classes very early."
+        },
+        {
+          "persona": "él / ella (on / ona)",
+          "ejemplo_es": "The meeting starts at noon."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We start the project on Monday."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "They start the shift in the afternoon."
+        }
+      ]
+    },
+    {
+      "traduccion": "jít ven / odejít",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I leave the office at six."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You go out with your friends on Fridays."
+        },
+        {
+          "persona": "él / ella (on / ona)",
+          "ejemplo_es": "The train leaves for Madrid."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We go out for dinner on Saturdays."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "They leave work late."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hodina / čas",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I don't have a fixed hour to have lunch.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "minuta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I wait a minute at the door.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "poledne",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I eat something light at noon.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "půlnoc",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I sleep deeply at midnight.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "brzy",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I prefer to get up early."
+    },
+    {
+      "traduccion": "pozdě / odpoledne",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I arrive late because of the traffic."
+    },
+    {
+      "traduccion": "pondělí",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Monday starts my work week.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "úterý",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Tuesday I have an important appointment.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "středa",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Wednesday I rest in the afternoon.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "čtvrtek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Thursday I study advanced grammar.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "pátek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Friday I celebrate the weekend.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sobota",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Saturday I visit the central market.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "neděle",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "On Sunday I cook for my family.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "dělat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I want to do exercise today."
+    },
+    {
+      "traduccion": "jít ven / odejít",
+      "categoria": "Sloveso",
+      "ejemplo_es": "You must leave before eight."
+    },
+    {
+      "traduccion": "začít / začínat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "We are going to start the lesson."
+    },
+    {
+      "traduccion": "rutina",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I follow a strict routine every day.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "diář / harmonogram",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I note down my tasks in the planner.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "týden",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "This week I have a lot of work.",
+      "genero": "ženský"
+    }
+  ],
+  "glosario_extra": {
+    "clase": {
+      "traduccion": "hodina / třída"
+    }
+  },
+  "frases": [
+    {
+      "es": "It is exactly one o'clock.",
+      "es_alt": [
+        "It is one o'clock sharp."
+      ],
+      "nota": "Použijte 'Es la una' pro 1:00.",
+      "nativa_es": "It's one on the dot."
+    },
+    {
+      "es": "It is half past two.",
+      "es_alt": [
+        "It is two thirty."
+      ],
+      "nota": "Použijte 'y media' pro 30 minut po."
+    },
+    {
+      "es": "It is quarter past four.",
+      "es_alt": [
+        "It is four fifteen."
+      ],
+      "nota": "Použijte 'y cuarto' pro 15 minut po."
+    },
+    {
+      "es": "It is ten to six.",
+      "es_alt": [
+        "It is five fifty."
+      ],
+      "nota": "Použijte 'menos' pro odečtení minut od následující hodiny."
+    },
+    {
+      "es": "The clock shows eight o'clock.",
+      "es_alt": [
+        "The clock strikes eight."
+      ],
+      "nota": "Marcar znamená ukazovat nebo odměřovat čas."
+    },
+    {
+      "es": "On Monday I have an important meeting.",
+      "es_alt": [
+        "I have an important meeting on Monday."
+      ],
+      "nota": "Použijte 'el' před dny v týdnu ve významu 'v [den]'.",
+      "nativa_es": "I've got a meeting on Monday."
+    },
+    {
+      "es": "On Tuesdays I go out with my colleagues.",
+      "es_alt": [
+        "I go out with my coworkers on Tuesdays."
+      ],
+      "nota": "Použijte množné číslo 'los' k označení pravidelných dnů."
+    },
+    {
+      "es": "On Wednesday I rest in the afternoon.",
+      "es_alt": [
+        "I rest on Wednesday afternoon."
+      ],
+      "nota": "Miércoles se v množném čísle nemění."
+    },
+    {
+      "es": "On Thursday I study at the library.",
+      "es_alt": [
+        "I study at the library on Thursdays."
+      ],
+      "nota": "Popis pravidelných týdenních návyků."
+    },
+    {
+      "es": "The work week ends on Friday.",
+      "es_alt": [
+        "The working week finishes on Friday."
+      ],
+      "nota": "Terminar znamená skončit nebo ukončit.",
+      "nativa_es": "Finally the week ends on Friday."
+    },
+    {
+      "es": "I do exercise early in the morning.",
+      "es_alt": [
+        "I work out early in the morning."
+      ],
+      "nota": "První osoba jednotného čísla slovesa hacer je 'hago'.",
+      "nativa_es": "I work out early."
+    },
+    {
+      "es": "I start working at nine.",
+      "es_alt": [
+        "I begin work at nine o'clock."
+      ],
+      "nota": "Empezar je sloveso s kmenovou změnou e->ie.",
+      "nativa_es": "I start grafting at nine."
+    },
+    {
+      "es": "I leave the office at six.",
+      "es_alt": [
+        "I exit the office at six."
+      ],
+      "nota": "Salir je v první osobě nepravidelné: 'salgo'.",
+      "nativa_es": "I fly out of the office."
+    },
+    {
+      "es": "I follow my daily routine with the planner.",
+      "es_alt": [
+        "I stick to my daily routine using the planner."
+      ],
+      "nota": "Seguir je další sloveso s kmenovou změnou."
+    },
+    {
+      "es": "On Saturday and Sunday I rest at home.",
+      "es_alt": [
+        "I rest at home on Saturdays and Sundays."
+      ],
+      "nota": "Dny víkendu vyžadují mužský rod členů.",
+      "nativa_es": "I chill at home for the weekend."
+    },
+    {
+      "es": "I organize my week in the planner.",
+      "es_alt": [
+        "I plan my week using my schedule."
+      ],
+      "nota": "Organizar je pravidelné sloveso zakončené na -ar."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro yo ('já dělám')",
+      "solucion_es": "I do exercise in the morning.",
+      "nota_gramatical": "Hacer je v první osobě jednotného čísla nepravidelné."
+    },
+    {
+      "prompt": "Časuj pro tú ('ty začínáš')",
+      "solucion_es": "You start working very early.",
+      "nota_gramatical": "Kmenová změna e -> ie v tvarech pro tú."
+    },
+    {
+      "prompt": "Časuj pro él ('on odchází')",
+      "solucion_es": "He leaves the office at six.",
+      "nota_gramatical": "Salir je ve třetí osobě jednotného čísla pravidelné."
+    },
+    {
+      "prompt": "Časuj pro nosotros ('my začínáme')",
+      "solucion_es": "We start the project on Monday.",
+      "nota_gramatical": "Nosotros nemá u sloves na -ar kmenovou změnu."
+    },
+    {
+      "prompt": "Časuj pro ellos ('oni jdou ven')",
+      "solucion_es": "They go out with their friends on Fridays.",
+      "nota_gramatical": "Pravidelná koncovka třetí osoby množného čísla pro slovesa na -ir."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte podmět z 'yo' na 'nosotros'.",
+      "solucion_es": "We start working early.",
+      "nota_gramatical": "Tvar slovesa empezar pro první osobu množného čísla.",
+      "version_nativa_es": "We start grafting early."
+    },
+    {
+      "etiqueta": "1. osoba → 2. osoba",
+      "orden": "Změňte podmět z 'yo' na 'tú'.",
+      "solucion_es": "You leave the house at eight.",
+      "nota_gramatical": "Tvar slovesa salir pro druhou osobu jednotného čísla.",
+      "version_nativa_es": "You head out at eight."
+    },
+    {
+      "etiqueta": "Jednotlivý den → Pravidelný zvyk",
+      "orden": "Změňte z jednotného úterý na množné úterky.",
+      "solucion_es": "I do exercise on Tuesdays.",
+      "nota_gramatical": "Martes zůstává beze změny; člen se mění z el na los."
+    },
+    {
+      "etiqueta": "Nahradit den",
+      "orden": "Změňte den z pondělí na středu.",
+      "solucion_es": "On Wednesday I have a meeting.",
+      "nota_gramatical": "Miércoles nahrazuje lunes."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "I start work",
+          "pista_es": "empezar (yo)"
+        },
+        {
+          "prompt_es": "You start work",
+          "pista_es": "empezar (tú)"
+        },
+        {
+          "prompt_es": "We start work",
+          "pista_es": "empezar (nosotros)"
+        },
+        {
+          "prompt_es": "They start work",
+          "pista_es": "empezar (ellos)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Mluvení o denní rutině a harmonogramu s kolegou.",
+    "ejemplo_nativo_es": "I start work at half past eight and I leave late on Tuesdays.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Uveďte, v kolik hodin začínáte pracovat"
+      },
+      {
+        "id": "m2",
+        "texto": "Zmiňte svou rutinu v konkrétní den"
+      },
+      {
+        "id": "m3",
+        "texto": "Řekněte, kdy odcházíte z kanceláře"
+      }
+    ]
+  }
+}

@@ -1,0 +1,723 @@
+{
+  "id": "es-u29",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 29: Affirmative Imperative & Giving Advice",
+  "titulo_i18n": {
+    "en": "Unit 29: Affirmative Imperative & Giving Advice",
+    "es": "Unidad 29: Imperativo Afirmativo y Dar Consejos",
+    "fr": "Unité 29 : Impératif affirmatif et conseils",
+    "cs": "Jednotka 29: Afirmativní imperativ a udílení rad"
+  },
+  "descripcion": "Master friendly commands with tú and usted to give directions, instructions, and advice.",
+  "descripcion_i18n": {
+    "en": "Master friendly commands with tú and usted to give directions, instructions, and advice.",
+    "es": "Domina mandatos amistosos con tú y usted para dar instrucciones y consejos.",
+    "fr": "Maîtrisez les ordres amicaux avec tú et usted pour donner des instructions et des conseils.",
+    "cs": "Zvládněte přátelské rozkazy s tú a usted pro udílení pokynů a rad."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Use the affirmative imperative to give direct orders or advice. For 'tú', irregular forms like ven, haz, pon, di, and standard -ar/-er/-ir endings for 'usted' are essential.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Block 1: Direct 'tú' irregular commands",
+        "formula": "Ven / Haz / Pon / Di (irregular tú imperative forms)",
+        "ejemplos": [
+          "Ven aquí ahora mismo. (Come here right now.)",
+          "Haz el informe completo. (Do the complete report.)"
+        ],
+        "excepcion": "These specific irregular verbs do not follow the standard present tense mapping for tú."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Block 2: 'Usted' formal polite commands",
+        "formula": "Invert endings (-e for -ar verbs, -a for -er/-ir verbs)",
+        "ejemplos": [
+          "Escuche la grabación atentamente. (Listen to the recording carefully.)",
+          "Siga las instrucciones del manual. (Follow the instructions in the manual.)"
+        ],
+        "excepcion": "Stem-changing verbs maintain their vowel modifications in the polite form."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Block 3: Combining commands with location and advice",
+        "formula": "Command + prepositional phrase or adverbial connector",
+        "ejemplos": [
+          "Cruza la calle con cuidado. (Cross the street carefully.)",
+          "Tuerce a la derecha inmediatamente. (Turn right immediately.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "primero",
+        "funcion": "to sequence initial actions",
+        "uso": "Primero, escucha la explicación."
+      },
+      {
+        "palabra": "luego",
+        "funcion": "to indicate subsequent steps",
+        "uso": "Luego, haz el ejercicio."
+      },
+      {
+        "palabra": "finalmente",
+        "funcion": "to conclude a series of instructions",
+        "uso": "Finalmente, pon el documento aquí."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "hacer",
+      "traduccion": "to do / to make",
+      "tiempo": "Present Imperative",
+      "formas": [
+        {
+          "persona": "tú (you informal)",
+          "forma": "haz",
+          "ejemplo": "Haz el informe antes de salir.",
+          "ejemplo_es": "Do the report before leaving."
+        },
+        {
+          "persona": "usted (you formal)",
+          "forma": "haga",
+          "ejemplo": "Haga el informe con calma.",
+          "ejemplo_es": "Do the report calmly."
+        }
+      ]
+    },
+    {
+      "infinitivo": "seguir",
+      "traduccion": "to follow / to continue",
+      "tiempo": "Present Imperative",
+      "formas": [
+        {
+          "persona": "tú (you informal)",
+          "forma": "sigue",
+          "ejemplo": "Sigue el camino principal.",
+          "ejemplo_es": "Follow the main path."
+        },
+        {
+          "persona": "usted (you formal)",
+          "forma": "siga",
+          "ejemplo": "Siga por esta calle.",
+          "ejemplo_es": "Follow along this street."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "primero",
+      "traduccion": "first",
+      "ipa": "/priˈme.ɾo/",
+      "aprox": "pree-MEH-ro",
+      "categoria": "Conector",
+      "genero": "masculino",
+      "plural": "primeros",
+      "ejemplo": "Necesito leer primero este documento importante.",
+      "ejemplo_es": "I need to read this important document first."
+    },
+    {
+      "palabra": "luego",
+      "traduccion": "then / later",
+      "ipa": "/ˈlwe.ɣo/",
+      "aprox": "LWEH-go",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a terminar luego todo el trabajo pendiente.",
+      "ejemplo_es": "I am going to finish all the pending work later."
+    },
+    {
+      "palabra": "instrucción",
+      "traduccion": "instruction",
+      "ipa": "/ins.tɾukˈsjon/",
+      "aprox": "eens-trook-SYON",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "instrucciones",
+      "ejemplo": "Debes leer bien cada instrucción del examen.",
+      "ejemplo_es": "You must read each test instruction well."
+    },
+    {
+      "palabra": "consejo",
+      "traduccion": "advice",
+      "ipa": "/konˈse.xo/",
+      "aprox": "kon-SEH-ho",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "consejos",
+      "ejemplo": "Quiero pedir un buen consejo profesional.",
+      "ejemplo_es": "I want to ask for good professional advice."
+    },
+    {
+      "palabra": "cuidado",
+      "traduccion": "care / caution",
+      "ipa": "/kwiˈda.ðo/",
+      "aprox": "kwee-DAH-do",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cuidados",
+      "ejemplo": "Debes tener mucho cuidado al conducir.",
+      "ejemplo_es": "You must be very careful when driving."
+    },
+    {
+      "palabra": "derecha",
+      "traduccion": "right (direction)",
+      "ipa": "/deˈɾe.tʃa/",
+      "aprox": "deh-REH-chah",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "derechas",
+      "ejemplo": "Debes girar siempre hacia la mano derecha.",
+      "ejemplo_es": "You must always turn toward the right hand."
+    },
+    {
+      "palabra": "izquierda",
+      "traduccion": "left",
+      "ipa": "/isˈkjeɾ.da/",
+      "aprox": "ees-KYER-dah",
+      "categoria": "Adjetivo",
+      "genero": "femenino",
+      "plural": "izquierdas",
+      "ejemplo": "Puedes mirar hacia la zona izquierda.",
+      "ejemplo_es": "You can look toward the left area."
+    },
+    {
+      "palabra": "destino",
+      "traduccion": "destination",
+      "ipa": "/desˈti.no/",
+      "aprox": "des-TEE-no",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "destinos",
+      "ejemplo": "Quiero alcanzar pronto nuestro destino final.",
+      "ejemplo_es": "I want to reach our final destination soon."
+    },
+    {
+      "palabra": "atención",
+      "traduccion": "attention",
+      "ipa": "/a.tenˈsjon/",
+      "aprox": "ah-ten-SYON",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "atenciones",
+      "ejemplo": "Debes prestar siempre atención al profesor.",
+      "ejemplo_es": "I must always pay attention to the teacher."
+    },
+    {
+      "palabra": "directo",
+      "traduccion": "direct",
+      "ipa": "/diˈɾek.to/",
+      "aprox": "dee-REK-to",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "directos",
+      "ejemplo": "Prefiero tomar un vuelo directo a Madrid.",
+      "ejemplo_es": "I prefer to take a direct flight to Madrid."
+    },
+    {
+      "palabra": "atento",
+      "traduccion": "attentive / polite",
+      "ipa": "/aˈten.to/",
+      "aprox": "ah-TEN-to",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "atentos",
+      "ejemplo": "Debes permanecer atento durante la clase.",
+      "ejemplo_es": "You must remain attentive during the class."
+    },
+    {
+      "palabra": "paciente",
+      "traduccion": "patient",
+      "ipa": "/paˈsjen.te/",
+      "aprox": "pah-SYEN-te",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "pacientes",
+      "ejemplo": "Debes ser paciente con este proceso lento.",
+      "ejemplo_es": "You must be patient with this slow process."
+    },
+    {
+      "palabra": "seguro",
+      "traduccion": "safe / sure",
+      "ipa": "/seˈɣu.ɾo/",
+      "aprox": "seh-GOO-ro",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "seguros",
+      "ejemplo": "Busco un lugar seguro para estacionar.",
+      "ejemplo_es": "I am looking for a safe place to park."
+    },
+    {
+      "palabra": "breve",
+      "traduccion": "brief",
+      "ipa": "/ˈbɾe.βe/",
+      "aprox": "BREH-veh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "breves",
+      "ejemplo": "Voy a hacer un discurso breve hoy.",
+      "ejemplo_es": "I am going to make a brief speech today."
+    },
+    {
+      "palabra": "constante",
+      "traduccion": "constant",
+      "ipa": "/konsˈtan.te/",
+      "aprox": "kons-TAHN-te",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "constantes",
+      "ejemplo": "Mantengo un ritmo constante al correr.",
+      "ejemplo_es": "I maintain a constant rhythm when running."
+    }
+  ],
+  "glosario_extra": {
+    "momento": {
+      "traduccion": "moment",
+      "ipa": "/moˈmen.to/",
+      "aprox": "moh-MEN-to"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Ven aquí primero.",
+      "es": "Come here first.",
+      "es_alt": [
+        "Come over here first."
+      ],
+      "nota": "Using the irregular imperative 'ven' with 'primero'.",
+      "nativa": "Ven para acá primero.",
+      "nativa_es": "Come over here first."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Haz el trabajo luego.",
+      "es": "Do the work later.",
+      "es_alt": [
+        "Complete the work later."
+      ],
+      "nota": "Using 'haz' (irregular tú command) with 'luego'.",
+      "nativa": "Haz la tarea luego.",
+      "nativa_es": "Do the homework later."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Pon atención al consejo.",
+      "es": "Pay attention to the advice.",
+      "es_alt": [
+        "Pay heed to the advice."
+      ],
+      "nota": "Using 'pon' (irregular tú command) and 'consejo'.",
+      "nativa": "Pon mucha atención al consejo.",
+      "nativa_es": "Pay close attention to the advice."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Di la instrucción clara.",
+      "es": "Say the clear instruction.",
+      "es_alt": [
+        "Tell the clear instruction."
+      ],
+      "nota": "Using 'di' (irregular tú command) and 'instrucción'.",
+      "nativa": "Di la instrucción en voz alta.",
+      "nativa_es": "Say the instruction out loud."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Sigue el camino seguro.",
+      "es": "Follow the safe path.",
+      "es_alt": [
+        "Follow the safe route."
+      ],
+      "nota": "Using 'sigue' (tú command) and 'seguro'.",
+      "nativa": "Sigue por el camino seguro.",
+      "nativa_es": "Follow along the safe path."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Escuche la instrucción con atención.",
+      "es": "Listen to the instruction carefully.",
+      "es_alt": [
+        "Listen attentively to the instruction."
+      ],
+      "nota": "Formal usted command with 'escuche'.",
+      "nativa": "Escuche la instrucción con mucho cuidado.",
+      "nativa_es": "Listen to the instruction very carefully."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Siga el mapa directo.",
+      "es": "Follow the direct map.",
+      "es_alt": [
+        "Follow the direct route on the map."
+      ],
+      "nota": "Formal usted command with 'siga'.",
+      "nativa": "Siga las indicaciones del mapa.",
+      "nativa_es": "Follow the map's directions."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Haga el destino más cercano.",
+      "es": "Make the destination closer.",
+      "es_alt": [
+        "Make your destination closer."
+      ],
+      "nota": "Formal usted command with 'haga'.",
+      "nativa": "Haga una parada en el destino.",
+      "nativa_es": "Make a stop at the destination."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sea paciente y atento.",
+      "es": "Be patient and attentive.",
+      "es_alt": [
+        "Be patient and polite."
+      ],
+      "nota": "Formal command of ser ('sea') with adjectives.",
+      "nativa": "Sea muy paciente con todo.",
+      "nativa_es": "Be very patient with everything."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tenga cuidado en la esquina.",
+      "es": "Be careful at the corner.",
+      "es_alt": [
+        "Watch out at the corner."
+      ],
+      "nota": "Formal usted command using 'tenga'.",
+      "nativa": "Tenga mucho cuidado al doblar la esquina.",
+      "nativa_es": "Be very careful when turning the corner."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Gira a la derecha en la calle.",
+      "es": "Turn right on the street.",
+      "es_alt": [
+        "Turn right down the street."
+      ],
+      "nota": "Combining direction 'derecha' and 'calle'.",
+      "nativa": "Gira a la derecha en esta calle.",
+      "nativa_es": "Turn right on this street."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cruza hacia la izquierda con cuidado.",
+      "es": "Cross to the left carefully.",
+      "es_alt": [
+        "Cross over to the left with caution."
+      ],
+      "nota": "Using 'izquierda', 'cuidado' and imperative.",
+      "nativa": "Cruza hacia la izquierda con mucho cuidado.",
+      "nativa_es": "Cross over to the left very carefully."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mantén un ritmo constante y tranquilo.",
+      "es": "Maintain a constant and calm rhythm.",
+      "es_alt": [
+        "Keep a steady and calm pace."
+      ],
+      "nota": "Irregular tú command 'mantén' with adjectives.",
+      "nativa": "Mantén siempre un ritmo tranquilo.",
+      "nativa_es": "Always keep a calm pace."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Busca el mapa breve.",
+      "es": "Look for the brief map.",
+      "es_alt": [
+        "Find the brief map."
+      ],
+      "nota": "Using regular tú command 'busca'.",
+      "nativa": "Busca un mapa breve del lugar.",
+      "nativa_es": "Look for a brief map of the place."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Guarda el secreto con atención.",
+      "es": "Keep the secret attentively.",
+      "es_alt": [
+        "Keep the secret carefully."
+      ],
+      "nota": "Combining 'secreto' and 'atención'.",
+      "nativa": "Guarda muy bien este secreto.",
+      "nativa_es": "Keep this secret very well."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Llega al destino seguro.",
+      "es": "Arrive at the safe destination.",
+      "es_alt": [
+        "Reach the safe destination."
+      ],
+      "nota": "Combining 'destino' and 'seguro'.",
+      "nativa": "Llega pronto al destino seguro.",
+      "nativa_es": "Arrive soon at the safe destination."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para tú (to do / make)",
+      "frase_con_hueco": "___ el trabajo antes de salir.",
+      "infinitivo": "hacer",
+      "palabra_objetivo": "Haz",
+      "solucion": "Haz el trabajo antes de salir.",
+      "solucion_es": "Do the work before leaving.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular imperative form for tú."
+    },
+    {
+      "prompt": "Conjuga para usted (to listen)",
+      "frase_con_hueco": "___ la instrucción con atención.",
+      "infinitivo": "escuchar",
+      "palabra_objetivo": "Escuche",
+      "solucion": "Escuche la instrucción con atención.",
+      "solucion_es": "Listen to the instruction carefully.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Formal polite imperative for usted."
+    },
+    {
+      "prompt": "Conjuga para tú (to follow)",
+      "frase_con_hueco": "___ el camino seguro.",
+      "infinitivo": "seguir",
+      "palabra_objetivo": "Sigue",
+      "solucion": "Sigue el camino seguro.",
+      "solucion_es": "Follow the safe path.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Affirmative imperative for tú with stem change."
+    },
+    {
+      "prompt": "Conjuga para usted (to follow)",
+      "frase_con_hueco": "___ por esta calle.",
+      "infinitivo": "seguir",
+      "palabra_objetivo": "Siga",
+      "solucion": "Siga por esta calle.",
+      "solucion_es": "Follow along this street.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Formal polite command for usted."
+    },
+    {
+      "prompt": "Conjuga para tú (to come)",
+      "frase_con_hueco": "___ aquí primero.",
+      "infinitivo": "venir",
+      "palabra_objetivo": "Ven",
+      "solucion": "Ven aquí primero.",
+      "solucion_es": "Come here first.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular short imperative form for tú."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Haz el trabajo.",
+      "orden": "Change to formal usted command.",
+      "etiqueta": "Tú → Usted",
+      "solucion": "Haga el trabajo.",
+      "solucion_es": "Do the work.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switching from informal tú ('haz') to formal usted ('haga').",
+      "version_nativa": "Haga el trabajo con calma.",
+      "version_nativa_es": "Do the work calmly."
+    },
+    {
+      "base": "Sigue el camino.",
+      "orden": "Change to formal usted command.",
+      "etiqueta": "Tú → Usted",
+      "solucion": "Siga el camino.",
+      "solucion_es": "Follow the path.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switching from tú ('sigue') to usted ('siga').",
+      "version_nativa": "Siga por este camino.",
+      "version_nativa_es": "Follow along this path."
+    },
+    {
+      "base": "Escucha la instrucción.",
+      "orden": "Change to formal usted command.",
+      "etiqueta": "Tú → Usted",
+      "solucion": "Escuche la instrucción.",
+      "solucion_es": "Listen to the instruction.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switching from tú ('escucha') to usted ('escuche').",
+      "version_nativa": "Escuche bien la instrucción.",
+      "version_nativa_es": "Listen well to the instruction."
+    },
+    {
+      "base": "Ven aquí.",
+      "orden": "Change to formal usted command.",
+      "etiqueta": "Tú → Usted",
+      "solucion": "Venga aquí.",
+      "solucion_es": "Come here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switching irregular tú ('ven') to usted ('venga').",
+      "version_nativa": "Venga para acá.",
+      "version_nativa_es": "Come over here."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Come here first (tú)",
+          "pista_es": "Use irregular ven",
+          "solucion": "Ven aquí primero.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Ven para acá primero.",
+          "version_nativa_es": "Come over here first."
+        },
+        {
+          "prompt_es": "Listen to the instruction (usted)",
+          "pista_es": "Use formal escuche",
+          "solucion": "Escuche la instrucción.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Escuche bien la instrucción.",
+          "version_nativa_es": "Listen well to the instruction."
+        },
+        {
+          "prompt_es": "Do the work later (tú)",
+          "pista_es": "Use irregular haz",
+          "solucion": "Haz el trabajo luego.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Haz la tarea luego.",
+          "version_nativa_es": "Haz la tarea luego."
+        },
+        {
+          "prompt_es": "Follow the safe path (usted)",
+          "pista_es": "Use formal siga",
+          "solucion": "Siga el camino seguro.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Siga por el camino seguro.",
+          "version_nativa_es": "Follow along the safe path."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Asking for and giving directions on the street using commands and advice.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask for directions to the corner.",
+        "keywords": [
+          "esquina",
+          "calle"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Give an instruction to turn right.",
+        "keywords": [
+          "derecha",
+          "sigue"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Provide safety advice.",
+        "keywords": [
+          "cuidado",
+          "seguro"
+        ]
+      }
+    ],
+    "pregunta_inicial": "Disculpe, ¿dónde está la esquina?",
+    "turnos_locales": [
+      "Siga por esta calle.",
+      "Gire a la derecha en el semáforo.",
+      "Tenga mucho cuidado al cruzar."
+    ],
+    "ejemplo_nativo": "Siga por esta calle y gire a la derecha en la esquina con mucho cuidado.",
+    "ejemplo_nativo_es": "Follow along this street and turn right at the corner with great care."
+  },
+  "nodos": [
+    {
+      "id": "es-u29-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u29-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u29-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u29-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u29-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Asking for and giving directions on the street using commands and advice.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask for directions to the corner.",
+            "keywords": [
+              "esquina",
+              "calle"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Give an instruction to turn right.",
+            "keywords": [
+              "derecha",
+              "sigue"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Provide safety advice.",
+            "keywords": [
+              "cuidado",
+              "seguro"
+            ]
+          }
+        ],
+        "pregunta_inicial": "Disculpe, ¿dónde está la esquina?",
+        "turnos_locales": [
+          "Siga por esta calle.",
+          "Gire a la derecha en el semáforo.",
+          "Tenga mucho cuidado al cruzar."
+        ],
+        "ejemplo_nativo": "Siga por esta calle y gire a la derecha en la esquina con mucho cuidado.",
+        "ejemplo_nativo_es": "Follow along this street and turn right at the corner with great care."
+      }
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "id": "es-u22",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 22: Direct Object Pronouns (lo, la, los, las)",
+  "titulo_i18n": {
+    "en": "Unit 22: Direct Object Pronouns (lo, la, los, las)",
+    "es": "Unidad 22: Pronombres de Objeto Directo (lo, la, los, las)",
+    "fr": "Unité 22 : Pronoms d'objet direct (lo, la, los, las)",
+    "cs": "Jednotka 22: Zájmena přímého předmětu (lo, la, los, las)"
+  },
+  "descripcion": "Master direct object pronouns to replace nouns and avoid repetition.",
+  "descripcion_i18n": {
+    "en": "Master direct object pronouns to replace nouns and avoid repetition.",
+    "es": "Domina los pronombres de objeto directo para sustituir nombres y evitar repeticiones.",
+    "fr": "Maîtrisez les pronoms d'objet direct pour remplacer les noms et éviter les répétitions.",
+    "cs": "Zvládněte zájmena přímého předmětu k nahrazení podstatných jmen a zamezení opakování."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Direct object pronouns (lo, la, los, las) replace the noun that receives the action directly. They normally go immediately before the conjugated verb, or they can be attached directly to the end of an infinitive.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Placing pronouns before conjugated verbs",
+        "formula": "Pronoun (lo/la) + Conjugated Verb",
+        "ejemplos": [
+          "Lo veo ahora. (I see it now.)",
+          "La compro mañana. (I buy it tomorrow.)"
+        ],
+        "excepcion": "Never place the pronoun after a standard conjugated verb."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Plural direct object pronouns (los, las)",
+        "formula": "Pronoun (los/las) + Conjugated Verb",
+        "ejemplos": [
+          "Los busco en la tienda. (I look for them in the store.)",
+          "Las entiendo perfectamente. (I understand them perfectly.)"
+        ],
+        "excepcion": "Gender and number must match the noun they replace."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Attaching pronouns to infinitives",
+        "formula": "Infinitive + Pronoun (ver-lo, comprar-la)",
+        "ejemplos": [
+          "Quiero comprarlo hoy. (I want to buy it today.)",
+          "Necesito buscarla mañana. (I need to look for her tomorrow.)"
+        ],
+        "excepcion": "You can also place the pronoun before the modal verb: Lo quiero comprar."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ahora",
+        "funcion": "Indicates present moment",
+        "uso": "Lo veo ahora mismo."
+      },
+      {
+        "palabra": "mañana",
+        "funcion": "Indicates future time",
+        "uso": "La compro mañana."
+      },
+      {
+        "palabra": "siempre",
+        "funcion": "Indicates frequency",
+        "uso": "Los busco siempre aquí."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "ver",
+      "traduccion": "to see",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "veo",
+          "ejemplo": "Lo veo en la calle.",
+          "ejemplo_es": "I see it on the street."
+        },
+        {
+          "persona": "tú",
+          "forma": "ves",
+          "ejemplo": "Lo ves en la calle.",
+          "ejemplo_es": "You see it on the street."
+        },
+        {
+          "persona": "él / ella",
+          "forma": "ve",
+          "ejemplo": "Lo ve en la calle.",
+          "ejemplo_es": "He sees it on the street."
+        },
+        {
+          "persona": "nosotros",
+          "forma": "vemos",
+          "ejemplo": "Lo vemos en la calle.",
+          "ejemplo_es": "We see it on the street."
+        },
+        {
+          "persona": "vosotros",
+          "forma": "veis",
+          "ejemplo": "Lo veis en la calle.",
+          "ejemplo_es": "You all see it on the street."
+        },
+        {
+          "persona": "ellos / ellas",
+          "forma": "ven",
+          "ejemplo": "Lo ven en la calle.",
+          "ejemplo_es": "They see it on the street."
+        }
+      ]
+    },
+    {
+      "infinitivo": "comprar",
+      "traduccion": "to buy",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "compro",
+          "ejemplo": "La compro en la tienda.",
+          "ejemplo_es": "I buy it in the store."
+        },
+        {
+          "persona": "tú",
+          "forma": "compras",
+          "ejemplo": "La compras en la tienda.",
+          "ejemplo_es": "You buy it in the store."
+        },
+        {
+          "persona": "él / ella",
+          "forma": "compra",
+          "ejemplo": "La compra en la tienda.",
+          "ejemplo_es": "He buys it in the store."
+        },
+        {
+          "persona": "nosotros",
+          "forma": "compramos",
+          "ejemplo": "La compramos en la tienda.",
+          "ejemplo_es": "We buy it in the store."
+        },
+        {
+          "persona": "vosotros",
+          "forma": "compráis",
+          "ejemplo": "La compráis en la tienda.",
+          "ejemplo_es": "You all buy it in the store."
+        },
+        {
+          "persona": "ellos / ellas",
+          "forma": "compran",
+          "ejemplo": "La compran en la tienda.",
+          "ejemplo_es": "They buy it in the store."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "mochila",
+      "traduccion": "backpack",
+      "ipa": "/moˈtʃi.la/",
+      "aprox": "moh-CHEE-lah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mochilas",
+      "ejemplo": "Llevo una mochila.",
+      "ejemplo_es": "I carry a backpack."
+    },
+    {
+      "palabra": "tarjeta",
+      "traduccion": "card",
+      "ipa": "/taɾˈxe.ta/",
+      "aprox": "tar-HEH-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tarjetas",
+      "ejemplo": "Tengo una tarjeta.",
+      "ejemplo_es": "I have a card."
+    },
+    {
+      "palabra": "dinero",
+      "traduccion": "money",
+      "ipa": "/diˈne.ɾo/",
+      "aprox": "dee-NEH-roh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Busco dinero.",
+      "ejemplo_es": "I look for money."
+    },
+    {
+      "palabra": "paquete",
+      "traduccion": "package",
+      "ipa": "/paˈke.te/",
+      "aprox": "pah-KEH-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paquetes",
+      "ejemplo": "Compro un paquete.",
+      "ejemplo_es": "I buy a package."
+    },
+    {
+      "palabra": "llave",
+      "traduccion": "key",
+      "ipa": "/ˈʎa.βe/",
+      "aprox": "LYAH-veh",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "llaves",
+      "ejemplo": "Busco la llave.",
+      "ejemplo_es": "I look for the key."
+    },
+    {
+      "palabra": "necesitar",
+      "traduccion": "to need",
+      "ipa": "/ne.se.siˈtaɾ/",
+      "aprox": "neh-seh-see-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a necesitar ayuda con esto.",
+      "ejemplo_es": "I am going to need help with this."
+    },
+    {
+      "palabra": "buscar",
+      "traduccion": "to look for",
+      "ipa": "/busˈkaɾ/",
+      "aprox": "boos-KAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a buscar trabajo.",
+      "ejemplo_es": "I am going to look for work."
+    },
+    {
+      "palabra": "entender",
+      "traduccion": "to understand",
+      "ipa": "/en.tenˈdeɾ/",
+      "aprox": "ehn-tehn-DEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Empiezo a entender todo.",
+      "ejemplo_es": "I begin to understand everything."
+    },
+    {
+      "palabra": "rápido",
+      "traduccion": "fast",
+      "ipa": "/ˈra.pi.ðo/",
+      "aprox": "RAH-pee-doh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "rápidos",
+      "ejemplo": "Veo un tren rápido.",
+      "ejemplo_es": "I see a fast train."
+    },
+    {
+      "palabra": "difícil",
+      "traduccion": "difficult",
+      "ipa": "/diˈfi.θil/",
+      "aprox": "dee-FEE-thil",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "difíciles",
+      "ejemplo": "Veo un ejercicio difícil.",
+      "ejemplo_es": "I see a difficult exercise."
+    },
+    {
+      "palabra": "archivador",
+      "traduccion": "file cabinet / binder",
+      "ipa": "/aɾtʃiβaˈðoɾ/",
+      "aprox": "ar-chi-va-DOR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "archivadores",
+      "ejemplo": "Debes organizar el archivador antes de que llegue el director.",
+      "ejemplo_es": "Debes organizar el archivador antes de que llegue el director."
+    },
+    {
+      "palabra": "perforadora",
+      "traduccion": "hole puncher",
+      "ipa": "/peɾfoɾaˈdoɾa/",
+      "aprox": "per-fo-ra-DO-ra",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "perforadoras",
+      "ejemplo": "Voy a usar la perforadora para preparar estos informes.",
+      "ejemplo_es": "Voy a usar la perforadora para preparar estos informes."
+    },
+    {
+      "palabra": "grapadora",
+      "traduccion": "stapler",
+      "ipa": "/ɡɾapaˈdoɾa/",
+      "aprox": "gra-pa-DO-ra",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "grapadoras",
+      "ejemplo": "Puedes encontrar la grapadora encima del escritorio.",
+      "ejemplo_es": "Puedes encontrar la grapadora encima del escritorio."
+    },
+    {
+      "palabra": "fotocopiar",
+      "traduccion": "to photocopy",
+      "ipa": "/fotoβoˈpi.aɾ/",
+      "aprox": "fo-to-co-piar",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito fotocopiar todos los contratos esta misma tarde.",
+      "ejemplo_es": "Necesito fotocopiar todos los contratos esta misma tarde."
+    },
+    {
+      "palabra": "etiquetar",
+      "traduccion": "to label",
+      "ipa": "/etiketaɾ/",
+      "aprox": "e-ti-ke-TAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes etiquetar los frascos antes de guardarlos en el estante.",
+      "ejemplo_es": "Debes etiquetar los frascos antes de guardarlos en el estante."
+    },
+    {
+      "palabra": "archivar",
+      "traduccion": "to file",
+      "ipa": "/aɾtʃiˈvaɾ/",
+      "aprox": "ar-chi-VAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a archivar los documentos fiscales mañana por la mañana.",
+      "ejemplo_es": "Voy a archivar los documentos fiscales mañana por la mañana."
+    },
+    {
+      "palabra": "simultáneamente",
+      "traduccion": "simultaneously",
+      "ipa": "/simultaˈneamente/",
+      "aprox": "si-mul-ta-ne-a-MEN-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El sistema procesa los pagos simultáneamente para evitar errores.",
+      "ejemplo_es": "El sistema procesa los pagos simultáneamente para evitar errores."
+    },
+    {
+      "palabra": "paulatinamente",
+      "traduccion": "gradually",
+      "ipa": "/pawlatiˈnaɾmente/",
+      "aprox": "pau-la-ti-na-MEN-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debemos actualizar los manuales paulatinamente cada mes.",
+      "ejemplo_es": "Debemos actualizar los manuales paulatinamente cada mes."
+    },
+    {
+      "palabra": "rigurosamente",
+      "traduccion": "rigorously",
+      "ipa": "/riɣuˈɾosamente/",
+      "aprox": "ri-gu-ro-sa-MEN-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tienes que revisar los presupuestos rigurosamente esta semana.",
+      "ejemplo_es": "Tienes que revisar los presupuestos rigurosamente esta semana."
+    },
+    {
+      "palabra": "inmediatamente",
+      "traduccion": "immediately",
+      "ipa": "/inmeˈdjatamente/",
+      "aprox": "in-me-dja-ta-MEN-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a enviar el informe financiero inmediatamente después de terminarlo.",
+      "ejemplo_es": "Voy a enviar el informe financiero inmediatamente después de terminarlo."
+    }
+  ],
+  "glosario_extra": {
+    "pan": {
+      "traduccion": "bread",
+      "ipa": "/pan/",
+      "aprox": "pahn"
+    },
+    "trabajo": {
+      "traduccion": "work",
+      "ipa": "/tɾaˈβa.xo/",
+      "aprox": "trah-BAH-hoh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Lo veo ahora.",
+      "es": "I see it now.",
+      "es_alt": [
+        "I see him now."
+      ],
+      "nota": "Using direct object pronoun 'lo' before 'veo'",
+      "nativa": "Lo veo ya mismo.",
+      "nativa_es": "I see it right now."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La compro mañana.",
+      "es": "I buy it tomorrow.",
+      "es_alt": [
+        "I am buying it tomorrow."
+      ],
+      "nota": "Feminine direct object pronoun 'la'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Lo busco en la calle.",
+      "es": "I look for it on the street.",
+      "es_alt": [
+        "I search for it on the street."
+      ],
+      "nota": "Combining 'lo' with 'busco'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La entiendo siempre.",
+      "es": "I always understand her.",
+      "es_alt": [
+        "I always understand it."
+      ],
+      "nota": "Using 'la' with 'entiendo'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Lo veo en la tienda.",
+      "es": "I see it in the store.",
+      "es_alt": [
+        "I see him in the shop."
+      ],
+      "nota": "Basic masculine singular pronoun placement",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Los busco en la tienda.",
+      "es": "I look for them in the store.",
+      "es_alt": [
+        "I search for them in the shop."
+      ],
+      "nota": "Plural masculine direct object pronoun 'los'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Las entiendo perfectamente.",
+      "es": "I understand them perfectly.",
+      "es_alt": [
+        "I comprehend them completely."
+      ],
+      "nota": "Plural feminine direct object pronoun 'las'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Los compro mañana.",
+      "es": "I buy them tomorrow.",
+      "es_alt": [
+        "I am buying them tomorrow."
+      ],
+      "nota": "Plural masculine pronoun with 'compro'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Las veo en la calle.",
+      "es": "I see them on the street.",
+      "es_alt": [
+        "I spot them on the street."
+      ],
+      "nota": "Plural feminine pronoun with 'veo'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Los busco siempre ahora.",
+      "es": "I always look for them now.",
+      "es_alt": [
+        "I am always looking for them now."
+      ],
+      "nota": "Combining frequency with plural pronouns",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero comprarlo hoy.",
+      "es": "I want to buy it today.",
+      "es_alt": [
+        "I would like to buy it today."
+      ],
+      "nota": "Pronoun attached to the infinitive 'comprar'",
+      "nativa": "Lo quiero comprar hoy.",
+      "nativa_es": "I want to buy it today."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Necesito buscarla mañana.",
+      "es": "I need to look for her tomorrow.",
+      "es_alt": [
+        "I need to search for it tomorrow."
+      ],
+      "nota": "Attaching feminine pronoun 'la' to infinitive 'buscar'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Puedo entenderlo ahora.",
+      "es": "I can understand it now.",
+      "es_alt": [
+        "I am able to understand it now."
+      ],
+      "nota": "Attaching 'lo' to infinitive 'entender'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero verlos en la tienda.",
+      "es": "I want to see them in the store.",
+      "es_alt": [
+        "I wish to see them in the shop."
+      ],
+      "nota": "Plural masculine pronoun attached to 'ver'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Necesito comprarlas mañana.",
+      "es": "I need to buy them tomorrow.",
+      "es_alt": [
+        "I have to buy them tomorrow."
+      ],
+      "nota": "Plural feminine pronoun attached to 'comprar'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Puedo buscarlo en la calle.",
+      "es": "I can look for it on the street.",
+      "es_alt": [
+        "I am able to search for it on the street."
+      ],
+      "nota": "Attaching 'lo' to 'buscar' after modal verb 'puedo'",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I see it')",
+      "frase_con_hueco": "Lo ___ ahora.",
+      "infinitivo": "ver",
+      "palabra_objetivo": "veo",
+      "solucion": "Lo veo ahora.",
+      "solucion_es": "I see it now.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular of ver"
+    },
+    {
+      "prompt": "Conjuga para tú ('You buy it')",
+      "frase_con_hueco": "La ___ mañana.",
+      "infinitivo": "comprar",
+      "palabra_objetivo": "compras",
+      "solucion": "La compras mañana.",
+      "solucion_es": "You buy it tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular of comprar"
+    },
+    {
+      "prompt": "Conjuga para nosotros ('We look for them')",
+      "frase_con_hueco": "Los ___ en la tienda.",
+      "infinitivo": "buscar",
+      "palabra_objetivo": "buscamos",
+      "solucion": "Los buscamos en la tienda.",
+      "solucion_es": "We look for them in the store.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural of buscar"
+    },
+    {
+      "prompt": "Conjuga para ellos ('They understand her')",
+      "frase_con_hueco": "La ___ siempre.",
+      "infinitivo": "entender",
+      "palabra_objetivo": "entienden",
+      "solucion": "La entienden siempre.",
+      "solucion_es": "They always understand her.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person plural of entender"
+    },
+    {
+      "prompt": "Conjuga para tú ('You see them')",
+      "frase_con_hueco": "Las ___ en la calle.",
+      "infinitivo": "ver",
+      "palabra_objetivo": "ves",
+      "solucion": "Las ves en la calle.",
+      "solucion_es": "You see them on the street.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular of ver"
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Compro el billete.",
+      "orden": "Replace the direct object noun with a pronoun.",
+      "etiqueta": "Noun → Pronoun",
+      "solucion": "Lo compro.",
+      "solucion_es": "I buy it.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replacing masculine singular noun 'el billete' with 'lo'",
+      "version_nativa": "Lo compro ya.",
+      "version_nativa_es": "I buy it right now."
+    },
+    {
+      "base": "Busco la mochila.",
+      "orden": "Replace the direct object noun with a pronoun.",
+      "etiqueta": "Noun → Pronoun",
+      "solucion": "La busco.",
+      "solucion_es": "I look for it.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replacing feminine singular noun 'la mochila' with 'la'",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Quiero comprar los billetes.",
+      "orden": "Attach the plural pronoun to the infinitive.",
+      "etiqueta": "Infinitive + Pronoun",
+      "solucion": "Quiero comprarlos.",
+      "solucion_es": "I want to buy them.",
+      "soluciones_alternativas": [
+        "Los quiero comprar."
+      ],
+      "nota_gramatical": "Attaching plural masculine pronoun 'los' to 'comprar'",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Entiendo el problema.",
+      "orden": "Replace the direct object noun with a pronoun.",
+      "etiqueta": "Noun → Pronoun",
+      "solucion": "Lo entiendo.",
+      "solucion_es": "I understand it.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replacing masculine noun 'el problema' with 'lo'",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I see it now",
+          "pista_es": "Use 'ver' with 'lo'",
+          "solucion": "Lo veo ahora.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You see it now",
+          "pista_es": "Change to tú form",
+          "solucion": "Lo ves ahora.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You buy it tomorrow",
+          "pista_es": "Change verb to comprar and pronoun to la",
+          "solucion": "La compras mañana.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We buy it tomorrow",
+          "pista_es": "Change to nosotros form",
+          "solucion": "La compramos mañana.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about shopping and finding items in town using direct object pronouns.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State that you see the store now.",
+        "keywords": [
+          "tienda",
+          "veo",
+          "ahora"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that you want to buy the ticket.",
+        "keywords": [
+          "billete",
+          "comprar"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Confirm that you understand the problem.",
+        "keywords": [
+          "problema",
+          "entiendo"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Ves la tienda ahora?",
+    "turnos_locales": [
+      "Sí, lo veo claramente en la calle.",
+      "Perfecto, ¿quieres comprar el billete mañana?",
+      "Exacto, lo compro mañana sin problema."
+    ],
+    "ejemplo_nativo": "Sí, veo la tienda ahora y quiero comprar el billete.",
+    "ejemplo_nativo_es": "Yes, I see the store now and I want to buy the ticket."
+  },
+  "nodos": [
+    {
+      "id": "es-u22-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u22-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u22-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u22-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u22-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Talking about shopping and finding items in town using direct object pronouns.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State that you see the store now.",
+            "keywords": [
+              "tienda",
+              "veo",
+              "ahora"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that you want to buy the ticket.",
+            "keywords": [
+              "billete",
+              "comprar"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Confirm that you understand the problem.",
+            "keywords": [
+              "problema",
+              "entiendo"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Ves la tienda ahora?",
+        "turnos_locales": [
+          "Sí, lo veo claramente en la calle.",
+          "Perfecto, ¿quieres comprar el billete mañana?",
+          "Exacto, lo compro mañana sin problema."
+        ],
+        "ejemplo_nativo": "Sí, veo la tienda ahora y quiero comprar el billete.",
+        "ejemplo_nativo_es": "Yes, I see the store now and I want to buy the ticket."
+      }
+    }
+  ]
+}

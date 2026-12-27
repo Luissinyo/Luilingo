@@ -1,0 +1,769 @@
+{
+  "id": "es-u55",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 55: Verbal Periphrases (Llevar, Seguir, Acabar de)",
+  "titulo_i18n": {
+    "en": "Unit 55: Verbal Periphrases (Llevar, Seguir, Acabar de)",
+    "es": "Unidad 55: Perífrasis verbales (Llevar, Seguir, Acabar de)",
+    "fr": "Unité 55 : Périphrases verbales (Llevar, Seguir, Acabar de)",
+    "cs": "Jednotka 55: Slovesné periphráze (Llevar, Seguir, Acabar de)"
+  },
+  "descripcion": "Master verbal periphrases to express duration, continuity, and recent actions.",
+  "descripcion_i18n": {
+    "en": "Master verbal periphrases to express duration, continuity, and recent actions.",
+    "es": "Domina las perífrasis verbales para expresar duración, continuidad y acciones recientes.",
+    "fr": "Maîtrisez les périphrases verbales pour exprimer la durée, la continuité et les actions récentes.",
+    "cs": "Zvládněte slovesné periphráze k vyjádření trvání, kontinuity a nedávných dějů."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Verbal periphrases combine an auxiliary conjugated verb with a gerund, infinitive, or participle to express specific aspects of an action like duration or repetition.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing duration and ongoing states with llevar",
+        "formula": "llevar + time + gerundio",
+        "ejemplos": [
+          "Llevo tres horas esperando aquí. (I have been waiting here for three hours.)",
+          "Lleva trabajando en este proyecto mucho tiempo. (He has been working on this project for a long time.)"
+        ],
+        "excepcion": "The time expression can be placed between llevar and the gerund or at the end."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Continuity and recent completion with seguir and acabar",
+        "formula": "seguir / acabar de + infinitive",
+        "ejemplos": [
+          "Sigo estudiando español todas las noches. (I keep studying Spanish every night.)",
+          "Acabo de terminar el informe urgente. (I have just finished the urgent report.)"
+        ],
+        "excepcion": "Acabar de always uses the infinitive and translates to 'to have just done something'."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Sudden onset and repetition with ponerse and volver",
+        "formula": "ponerse a / volver a + infinitive",
+        "ejemplos": [
+          "Se puso a llover de repente. (It started raining suddenly.)",
+          "Voy a volver a intentar el examen mañana. (I am going to try the exam again tomorrow.)"
+        ],
+        "excepcion": "Ponerse a implies starting an activity with sudden focus or determination."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "mientras tanto",
+        "funcion": "meanwhile",
+        "uso": "Mientras tanto, sigo revisando los documentos."
+      },
+      {
+        "palabra": "de repente",
+        "funcion": "suddenly",
+        "uso": "De repente, se puso a sonar el teléfono."
+      },
+      {
+        "palabra": "por fin",
+        "funcion": "finally",
+        "uso": "Por fin acabo de resolver este problema complejo."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "llevar",
+      "traduccion": "to carry / to take / to wear (used for duration with gerund)",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "llevo",
+          "ejemplo": "Llevo tres horas esperando el tren.",
+          "ejemplo_es": "I have been waiting for the train for three hours."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "llevas",
+          "ejemplo": "¿Llevas mucho tiempo estudiando aquí?",
+          "ejemplo_es": "Have you been studying here for a long time?"
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "lleva",
+          "ejemplo": "Lleva viviendo en Madrid dos años.",
+          "ejemplo_es": "He has been living in Madrid for two years."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "llevamos",
+          "ejemplo": "Llevamos trabajando toda la mañana.",
+          "ejemplo_es": "We have been working all morning."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "lleváis",
+          "ejemplo": "Lleváis esperando al director demasiado rato.",
+          "ejemplo_es": "You have been waiting for the director too long."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "llevan",
+          "ejemplo": "Llevan discutiendo sobre el presupuesto una hora.",
+          "ejemplo_es": "They have been arguing about the budget for an hour."
+        }
+      ]
+    },
+    {
+      "infinitivo": "seguir",
+      "traduccion": "to continue / to keep on",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "sigo",
+          "ejemplo": "Sigo buscando una solución efectiva.",
+          "ejemplo_es": "I keep looking for an effective solution."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "sigues",
+          "ejemplo": "¿Sigues teniendo dudas con el contrato?",
+          "ejemplo_es": "Do you still have doubts about the contract?"
+        },
+        {
+          "persona": "él / ella / usted (he / she / you)",
+          "forma": "sigue",
+          "ejemplo": "Sigue lloviendo con mucha fuerza fuera.",
+          "ejemplo_es": "It keeps raining very hard outside."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "seguimos",
+          "ejemplo": "Seguimos avanzando hacia nuestros objetivos.",
+          "ejemplo_es": "We keep moving forward towards our goals."
+        },
+        {
+          "persona": "vosotros / vosotras (you plural)",
+          "forma": "seguís",
+          "ejemplo": "Seguís cometiendo el mismo error básico.",
+          "ejemplo_es": "You keep making the same basic mistake."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they / you)",
+          "forma": "siguen",
+          "ejemplo": "Siguen investigando el origen del problema.",
+          "ejemplo_es": "They keep investigating the origin of the problem."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "el rendimiento",
+      "traduccion": "performance / yield",
+      "ipa": "/el rendiˈmiento/",
+      "aprox": "el ren-dee-MYEN-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "rendimientos",
+      "ejemplo": "El rendimiento del equipo mejoró notablemente.",
+      "ejemplo_es": "The team's performance improved noticeably."
+    },
+    {
+      "palabra": "la trayectoria",
+      "traduccion": "trajectory / career path",
+      "ipa": "/la tɾayeKˈtoɾja/",
+      "aprox": "lah trah-yek-TOH-ryah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "trayectorias",
+      "ejemplo": "La trayectoria de la empresa es admirable.",
+      "ejemplo_es": "The company's career path is admirable."
+    },
+    {
+      "palabra": "la pauta",
+      "traduccion": "guideline / pattern",
+      "ipa": "/la ˈpauta/",
+      "aprox": "lah POW-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pautas",
+      "ejemplo": "La pauta establecida garantiza el éxito.",
+      "ejemplo_es": "The established guideline guarantees success."
+    },
+    {
+      "palabra": "acabar",
+      "traduccion": "to finish / to end",
+      "ipa": "/akaˈbaɾ/",
+      "aprox": "ah-kah-BAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito acabar este informe antes de cenar.",
+      "ejemplo_es": "I need to finish this report before dinner."
+    },
+    {
+      "palabra": "continuar",
+      "traduccion": "to continue",
+      "ipa": "/kontinuaɾ/",
+      "aprox": "kon-tee-nwah-BAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a continuar con la presentación ahora.",
+      "ejemplo_es": "I am going to continue with the presentation now."
+    },
+    {
+      "palabra": "repetir",
+      "traduccion": "to repeat",
+      "ipa": "/repetiɾ/",
+      "aprox": "reh-peh-tee-REHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puedes repetir la explicación por favor.",
+      "ejemplo_es": "You can repeat the explanation please."
+    },
+    {
+      "palabra": "suspender",
+      "traduccion": "to suspend / to fail",
+      "ipa": "/suspendeɾ/",
+      "aprox": "soos-pen-DEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Van a suspender la reunión por hoy.",
+      "ejemplo_es": "They are going to suspend the meeting for today."
+    },
+    {
+      "palabra": "retrasar",
+      "traduccion": "to delay",
+      "ipa": "/retɾasaɾ/",
+      "aprox": "reh-trah-SAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefieren retrasar el vuelo una hora.",
+      "ejemplo_es": "They prefer to delay the flight by an hour."
+    },
+    {
+      "palabra": "actual",
+      "traduccion": "current",
+      "ipa": "/akˈtual/",
+      "aprox": "ak-TWAHL",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "actuales",
+      "ejemplo": "La situación actual exige mucha prudencia.",
+      "ejemplo_es": "The current situation demands a lot of caution."
+    },
+    {
+      "palabra": "provisional",
+      "traduccion": "provisional / temporary",
+      "ipa": "/pɾoβisioˈnal/",
+      "aprox": "proh-bee-syoh-NAHL",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "provisionales",
+      "ejemplo": "Este acuerdo es completamente provisional.",
+      "ejemplo_es": "This agreement is completely provisional."
+    },
+    {
+      "palabra": "simultáneo",
+      "traduccion": "simultaneous",
+      "ipa": "/simulˈtane.o/",
+      "aprox": "see-mool-TAH-neh-oh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "simultáneos",
+      "ejemplo": "El impacto fue simultáneo en ambos lados.",
+      "ejemplo_es": "The impact was simultaneous on both sides."
+    },
+    {
+      "palabra": "incesante",
+      "traduccion": "incessant",
+      "ipa": "/insesˈtante/",
+      "aprox": "in-seh-STAHN-teh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "incesantes",
+      "ejemplo": "El ruido incesante molesta a los vecinos.",
+      "ejemplo_es": "The incessant noise bothers the neighbors."
+    },
+    {
+      "palabra": "nuevamente",
+      "traduccion": "newly / once again",
+      "ipa": "/nweβaˈmente/",
+      "aprox": "nweh-vah-MEN-teh",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Intentamos conectar el sistema nuevamente.",
+      "ejemplo_es": "We tried to connect the system once again."
+    },
+    {
+      "palabra": "definitivamente",
+      "traduccion": "definitely / permanently",
+      "ipa": "/definiˈtivamente/",
+      "aprox": "deh-fee-nee-tih-vah-MEN-teh",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Cerramos el trato definitivamente hoy.",
+      "ejemplo_es": "We are closing the deal permanently today."
+    }
+  ],
+  "glosario_extra": {
+    "revisando": {
+      "traduccion": "reviewing",
+      "ipa": "/reβiˈsando/",
+      "aprox": "reh-bee-SAHN-doh"
+    },
+    "informe": {
+      "traduccion": "report",
+      "ipa": "/inˈfoɾme/",
+      "aprox": "in-FOR-meh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Llevo tres horas analizando el rendimiento actual.",
+      "es": "I have been analyzing the current performance for three hours.",
+      "es_alt": [
+        "I've spent three hours analyzing current performance."
+      ],
+      "nota": "Uses llevar + gerund to express ongoing duration.",
+      "nativa": "Llevo tres horas dándole vueltas al rendimiento actual.",
+      "nativa_es": "I've been mulling over current performance for three hours."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La expectativa constante genera un gran obstáculo.",
+      "es": "Constant expectation creates a major obstacle.",
+      "es_alt": [
+        "Continuous expectation generates a big hurdle."
+      ],
+      "nota": "Combines vocabulary nouns and adjectives naturally.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Llevas esperando el plazo límite mucho tiempo.",
+      "es": "You have been waiting for the deadline for a long time.",
+      "es_alt": [
+        "You've been waiting for the time limit for ages."
+      ],
+      "nota": "Second person singular with llevar + gerund.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Su trayectoria profesional muestra un esfuerzo constante.",
+      "es": "His professional career shows a constant effort.",
+      "es_alt": [
+        "Her professional trajectory shows steady effort."
+      ],
+      "nota": "Describes career progression and persistence.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Llevamos cumpliendo cada pauta establecida hoy.",
+      "es": "We have been fulfilling each established guideline today.",
+      "es_alt": [
+        "We've been following every established guideline today."
+      ],
+      "nota": "First person plural ongoing action.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sigo intentando acabar este informe provisional.",
+      "es": "I keep trying to finish this provisional report.",
+      "es_alt": [
+        "I'm still trying to finish this temporary report."
+      ],
+      "nota": "Uses seguir + gerund and acabar + infinitive.",
+      "nativa": "Sigo erre que erre intentando acabar este informe.",
+      "nativa_es": "I'm stubbornly trying to finish this report."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Acabo de suspender la reunión actual brevemente.",
+      "es": "I have just suspended the current meeting briefly.",
+      "es_alt": [
+        "I just called off the current meeting for a moment."
+      ],
+      "nota": "Acabar de + infinitive expresses a recently completed action.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Sigues retrasando el plazo sin ninguna razón.",
+      "es": "You keep delaying the deadline for no reason.",
+      "es_alt": [
+        "You keep putting off the deadline without any reason."
+      ],
+      "nota": "Expresses ongoing repetition of a negative habit.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Acaban de repetir las pautas provisionales ahora.",
+      "es": "They have just repeated the provisional guidelines now.",
+      "es_alt": [
+        "They just went over the temporary guidelines again now."
+      ],
+      "nota": "Plural subject with recent completion periphrasis.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Continuamos superando cada obstáculo paulatinamente.",
+      "es": "We continue to overcome each obstacle gradually.",
+      "es_alt": [
+        "We keep overcoming every hurdle little by little."
+      ],
+      "nota": "Combines continuous action with an adverbial expression.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Se puso a llover de forma incesante ayer.",
+      "es": "It started raining incessantly yesterday.",
+      "es_alt": [
+        "It began to pour continuously yesterday."
+      ],
+      "nota": "Ponerse a + infinitive marks the sudden beginning of an action.",
+      "nativa": "Se puso a diluviar ayer sin parar.",
+      "nativa_es": "It started pouring cats and dogs yesterday without stopping."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voy a volver a intentar conectar el sistema.",
+      "es": "I am going to try to connect the system once again.",
+      "es_alt": [
+        "I'll try connecting the system anew."
+      ],
+      "nota": "Volver a + infinitive indicates repetition.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Se pusieron a trabajar en dos eventos simultáneos.",
+      "es": "They started working on two simultaneous events.",
+      "es_alt": [
+        "They set to work on two concurrent events."
+      ],
+      "nota": "Plural reflexive onset periphrasis.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Volvieron a cerrar el trato definitivamente hoy.",
+      "es": "They closed the deal permanently once again today.",
+      "es_alt": [
+        "They finalized the agreement definitively today."
+      ],
+      "nota": "Combines repetition periphrasis with finality.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Me puse a revisar el rendimiento brevemente.",
+      "es": "I started reviewing the performance briefly.",
+      "es_alt": [
+        "I began checking the performance for a moment."
+      ],
+      "nota": "First person singular sudden start.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Volviste a superar la expectativa provisionalmente.",
+      "es": "You exceeded the expectation provisionally once again.",
+      "es_alt": [
+        "You surpassed the temporary expectation again."
+      ],
+      "nota": "Combines repetition and provisional state.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para expresar duración con llevar",
+      "frase_con_hueco": "Llevo dos horas ___ (esperar) el documento.",
+      "infinitivo": "esperar",
+      "palabra_objetivo": "esperando",
+      "solucion": "Llevo dos horas esperando el documento.",
+      "solucion_es": "I have been waiting for the document for two hours.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Llevar + time + gerund expresses ongoing duration."
+    },
+    {
+      "prompt": "Conjuga para indicar continuidad con seguir",
+      "frase_con_hueco": "Sigo ___ (estudiar) las pautas del proyecto.",
+      "infinitivo": "estudiar",
+      "palabra_objetivo": "estudiando",
+      "solucion": "Sigo estudiando las pautas del proyecto.",
+      "solucion_es": "I keep studying the project guidelines.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Seguir + gerund indicates continuous action."
+    },
+    {
+      "prompt": "Conjuga para expresar acción reciente con acabar",
+      "frase_con_hueco": "Acabo de ___ (terminar) el informe actual.",
+      "infinitivo": "terminar",
+      "palabra_objetivo": "terminar",
+      "solucion": "Acabo de terminar el informe actual.",
+      "solucion_es": "I have just finished the current report.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Acabar de + infinitive means to have just done something."
+    },
+    {
+      "prompt": "Conjuga para expresar inicio repentino con ponerse",
+      "frase_con_hueco": "Se puso a ___ (llover) de repente.",
+      "infinitivo": "llover",
+      "palabra_objetivo": "llover",
+      "solucion": "Se puso a llover de repente.",
+      "solucion_es": "It started raining suddenly.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Ponerse a + infinitive signals the start of an action."
+    },
+    {
+      "prompt": "Conjuga para expresar repetición con volver",
+      "frase_con_hueco": "Volvió a ___ (intentar) superar el obstáculo.",
+      "infinitivo": "intentar",
+      "palabra_objetivo": "intentar",
+      "solucion": "Volvió a intentar superar el obstáculo.",
+      "solucion_es": "He tried to overcome the obstacle once again.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Volver a + infinitive expresses repetition."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Llevo trabajando tres horas aquí.",
+      "orden": "Change the subject to 'nosotros'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Llevamos trabajando tres horas aquí.",
+      "solucion_es": "We have been working here for three hours.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugates llevar from 1st person singular to plural.",
+      "version_nativa": "Llevamos tres horas dándole al trabajo aquí.",
+      "version_nativa_es": "We've been hard at work here for three hours."
+    },
+    {
+      "base": "Sigo estudiando la trayectoria profesional.",
+      "orden": "Change the subject to 'ellos'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Siguen estudiando la trayectoria profesional.",
+      "solucion_es": "They keep studying the professional career path.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Changes seguir to 3rd person plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Acabo de terminar el plazo.",
+      "orden": "Change the subject to 'tú'",
+      "etiqueta": "1st Person → 2nd Person",
+      "solucion": "Acabas de terminar el plazo.",
+      "solucion_es": "You have just finished the deadline.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugates acabar for tú.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Se puso a llover anoche.",
+      "orden": "Change to present tense with 'volver a'",
+      "etiqueta": "Past → Present Repetition",
+      "solucion": "Vuelve a llover ahora.",
+      "solucion_es": "It is raining again now.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Swaps onset periphrasis for repetition periphrasis.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I have been waiting for two hours",
+          "pista_es": "Use llevar + gerund (yo)",
+          "solucion": "Llevo dos horas esperando.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You have been waiting for two hours",
+          "pista_es": "Change to tú",
+          "solucion": "Llevas dos horas esperando.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We have been waiting for two hours",
+          "pista_es": "Change to nosotros",
+          "solucion": "Llevamos dos horas esperando.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They have been waiting for two hours",
+          "pista_es": "Change to ellos",
+          "solucion": "Llevan dos horas esperando.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing work progress and project deadlines using verbal periphrases.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State how long you have been working on the project.",
+        "keywords": [
+          "llevar",
+          "horas",
+          "trabajando"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Explain that you have just finished the provisional report.",
+        "keywords": [
+          "acabar",
+          "informe",
+          "provisional"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Mention that you keep overcoming every obstacle.",
+        "keywords": [
+          "seguir",
+          "obstáculo"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Cuánto tiempo llevas trabajando en este proyecto actual?",
+    "turnos_locales": [
+      "Llevo tres horas revisando el rendimiento.",
+      "Acabo de terminar el informe provisional.",
+      "Sigo superando cada obstáculo con éxito."
+    ],
+    "ejemplo_nativo": "Llevo toda la mañana dándole duro al informe provisional y sigo superando cada obstáculo.",
+    "ejemplo_nativo_es": "I've been working hard on the temporary report all morning and I keep overcoming every hurdle."
+  },
+  "nodos": [
+    {
+      "id": "es-u55-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u55-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u55-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u55-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u55-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing work progress and project deadlines using verbal periphrases.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State how long you have been working on the project.",
+            "keywords": [
+              "llevar",
+              "horas",
+              "trabajando"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Explain that you have just finished the provisional report.",
+            "keywords": [
+              "acabar",
+              "informe",
+              "provisional"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Mention that you keep overcoming every obstacle.",
+            "keywords": [
+              "seguir",
+              "obstáculo"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Cuánto tiempo llevas trabajando en este proyecto actual?",
+        "turnos_locales": [
+          "Llevo tres horas revisando el rendimiento.",
+          "Acabo de terminar el informe provisional.",
+          "Sigo superando cada obstáculo con éxito."
+        ],
+        "ejemplo_nativo": "Llevo toda la mañana dándole duro al informe provisional y sigo superando cada obstáculo.",
+        "ejemplo_nativo_es": "I've been working hard on the temporary report all morning and I keep overcoming every hurdle."
+      }
+    }
+  ]
+}

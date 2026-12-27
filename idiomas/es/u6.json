@@ -1,0 +1,789 @@
+{
+  "id": "es-u6",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 6: Regular -er / -ir Verbs & Preferences",
+  "titulo_i18n": {
+    "en": "Unit 6: Regular -er / -ir Verbs & Preferences",
+    "es": "Unidad 6: Verbos regulares en -er / -ir y preferencias",
+    "fr": "Unités 6 : Verbes réguliers en -er / -ir et préférences",
+    "cs": "Jednotka 6: Pravidelná slovesa v -er / -ir a preference"
+  },
+  "descripcion": "Master regular -er and -ir verb endings, express preferences, and connect ideas naturally.",
+  "descripcion_i18n": {
+    "en": "Master regular -er and -ir verb endings, express preferences, and connect ideas naturally.",
+    "es": "Domina las terminaciones de verbos regulares en -er e -ir, expresa preferencias y conecta ideas con naturalidad.",
+    "fr": "Maîtrisez les verbes réguliers en -er/-ir, exprimez vos préférences et connectez vos idées.",
+    "cs": "Zvládněte pravidelná slovesa v -er/-ir, vyjadřujte preference a přirozeně spojujte myšlenky."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Regular -er verbs use endings -o, -es, -e, -emos, -en. Regular -ir verbs use -o, -es, -e, -imos, -en (except the 'nosotros' form, which changes to -imos). Use connecting words like y, o, pero, and porque to build richer sentences.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Block 1: -er Verbs and Basic Preferences",
+        "formula": "sujeto + verbo en -er (-o, -es, -e, -emos, -en)",
+        "ejemplos": [
+          "Bebo agua fresca por la tarde. (I drink fresh water in the afternoon.)",
+          "Comes pan integral con mantequilla. (You eat whole wheat bread with butter.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Block 2: -ir Verbs and Introduction to Connectors",
+        "formula": "verbo en -ir + conector (y, o, pero, porque) + idea",
+        "ejemplos": [
+          "Vivo en un piso moderno pero pequeño. (I live in a modern but small apartment.)",
+          "Escribes cartas o mensajes largos. (You write letters or long messages.)"
+        ],
+        "excepcion": "Notice that 'nosotros' uses -imos for -ir verbs instead of -emos."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Block 3: Combining Verbs, Preferences and Reasons",
+        "formula": "preferencia + verbo + porque + razón",
+        "ejemplos": [
+          "Prefiero abrir la ventana porque hace calor. (I prefer to open the window because it is hot.)",
+          "Decido comer fuera porque no hay comida. (I decide to eat out because there is no food.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "y",
+        "funcion": "and",
+        "uso": "Bebo vino y comes pan."
+      },
+      {
+        "palabra": "o",
+        "funcion": "or",
+        "uso": "Prefieres té o café."
+      },
+      {
+        "palabra": "pero",
+        "funcion": "but",
+        "uso": "Vivo aquí pero trabajo lejos."
+      },
+      {
+        "palabra": "porque",
+        "funcion": "because",
+        "uso": "Abro la puerta porque llueve."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "comer",
+      "traduccion": "to eat",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "como",
+          "ejemplo": "Como fruta fresca por la mañana.",
+          "ejemplo_es": "I eat fresh fruit in the morning."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "comes",
+          "ejemplo": "Comes pan integral con aceite.",
+          "ejemplo_es": "You eat whole wheat bread with oil."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "come",
+          "ejemplo": "Come sopa caliente en invierno.",
+          "ejemplo_es": "He eats hot soup in winter."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "comemos",
+          "ejemplo": "Comemos juntos todos los domingos.",
+          "ejemplo_es": "We eat together every Sunday."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "comen",
+          "ejemplo": "Comen en un restaurante elegante.",
+          "ejemplo_es": "They eat in an elegant restaurant."
+        }
+      ]
+    },
+    {
+      "infinitivo": "vivir",
+      "traduccion": "to live",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "vivo",
+          "ejemplo": "Vivo en un piso luminoso.",
+          "ejemplo_es": "I live in a bright apartment."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "vives",
+          "ejemplo": "Vives cerca del centro histórico.",
+          "ejemplo_es": "You live near the historic center."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "vive",
+          "ejemplo": "Vive en una calle tranquila.",
+          "ejemplo_es": "He lives on a quiet street."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "vivimos",
+          "ejemplo": "Vivimos en el mismo barrio.",
+          "ejemplo_es": "We live in the same neighborhood."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "viven",
+          "ejemplo": "Viven en el extranjero ahora.",
+          "ejemplo_es": "They live abroad now."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "beber",
+      "traduccion": "to drink",
+      "ipa": "/beˈβeɾ/",
+      "aprox": "beh-BEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero beber agua fría ahora.",
+      "ejemplo_es": "I want to drink cold water now."
+    },
+    {
+      "palabra": "jugo",
+      "traduccion": "juice",
+      "ipa": "/ˈxuɣo/",
+      "aprox": "HOO-goh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "jugos",
+      "ejemplo": "El jugo natural tiene vitaminas.",
+      "ejemplo_es": "Natural juice has vitamins."
+    },
+    {
+      "palabra": "fruta",
+      "traduccion": "fruit",
+      "ipa": "/ˈfɾuta/",
+      "aprox": "FROO-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "frutas",
+      "ejemplo": "Comes fruta fresca todos los días.",
+      "ejemplo_es": "You eat fresh fruit every day."
+    },
+    {
+      "palabra": "sopa",
+      "traduccion": "soup",
+      "ipa": "/ˈsopa/",
+      "aprox": "SOH-pah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sopas",
+      "ejemplo": "La sopa caliente es muy reconfortante.",
+      "ejemplo_es": "Hot soup is very comforting."
+    },
+    {
+      "palabra": "restaurante",
+      "traduccion": "restaurant",
+      "ipa": "/restauˈɾante/",
+      "aprox": "res-tow-RAHN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "restaurantes",
+      "ejemplo": "El restaurante italiano abre tarde.",
+      "ejemplo_es": "The Italian restaurant opens late."
+    },
+    {
+      "palabra": "escribir",
+      "traduccion": "to write",
+      "ipa": "/eskɾiˈβiɾ/",
+      "aprox": "es-kree-BEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito escribir una carta formal.",
+      "ejemplo_es": "I need to write a formal letter."
+    },
+    {
+      "palabra": "abrir",
+      "traduccion": "to open",
+      "ipa": "/aˈβɾiɾ/",
+      "aprox": "ah-BREER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a abrir la puerta principal.",
+      "ejemplo_es": "I am going to open the main door."
+    },
+    {
+      "palabra": "carta",
+      "traduccion": "letter",
+      "ipa": "/ˈkaɾta/",
+      "aprox": "KAHR-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cartas",
+      "ejemplo": "Escribes una carta larga hoy.",
+      "ejemplo_es": "You write a long letter today."
+    },
+    {
+      "palabra": "ventana",
+      "traduccion": "window",
+      "ipa": "/benˈtana/",
+      "aprox": "ven-TAH-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ventanas",
+      "ejemplo": "Abres la ventana por la mañana.",
+      "ejemplo_es": "You open the window in the morning."
+    },
+    {
+      "palabra": "puerta",
+      "traduccion": "door",
+      "ipa": "/ˈpweɾta/",
+      "aprox": "PWEHR-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "puertas",
+      "ejemplo": "La puerta principal cierra sola.",
+      "ejemplo_es": "The main door closes by itself."
+    },
+    {
+      "palabra": "piso",
+      "traduccion": "apartment",
+      "ipa": "/ˈpiso/",
+      "aprox": "PEE-soh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pisos",
+      "ejemplo": "Vivo en un piso muy céntrico.",
+      "ejemplo_es": "I live in a very central apartment."
+    },
+    {
+      "palabra": "preferir",
+      "traduccion": "to prefer",
+      "ipa": "/pɾefeˈɾiɾ/",
+      "aprox": "preh-feh-REER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero preferir opciones saludables.",
+      "ejemplo_es": "I want to prefer healthy options."
+    },
+    {
+      "palabra": "gustar",
+      "traduccion": "to like",
+      "ipa": "/ɡusˈtaɾ/",
+      "aprox": "goos-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a gustar este plato especial.",
+      "ejemplo_es": "I am going to like this special dish."
+    },
+    {
+      "palabra": "interesante",
+      "traduccion": "interesting",
+      "ipa": "/inteɾeˈsante/",
+      "aprox": "in-teh-reh-SAHN-teh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "interesantes",
+      "ejemplo": "Lees un libro muy interesante.",
+      "ejemplo_es": "You read a very interesting book."
+    },
+    {
+      "palabra": "tranquilo",
+      "traduccion": "quiet / calm",
+      "ipa": "/tɾanˈkilo/",
+      "aprox": "trahn-KEE-loh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "tranquilos",
+      "ejemplo": "El barrio residencial es tranquilo.",
+      "ejemplo_es": "The residential neighborhood is quiet."
+    },
+    {
+      "palabra": "moderno",
+      "traduccion": "modern",
+      "ipa": "/moˈdeɾno/",
+      "aprox": "moh-DEHR-noh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "modernos",
+      "ejemplo": "Compramos un coche muy moderno.",
+      "ejemplo_es": "We buy a very modern car."
+    },
+    {
+      "palabra": "luminoso",
+      "traduccion": "bright / luminous",
+      "ipa": "/luminˈoso/",
+      "aprox": "loo-min-OH-soh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "luminosos",
+      "ejemplo": "Tenemos un estudio muy luminoso.",
+      "ejemplo_es": "We have a very bright studio."
+    }
+  ],
+  "glosario_extra": {
+    "agua": {
+      "traduccion": "water",
+      "ipa": "/ˈaɣwa/",
+      "aprox": "AH-gwah"
+    },
+    "pan": {
+      "traduccion": "bread",
+      "ipa": "/pan/",
+      "aprox": "pahn"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Bebo agua y comes fruta.",
+      "es": "I drink water and you eat fruit.",
+      "es_alt": [
+        "I drink water and you eat fruit."
+      ],
+      "nota": "Combining basic -er verbs with 'y'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Como pan o bebes jugo.",
+      "es": "I eat bread or you drink juice.",
+      "es_alt": [
+        "I eat bread or you drink juice."
+      ],
+      "nota": "Using the connector 'o'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Bebes café pero comes sopa.",
+      "es": "You drink coffee but you eat soup.",
+      "es_alt": [
+        "You drink coffee but eat soup."
+      ],
+      "nota": "Using 'pero' to contrast preferences.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Bebo jugo porque tengo sed.",
+      "es": "I drink juice because I am thirsty.",
+      "es_alt": [
+        "I drink juice because I'm thirsty."
+      ],
+      "nota": "Using 'porque' to give a reason.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Comemos en el restaurante.",
+      "es": "We eat at the restaurant.",
+      "es_alt": [
+        "We eat in the restaurant."
+      ],
+      "nota": "First-person plural -er verb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vivo en un piso moderno.",
+      "es": "I live in a modern apartment.",
+      "es_alt": [
+        "I live in a modern flat."
+      ],
+      "nota": "Introduction to regular -ir verbs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Escribes una carta o un mensaje.",
+      "es": "You write a letter or a message.",
+      "es_alt": [
+        "You write a letter or message."
+      ],
+      "nota": "Using -ir verb with 'o'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Abres la ventana pero cierras la puerta.",
+      "es": "You open the window but you close the door.",
+      "es_alt": [
+        "You open the window but close the door."
+      ],
+      "nota": "Contrasting actions with -ir verbs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Vivimos aquí porque el barrio es tranquilo.",
+      "es": "We live here because the neighborhood is quiet.",
+      "es_alt": [
+        "We live here because the neighborhood is calm."
+      ],
+      "nota": "Using -ir verbs with 'porque'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Escribimos mensajes interesantes.",
+      "es": "We write interesting messages.",
+      "es_alt": [
+        "We write interesting messages."
+      ],
+      "nota": "Plural -ir verb form.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Prefiero beber té porque hace calor.",
+      "es": "I prefer to drink tea because it is hot.",
+      "es_alt": [
+        "I prefer drinking tea because it's hot."
+      ],
+      "nota": "Expressing preferences with reasons.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Comes fruta o bebes jugo.",
+      "es": "You eat fruit or you drink juice.",
+      "es_alt": [
+        "You eat fruit or drink juice."
+      ],
+      "nota": "Combining dietary choices.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vivo en un piso luminoso pero pequeño.",
+      "es": "I live in a bright but small apartment.",
+      "es_alt": [
+        "I live in a bright yet small flat."
+      ],
+      "nota": "Describing living space with contrast.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Abres la puerta porque llueve fuera.",
+      "es": "You open the door because it is raining outside.",
+      "es_alt": [
+        "You open the door because it's raining outside."
+      ],
+      "nota": "Connecting action and weather.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Escribimos cartas y comemos juntos.",
+      "es": "We write letters and we eat together.",
+      "es_alt": [
+        "We write letters and eat together."
+      ],
+      "nota": "Combining multiple activities.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Prefieren vivir en un restaurante moderno.",
+      "es": "They prefer to live in a modern restaurant.",
+      "es_alt": [
+        "They prefer living in a modern restaurant."
+      ],
+      "nota": "Advanced plural preference structure.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I eat')",
+      "frase_con_hueco": "Yo ___ pan por la mañana.",
+      "infinitivo": "comer",
+      "palabra_objetivo": "como",
+      "solucion": "Yo como pan por la mañana.",
+      "solucion_es": "I eat bread in the morning.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -er verb ending for 'yo' is -o."
+    },
+    {
+      "prompt": "Conjuga para tú ('you drink')",
+      "frase_con_hueco": "Tú ___ agua fría.",
+      "infinitivo": "beber",
+      "palabra_objetivo": "bebes",
+      "solucion": "Tú bebes agua fría.",
+      "solucion_es": "You drink cold water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -er verb ending for 'tú' is -es."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we live')",
+      "frase_con_hueco": "Nosotros ___ en un piso moderno.",
+      "infinitivo": "vivir",
+      "palabra_objetivo": "vivimos",
+      "solucion": "Nosotros vivimos en un piso moderno.",
+      "solucion_es": "We live in a modern apartment.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ir verb ending for 'nosotros' is -imos."
+    },
+    {
+      "prompt": "Conjuga para él ('he writes')",
+      "frase_con_hueco": "Él ___ una carta larga.",
+      "infinitivo": "escribir",
+      "palabra_objetivo": "escribe",
+      "solucion": "Él escribe una carta larga.",
+      "solucion_es": "He writes a long letter.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ir verb ending for 'él' is -e."
+    },
+    {
+      "prompt": "Conjuga para tú ('you open')",
+      "frase_con_hueco": "Tú ___ la ventana.",
+      "infinitivo": "abrir",
+      "palabra_objetivo": "abres",
+      "solucion": "Tú abres la ventana.",
+      "solucion_es": "You open the window.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ir verb ending for 'tú' is -es."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Bebo jugo por la mañana.",
+      "orden": "Change from 'yo' (I) to 'tú' (you)",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Bebes jugo por la mañana.",
+      "solucion_es": "You drink juice in the morning.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verb changes from bebo to bebes.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Vivo en un piso moderno.",
+      "orden": "Change from singular 'vivo' to plural 'vivimos'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Vivimos en un piso moderno.",
+      "solucion_es": "We live in a modern apartment.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Subject and verb change to first-person plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Escribes una carta.",
+      "orden": "Change from 'tú' to 'ellos'",
+      "etiqueta": "Tú → Ellos",
+      "solucion": "Escriben una carta.",
+      "solucion_es": "They write a letter.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verb changes to third-person plural -en.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Como fruta fresca.",
+      "orden": "Add 'pero' and a contrasting idea",
+      "etiqueta": "Add Contrast",
+      "solucion": "Como fruta pero bebes café.",
+      "solucion_es": "I eat fruit but you drink coffee.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Connecting two clauses with 'pero'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I live in a modern apartment",
+          "pista_es": "Use vivir (yo)",
+          "solucion": "Vivo en un piso moderno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You live in a modern apartment",
+          "pista_es": "Change to tú",
+          "solucion": "Vives en un piso moderno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We live in a modern apartment",
+          "pista_es": "Change to nosotros",
+          "solucion": "Vivimos en un piso moderno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They live in a modern apartment",
+          "pista_es": "Change to ellos",
+          "solucion": "Viven en un piso moderno",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about daily routines, food preferences, and where you live.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State what you eat or drink using an -er verb",
+        "keywords": [
+          "bebo",
+          "como"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention where you live using an -ir verb",
+        "keywords": [
+          "vivo",
+          "piso"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Add a reason using 'porque'",
+        "keywords": [
+          "porque"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué BEBES por la mañana y dónde VIVES?",
+    "turnos_locales": [
+      "Bebo café y vivo en un piso céntrico.",
+      "¿Prefieres té o jugo?",
+      "¡Hasta luego!"
+    ],
+    "ejemplo_nativo": "Bebo café porque necesito energía.",
+    "ejemplo_nativo_es": "I drink coffee because I need energy."
+  },
+  "nodos": [
+    {
+      "id": "es-u6-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u6-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u6-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u6-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u6-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Talking about daily routines, food preferences, and where you live.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State what you eat or drink using an -er verb",
+            "keywords": [
+              "bebo",
+              "como"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention where you live using an -ir verb",
+            "keywords": [
+              "vivo",
+              "piso"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Add a reason using 'porque'",
+            "keywords": [
+              "porque"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué BEBES por la mañana y dónde VIVES?",
+        "turnos_locales": [
+          "Bebo café y vivo en un piso céntrico.",
+          "¿Prefieres té o jugo?",
+          "¡Hasta luego!"
+        ],
+        "ejemplo_nativo": "Bebo café porque necesito energía.",
+        "ejemplo_nativo_es": "I drink coffee because I need energy."
+      }
+    }
+  ]
+}

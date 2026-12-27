@@ -1,0 +1,821 @@
+{
+  "id": "es-u63",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 63: Culture, Cinema, Gastronomy & Reviews",
+  "titulo_i18n": {
+    "en": "Unit 63: Culture, Cinema, Gastronomy & Reviews",
+    "es": "Unidad 63: Cultura, Cine, Gastronomía y Críticas",
+    "fr": "Unité 63 : Culture, cinéma, gastronomie et critiques",
+    "cs": "Jednotka 63: Kultura, kino, gastronomie a recenze"
+  },
+  "descripcion": "Master expressive language to review films, literature, music, and Latin American cuisine.",
+  "descripcion_i18n": {
+    "en": "Master expressive language to review films, literature, music, and Latin American cuisine.",
+    "es": "Domina el lenguaje expresivo para reseñar películas, literatura, música y gastronomía latinoamericana.",
+    "fr": "Maîtrisez le langage expressif pour critiquer les films, la littérature, la musique et la gastronomie.",
+    "cs": "Zvládněte expresivní jazyk pro recenzování filmů, literatury, hudby a gastronomie."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Use specialized review vocabulary and emotional verbs to express precise opinions on art and gastronomy. Subject pronouns are often omitted, letting verbal endings indicate the person clearly.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing cinematic & literary reactions",
+        "formula": "recomendar / emocionar + que + subjunctive or infinitive",
+        "ejemplos": [
+          "Te quiero recomendar esta película. (I want to recommend this movie to you.)",
+          "La trama logra emocionar al espectador. (The plot manages to move the viewer.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Critiquing artistic works & performances",
+        "formula": "criticer / destacar + noun + adjective",
+        "ejemplos": [
+          "Muchos críticos suelen criticar la duración. (Many critics tend to criticize the duration.)",
+          "Quiero destacar el papel principal. (I want to highlight the main role.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Gastronomic descriptions & culinary appreciation",
+        "formula": "saborear + dish + con + ingredient",
+        "ejemplos": [
+          "Puedes saborear cada ingrediente fresco. (You can taste every fresh ingredient.)",
+          "El chef logra un contraste excelente. (The chef achieves an excellent contrast.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "a fin de cuentas",
+        "funcion": "at the end of the day / after all",
+        "uso": "A fin de cuentas, la película es entretenida."
+      },
+      {
+        "palabra": "por otro lado",
+        "funcion": "on the other hand",
+        "uso": "Por otro lado, la banda sonora destaca bastante."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "recomendar",
+      "traduccion": "to recommend",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "recomiendo",
+          "ejemplo": "Te recomiendo esta obra de teatro.",
+          "ejemplo_es": "I recommend this play to you."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "recomiendas",
+          "ejemplo": "Recomiendas leer el libro antes.",
+          "ejemplo_es": "You recommend reading the book beforehand."
+        },
+        {
+          "persona": "él/ella/usted (he/she/you)",
+          "forma": "recomienda",
+          "ejemplo": "El director recomienda ver la escena final.",
+          "ejemplo_es": "The director recommends watching the final scene."
+        },
+        {
+          "persona": "nosotros/nosotras (we)",
+          "forma": "recomendamos",
+          "ejemplo": "Recomendamos visitar este restaurante.",
+          "ejemplo_es": "We recommend visiting this restaurant."
+        },
+        {
+          "persona": "vosotros/vosotras (you)",
+          "forma": "recomendáis",
+          "ejemplo": "Recomendáis escuchar este disco nuevo.",
+          "ejemplo_es": "You recommend listening to this new album."
+        },
+        {
+          "persona": "ellos/ellas/ustedes (they/you)",
+          "forma": "recomiendan",
+          "ejemplo": "Los críticos recomiendan la novela.",
+          "ejemplo_es": "The critics recommend the novel."
+        }
+      ]
+    },
+    {
+      "infinitivo": "emocionar",
+      "traduccion": "to move / to excite emotionally",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "emociono",
+          "ejemplo": "Me emociono con este final.",
+          "ejemplo_es": "I get emotional with this ending."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "emocionas",
+          "ejemplo": "Te emocionas fácilmente con el arte.",
+          "ejemplo_es": "You get emotional easily with art."
+        },
+        {
+          "persona": "él/ella/usted (he/she/you)",
+          "forma": "emociona",
+          "ejemplo": "La música clásica emociona al público.",
+          "ejemplo_es": "Classical music moves the audience."
+        },
+        {
+          "persona": "nosotros/nosotras (we)",
+          "forma": "emocionamos",
+          "ejemplo": "Nos emocionamos con la poesía.",
+          "ejemplo_es": "We get emotional with poetry."
+        },
+        {
+          "persona": "vosotros/vosotras (you)",
+          "forma": "emocionáis",
+          "ejemplo": "Os emocionáis con cada concierto.",
+          "ejemplo_es": "You get emotional with every concert."
+        },
+        {
+          "persona": "ellos/ellas/ustedes (they/you)",
+          "forma": "emocionan",
+          "ejemplo": "Las historias tristes emocionan a todos.",
+          "ejemplo_es": "Sad stories move everyone."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "la reseña",
+      "traduccion": "the review",
+      "ipa": "/la reˈseɲa/",
+      "aprox": "lah rre-SE-nyah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las reseñas",
+      "ejemplo": "Leí la reseña sobre el nuevo estreno en el periódico.",
+      "ejemplo_es": "I read the review about the new release in the newspaper."
+    },
+    {
+      "palabra": "la trama",
+      "traduccion": "the plot",
+      "ipa": "/la ˈtɾama/",
+      "aprox": "lah TRAH-mah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las tramas",
+      "ejemplo": "La trama resulta compleja al principio.",
+      "ejemplo_es": "The plot turns out complex at first."
+    },
+    {
+      "palabra": "el guion",
+      "traduccion": "the script / screenplay",
+      "ipa": "/el ˈgjon/",
+      "aprox": "el GYOHN",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los guiones",
+      "ejemplo": "Valoro mucho el guion de esta película.",
+      "ejemplo_es": "I value the script of this movie a lot."
+    },
+    {
+      "palabra": "el elenco",
+      "traduccion": "the cast",
+      "ipa": "/el eˈleŋko/",
+      "aprox": "el eh-LEHN-koh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los elencos",
+      "ejemplo": "El elenco ofrece una actuación brillante.",
+      "ejemplo_es": "The cast delivers a brilliant performance."
+    },
+    {
+      "palabra": "recomendar",
+      "traduccion": "to recommend",
+      "ipa": "/rekoɾmeˈdaɾ/",
+      "aprox": "reh-kohr-meh-DAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero recomendar esta novela histórica.",
+      "ejemplo_es": "I want to recommend this historical novel."
+    },
+    {
+      "palabra": "emocionar",
+      "traduccion": "to move / to excite",
+      "ipa": "/emosiotaˈnaɾ/",
+      "aprox": "eh-moh-syoh-NAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puedo emocionar a la audiencia con mi voz.",
+      "ejemplo_es": "I can move the audience with my voice."
+    },
+    {
+      "palabra": "conmovedor",
+      "traduccion": "moving / touching",
+      "ipa": "/kommodeˈdoɾ/",
+      "aprox": "kohm-moh-veh-DOHR",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "conmovedores",
+      "ejemplo": "Fue un final conmovedor para todos.",
+      "ejemplo_es": "It was a touching ending for everyone."
+    },
+    {
+      "palabra": "criticar",
+      "traduccion": "to criticize",
+      "ipa": "/kritiˈkaɾ/",
+      "aprox": "kree-tee-KAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Deben criticar el ritmo de la obra.",
+      "ejemplo_es": "They must criticize the rhythm of the play."
+    },
+    {
+      "palabra": "destacar",
+      "traduccion": "to highlight / to stand out",
+      "ipa": "/destaˈkaɾ/",
+      "aprox": "dehs-tah-KAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a destacar los mejores aspectos.",
+      "ejemplo_es": "I am going to highlight the best aspects."
+    },
+    {
+      "palabra": "la banda sonora",
+      "traduccion": "the soundtrack",
+      "ipa": "/la ˈbanda soˈnoɾa/",
+      "aprox": "lah BAHN-dah soh-NOH-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las bandas sonoras",
+      "ejemplo": "La banda sonora acompaña cada escena.",
+      "ejemplo_es": "The soundtrack accompanies every scene."
+    },
+    {
+      "palabra": "el ritmo",
+      "traduccion": "the rhythm / pace",
+      "ipa": "/el ˈritmo/",
+      "aprox": "el REET-moh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los ritmos",
+      "ejemplo": "El ritmo decae en el segundo acto.",
+      "ejemplo_es": "The pace drops in the second act."
+    },
+    {
+      "palabra": "la actuación",
+      "traduccion": "the performance / acting",
+      "ipa": "/la aktuasˈjon/",
+      "aprox": "lah ahk-twah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las actuaciones",
+      "ejemplo": "La actuación principal resulta impecable.",
+      "ejemplo_es": "The main performance turns out impeccable."
+    },
+    {
+      "palabra": "previsible",
+      "traduccion": "predictable",
+      "ipa": "/pɾevisiˈble/",
+      "aprox": "preh-vee-see-BLEH",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "previsibles",
+      "ejemplo": "El desenlace fue un poco previsible.",
+      "ejemplo_es": "The outcome was a bit predictable."
+    },
+    {
+      "palabra": "impresionante",
+      "traduccion": "impressive / striking",
+      "ipa": "/impɾesjoˈnante/",
+      "aprox": "eem-preh-syoh-NAHN-teh",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "impresionantes",
+      "ejemplo": "El paisaje desde la montaña es impresionante.",
+      "ejemplo_es": "The landscape from the mountain is impressive."
+    },
+    {
+      "palabra": "saborear",
+      "traduccion": "to taste / to savor",
+      "ipa": "/sabokeˈaɾ/",
+      "aprox": "sah-boh-reh-AHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero saborear despacio este plato.",
+      "ejemplo_es": "I prefer to savor this dish slowly."
+    },
+    {
+      "palabra": "el sabor",
+      "traduccion": "the flavor / taste",
+      "ipa": "/el saˈboɾ/",
+      "aprox": "el sah-BOHR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los sabores",
+      "ejemplo": "El sabor tradicional destaca muchísimo.",
+      "ejemplo_es": "The traditional flavor stands out a lot."
+    },
+    {
+      "palabra": "el ingrediente",
+      "traduccion": "the ingredient",
+      "ipa": "/el iŋgɾeˈdjente/",
+      "aprox": "el een-greh-DYEHN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los ingredientes",
+      "ejemplo": "El secreto de esta receta es el ingrediente principal.",
+      "ejemplo_es": "The secret to this recipe is the main ingredient."
+    },
+    {
+      "palabra": "la gastronomía",
+      "traduccion": "gastronomy / cuisine",
+      "ipa": "/la gastɾonoˈmia/",
+      "aprox": "lah gahs-troh-noh-MEE-ah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "las gastronomías",
+      "ejemplo": "La gastronomía local es fascinante.",
+      "ejemplo_es": "Local gastronomy is fascinating."
+    },
+    {
+      "palabra": "exquisito",
+      "traduccion": "exquisite",
+      "ipa": "/eks-kiˈzito/",
+      "aprox": "eks-kee-ZEE-toh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "exquisitos",
+      "ejemplo": "Probé un postre exquisito ayer.",
+      "ejemplo_es": "I tried an exquisite dessert yesterday."
+    },
+    {
+      "palabra": "auténtico",
+      "traduccion": "authentic",
+      "ipa": "/awˈtentiko/",
+      "aprox": "ow-TEHN-tee-koh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "auténticos",
+      "ejemplo": "Es un plato auténtico de la región.",
+      "ejemplo_es": "It is an authentic dish from the region."
+    }
+  ],
+  "glosario_extra": {
+    "el estreno": {
+      "traduccion": "the premiere",
+      "ipa": "/el esˈtɾeno/",
+      "aprox": "el ehs-TREH-noh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Te quiero recomendar esta reseña conmovedora.",
+      "es": "I want to recommend this touching review to you.",
+      "es_alt": [
+        "I'd like to recommend this moving review to you."
+      ],
+      "nota": "Using 'querer' with an infinitive and a direct object.",
+      "nativa": "Te recomiendo esta reseña que es muy conmovedora.",
+      "nativa_es": "I recommend this review to you which is very touching."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La trama y el guion logran emocionar.",
+      "es": "The plot and the script manage to move you.",
+      "es_alt": [
+        "The plot and screenplay succeed in being moving."
+      ],
+      "nota": "Compound subject with plural verb agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Escribo una reseña sobre el elenco.",
+      "es": "I am writing a review about the cast.",
+      "es_alt": [
+        "I write a review about the cast."
+      ],
+      "nota": "Present tense usage for current activities.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El director busca emocionar al espectador.",
+      "es": "The director seeks to move the viewer.",
+      "es_alt": [
+        "The filmmaker aims to evoke emotion in the viewer."
+      ],
+      "nota": "Direct object personal 'a' with spectator.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Recomiendo leer el guion original.",
+      "es": "I recommend reading the original script.",
+      "es_alt": [
+        "I suggest reading the original screenplay."
+      ],
+      "nota": "Verb 'recomendar' followed by an infinitive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Muchos críticos suelen criticar el ritmo lento.",
+      "es": "Many critics tend to criticize the slow pace.",
+      "es_alt": [
+        "Many reviewers usually criticize the slow rhythm."
+      ],
+      "nota": "Using 'soler' + infinitive for habitual actions.",
+      "nativa": "A muchos críticos no les gusta el ritmo lento.",
+      "nativa_es": "Many critics don't like the slow pace."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a destacar la banda sonora impresionante.",
+      "es": "I am going to highlight the impressive soundtrack.",
+      "es_alt": [
+        "I'll highlight the striking soundtrack."
+      ],
+      "nota": "Future auxiliary structure with adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La actuación principal resulta bastante previsible.",
+      "es": "The main performance turns out quite predictable.",
+      "es_alt": [
+        "The lead acting feels rather predictable."
+      ],
+      "nota": "Adjective agreement with feminine noun 'actuación'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debes criticar el guion si no te gusta.",
+      "es": "You must criticize the script if you don't like it.",
+      "es_alt": [
+        "You should critique the screenplay if you dislike it."
+      ],
+      "nota": "Modal verb 'deber' expressing obligation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El elenco destaca por su talento.",
+      "es": "The cast stands out for its talent.",
+      "es_alt": [
+        "The acting ensemble stands out due to its talent."
+      ],
+      "nota": "Reflexive or prepositional usage of 'destacar'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Prefiero saborear cada ingrediente tradicional.",
+      "es": "I prefer to savor every traditional ingredient.",
+      "es_alt": [
+        "I like to taste each traditional ingredient slowly."
+      ],
+      "nota": "Expressing preference with an infinitive.",
+      "nativa": "Me gusta saborear todos los ingredientes tradicionales.",
+      "nativa_es": "I like tasting all traditional ingredients."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La gastronomía local ofrece un sabor exquisito.",
+      "es": "Local cuisine offers an exquisite flavor.",
+      "es_alt": [
+        "Local gastronomy provides an exquisite taste."
+      ],
+      "nota": "Agreement between singular noun and adjectives.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Este plato auténtico tiene un sabor único.",
+      "es": "This authentic dish has a unique flavor.",
+      "es_alt": [
+        "This genuine dish features a unique taste."
+      ],
+      "nota": "Demonstrative adjective 'este' matching masculine noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Puedes saborear un menú exquisito hoy.",
+      "es": "You can taste an exquisite menu today.",
+      "es_alt": [
+        "You are able to savor an exquisite menu today."
+      ],
+      "nota": "Modal verb 'poder' with infinitive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Destaco la gastronomía por su autenticidad.",
+      "es": "I highlight the cuisine for its authenticity.",
+      "es_alt": [
+        "I emphasize the gastronomy because of its authenticity."
+      ],
+      "nota": "Using 'por' to express cause.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Los críticos elogian el sabor auténtico.",
+      "es": "The critics praise the authentic flavor.",
+      "es_alt": [
+        "Reviewers praise the genuine taste."
+      ],
+      "nota": "Plural subject with matching verb form.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I recommend')",
+      "frase_con_hueco": "Yo ___ esta película dramática.",
+      "infinitivo": "recomendar",
+      "palabra_objetivo": "recomiendo",
+      "solucion": "Yo recomiendo esta película dramática.",
+      "solucion_es": "I recommend this dramatic movie.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem-changing verb e -> ie in present tense."
+    },
+    {
+      "prompt": "Conjuga para tú ('you move emotionally')",
+      "frase_con_hueco": "Tú ___ con este final.",
+      "infinitivo": "emocionar",
+      "palabra_objetivo": "emocionas",
+      "solucion": "Tú emocionas con este final.",
+      "solucion_es": "You move people with this ending.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for tú."
+    },
+    {
+      "prompt": "Conjuga para él ('he criticizes')",
+      "frase_con_hueco": "El crítico ___ el guion.",
+      "infinitivo": "criticar",
+      "palabra_objetivo": "critica",
+      "solucion": "El crítico critica el guion.",
+      "solucion_es": "The critic criticizes the script.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for third person singular."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we highlight')",
+      "frase_con_hueco": "Nosotros ___ la banda sonora.",
+      "infinitivo": "destacar",
+      "palabra_objetivo": "destacamos",
+      "solucion": "Nosotros destacamos la banda sonora.",
+      "solucion_es": "We highlight the soundtrack.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Orthographic change c -> qu in other forms, but regular in nosotros."
+    },
+    {
+      "prompt": "Conjuga para ustedes ('you taste')",
+      "frase_con_hueco": "Ustedes ___ el plato tradicional.",
+      "infinitivo": "saborear",
+      "palabra_objetivo": "saborean",
+      "solucion": "Ustedes saborean el plato tradicional.",
+      "solucion_es": "You savor the traditional dish.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for ustedes."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Recomiendo esta reseña.",
+      "orden": "Change to negative form",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No recomiendo esta reseña.",
+      "solucion_es": "I do not recommend this review.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the conjugated verb.",
+      "version_nativa": "La verdad es que no recomiendo esta reseña.",
+      "version_nativa_es": "The truth is I don't recommend this review."
+    },
+    {
+      "base": "El crítico destaca la actuación.",
+      "orden": "Change to plural subject",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Los críticos destacan la actuación.",
+      "solucion_es": "The critics highlight the performance.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Make noun and verb plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "La trama es previsible.",
+      "orden": "Change adjective to plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Las tramas son previsibles.",
+      "solucion_es": "The plots are predictable.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Plural agreement on noun, verb, and adjective.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Saboreo el ingrediente.",
+      "orden": "Change subject to nosotros",
+      "etiqueta": "Yo → Nosotros",
+      "solucion": "Saboreamos el ingrediente.",
+      "solucion_es": "We savor the ingredient.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate verb for first person plural.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I recommend the movie",
+          "pista_es": "recomendar (yo)",
+          "solucion": "Recomiendo la película",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You recommend the movie",
+          "pista_es": "recomendar (tú)",
+          "solucion": "Recomiendas la película",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "He recommends the movie",
+          "pista_es": "recomendar (él)",
+          "solucion": "Recomienda la película",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We recommend the movie",
+          "pista_es": "recomendar (nosotros)",
+          "solucion": "Recomendamos la película",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing a recent film and local gastronomy with a friend.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Recommend a movie or book",
+        "keywords": [
+          "recomiendo",
+          "reseña"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Highlight an aspect of the plot",
+        "keywords": [
+          "destaco",
+          "trama"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Mention a culinary taste",
+        "keywords": [
+          "saborear",
+          "sabor"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué te pareció la última película del director?",
+    "turnos_locales": [
+      "Me pareció una obra muy conmovedora.",
+      "El elenco ofrece una actuación impresionante.",
+      "Podemos ir a cenar y saborear algo típico."
+    ],
+    "ejemplo_nativo": "Te recomiendo verla; la trama destaca por su sabor auténtico y su guion.",
+    "ejemplo_nativo_es": "I recommend you watch it; the plot stands out for its authentic flavor and script."
+  },
+  "nodos": [
+    {
+      "id": "es-u63-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u63-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u63-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u63-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u63-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing a recent film and local gastronomy with a friend.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Recommend a movie or book",
+            "keywords": [
+              "recomiendo",
+              "reseña"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Highlight an aspect of the plot",
+            "keywords": [
+              "destaco",
+              "trama"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Mention a culinary taste",
+            "keywords": [
+              "saborear",
+              "sabor"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué te pareció la última película del director?",
+        "turnos_locales": [
+          "Me pareció una obra muy conmovedora.",
+          "El elenco ofrece una actuación impresionante.",
+          "Podemos ir a cenar y saborear algo típico."
+        ],
+        "ejemplo_nativo": "Te recomiendo verla; la trama destaca por su sabor auténtico y su guion.",
+        "ejemplo_nativo_es": "I recommend you watch it; the plot stands out for its authentic flavor and script."
+      }
+    }
+  ]
+}

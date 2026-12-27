@@ -1,0 +1,750 @@
+{
+  "id": "es-u18",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 18: Weather, Seasons & Outdoor Plans",
+  "titulo_i18n": {
+    "en": "Unit 18: Weather, Seasons & Outdoor Plans",
+    "es": "Unidad 18: El tiempo, las estaciones y los planes al aire libre",
+    "fr": "Unité 18 : Météo, saisons et projets en plein air",
+    "cs": "Jednotka 18: Počasí, roční období a venkovní plány"
+  },
+  "descripcion": "Master weather expressions, seasonal activities, and adapting plans outdoors.",
+  "descripcion_i18n": {
+    "en": "Master weather expressions, seasonal activities, and adapting plans outdoors.",
+    "es": "Domina expresiones meteorológicas, actividades estacionales y adaptación de planes al aire libre.",
+    "fr": "Maîtrisez les expressions météorologiques, les activités saisonnières et l'adaptation des projets en plein air.",
+    "cs": "Zvládněte výrazy počasí, sezónní aktivity a přizpůsobení venkovních plánů."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Weather phrases often use impersonal verbs like llover, nevar, and hacer without a human subject. Use estar for current temporary conditions and tener for sensations.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Impersonal weather verbs and temperatures",
+        "formula": "Verb (hacer/llover/nevar) + weather noun/condition",
+        "ejemplos": [
+          "Empieza a hacer calor por la tarde. (It starts to get hot in the afternoon.)",
+          "Va a llover mucho esta noche. (It is going to rain a lot tonight.)"
+        ],
+        "excepcion": "Always singular for weather impersonals."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Seasons and outdoor clothing",
+        "formula": "en + season / llevar + garment",
+        "ejemplos": [
+          "Prefiero viajar en primavera. (I prefer to travel in spring.)",
+          "Necesito llevar gafas de sol hoy. (I need to wear sunglasses today.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Adapting plans based on forecasts",
+        "formula": "si + condition, + alternative plan",
+        "ejemplos": [
+          "Si hay tormenta, cancelamos la caminata. (If there is a storm, we cancel the hike.)",
+          "Busquemos un refugio cercano. (Let's look for a nearby shelter.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "Hace mal tiempo, por lo tanto cancelamos el viaje."
+      },
+      {
+        "palabra": "en cambio",
+        "funcion": "on the other hand",
+        "uso": "Ayer llovió; hoy, en cambio, hace sol."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "llover",
+      "traduccion": "to rain",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "él/ella/usted (it)",
+          "forma": "llueve",
+          "ejemplo": "Siempre llueve en esta región.",
+          "ejemplo_es": "It always rains in this region."
+        }
+      ]
+    },
+    {
+      "infinitivo": "nevar",
+      "traduccion": "to snow",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "él/ella/usted (it)",
+          "forma": "nieva",
+          "ejemplo": "A veces nieva en las montañas.",
+          "ejemplo_es": "Sometimes it snows in the mountains."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "calor",
+      "traduccion": "heat",
+      "ipa": "/kaˈloɾ/",
+      "aprox": "cah-LOR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "calores",
+      "ejemplo": "Prefiero evitar el calor intenso.",
+      "ejemplo_es": "I prefer to avoid the intense heat."
+    },
+    {
+      "palabra": "tormenta",
+      "traduccion": "storm",
+      "ipa": "/toɾˈmen.ta/",
+      "aprox": "tor-MEN-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tormentas",
+      "ejemplo": "Viene una tormenta fuerte.",
+      "ejemplo_es": "A strong storm is coming."
+    },
+    {
+      "palabra": "pronóstico",
+      "traduccion": "forecast",
+      "ipa": "/pɾoˈnos.ti.ko/",
+      "aprox": "pro-NOS-tee-ko",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pronósticos",
+      "ejemplo": "El pronóstico anuncia lluvia.",
+      "ejemplo_es": "The forecast announces rain."
+    },
+    {
+      "palabra": "cielo",
+      "traduccion": "sky",
+      "ipa": "/ˈsje.lo/",
+      "aprox": "SYEH-loh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cielos",
+      "ejemplo": "El cielo está totalmente despejado.",
+      "ejemplo_es": "The sky is totally clear."
+    },
+    {
+      "palabra": "niebla",
+      "traduccion": "fog",
+      "ipa": "/ˈnje.βla/",
+      "aprox": "NYEH-blah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "nieblas",
+      "ejemplo": "Hay mucha niebla en la carretera.",
+      "ejemplo_es": "There is a lot of fog on the highway."
+    },
+    {
+      "palabra": "humedad",
+      "traduccion": "humidity",
+      "ipa": "/u.meˈdad/",
+      "aprox": "oo-meh-DAD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "humedades",
+      "ejemplo": "La humedad es muy alta hoy.",
+      "ejemplo_es": "The humidity is very high today."
+    },
+    {
+      "palabra": "primavera",
+      "traduccion": "spring",
+      "ipa": "/pɾi.maˈβe.ɾa/",
+      "aprox": "pree-mah-VEH-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "primaveras",
+      "ejemplo": "Disfruto mucho la primavera aquí.",
+      "ejemplo_es": "I really enjoy spring here."
+    },
+    {
+      "palabra": "verano",
+      "traduccion": "summer",
+      "ipa": "/beˈɾa.no/",
+      "aprox": "beh-RAH-noh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "veranos",
+      "ejemplo": "Planeamos un viaje en verano.",
+      "ejemplo_es": "We plan a trip in summer."
+    },
+    {
+      "palabra": "otoño",
+      "traduccion": "autumn",
+      "ipa": "/oˈto.ɲo/",
+      "aprox": "oh-TOH-nyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "otoños",
+      "ejemplo": "Las hojas caen en otoño.",
+      "ejemplo_es": "The leaves fall in autumn."
+    },
+    {
+      "palabra": "invierno",
+      "traduccion": "winter",
+      "ipa": "/imˈbjeɾ.no/",
+      "aprox": "eem-BYEHR-noh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "inviernos",
+      "ejemplo": "El invierno pasado fue muy frío.",
+      "ejemplo_es": "Last winter was very cold."
+    },
+    {
+      "palabra": "paraguas",
+      "traduccion": "umbrella",
+      "ipa": "/paˈɾa.ɣwas/",
+      "aprox": "pah-RAH-gwahs",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paraguas",
+      "ejemplo": "Debo comprar un paraguas nuevo.",
+      "ejemplo_es": "I must buy a new umbrella."
+    },
+    {
+      "palabra": "abrigo",
+      "traduccion": "coat",
+      "ipa": "/aˈβɾi.ɣo/",
+      "aprox": "ah-BREE-goh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "abrigos",
+      "ejemplo": "Necesito ponerme un abrigo grueso.",
+      "ejemplo_es": "I need to put on a thick coat."
+    },
+    {
+      "palabra": "caminata",
+      "traduccion": "hike / walk",
+      "ipa": "/ka.miˈna.ta/",
+      "aprox": "cah-mee-NAH-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "caminatas",
+      "ejemplo": "Organizaremos una caminata larga.",
+      "ejemplo_es": "We will organize a long hike."
+    },
+    {
+      "palabra": "refugio",
+      "traduccion": "shelter",
+      "ipa": "/reˈfu.xjio/",
+      "aprox": "reh-FOO-hee-oh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "refugios",
+      "ejemplo": "Buscamos un refugio seguro.",
+      "ejemplo_es": "We look for a safe shelter."
+    },
+    {
+      "palabra": "paisaje",
+      "traduccion": "landscape",
+      "ipa": "/paiˈsa.xe/",
+      "aprox": "pah-ee-SAH-heh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paisajes",
+      "ejemplo": "El paisaje montañoso es hermoso.",
+      "ejemplo_es": "The mountain landscape is beautiful."
+    },
+    {
+      "palabra": "excursión",
+      "traduccion": "excursion / trip",
+      "ipa": "/eks.kuɾˈsjon/",
+      "aprox": "ex-koor-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "excursiones",
+      "ejemplo": "Cancelamos la excursión al bosque.",
+      "ejemplo_es": "We cancel the excursion to the forest."
+    },
+    {
+      "palabra": "brisa",
+      "traduccion": "breeze",
+      "ipa": "/ˈbɾi.sa/",
+      "aprox": "BREE-sah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "brisas",
+      "ejemplo": "Siente la brisa fresca de tarde.",
+      "ejemplo_es": "Feel the cool afternoon breeze."
+    },
+    {
+      "palabra": "cambio",
+      "traduccion": "change",
+      "ipa": "/ˈkam.bjo/",
+      "aprox": "KAHM-byoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cambios",
+      "ejemplo": "Esperamos un cambio de tiempo.",
+      "ejemplo_es": "We expect a change in weather."
+    }
+  ],
+  "glosario_extra": {
+    "fuerte": {
+      "traduccion": "strong",
+      "ipa": "/ˈfweɾ.te/",
+      "aprox": "FWER-teh"
+    },
+    "soleado": {
+      "traduccion": "sunny",
+      "ipa": "/so.leˈa.do/",
+      "aprox": "soh-leh-AH-doh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "El pronóstico anuncia calor y tormenta.",
+      "es": "The forecast announces heat and a storm.",
+      "es_alt": [
+        "The forecast predicts heat and a storm."
+      ],
+      "nota": "Using impersonal nouns for weather prediction.",
+      "nativa": "Dan calor y tormenta en el pronóstico.",
+      "nativa_es": "They are calling for heat and a storm in the forecast."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Hace mucho frío y hay niebla espesa.",
+      "es": "It is very cold and there is thick fog.",
+      "es_alt": [
+        "It's very cold with heavy fog."
+      ],
+      "nota": "Combining atmospheric states with haber and hacer.",
+      "nativa": "Hace un frío pelón y no se ve nada por la niebla.",
+      "nativa_es": "It's freezing cold and you can't see anything because of the fog."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El cielo está despejado sin humedad.",
+      "es": "The sky is clear without humidity.",
+      "es_alt": [
+        "The sky is clear with no humidity."
+      ],
+      "nota": "Describing sky conditions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Empieza a llover durante la tarde.",
+      "es": "It starts to rain during the afternoon.",
+      "es_alt": [
+        "It begins raining in the afternoon."
+      ],
+      "nota": "Using the verb llover with a temporal marker.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Nieva frecuentemente en las montañas altas.",
+      "es": "It snows frequently in the high mountains.",
+      "es_alt": [
+        "It frequently snows in the high mountains."
+      ],
+      "nota": "Using nevar for routine weather patterns.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "En primavera disfruto de la brisa suave.",
+      "es": "In spring I enjoy the gentle breeze.",
+      "es_alt": [
+        "I enjoy the soft breeze in spring."
+      ],
+      "nota": "Mentioning seasons and pleasant sensations.",
+      "nativa": "En primavera se está muy bien con esta brisa.",
+      "nativa_es": "Spring feels great with this breeze."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Llevo gafas de sol en verano.",
+      "es": "I wear sunglasses in summer.",
+      "es_alt": [
+        "I wear sunglasses during the summer."
+      ],
+      "nota": "Using llevar for clothing and accessories.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El otoño trae un cambio en el paisaje.",
+      "es": "Autumn brings a change in the landscape.",
+      "es_alt": [
+        "Fall brings a change to the landscape."
+      ],
+      "nota": "Expressing seasonal transformations.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Necesito un abrigo grueso para el invierno.",
+      "es": "I need a thick coat for winter.",
+      "es_alt": [
+        "I need a heavy coat for the winter."
+      ],
+      "nota": "Preparing wardrobe for cold seasons.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Busco mi paraguas porque el cielo está gris.",
+      "es": "I look for my umbrella because the sky is gray.",
+      "es_alt": [
+        "I'm looking for my umbrella because the sky is gray."
+      ],
+      "nota": "Connecting accessories with sky observations.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si llueve, cancelamos nuestra caminata.",
+      "es": "If it rains, we cancel our hike.",
+      "es_alt": [
+        "If it rains, we're calling off our hike."
+      ],
+      "nota": "Conditional planning based on weather.",
+      "nativa": "Si se suelta a llover, cancelamos la caminata.",
+      "nativa_es": "If it starts pouring, we're calling off the hike."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Buscamos un refugio durante la tormenta.",
+      "es": "We look for a shelter during the storm.",
+      "es_alt": [
+        "We seek shelter during the storm."
+      ],
+      "nota": "Adapting outdoor activities mid-plan.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La excursión cambia debido a la fuerte humedad.",
+      "es": "The excursion changes due to the strong humidity.",
+      "es_alt": [
+        "The trip changes because of the heavy humidity."
+      ],
+      "nota": "Explaining plan adjustments.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Disfrutamos el paisaje a pesar del frío.",
+      "es": "We enjoy the landscape despite the cold.",
+      "es_alt": [
+        "We enjoy the scenery in spite of the cold."
+      ],
+      "nota": "Conceding difficult weather conditions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El cambio de clima sorprende a todos.",
+      "es": "The weather change surprises everyone.",
+      "es_alt": [
+        "The climate change surprises everybody."
+      ],
+      "nota": "Reflecting on unexpected weather shifts.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Adaptamos nuestros planes según el pronóstico.",
+      "es": "We adapt our plans according to the forecast.",
+      "es_alt": [
+        "We adjust our plans based on the forecast."
+      ],
+      "nota": "Summary sentence for outdoor planning.",
+      "nativa": "Vamos sobre la marcha según lo que dé el pronóstico.",
+      "nativa_es": "We just wing it depending on what the forecast says."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para llover ('to rain')",
+      "frase_con_hueco": "Siempre ___ cuando viajamos.",
+      "infinitivo": "llover",
+      "palabra_objetivo": "llueve",
+      "solucion": "Siempre llueve cuando viajamos.",
+      "solucion_es": "It always rains when we travel.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Impersonal verb used in third person singular."
+    },
+    {
+      "prompt": "Conjuga para nevar ('to snow')",
+      "frase_con_hueco": "Ahora ___ en la cumbre.",
+      "infinitivo": "nevar",
+      "palabra_objetivo": "nieva",
+      "solucion": "Ahora nieva en la cumbre.",
+      "solucion_es": "Now it snows on the peak.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem-changing impersonal verb (e->ie)."
+    },
+    {
+      "prompt": "Conjuga para llover ('to rain')",
+      "frase_con_hueco": "Mañana ___ todo el día.",
+      "infinitivo": "llover",
+      "palabra_objetivo": "llueve",
+      "solucion": "Mañana llueve todo el día.",
+      "solucion_es": "Tomorrow it rains all day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense indicating future certainty."
+    },
+    {
+      "prompt": "Conjuga para nevar ('to snow')",
+      "frase_con_hueco": "En invierno ___ mucho aquí.",
+      "infinitivo": "nevar",
+      "palabra_objetivo": "nieva",
+      "solucion": "En invierno nieva mucho aquí.",
+      "solucion_es": "In winter it snows a lot here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Expressing seasonal climate facts."
+    },
+    {
+      "prompt": "Conjuga para llover ('to rain')",
+      "frase_con_hueco": "Si ___ , nos quedamos en casa.",
+      "infinitivo": "llover",
+      "palabra_objetivo": "llueve",
+      "solucion": "Si llueve, nos quedamos en casa.",
+      "solucion_es": "If it rains, we stay at home.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conditional clause trigger."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Llueve en la ciudad.",
+      "orden": "Change to negative sentence",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No llueve en la ciudad.",
+      "solucion_es": "It does not rain in the city.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' before the impersonal verb.",
+      "version_nativa": "No cae ni una gota en la ciudad.",
+      "version_nativa_es": "Not a single drop is falling in the city."
+    },
+    {
+      "base": "Nieva en la montaña.",
+      "orden": "Change to negative sentence",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No nieva en la montaña.",
+      "solucion_es": "It does not snow on the mountain.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Standard negation with impersonal verb.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "El pronóstico anuncia calor.",
+      "orden": "Change object to plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "El pronóstico anuncia calores.",
+      "solucion_es": "The forecast announces heat waves.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pluralizing the noun calor.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Llevo un abrigo en invierno.",
+      "orden": "Change object to plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Llevo unos abrigos en invierno.",
+      "solucion_es": "I wear some coats in winter.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pluralizing direct object noun.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "It rains",
+          "pista_es": "llover (present)",
+          "solucion": "llueve",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "It does not rain",
+          "pista_es": "add negation",
+          "solucion": "no llueve",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "It snows",
+          "pista_es": "nevar (present)",
+          "solucion": "nieva",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "It does not snow",
+          "pista_es": "add negation",
+          "solucion": "no nieva",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing outdoor plans with a friend based on the weather forecast.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask about the weather forecast",
+        "keywords": [
+          "pronóstico",
+          "calor",
+          "tormenta"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention your clothing or accessories",
+        "keywords": [
+          "abrigo",
+          "paraguas",
+          "gafas"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Propose an alternative outdoor plan",
+        "keywords": [
+          "caminata",
+          "refugio",
+          "excursión"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué dice el pronóstico del tiempo para nuestra excursión?",
+    "turnos_locales": [
+      "El pronóstico anuncia una tormenta fuerte por la tarde.",
+      "Entonces debemos llevar un paraguas y buscar un refugio.",
+      "Perfecto, adaptamos la caminata según el cielo."
+    ],
+    "ejemplo_nativo": "El pronóstico anuncia tormenta, así que llevamos paraguas y buscamos refugio.",
+    "ejemplo_nativo_es": "The forecast announces a storm, so we are taking umbrellas and looking for shelter."
+  },
+  "nodos": [
+    {
+      "id": "es-u18-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u18-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u18-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u18-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u18-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing outdoor plans with a friend based on the weather forecast.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask about the weather forecast",
+            "keywords": [
+              "pronóstico",
+              "calor",
+              "tormenta"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention your clothing or accessories",
+            "keywords": [
+              "abrigo",
+              "paraguas",
+              "gafas"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Propose an alternative outdoor plan",
+            "keywords": [
+              "caminata",
+              "refugio",
+              "excursión"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué dice el pronóstico del tiempo para nuestra excursión?",
+        "turnos_locales": [
+          "El pronóstico anuncia una tormenta fuerte por la tarde.",
+          "Entonces debemos llevar un paraguas y buscar un refugio.",
+          "Perfecto, adaptamos la caminata según el cielo."
+        ],
+        "ejemplo_nativo": "El pronóstico anuncia tormenta, así que llevamos paraguas y buscamos refugio.",
+        "ejemplo_nativo_es": "The forecast announces a storm, so we are taking umbrellas and looking for shelter."
+      }
+    }
+  ]
+}

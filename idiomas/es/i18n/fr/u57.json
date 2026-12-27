@@ -1,0 +1,374 @@
+{
+  "etapa_titulo": "Étape 4 : Cohésion & Registre natif",
+  "titulo": "Unité 57 : Style indirect (Reported Speech)",
+  "descripcion": "Maîtrisez le style indirect, le recul des temps (backshifting) et la précision des références dans les déclarations et les questions.",
+  "teoria": {
+    "regla_clave": "Rapportez ce que d'autres ont dit en transformant les verbes au passé ou au conditionnel et en ajustant les pronoms et les expressions temporelles pour correspondre à la nouvelle perspective.",
+    "reglas_bloque": [
+      {
+        "titulo": "Rapporter des déclarations avec « me dijo que » (il/elle m'a dit que)",
+        "formula": "sujet + dijo que + verbe au passé/conditionnel",
+        "ejemplos": [
+          "Me dijo que vendría mañana. (Il m'a dit qu'il viendrait demain.)",
+          "Aseguró que ya había terminado. (Il a affirmé qu'il avait déjà terminé.)"
+        ],
+        "excepcion": "Le présent de l'indicatif peut être conservé si l'énoncé reste universellement vrai."
+      },
+      {
+        "titulo": "Rapporter des questions avec « preguntó si » (il/elle a demandé si)",
+        "formula": "sujet + preguntó si + proposition",
+        "ejemplos": [
+          "Preguntó si había llegado el paquete. (Elle a demandé si le colis était arrivé.)",
+          "Quiso saber si teníamos tiempo. (Il a voulu savoir si nous avions le temps.)"
+        ],
+        "excepcion": "Utilisez des mots interrogatifs (dónde, cuándo, cuánto) pour les questions en « wh- » au lieu de si."
+      },
+      {
+        "titulo": "Déplacer les marqueurs de temps et de lieu",
+        "formula": "hoy → aquel día (ce jour-là) / aquí → allí (là-bas)",
+        "ejemplos": [
+          "Comentó que trabajaría allí. (Il a mentionné qu'il travaillerait là-bas.)",
+          "Explicó que lo vio el día anterior. (Elle a expliqué qu'elle l'avait vu la veille.)"
+        ],
+        "excepcion": "Si le cadre temporel n'a pas changé, les mots temporels peuvent rester inchangés."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "soi-disant / prétendument"
+      },
+      {
+        "funcion": "dès que"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "dire",
+      "tiempo": "Passé / Conditionnel",
+      "formas": [
+        {
+          "persona": "il / elle (he / she)",
+          "ejemplo_es": "He told me he would come soon."
+        },
+        {
+          "persona": "ils / elles (they)",
+          "ejemplo_es": "They said they didn't know anything."
+        }
+      ]
+    },
+    {
+      "traduccion": "demander",
+      "tiempo": "Passé",
+      "formas": [
+        {
+          "persona": "il / elle (he / she)",
+          "ejemplo_es": "He asked if the mail had arrived."
+        },
+        {
+          "persona": "ils / elles (they)",
+          "ejemplo_es": "They asked how much the ticket cost."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "assurer / prétendre",
+      "categoria": "Verbe",
+      "ejemplo_es": "I need to secure the reservation today."
+    },
+    {
+      "traduccion": "commenter / mentionner",
+      "categoria": "Verbe",
+      "ejemplo_es": "I prefer to comment on this detail later."
+    },
+    {
+      "traduccion": "affirmer / déclarer",
+      "categoria": "Verbe",
+      "ejemplo_es": "They can affirm the official data."
+    },
+    {
+      "traduccion": "ajouter",
+      "categoria": "Verbe",
+      "ejemplo_es": "You must add more salt to the broth."
+    },
+    {
+      "traduccion": "témoin",
+      "categoria": "Nom",
+      "ejemplo_es": "The witness testified before the judge.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "rumeur",
+      "categoria": "Nom",
+      "ejemplo_es": "That rumor caused a great stir.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "enquêter / approfondir",
+      "categoria": "Verbe",
+      "ejemplo_es": "They are going to inquire into the matter."
+    },
+    {
+      "traduccion": "position / posture",
+      "categoria": "Nom",
+      "ejemplo_es": "His political stance is very clear.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "déclaration",
+      "categoria": "Nom",
+      "ejemplo_es": "The statement lasted two hours.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "énoncé / formulation",
+      "categoria": "Nom",
+      "ejemplo_es": "Read the statement carefully.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "antécédent / passif",
+      "categoria": "Nom",
+      "ejemplo_es": "There is no criminal background.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "quotidien",
+      "categoria": "Adjectif",
+      "ejemplo_es": "It is a daily problem in the office."
+    },
+    {
+      "traduccion": "vague / paresseux",
+      "categoria": "Adjectif",
+      "ejemplo_es": "The weather is a bit vague today."
+    },
+    {
+      "traduccion": "précis",
+      "categoria": "Adjectif",
+      "ejemplo_es": "I need a more precise piece of data."
+    },
+    {
+      "traduccion": "implicite",
+      "categoria": "Adjectif",
+      "ejemplo_es": "There was an implicit agreement between them."
+    }
+  ],
+  "glosario_extra": {
+    "paquete": {
+      "traduccion": "colis"
+    },
+    "juez": {
+      "traduccion": "juge"
+    }
+  },
+  "frases": [
+    {
+      "es": "He told me he would come tomorrow.",
+      "es_alt": [
+        "She told me she was coming tomorrow."
+      ],
+      "nota": "Utilisez 'dijo' pour rapporter un fait passé et 'vendría' pour le futur dans le passé.",
+      "nativa_es": "He dropped it on me that he's coming tomorrow."
+    },
+    {
+      "es": "He assured that he had already finished.",
+      "es_alt": [
+        "She claimed she had already finished."
+      ],
+      "nota": "Le plus-que-parfait 'había terminado' reflète une action achevée avant le discours au passé."
+    },
+    {
+      "es": "He mentioned that the witness had doubts.",
+      "es_alt": [
+        "She commented that the witness had doubts."
+      ],
+      "nota": "Utilisez 'comentó' suivi de 'que' pour les déclarations indirectes."
+    },
+    {
+      "es": "She stated that it was a false rumor.",
+      "es_alt": [
+        "He affirmed that it was a false rumor."
+      ],
+      "nota": "L'imparfait 'era' décrit des états dans le style indirect."
+    },
+    {
+      "es": "He added that the stance was vague.",
+      "es_alt": [
+        "She added that the position was vague."
+      ],
+      "nota": "Utilisez 'añadió' pour introduire des informations rapportées supplémentaires."
+    },
+    {
+      "es": "She asked if the package had arrived.",
+      "es_alt": [
+        "He asked whether the package had arrived."
+      ],
+      "nota": "Utilisez 'si' pour les questions fermées (oui/non) au style indirect.",
+      "nativa_es": "She asked if the package had dropped already."
+    },
+    {
+      "es": "He wanted to know how much it cost.",
+      "es_alt": [
+        "She wanted to know how much it cost."
+      ],
+      "nota": "Conservez les pronoms interrogatifs comme 'cuánto' dans les questions indirectes."
+    },
+    {
+      "es": "He inquired whether we had certainty.",
+      "es_alt": [
+        "She probed whether we had certainty."
+      ],
+      "nota": "'Indagó' se combine bien avec 'si' pour les enquêtes indirectes."
+    },
+    {
+      "es": "They questioned whether the judge was impartial.",
+      "es_alt": [
+        "They doubted if the judge was impartial."
+      ],
+      "nota": "Un sujet au pluriel requiert le verbe au pluriel 'cuestionaron'."
+    },
+    {
+      "es": "They asked why there was so much doubt.",
+      "es_alt": [
+        "They asked why there was such doubt."
+      ],
+      "nota": "Utilisez 'por qué' pour les questions en 'pourquoi' au style indirect."
+    },
+    {
+      "es": "He explained that he saw it the day before.",
+      "es_alt": [
+        "She explained that she saw it the previous day."
+      ],
+      "nota": "Décalage temporel : 'ayer' devient 'el día anterior' au style indirect.",
+      "nativa_es": "He explained that he saw it just yesterday."
+    },
+    {
+      "es": "They said that they would work there.",
+      "es_alt": [
+        "They mentioned they would work there."
+      ],
+      "nota": "Décalage de lieu : 'aquí' devient 'allí' lorsqu'il est rapporté."
+    },
+    {
+      "es": "He commented that the matter was everyday.",
+      "es_alt": [
+        "She mentioned that the issue was routine."
+      ],
+      "nota": "Les adjectifs s'accordent en genre et en nombre avec le nom."
+    },
+    {
+      "es": "She assured that the agreement was implicit.",
+      "es_alt": [
+        "He claimed the agreement was implicit."
+      ],
+      "nota": "Utilisez le passé pour les verbes introducteurs suivis de descriptions à l'imparfait."
+    },
+    {
+      "es": "He added that the background was clear.",
+      "es_alt": [
+        "She added that the precedent was clear."
+      ],
+      "nota": "'Antecedente' est un nom masculin singulier."
+    },
+    {
+      "es": "She asked if they would make the statement there.",
+      "es_alt": [
+        "He asked whether they would make the declaration there."
+      ],
+      "nota": "Combine question indirecte ('si'), futur conditionnel ('harían') et décalage de lieu ('allí')."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour il ('il a dit')",
+      "solucion_es": "He told me he would come.",
+      "nota_gramatical": "Prétérit à la troisième personne du singulier de decir."
+    },
+    {
+      "prompt": "Conjuguez pour elle ('elle a demandé')",
+      "solucion_es": "She asked if we had arrived.",
+      "nota_gramatical": "Prétérit à la troisième personne du singulier de preguntar."
+    },
+    {
+      "prompt": "Conjuguez pour ils ('ils ont assuré')",
+      "solucion_es": "They assured us they would finish.",
+      "nota_gramatical": "Prétérit à la troisième personne du pluriel de asegurar."
+    },
+    {
+      "prompt": "Conjuguez pour il ('il a expliqué')",
+      "solucion_es": "He explained that it was a mistake.",
+      "nota_gramatical": "Prétérit à la troisième personne du singulier de explicar."
+    },
+    {
+      "prompt": "Conjuguez pour ils ('ils ont remis en question')",
+      "solucion_es": "They questioned the decision.",
+      "nota_gramatical": "Prétérit à la troisième personne du pluriel de cuestionar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Passer au sujet pluriel (« Me dijeron que... »)",
+      "solucion_es": "They told me they would come tomorrow.",
+      "nota_gramatical": "Remplacer dijo par dijeron et vendría par vendrían.",
+      "version_nativa_es": "They dropped it on me that they're coming tomorrow."
+    },
+    {
+      "etiqueta": "Changement de pronom",
+      "orden": "Passer à la première personne du pluriel (« Preguntamos si... »)",
+      "solucion_es": "We asked if we had arrived.",
+      "nota_gramatical": "Faire correspondre le pronom sujet dans la proposition rapportée."
+    },
+    {
+      "etiqueta": "Affirmatif → Négatif",
+      "orden": "Passer à la forme négative (« Aseguró que no era... »)",
+      "solucion_es": "He assured that it wasn't true.",
+      "nota_gramatical": "Insérer 'no' avant le verbe dans la proposition rapportée."
+    },
+    {
+      "etiqueta": "Changement de lieu",
+      "orden": "Changer la référence du lieu par ici (« aquí »)",
+      "solucion_es": "He explained that he saw it here.",
+      "nota_gramatical": "Remplacer allí par aquí lorsque le contexte l'exige."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint des verbes — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "He told me",
+          "pista_es": "decir (él)"
+        },
+        {
+          "prompt_es": "They told me",
+          "pista_es": "decir (ellos)"
+        },
+        {
+          "prompt_es": "They asked",
+          "pista_es": "preguntar (ellos)"
+        },
+        {
+          "prompt_es": "She asked",
+          "pista_es": "preguntar (ella)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussion sur ce qu'un tiers a rapporté concernant une réunion récente.",
+    "ejemplo_nativo_es": "He told me he would come late and asked if we had the documentation.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Rapportez ce que quelqu'un vous a dit à propos de l'horaire."
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez s'ils se sont renseignés sur les détails."
+      }
+    ]
+  }
+}

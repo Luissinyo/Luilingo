@@ -1,0 +1,816 @@
+{
+  "id": "es-u52",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 52: Conditional Sentences (Si + Imperfecto Subj.)",
+  "titulo_i18n": {
+    "en": "Unit 52: Conditional Sentences (Si + Imperfecto Subj.)",
+    "es": "Unidad 52: Oraciones condicionales (Si + Imperfecto de Subjuntivo)",
+    "fr": "Unité 52 : Phrases conditionnelles (Si + Imparfait du subjonctif)",
+    "cs": "Jednotka 52: Podmínkové věty (Si + Imperfektum subj.)"
+  },
+  "descripcion": "Master type 2 conditional sentences to discuss hypothetical and unlikely scenarios.",
+  "descripcion_i18n": {
+    "en": "Master type 2 conditional sentences to discuss hypothetical and unlikely scenarios.",
+    "es": "Domina las oraciones condicionales de tipo 2 para hablar de escenarios hipotéticos e improbables.",
+    "fr": "Maîtrisez les phrases conditionnelles de type 2 pour exprimer des scénarios hypothétiques.",
+    "cs": "Zvládněte podmínkové věty 2. typu pro vyjádření hypotetických scénářů."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Use 'si' + Imperfect Subjunctive in the condition clause, followed by the Simple Conditional in the main clause. This structure expresses imaginary or unlikely situations in the present or future.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Forming the Type 2 Condition (Block 1)",
+        "formula": "Si + [Imperfect Subjunctive], [Conditional]",
+        "ejemplos": [
+          "Si tuviera dinero, compraría una casa. (If I had money, I would buy a house.)",
+          "Si supieras la verdad, cambiarías de opinión. (If you knew the truth, you would change your mind.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing Ability and Possibility (Block 2)",
+        "formula": "Si + pudiera / tuviera tiempo + [Conditional Verb]",
+        "ejemplos": [
+          "Si pudiera viajar más, conocería el mundo. (If I could travel more, I would know the world.)",
+          "Si tuviera más tiempo, aprendería ruso. (If I had more time, I would learn Russian.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Complex Hypothetical Scenarios (Block 3)",
+        "formula": "Si + hubiera / viniera / dijera + [Conditional Verb]",
+        "ejemplos": [
+          "Si vinieras a la fiesta, nos divertiríamos mucho. (If you came to the party, we would have a lot of fun.)",
+          "Si me dijeras la verdad, te perdonaría. (If you told me the truth, I would forgive you.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en caso de que",
+        "funcion": "in case that (requires subjunctive)",
+        "uso": "En caso de que llueva, nos quedaremos en casa."
+      },
+      {
+        "palabra": "a menos que",
+        "funcion": "unless",
+        "uso": "No iré a menos que me invites."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "tener",
+      "traduccion": "to have",
+      "tiempo": "Imperfecto de Subjuntivo",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "tuviera",
+          "ejemplo": "Si tuviera un coche nuevo, viajaría cada fin de semana.",
+          "ejemplo_es": "If I had a new car, I would travel every weekend."
+        },
+        {
+          "persona": "tú",
+          "forma": "tuvieras",
+          "ejemplo": "Si tuvieras más paciencia, entenderías mejor el problema.",
+          "ejemplo_es": "If you had more patience, you would understand the problem better."
+        },
+        {
+          "persona": "él / ella / usted",
+          "forma": "tuviera",
+          "ejemplo": "Si tuviera la oportunidad, aceptaría el nuevo puesto.",
+          "ejemplo_es": "If he had the opportunity, he would accept the new position."
+        },
+        {
+          "persona": "nosotros / nosotras",
+          "forma": "tuviéramos",
+          "ejemplo": "Si tuviéramos un jardín grande, cultivaríamos verduras.",
+          "ejemplo_es": "If we had a big garden, we would grow vegetables."
+        },
+        {
+          "persona": "ellos / ellas / ustedes",
+          "forma": "tuvieran",
+          "ejemplo": "Si tuvieran más información, tomarían otra decisión.",
+          "ejemplo_es": "If they had more information, they would make another decision."
+        }
+      ]
+    },
+    {
+      "infinitivo": "poder",
+      "traduccion": "to be able to",
+      "tiempo": "Imperfecto de Subjuntivo",
+      "formas": [
+        {
+          "persona": "yo",
+          "forma": "pudiera",
+          "ejemplo": "Si pudiera elegir un superpoder, elegiría volar.",
+          "ejemplo_es": "If I could choose a superpower, I would choose to fly."
+        },
+        {
+          "persona": "tú",
+          "forma": "pudieras",
+          "ejemplo": "Si pudieras cambiar algo del pasado, ¿qué harías?",
+          "ejemplo_es": "If you could change something from the past, what would you do?"
+        },
+        {
+          "persona": "él / ella / usted",
+          "forma": "pudiera",
+          "ejemplo": "Si pudiera resolver este misterio, sería famoso.",
+          "ejemplo_es": "If she could solve this mystery, she would be famous."
+        },
+        {
+          "persona": "nosotros / nosotras",
+          "forma": "pudiéramos",
+          "ejemplo": "Si pusiéramos más empeño, pudiéramos terminar hoy.",
+          "ejemplo_es": "If we put in more effort, we could finish today."
+        },
+        {
+          "persona": "ellos / ellas / ustedes",
+          "forma": "pudieran",
+          "ejemplo": "Si pudieran venir antes, cenaríamos juntos.",
+          "ejemplo_es": "If they could come earlier, we would have dinner together."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "supuesto",
+      "traduccion": "assumption / supuesto",
+      "ipa": "/suˈpuesto/",
+      "aprox": "soo-PWEHS-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "supuestos",
+      "ejemplo": "Ese supuesto es completamente falso en la práctica.",
+      "ejemplo_es": "That assumption is completely false in practice."
+    },
+    {
+      "palabra": "escenario",
+      "traduccion": "scenario",
+      "ipa": "/eseˈnaɾjo/",
+      "aprox": "eh-seh-NAH-ryoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "escenarios",
+      "ejemplo": "Debemos evaluar cada escenario antes de firmar.",
+      "ejemplo_es": "We must evaluate each scenario before signing."
+    },
+    {
+      "palabra": "improbable",
+      "traduccion": "unlikely",
+      "ipa": "/improˈβable/",
+      "aprox": "eem-pro-BAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "improbables",
+      "ejemplo": "Ese resultado es muy improbable hoy en día.",
+      "ejemplo_es": "That outcome is very unlikely nowadays."
+    },
+    {
+      "palabra": "imaginar",
+      "traduccion": "to imagine",
+      "ipa": "/ima.xiˈnaɾ/",
+      "aprox": "ee-mah-hee-NAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Puedes imaginar un futuro completamente distinto.",
+      "ejemplo_es": "You can imagine a completely different future."
+    },
+    {
+      "palabra": "comportar",
+      "traduccion": "to entail / to behave",
+      "ipa": "/kompoɾˈtaɾ/",
+      "aprox": "kom-por-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Este cambio puede comportar grandes riesgos.",
+      "ejemplo_es": "This change may entail great risks."
+    },
+    {
+      "palabra": "determinar",
+      "traduccion": "to determine",
+      "ipa": "/detaɾmiˈnaɾ/",
+      "aprox": "deh-tar-mee-NAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Vamos a determinar el presupuesto exacto mañana.",
+      "ejemplo_es": "We are going to determine the exact budget tomorrow."
+    },
+    {
+      "palabra": "radical",
+      "traduccion": "radical",
+      "ipa": "/radiˈkal/",
+      "aprox": "rah-dee-KAHL",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "radicales",
+      "ejemplo": "Tomaron una decisión radical sobre la empresa.",
+      "ejemplo_es": "They made a radical decision about the company."
+    },
+    {
+      "palabra": "hipotético",
+      "traduccion": "hypothetical",
+      "ipa": "/ipoˈtetiko/",
+      "aprox": "ee-poh-TEH-tee-koh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "hipotéticos",
+      "ejemplo": "Estamos hablando de un caso meramente hipotético.",
+      "ejemplo_es": "We are talking about a purely hypothetical case."
+    },
+    {
+      "palabra": "complejo",
+      "traduccion": "complex",
+      "ipa": "/komˈplexo/",
+      "aprox": "kom-PLEH-hoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "complejos",
+      "ejemplo": "El sistema actual es demasiado complejo.",
+      "ejemplo_es": "The current system is too complex."
+    },
+    {
+      "palabra": "flexible",
+      "traduccion": "flexible",
+      "ipa": "/flekˈsible/",
+      "aprox": "flek-SEE-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "flexibles",
+      "ejemplo": "Prefiero un horario laboral más flexible.",
+      "ejemplo_es": "I prefer a more flexible work schedule."
+    },
+    {
+      "palabra": "supuestamente",
+      "traduccion": "supposedly",
+      "ipa": "/supwestaˈmente/",
+      "aprox": "soop-wehs-tah-MEN-teh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El tren llegaba supuestamente a las ocho.",
+      "ejemplo_es": "The train was supposedly arriving at eight."
+    },
+    {
+      "palabra": "lotería",
+      "traduccion": "lottery",
+      "ipa": "/lo.teˈɾi.a/",
+      "aprox": "lo-te-RÍ-a",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "loterías",
+      "ejemplo": "Si me tocara la lotería mañana, compraría una mansión.",
+      "ejemplo_es": "If I won the lottery tomorrow, I would buy a mansion."
+    },
+    {
+      "palabra": "herencia",
+      "traduccion": "inheritance",
+      "ipa": "/eˈɾen.sja/",
+      "aprox": "e-REN-sya",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "herencias",
+      "ejemplo": "Si recibiera una gran herencia, viajaría por todo el mundo.",
+      "ejemplo_es": "If I received a large inheritance, I would travel all over the world."
+    },
+    {
+      "palabra": "dimitir",
+      "traduccion": "to resign",
+      "ipa": "/di.miˈtiɾ/",
+      "aprox": "di-mi-TIR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si el ministro tuviera ética, debería dimitir hoy mismo.",
+      "ejemplo_es": "If the minister had ethics, he should resign today."
+    },
+    {
+      "palabra": "mudarse",
+      "traduccion": "to move (house)",
+      "ipa": "/muˈdaɾ.se/",
+      "aprox": "mu-DAR-se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si encontrara un trabajo mejor, podría mudarse a otra ciudad.",
+      "ejemplo_es": "If he found a better job, he could move to another city."
+    },
+    {
+      "palabra": "anochecer",
+      "traduccion": "nightfall / to get dark",
+      "ipa": "/a.no.tʃeˈseɾ/",
+      "aprox": "a-no-che-CER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Si salieras ahora mismo, te alcanzaría antes de anochecer.",
+      "ejemplo_es": "If you left right now, I would catch up with you before nightfall."
+    },
+    {
+      "palabra": "antecedentes",
+      "traduccion": "background / criminal record",
+      "ipa": "/an.te.seˈðen.tes/",
+      "aprox": "an-te-ce-DEN-tes",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "antecedentes",
+      "ejemplo": "Si el candidato tuviera antecedentes penales, no lo contratarían.",
+      "ejemplo_es": "If the candidate had a criminal record, they would not hire him."
+    },
+    {
+      "palabra": "pasaporte",
+      "traduccion": "passport",
+      "ipa": "/pa.saˈpoɾ.te/",
+      "aprox": "pa-sa-POR-te",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pasaportes",
+      "ejemplo": "Si tuviera el pasaporte en vigor, volaría a Japón esta misma noche.",
+      "ejemplo_es": "If I had my passport in order, I would fly to Japan tonight."
+    },
+    {
+      "palabra": "despacho",
+      "traduccion": "office / study",
+      "ipa": "/desˈpa.tʃo/",
+      "aprox": "des-PA-cho",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "despachos",
+      "ejemplo": "Si el director estuviera en su despacho, le entregaríamos el informe.",
+      "ejemplo_es": "If the director were in his office, we would hand him the report."
+    }
+  ],
+  "glosario_extra": {
+    "opinión": {
+      "traduccion": "opinion",
+      "ipa": "/opiˈnjon/",
+      "aprox": "oh-pee-NYOHN"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Si tuviera una alternativa mejor, cambiaría de estrategia.",
+      "es": "If I had a better alternative, I would change strategy.",
+      "es_alt": [
+        "If I had a better alternative, I would change my strategy."
+      ],
+      "nota": "Uses Block 1 vocabulary (alternativa) and conditional structure.",
+      "nativa": "Si tuviera otra opción, cambiaría de plan.",
+      "nativa_es": "If I had another option, I would change my plan."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si el escenario fuera diferente, analizaríamos el riesgo.",
+      "es": "If the scenario were different, we would analyze the risk.",
+      "es_alt": [
+        "If the scenario was different, we would analyze the risk."
+      ],
+      "nota": "Combines 'escenario' with imperfect subjunctive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si conocieras la consecuencia, actuarías con más cuidado.",
+      "es": "If you knew the consequence, you would act more carefully.",
+      "es_alt": [
+        "If you knew the consequence, you would act with more care."
+      ],
+      "nota": "Uses 'consecuencia' and familiar tu form.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si este supuesto fuera real, aceptaríamos la condición.",
+      "es": "If this assumption were real, we would accept the condition.",
+      "es_alt": [
+        "If this assumption was real, we would accept the condition."
+      ],
+      "nota": "Connects 'supuesto' and 'condición'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si la hipótesis fuera cierta, resolveríamos el misterio.",
+      "es": "If the hypothesis were true, we would solve the mystery.",
+      "es_alt": [
+        "If the hypothesis was true, we would solve the mystery."
+      ],
+      "nota": "Uses 'hipótesis' in an imaginary context.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Si pudiera desarrollar esta aplicación, ganaría mucho dinero.",
+      "es": "If I could develop this application, I would earn a lot of money.",
+      "es_alt": [
+        "If I could develop this app, I would make a lot of money."
+      ],
+      "nota": "Integrates 'desarrollar' with 'pudiera'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Si tuvieras tiempo para imaginar, propondrías algo nuevo.",
+      "es": "If you had time to imagine, you would propose something new.",
+      "es_alt": [
+        "If you had time to imagine, you'd propose something new."
+      ],
+      "nota": "Combines 'imaginar' and 'proponer'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Si pudiéramos determinar la causa, evitaríamos el problema.",
+      "es": "If we could determine the cause, we would avoid the problem.",
+      "es_alt": [
+        "If we were able to determine the cause, we would avoid the issue."
+      ],
+      "nota": "Uses 'determinar' with 'pudiéramos'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Si el éxito fuera improbable, no intentaríamos nada.",
+      "es": "If success were unlikely, we would not try anything.",
+      "es_alt": [
+        "If success was unlikely, we wouldn't try anything."
+      ],
+      "nota": "Uses 'improbable'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Si supuestos falsos gobernaran, todo fracasaría.",
+      "es": "If false assumptions governed, everything would fail.",
+      "es_alt": [
+        "If false assumptions ruled, everything would fail."
+      ],
+      "nota": "Advanced hypothetical structure.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si hicieras un cambio radical, tu vida mejoraría.",
+      "es": "If you made a radical change, your life would improve.",
+      "es_alt": [
+        "If you made a radical change, your life would get better."
+      ],
+      "nota": "Combines 'radical' with imperfect subjunctive.",
+      "nativa": "Si dieras un giro radical, tu vida cambiaría por completo.",
+      "nativa_es": "If you made a radical turn, your life would change completely."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si este caso fuera hipotético, no me preocuparía tanto.",
+      "es": "If this case were hypothetical, I wouldn't worry so much.",
+      "es_alt": [
+        "If this case was hypothetical, I wouldn't worry so much."
+      ],
+      "nota": "Uses 'hipotético'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si el proceso no fuera tan complejo, lo terminaríamos hoy.",
+      "es": "If the process weren't so complex, we would finish it today.",
+      "es_alt": [
+        "If the process wasn't so complex, we'd finish it today."
+      ],
+      "nota": "Uses 'complejo'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si la empresa fuera más flexible, retendría mejor talento.",
+      "es": "If the company were more flexible, it would retain better talent.",
+      "es_alt": [
+        "If the company was more flexible, it would retain better talent."
+      ],
+      "nota": "Uses 'flexible'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si el plan fuera supuestamente seguro, asumiríamos el riesgo.",
+      "es": "If the plan were supposedly safe, we would assume the risk.",
+      "es_alt": [
+        "If the plan was supposedly safe, we would take the risk."
+      ],
+      "nota": "Combines 'supuestamente' with conditional.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Si esto eventualmente ocurriera, estaríamos preparados.",
+      "es": "If this eventually happened, we would be prepared.",
+      "es_alt": [
+        "If this were to happen eventually, we would be ready."
+      ],
+      "nota": "Uses 'eventualmente'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('tener')",
+      "frase_con_hueco": "Si ___ más tiempo, viajaría por todo el mundo.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "tuviera",
+      "solucion": "Si tuviera más tiempo, viajaría por todo el mundo.",
+      "solucion_es": "If I had more time, I would travel all over the world.",
+      "soluciones_alternativas": [
+        "tuviese"
+      ],
+      "nota_gramatical": "Use the imperfect subjunctive form 'tuviera' after 'si'."
+    },
+    {
+      "prompt": "Conjuga para tú ('poder')",
+      "frase_con_hueco": "Si ___ elegir, ¿qué opción escogerías?",
+      "infinitivo": "poder",
+      "palabra_objetivo": "pudieras",
+      "solucion": "Si pudieras elegir, ¿qué opción escogerías?",
+      "solucion_es": "If you could choose, which option would you pick?",
+      "soluciones_alternativas": [
+        "pudieses"
+      ],
+      "nota_gramatical": "Match the second person singular 'tú' with 'pudieras'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('saber')",
+      "frase_con_hueco": "Si ___ la verdad, te lo diríamos inmediatamente.",
+      "infinitivo": "saber",
+      "palabra_objetivo": "supiéramos",
+      "solucion": "Si supiéramos la verdad, te lo diríamos inmediatamente.",
+      "solucion_es": "If we knew the truth, we would tell you immediately.",
+      "soluciones_alternativas": [
+        "supiésemos"
+      ],
+      "nota_gramatical": "First person plural imperfect subjunctive carries an accent on the stressed vowel."
+    },
+    {
+      "prompt": "Conjuga para él/ella ('hacer')",
+      "frase_con_hueco": "Si él ___ ejercicio, tendría mejor salud.",
+      "infinitivo": "hacer",
+      "palabra_objetivo": "hiciera",
+      "solucion": "Si él hiciera ejercicio, tendría mejor salud.",
+      "solucion_es": "If he exercised, he would have better health.",
+      "soluciones_alternativas": [
+        "hiciese"
+      ],
+      "nota_gramatical": "Hacer changes its root in the subjunctive to hiciera/hiciese."
+    },
+    {
+      "prompt": "Conjuga para ellos/ellas ('decir')",
+      "frase_con_hueco": "Si ellos nos ___, resolveríamos el conflicto.",
+      "infinitivo": "decir",
+      "palabra_objetivo": "dijeran",
+      "solucion": "Si ellos nos dijeran, resolveríamos el conflicto.",
+      "solucion_es": "If they told us, we would resolve the conflict.",
+      "soluciones_alternativas": [
+        "dijesen"
+      ],
+      "nota_gramatical": "Decir drops the 'i' in the third-person plural subjunctive form (dijeran)."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Si tuviera dinero, compraría un coche nuevo.",
+      "orden": "Change the subject from yo to nosotros.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Si tuviéramos dinero, compraríamos un coche nuevo.",
+      "solucion_es": "If we had money, we would buy a new car.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Both the subjunctive verb and the conditional verb shift to the first-person plural.",
+      "version_nativa": "Si tuviéramos pasta, nos pillaríamos un coche nuevo.",
+      "version_nativa_es": "If we had dough, we'd grab a new car."
+    },
+    {
+      "base": "Si pudieras viajar, visitarías Japón.",
+      "orden": "Change from affirmative to negative condition (If you couldn't travel...).",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Si no pudieras viajar, te quedarías en casa.",
+      "solucion_es": "If you couldn't travel, you would stay home.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the imperfect subjunctive verb.",
+      "version_nativa": "Si no pudieras viajar, te tendrías que quedar en casa.",
+      "version_nativa_es": "If you couldn't travel, you'd have to stay home."
+    },
+    {
+      "base": "Si el proceso fuera sencillo, terminaríamos pronto.",
+      "orden": "Change the adjective from sencillo to complejo.",
+      "etiqueta": "Sustitución de vocabulario",
+      "solucion": "Si el proceso fuera complejo, tardaríamos más tiempo.",
+      "solucion_es": "If the process were complex, we would take more time.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Swap the adjective while keeping the conditional structure intact.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Si supiera la respuesta, te ayudaría.",
+      "orden": "Change from yo to usted.",
+      "etiqueta": "Cambio de persona",
+      "solucion": "Si supiera la respuesta, le ayudaría.",
+      "solucion_es": "If you (formal) knew the answer, I would help you.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third-person singular subjunctive 'supiera' can refer to 'usted'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "If I had time...",
+          "pista_es": "tener (yo)",
+          "solucion": "Si tuviera tiempo",
+          "soluciones_alternativas": [
+            "Si tuviese tiempo"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If you had time...",
+          "pista_es": "tener (tú)",
+          "solucion": "Si tuvieras tiempo",
+          "soluciones_alternativas": [
+            "Si tuvieses tiempo"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If we had time...",
+          "pista_es": "tener (nosotros)",
+          "solucion": "Si tuviéramos tiempo",
+          "soluciones_alternativas": [
+            "Si tuviésemos tiempo"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If they had time...",
+          "pista_es": "tener (ellos)",
+          "solucion": "Si tuvieran tiempo",
+          "soluciones_alternativas": [
+            "Si tuviesen tiempo"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing hypothetical career scenarios and alternative life choices with a colleague.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Express a hypothetical condition about having more time.",
+        "keywords": [
+          "tuviera",
+          "tiempo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention an alternative business scenario.",
+        "keywords": [
+          "escenario",
+          "alternativa"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Propose a radical solution.",
+        "keywords": [
+          "radical",
+          "proponer"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué harías si pudieras cambiar algo en tu carrera profesional?",
+    "turnos_locales": [
+      "Si tuviera más tiempo, estudiaría otra carrera.",
+      "En ese escenario, buscaríamos una alternativa flexible.",
+      "Es una propuesta muy interesante para el futuro. ¡Hasta luego!"
+    ],
+    "ejemplo_nativo": "Si tuviera más tiempo libre, desarrollaría mi propio proyecto y tomaría un rumbo completamente diferente.",
+    "ejemplo_nativo_es": "If I had more free time, I would develop my own project and take a completely different path."
+  },
+  "nodos": [
+    {
+      "id": "es-u52-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u52-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u52-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u52-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u52-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing hypothetical career scenarios and alternative life choices with a colleague.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Express a hypothetical condition about having more time.",
+            "keywords": [
+              "tuviera",
+              "tiempo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention an alternative business scenario.",
+            "keywords": [
+              "escenario",
+              "alternativa"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Propose a radical solution.",
+            "keywords": [
+              "radical",
+              "proponer"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué harías si pudieras cambiar algo en tu carrera profesional?",
+        "turnos_locales": [
+          "Si tuviera más tiempo, estudiaría otra carrera.",
+          "En ese escenario, buscaríamos una alternativa flexible.",
+          "Es una propuesta muy interesante para el futuro. ¡Hasta luego!"
+        ],
+        "ejemplo_nativo": "Si tuviera más tiempo libre, desarrollaría mi propio proyecto y tomaría un rumbo completamente diferente.",
+        "ejemplo_nativo_es": "If I had more free time, I would develop my own project and take a completely different path."
+      }
+    }
+  ]
+}

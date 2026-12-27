@@ -1,0 +1,782 @@
+{
+  "id": "es-u12",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 12: Phase 1 Synthesis: Real-Life Dialogue",
+  "titulo_i18n": {
+    "en": "Unit 12: Phase 1 Synthesis: Real-Life Dialogue",
+    "es": "Unidad 12: Síntesis de la Fase 1: Diálogo Real",
+    "fr": "Unité 12 : Synthèse de la phase 1 : Dialogue réel",
+    "cs": "Jednotka 12: Syntéza fáze 1: Reálný dialog"
+  },
+  "descripcion": "Synthesize core verbs, routines, and everyday phrases into natural, fluid conversations.",
+  "descripcion_i18n": {
+    "en": "Synthesize core verbs, routines, and everyday phrases into natural, fluid conversations.",
+    "es": "Sintetiza verbos clave, rutinas y frases cotidianas en conversaciones naturales y fluidas.",
+    "fr": "Synthétisez les verbes clés, les routines et les phrases du quotidien dans des conversations naturelles.",
+    "cs": "Syntetizujte klíčová slovesa, rutiny a každodenní fráze do přirozených, plynulých konverzací."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Combine ser, estar, tener, ir, querer, and gustar with precise time markers and connectors to build complete everyday dialogues. Remember that subject pronouns are usually omitted when verb endings clearly indicate the person.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Block 1: Time & Precision Markers",
+        "formula": "Time Marker + Verb + Complement",
+        "ejemplos": [
+          "Siempre quiero llegar temprano. (I always want to arrive early.)",
+          "A veces necesito cambiar la cita. (Sometimes I need to change the appointment.)"
+        ],
+        "excepcion": "Place frequency adverbs either right before the verb or at the very beginning of the sentence."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Block 2: Circumstances & Locations",
+        "formula": "Estar/Tener + Descriptive Noun or Location",
+        "ejemplos": [
+          "Estoy ocupado con un proyecto nuevo. (I am busy with a new project.)",
+          "Tenemos prisa por llegar tarde. (We are in a hurry because we are late.)"
+        ],
+        "excepcion": "Use estar for temporary states and locations, and tener for age, physical sensations, and possession."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Block 3: Opinions & Preferences",
+        "formula": "Me gusta / Prefiero + Action / Noun",
+        "ejemplos": [
+          "Me gusta bastante este ambiente tranquilo. (I quite like this quiet atmosphere.)",
+          "Prefiero buscar una solución rápida. (I prefer to look for a quick solution.)"
+        ],
+        "excepcion": "Gustar agrees with the thing liked (gusta / gustan), not the person who likes it."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore / consequently",
+        "uso": "Estoy cansado, por lo tanto prefiero descansar."
+      },
+      {
+        "palabra": "sin embargo",
+        "funcion": "however",
+        "uso": "Quiero ir, sin embargo no tengo tiempo."
+      },
+      {
+        "palabra": "además",
+        "funcion": "furthermore / besides",
+        "uso": "El café está delicioso y además es barato."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "querer",
+      "traduccion": "to want",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "quiero",
+          "ejemplo": "Quiero comprar un billete.",
+          "ejemplo_es": "I want to buy a ticket."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "quieres",
+          "ejemplo": "Quieres cambiar el plan.",
+          "ejemplo_es": "You want to change the plan."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "quiere",
+          "ejemplo": "Quiere descansar un rato.",
+          "ejemplo_es": "He wants to rest for a while."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "queremos",
+          "ejemplo": "Queremos salir ahora mismo.",
+          "ejemplo_es": "We want to leave right now."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "queréis",
+          "ejemplo": "Queréis reservar una mesa.",
+          "ejemplo_es": "You all want to reserve a table."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "quieren",
+          "ejemplo": "Quieren saber la verdad.",
+          "ejemplo_es": "They want to know the truth."
+        }
+      ]
+    },
+    {
+      "infinitivo": "tener",
+      "traduccion": "to have",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "tengo",
+          "ejemplo": "Tengo una duda importante.",
+          "ejemplo_es": "I have an important doubt."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "tienes",
+          "ejemplo": "Tienes mucha paciencia.",
+          "ejemplo_es": "You have a lot of patience."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "tiene",
+          "ejemplo": "Tiene una reunión urgente.",
+          "ejemplo_es": "He has an urgent meeting."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "tenemos",
+          "ejemplo": "Tenemos prisa por llegar.",
+          "ejemplo_es": "We are in a hurry to arrive."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "tenéis",
+          "ejemplo": "Tenéis razón en eso.",
+          "ejemplo_es": "You all are right about that."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "tienen",
+          "ejemplo": "Tienen un coche nuevo.",
+          "ejemplo_es": "They have a new car."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "siempre",
+      "traduccion": "always",
+      "ipa": "/ˈsjem.pre/",
+      "aprox": "syem-pre",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Siempre quiero llegar temprano a las citas.",
+      "ejemplo_es": "I always want to arrive early to appointments."
+    },
+    {
+      "palabra": "a veces",
+      "traduccion": "sometimes",
+      "ipa": "/a ˈbe.ses/",
+      "aprox": "ah be-ses",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "A veces quiero cambiar la rutina diaria.",
+      "ejemplo_es": "Sometimes I want to change the daily routine."
+    },
+    {
+      "palabra": "pronto",
+      "traduccion": "soon",
+      "ipa": "/ˈpɾon.to/",
+      "aprox": "pron-to",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a regresar pronto a la oficina.",
+      "ejemplo_es": "I am going to return soon to the office."
+    },
+    {
+      "palabra": "mañana",
+      "traduccion": "tomorrow / morning",
+      "ipa": "/maˈɲa.na/",
+      "aprox": "mah-nya-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "mañanas",
+      "ejemplo": "Tenemos una reunión importante mañana.",
+      "ejemplo_es": "We have an important meeting tomorrow."
+    },
+    {
+      "palabra": "ayer",
+      "traduccion": "yesterday",
+      "ipa": "/aˈʝeɾ/",
+      "aprox": "ah-yer",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero recordar lo que pasó ayer.",
+      "ejemplo_es": "I want to remember what happened yesterday."
+    },
+    {
+      "palabra": "ocupado",
+      "traduccion": "busy",
+      "ipa": "/o.kuˈpa.ðo/",
+      "aprox": "oh-koo-pah-do",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "ocupados",
+      "ejemplo": "Estoy ocupado con un proyecto nuevo.",
+      "ejemplo_es": "I am busy with a new project."
+    },
+    {
+      "palabra": "libre",
+      "traduccion": "free (available)",
+      "ipa": "/ˈli.bɾe/",
+      "aprox": "lee-bre",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "libres",
+      "ejemplo": "Estoy libre para hablar ahora mismo.",
+      "ejemplo_es": "I am free to talk right now."
+    },
+    {
+      "palabra": "enfermo",
+      "traduccion": "sick / ill",
+      "ipa": "/enˈfeɾ.mo/",
+      "aprox": "en-fer-mo",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "enfermos",
+      "ejemplo": "Estoy enfermo y necesito descansar.",
+      "ejemplo_es": "I am sick and I need to rest."
+    },
+    {
+      "palabra": "urgente",
+      "traduccion": "urgent",
+      "ipa": "/uɾˈxen.te/",
+      "aprox": "oor-hen-te",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "urgentes",
+      "ejemplo": "Tengo un asunto urgente que resolver.",
+      "ejemplo_es": "I have an urgent matter to resolve."
+    },
+    {
+      "palabra": "bastante",
+      "traduccion": "quite / enough",
+      "ipa": "/basˈtan.te/",
+      "aprox": "bas-tan-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Me gusta bastante este ambiente agradable.",
+      "ejemplo_es": "I quite like this pleasant atmosphere."
+    },
+    {
+      "palabra": "demasiado",
+      "traduccion": "too much / too",
+      "ipa": "/de.maˈsja.ðo/",
+      "aprox": "deh-mah-syah-do",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tengo demasiado trabajo esta semana.",
+      "ejemplo_es": "I have too much work this week."
+    },
+    {
+      "palabra": "algo",
+      "traduccion": "something / somewhat",
+      "ipa": "/ˈal.ɣo/",
+      "aprox": "al-go",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero decir algo importante ahora.",
+      "ejemplo_es": "I want to say something important now."
+    },
+    {
+      "palabra": "nada",
+      "traduccion": "nothing / anything",
+      "ipa": "/ˈna.ða/",
+      "aprox": "nah-thah",
+      "categoria": "Pronombre",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No tengo nada que decir al respecto.",
+      "ejemplo_es": "I have nothing to say about it."
+    },
+    {
+      "palabra": "quizás",
+      "traduccion": "perhaps / maybe",
+      "ipa": "/kiˈsas/",
+      "aprox": "kee-sas",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quizás voy a viajar el próximo mes.",
+      "ejemplo_es": "Perhaps I am going to travel next month."
+    },
+    {
+      "palabra": "entonces",
+      "traduccion": "then / so",
+      "ipa": "/enˈton.ses/",
+      "aprox": "en-ton-ses",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Entonces quiero pedir la cuenta ahora.",
+      "ejemplo_es": "Then I want to ask for the bill now."
+    }
+  ],
+  "glosario_extra": {
+    "cita": {
+      "traduccion": "appointment",
+      "ipa": "/ˈsi.ta/",
+      "aprox": "see-tah"
+    },
+    "asunto": {
+      "traduccion": "matter / issue",
+      "ipa": "/aˈsun.to/",
+      "aprox": "ah-soon-to"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Siempre quiero llegar temprano a la cita.",
+      "es": "I always want to arrive early to the appointment.",
+      "es_alt": [
+        "I always want to get to the appointment early."
+      ],
+      "nota": "Using siempre + querer + infinitive.",
+      "nativa": "Siempre quiero llegar pronto.",
+      "nativa_es": "I always want to arrive soon."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "A veces necesito cambiar la rutina.",
+      "es": "Sometimes I need to change the routine.",
+      "es_alt": [
+        "I sometimes need to change my routine."
+      ],
+      "nota": "A veces sets the frequency at the start.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Voy a regresar pronto a la oficina.",
+      "es": "I am going to return soon to the office.",
+      "es_alt": [
+        "I will be back at the office soon."
+      ],
+      "nota": "Future plan using ir a + infinitive.",
+      "nativa": "Regreso pronto a la oficina.",
+      "nativa_es": "I'm returning to the office soon."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tenemos una reunión importante mañana.",
+      "es": "We have an important meeting tomorrow.",
+      "es_alt": [
+        "We've got an important meeting tomorrow."
+      ],
+      "nota": "Using tener with time markers.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ayer quiero recordar lo que pasó.",
+      "es": "Yesterday I want to remember what happened.",
+      "es_alt": [
+        "I want to remember what happened yesterday."
+      ],
+      "nota": "Combining past reference with present desire.",
+      "nativa": "Quiero recordar lo que pasó ayer.",
+      "nativa_es": "I want to remember what happened yesterday."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Estoy ocupado con un proyecto nuevo.",
+      "es": "I am busy with a new project.",
+      "es_alt": [
+        "I'm busy working on a new project."
+      ],
+      "nota": "Using estar for temporary state.",
+      "nativa": "Estoy a tope con un proyecto nuevo.",
+      "nativa_es": "I am fully packed with a new project."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Estoy libre para hablar ahora mismo.",
+      "es": "I am free to talk right now.",
+      "es_alt": [
+        "I'm available to chat right now."
+      ],
+      "nota": "Estar + libre + infinitive phrase.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Estoy cansado después del viaje largo.",
+      "es": "I am tired after the long trip.",
+      "es_alt": [
+        "I'm exhausted after the long journey."
+      ],
+      "nota": "Descriptive state with estar.",
+      "nativa": "Estoy hecho polvo tras el viaje largo.",
+      "nativa_es": "I am dead tired after the long trip."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Estoy enfermo y necesito descansar.",
+      "es": "I am sick and I need to rest.",
+      "es_alt": [
+        "I'm ill and I need to rest."
+      ],
+      "nota": "Combining health state with necessity.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tengo un asunto urgente que resolver.",
+      "es": "I have an urgent matter to resolve.",
+      "es_alt": [
+        "I've got an urgent issue to sort out."
+      ],
+      "nota": "Tener + noun + que + infinitive.",
+      "nativa": "Tengo un marrón urgente que resolver.",
+      "nativa_es": "I have an urgent mess to sort out."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Me gusta bastante este ambiente agradable.",
+      "es": "I quite like this pleasant atmosphere.",
+      "es_alt": [
+        "I rather like this pleasant atmosphere."
+      ],
+      "nota": "Gustar with intensifier bastante.",
+      "nativa": "Me mola bastante este ambiente agradable.",
+      "nativa_es": "I really like this pleasant atmosphere."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tengo demasiado trabajo esta semana.",
+      "es": "I have too much work this week.",
+      "es_alt": [
+        "I've got way too much work this week."
+      ],
+      "nota": "Expressing excess with demasiado.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero decir algo importante ahora.",
+      "es": "I want to say something important now.",
+      "es_alt": [
+        "I want to tell you something important now."
+      ],
+      "nota": "Querer + something pronoun + adjective.",
+      "nativa": "Quiero contarte algo importante.",
+      "nativa_es": "I want to tell you something important."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No tengo nada que decir al respecto.",
+      "es": "I have nothing to say about it.",
+      "es_alt": [
+        "I don't have anything to say regarding that."
+      ],
+      "nota": "Negative structure with nada.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quizás voy a viajar el próximo mes.",
+      "es": "Perhaps I am going to travel next month.",
+      "es_alt": [
+        "Maybe I'll travel next month."
+      ],
+      "nota": "Probability marker with future plan.",
+      "nativa": "Igual viajo el mes que viene.",
+      "nativa_es": "Maybe I'll travel next month."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Entonces quiero pedir la cuenta ahora.",
+      "es": "Then I want to ask for the bill now.",
+      "es_alt": [
+        "So I want to request the bill now."
+      ],
+      "nota": "Concluding with entonces.",
+      "nativa": "Pues nada, pido la cuenta ya.",
+      "nativa_es": "Oh well, I'll ask for the bill already."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para 'yo' ('I want')",
+      "frase_con_hueco": "___ comprar un billete para el tren.",
+      "infinitivo": "querer",
+      "palabra_objetivo": "Quiero",
+      "solucion": "Quiero comprar un billete para el tren.",
+      "solucion_es": "I want to buy a ticket for the train.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular of querer."
+    },
+    {
+      "prompt": "Conjuga para 'tú' ('you want')",
+      "frase_con_hueco": "___ cambiar el plan de la reunión.",
+      "infinitivo": "querer",
+      "palabra_objetivo": "Quieres",
+      "solucion": "Quieres cambiar el plan de la reunión.",
+      "solucion_es": "You want to change the meeting plan.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular of querer."
+    },
+    {
+      "prompt": "Conjuga para 'nosotros' ('we have')",
+      "frase_con_hueco": "___ mucha prisa por llegar temprano.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "Tenemos",
+      "solucion": "Tenemos mucha prisa por llegar temprano.",
+      "solucion_es": "We are in a big hurry to arrive early.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural of tener."
+    },
+    {
+      "prompt": "Conjuga para 'él' ('he has')",
+      "frase_con_hueco": "___ un asunto urgente que resolver hoy.",
+      "infinitivo": "tener",
+      "palabra_objetivo": "Tiene",
+      "solucion": "Tiene un asunto urgente que resolver hoy.",
+      "solucion_es": "He has an urgent matter to resolve today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular of tener."
+    },
+    {
+      "prompt": "Conjuga para 'vosotros' ('you all want')",
+      "frase_con_hueco": "___ reservar una mesa para cenar.",
+      "infinitivo": "querer",
+      "palabra_objetivo": "Queréis",
+      "solucion": "Queréis reservar una mesa para cenar.",
+      "solucion_es": "You all want to reserve a table for dinner.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person plural (Spain) of querer."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Quiero comprar un billete.",
+      "orden": "Change to negative form",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No quiero comprar un billete.",
+      "solucion_es": "I don't want to buy a ticket.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the conjugated verb.",
+      "version_nativa": "No me apetece comprar ningún billete.",
+      "version_nativa_es": "I don't feel like buying any ticket."
+    },
+    {
+      "base": "Estoy ocupado con el proyecto.",
+      "orden": "Change subject to plural (nosotros)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Estamos ocupados con el proyecto.",
+      "solucion_es": "We are busy with the project.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate estar and make adjective plural.",
+      "version_nativa": "Estamos a tope con el proyecto.",
+      "version_nativa_es": "We are fully packed with the project."
+    },
+    {
+      "base": "Tengo prisa por llegar temprano.",
+      "orden": "Change subject to third person plural (ellos)",
+      "etiqueta": "Yo → Ellos",
+      "solucion": "Tienen prisa por llegar temprano.",
+      "solucion_es": "They are in a hurry to arrive early.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use tienen for ellos/ellas.",
+      "version_nativa": "Van con prisa por llegar temprano.",
+      "version_nativa_es": "They are rushing to arrive early."
+    },
+    {
+      "base": "Me gusta este ambiente agradable.",
+      "orden": "Make the liked item plural (este ambiente → estos ambientes)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Me gustan estos ambientes agradables.",
+      "solucion_es": "I like these pleasant environments.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change gusta to gustan when the noun is plural.",
+      "version_nativa": "Me molan estos ambientes agradables.",
+      "version_nativa_es": "I really like these pleasant environments."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I want to arrive early",
+          "pista_es": "querer (yo)",
+          "solucion": "Quiero llegar temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "Quiero llegar pronto",
+          "version_nativa_es": "I want to arrive soon"
+        },
+        {
+          "prompt_es": "You want to arrive early",
+          "pista_es": "querer (tú)",
+          "solucion": "Quieres llegar temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "Quieres llegar pronto",
+          "version_nativa_es": "You want to arrive soon"
+        },
+        {
+          "prompt_es": "We want to arrive early",
+          "pista_es": "querer (nosotros)",
+          "solucion": "Queremos llegar temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "Queremos llegar pronto",
+          "version_nativa_es": "We want to arrive soon"
+        },
+        {
+          "prompt_es": "They want to arrive early",
+          "pista_es": "querer (ellos)",
+          "solucion": "Quieren llegar temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "Quieren llegar pronto",
+          "version_nativa_es": "They want to arrive soon"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You meet a colleague at a café to discuss your busy schedule, express your preferences, and plan the next steps.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State that you are busy today and have an urgent matter.",
+        "keywords": [
+          "ocupado",
+          "urgente",
+          "tengo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Express what you want to do or what you prefer.",
+        "keywords": [
+          "quiero",
+          "prefiero",
+          "necesito"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Conclude the conversation and ask for the bill.",
+        "keywords": [
+          "entonces",
+          "cuenta",
+          "gracias"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! ¿Estás libre para hablar un momento?",
+    "turnos_locales": [
+      "Sí, estoy libre, pero tengo prisa.",
+      "Perfecto, ¿qué quieres hacer entonces?",
+      "¡De acuerdo! Aquí tienes la cuenta."
+    ],
+    "ejemplo_nativo": "Hola, estoy algo ocupado hoy porque tengo un asunto urgente, pero quiero hablar un momento contigo y quizás pedir la cuenta entonces.",
+    "ejemplo_nativo_es": "Hello, I'm somewhat busy today because I have an urgent matter, but I want to talk with you for a moment and perhaps ask for the bill then."
+  },
+  "nodos": [
+    {
+      "id": "es-u12-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u12-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u12-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u12-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u12-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You meet a colleague at a café to discuss your busy schedule, express your preferences, and plan the next steps.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State that you are busy today and have an urgent matter.",
+            "keywords": [
+              "ocupado",
+              "urgente",
+              "tengo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Express what you want to do or what you prefer.",
+            "keywords": [
+              "quiero",
+              "prefiero",
+              "necesito"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Conclude the conversation and ask for the bill.",
+            "keywords": [
+              "entonces",
+              "cuenta",
+              "gracias"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! ¿Estás libre para hablar un momento?",
+        "turnos_locales": [
+          "Sí, estoy libre, pero tengo prisa.",
+          "Perfecto, ¿qué quieres hacer entonces?",
+          "¡De acuerdo! Aquí tienes la cuenta."
+        ],
+        "ejemplo_nativo": "Hola, estoy algo ocupado hoy porque tengo un asunto urgente, pero quiero hablar un momento contigo y quizás pedir la cuenta entonces.",
+        "ejemplo_nativo_es": "Hello, I'm somewhat busy today because I have an urgent matter, but I want to talk with you for a moment and perhaps ask for the bill then."
+      }
+    }
+  ]
+}

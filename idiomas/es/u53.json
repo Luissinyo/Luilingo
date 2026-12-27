@@ -1,0 +1,846 @@
+{
+  "id": "es-u53",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 53: Past Hypotheticals & Regrets",
+  "titulo_i18n": {
+    "en": "Unit 53: Past Hypotheticals & Regrets",
+    "es": "Unidad 53: Hipotéticas Pasadas y Arrepentimientos",
+    "fr": "Unité 53 : Hypothèses passées et regrets",
+    "cs": "Jednotka 53: Minulé hypotetické situace a výčitky"
+  },
+  "descripcion": "Master past counterfactuals with pluperfect subjunctive and conditional perfect structures.",
+  "descripcion_i18n": {
+    "en": "Master past counterfactuals with pluperfect subjunctive and conditional perfect structures.",
+    "es": "Domina las estructuras contrafactuales pasadas con el pluscuamperfecto de subjuntivo y condicional compuesto.",
+    "fr": "Maîtrisez les contrefactuels passés avec le subjonctif plus-que-parfait et le conditionnel passé.",
+    "cs": "Zvládněte minulé kontrafaktuály s předminulým subjunktivem a podmínkovým časem."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Express hindsight and unrealized past scenarios using 'si hubiera + participle' matched with 'habría + participle'. This structure targets missed opportunities and past regrets.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Forming the Type 3 Conditional (Past Hypotheses)",
+        "formula": "Si + hubiera [participio], habría [participio]",
+        "ejemplos": [
+          "Si hubiera sabido la verdad, habría cambiado mi decisión. (If I had known the truth, I would have changed my decision.)",
+          "Si hubieras estudiado más, habrías aprobado el examen. (If you had studied more, you would have passed the exam.)"
+        ],
+        "excepcion": "The clauses can be inverted without altering the core counterfactual meaning."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing Reproaches and Hindsight",
+        "formula": "deberías/podrías haber + [participio]",
+        "ejemplos": [
+          "Deberías haber avisado antes de salir de viaje. (You should have given notice before leaving on the trip.)",
+          "Podrías haber evitado ese error grave. (You could have avoided that serious mistake.)"
+        ],
+        "excepcion": "Use 'hubiera debido' for formal literary past obligations, though 'deberías haber' is standard."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Advanced Regrets and Concessions",
+        "formula": "Aun cuando hubiera + [participio] + habría...",
+        "ejemplos": [
+          "Aun cuando hubiera sabido los riesgos, habría aceptado el reto. (Even if I had known the risks, I would have accepted the challenge.)",
+          "Ojalá hubiera tenido otra oportunidad ayer. (I wish I had had another opportunity yesterday.)"
+        ],
+        "excepcion": "Ojalá can take either imperfect or pluperfect subjunctive depending on whether the wish refers to present/future or strictly past regret."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "a decir verdad",
+        "funcion": "to tell the truth",
+        "uso": "A decir verdad, no habría actuado de otra forma."
+      },
+      {
+        "palabra": "en retrospectiva",
+        "funcion": "in retrospect",
+        "uso": "En retrospectiva, deberías haber consultado con un experto."
+      },
+      {
+        "palabra": "por lo visto",
+        "funcion": "apparently / seemingly",
+        "uso": "Por lo visto, si hubiéramos llegado antes, habríamos encontrado sitio."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "haber",
+      "traduccion": "to have (auxiliary)",
+      "tiempo": "Pluperfect Subjunctive",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "hubiera",
+          "ejemplo": "Si hubiera sabido la noticia, habría llamado.",
+          "ejemplo_es": "If I had known the news, I would have called."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "hubieras",
+          "ejemplo": "Si hubieras sabido la noticia, habrías llamado.",
+          "ejemplo_es": "If you had known the news, you would have called."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "hubiera",
+          "ejemplo": "Si hubiera sabido la noticia, habría llamado.",
+          "ejemplo_es": "If he had known the news, he would have called."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "hubiéramos",
+          "ejemplo": "Si hubiéramos sabido la noticia, habríamos llamado.",
+          "ejemplo_es": "If we had known the news, we would have called."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "hubierais",
+          "ejemplo": "Si hubierais sabido la noticia, habríais llamado.",
+          "ejemplo_es": "If you all had known the news, you would have called."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "hubieran",
+          "ejemplo": "Si hubieran sabido la noticia, habrían llamado.",
+          "ejemplo_es": "If they had known the news, they would have called."
+        }
+      ]
+    },
+    {
+      "infinitivo": "poder",
+      "traduccion": "to be able to / can",
+      "tiempo": "Conditional Perfect",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "habría podido",
+          "ejemplo": "Yo habría podido ayudar en el proyecto.",
+          "ejemplo_es": "I would have been able to help with the project."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "habrías podido",
+          "ejemplo": "Tú habrías podido ayudar en el proyecto.",
+          "ejemplo_es": "You would have been able to help with the project."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "habría podido",
+          "ejemplo": "Él habría podido ayudar en el proyecto.",
+          "ejemplo_es": "He would have been able to help with the project."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "habríamos podido",
+          "ejemplo": "Nosotros habríamos podido ayudar en el proyecto.",
+          "ejemplo_es": "We would have been able to help with the project."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "habríais podido",
+          "ejemplo": "Vosotros habríais podido ayudar en el proyecto.",
+          "ejemplo_es": "You all would have been able to help with the project."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "habrían podido",
+          "ejemplo": "Ellos habrían podido ayudar en el proyecto.",
+          "ejemplo_es": "They would have been able to help with the project."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "arrepentimiento",
+      "traduccion": "regret",
+      "ipa": "/ar.re.pen.tiˈmjen.to/",
+      "aprox": "ar-reh-pen-tee-MYEN-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "arrepentimientos",
+      "ejemplo": "El arrepentimiento llegó demasiado tarde.",
+      "ejemplo_es": "The regret arrived too late."
+    },
+    {
+      "palabra": "retrospectiva",
+      "traduccion": "retrospect / hindsight",
+      "ipa": "/re.tɾos.pekˈti.βa/",
+      "aprox": "reh-tros-pek-TEE-vah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "retrospectivas",
+      "ejemplo": "En retrospectiva, fue una gran decisión.",
+      "ejemplo_es": "In retrospect, it was a great decision."
+    },
+    {
+      "palabra": "reproche",
+      "traduccion": "reproach / blame",
+      "ipa": "/reˈpɾo.tʃe/",
+      "aprox": "reh-PROH-cheh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "reproches",
+      "ejemplo": "No hay espacio para ningún reproche.",
+      "ejemplo_es": "There is no room for any reproach."
+    },
+    {
+      "palabra": "inevitable",
+      "traduccion": "inevitable",
+      "ipa": "/i.ne.βiˈta.βle/",
+      "aprox": "ee-neh-vee-TAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "inevitables",
+      "ejemplo": "El resultado fue totalmente inevitable.",
+      "ejemplo_es": "The outcome was totally inevitable."
+    },
+    {
+      "palabra": "omisión",
+      "traduccion": "omission",
+      "ipa": "/o.miˈsjon/",
+      "aprox": "oh-mee-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "omisiones",
+      "ejemplo": "Esa omisión causó el problema.",
+      "ejemplo_es": "That omission caused the problem."
+    },
+    {
+      "palabra": "descuido",
+      "traduccion": "oversight / carelessness",
+      "ipa": "/desˈkwi.ðo/",
+      "aprox": "des-KWBEE-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "descuidos",
+      "ejemplo": "Fue un pequeño descuido imperdonable.",
+      "ejemplo_es": "It was an unforgivable little oversight."
+    },
+    {
+      "palabra": "rectificar",
+      "traduccion": "to rectify / to correct",
+      "ipa": "/rek.ti.fiˈkaɾ/",
+      "aprox": "rek-tee-fee-KAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito rectificar mi error hoy.",
+      "ejemplo_es": "I need to rectify my mistake today."
+    },
+    {
+      "palabra": "valorable",
+      "traduccion": "valuable / worth considering",
+      "ipa": "/ba.loˈɾa.βle/",
+      "aprox": "bah-loh-RAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "valorables",
+      "ejemplo": "Su opinión es muy valorable.",
+      "ejemplo_es": "His opinion is very valuable."
+    },
+    {
+      "palabra": "condicional",
+      "traduccion": "conditional",
+      "ipa": "/kon.di.sjoˈnal/",
+      "aprox": "kon-dee-syoh-NAL",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "condicionales",
+      "ejemplo": "Estudiamos la frase condicional avanzada.",
+      "ejemplo_es": "We studied the advanced conditional sentence."
+    },
+    {
+      "palabra": "remedio",
+      "traduccion": "remedy / help",
+      "ipa": "/reˈme.ðjo/",
+      "aprox": "reh-MEH-dyoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "remedios",
+      "ejemplo": "Ya no hay remedio para eso.",
+      "ejemplo_es": "There is no remedy for that anymore."
+    },
+    {
+      "palabra": "manuscrito",
+      "traduccion": "manuscript",
+      "ipa": "/manuˈskɾito/",
+      "aprox": "ma-nuS-CRI-to",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "manuscritos",
+      "ejemplo": "Podría haber quemado el manuscrito original si hubiera sabido que iba a perder todo su valor histórico.",
+      "ejemplo_es": "Podría haber quemado el manuscrito original si hubiera sabido que iba a perder todo su valor histórico."
+    },
+    {
+      "palabra": "desenlace",
+      "traduccion": "outcome / ending",
+      "ipa": "/desenˈlase/",
+      "aprox": "de-sen-LA-se",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "desenlaces",
+      "ejemplo": "Ojalá hubiéramos previsto este fatídico desenlace antes de firmar aquel contrato.",
+      "ejemplo_es": "Ojalá hubiéramos previsto este fatídico desenlace antes de firmar aquel contrato."
+    },
+    {
+      "palabra": "escrúpulo",
+      "traduccion": "scruple / qualm",
+      "ipa": "/esˈkɾupulo/",
+      "aprox": "es-CRU-pu-lo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "escrúpulos",
+      "ejemplo": "Aquel socio no debió actuar sin el menor escrúpulo financiero durante la crisis.",
+      "ejemplo_es": "Aquel socio no debió actuar sin el menor escrúpulo financiero durante la crisis."
+    },
+    {
+      "palabra": "retroceder",
+      "traduccion": "to step back / to go back",
+      "ipa": "/retɾoseˈdeɾ/",
+      "aprox": "re-tro-ce-DER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tengo que retroceder en el tiempo para enmendar el error cometido ayer.",
+      "ejemplo_es": "Tengo que retroceder en el tiempo para enmendar el error cometido ayer."
+    },
+    {
+      "palabra": "desestimar",
+      "traduccion": "to dismiss / to reject",
+      "ipa": "/desestiˈmaɾ/",
+      "aprox": "de-ses-ti-MAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debiste desestimar aquella oferta laboral cuando tuviste la oportunidad el mes pasado.",
+      "ejemplo_es": "Debiste desestimar aquella oferta laboral cuando tuviste la oportunidad el mes pasado."
+    },
+    {
+      "palabra": "extraviarse",
+      "traduccion": "to get lost / to go astray",
+      "ipa": "/ekstɾaˈvjaɾse/",
+      "aprox": "eks-tra-VIAR-se",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Temo que pudo extraviarse la carta crucial que envié la semana pasada.",
+      "ejemplo_es": "Temo que pudo extraviarse la carta crucial que envié la semana pasada."
+    },
+    {
+      "palabra": "extemporáneo",
+      "traduccion": "untimely / out of time",
+      "ipa": "/ekstempoˈɾaneo/",
+      "aprox": "eks-tem-po-RA-ne-o",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "extemporáneos",
+      "ejemplo": "Resultó ser un comentario tan extemporáneo que arruinó toda la negociación.",
+      "ejemplo_es": "Resultó ser un comentario tan extemporáneo que arruinó toda la negociación."
+    },
+    {
+      "palabra": "irreparable",
+      "traduccion": "irreparable",
+      "ipa": "/irepaˈɾable/",
+      "aprox": "i-rre-pa-RA-ble",
+      "categoria": "Adjetivo",
+      "genero": "masculino/femenino",
+      "plural": "irreparables",
+      "ejemplo": "Causamos un daño irreparable al no haber escuchado las advertencias previas.",
+      "ejemplo_es": "Causamos un daño irreparable al no haber escuchado las advertencias previas."
+    },
+    {
+      "palabra": "inoportunamente",
+      "traduccion": "untimely / at the wrong time",
+      "ipa": "/inoɾpoˈtunamente/",
+      "aprox": "i-nor-po-TU-na-men-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Apareció inoportunamente justo cuando estábamos discutiendo los detalles del arrepentimiento.",
+      "ejemplo_es": "Apareció inoportunamente justo cuando estábamos discutiendo los detalles del arrepentimiento."
+    },
+    {
+      "palabra": "a toro pasado",
+      "traduccion": "with the benefit of hindsight",
+      "ipa": "/a ˈtoɾo paˈsado/",
+      "aprox": "a TO-ro pa-SA-do",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Es muy fácil hablar de lo ocurrido a toro pasado.",
+      "ejemplo_es": "It is very easy to talk about what happened with the benefit of hindsight."
+    }
+  ],
+  "glosario_extra": {
+    "verdad": {
+      "traduccion": "truth",
+      "ipa": "/beɾˈðað/",
+      "aprox": "ber-DAD"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Si hubiera sabido la verdad, habría cambiado mi decisión.",
+      "es": "If I had known the truth, I would have changed my decision.",
+      "es_alt": [
+        "Had I known the truth, I would have changed my decision."
+      ],
+      "nota": "Type 3 conditional using hubiera sabido and habría cambiado.",
+      "nativa": "Si hubiera sabido cómo era, ni me lo habría pensado.",
+      "nativa_es": "If I had known what it was like, I wouldn't even have thought twice about it."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si hubieras estudiado más, habrías aprobado el examen.",
+      "es": "If you had studied more, you would have passed the exam.",
+      "es_alt": [
+        "Had you studied more, you would have passed the test."
+      ],
+      "nota": "Direct reproach using second person singular.",
+      "nativa": "De haber estudiado un poco más, habrías aprobado fijo.",
+      "nativa_es": "Had you studied a bit more, you would have passed for sure."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si nos hubiéramos organizado antes, habríamos evitado el imprevisto.",
+      "es": "If we had organized ourselves earlier, we would have avoided the unexpected hitch.",
+      "es_alt": [
+        "If we had planned ahead, we would have avoided the surprise hitch."
+      ],
+      "nota": "Plural reflexive structure with hubiéramos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si el escenario hubiera sido otro, el resultado habría cambiado.",
+      "es": "If the scenario had been different, the outcome would have changed.",
+      "es_alt": [
+        "Had the scenario been different, the result would have shifted."
+      ],
+      "nota": "Using vocab words 'escenario' and 'hipotético'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Si hubiera tenido otra oportunidad, habría actuado de otra manera.",
+      "es": "If I had had another opportunity, I would have acted differently.",
+      "es_alt": [
+        "Had I had another chance, I would have behaved differently."
+      ],
+      "nota": "Combining 'oportunidad' with past subjunctive.",
+      "nativa": "Si hubiera tenido otra oportunidad, lo habría hecho cien veces mejor.",
+      "nativa_es": "If I had had another chance, I would have done it a hundred times better."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Deberías haber avisado antes de cometer ese error.",
+      "es": "You should have given notice before making that mistake.",
+      "es_alt": [
+        "You ought to have warned us before making that mistake."
+      ],
+      "nota": "Expressing hindsight reproach with deberías haber.",
+      "nativa": "Tenías que haber avisado antes de liarla.",
+      "nativa_es": "You should have warned us before messing things up."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Podrías haber evitado el arrepentimiento si hubieras escuchado.",
+      "es": "You could have avoided the regret if you had listened.",
+      "es_alt": [
+        "You might have avoided the regret if you had listened."
+      ],
+      "nota": "Combining could have with if-clause.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "En retrospectiva, deberías haber aceptado la alternativa.",
+      "es": "In retrospect, you should have accepted the alternative.",
+      "es_alt": [
+        "Looking back, you ought to have taken the alternative."
+      ],
+      "nota": "Uses connector 'en retrospectiva' and 'alternativa'.",
+      "nativa": "Pensándolo bien, tenías que haber pillado la otra opción.",
+      "nativa_es": "Thinking about it, you should have grabbed the other option."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Podríamos haber rectificado a tiempo si no hubiera habido omisiones.",
+      "es": "We could have rectified in time if there hadn't been omissions.",
+      "es_alt": [
+        "We might have corrected it in time if there had been no omissions."
+      ],
+      "nota": "Uses impersonal haber in past subjunctive.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El reproche era inevitable tras semejante descuido.",
+      "es": "The reproach was inevitable after such an oversight.",
+      "es_alt": [
+        "The blame was inevitable after such a careless mistake."
+      ],
+      "nota": "Describing inevitable consequences.",
+      "nativa": "Era de esperar que se montara este pollo por ese despiste.",
+      "nativa_es": "It was to be expected that this fuss would kick up over that oversight."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Aun cuando hubiera sabido las consecuencias, habría tomado el mismo camino.",
+      "es": "Even if I had known the consequences, I would have taken the same path.",
+      "es_alt": [
+        "Even had I known the consequences, I would have taken the exact same route."
+      ],
+      "nota": "Advanced concessive clause with aun cuando.",
+      "nativa": "Aunque lo hubiera sabido de antemano, habría hecho lo mismo.",
+      "nativa_es": "Even if I had known beforehand, I would have done the same thing."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ojalá hubiera tenido más tiempo para evitar el desastre.",
+      "es": "I wish I had had more time to avoid the disaster.",
+      "es_alt": [
+        "If only I had had more time to prevent the disaster."
+      ],
+      "nota": "Expressing deep past wishes with ojalá + pluperfect subjunctive.",
+      "nativa": "Quién hubiera tenido más tiempo para evitar el lío.",
+      "nativa_es": "If only someone had had more time to avoid the mess."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "A decir verdad, si hubiéramos supuesto esto antes, no lamentaríamos nada.",
+      "es": "To tell the truth, if we had supposed this earlier, we wouldn't regret anything.",
+      "es_alt": [
+        "Truth be told, had we assumed this earlier, we wouldn't be regretting anything."
+      ],
+      "nota": "Blending conditional clause with present regret result.",
+      "nativa": "La verdad sea dicha, si lo hubiéramos pensado antes, ahora no estaríamos lamentándolo.",
+      "nativa_es": "Truth be told, if we had thought about it earlier, we wouldn't be regretting it now."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por lo visto, si hubieras prestado atención a la advertencia, habrías triunfado.",
+      "es": "Apparently, if you had paid attention to the warning, you would have succeeded.",
+      "es_alt": [
+        "Seemingly, had you paid attention to the warning, you would have triumphed."
+      ],
+      "nota": "Combining connector 'por lo visto' with conditional perfect.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Habría sido un error imperdonable si no hubiéramos rectificado nuestra postura.",
+      "es": "It would have been an unforgivable mistake if we hadn't rectified our stance.",
+      "es_alt": [
+        "It would have been an inexcusable error if we hadn't corrected our position."
+      ],
+      "nota": "Complex structural layout with main conditional clause first.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "En retrospectiva, ojalá nos hubieran dado una alternativa más valorable.",
+      "es": "In retrospect, I wish they had given us a more valuable alternative.",
+      "es_alt": [
+        "Looking back, if only they had given us a more worthwhile alternative."
+      ],
+      "nota": "Combining retrospection, ojalá, and advanced vocabulary.",
+      "nativa": "Pensándolo bien, ojalá nos hubieran ofrecido algo que valiera más la pena.",
+      "nativa_es": "Thinking it over, I wish they had offered us something more worthwhile."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('If I had known...')",
+      "frase_con_hueco": "Si ___ sabido la verdad, habría cambiado.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "hubiera",
+      "solucion": "Si hubiera sabido la verdad, habría cambiado.",
+      "solucion_es": "If I had known the truth, I would have changed.",
+      "soluciones_alternativas": [
+        "hubiese"
+      ],
+      "nota_gramatical": "First person singular pluperfect subjunctive of haber."
+    },
+    {
+      "prompt": "Conjuga para tú ('If you had studied...')",
+      "frase_con_hueco": "Si ___ estudiado más, habrías aprobado.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "hubieras",
+      "solucion": "Si hubieras estudiado más, habrías aprobado.",
+      "solucion_es": "If you had studied more, you would have passed.",
+      "soluciones_alternativas": [
+        "hubieses"
+      ],
+      "nota_gramatical": "Second person singular pluperfect subjunctive."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('If we had organized...')",
+      "frase_con_hueco": "Si nos ___ organizado antes, habríamos ganado.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "hubiéramos",
+      "solucion": "Si nos hubiéramos organizado antes, habríamos ganado.",
+      "solucion_es": "If we had organized ourselves earlier, we would have won.",
+      "soluciones_alternativas": [
+        "hubiésemos"
+      ],
+      "nota_gramatical": "First person plural pluperfect subjunctive."
+    },
+    {
+      "prompt": "Conjuga para él/ella ('He would have been able to...')",
+      "frase_con_hueco": "Él ___ podido ayudar en el proyecto.",
+      "infinitivo": "poder",
+      "palabra_objetivo": "habría",
+      "solucion": "Él habría podido ayudar en el proyecto.",
+      "solucion_es": "He would have been able to help with the project.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular conditional auxiliary for modal verb."
+    },
+    {
+      "prompt": "Conjuga para ellos ('If they had known...')",
+      "frase_con_hueco": "Si ___ sabido los riesgos, habrían evitado el problema.",
+      "infinitivo": "haber",
+      "palabra_objetivo": "hubieran",
+      "solucion": "Si hubieran sabido los riesgos, habrían evitado el problema.",
+      "solucion_es": "If they had known the risks, they would have avoided the problem.",
+      "soluciones_alternativas": [
+        "hubiesen"
+      ],
+      "nota_gramatical": "Third person plural pluperfect subjunctive."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Si hubiera sabido la verdad, habría cambiado mi decisión.",
+      "orden": "Change the subject from yo (hubiera sabido) to tú (hubieras sabido).",
+      "etiqueta": "1st Person → 2nd Person",
+      "solucion": "Si hubieras sabido la verdad, habrías cambiado tu decisión.",
+      "solucion_es": "If you had known the truth, you would have changed your decision.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Both clauses must shift their person agreement accordingly.",
+      "version_nativa": "Si hubieras sabido cómo era, habrías cambiado de opinión.",
+      "version_nativa_es": "If you had known what it was like, you would have changed your mind."
+    },
+    {
+      "base": "Deberías haber avisado antes de cometer ese error.",
+      "orden": "Transform from singular reproach to plural reproach (nosotros).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Deberíamos haber avisado antes de cometer ese error.",
+      "solucion_es": "We should have given notice before making that mistake.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate deberíamos and adjust possessive if needed.",
+      "version_nativa": "Tendríamos que haber avisado antes de meter la pata.",
+      "version_nativa_es": "We should have given notice before messing up."
+    },
+    {
+      "base": "Si hubiera tenido otra oportunidad, habría actuado diferente.",
+      "orden": "Make the hypothesis negative in the subordinate clause.",
+      "etiqueta": "Affirmative → Negative",
+      "solucion": "Si no hubiera tenido otra oportunidad, habría actuado diferente.",
+      "solucion_es": "If I had not had another opportunity, I would have acted differently.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the auxiliary verb 'hubiera'.",
+      "version_nativa": "Si no hubiera tenido otra oportunidad, habría actuado de otra forma.",
+      "version_nativa_es": "If I hadn't had another chance, I would have acted otherwise."
+    },
+    {
+      "base": "Ojalá hubiera tenido más tiempo para evitar el desastre.",
+      "orden": "Change the subject of the wish from yo to ellos.",
+      "etiqueta": "Subject Shift",
+      "solucion": "Ojalá hubieran tenido más tiempo para evitar el desastre.",
+      "solucion_es": "I wish they had had more time to avoid the disaster.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use hubieran for third person plural subject.",
+      "version_nativa": "Ojalá hubieran tenido más margen para evitar semejante lío.",
+      "version_nativa_es": "I wish they had had more leeway to avoid such a mess."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "If I had known... (saber)",
+          "pista_es": "yo form of hubiera",
+          "solucion": "Si hubiera sabido",
+          "soluciones_alternativas": [
+            "Si hubiese sabido"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If you had known... (saber)",
+          "pista_es": "tú form of hubieras",
+          "solucion": "Si hubieras sabido",
+          "soluciones_alternativas": [
+            "Si hubieses sabido"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If we had known... (saber)",
+          "pista_es": "nosotros form of hubiéramos",
+          "solucion": "Si hubiéramos sabido",
+          "soluciones_alternativas": [
+            "Si hubiésemos sabido"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "If they had known... (saber)",
+          "pista_es": "ellos form of hubieran",
+          "solucion": "Si hubieran sabido",
+          "soluciones_alternativas": [
+            "Si hubiesen sabido"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing past business decisions and regrets with a colleague in hindsight.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Express a past hypothetical condition about a missed business opportunity.",
+        "keywords": [
+          "hubiera",
+          "oportunidad",
+          "habría"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Acknowledge a past mistake or oversight using hindsight.",
+        "keywords": [
+          "retrospectiva",
+          "descuido",
+          "error"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Conclude with a forward-looking statement about rectifying the outcome.",
+        "keywords": [
+          "rectificar",
+          "alternativa"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué habría pasado si hubiéramos aceptado aquella oferta de trabajo?",
+    "turnos_locales": [
+      "En retrospectiva, fue un grave descuido por nuestra parte.",
+      "Si hubiéramos sabido las consecuencias, habríamos actuado diferente.",
+      "Ahora debemos buscar una alternativa y rectificar."
+    ],
+    "ejemplo_nativo": "Si hubiera sabido cómo iba a terminar todo, habría tomado otra decisión y hoy no tendríamos ningún arrepentimiento.",
+    "ejemplo_nativo_es": "If I had known how everything was going to end up, I would have made a different decision and today we wouldn't have any regrets."
+  },
+  "nodos": [
+    {
+      "id": "es-u53-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u53-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u53-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u53-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u53-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing past business decisions and regrets with a colleague in hindsight.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Express a past hypothetical condition about a missed business opportunity.",
+            "keywords": [
+              "hubiera",
+              "oportunidad",
+              "habría"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Acknowledge a past mistake or oversight using hindsight.",
+            "keywords": [
+              "retrospectiva",
+              "descuido",
+              "error"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Conclude with a forward-looking statement about rectifying the outcome.",
+            "keywords": [
+              "rectificar",
+              "alternativa"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué habría pasado si hubiéramos aceptado aquella oferta de trabajo?",
+        "turnos_locales": [
+          "En retrospectiva, fue un grave descuido por nuestra parte.",
+          "Si hubiéramos sabido las consecuencias, habríamos actuado diferente.",
+          "Ahora debemos buscar una alternativa y rectificar."
+        ],
+        "ejemplo_nativo": "Si hubiera sabido cómo iba a terminar todo, habría tomado otra decisión y hoy no tendríamos ningún arrepentimiento.",
+        "ejemplo_nativo_es": "If I had known how everything was going to end up, I would have made a different decision and today we wouldn't have any regrets."
+      }
+    }
+  ]
+}

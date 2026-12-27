@@ -1,0 +1,415 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unité 7 : Se déplacer : Ir, Venir et Prépositions",
+  "descripcion": "Maîtrisez les verbes de mouvement ir et venir combinés avec des prépositions et des lieux.",
+  "teoria": {
+    "regla_clave": "Utilisez 'ir' (aller) avec la destination en utilisant 'a' (ir a la tienda, ir al parque). Utilisez 'venir' (venir) pour un mouvement vers le locuteur. Rappelez-vous que 'a + el' se contracte automatiquement en 'al'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Exprimer des destinations avec 'ir a'",
+        "formula": "ir + a + lieu",
+        "ejemplos": [
+          "Voy a la oficina. (Je vais au bureau.)",
+          "Vas al banco hoy. (Tu vas à la banque aujourd'hui.)"
+        ],
+        "excepcion": "Les noms féminins prennent 'a la', les noms masculins singuliers prennent 'al'."
+      },
+      {
+        "titulo": "Indiquer l'origine et le mouvement avec 'venir'",
+        "formula": "venir + de + lieu",
+        "ejemplos": [
+          "Vengo del trabajo ahora. (Je viens du travail maintenant.)",
+          "Vienes de la estación. (Tu viens de la gare.)"
+        ],
+        "excepcion": "'de + el' se contracte en 'del', mais 'de + la' reste inchangé."
+      },
+      {
+        "titulo": "Ajouter des détails sur le transport et le lieu",
+        "formula": "ir/venir + en + transport / estar + en + lieu",
+        "ejemplos": [
+          "Voy en metro al centro. (Je vais en métro au centre-ville.)",
+          "Estamos en la farmacia. (Nous sommes à la pharmacie.)"
+        ],
+        "excepcion": "Utilisez 'a pie' pour marcher au lieu de 'en pie'."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "indique le temps présent"
+      },
+      {
+        "funcion": "indique le retard"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "aller",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "I go to work early."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You go to the market today."
+        },
+        {
+          "persona": "él / ella (il / elle)",
+          "ejemplo_es": "She goes to the pharmacy."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We go to the shopping mall."
+        },
+        {
+          "persona": "ellos / ellas (ils / elles)",
+          "ejemplo_es": "They go to the station."
+        }
+      ]
+    },
+    {
+      "traduccion": "venir",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "yo (je)",
+          "ejemplo_es": "I am coming from work now."
+        },
+        {
+          "persona": "tú (tu)",
+          "ejemplo_es": "You come from the office late."
+        },
+        {
+          "persona": "él / ella (il / elle)",
+          "ejemplo_es": "He is coming from the bank."
+        },
+        {
+          "persona": "nosotros (nous)",
+          "ejemplo_es": "We come from the station together."
+        },
+        {
+          "persona": "ellos / ellas (ils / elles)",
+          "ejemplo_es": "They come from downtown."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "banque",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to find a nearby bank.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "gare",
+      "categoria": "Nom",
+      "ejemplo_es": "I am looking for the train station.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "parc",
+      "categoria": "Nom",
+      "ejemplo_es": "I prefer to visit this quiet park.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "pharmacie",
+      "categoria": "Nom",
+      "ejemplo_es": "You must look for an open pharmacy.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "hôpital",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to locate the main hospital.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "supermarché",
+      "categoria": "Nom",
+      "ejemplo_es": "I want to visit the big supermarket.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "aéroport",
+      "categoria": "Nom",
+      "ejemplo_es": "You must reach the airport on time.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "musée",
+      "categoria": "Nom",
+      "ejemplo_es": "I like to visit the historical museum.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "rue",
+      "categoria": "Nom",
+      "ejemplo_es": "I prefer to walk along this street.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "place / carré",
+      "categoria": "Nom",
+      "ejemplo_es": "We can cross the central square.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "hôtel",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to book the elegant hotel.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "métro",
+      "categoria": "Nom",
+      "ejemplo_es": "I prefer to take the fast subway.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "bus / autobus",
+      "categoria": "Nom",
+      "ejemplo_es": "You must wait for the bus here.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "taxi",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to call a yellow taxi.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "valise",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to pack my light suitcase.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "carte / plan",
+      "categoria": "Nom",
+      "ejemplo_es": "You must check the city map.",
+      "genero": "masculin"
+    }
+  ],
+  "glosario_extra": {
+    "cercano": {
+      "traduccion": "proche"
+    },
+    "rápido": {
+      "traduccion": "rapide"
+    }
+  },
+  "frases": [
+    {
+      "es": "I am going to the office.",
+      "es_alt": [
+        "I go to the office."
+      ],
+      "nota": "Utilisation de 'ir a la' avec des lieux féminins.",
+      "nativa_es": "I'm heading to the office."
+    },
+    {
+      "es": "You are going to the bank today.",
+      "es_alt": [
+        "You go to the bank today."
+      ],
+      "nota": "La contraction de a + el devient al."
+    },
+    {
+      "es": "She goes to the shop.",
+      "es_alt": [
+        "She is going to the shop."
+      ],
+      "nota": "Construction avec un nom féminin singulier."
+    },
+    {
+      "es": "We are going to the park together.",
+      "es_alt": [
+        "We go to the park together."
+      ],
+      "nota": "Première personne du pluriel ir + al."
+    },
+    {
+      "es": "They go to the station.",
+      "es_alt": [
+        "They are going to the station."
+      ],
+      "nota": "Sujet pluriel avec une destination singulière."
+    },
+    {
+      "es": "I am coming from work now.",
+      "es_alt": [
+        "I come from work now."
+      ],
+      "nota": "Utilisation de 'venir de' avec la contraction del."
+    },
+    {
+      "es": "You are coming from the pharmacy late.",
+      "es_alt": [
+        "You come from the pharmacy late."
+      ],
+      "nota": "L'origine féminine utilise 'de la'."
+    },
+    {
+      "es": "He is coming from the hospital.",
+      "es_alt": [
+        "He comes from the hospital."
+      ],
+      "nota": "Contraction du nom masculin del."
+    },
+    {
+      "es": "We are coming from the supermarket.",
+      "es_alt": [
+        "We come from the supermarket."
+      ],
+      "nota": "Pronom pluriel avec venir del."
+    },
+    {
+      "es": "They are coming from the airport.",
+      "es_alt": [
+        "They come from the airport."
+      ],
+      "nota": "Exprimer l'origine depuis un lieu masculin."
+    },
+    {
+      "es": "I go by subway downtown.",
+      "es_alt": [
+        "I am going downtown by subway."
+      ],
+      "nota": "Utilisation de 'en' pour le transport et 'al' pour la destination."
+    },
+    {
+      "es": "You are coming by bus.",
+      "es_alt": [
+        "You come by bus."
+      ],
+      "nota": "Préposition de transport en."
+    },
+    {
+      "es": "I buy a ticket at the station.",
+      "es_alt": [
+        "I am buying a ticket at the station."
+      ],
+      "nota": "Association du vocabulaire billete et estación."
+    },
+    {
+      "es": "I am packing my suitcase for the trip.",
+      "es_alt": [
+        "I pack my suitcase for the trip."
+      ],
+      "nota": "Utilisation de maleta et action de préparer."
+    },
+    {
+      "es": "I check the map in the square.",
+      "es_alt": [
+        "I am checking the map in the square."
+      ],
+      "nota": "Utilisation de mapa et plaza."
+    },
+    {
+      "es": "We take a taxi to the hotel.",
+      "es_alt": [
+        "We are taking a taxi to the hotel."
+      ],
+      "nota": "Association de taxi, al et hotel."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour yo ('je vais au bureau')",
+      "solucion_es": "I go to the office.",
+      "nota_gramatical": "La première personne du singulier de ir est voy."
+    },
+    {
+      "prompt": "Conjuguez pour tú ('tu vas à la banque')",
+      "solucion_es": "You go to the bank.",
+      "nota_gramatical": "La deuxième personne du singulier de ir est vas."
+    },
+    {
+      "prompt": "Conjuguez pour nosotros ('nous allons au parc')",
+      "solucion_es": "We go to the park.",
+      "nota_gramatical": "La première personne du pluriel de ir est vamos."
+    },
+    {
+      "prompt": "Conjuguez pour yo ('je viens du travail')",
+      "solucion_es": "I come from work.",
+      "nota_gramatical": "La première personne du singulier de venir est vengo."
+    },
+    {
+      "prompt": "Conjuguez pour ellos ('ils viennent de la gare')",
+      "solucion_es": "They come from the station.",
+      "nota_gramatical": "La troisième personne du pluriel de venir est vienen."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Changer le pronom par nosotros",
+      "solucion_es": "We go to the office.",
+      "nota_gramatical": "Changer voy par vamos.",
+      "version_nativa_es": "We're heading to the office."
+    },
+    {
+      "etiqueta": "Première personne → Deuxième personne",
+      "orden": "Changer le pronom par tú",
+      "solucion_es": "You come from work.",
+      "nota_gramatical": "Changer vengo par vienes."
+    },
+    {
+      "etiqueta": "Deuxième personne → Troisième personne",
+      "orden": "Changer le pronom par él",
+      "solucion_es": "He goes to the bank today.",
+      "nota_gramatical": "Changer vas par va."
+    },
+    {
+      "etiqueta": "Singulier → Pluriel",
+      "orden": "Changer le pronom par nosotros",
+      "solucion_es": "We come from the station.",
+      "nota_gramatical": "Changer viene par venimos."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint verbe — changez la forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "I go to the bank",
+          "pista_es": "Utiliser ir (yo)"
+        },
+        {
+          "prompt_es": "You go to the bank",
+          "pista_es": "Utiliser ir (tú)"
+        },
+        {
+          "prompt_es": "He comes from the bank",
+          "pista_es": "Utiliser venir (él)"
+        },
+        {
+          "prompt_es": "We come from the bank",
+          "pista_es": "Utiliser venir (nosotros)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Parler de l'endroit où l'on va et d'où l'on vient dans la ville.",
+    "ejemplo_nativo_es": "I am going to the bank and then I am coming to the office.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Indiquez où vous allez en utilisant ir"
+      },
+      {
+        "id": "m2",
+        "texto": "Indiquez d'où vous venez en utilisant venir"
+      },
+      {
+        "id": "m3",
+        "texto": "Mentionnez un moyen de transport ou un lieu de la ville"
+      }
+    ]
+  }
+}

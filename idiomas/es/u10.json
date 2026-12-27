@@ -1,0 +1,798 @@
+{
+  "id": "es-u10",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 10: Can, Must & Know: Poder, Deber, Saber",
+  "titulo_i18n": {
+    "en": "Unit 10: Can, Must & Know: Poder, Deber, Saber",
+    "es": "Unidad 10: Poder, Deber y Saber",
+    "fr": "Unité 10 : Pouvoir, Devoir et Savoir",
+    "cs": "Jednotka 10: Moci, Muset a Vědět"
+  },
+  "descripcion": "Master modal verbs for ability and obligation, and choose between saber and conocer.",
+  "descripcion_i18n": {
+    "en": "Master modal verbs for ability and obligation, and choose between saber and conocer.",
+    "es": "Domina los verbos modales de habilidad y obligación, y elige entre saber y conocer.",
+    "fr": "Maîtrisez les verbes modaux d'aptitude et d'obligation, et choisissez entre saber et conocer.",
+    "cs": "Zvládněte modální slovesa pro schopnost a povinnost a zvolte mezi saber a conocer."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Modal verbs like poder and deber are followed directly by an infinitive. Use saber for facts, data, and skills, and conocer for people and familiar places.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing Ability with Poder",
+        "formula": "poder (conjugated) + infinitive",
+        "ejemplos": [
+          "Puedo hablar español con mis amigos. (I can speak Spanish with my friends.)",
+          "No puedes salir tarde hoy. (You cannot go out late today.)"
+        ],
+        "excepcion": "The stem changes from o to ue in most forms except nosotros."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing Obligation with Deber",
+        "formula": "deber (conjugated) + infinitive",
+        "ejemplos": [
+          "Debes estudiar más para el examen. (You must study more for the exam.)",
+          "Debemos terminar este proyecto hoy. (We must finish this project today.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Saber vs. Conocer for Knowing",
+        "formula": "saber (facts/skills) vs. conocer (people/places)",
+        "ejemplos": [
+          "Sé hablar tres idiomas con fluidez. (I know how to speak three languages fluently.)",
+          "Conozco muy bien esta hermosa ciudad. (I know this beautiful city very well.)"
+        ],
+        "excepcion": "Conocer requires the personal 'a' when the direct object is a specific person."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "por eso",
+        "funcion": "therefore / that's why",
+        "uso": "No tengo tiempo, por eso no puedo ir."
+      },
+      {
+        "palabra": "quizá",
+        "funcion": "perhaps / maybe",
+        "uso": "Quizá podemos viajar este verano."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "poder",
+      "traduccion": "can / to be able to",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "puedo",
+          "ejemplo": "Puedo resolver este problema difícil.",
+          "ejemplo_es": "I can solve this difficult problem."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "puedes",
+          "ejemplo": "Puedes resolver este problema difícil.",
+          "ejemplo_es": "You can solve this difficult problem."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "puede",
+          "ejemplo": "Puede resolver este problema difícil.",
+          "ejemplo_es": "He can solve this difficult problem."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "podemos",
+          "ejemplo": "Podemos resolver este problema difícil.",
+          "ejemplo_es": "We can solve this difficult problem."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "pueden",
+          "ejemplo": "Pueden resolver este problema difícil.",
+          "ejemplo_es": "They can solve this difficult problem."
+        }
+      ]
+    },
+    {
+      "infinitivo": "saber",
+      "traduccion": "to know (facts / skills)",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "sé",
+          "ejemplo": "Sé tocar la guitarra clásica.",
+          "ejemplo_es": "I know how to play the classical guitar."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "sabes",
+          "ejemplo": "Sabes tocar la guitarra clásica.",
+          "ejemplo_es": "You know how to play the classical guitar."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "sabe",
+          "ejemplo": "Sabe tocar la guitarra clásica.",
+          "ejemplo_es": "He knows how to play the classical guitar."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "sabemos",
+          "ejemplo": "Sabemos tocar la guitarra clásica.",
+          "ejemplo_es": "We know how to play the classical guitar."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "saben",
+          "ejemplo": "Saben tocar la guitarra clásica.",
+          "ejemplo_es": "They know how to play the classical guitar."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "poder",
+      "traduccion": "can / power",
+      "ipa": "/poˈdeɾ/",
+      "aprox": "poh-DEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero poder hablar sin miedo.",
+      "ejemplo_es": "I want to be able to speak without fear."
+    },
+    {
+      "palabra": "deber",
+      "traduccion": "must / should / duty",
+      "ipa": "/deˈbeɾ/",
+      "aprox": "deh-BEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes deber el dinero al banco.",
+      "ejemplo_es": "You must owe the money to the bank."
+    },
+    {
+      "palabra": "saber",
+      "traduccion": "to know (facts)",
+      "ipa": "/saˈbeɾ/",
+      "aprox": "sah-BEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito saber la verdad ahora.",
+      "ejemplo_es": "I need to know the truth now."
+    },
+    {
+      "palabra": "conocer",
+      "traduccion": "to know / to meet (people/places)",
+      "ipa": "/konoˈseɾ/",
+      "aprox": "koh-noh-SEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero conocer Madrid este año.",
+      "ejemplo_es": "I want to get to know Madrid this year."
+    },
+    {
+      "palabra": "habilidad",
+      "traduccion": "ability / skill",
+      "ipa": "/abiliˈdad/",
+      "aprox": "ah-bee-lee-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "habilidades",
+      "ejemplo": "Esta es una habilidad muy útil.",
+      "ejemplo_es": "This is a very useful skill."
+    },
+    {
+      "palabra": "obligación",
+      "traduccion": "obligation",
+      "ipa": "/obliɣaˈsjon/",
+      "aprox": "oh-blee-gah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "obligaciones",
+      "ejemplo": "Tengo una obligación importante.",
+      "ejemplo_es": "I have an important obligation."
+    },
+    {
+      "palabra": "secreto",
+      "traduccion": "secret",
+      "ipa": "/seˈkɾeto/",
+      "aprox": "seh-KREH-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "secretos",
+      "ejemplo": "Ella guarda un secreto muy grande.",
+      "ejemplo_es": "She keeps a very big secret."
+    },
+    {
+      "palabra": "norma",
+      "traduccion": "rule / standard",
+      "ipa": "/ˈnoɾma/",
+      "aprox": "NOHR-mah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "normas",
+      "ejemplo": "Debes respetar esta norma estricta.",
+      "ejemplo_es": "You must respect this strict rule."
+    },
+    {
+      "palabra": "respuesta",
+      "traduccion": "answer / response",
+      "ipa": "/resˈpwesta/",
+      "aprox": "rehs-PWES-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "respuestas",
+      "ejemplo": "Busco una respuesta clara hoy.",
+      "ejemplo_es": "I am looking for a clear answer today."
+    },
+    {
+      "palabra": "información",
+      "traduccion": "information",
+      "ipa": "/infoɾmaˈsjon/",
+      "aprox": "een-fohr-mah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "informaciones",
+      "ejemplo": "Necesito más información relevante.",
+      "ejemplo_es": "I need more relevant information."
+    },
+    {
+      "palabra": "motivo",
+      "traduccion": "reason / motive",
+      "ipa": "/moˈtiβo/",
+      "aprox": "moh-TEE-voh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "motivos",
+      "ejemplo": "No conozco el motivo exacto.",
+      "ejemplo_es": "I do not know the exact reason."
+    },
+    {
+      "palabra": "problema",
+      "traduccion": "problem",
+      "ipa": "/pɾoˈblema/",
+      "aprox": "proh-BLEH-mah",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "problemas",
+      "ejemplo": "Podemos resolver este problema juntos.",
+      "ejemplo_es": "We can solve this problem together."
+    },
+    {
+      "palabra": "solución",
+      "traduccion": "solution",
+      "ipa": "/soluˈsjon/",
+      "aprox": "soh-loo-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "soluciones",
+      "ejemplo": "Debemos encontrar una solución rápida.",
+      "ejemplo_es": "We must find a quick solution."
+    },
+    {
+      "palabra": "verdad",
+      "traduccion": "truth",
+      "ipa": "/beɾˈdad/",
+      "aprox": "behr-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "verdades",
+      "ejemplo": "Quiero saber toda la verdad.",
+      "ejemplo_es": "I want to know the whole truth."
+    },
+    {
+      "palabra": "experiencia",
+      "traduccion": "experience",
+      "ipa": "/ekspeˈɾjensja/",
+      "aprox": "eks-peh-RYEHN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "experiencias",
+      "ejemplo": "Conozco bien esta experiencia única.",
+      "ejemplo_es": "I know this unique experience well."
+    },
+    {
+      "palabra": "decisión",
+      "traduccion": "decision",
+      "ipa": "/desiˈsjon/",
+      "aprox": "deh-see-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "decisiones",
+      "ejemplo": "Debes tomar una decisión firme.",
+      "ejemplo_es": "You must make a firm decision."
+    },
+    {
+      "palabra": "oportunidad",
+      "traduccion": "opportunity",
+      "ipa": "/opoɾtuniˈdad/",
+      "aprox": "oh-por-too-nee-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "oportunidades",
+      "ejemplo": "Podemos aprovechar esta gran oportunidad.",
+      "ejemplo_es": "We can take advantage of this great opportunity."
+    },
+    {
+      "palabra": "situación",
+      "traduccion": "situation",
+      "ipa": "/sitwaˈsjon/",
+      "aprox": "seet-wah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "situaciones",
+      "ejemplo": "Debemos controlar esta situación difícil.",
+      "ejemplo_es": "We must control this difficult situation."
+    },
+    {
+      "palabra": "resultado",
+      "traduccion": "result",
+      "ipa": "/resulˈtado/",
+      "aprox": "reh-sool-TAH-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "resultados",
+      "ejemplo": "Podemos esperar un buen resultado.",
+      "ejemplo_es": "We can expect a good result."
+    }
+  ],
+  "glosario_extra": {
+    "fluidez": {
+      "traduccion": "fluency",
+      "ipa": "/flwiˈdes/",
+      "aprox": "flwee-DEHS"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Puedo hablar español bien.",
+      "es": "I can speak Spanish well.",
+      "es_alt": [
+        "I am able to speak Spanish well."
+      ],
+      "nota": "Using poder + infinitive.",
+      "nativa": "Se me da bien hablar español.",
+      "nativa_es": "Speaking Spanish comes easily to me."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No puedes ocultar este secreto.",
+      "es": "You cannot hide this secret.",
+      "es_alt": [
+        "You can't hide this secret."
+      ],
+      "nota": "Negative modal structure.",
+      "nativa": "Es imposible que ocultes este secreto.",
+      "nativa_es": "It's impossible for you to hide this secret."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "¿Puedes resolver el problema?",
+      "es": "Can you solve the problem?",
+      "es_alt": [
+        "Are you able to solve the problem?"
+      ],
+      "nota": "Interrogative modal structure.",
+      "nativa": "¿Te ves capaz de resolver el problema?",
+      "nativa_es": "Do you feel capable of solving the problem?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Podemos mejorar nuestra habilidad.",
+      "es": "We can improve our skill.",
+      "es_alt": [
+        "We are able to improve our skill."
+      ],
+      "nota": "Plural subject with poder.",
+      "nativa": "Estamos a tiempo de mejorar nuestra habilidad.",
+      "nativa_es": "We're in time to improve our skill."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ellos pueden ver la verdad.",
+      "es": "They can see the truth.",
+      "es_alt": [
+        "They are able to see the truth."
+      ],
+      "nota": "Third-person plural modal.",
+      "nativa": "Salto a la vista que ellos ven la verdad.",
+      "nativa_es": "It's obvious that they see the truth."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debes respetar esta norma.",
+      "es": "You must respect this rule.",
+      "es_alt": [
+        "You have to respect this rule."
+      ],
+      "nota": "Using deber for obligation.",
+      "nativa": "Te toca respetar esta norma.",
+      "nativa_es": "It's your turn to respect this rule."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debemos buscar una solución.",
+      "es": "We must look for a solution.",
+      "es_alt": [
+        "We have to find a solution."
+      ],
+      "nota": "First-person plural obligation.",
+      "nativa": "Nos urge buscar una solución.",
+      "nativa_es": "We urgently need to find a solution."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Qué debo decir ahora?",
+      "es": "What must I say now?",
+      "es_alt": [
+        "What should I say now?"
+      ],
+      "nota": "Question with deber.",
+      "nativa": "¿Qué se supone que diga ahora?",
+      "nativa_es": "What am I supposed to say now?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ella debe tomar una decisión.",
+      "es": "She must make a decision.",
+      "es_alt": [
+        "She has to make a decision."
+      ],
+      "nota": "Third-person singular obligation.",
+      "nativa": "A ella le toca tomar una decisión.",
+      "nativa_es": "It's up to her to make a decision."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No debes olvidar la información.",
+      "es": "You must not forget the information.",
+      "es_alt": [
+        "You shouldn't forget the information."
+      ],
+      "nota": "Negative obligation.",
+      "nativa": "Ni se te ocurra olvidar la información.",
+      "nativa_es": "Don't even think about forgetting the information."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Sé la respuesta correcta.",
+      "es": "I know the correct answer.",
+      "es_alt": [
+        "I know the right answer."
+      ],
+      "nota": "Saber for factual knowledge.",
+      "nativa": "Tengo clarísima la respuesta correcta.",
+      "nativa_es": "I'm crystal clear on the correct answer."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Conozco bien este proyecto.",
+      "es": "I know this project well.",
+      "es_alt": [
+        "I am familiar with this project."
+      ],
+      "nota": "Conocer for familiarity with things.",
+      "nativa": "Tengo más que trillado este proyecto.",
+      "nativa_es": "I know this project inside out."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Sabes el motivo de esto?",
+      "es": "Do you know the reason for this?",
+      "es_alt": [
+        "Do you know why this is?"
+      ],
+      "nota": "Saber for facts/reasons.",
+      "nativa": "¿Te haces una idea del motivo de esto?",
+      "nativa_es": "Do you have any idea about the reason for this?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Conocemos una gran oportunidad.",
+      "es": "We know a great opportunity.",
+      "es_alt": [
+        "We are familiar with a great opportunity."
+      ],
+      "nota": "Conocer with opportunities.",
+      "nativa": "Tenemos fichada una gran oportunidad.",
+      "nativa_es": "We've got our eyes on a great opportunity."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ellos no saben la verdad.",
+      "es": "They do not know the truth.",
+      "es_alt": [
+        "They don't know the truth."
+      ],
+      "nota": "Negative saber.",
+      "nativa": "Ellos están en Babia sobre la verdad.",
+      "nativa_es": "They are clueless about the truth."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Conozco una situación similar.",
+      "es": "I know a similar situation.",
+      "es_alt": [
+        "I am familiar with a similar situation."
+      ],
+      "nota": "Conocer for experiential familiarity.",
+      "nativa": "Me suena de sobra una situación similar.",
+      "nativa_es": "A similar situation sounds all too familiar to me."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I can')",
+      "frase_con_hueco": "___ hablar español con fluidez.",
+      "infinitivo": "poder",
+      "palabra_objetivo": "Puedo",
+      "solucion": "Puedo hablar español con fluidez.",
+      "solucion_es": "I can speak Spanish fluently.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem change o -> ue in present tense."
+    },
+    {
+      "prompt": "Conjuga para tú ('You must')",
+      "frase_con_hueco": "___ estudiar esta norma importante.",
+      "infinitivo": "deber",
+      "palabra_objetivo": "Debes",
+      "solucion": "Debes estudiar esta norma importante.",
+      "solucion_es": "You must study this important rule.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -er verb conjugation for tú."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('We know')",
+      "frase_con_hueco": "___ toda la información secreta.",
+      "infinitivo": "saber",
+      "palabra_objetivo": "Sabemos",
+      "solucion": "Sabemos toda la información secreta.",
+      "solucion_es": "We know all the secret information.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular first-person singular 'sé', regular in other persons."
+    },
+    {
+      "prompt": "Conjuga para ella ('She knows')",
+      "frase_con_hueco": "Ella ___ este proyecto internacional.",
+      "infinitivo": "conocer",
+      "palabra_objetivo": "conoce",
+      "solucion": "Ella conoce este proyecto internacional.",
+      "solucion_es": "She knows this international project.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Irregular first-person 'conozco', regular in third person."
+    },
+    {
+      "prompt": "Conjuga para ellos ('They can')",
+      "frase_con_hueco": "Ellos ___ resolver el problema.",
+      "infinitivo": "poder",
+      "palabra_objetivo": "pueden",
+      "solucion": "Ellos pueden resolver el problema.",
+      "solucion_es": "They can solve the problem.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem change o -> ue in plural form."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Puedo hablar español.",
+      "orden": "Change to negative form",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No puedo hablar español.",
+      "solucion_es": "I cannot speak Spanish.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the conjugated modal verb.",
+      "version_nativa": "Me es imposible hablar español.",
+      "version_nativa_es": "It's impossible for me to speak Spanish."
+    },
+    {
+      "base": "Debes estudiar la norma.",
+      "orden": "Change to plural (You all must study the rule)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Debéis estudiar la norma.",
+      "solucion_es": "You all must study the rule.",
+      "soluciones_alternativas": [
+        "Deben estudiar la norma."
+      ],
+      "nota_gramatical": "Use debéis for vosotros or deben for ustedes.",
+      "version_nativa": "Os toca estudiar la norma.",
+      "version_nativa_es": "It's your turn to study the rule."
+    },
+    {
+      "base": "Sé la respuesta.",
+      "orden": "Change to question form",
+      "etiqueta": "Afirmativo → Interrogativo",
+      "solucion": "¿Sé la respuesta?",
+      "solucion_es": "Do I know the answer?",
+      "soluciones_alternativas": [
+        "¿Sabes la respuesta?"
+      ],
+      "nota_gramatical": "Add opening and closing question marks.",
+      "version_nativa": "¿A que sé la respuesta?",
+      "version_nativa_es": "I bet I know the answer, right?"
+    },
+    {
+      "base": "Conozco este lugar.",
+      "orden": "Change to negative form",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No conozco este lugar.",
+      "solucion_es": "I do not know this place.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add 'no' before the verb conocer.",
+      "version_nativa": "Este lugar no me suena de nada.",
+      "version_nativa_es": "This place doesn't ring a bell at all."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I can",
+          "pista_es": "poder (yo)",
+          "solucion": "Puedo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You must",
+          "pista_es": "deber (tú)",
+          "solucion": "Debes",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "He knows (fact)",
+          "pista_es": "saber (él)",
+          "solucion": "Sabe",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We know (people/places)",
+          "pista_es": "conocer (nosotros)",
+          "solucion": "Conocemos",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing abilities, duties, and what you know or are familiar with in a new project.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State what you can do.",
+        "keywords": [
+          "puedo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention an obligation you have.",
+        "keywords": [
+          "debo"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Explain what you know or are familiar with.",
+        "keywords": [
+          "sé",
+          "conozco"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué puedes hacer para ayudar con el proyecto?",
+    "turnos_locales": [
+      "Puedo organizar toda la información.",
+      "También debo terminar el informe hoy.",
+      "Sé la verdad y conozco bien al equipo."
+    ],
+    "ejemplo_nativo": "Puedo encargarme de organizar la información, debo terminar el informe hoy y ya conozco bien al equipo.",
+    "ejemplo_nativo_es": "I can take care of organizing the information, I must finish the report today, and I already know the team well."
+  },
+  "nodos": [
+    {
+      "id": "es-u10-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u10-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u10-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u10-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u10-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing abilities, duties, and what you know or are familiar with in a new project.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State what you can do.",
+            "keywords": [
+              "puedo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention an obligation you have.",
+            "keywords": [
+              "debo"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Explain what you know or are familiar with.",
+            "keywords": [
+              "sé",
+              "conozco"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué puedes hacer para ayudar con el proyecto?",
+        "turnos_locales": [
+          "Puedo organizar toda la información.",
+          "También debo terminar el informe hoy.",
+          "Sé la verdad y conozco bien al equipo."
+        ],
+        "ejemplo_nativo": "Puedo encargarme de organizar la información, debo terminar el informe hoy y ya conozco bien al equipo.",
+        "ejemplo_nativo_es": "I can take care of organizing the information, I must finish the report today, and I already know the team well."
+      }
+    }
+  ]
+}

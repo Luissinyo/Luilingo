@@ -1,0 +1,427 @@
+{
+  "etapa_titulo": "Phase 1 : Kit de conversation de base",
+  "titulo": "Unit 5 : Verbes réguliers en -ar et actions quotidiennes",
+  "descripcion": "Maîtrisez les terminaisons des verbes réguliers en -ar, formulez des questions directes et exprimez des actions quotidiennes.",
+  "teoria": {
+    "regla_clave": "Les verbes réguliers en -ar suivent un modèle prévisible : retirez le -ar et ajoutez -o, -as, -a, -amos, -áis, -an. Les pronoms comme yo ou tú sont souvent omis car la terminaison du verbe indique clairement qui fait l'action. Pour faire une phrase négative, placez simplement « no » juste avant le verbe conjugué.",
+    "reglas_bloque": [
+      {
+        "titulo": "Conjugaison des verbes en -ar de base (yo & tú)",
+        "formula": "Hablar → hablo (je parle) / hablas (tu parles)",
+        "ejemplos": [
+          "Hablo español con calma. (Je parle espagnol calmement.)",
+          "¿Trabajas mucho hoy? (Travailles-tu beaucoup aujourd'hui ?)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "titulo": "Ajout des formes de la troisième personne et de la négation",
+        "formula": "no + hablo / habla",
+        "ejemplos": [
+          "No hablo inglés en clase. (Je ne parle pas anglais en classe.)",
+          "Ella estudia medicina aquí. (Elle étudie la médecine ici.)"
+        ],
+        "excepcion": "Le pronom sujet est uniquement ajouté pour insister ou par souci de clarté."
+      },
+      {
+        "titulo": "Formes plurielles et échanges de routine complets",
+        "formula": "hablamos / habláis / hablan",
+        "ejemplos": [
+          "Trabajamos juntos en la oficina. (Nous travaillons ensemble au bureau.)",
+          "¿Compran ustedes el billete? (Achetez-vous le billet ?)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "exprime l'ajout ou l'accord"
+      },
+      {
+        "funcion": "indique la fréquence"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "parler",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "ejemplo_es": "I speak Spanish with my friends."
+        },
+        {
+          "persona": "tu (tú informel)",
+          "ejemplo_es": "You speak the language very well."
+        },
+        {
+          "persona": "il / elle / vous (él / ella / usted formel)",
+          "ejemplo_es": "She speaks slowly."
+        },
+        {
+          "persona": "nous (nosotros / nosotras)",
+          "ejemplo_es": "We speak at the meeting."
+        },
+        {
+          "persona": "vous (vosotros / vosotras pluriel informel)",
+          "ejemplo_es": "You guys speak too loudly."
+        },
+        {
+          "persona": "ils / elles / vous (ellos / ellas / ustedes pluriel formel)",
+          "ejemplo_es": "They speak on the phone."
+        }
+      ]
+    },
+    {
+      "traduccion": "travailler",
+      "tiempo": "Présent",
+      "formas": [
+        {
+          "persona": "je (yo)",
+          "ejemplo_es": "I work from home today."
+        },
+        {
+          "persona": "tu (tú informel)",
+          "ejemplo_es": "You work downtown."
+        },
+        {
+          "persona": "il / elle / vous (él / ella / usted formel)",
+          "ejemplo_es": "You work many hours."
+        },
+        {
+          "persona": "nous (nosotros / nosotras)",
+          "ejemplo_es": "We work as a team."
+        },
+        {
+          "persona": "vous (vosotros / vosotras pluriel informel)",
+          "ejemplo_es": "You guys work on weekends."
+        },
+        {
+          "persona": "ils / elles / vous (ellos / ellas / ustedes pluriel formel)",
+          "ejemplo_es": "They work very late."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "bureau",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to visit the office tomorrow.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "projet",
+      "categoria": "Nom",
+      "ejemplo_es": "I want to finish the project today.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "rapport",
+      "categoria": "Nom",
+      "ejemplo_es": "You must review the report now.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "réunion",
+      "categoria": "Nom",
+      "ejemplo_es": "You must prepare the weekly meeting.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "horaire / emploi du temps",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to check the schedule.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "courrier / e-mail",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to send an email.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "message",
+      "categoria": "Nom",
+      "ejemplo_es": "You must read this urgent message.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "client",
+      "categoria": "Nom",
+      "ejemplo_es": "I want to greet the new client.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "étude / studio",
+      "categoria": "Nom",
+      "ejemplo_es": "I want to start a new study.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "examen",
+      "categoria": "Nom",
+      "ejemplo_es": "You must pass the difficult exam.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "leçon",
+      "categoria": "Nom",
+      "ejemplo_es": "I am going to review the lesson.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "cahier",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to buy a notebook.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "facture",
+      "categoria": "Nom",
+      "ejemplo_es": "You must pay the bill today.",
+      "genero": "féminin"
+    },
+    {
+      "traduccion": "cadeau",
+      "categoria": "Nom",
+      "ejemplo_es": "I want to buy a special gift.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "sac / sac à main",
+      "categoria": "Nom",
+      "ejemplo_es": "I need to buy a new bag.",
+      "genero": "masculin"
+    },
+    {
+      "traduccion": "étudier",
+      "categoria": "Verbe",
+      "ejemplo_es": "I want to study Spanish every day."
+    },
+    {
+      "traduccion": "acheter",
+      "categoria": "Verbe",
+      "ejemplo_es": "I need to buy a new notebook."
+    }
+  ],
+  "glosario_extra": {
+    "hoy": {
+      "traduccion": "aujourd'hui"
+    },
+    "aquí": {
+      "traduccion": "ici"
+    }
+  },
+  "frases": [
+    {
+      "es": "I speak Spanish in the office.",
+      "es_alt": [
+        "I speak Spanish at the office."
+      ],
+      "nota": "Utilisation de la première personne du présent de hablar.",
+      "nativa_es": "I speak Spanish in the office (casual)."
+    },
+    {
+      "es": "Do you work on the project today?",
+      "es_alt": [
+        "Are you working on the project today?"
+      ],
+      "nota": "Formulation d'une question directe avec tú."
+    },
+    {
+      "es": "I don't speak English here.",
+      "es_alt": [
+        "I do not speak English here."
+      ],
+      "nota": "Placement de « no » avant le verbe conjugué."
+    },
+    {
+      "es": "I study the schedule calmly.",
+      "es_alt": [
+        "I study the schedule quietly."
+      ],
+      "nota": "Utilisation de la forme de la première personne de estudiar."
+    },
+    {
+      "es": "Are you buying a gift?",
+      "es_alt": [
+        "Do you buy a present?"
+      ],
+      "nota": "Question fermée directe avec comprar."
+    },
+    {
+      "es": "She works in the central office.",
+      "es_alt": [
+        "She works at the main office."
+      ],
+      "nota": "Terminaison de la troisième personne du singulier pour les verbes en -ar (-a)."
+    },
+    {
+      "es": "I don't study the report today.",
+      "es_alt": [
+        "I am not studying the report today."
+      ],
+      "nota": "Combinaison de la négation avec un objet direct."
+    },
+    {
+      "es": "Do you speak with the client?",
+      "es_alt": [
+        "Are you speaking with the client? (formal)"
+      ],
+      "nota": "Utilisation du pronom formel usted."
+    },
+    {
+      "es": "He buys a new notebook.",
+      "es_alt": [
+        "He is purchasing a new notebook."
+      ],
+      "nota": "Accord de l'adjectif avec libreta."
+    },
+    {
+      "es": "You don't work in the meeting.",
+      "es_alt": [
+        "You do not work during the meeting."
+      ],
+      "nota": "Énoncé négatif avec tú."
+    },
+    {
+      "es": "We work together on the project.",
+      "es_alt": [
+        "We work together on the project."
+      ],
+      "nota": "Première personne du pluriel (terminaison -amos)."
+    },
+    {
+      "es": "Do you guys study for the exam tomorrow?",
+      "es_alt": [
+        "Are you studying the exam tomorrow? (Spain plural)"
+      ],
+      "nota": "Deuxième personne du pluriel (terminaison -áis)."
+    },
+    {
+      "es": "They speak with the client.",
+      "es_alt": [
+        "They talk to the customer."
+      ],
+      "nota": "Troisième personne du pluriel (terminaison -an)."
+    },
+    {
+      "es": "We don't buy the expensive bag.",
+      "es_alt": [
+        "We do not purchase the expensive handbag."
+      ],
+      "nota": "Négation au pluriel avec un objet direct."
+    },
+    {
+      "es": "Do you pay the bill here? / Do you buy the invoice here?",
+      "es_alt": [
+        "Are you purchasing the invoice here?"
+      ],
+      "nota": "Question formelle au pluriel avec ustedes."
+    },
+    {
+      "es": "We work and study every day.",
+      "es_alt": [
+        "We work and study each day."
+      ],
+      "nota": "Association de deux verbes réguliers en -ar au pluriel."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuguez pour yo (« Je travaille »)",
+      "solucion_es": "I work in the office.",
+      "nota_gramatical": "La première personne du singulier de trabajar supprime -ar et ajoute -o."
+    },
+    {
+      "prompt": "Conjuguez pour tú (« Tu parles »)",
+      "solucion_es": "Do you speak Spanish?",
+      "nota_gramatical": "La deuxième personne du singulier informelle ajoute -as."
+    },
+    {
+      "prompt": "Conjuguez pour ella (« Elle étudie »)",
+      "solucion_es": "She studies the exam.",
+      "nota_gramatical": "La troisième personne du singulier ajoute -a."
+    },
+    {
+      "prompt": "Conjuguez pour nosotros (« Nous achetons »)",
+      "solucion_es": "We buy a gift.",
+      "nota_gramatical": "La première personne du pluriel ajoute -amos."
+    },
+    {
+      "prompt": "Conjuguez pour ellos (« Ils travaillent »)",
+      "solucion_es": "They work late.",
+      "nota_gramatical": "La troisième personne du pluriel ajoute -an."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Afirmativo → Negativo",
+      "orden": "Passer à la forme négative.",
+      "solucion_es": "I don't work in the office.",
+      "nota_gramatical": "Placez « no » avant le verbe.",
+      "version_nativa_es": "I don't work in the office (casual)."
+    },
+    {
+      "etiqueta": "Singular → Plural",
+      "orden": "Changer le sujet par nosotros.",
+      "solucion_es": "We talk about the project.",
+      "nota_gramatical": "Mettre le verbe à la première personne du pluriel."
+    },
+    {
+      "etiqueta": "Afirmativo → Interrogativo",
+      "orden": "Transformer en question directe.",
+      "solucion_es": "Do you study the exam?",
+      "nota_gramatical": "Ajouter des points d'interrogation inversés."
+    },
+    {
+      "etiqueta": "Tú → Usted",
+      "orden": "Changer le sujet par usted.",
+      "solucion_es": "You buy a bag. (formal)",
+      "nota_gramatical": "Usted utilise la forme de la troisième personne du singulier."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Sprint de verbes — changez de forme à chaque fois :",
+      "pasos": [
+        {
+          "prompt_es": "I speak Spanish",
+          "pista_es": "hablar (yo)"
+        },
+        {
+          "prompt_es": "You speak Spanish",
+          "pista_es": "hablar (tú)"
+        },
+        {
+          "prompt_es": "She speaks Spanish",
+          "pista_es": "hablar (ella)"
+        },
+        {
+          "prompt_es": "We speak Spanish",
+          "pista_es": "hablar (nosotros)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Parler des routines de travail, des études et des achats au bureau.",
+    "ejemplo_nativo_es": "Yes, I work in the office and study Spanish every day.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Dites où vous travaillez en utilisant un verbe régulier en -ar."
+      },
+      {
+        "id": "m2",
+        "texto": "Demandez à votre partenaire s'il/elle étudie l'espagnol."
+      },
+      {
+        "id": "m3",
+        "texto": "Mentionnez que vous achetez un nouveau cahier."
+      }
+    ]
+  }
+}

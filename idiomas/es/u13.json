@@ -1,0 +1,785 @@
+{
+  "id": "es-u13",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 13: Reflexive Verbs & Morning Routine",
+  "titulo_i18n": {
+    "en": "Unit 13: Reflexive Verbs & Morning Routine",
+    "es": "Unidad 13: Verbos reflexivos y rutina matutina",
+    "fr": "Unit 13 : Verbes pronominaux et routine matinale",
+    "cs": "Jednotka 13: Zvratná slovesa a ranní rutina"
+  },
+  "descripcion": "Master daily personal habits using reflexive pronouns and morning routines.",
+  "descripcion_i18n": {
+    "en": "Master daily personal habits using reflexive pronouns and morning routines.",
+    "es": "Domina los hábitos personales diarios usando pronombres reflexivos y la rutina matutina.",
+    "fr": "Maîtrisez les habitudes personnelles quotidiennes à l'aide de pronoms réfléchis.",
+    "cs": "Zvládněte každodenní osobní návyky pomocí zvratných zájmen a ranní rutiny."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Reflexive verbs indicate that the subject performs an action on itself. The reflexive pronoun (me, te, se, nos, os, se) typically precedes the conjugated verb.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Reflexive Pronouns Placement",
+        "formula": "pronoun (me/te/se) + conjugated verb",
+        "ejemplos": [
+          "Me levanto temprano. (I get up early.)",
+          "Te duchas rápido. (You shower quickly.)"
+        ],
+        "excepcion": "With infinitives, it can attach to the end: quiero levantarme."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Plural Reflexive Pronouns",
+        "formula": "nos/os/se + verb",
+        "ejemplos": [
+          "Nos vestimos bien. (We get dressed well.)",
+          "Se acuestan tarde. (They go to bed late.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Negation and Time Markers",
+        "formula": "no + pronoun + verb + time adverb",
+        "ejemplos": [
+          "No me levanto temprano. (I don't get up early.)",
+          "Siempre me ducho por la mañana. (I always shower in the morning.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "primero",
+        "funcion": "First",
+        "uso": "Primero me levanto de la cama."
+      },
+      {
+        "palabra": "luego",
+        "funcion": "Then",
+        "uso": "Luego me ducho con agua fría."
+      },
+      {
+        "palabra": "finalmente",
+        "funcion": "Finally",
+        "uso": "Finalmente me pongo los zapatos."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "levantarse",
+      "traduccion": "to get up",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me levanto",
+          "ejemplo": "Me levanto a las siete de la mañana.",
+          "ejemplo_es": "I get up at seven in the morning."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te levantas",
+          "ejemplo": "Te levantas muy temprano.",
+          "ejemplo_es": "You get up very early."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "se levanta",
+          "ejemplo": "Se levanta sin prisa.",
+          "ejemplo_es": "He gets up without rush."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos levantamos",
+          "ejemplo": "Nos levantamos juntos.",
+          "ejemplo_es": "We get up together."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "se levantan",
+          "ejemplo": "Se levantan a las ocho.",
+          "ejemplo_es": "They get up at eight."
+        }
+      ]
+    },
+    {
+      "infinitivo": "ducharse",
+      "traduccion": "to shower",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me ducho",
+          "ejemplo": "Me ducho con agua caliente.",
+          "ejemplo_es": "I shower with hot water."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te duchas",
+          "ejemplo": "Te duchas por la mañana.",
+          "ejemplo_es": "You shower in the morning."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "se ducha",
+          "ejemplo": "Se ducha rápidamente.",
+          "ejemplo_es": "She showers quickly."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos duchamos",
+          "ejemplo": "Nos duchamos todos los días.",
+          "ejemplo_es": "We shower every day."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "se duchan",
+          "ejemplo": "Se duchan por la noche.",
+          "ejemplo_es": "They shower at night."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "despertador",
+      "traduccion": "alarm clock",
+      "ipa": "/despeɾtaˈdoɾ/",
+      "aprox": "des-per-ta-DOR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "despertadores",
+      "ejemplo": "Suena el despertador.",
+      "ejemplo_es": "The alarm clock rings."
+    },
+    {
+      "palabra": "ducha",
+      "traduccion": "shower",
+      "ipa": "/ˈdutʃa/",
+      "aprox": "DOO-cha",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "duchas",
+      "ejemplo": "La ducha está lista.",
+      "ejemplo_es": "The shower is ready."
+    },
+    {
+      "palabra": "toalla",
+      "traduccion": "towel",
+      "ipa": "/toˈaʎa/",
+      "aprox": "to-A-lya",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "toallas",
+      "ejemplo": "Busco una toalla limpia.",
+      "ejemplo_es": "I look for a clean towel."
+    },
+    {
+      "palabra": "cepillo",
+      "traduccion": "brush",
+      "ipa": "/seˈpiʎo/",
+      "aprox": "seh-PEE-yo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "cepillos",
+      "ejemplo": "Uso un cepillo nuevo.",
+      "ejemplo_es": "I use a new brush."
+    },
+    {
+      "palabra": "espejo",
+      "traduccion": "mirror",
+      "ipa": "/esˈpexo/",
+      "aprox": "es-PE-ho",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "espejos",
+      "ejemplo": "Miro el espejo grande.",
+      "ejemplo_es": "I look at the large mirror."
+    },
+    {
+      "palabra": "vestirse",
+      "traduccion": "to get dressed",
+      "ipa": "/besˈtiɾse/",
+      "aprox": "bes-TEER-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito vestirse rápido.",
+      "ejemplo_es": "I need to get dressed quickly."
+    },
+    {
+      "palabra": "ropa",
+      "traduccion": "clothes",
+      "ipa": "/ˈropa/",
+      "aprox": "RO-pa",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ropas",
+      "ejemplo": "Elijo mi ropa.",
+      "ejemplo_es": "I choose my clothes."
+    },
+    {
+      "palabra": "camisa",
+      "traduccion": "shirt",
+      "ipa": "/kaˈmisa/",
+      "aprox": "ka-MEE-sa",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "camisas",
+      "ejemplo": "Llevo una camisa blanca.",
+      "ejemplo_es": "I wear a white shirt."
+    },
+    {
+      "palabra": "pantalones",
+      "traduccion": "pants",
+      "ipa": "/pantaˈlones/",
+      "aprox": "pan-ta-LO-nes",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pantalones",
+      "ejemplo": "Busco unos pantalones cómodos.",
+      "ejemplo_es": "I look for comfortable pants."
+    },
+    {
+      "palabra": "zapatos",
+      "traduccion": "shoes",
+      "ipa": "/saˈpatos/",
+      "aprox": "sa-PA-tos",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "zapatos",
+      "ejemplo": "Limpio mis zapatos.",
+      "ejemplo_es": "I clean my shoes."
+    },
+    {
+      "palabra": "desayuno",
+      "traduccion": "breakfast",
+      "ipa": "/desaˈjuno/",
+      "aprox": "de-sa-JOO-no",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "desayunos",
+      "ejemplo": "Preparo el desayuno.",
+      "ejemplo_es": "I prepare breakfast."
+    },
+    {
+      "palabra": "acostarse",
+      "traduccion": "to go to bed",
+      "ipa": "/akosˈtaɾse/",
+      "aprox": "a-kos-TAR-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a acostarse ahora.",
+      "ejemplo_es": "I am going to go to bed now."
+    },
+    {
+      "palabra": "cama",
+      "traduccion": "bed",
+      "ipa": "/ˈkama/",
+      "aprox": "KA-ma",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "camas",
+      "ejemplo": "Hago la cama.",
+      "ejemplo_es": "I make the bed."
+    },
+    {
+      "palabra": "almohada",
+      "traduccion": "pillow",
+      "ipa": "/almoˈaða/",
+      "aprox": "al-mo-A-da",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "almohadas",
+      "ejemplo": "Arreglo la almohada.",
+      "ejemplo_es": "I fix the pillow."
+    },
+    {
+      "palabra": "sueño",
+      "traduccion": "sleep / dream",
+      "ipa": "/ˈsweɲo/",
+      "aprox": "SWE-nyo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "sueños",
+      "ejemplo": "Tengo mucho sueño.",
+      "ejemplo_es": "I am very sleepy."
+    },
+    {
+      "palabra": "noche",
+      "traduccion": "night",
+      "ipa": "/ˈnotʃe/",
+      "aprox": "NO-che",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "noches",
+      "ejemplo": "Leo por la noche.",
+      "ejemplo_es": "I read at night."
+    },
+    {
+      "palabra": "luz",
+      "traduccion": "light",
+      "ipa": "/luθ/",
+      "aprox": "looth",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "luces",
+      "ejemplo": "Apago la luz.",
+      "ejemplo_es": "I turn off the light."
+    }
+  ],
+  "glosario_extra": {
+    "pronto": {
+      "traduccion": "soon / early",
+      "ipa": "/ˈpɾonto/",
+      "aprox": "PRON-to"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Me levanto temprano.",
+      "es": "I get up early.",
+      "es_alt": [
+        "I wake up early."
+      ],
+      "nota": "Using the reflexive verb levantarse.",
+      "nativa": "Me levanto bien temprano.",
+      "nativa_es": "I get up quite early."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Te duchas con agua caliente.",
+      "es": "You shower with hot water.",
+      "es_alt": [
+        "You take a hot shower."
+      ],
+      "nota": "Second person singular reflexive.",
+      "nativa": "Te duchas con agüita caliente.",
+      "nativa_es": "You take a nice hot shower."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Busco una toalla limpia.",
+      "es": "I look for a clean towel.",
+      "es_alt": [
+        "I am looking for a clean towel."
+      ],
+      "nota": "Direct object with adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Miro el espejo grande.",
+      "es": "I look at the big mirror.",
+      "es_alt": [
+        "I look into the large mirror."
+      ],
+      "nota": "Describing bathroom routine elements.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Suena el despertador temprano.",
+      "es": "The alarm clock rings early.",
+      "es_alt": [
+        "The alarm goes off early."
+      ],
+      "nota": "Subject comes after the verb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nos vestimos con ropa cómoda.",
+      "es": "We get dressed in comfortable clothes.",
+      "es_alt": [
+        "We wear comfortable clothes."
+      ],
+      "nota": "First person plural reflexive.",
+      "nativa": "Nos ponemos ropa cómoda.",
+      "nativa_es": "We put on comfortable clothes."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Llevo una camisa blanca.",
+      "es": "I wear a white shirt.",
+      "es_alt": [
+        "I am wearing a white shirt."
+      ],
+      "nota": "Describing clothing.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Preparo el desayuno con café.",
+      "es": "I prepare breakfast with coffee.",
+      "es_alt": [
+        "I make breakfast with coffee."
+      ],
+      "nota": "Combining morning food items.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Limpio mis zapatos nuevos.",
+      "es": "I clean my new shoes.",
+      "es_alt": [
+        "I polish my new shoes."
+      ],
+      "nota": "Plural noun and adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Busco unos pantalones limpios.",
+      "es": "I look for some clean pants.",
+      "es_alt": [
+        "I am looking for clean trousers."
+      ],
+      "nota": "Plural indefinite article unos.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Me acuesto tarde por la noche.",
+      "es": "I go to bed late at night.",
+      "es_alt": [
+        "I sleep late at night."
+      ],
+      "nota": "Combining acostarse with time markers.",
+      "nativa": "Me acuesto bien tarde.",
+      "nativa_es": "I go to bed quite late."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hago la cama y arreglo la almohada.",
+      "es": "I make the bed and fix the pillow.",
+      "es_alt": [
+        "I tidy the bed and adjust the pillow."
+      ],
+      "nota": "Compound sentence in the morning routine.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Apago la luz antes de dormir.",
+      "es": "I turn off the light before sleeping.",
+      "es_alt": [
+        "I switch off the light before sleep."
+      ],
+      "nota": "Using apago with luz.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tengo mucho sueño por la noche.",
+      "es": "I am very sleepy at night.",
+      "es_alt": [
+        "I have a lot of sleepiness at night."
+      ],
+      "nota": "Expressing physical state.",
+      "nativa": "Tengo un sueño terrible.",
+      "nativa_es": "I am terribly sleepy."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "No me acuesto temprano nunca.",
+      "es": "I never go to bed early.",
+      "es_alt": [
+        "I don't ever go to bed early."
+      ],
+      "nota": "Double negation structure in Spanish.",
+      "nativa": "Nunca me acuesto temprano.",
+      "nativa_es": "I never go to bed early."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Siempre me levanto con el despertador.",
+      "es": "I always get up with the alarm clock.",
+      "es_alt": [
+        "I always wake up to the alarm."
+      ],
+      "nota": "Adverb of frequency siempre.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I get up')",
+      "frase_con_hueco": "___ levanto temprano todos los días.",
+      "infinitivo": "levantarse",
+      "palabra_objetivo": "Me",
+      "solucion": "Me levanto temprano todos los días.",
+      "solucion_es": "I get up early every day.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'me' matches 'yo'."
+    },
+    {
+      "prompt": "Conjuga para tú ('You shower')",
+      "frase_con_hueco": "___ duchas con agua caliente.",
+      "infinitivo": "ducharse",
+      "palabra_objetivo": "Te",
+      "solucion": "Te duchas con agua caliente.",
+      "solucion_es": "You shower with hot water.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'te' matches 'tú'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('We get dressed')",
+      "frase_con_hueco": "___ vestimos con ropa cómoda.",
+      "infinitivo": "vestirse",
+      "palabra_objetivo": "Nos",
+      "solucion": "Nos vestimos con ropa cómoda.",
+      "solucion_es": "We get dressed in comfortable clothes.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'nos' matches 'nosotros'."
+    },
+    {
+      "prompt": "Conjuga para él ('He goes to bed')",
+      "frase_con_hueco": "___ acuesta muy tarde.",
+      "infinitivo": "acostarse",
+      "palabra_objetivo": "Se",
+      "solucion": "Se acuesta muy tarde.",
+      "solucion_es": "He goes to bed very late.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'se' matches 'él'."
+    },
+    {
+      "prompt": "Conjuga para ellos ('They get up')",
+      "frase_con_hueco": "___ levantan con el despertador.",
+      "infinitivo": "levantarse",
+      "palabra_objetivo": "Se",
+      "solucion": "Se levantan con el despertador.",
+      "solucion_es": "They get up with the alarm clock.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'se' matches 'ellos'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Me levanto temprano.",
+      "orden": "Change to second person singular (tú)",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Te levantas temprano.",
+      "solucion_es": "You get up early.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change reflexive pronoun to 'te' and verb ending to '-as'.",
+      "version_nativa": "Te levantas bien temprano.",
+      "version_nativa_es": "You get up quite early."
+    },
+    {
+      "base": "Me ducho por la mañana.",
+      "orden": "Change to first person plural (nosotros)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nos duchamos por la mañana.",
+      "solucion_es": "We shower in the morning.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change 'me' to 'nos' and verb ending to '-amos'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Se acuesta tarde.",
+      "orden": "Change to negative statement",
+      "etiqueta": "Affirmative → Negative",
+      "solucion": "No se acuesta tarde.",
+      "solucion_es": "He does not go to bed late.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' before the reflexive pronoun.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Llevo una camisa blanca.",
+      "orden": "Change the clothing item to pants",
+      "etiqueta": "Lexical Substitution",
+      "solucion": "Llevo unos pantalones.",
+      "solucion_es": "I am wearing pants.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pantalones is masculine plural, requiring 'unos'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I get up early",
+          "pista_es": "levantarse (yo)",
+          "solucion": "Me levanto temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You get up early",
+          "pista_es": "levantarse (tú)",
+          "solucion": "Te levantas temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We get up early",
+          "pista_es": "levantarse (nosotros)",
+          "solucion": "Nos levantamos temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They get up early",
+          "pista_es": "levantarse (ellos)",
+          "solucion": "Se levantan temprano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Talking about your morning routine with a friend.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State what time you get up.",
+        "keywords": [
+          "levantarse",
+          "temprano"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention showering and getting dressed.",
+        "keywords": [
+          "ducharse",
+          "vestirse",
+          "ropa"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Say what you do before going to bed.",
+        "keywords": [
+          "acostarse",
+          "luz",
+          "noche"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿A qué hora te levantas normalmente por la mañana?",
+    "turnos_locales": [
+      "Me levanto temprano con el despertador.",
+      "Luego me ducho y me pongo ropa cómoda.",
+      "Finalmente me acuesto tarde por la noche."
+    ],
+    "ejemplo_nativo": "Me levanto temprano, me ducho rápido y me pongo una camisa limpia.",
+    "ejemplo_nativo_es": "I get up early, shower quickly and put on a clean shirt."
+  },
+  "nodos": [
+    {
+      "id": "es-u13-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u13-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u13-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u13-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u13-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Talking about your morning routine with a friend.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State what time you get up.",
+            "keywords": [
+              "levantarse",
+              "temprano"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention showering and getting dressed.",
+            "keywords": [
+              "ducharse",
+              "vestirse",
+              "ropa"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Say what you do before going to bed.",
+            "keywords": [
+              "acostarse",
+              "luz",
+              "noche"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿A qué hora te levantas normalmente por la mañana?",
+        "turnos_locales": [
+          "Me levanto temprano con el despertador.",
+          "Luego me ducho y me pongo ropa cómoda.",
+          "Finalmente me acuesto tarde por la noche."
+        ],
+        "ejemplo_nativo": "Me levanto temprano, me ducho rápido y me pongo una camisa limpia.",
+        "ejemplo_nativo_es": "I get up early, shower quickly and put on a clean shirt."
+      }
+    }
+  ]
+}

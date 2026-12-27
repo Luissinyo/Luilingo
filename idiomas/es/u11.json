@@ -1,0 +1,817 @@
+{
+  "id": "es-u11",
+  "etapa_num": 1,
+  "etapa_titulo": "Phase 1: Core Conversation Kit",
+  "etapa_titulo_i18n": {
+    "es": "Fase 1: Kit de Conversación Base",
+    "en": "Phase 1: Core Conversation Kit",
+    "fr": "Phase 1 : Kit de conversation de base",
+    "cs": "Fáze 1: Základní konverzační sada"
+  },
+  "titulo": "Unit 11: Family, People & Describing Appearance",
+  "titulo_i18n": {
+    "en": "Unit 11: Family, People & Describing Appearance",
+    "es": "Unidad 11: Familia, personas y descripción física",
+    "fr": "Unité 11 : Famille, personnes et description physique",
+    "cs": "Jednotka 11: Rodina, lidé a popis vzhledu"
+  },
+  "descripcion": "Describe family members and friends with accurate gender and number agreement.",
+  "descripcion_i18n": {
+    "en": "Describe family members and friends with accurate gender and number agreement.",
+    "es": "Describe a miembros de la familia y amigos con concordancia precisa.",
+    "fr": "Décrivez les membres de la famille et les amis avec un accord précis.",
+    "cs": "Popište členy rodiny a přátele s přesnou shodou rodů a čísel."
+  },
+  "color": "#8b5cf6",
+  "teoria": {
+    "regla_clave": "Adjectives must match the gender and number of the noun they describe. Use 'parecerse' for physical resemblance, 'llevar' for clothing or accessories, and 'tener' for general features.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Adjective Agreement Basics",
+        "formula": "Noun (masc./fem.) + Adjective (-o/-a, -e, -ista)",
+        "ejemplos": [
+          "Mi tío es alto. (My uncle is tall.)",
+          "Mi tía es alta. (My aunt is tall.)"
+        ],
+        "excepcion": "Adjectives ending in -e or consonants (like 'joven') do not change for gender."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing Resemblance with Parecerse",
+        "formula": "Me parezco a + person / Te pareces a + person",
+        "ejemplos": [
+          "Me parezco a mi padre. (I look like my father.)",
+          "Te pareces mucho a tu hermana. (You look a lot like your sister.)"
+        ],
+        "excepcion": "Requires the preposition 'a' before the person you resemble."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Describing Traits with Llevar and Tener",
+        "formula": "Llevar (clothing/hair) / Tener (eyes/hair features)",
+        "ejemplos": [
+          "Lleva gafas oscuras. (He/She wears dark glasses.)",
+          "Tiene los ojos azules. (He/She has blue eyes.)"
+        ],
+        "excepcion": "Use definite articles with body parts (los ojos, el pelo)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "además",
+        "funcion": "Furthermore / In addition",
+        "uso": "Además, tiene el pelo rizado."
+      },
+      {
+        "palabra": "sin embargo",
+        "funcion": "However",
+        "uso": "Es serio, sin embargo es muy amable."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "parecerse",
+      "traduccion": "to look like / to resemble",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me parezco",
+          "ejemplo": "Me parezco a mi madre.",
+          "ejemplo_es": "I look like my mother."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te pareces",
+          "ejemplo": "Te pareces a tu hermano.",
+          "ejemplo_es": "You look like your brother."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "se parece",
+          "ejemplo": "Se parece a su padre.",
+          "ejemplo_es": "He/She looks like his/her father."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos parecemos",
+          "ejemplo": "Nos parecemos mucho.",
+          "ejemplo_es": "We look a lot alike."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "os parecéis",
+          "ejemplo": "Os parecéis en la sonrisa.",
+          "ejemplo_es": "You all look alike in your smile."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "se parecen",
+          "ejemplo": "Se parecen físicamente.",
+          "ejemplo_es": "They look alike physically."
+        }
+      ]
+    },
+    {
+      "infinitivo": "llevar",
+      "traduccion": "to wear / to carry",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "llevo",
+          "ejemplo": "Llevo gafas de sol.",
+          "ejemplo_es": "I wear sunglasses."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "llevas",
+          "ejemplo": "Llevas el pelo corto.",
+          "ejemplo_es": "You wear your hair short."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "lleva",
+          "ejemplo": "Lleva una barba larga.",
+          "ejemplo_es": "He wears a long beard."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "llevamos",
+          "ejemplo": "Llevamos ropa cómoda.",
+          "ejemplo_es": "We wear comfortable clothing."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "lleváis",
+          "ejemplo": "Lleváis chaquetas oscuras.",
+          "ejemplo_es": "You all wear dark jackets."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "llevan",
+          "ejemplo": "Llevan sombreros elegantes.",
+          "ejemplo_es": "They wear elegant hats."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "tío",
+      "traduccion": "uncle",
+      "ipa": "/ˈti.o/",
+      "aprox": "TEE-oh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "tíos",
+      "ejemplo": "Mi tío es muy alto.",
+      "ejemplo_es": "My uncle is very tall."
+    },
+    {
+      "palabra": "tía",
+      "traduccion": "aunt",
+      "ipa": "/ˈti.a/",
+      "aprox": "TEE-ah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tías",
+      "ejemplo": "Mi tía tiene el pelo rubio.",
+      "ejemplo_es": "My aunt has blonde hair."
+    },
+    {
+      "palabra": "primo",
+      "traduccion": "cousin (male)",
+      "ipa": "/ˈpri.mo/",
+      "aprox": "PREE-moh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "primos",
+      "ejemplo": "Mi primo vive en Madrid.",
+      "ejemplo_es": "My cousin lives in Madrid."
+    },
+    {
+      "palabra": "prima",
+      "traduccion": "cousin (female)",
+      "ipa": "/ˈpri.ma/",
+      "aprox": "PREE-mah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "primas",
+      "ejemplo": "Mi prima es muy simpática.",
+      "ejemplo_es": "My cousin is very nice."
+    },
+    {
+      "palabra": "abuelo",
+      "traduccion": "grandfather",
+      "ipa": "/aˈbwe.lo/",
+      "aprox": "ah-BWEH-loh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "abuelos",
+      "ejemplo": "Mi abuelo tiene barba blanca.",
+      "ejemplo_es": "My grandfather has a white beard."
+    },
+    {
+      "palabra": "abuela",
+      "traduccion": "grandmother",
+      "ipa": "/aˈbwe.la/",
+      "aprox": "ah-BWEH-lah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "abuelas",
+      "ejemplo": "Mi abuela usa gafas.",
+      "ejemplo_es": "My grandmother wears glasses."
+    },
+    {
+      "palabra": "rubio",
+      "traduccion": "blond",
+      "ipa": "/ˈru.βjo/",
+      "aprox": "ROO-byoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "rubios",
+      "ejemplo": "Mi hermano es rubio.",
+      "ejemplo_es": "My brother is blond."
+    },
+    {
+      "palabra": "moreno",
+      "traduccion": "brunette / dark-haired",
+      "ipa": "/moˈɾe.no/",
+      "aprox": "moh-REH-noh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "morenos",
+      "ejemplo": "Mi padre es moreno.",
+      "ejemplo_es": "My father is dark-haired."
+    },
+    {
+      "palabra": "pelirrojo",
+      "traduccion": "readhead",
+      "ipa": "/pe.liˈro.xo/",
+      "aprox": "peh-lee-ROH-hoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "pelirrojos",
+      "ejemplo": "Mi amigo es pelirrojo.",
+      "ejemplo_es": "My friend is a redhead."
+    },
+    {
+      "palabra": "alto",
+      "traduccion": "tall",
+      "ipa": "/ˈal.to/",
+      "aprox": "AHL-toh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "altos",
+      "ejemplo": "El chico es muy alto.",
+      "ejemplo_es": "The boy is very tall."
+    },
+    {
+      "palabra": "bajo",
+      "traduccion": "short",
+      "ipa": "/ˈba.xo/",
+      "aprox": "BAH-hoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "bajos",
+      "ejemplo": "Mi vecino es bajo.",
+      "ejemplo_es": "My neighbor is short."
+    },
+    {
+      "palabra": "joven",
+      "traduccion": "young",
+      "ipa": "/ˈxo.βen/",
+      "aprox": "HOH-behn",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "jóvenes",
+      "ejemplo": "Mi tía es muy joven.",
+      "ejemplo_es": "My aunt is very young."
+    },
+    {
+      "palabra": "mayor",
+      "traduccion": "elder / older",
+      "ipa": "/maˈʝoɾ/",
+      "aprox": "mah-YOHR",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "mayores",
+      "ejemplo": "Mi abuelo es mayor.",
+      "ejemplo_es": "My grandfather is elderly."
+    },
+    {
+      "palabra": "barba",
+      "traduccion": "beard",
+      "ipa": "/ˈbaɾ.βa/",
+      "aprox": "BAHR-bah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "barbas",
+      "ejemplo": "Lleva una barba espesa.",
+      "ejemplo_es": "He wears a thick beard."
+    },
+    {
+      "palabra": "gafas",
+      "traduccion": "glasses",
+      "ipa": "/ˈɡa.fas/",
+      "aprox": "GAH-fahs",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "gafas",
+      "ejemplo": "Ella lleva gafas nuevas.",
+      "ejemplo_es": "She wears new glasses."
+    },
+    {
+      "palabra": "pelo",
+      "traduccion": "hair",
+      "ipa": "/ˈpe.lo/",
+      "aprox": "PEH-loh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pelos",
+      "ejemplo": "Tiene el pelo largo.",
+      "ejemplo_es": "He has long hair."
+    },
+    {
+      "palabra": "ojos",
+      "traduccion": "eyes",
+      "ipa": "/ˈo.xos/",
+      "aprox": "OH-hohs",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "ojos",
+      "ejemplo": "Tiene los ojos verdes.",
+      "ejemplo_es": "He has green eyes."
+    },
+    {
+      "palabra": "simpático",
+      "traduccion": "nice / friendly",
+      "ipa": "/simˈpa.ti.ko/",
+      "aprox": "seem-PAH-tee-koh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "simpáticos",
+      "ejemplo": "Mi primo es muy simpático.",
+      "ejemplo_es": "My cousin is very nice."
+    },
+    {
+      "palabra": "serio",
+      "traduccion": "serious",
+      "ipa": "/ˈse.ɾjo/",
+      "aprox": "SEH-ryoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "serios",
+      "ejemplo": "Mi profesor es serio.",
+      "ejemplo_es": "My teacher is serious."
+    }
+  ],
+  "glosario_extra": {
+    "espesa": {
+      "traduccion": "thick",
+      "ipa": "/esˈpe.sa/",
+      "aprox": "eh-SPEH-sah"
+    },
+    "nueva": {
+      "traduccion": "new",
+      "ipa": "/ˈnwe.βa/",
+      "aprox": "NWEH-bah"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Mi tío es alto.",
+      "es": "My uncle is tall.",
+      "es_alt": [
+        "My uncle's tall."
+      ],
+      "nota": "Basic masculine adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mi tía es rubia.",
+      "es": "My aunt is blond.",
+      "es_alt": [
+        "My aunt is blonde."
+      ],
+      "nota": "Feminine adjective agreement (-a).",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mi primo es bajo.",
+      "es": "My cousin is short.",
+      "es_alt": [
+        "My male cousin is short."
+      ],
+      "nota": "Masculine adjective agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mi abuela es joven.",
+      "es": "My grandmother is young.",
+      "es_alt": [
+        "My grandma is young."
+      ],
+      "nota": "Adjectives ending in -e don't change for gender.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mi abuelo es mayor.",
+      "es": "My grandfather is elderly.",
+      "es_alt": [
+        "My grandad is older."
+      ],
+      "nota": "Consonant ending adjective.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Me parezco a mi padre.",
+      "es": "I look like my father.",
+      "es_alt": [
+        "I resemble my dad."
+      ],
+      "nota": "Uses reflexive verb 'parecerse' + 'a'.",
+      "nativa": "Soy idéntico a mi padre.",
+      "nativa_es": "I'm the spitting image of my dad."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Te pareces a tu madre.",
+      "es": "You look like your mother.",
+      "es_alt": [
+        "You resemble your mum."
+      ],
+      "nota": "Second person singular form.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mi hermano es muy simpático.",
+      "es": "My brother is very nice.",
+      "es_alt": [
+        "My brother is really friendly."
+      ],
+      "nota": "Personality adjective with 'ser'.",
+      "nativa": "Mi hermano es un encanto.",
+      "nativa_es": "My brother is a sweetheart."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Mi prima es seria y amable.",
+      "es": "My cousin is serious and kind.",
+      "es_alt": [
+        "My female cousin is serious and nice."
+      ],
+      "nota": "Combining adjectives with 'y'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Nos parecemos físicamente.",
+      "es": "We look alike physically.",
+      "es_alt": [
+        "We resemble each other physically."
+      ],
+      "nota": "First person plural of 'parecerse'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Lleva gafas de sol.",
+      "es": "He/She wears sunglasses.",
+      "es_alt": [
+        "He/She is wearing sunglasses."
+      ],
+      "nota": "Using 'llevar' for accessories.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tiene el pelo largo y oscuro.",
+      "es": "He/She has long, dark hair.",
+      "es_alt": [
+        "He/She has long dark hair."
+      ],
+      "nota": "Using 'tener' + definite article for hair.",
+      "nativa": "Lleva una melena larga.",
+      "nativa_es": "She has a long mane of hair."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Lleva una barba espesa.",
+      "es": "He wears a thick beard.",
+      "es_alt": [
+        "He has a thick beard."
+      ],
+      "nota": "Using 'llevar' for facial hair.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tiene los ojos verdes y grandes.",
+      "es": "He/She has big green eyes.",
+      "es_alt": [
+        "He/She has large green eyes."
+      ],
+      "nota": "Plural adjective agreement with 'ojos'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mi amigo pelirrojo lleva gafas.",
+      "es": "My redheaded friend wears glasses.",
+      "es_alt": [
+        "My red-haired friend wears spectacles."
+      ],
+      "nota": "Combining noun, adjective, and verb.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ella es morena y lleva el pelo corto.",
+      "es": "She is brunette and wears short hair.",
+      "es_alt": [
+        "She has dark hair and wears it short."
+      ],
+      "nota": "Full description mixing 'ser' and 'llevar'.",
+      "nativa": "Es morena de pelo corto.",
+      "nativa_es": "She's short-haired and dark."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I look like')",
+      "frase_con_hueco": "___ a mi padre.",
+      "infinitivo": "parecerse",
+      "palabra_objetivo": "Me parezco",
+      "solucion": "Me parezco a mi padre.",
+      "solucion_es": "I look like my father.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Requires reflexive pronoun 'me' and preposition 'a'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you wear')",
+      "frase_con_hueco": "___ gafas oscuras.",
+      "infinitivo": "llevar",
+      "palabra_objetivo": "Llevas",
+      "solucion": "Llevas gafas oscuras.",
+      "solucion_es": "You wear dark glasses.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in second person singular."
+    },
+    {
+      "prompt": "Conjuga para él ('he looks like')",
+      "frase_con_hueco": "Se ___ a su abuelo.",
+      "infinitivo": "parecerse",
+      "palabra_objetivo": "parece",
+      "solucion": "Se parece a su abuelo.",
+      "solucion_es": "He looks like his grandfather.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular with reflexive pronoun 'se'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we wear')",
+      "frase_con_hueco": "___ ropa cómoda.",
+      "infinitivo": "llevar",
+      "palabra_objetivo": "Llevamos",
+      "solucion": "Llevamos ropa cómoda.",
+      "solucion_es": "We wear comfortable clothing.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural regular form."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they look like')",
+      "frase_con_hueco": "Se ___ mucho.",
+      "infinitivo": "parecerse",
+      "palabra_objetivo": "parecen",
+      "solucion": "Se parecen mucho.",
+      "solucion_es": "They look a lot alike.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person plural reflexive form."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Mi tío es alto.",
+      "orden": "Change to feminine form",
+      "etiqueta": "Masculino → Femenino",
+      "solucion": "Mi tía es alta.",
+      "solucion_es": "My aunt is tall.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change noun 'tío' to 'tía' and adjective 'alto' to 'alta'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Me parezco a mi padre.",
+      "orden": "Change to second person (tú)",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Te pareces a tu padre.",
+      "solucion_es": "You look like your father.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change reflexive pronoun 'me' to 'te' and verb to 'pareces'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Lleva gafas de sol.",
+      "orden": "Change to plural (ellos)",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Llevan gafas de sol.",
+      "solucion_es": "They wear sunglasses.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change verb 'lleva' to plural 'llevan'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Mi hermano es rubio.",
+      "orden": "Change to plural",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Mis hermanos son rubios.",
+      "solucion_es": "My brothers are blond.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pluralize possessive, noun, verb, and adjective.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I look like my father",
+          "pista_es": "Use 'parecerse' (yo)",
+          "solucion": "Me parezco a mi padre",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You look like your father",
+          "pista_es": "Use 'parecerse' (tú)",
+          "solucion": "Te pareces a tu padre",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "He looks like his father",
+          "pista_es": "Use 'parecerse' (él)",
+          "solucion": "Se parece a su padre",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We look like our father",
+          "pista_es": "Use 'parecerse' (nosotros)",
+          "solucion": "Nos parecemos a nuestro padre",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Describing family members and their physical appearance to a friend.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Describe a family member's height or hair.",
+        "keywords": [
+          "tío",
+          "alto",
+          "pelo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention who you look like.",
+        "keywords": [
+          "parezco",
+          "padre"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Describe what accessories they wear.",
+        "keywords": [
+          "lleva",
+          "gafas"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿A quién te pareces en tu familia?",
+    "turnos_locales": [
+      "Me parezco mucho a mi padre.",
+      "Él es alto y lleva gafas.",
+      "¡Qué interesante!"
+    ],
+    "ejemplo_nativo": "Me parezco a mi padre; él es alto, lleva barba y siempre usa gafas.",
+    "ejemplo_nativo_es": "I look like my father; he is tall, wears a beard, and always wears glasses."
+  },
+  "nodos": [
+    {
+      "id": "es-u11-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u11-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u11-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u11-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u11-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Describing family members and their physical appearance to a friend.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Describe a family member's height or hair.",
+            "keywords": [
+              "tío",
+              "alto",
+              "pelo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention who you look like.",
+            "keywords": [
+              "parezco",
+              "padre"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Describe what accessories they wear.",
+            "keywords": [
+              "lleva",
+              "gafas"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿A quién te pareces en tu familia?",
+        "turnos_locales": [
+          "Me parezco mucho a mi padre.",
+          "Él es alto y lleva gafas.",
+          "¡Qué interesante!"
+        ],
+        "ejemplo_nativo": "Me parezco a mi padre; él es alto, lleva barba y siempre usa gafas.",
+        "ejemplo_nativo_es": "I look like my father; he is tall, wears a beard, and always wears glasses."
+      }
+    }
+  ]
+}

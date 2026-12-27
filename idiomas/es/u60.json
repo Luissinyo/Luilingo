@@ -1,0 +1,790 @@
+{
+  "id": "es-u60",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 60: Housing, Contracts & Bureaucracy",
+  "titulo_i18n": {
+    "en": "Unit 60: Housing, Contracts & Bureaucracy",
+    "es": "Unidad 60: Vivienda, Contratos y Burocracia",
+    "fr": "Unité 60 : Logement, contrats et bureaucratie",
+    "cs": "Jednotka 60: Bydlení, smlouvy a administrativa"
+  },
+  "descripcion": "Navigate leases, deposits, banking, and administrative procedures confidently.",
+  "descripcion_i18n": {
+    "en": "Navigate leases, deposits, banking, and administrative procedures confidently.",
+    "es": "Gestiona contratos de alquiler, fianzas, trámites bancarios y burocracia con confianza.",
+    "fr": "Gérez baux, dépôts, opérations bancaires et procédures administratives en toute confiance.",
+    "cs": "Zvládněte nájmy, zálohy, bankovnictví a administrativní úkony s jistotou."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Master advanced terminology for contracts and administrative procedures by combining precise nouns with dedicated verbs like alquilar, firmar, empadronarse, renovar, and reclamar.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Lease and Property Vocabulary",
+        "formula": "alquilar / firmar + contrato / fianza",
+        "ejemplos": [
+          "Quiero alquilar un piso luminoso. (I want to rent a bright apartment.)",
+          "Debes firmar el contrato hoy. (You must sign the contract today.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Administrative Procedures and Registration",
+        "formula": "empadronarse / renovar + certificado / documento",
+        "ejemplos": [
+          "Voy a empadronarme en el ayuntamiento. (I am going to register my residence at city hall.)",
+          "Necesitamos renovar el visado. (We need to renew the visa.)"
+        ],
+        "excepcion": "Reflexive verbs like empadronarse require matching subject pronouns."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Financial Claims and Disputes",
+        "formula": "reclamar / avalar + garantía / factura",
+        "ejemplos": [
+          "Puedo reclamar la fianza al propietario. (I can claim the deposit from the landlord.)",
+          "Es necesario presentar el aval bancario. (It is necessary to present the bank guarantee.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en cuanto",
+        "funcion": "as soon as",
+        "uso": "Llámame en cuanto llegues al piso."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore",
+        "uso": "El contrato ha caducado, por lo tanto debemos renovarlo."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "alquilar",
+      "traduccion": "to rent",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "alquilo",
+          "ejemplo": "Alquilo un piso céntrico.",
+          "ejemplo_es": "I rent a centrally located apartment."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "alquilas",
+          "ejemplo": "Alquilas una oficina moderna.",
+          "ejemplo_es": "You rent a modern office."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "alquila",
+          "ejemplo": "Alquila un estudio amueblado.",
+          "ejemplo_es": "He/She rents a furnished studio."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "alquilamos",
+          "ejemplo": "Alquilamos una casa grande.",
+          "ejemplo_es": "We rent a large house."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "alquiláis",
+          "ejemplo": "Alquiláis un local comercial.",
+          "ejemplo_es": "You all rent a commercial space."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "alquilan",
+          "ejemplo": "Alquilan un apartamento turístico.",
+          "ejemplo_es": "They rent a tourist apartment."
+        }
+      ]
+    },
+    {
+      "infinitivo": "firmar",
+      "traduccion": "to sign",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "firmo",
+          "ejemplo": "Firmo el contrato hoy.",
+          "ejemplo_es": "I sign the contract today."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "firmas",
+          "ejemplo": "Firmas el documento oficial.",
+          "ejemplo_es": "You sign the official document."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "firma",
+          "ejemplo": "Firma la póliza del seguro.",
+          "ejemplo_es": "He/She signs the insurance policy."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "firmamos",
+          "ejemplo": "Firmamos el acuerdo mutuo.",
+          "ejemplo_es": "We sign the mutual agreement."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "firmáis",
+          "ejemplo": "Firmáis las condiciones nuevas.",
+          "ejemplo_es": "You all sign the new conditions."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "firman",
+          "ejemplo": "Firman la escritura pública.",
+          "ejemplo_es": "They sign the public deed."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "inquilino",
+      "traduccion": "tenant",
+      "ipa": "/iŋ.kiˈli.no/",
+      "aprox": "een-kee-LEE-no",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "inquilinos",
+      "ejemplo": "El nuevo inquilino paga puntualmente.",
+      "ejemplo_es": "The new tenant pays punctually."
+    },
+    {
+      "palabra": "fianza",
+      "traduccion": "deposit / security bond",
+      "ipa": "/fjanˈθa/",
+      "aprox": "fyahn-TSAH",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "fianzas",
+      "ejemplo": "Debes entregar la fianza al propietario.",
+      "ejemplo_es": "You must hand over the deposit to the landlord."
+    },
+    {
+      "palabra": "propietario",
+      "traduccion": "landlord / owner",
+      "ipa": "/pɾo.pjeˈta.ɾjo/",
+      "aprox": "pro-pyeh-TAH-ryo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "propietarios",
+      "ejemplo": "El propietario revisa el estado del piso.",
+      "ejemplo_es": "The landlord checks the condition of the apartment."
+    },
+    {
+      "palabra": "arrendamiento",
+      "traduccion": "lease / tenancy agreement",
+      "ipa": "/a.reŋ.daˈmjen.to/",
+      "aprox": "ah-rehn-dah-MYEN-to",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "arrendamientos",
+      "ejemplo": "El contrato de arrendamiento dura un año.",
+      "ejemplo_es": "The lease agreement lasts one year."
+    },
+    {
+      "palabra": "aval",
+      "traduccion": "guarantee / endorsement",
+      "ipa": "/aˈβal/",
+      "aprox": "ah-VAL",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "avales",
+      "ejemplo": "El banco exige un aval financiero.",
+      "ejemplo_es": "The bank requires a financial guarantee."
+    },
+    {
+      "palabra": "empadronarse",
+      "traduccion": "to register (at municipal census)",
+      "ipa": "/em.pa.dɾoˈnaɾ.se/",
+      "aprox": "em-pah-droh-NAR-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a empadronarse en la ciudad.",
+      "ejemplo_es": "I am going to register at the city census."
+    },
+    {
+      "palabra": "renovar",
+      "traduccion": "to renew",
+      "ipa": "/re.noˈvaɾ/",
+      "aprox": "reh-noh-VAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debemos renovar el permiso de residencia.",
+      "ejemplo_es": "We must renew the residence permit."
+    },
+    {
+      "palabra": "empadronamiento",
+      "traduccion": "municipal registration",
+      "ipa": "/em.pa.dɾo.naˈmjen.to/",
+      "aprox": "em-pah-droh-nah-MYEN-to",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "empadronamientos",
+      "ejemplo": "El certificado de empadronamiento es obligatorio.",
+      "ejemplo_es": "The municipal registration certificate is mandatory."
+    },
+    {
+      "palabra": "certificado",
+      "traduccion": "certificate",
+      "ipa": "/θeɾ.ti.fiˈka.ðo/",
+      "aprox": "ser-tee-fee-KAH-do",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "certificados",
+      "ejemplo": "Presento el certificado digital válido.",
+      "ejemplo_es": "I present the valid digital certificate."
+    },
+    {
+      "palabra": "cita",
+      "traduccion": "appointment",
+      "ipa": "/ˈsi.ta/",
+      "aprox": "SEE-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "citas",
+      "ejemplo": "Tengo una cita previa en la oficina.",
+      "ejemplo_es": "I have a prior appointment at the office."
+    },
+    {
+      "palabra": "tasas",
+      "traduccion": "fees / taxes",
+      "ipa": "/ˈta.sas/",
+      "aprox": "TAH-sahs",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "tasas",
+      "ejemplo": "Pago las tasas administrativas hoy.",
+      "ejemplo_es": "I pay the administrative fees today."
+    },
+    {
+      "palabra": "domiciliación",
+      "traduccion": "direct debit",
+      "ipa": "/do.mi.si.ljaˈsjon/",
+      "aprox": "doh-mee-see-lyah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "domiciliaciones",
+      "ejemplo": "Configuro la domiciliación bancaria mensual.",
+      "ejemplo_es": "I set up the monthly direct debit."
+    },
+    {
+      "palabra": "reclamar",
+      "traduccion": "to claim / to complain",
+      "ipa": "/re.klaˈmaɾ/",
+      "aprox": "reh-klah-MAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a reclamar el dinero perdido.",
+      "ejemplo_es": "I am going to claim the lost money."
+    },
+    {
+      "palabra": "reclamación",
+      "traduccion": "claim / complaint",
+      "ipa": "/re.kla.maˈsjon/",
+      "aprox": "reh-klah-mah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "reclamaciones",
+      "ejemplo": "Presento una reclamación formal al banco.",
+      "ejemplo_es": "I submit a formal complaint to the bank."
+    },
+    {
+      "palabra": "hipoteca",
+      "traduccion": "mortgage",
+      "ipa": "/i.poˈte.ka/",
+      "aprox": "ee-poh-TEH-kah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "hipotecas",
+      "ejemplo": "Solicito una hipoteca fija al banco.",
+      "ejemplo_es": "I request a fixed mortgage from the bank."
+    },
+    {
+      "palabra": "indemnización",
+      "traduccion": "compensation / severance",
+      "ipa": "/in.dem.ni.θaˈsjon/",
+      "aprox": "in-dem-nee-thah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "indemnizaciones",
+      "ejemplo": "Exijo una indemnización por daños.",
+      "ejemplo_es": "I demand compensation for damages."
+    },
+    {
+      "palabra": "garantía",
+      "traduccion": "guarantee / warranty",
+      "ipa": "/ɡa.ɾanˈti.a/",
+      "aprox": "gah-rahn-TEE-ah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "garantías",
+      "ejemplo": "Ofrezco una garantía adicional firmada.",
+      "ejemplo_es": "I offer an additional signed guarantee."
+    }
+  ],
+  "glosario_extra": {
+    "piso": {
+      "traduccion": "apartment",
+      "ipa": "/ˈpi.so/",
+      "aprox": "PEE-so"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "El inquilino debe entregar la fianza al propietario.",
+      "es": "The tenant must hand over the deposit to the landlord.",
+      "es_alt": [
+        "The tenant has to give the security deposit to the owner."
+      ],
+      "nota": "Basic lease terminology combining tenant and landlord.",
+      "nativa": "El inquilino tiene que soltar la fianza al dueño.",
+      "nativa_es": "The tenant has to drop the deposit to the owner."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Vamos a alquilar un piso céntrico.",
+      "es": "We are going to rent a centrally located apartment.",
+      "es_alt": [
+        "We will rent a central flat."
+      ],
+      "nota": "Using the future periphrasis with alquilar.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Necesito firmar el contrato de arrendamiento hoy.",
+      "es": "I need to sign the lease agreement today.",
+      "es_alt": [
+        "I have to sign the tenancy contract today."
+      ],
+      "nota": "Combining modal verb with firmar and arrendamiento.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El banco exige un aval financiero para el alquiler.",
+      "es": "The bank requires a financial guarantee for the rent.",
+      "es_alt": [
+        "The bank demands a financial endorsement for the rental."
+      ],
+      "nota": "Essential banking requirement for renting.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "¿Cuándo firmáis el contrato nuevo?",
+      "es": "When are you all signing the new contract?",
+      "es_alt": [
+        "When do you sign the new contract?"
+      ],
+      "nota": "Plural second-person question structure.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a empadronarme en el ayuntamiento mañana.",
+      "es": "I am going to register at the city hall tomorrow.",
+      "es_alt": [
+        "I will do my municipal census registration at city hall tomorrow."
+      ],
+      "nota": "Reflexive verb empadronarse with administrative location.",
+      "nativa": "Me voy a empadronar en el ayuntamiento mañana.",
+      "nativa_es": "I am going to register at city hall tomorrow."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Necesitamos renovar el certificado digital en la oficina.",
+      "es": "We need to renew the digital certificate at the office.",
+      "es_alt": [
+        "We have to renew the digital certificate at the office."
+      ],
+      "nota": "Combining renovar with official documents.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tengo una cita previa para tramitar el empadronamiento.",
+      "es": "I have a prior appointment to process the municipal registration.",
+      "es_alt": [
+        "I have an advance appointment to handle the census registration."
+      ],
+      "nota": "Crucial bureaucrat phrase for appointments.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debes pagar las tasas administrativas antes de la cita.",
+      "es": "You must pay the administrative fees before the appointment.",
+      "es_alt": [
+        "You have to pay the administrative taxes prior to the appointment."
+      ],
+      "nota": "Combining modal obligation with official fees.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Configuro la domiciliación bancaria para el pago mensual.",
+      "es": "I set up the direct debit for the monthly payment.",
+      "es_alt": [
+        "I configure the bank direct debit for the monthly payment."
+      ],
+      "nota": "Financial setup for recurrent bills.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voy a reclamar la fianza porque el propietario no responde.",
+      "es": "I am going to claim the deposit because the landlord does not respond.",
+      "es_alt": [
+        "I will claim the deposit because the owner is not answering."
+      ],
+      "nota": "Conflict resolution phrasing with reclamar.",
+      "nativa": "Le voy a reclamar la fianza al dueño porque pasa de mí.",
+      "nativa_es": "I'm going to claim the deposit from the owner because he ignores me."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Presento una reclamación formal por la factura incorrecta.",
+      "es": "I submit a formal complaint for the incorrect bill.",
+      "es_alt": [
+        "I am filing a formal claim for the incorrect invoice."
+      ],
+      "nota": "Bureaucratic dispute expression.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Solicito una hipoteca fija respetando los plazos establecidos.",
+      "es": "I request a fixed mortgage respecting the established deadlines.",
+      "es_alt": [
+        "I apply for a fixed mortgage respecting the set deadlines."
+      ],
+      "nota": "Advanced banking procedure.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Exigimos una indemnización por los daños en la vivienda.",
+      "es": "We demand compensation for the damages in the dwelling.",
+      "es_alt": [
+        "We require compensation for the damage in the home."
+      ],
+      "nota": "Legal claim terminology.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ofrezco una garantía adicional firmada ante notario.",
+      "es": "I offer an additional guarantee signed before a notary.",
+      "es_alt": [
+        "I provide an extra warranty signed before a notary public."
+      ],
+      "nota": "Formal legal assurance.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El contrato ha caducado, por lo tanto debemos renovarlo.",
+      "es": "The contract has expired, therefore we must renew it.",
+      "es_alt": [
+        "The agreement has lapsed, thus we need to renew it."
+      ],
+      "nota": "Using consecutive connector por lo tanto.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I rent')",
+      "frase_con_hueco": "Yo ___ un piso luminoso en el centro.",
+      "infinitivo": "alquilar",
+      "palabra_objetivo": "alquilo",
+      "solucion": "Yo alquilo un piso luminoso en el centro.",
+      "solucion_es": "I rent a bright apartment in the center.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular present indicative."
+    },
+    {
+      "prompt": "Conjuga para tú ('you sign')",
+      "frase_con_hueco": "Tú ___ el contrato de arrendamiento hoy.",
+      "infinitivo": "firmar",
+      "palabra_objetivo": "firmas",
+      "solucion": "Tú firmas el contrato de arrendamiento hoy.",
+      "solucion_es": "You sign the lease agreement today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person singular present indicative."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we register')",
+      "frase_con_hueco": "Nosotros nos ___ en el ayuntamiento.",
+      "infinitivo": "empadronarse",
+      "palabra_objetivo": "empadronamos",
+      "solucion": "Nosotros nos empadronamos en el ayuntamiento.",
+      "solucion_es": "আমরা পৌরসভada নিবন্ধিত হই (We register at the city hall).",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person plural reflexive present indicative."
+    },
+    {
+      "prompt": "Conjuga para él/ella ('she renews')",
+      "frase_con_hueco": "Ella ___ el certificado digital en la oficina.",
+      "infinitivo": "renovar",
+      "palabra_objetivo": "renueva",
+      "solucion": "Ella renueva el certificado digital en la oficina.",
+      "solucion_es": "She renews the digital certificate at the office.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular present indicative (stem-changing o>ue)."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they claim')",
+      "frase_con_hueco": "Ellos ___ la fianza al propietario.",
+      "infinitivo": "reclamar",
+      "palabra_objetivo": "reclaman",
+      "solucion": "Ellos reclaman la fianza al propietario.",
+      "solucion_es": "They claim the deposit from the landlord.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person plural present indicative."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Alquilo un piso céntrico.",
+      "orden": "Change to negative form",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No alquilo un piso céntrico.",
+      "solucion_es": "I do not rent a centrally located apartment.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' directly before the conjugated verb.",
+      "version_nativa": "No alquilo ningún piso céntrico.",
+      "version_nativa_es": "I don't rent any central apartment at all."
+    },
+    {
+      "base": "Firmo el contrato hoy.",
+      "orden": "Change subject to nosotros",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Firmamos el contrato hoy.",
+      "solucion_es": "We sign the contract today.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change verb ending to first person plural (-amos).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Voy a empadronarme en el ayuntamiento.",
+      "orden": "Change subject to tú",
+      "etiqueta": "Yo → Tú",
+      "solucion": "Vas a empadronarte en el ayuntamiento.",
+      "solucion_es": "You are going to register at the city hall.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Match auxiliary 'ir' and reflexive pronoun to tú.",
+      "version_nativa": "Te vas a empadronar en el ayuntamiento.",
+      "version_nativa_es": "You are going to register at city hall."
+    },
+    {
+      "base": "Reclamamos la fianza al propietario.",
+      "orden": "Change to past tense (pretérito indefinido)",
+      "etiqueta": "Presente → Pasado",
+      "solucion": "Reclamamos la fianza al propietario.",
+      "solucion_es": "We claimed the deposit from the landlord.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verbs keep the same form in first person plural for present and past.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I rent an apartment",
+          "pista_es": "alquilar (yo)",
+          "solucion": "Alquilo un piso.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You rent an apartment",
+          "pista_es": "alquilar (tú)",
+          "solucion": "Alquilas un piso.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We rent an apartment",
+          "pista_es": "alquilar (nosotros)",
+          "solucion": "Alquilamos un piso.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They rent an apartment",
+          "pista_es": "alquilar (ellos)",
+          "solucion": "Alquilan un piso.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at the real estate agency discussing your new lease contract and municipal registration.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State that you want to rent the apartment and sign the contract.",
+        "keywords": [
+          "alquilar",
+          "firmar",
+          "contrato"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask about the deposit and the direct debit setup.",
+        "keywords": [
+          "fianza",
+          "domiciliación"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Mention your upcoming appointment to register at the town hall.",
+        "keywords": [
+          "empadronarse",
+          "cita"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué gestiones necesita realizar hoy para su nuevo piso?",
+    "turnos_locales": [
+      "Quiero alquilar el piso luminoso y firmar el contrato de arrendamiento.",
+      "Perfecto, la fianza es de un mes y configuramos la domiciliación.",
+      "Excelente, también tengo una cita para empadronarme mañana."
+    ],
+    "ejemplo_nativo": "Quiero alquilar el piso luminoso y firmar el contrato de arrendamiento hoy mismo.",
+    "ejemplo_nativo_es": "I want to rent the bright apartment and sign the lease agreement right today."
+  },
+  "nodos": [
+    {
+      "id": "es-u60-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u60-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u60-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u60-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u60-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are at the real estate agency discussing your new lease contract and municipal registration.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State that you want to rent the apartment and sign the contract.",
+            "keywords": [
+              "alquilar",
+              "firmar",
+              "contrato"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask about the deposit and the direct debit setup.",
+            "keywords": [
+              "fianza",
+              "domiciliación"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Mention your upcoming appointment to register at the town hall.",
+            "keywords": [
+              "empadronarse",
+              "cita"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué gestiones necesita realizar hoy para su nuevo piso?",
+        "turnos_locales": [
+          "Quiero alquilar el piso luminoso y firmar el contrato de arrendamiento.",
+          "Perfecto, la fianza es de un mes y configuramos la domiciliación.",
+          "Excelente, también tengo una cita para empadronarme mañana."
+        ],
+        "ejemplo_nativo": "Quiero alquilar el piso luminoso y firmar el contrato de arrendamiento hoy mismo.",
+        "ejemplo_nativo_es": "I want to rent the bright apartment and sign the lease agreement right today."
+      }
+    }
+  ]
+}

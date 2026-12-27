@@ -1,0 +1,428 @@
+{
+  "etapa_titulo": "Fáze 3: Slovesné časy a vyprávění",
+  "titulo": "Lekce 40: Zájmena s dvojitým předmětem (se lo / me la)",
+  "descripcion": "Zvládněte kombinování zájmen nepřímého a přímého předmětu a změnu le na se.",
+  "teoria": {
+    "regla_clave": "Při kombinování zájmen nepřímého předmětu (me, te, le, nos, os, les) se zájmeny přímého předmětu (lo, la, los, las) stojí zájmeno nepřímého předmětu vždy jako první. Pokud začínají obě na 'l' (le lo, les las), změňte první z nich na 'se'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Kombinace první a druhé osoby",
+        "formula": "Nepřímý (me/te/nos) + Přímý (lo/la/los/las) + Sloveso",
+        "ejemplos": [
+          "Quiero dártelo ahora mismo. (Chci ti to dát hned teď.)",
+          "Prefiero explicártelo con calma. (Raději ti to v klidu vysvětlím.)"
+        ],
+        "excepcion": "Zájmena se mohou připojovat k infinitivům nebo stát před časovanými slovesy."
+      },
+      {
+        "titulo": "Pravidlo 'se' pro třetí osobu",
+        "formula": "le/les + lo/la/los/las -> se + lo/la/los/las + Sloveso",
+        "ejemplos": [
+          "Voy a dárselo mañana sin falta. (Zítra mu/jí to bezpodmínečně dám.)",
+          "Necesito comprárselo en la tienda. (Musím jim to koupit v obchodě.)"
+        ],
+        "excepcion": "Pokud je 'se' nejednoznačné, použijte upřesnění jako 'a él' nebo 'a ella'."
+      },
+      {
+        "titulo": "Umístění s časovanými slovesy a zápornými rozkazy",
+        "formula": "No + se lo + Sloveso (před) / Sloveso + sélo (připojeno s akcentem)",
+        "ejemplos": [
+          "No me lo digas nunca más. (Už mi to nikdy neříkej.)",
+          "Tráemela por favor. (Přines mi ji prosím.)"
+        ],
+        "excepcion": "Při připojování zájmen se přidává psaný akcent pro zachování původního přízvuku."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "jakmile"
+      },
+      {
+        "funcion": "proto"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "dát mu/jí/jim to",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I always give it to him/her very carefully."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You always give it to him/her very carefully."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He/She always gives it to him/her very carefully."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We always give it to him/her very carefully."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all always give it to him/her very carefully."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They always give it to him/her very carefully."
+        }
+      ]
+    },
+    {
+      "traduccion": "říct mi to",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You never tell it to me truthfully."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "He/She never tells it to me truthfully."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "vosotros (vy)",
+          "ejemplo_es": "You all never tell it to me truthfully."
+        },
+        {
+          "persona": "ellos/ellas (oni/ony)",
+          "ejemplo_es": "They never tell it to me truthfully."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "nedávno",
+      "categoria": "Konektor",
+      "ejemplo_es": "I have traveled recently."
+    },
+    {
+      "traduccion": "opatrně",
+      "categoria": "Konektor",
+      "ejemplo_es": "We acted prudently."
+    },
+    {
+      "traduccion": "demonstrovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I want to demonstrate my talent."
+    },
+    {
+      "traduccion": "udělit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "You must grant the permission."
+    },
+    {
+      "traduccion": "faktura",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "He paid the invoice.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "zpráva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I sent the message.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "schůzka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I have the appointment.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "podrobný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "It is a detailed plan.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "důvěrný",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "The information is confidential.",
+      "genero": "masculino/femenino"
+    },
+    {
+      "traduccion": "vyřízený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I have a pending payment.",
+      "genero": "masculino/femenino"
+    },
+    {
+      "traduccion": "rozpočet",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Tienes que entregar el presupuesto antes del viernes.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "prozatímně",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Han aprobado provisionalmente el plan de expansión."
+    },
+    {
+      "traduccion": "dotace / grant",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Debes solicitar la subvención a tiempo.",
+      "genero": "femenino"
+    },
+    {
+      "traduccion": "odeslat / přeposlat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Voy a remitir el informe técnico por correo electrónico."
+    },
+    {
+      "traduccion": "spis / složka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Quiero revisar el expediente antes de firmarlo.",
+      "genero": "masculino"
+    },
+    {
+      "traduccion": "hlídat / bezpečně uschovat",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Debes custodiar la llave maestra con seguridad."
+    },
+    {
+      "traduccion": "pečlivě",
+      "categoria": "Příslovce",
+      "ejemplo_es": "Analizaron minuciosamente cada cláusula del contrato."
+    },
+    {
+      "traduccion": "pověření / průkaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Presenta la credencial en la entrada principal.",
+      "genero": "femenino"
+    }
+  ],
+  "glosario_extra": {
+    "exito": {
+      "traduccion": "úsěch"
+    }
+  },
+  "frases": [
+    {
+      "es": "I want to check the data recently.",
+      "es_alt": [
+        "I want to verify the data recently."
+      ],
+      "nota": "Použití příslovce a slovesa z 1. bloku."
+    },
+    {
+      "es": "I am going to guarantee the success frequently.",
+      "es_alt": [
+        "I'll guarantee success frequently."
+      ],
+      "nota": "Budoucí periphrase s příslovcem."
+    },
+    {
+      "es": "You must act prudently and demonstrate your talent.",
+      "es_alt": [
+        "You have to act prudently and show your talent."
+      ],
+      "nota": "Struktura modálního slovesa."
+    },
+    {
+      "es": "I need to grant the permission prudently.",
+      "es_alt": [
+        "I need to give permission prudently."
+      ],
+      "nota": "Infinitiv s příslovcem."
+    },
+    {
+      "es": "I want to check everything recently.",
+      "es_alt": [
+        "I want to verify everything recently."
+      ],
+      "nota": "Základní věta 1. bloku."
+    },
+    {
+      "es": "I am going to give it to Juan tomorrow.",
+      "es_alt": [
+        "I'll give it to Juan tomorrow."
+      ],
+      "nota": "Použití 'se lo' pro nepřímý předmět.",
+      "nativa_es": "I'm going to give it to Juan tomorrow."
+    },
+    {
+      "es": "I need to sign the detailed contract.",
+      "es_alt": [
+        "I have to sign the detailed contract."
+      ],
+      "nota": "Shoda podstatného a přídavného jména."
+    },
+    {
+      "es": "I want to send him/her the confidential package.",
+      "es_alt": [
+        "I want to send the confidential package to him/her."
+      ],
+      "nota": "Nepřímý předmět s konkrétním podstatným jménem."
+    },
+    {
+      "es": "You must review the pending invoice.",
+      "es_alt": [
+        "You have to check the pending invoice."
+      ],
+      "nota": "Ženské podstatné jméno a přídavné jméno."
+    },
+    {
+      "es": "I am going to explain the detailed report to him/her.",
+      "es_alt": [
+        "I'll explain the detailed report to him/her."
+      ],
+      "nota": "Zájmeno nepřímého předmětu 'le'."
+    },
+    {
+      "es": "Don't ever tell it to me.",
+      "es_alt": [
+        "Never tell it to me."
+      ],
+      "nota": "Záporný rozkaz s dvojitými zájmeny."
+    },
+    {
+      "es": "Bring it to me please.",
+      "es_alt": [
+        "Bring me that please."
+      ],
+      "nota": "Kladný rozkaz s připojenými zájmeny.",
+      "nativa_es": "Bring it to me already."
+    },
+    {
+      "es": "I want to buy it for him/her right now.",
+      "es_alt": [
+        "I want to buy it for them now."
+      ],
+      "nota": "Infinitiv se 'se lo'."
+    },
+    {
+      "es": "Don't hand it over to him/her yet.",
+      "es_alt": [
+        "Don't deliver it to them yet."
+      ],
+      "nota": "Záporný rozkaz se 'se lo'."
+    },
+    {
+      "es": "You must explain it to him/her clearly.",
+      "es_alt": [
+        "You have to explain it to them clearly."
+      ],
+      "nota": "Infinitiv připojený s akcentem."
+    },
+    {
+      "es": "Buy it for him/her at the store.",
+      "es_alt": [
+        "Purchase it for them at the shop."
+      ],
+      "nota": "Kladný rozkaz se 'se lo'."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro dar (dát)",
+      "solucion_es": "I always give it to Maria.",
+      "nota_gramatical": "Přítomný čas, 1. osoba jednotného čísla."
+    },
+    {
+      "prompt": "Časujte pro decir (říct)",
+      "solucion_es": "You tell it to me every day.",
+      "nota_gramatical": "Přítomný čas, 2. osoba jednotného čísla se změnou kmenové samohlásky."
+    },
+    {
+      "prompt": "Časujte pro explicar (vysvětlit)",
+      "solucion_es": "We explain it to the client.",
+      "nota_gramatical": "Přítomný čas, 1. osoba množného čísla."
+    },
+    {
+      "prompt": "Časujte pro traer (přinést)",
+      "solucion_es": "She brings it to me tomorrow.",
+      "nota_gramatical": "Přítomný čas, 3. osoba jednotného čísla."
+    },
+    {
+      "prompt": "Časujte pro comprar (koupit)",
+      "solucion_es": "They buy it for him/her at the market.",
+      "nota_gramatical": "Přítomný čas, 3. osoba množného čísla."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Předmět podstatného jména → Dvojité zájmeno",
+      "orden": "Nahraďte nepřímý předmět zájmenem 'se lo' připojeným k infinitivu",
+      "solucion_es": "I want to give it to him.",
+      "nota_gramatical": "Le se před lo mění na se.",
+      "version_nativa_es": "I want to give it to him."
+    },
+    {
+      "etiqueta": "Úprava rozkazu",
+      "orden": "Nahraďte přímý a nepřímý předmět dvojitými zájmeny připojenými k rozkazovacímu způsobu",
+      "solucion_es": "Explain it to her.",
+      "nota_gramatical": "Na třetí slabice od konce je vyžadováno znaménko přízvuku.",
+      "version_nativa_es": "Explain it to her right now."
+    },
+    {
+      "etiqueta": "Záporný rozkaz",
+      "orden": "Použijte záporný rozkaz s dvojitými zájmeny",
+      "solucion_es": "Don't tell it to them.",
+      "nota_gramatical": "V záporných rozkazech předcházejí zájmena časovanému slovesu.",
+      "version_nativa_es": "Never tell it to them."
+    },
+    {
+      "etiqueta": "Zájmena v budoucí periphrázi",
+      "orden": "Nahraďte předměty zájmeny před periphrází",
+      "solucion_es": "I'm going to bring it to you.",
+      "nota_gramatical": "Me/te/nos mohou stát před časovanými slovesy nebo se připojovat k infinitivům.",
+      "version_nativa_es": "I'm going to bring it to you right now."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesní sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Give it to me",
+          "pista_es": "rozkazovací způsob pro tú",
+          "version_nativa_es": "Give it to me already"
+        },
+        {
+          "prompt_es": "Don't give it to me",
+          "pista_es": "záporný rozkazovací způsob",
+          "version_nativa_es": "Don't give me anything"
+        },
+        {
+          "prompt_es": "Give it to him",
+          "pista_es": "použití se lo s rozkazovacím způsobem",
+          "version_nativa_es": "You give it to him"
+        },
+        {
+          "prompt_es": "Don't give it to him",
+          "pista_es": "záporný rozkazovací způsob se se lo",
+          "version_nativa_es": "Never give it to him"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Diskuse o kancelářském papírování a předávání dokumentů kolegům.",
+    "ejemplo_nativo_es": "I prefer to give it to him myself as soon as I arrive at the office.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Zmiňte se, že musíte manažerovi předat podrobnou zprávu."
+      },
+      {
+        "id": "m2",
+        "texto": "Zeptejte se, zda mu to máte vysvětlit hned teď."
+      }
+    ]
+  }
+}

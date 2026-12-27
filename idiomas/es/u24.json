@@ -1,0 +1,777 @@
+{
+  "id": "es-u24",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 24: Comparisons & Superlatives",
+  "titulo_i18n": {
+    "en": "Unit 24: Comparisons & Superlatives",
+    "es": "Unidad 24: Comparaciones y Superlativos",
+    "fr": "Unité 24 : Comparaisons et superlatifs",
+    "cs": "Jednotka 24: Srovnání a superlativy"
+  },
+  "descripcion": "Master comparisons of inequality, equality, and irregular adjectives like mejor and peor.",
+  "descripcion_i18n": {
+    "en": "Master comparisons of inequality, equality, and irregular adjectives like mejor and peor.",
+    "es": "Domina las comparaciones de desigualdad, igualdad y adjetivos irregulares como mejor y peor.",
+    "fr": "Maîtrisez les comparaisons d'inégalité, d'égalité et les adjectifs irréguliers.",
+    "cs": "Zvládněte srovnání nerovnosti, rovnosti a nepravidelná přídavná jména."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "Use más... que for 'more than', menos... que for 'less than', and tan... como for 'as... as'. For superlatives, combine the definite article with más or menos and the adjective.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Comparing Inequality (más / menos ... que)",
+        "formula": "más/menos + adjective + que",
+        "ejemplos": [
+          "Este coche es más rápido que el tuyo (This car is faster than yours)",
+          "Ese hotel es menos caro que este (That hotel is less expensive than this one)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Comparing Equality (tan ... como)",
+        "formula": "tan + adjective/adverb + como",
+        "ejemplos": [
+          "Mi piso es tan grande como el tuyo (My apartment is as big as yours)",
+          "Ella trabaja tan rápido como él (She works as fast as he does)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 3,
+        "titulo": "Superlatives and Irregulars",
+        "formula": "el/la/los/las + más/menos + adjective + de",
+        "ejemplos": [
+          "Esta ciudad es la más bonita de todas (This city is the prettiest of all)",
+          "Este restaurante es mejor que aquel (This restaurant is better than that one)"
+        ],
+        "excepcion": "Irregulars: bueno -> mejor, malo -> peor, grande -> mayor, pequeño -> menor."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en comparación con",
+        "funcion": "compared to",
+        "uso": "En comparación con ayer, hoy hace mucho calor."
+      },
+      {
+        "palabra": "sin duda",
+        "funcion": "without a doubt",
+        "uso": "Este es, sin duda, el mejor plato del menú."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "comparar",
+      "traduccion": "to compare",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "comparo",
+          "ejemplo": "Siempre comparo los precios antes de comprar.",
+          "ejemplo_es": "I always compare prices before buying."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "comparas",
+          "ejemplo": "¿Por qué comparas siempre tu coche con el mío?",
+          "ejemplo_es": "Why do you always compare your car with mine?"
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "compara",
+          "ejemplo": "Ella compara la calidad de ambos productos.",
+          "ejemplo_es": "She compares the quality of both products."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "comparamos",
+          "ejemplo": "Comparamos las ofertas de varios hoteles.",
+          "ejemplo_es": "We compare the offers of several hotels."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "comparáis",
+          "ejemplo": "Vosotros comparáis los resultados con cuidado.",
+          "ejemplo_es": "You all carefully compare the results."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "comparan",
+          "ejemplo": "Ellos comparan los costes del proyecto.",
+          "ejemplo_es": "They compare the costs of the project."
+        }
+      ]
+    },
+    {
+      "infinitivo": "superar",
+      "traduccion": "to surpass / to overcome",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "supero",
+          "ejemplo": "Siempre supero mis propias expectativas.",
+          "ejemplo_es": "I always surpass my own expectations."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "superas",
+          "ejemplo": "Tú superas todos los récords de ventas.",
+          "ejemplo_es": "You surpass all sales records."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "supera",
+          "ejemplo": "Este servicio supera a cualquier otro.",
+          "ejemplo_es": "This service surpasses any other."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "superamos",
+          "ejemplo": "Superamos la dificultad con éxito.",
+          "ejemplo_es": "We successfully overcome the difficulty."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "superáis",
+          "ejemplo": "Vosotros superáis el límite de velocidad.",
+          "ejemplo_es": "You all exceed the speed limit."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "superan",
+          "ejemplo": "Ellos superan el examen con facilidad.",
+          "ejemplo_es": "They pass the exam easily."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "calidad",
+      "traduccion": "quality",
+      "ipa": "/kaliˈdad/",
+      "aprox": "kah-li-DAD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "calidades",
+      "ejemplo": "Prefiero pagar más por una buena calidad.",
+      "ejemplo_es": "I prefer to pay more for good quality."
+    },
+    {
+      "palabra": "distancia",
+      "traduccion": "distance",
+      "ipa": "/disˈtansja/",
+      "aprox": "dis-TAHN-sya",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "distancias",
+      "ejemplo": "La distancia entre ambas ciudades es corta.",
+      "ejemplo_es": "The distance between both cities is short."
+    },
+    {
+      "palabra": "tamaño",
+      "traduccion": "size",
+      "ipa": "/taˈmaɲo/",
+      "aprox": "tah-MA-nyo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "tamaños",
+      "ejemplo": "Necesito una maleta de mayor tamaño.",
+      "ejemplo_es": "I need a larger sized suitcase."
+    },
+    {
+      "palabra": "eficaz",
+      "traduccion": "efficient / effective",
+      "ipa": "/efiˈkaθ/",
+      "aprox": "eh-fi-CATH",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "eficaces",
+      "ejemplo": "Este método es muy eficaz para aprender.",
+      "ejemplo_es": "This method is very efficient for learning."
+    },
+    {
+      "palabra": "antiguo",
+      "traduccion": "old / ancient",
+      "ipa": "/anˈtiɣwa/",
+      "aprox": "ahn-TEE-gwoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "antiguos",
+      "ejemplo": "Este edificio es más antiguo que la catedral.",
+      "ejemplo_es": "This building is older than the cathedral."
+    },
+    {
+      "palabra": "barrio",
+      "traduccion": "neighborhood",
+      "ipa": "/ˈbaɾjo/",
+      "aprox": "BAH-ryoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "barrios",
+      "ejemplo": "Este barrio es más tranquilo que el centro.",
+      "ejemplo_es": "This neighborhood is quieter than downtown."
+    },
+    {
+      "palabra": "habitacion",
+      "traduccion": "room",
+      "ipa": "/aβitaˈθjon/",
+      "aprox": "ah-bee-tah-SYON",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "habitaciones",
+      "ejemplo": "Esta habitacion es muy luminosa.",
+      "ejemplo_es": "This room is very bright."
+    },
+    {
+      "palabra": "servicio",
+      "traduccion": "service",
+      "ipa": "/seɾˈbiθjo/",
+      "aprox": "ser-BEE-thyo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "servicios",
+      "ejemplo": "El servicio aquí es peor que ayer.",
+      "ejemplo_es": "The service here is worse than yesterday."
+    },
+    {
+      "palabra": "gasto",
+      "traduccion": "expense / spending",
+      "ipa": "/ˈɡasto/",
+      "aprox": "GAS-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "gastos",
+      "ejemplo": "Quiero reducir el gasto mensual en luz.",
+      "ejemplo_es": "I want to reduce the monthly electricity expense."
+    },
+    {
+      "palabra": "ventaja",
+      "traduccion": "advantage",
+      "ipa": "/benˈtaXa/",
+      "aprox": "ven-TAH-hah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "ventajas",
+      "ejemplo": "Cada ventaja cuenta en este juego.",
+      "ejemplo_es": "Every advantage counts in this game."
+    },
+    {
+      "palabra": "cómodo",
+      "traduccion": "comfortable",
+      "ipa": "/ˈkomodo/",
+      "aprox": "KOH-moh-doh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "cómodos",
+      "ejemplo": "Este sillón es más cómodo que el sofá.",
+      "ejemplo_es": "This armchair is more comfortable than the sofa."
+    },
+    {
+      "palabra": "ligero",
+      "traduccion": "light (weight)",
+      "ipa": "/liˈxeɾo/",
+      "aprox": "lee-HEH-roh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "ligeros",
+      "ejemplo": "Busco un equipaje mucho más ligero.",
+      "ejemplo_es": "I am looking for much lighter luggage."
+    },
+    {
+      "palabra": "preferible",
+      "traduccion": "preferable",
+      "ipa": "/pɾefeˈɾible/",
+      "aprox": "preh-feh-REE-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "preferibles",
+      "ejemplo": "Es preferible salir temprano por la mañana.",
+      "ejemplo_es": "It is preferable to leave early in the morning."
+    },
+    {
+      "palabra": "imprescindible",
+      "traduccion": "essential / indispensable",
+      "ipa": "/impreθinˈdible/",
+      "aprox": "im-preh-thin-DEE-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "imprescindibles",
+      "ejemplo": "Un buen mapa es imprescindible para viajar.",
+      "ejemplo_es": "A good map is essential for traveling."
+    },
+    {
+      "palabra": "excepcional",
+      "traduccion": "exceptional",
+      "ipa": "/ekθepθjoˈnal/",
+      "aprox": "ek-thep-syo-NAL",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "excepcionales",
+      "ejemplo": "Este vino tiene una calidad excepcional.",
+      "ejemplo_es": "This wine has exceptional quality."
+    },
+    {
+      "palabra": "máximo",
+      "traduccion": "maximum",
+      "ipa": "/ˈmaksimo/",
+      "aprox": "MAK-see-moh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "máximos",
+      "ejemplo": "El tiempo máximo de espera es una hora.",
+      "ejemplo_es": "The maximum waiting time is one hour."
+    }
+  ],
+  "glosario_extra": {
+    "billete": {
+      "traduccion": "ticket",
+      "ipa": "/biˈʎete/",
+      "aprox": "bee-LYEH-teh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Este precio es más alto que el otro.",
+      "es": "This price is higher than the other one.",
+      "es_alt": [
+        "This price is higher than the other."
+      ],
+      "nota": "Using más... que for inequality.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La calidad de este producto es mejor.",
+      "es": "The quality of this product is better.",
+      "es_alt": [
+        "This product's quality is better."
+      ],
+      "nota": "Using the irregular comparative 'mejor'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Este coche es más moderno que aquel.",
+      "es": "This car is more modern than that one over there.",
+      "es_alt": [
+        "This car is newer than that one."
+      ],
+      "nota": "Demonstrative aquel with comparison.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Mi ordenador es más rápido que el tuyo.",
+      "es": "My computer is faster than yours.",
+      "es_alt": [
+        "My PC is faster than yours."
+      ],
+      "nota": "Possessive pronoun 'el tuyo'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El viaje es más largo que ayer.",
+      "es": "The trip is longer than yesterday.",
+      "es_alt": [
+        "The journey is longer than yesterday."
+      ],
+      "nota": "Comparing duration with time marker.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Esta habitación es tan grande como la otra.",
+      "es": "This room is as big as the other one.",
+      "es_alt": [
+        "This bedroom is as large as the other."
+      ],
+      "nota": "Using tan... como for equality.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Este barrio es tan tranquilo como mi pueblo.",
+      "es": "This neighborhood is as quiet as my town.",
+      "es_alt": [
+        "This area is as peaceful as my village."
+      ],
+      "nota": "Equality with nouns and places.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Trabajo tanto como tú en la oficina.",
+      "es": "I work as much as you in the office.",
+      "es_alt": [
+        "I work as much as you do at the office."
+      ],
+      "nota": "Using tanto... como for quantities/actions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Este servicio es tan eficaz como rápido.",
+      "es": "This service is as efficient as it is fast.",
+      "es_alt": [
+        "This service is as efficient as fast."
+      ],
+      "nota": "Combining two adjectives with tan... como.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Tengo tanto dinero como ganas de viajar.",
+      "es": "I have as much money as desire to travel.",
+      "es_alt": [
+        "I have as much money as the urge to travel."
+      ],
+      "nota": "Tanto/a concord with nouns in equality.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Este es el edificio más alto de la ciudad.",
+      "es": "This is the tallest building in the city.",
+      "es_alt": [
+        "This is the highest building in town."
+      ],
+      "nota": "Superlative structure el/la más... de.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ella es la estudiante más aplicada de la clase.",
+      "es": "She is the most diligent student in the class.",
+      "es_alt": [
+        "She is the hardest-working student in class."
+      ],
+      "nota": "Feminine superlative concord.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Este restaurante es el peor de toda la zona.",
+      "es": "This restaurant is the worst in the entire area.",
+      "es_alt": [
+        "This eatery is the worst in the whole zone."
+      ],
+      "nota": "Superlative with irregular 'peor'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Mi hermano mayor vive en Madrid.",
+      "es": "My older brother lives in Madrid.",
+      "es_alt": [
+        "My eldest brother lives in Madrid."
+      ],
+      "nota": "Irregular comparative of age/size 'mayor'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Esta opción es la mejor para nuestro proyecto.",
+      "es": "This option is the best for our project.",
+      "es_alt": [
+        "This choice is the best for our project."
+      ],
+      "nota": "Superlative with irregular 'mejor'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Es el problema más difícil que tengo ahora.",
+      "es": "It is the most difficult problem I have now.",
+      "es_alt": [
+        "That's the hardest problem I have right now."
+      ],
+      "nota": "Superlative followed by relative clause.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I compare prices')",
+      "frase_con_hueco": "Yo ___ los precios en internet.",
+      "infinitivo": "comparar",
+      "palabra_objetivo": "comparo",
+      "solucion": "Yo comparo los precios en internet.",
+      "solucion_es": "I compare prices on the internet.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in present tense for yo."
+    },
+    {
+      "prompt": "Conjuga para tú ('you surpass limits')",
+      "frase_con_hueco": "Tú ___ todas las expectativas.",
+      "infinitivo": "superar",
+      "palabra_objetivo": "superas",
+      "solucion": "Tú superas todas las expectativas.",
+      "solucion_es": "You surpass all expectations.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in present tense for tú."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we compare options')",
+      "frase_con_hueco": "Nosotros ___ las diferentes opciones.",
+      "infinitivo": "comparar",
+      "palabra_objetivo": "comparamos",
+      "solucion": "Nosotros comparamos las diferentes opciones.",
+      "solucion_es": "We compare the different options.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in present tense for nosotros."
+    },
+    {
+      "prompt": "Conjuga para él ('he overcomes challenges')",
+      "frase_con_hueco": "Él ___ todos los obstáculos con facilidad.",
+      "infinitivo": "superar",
+      "palabra_objetivo": "supera",
+      "solucion": "Él supera todos los obstáculos con facilidad.",
+      "solucion_es": "He overcomes all obstacles easily.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in present tense for él."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they compare hotels')",
+      "frase_con_hueco": "Ellos ___ varios hoteles antes de reservar.",
+      "infinitivo": "comparar",
+      "palabra_objetivo": "comparan",
+      "solucion": "Ellos comparan varios hoteles antes de reservar.",
+      "solucion_es": "They compare several hotels before booking.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in present tense for ellos."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Este coche es más rápido que el tuyo.",
+      "orden": "Change inequality to equality (tan... como)",
+      "etiqueta": "Desigualdad → Igualdad",
+      "solucion": "Este coche es tan rápido como el tuyo.",
+      "solucion_es": "This car is as fast as yours.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replace más... que with tan... como.",
+      "version_nativa": "Este coche corre tanto como el tuyo.",
+      "version_nativa_es": "This car runs as much as yours."
+    },
+    {
+      "base": "La habitación es pequeña.",
+      "orden": "Make it a superlative (the smallest)",
+      "etiqueta": "Adjetivo → Superlativo",
+      "solucion": "La habitación es la más pequeña.",
+      "solucion_es": "The room is the smallest.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add definite article and más before the adjective.",
+      "version_nativa": "Esta es la más pequeña.",
+      "version_nativa_es": "This one is the smallest."
+    },
+    {
+      "base": "Este servicio es malo.",
+      "orden": "Use the irregular comparative (worse than)",
+      "etiqueta": "Regular → Irregular",
+      "solucion": "Este servicio es peor que el otro.",
+      "solucion_es": "This service is worse than the other one.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Replace malo with peor.",
+      "version_nativa": "El servicio es peor.",
+      "version_nativa_es": "The service is worse."
+    },
+    {
+      "base": "Tengo un coche grande.",
+      "orden": "Change to comparative of inequality (bigger than)",
+      "etiqueta": "Positivo → Comparativo",
+      "solucion": "Tengo un coche más grande que el tuyo.",
+      "solucion_es": "I have a bigger car than yours.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add más... que after the noun/adjective.",
+      "version_nativa": "Mi coche es más grande.",
+      "version_nativa_es": "My car is bigger."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I compare prices",
+          "pista_es": "comparar (yo)",
+          "solucion": "Yo comparo los precios",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You compare prices",
+          "pista_es": "comparar (tú)",
+          "solucion": "Tú comparas los precios",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We compare prices",
+          "pista_es": "comparar (nosotros)",
+          "solucion": "Nosotros comparamos los precios",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They compare prices",
+          "pista_es": "comparar (ellos)",
+          "solucion": "Ellos comparan los precios",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Comparing prices and features of two different products in a store.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Compare the price of two items using más... que",
+        "keywords": [
+          "precio",
+          "más",
+          "que"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that one product is better quality",
+        "keywords": [
+          "calidad",
+          "mejor"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Conclude which one you prefer",
+        "keywords": [
+          "prefiero"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué ordenador prefieres comprar hoy?",
+    "turnos_locales": [
+      "Este modelo es más caro, pero tiene mejor calidad.",
+      "Sí, sin duda es el más eficaz para trabajar.",
+      "Entonces me quedo con este. ¡Gracias!"
+    ],
+    "ejemplo_nativo": "Este ordenador es más caro que el otro, pero su calidad es mucho mejor y es el más eficaz para trabajar.",
+    "ejemplo_nativo_es": "This computer is more expensive than the other one, but its quality is much better and it is the most efficient for working."
+  },
+  "nodos": [
+    {
+      "id": "es-u24-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u24-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u24-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u24-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u24-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Comparing prices and features of two different products in a store.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Compare the price of two items using más... que",
+            "keywords": [
+              "precio",
+              "más",
+              "que"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that one product is better quality",
+            "keywords": [
+              "calidad",
+              "mejor"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Conclude which one you prefer",
+            "keywords": [
+              "prefiero"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué ordenador prefieres comprar hoy?",
+        "turnos_locales": [
+          "Este modelo es más caro, pero tiene mejor calidad.",
+          "Sí, sin duda es el más eficaz para trabajar.",
+          "Entonces me quedo con este. ¡Gracias!"
+        ],
+        "ejemplo_nativo": "Este ordenador es más caro que el otro, pero su calidad es mucho mejor y es el más eficaz para trabajar.",
+        "ejemplo_nativo_es": "This computer is more expensive than the other one, but its quality is much better and it is the most efficient for working."
+      }
+    }
+  ]
+}

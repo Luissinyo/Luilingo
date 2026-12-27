@@ -1,0 +1,805 @@
+{
+  "id": "es-u19",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 19: Clothing, Colors & Shopping in Stores",
+  "titulo_i18n": {
+    "en": "Unit 19: Clothing, Colors & Shopping in Stores",
+    "es": "Unidad 19: Ropa, colores y compras en tiendas",
+    "fr": "Unité 19 : Vêtements, couleurs et shopping en magasin",
+    "cs": "Jednotka 19: Oblečení, barvy a nakupování v obchodech"
+  },
+  "descripcion": "Master clothing items, vibrant colors, sizes, and natural store dialogues.",
+  "descripcion_i18n": {
+    "en": "Master clothing items, vibrant colors, sizes, and natural store dialogues.",
+    "es": "Domina prendas, colores vibrantes, tallas y diálogos naturales en tiendas.",
+    "fr": "Maîtrisez les vêtements, les couleurs vives, les tailles et les dialogues.",
+    "cs": "Zvládněte oblečení, zářivé barvy, velikosti a přirozené dialogy v obchodech."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "When shopping, use reflexive verbs like 'probarse' for trying on items and agreement with colors and nouns.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Clothing and Colors Agreement",
+        "formula": "Noun + Color Adjective (matching gender & number)",
+        "ejemplos": [
+          "Quiero comprar una chaqueta roja. (I want to buy a red jacket.)",
+          "Busco unos pantalones azules. (I am looking for some blue pants.)"
+        ],
+        "excepcion": "Invariable colors like 'rosa' or 'gris' do not change for feminine forms."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Reflexive Fitting Verbs",
+        "formula": "Pronoun + probarse (e->ie stem change)",
+        "ejemplos": [
+          "Quiero probarme esta chaqueta. (I want to try on this jacket.)",
+          "Puedes probarte los zapatos. (You can try on the shoes.)"
+        ],
+        "excepcion": "Stem-changing verbs do not change in nosotros/vosotros."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Store Transactions & Polite Inquiries",
+        "formula": "Verbs like pagar, cambiar, quedar well with indirect objects",
+        "ejemplos": [
+          "¿Puedo pagar con tarjeta? (Can I pay with a card?)",
+          "Este vestido me queda bien. (This dress fits me well.)"
+        ],
+        "excepcion": "Use 'quedar' with indirect object pronouns (me, te, le, nos)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "por favor",
+        "funcion": "polite request marker",
+        "uso": "Quiero pagar, por favor."
+      },
+      {
+        "palabra": "también",
+        "funcion": "addition of items",
+        "uso": "Busco también una bufanda."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "probarse",
+      "traduccion": "to try on",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "me pruebo",
+          "ejemplo": "Me pruebo la chaqueta.",
+          "ejemplo_es": "I try on the jacket."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "te pruebas",
+          "ejemplo": "Te pruebas la chaqueta.",
+          "ejemplo_es": "You try on the jacket."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "se prueba",
+          "ejemplo": "Se prueba la chaqueta.",
+          "ejemplo_es": "He/She tries on the jacket."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "nos probamos",
+          "ejemplo": "Nos probamos la chaqueta.",
+          "ejemplo_es": "We try on the jacket."
+        },
+        {
+          "persona": "ellos (they)",
+          "forma": "se prueban",
+          "ejemplo": "Se prueban la chaqueta.",
+          "ejemplo_es": "They try on the jacket."
+        }
+      ]
+    },
+    {
+      "infinitivo": "pagar",
+      "traduccion": "to pay",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "pago",
+          "ejemplo": "Pago en la caja.",
+          "ejemplo_es": "I pay at the register."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "pagas",
+          "ejemplo": "Pagas en la caja.",
+          "ejemplo_es": "You pay at the register."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "paga",
+          "ejemplo": "Paga en la caja.",
+          "ejemplo_es": "He/She pays at the register."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "pagamos",
+          "ejemplo": "Pagamos en la caja.",
+          "ejemplo_es": "We pay at the register."
+        },
+        {
+          "persona": "ellos (they)",
+          "forma": "pagan",
+          "ejemplo": "Pagamos en la caja.",
+          "ejemplo_es": "They pay at the register."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "chaqueta",
+      "traduccion": "jacket",
+      "ipa": "/tʃaˈketa/",
+      "aprox": "cha-KE-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "chaquetas",
+      "ejemplo": "Compro una chaqueta negra.",
+      "ejemplo_es": "I am buying a black jacket."
+    },
+    {
+      "palabra": "vestido",
+      "traduccion": "dress",
+      "ipa": "/besˈtiðo/",
+      "aprox": "bes-TEE-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "vestidos",
+      "ejemplo": "Llevar un vestido elegante.",
+      "ejemplo_es": "To wear an elegant dress."
+    },
+    {
+      "palabra": "bufanda",
+      "traduccion": "scarf",
+      "ipa": "/buˈfanda/",
+      "aprox": "boo-FAHN-dah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "bufandas",
+      "ejemplo": "Necesito una bufanda suave.",
+      "ejemplo_es": "I need a soft scarf."
+    },
+    {
+      "palabra": "suéter",
+      "traduccion": "sweater",
+      "ipa": "/ˈsweteɾ/",
+      "aprox": "SWEE-ter",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "suéteres",
+      "ejemplo": "Busco un suéter de lana.",
+      "ejemplo_es": "I am looking for a wool sweater."
+    },
+    {
+      "palabra": "rojo",
+      "traduccion": "red",
+      "ipa": "/ˈroxo/",
+      "aprox": "ROH-hoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "rojos",
+      "ejemplo": "El sombrero es rojo.",
+      "ejemplo_es": "The hat is red."
+    },
+    {
+      "palabra": "azul",
+      "traduccion": "blue",
+      "ipa": "/aˈsul/",
+      "aprox": "ah-SOOL",
+      "categoria": "Adjetivo",
+      "genero": "invariable",
+      "plural": "azules",
+      "ejemplo": "Compro una falda azul.",
+      "ejemplo_es": "I am buying a blue skirt."
+    },
+    {
+      "palabra": "probarse",
+      "traduccion": "to try on",
+      "ipa": "/pɾoˈbaɾse/",
+      "aprox": "pro-BAHR-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero probarse un abrigo nuevo.",
+      "ejemplo_es": "I want to try on a new coat."
+    },
+    {
+      "palabra": "quedar bien",
+      "traduccion": "to fit well",
+      "ipa": "/keˈdaɾ bjen/",
+      "aprox": "keh-DAHR byen",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Los pantalones deben quedar bien.",
+      "ejemplo_es": "The pants should fit well."
+    },
+    {
+      "palabra": "cambiar",
+      "traduccion": "to exchange",
+      "ipa": "/kamˈbjaɾ/",
+      "aprox": "kahm-BYAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a cambiar esta camisa.",
+      "ejemplo_es": "I am going to exchange this shirt."
+    },
+    {
+      "palabra": "pagar",
+      "traduccion": "to pay",
+      "ipa": "/paˈɡaɾ/",
+      "aprox": "pah-GAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero pagar con tarjeta.",
+      "ejemplo_es": "I prefer to pay with card."
+    },
+    {
+      "palabra": "efectivo",
+      "traduccion": "cash",
+      "ipa": "/efeɣˈtiβo/",
+      "aprox": "eh-feh-TEE-voh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "",
+      "ejemplo": "Pago en efectivo.",
+      "ejemplo_es": "I pay in cash."
+    },
+    {
+      "palabra": "descuento",
+      "traduccion": "discount",
+      "ipa": "/desˈkwento/",
+      "aprox": "des-KWEN-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "descuentos",
+      "ejemplo": "Hay un descuento hoy.",
+      "ejemplo_es": "There is a discount today."
+    },
+    {
+      "palabra": "probador",
+      "traduccion": "fitting room",
+      "ipa": "/pɾoβaˈdoɾ/",
+      "aprox": "pro-bah-DOHR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "probadores",
+      "ejemplo": "¿Dónde está el probador?",
+      "ejemplo_es": "Where is the fitting room?"
+    },
+    {
+      "palabra": "verde",
+      "traduccion": "green",
+      "ipa": "/ˈbeɾde/",
+      "aprox": "BEHR-deh",
+      "categoria": "Adjetivo",
+      "genero": "invariable",
+      "plural": "verdes",
+      "ejemplo": "La blusa verde es bonita.",
+      "ejemplo_es": "The green blouse is pretty."
+    },
+    {
+      "palabra": "amarillo",
+      "traduccion": "yellow",
+      "ipa": "/amaˈɾiʎo/",
+      "aprox": "ah-mah-REE-yoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "amarillos",
+      "ejemplo": "El pañuelo es amarillo.",
+      "ejemplo_es": "The handkerchief is yellow."
+    },
+    {
+      "palabra": "negro",
+      "traduccion": "black",
+      "ipa": "/ˈneɣɾo/",
+      "aprox": "NEH-groh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "negros",
+      "ejemplo": "El gato negro duerme en el sofá.",
+      "ejemplo_es": "The black cat sleeps on the sofa."
+    },
+    {
+      "palabra": "blanco",
+      "traduccion": "white",
+      "ipa": "/ˈblaŋko/",
+      "aprox": "BLAHN-koh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "blancos",
+      "ejemplo": "La nieve es de color blanco.",
+      "ejemplo_es": "The snow is white."
+    },
+    {
+      "palabra": "grande",
+      "traduccion": "large",
+      "ipa": "/ˈɡɾande/",
+      "aprox": "GRAHN-deh",
+      "categoria": "Adjetivo",
+      "genero": "invariable",
+      "plural": "grandes",
+      "ejemplo": "Este abrigo es muy grande.",
+      "ejemplo_es": "This coat is very large."
+    },
+    {
+      "palabra": "pequeño",
+      "traduccion": "small",
+      "ipa": "/peˈkeɲo/",
+      "aprox": "peh-KEH-nyoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "pequeños",
+      "ejemplo": "Busco un tamaño pequeño.",
+      "ejemplo_es": "I am looking for a small size."
+    }
+  ],
+  "glosario_extra": {
+    "sombrero": {
+      "traduccion": "hat",
+      "ipa": "/somˈbɾeɾo/",
+      "aprox": "som-BREH-roh"
+    },
+    "bolso": {
+      "traduccion": "bag",
+      "ipa": "/ˈbolso/",
+      "aprox": "BOL-soh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Compro una chaqueta roja.",
+      "es": "I am buying a red jacket.",
+      "es_alt": [
+        "I buy a red jacket."
+      ],
+      "nota": "Basic adjective agreement with feminine noun.",
+      "nativa": "Me llevo la chaqueta roja.",
+      "nativa_es": "I'll take the red jacket."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El vestido azul es elegante.",
+      "es": "The blue dress is elegant.",
+      "es_alt": [
+        "The blue dress looks elegant."
+      ],
+      "nota": "Azul is invariable for gender.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Busco unos zapatos negros.",
+      "es": "I am looking for some black shoes.",
+      "es_alt": [
+        "I look for black shoes."
+      ],
+      "nota": "Plural agreement with zapatos and negros.",
+      "nativa": "Ando buscando zapatos negros.",
+      "nativa_es": "I'm searching around for black shoes."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Necesito una bufanda suave.",
+      "es": "I need a soft scarf.",
+      "es_alt": [
+        "I require a soft scarf."
+      ],
+      "nota": "Feminine singular agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "El suéter amarillo es bonito.",
+      "es": "The yellow sweater is pretty.",
+      "es_alt": [
+        "The yellow sweater is nice."
+      ],
+      "nota": "Masculine singular agreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Quiero probarme esta chaqueta.",
+      "es": "I want to try on this jacket.",
+      "es_alt": [
+        "I'd like to try on this jacket."
+      ],
+      "nota": "Reflexive pronoun attached to infinitive.",
+      "nativa": "¿Me puedo probar esta chaqueta?",
+      "nativa_es": "Can I try on this jacket?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "¿Dónde está el probador?",
+      "es": "Where is the fitting room?",
+      "es_alt": [
+        "Where's the dressing room?"
+      ],
+      "nota": "Direct location query in stores.",
+      "nativa": "¿Me dices dónde está el probador?",
+      "nativa_es": "Could you tell me where the fitting room is?"
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Este abrigo es muy grande.",
+      "es": "This coat is very large.",
+      "es_alt": [
+        "This overcoat is way too big."
+      ],
+      "nota": "Demonstrative adjective 'este' with masculine noun.",
+      "nativa": "Este abrigo me queda enorme.",
+      "nativa_es": "This coat feels huge on me."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Busco un tamaño pequeño.",
+      "es": "I am looking for a small size.",
+      "es_alt": [
+        "I look for a small size."
+      ],
+      "nota": "Use of 'un' before masculine singular noun.",
+      "nativa": "Busco una talla más pequeña.",
+      "nativa_es": "I'm looking for a smaller size."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El vestido verde me queda bien.",
+      "es": "The green dress fits me well.",
+      "es_alt": [
+        "The green dress suits me well."
+      ],
+      "nota": "Indirect object pronoun 'me' with 'quedar'.",
+      "nativa": "El vestido verde me sienta genial.",
+      "nativa_es": "The green dress looks great on me."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Voy a cambiar esta camisa.",
+      "es": "I am going to exchange this shirt.",
+      "es_alt": [
+        "I'll exchange this shirt."
+      ],
+      "nota": "Immediate future with 'ir a + infinitive'.",
+      "nativa": "Vengo a cambiar esta camisa.",
+      "nativa_es": "I've come to exchange this shirt."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Puedo pagar con tarjeta?",
+      "es": "Can I pay with a card?",
+      "es_alt": [
+        "May I pay by card?"
+      ],
+      "nota": "Inquiry about payment methods.",
+      "nativa": "¿Aceptan tarjeta?",
+      "nativa_es": "Do you take card?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Prefiero pagar en efectivo hoy.",
+      "es": "I prefer to pay in cash today.",
+      "es_alt": [
+        "I'd rather pay in cash today."
+      ],
+      "nota": "Expressing personal preference.",
+      "nativa": "Pago en efectivo.",
+      "nativa_es": "I'm paying in cash."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Hay un descuento estupendo hoy.",
+      "es": "There is a wonderful discount today.",
+      "es_alt": [
+        "There's a great discount today."
+      ],
+      "nota": "Use of impersonal 'hay'.",
+      "nativa": "Tienen rebajas hoy.",
+      "nativa_es": "They have sales today."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Quiero comprar los zapatos negros.",
+      "es": "I want to buy the black shoes.",
+      "es_alt": [
+        "I'd like to buy the black shoes."
+      ],
+      "nota": "Definite article with plural masculine noun.",
+      "nativa": "Me quedo con los zapatos negros.",
+      "nativa_es": "I'll take the black shoes."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Tiene esta chaqueta blanca?",
+      "es": "Do you have this white jacket?",
+      "es_alt": [
+        "Have you got this white jacket?"
+      ],
+      "nota": "Formal polite question using 'tiene'.",
+      "nativa": "¿No tendrás esta chaqueta en blanco?",
+      "nativa_es": "Wouldn't you happen to have this jacket in white?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I try on')",
+      "frase_con_hueco": "___ la chaqueta roja en la tienda.",
+      "infinitivo": "probarse",
+      "palabra_objetivo": "Me pruebo",
+      "solucion": "Me pruebo la chaqueta roja en la tienda.",
+      "solucion_es": "I try on the red jacket in the store.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'me' precedes conjugated stem-changing verb."
+    },
+    {
+      "prompt": "Conjuga para tú ('you try on')",
+      "frase_con_hueco": "¿___ este suéter amarillo?",
+      "infinitivo": "probarse",
+      "palabra_objetivo": "te pruebas",
+      "solucion": "¿Te pruebas este suéter amarillo?",
+      "solucion_es": "Do you try on this yellow sweater?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Reflexive pronoun 'te' with 'pruebas'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we pay')",
+      "frase_con_hueco": "___ en efectivo en la caja.",
+      "infinitivo": "pagar",
+      "palabra_objetivo": "Pagamos",
+      "solucion": "Pagamos en efectivo en la caja.",
+      "solucion_es": "We pay in cash at the register.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "-ar verb ending for nosotros is -amos."
+    },
+    {
+      "prompt": "Conjuga para él ('he pays')",
+      "frase_con_hueco": "Él ___ con tarjeta de crédito.",
+      "infinitivo": "pagar",
+      "palabra_objetivo": "paga",
+      "solucion": "Él paga con tarjeta de crédito.",
+      "solucion_es": "He pays with a credit card.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third person singular ending for -ar verbs is -a."
+    },
+    {
+      "prompt": "Conjuga para yo ('I pay')",
+      "frase_con_hueco": "___ la cuenta ahora mismo.",
+      "infinitivo": "pagar",
+      "palabra_objetivo": "Pago",
+      "solucion": "Pago la cuenta ahora mismo.",
+      "solucion_es": "I pay the bill right now.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular ending for -ar verbs is -o."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Quiero probarme esta chaqueta.",
+      "orden": "Change from first person singular to second person singular (tú).",
+      "etiqueta": "Pronoun Change",
+      "solucion": "Quieres probarte esta chaqueta.",
+      "solucion_es": "You want to try on this jacket.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate querer to 'quieres' and change reflexive pronoun 'me' to 'te'.",
+      "version_nativa": "¿Quieres probarte esta chaqueta?",
+      "version_nativa_es": "Do you want to try on this jacket?"
+    },
+    {
+      "base": "Compro una chaqueta roja.",
+      "orden": "Make the sentence plural (we buy red jackets).",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Compramos unas chaquetas rojas.",
+      "solucion_es": "We buy some red jackets.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change verb to 'compramos', article to 'unas', and make nouns/adjectives plural.",
+      "version_nativa": "Nos llevamos unas chaquetas rojas.",
+      "version_nativa_es": "We're taking some red jackets."
+    },
+    {
+      "base": "El vestido azul es elegante.",
+      "orden": "Make the sentence plural.",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Los vestidos azules son elegantes.",
+      "solucion_es": "The blue dresses are elegant.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Pluralize article, noun, adjective, and verb (es -> son).",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Pago en efectivo.",
+      "orden": "Change to future intention using 'ir a + infinitive' for yo.",
+      "etiqueta": "Present → Immediate Future",
+      "solucion": "Voy a pagar en efectivo.",
+      "solucion_es": "I am going to pay in cash.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Use 'voy a' followed by the infinitive 'pagar'.",
+      "version_nativa": "Ya voy a pagar en efectivo.",
+      "version_nativa_es": "I'm going to pay in cash now."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I try on the jacket",
+          "pista_es": "probarse (yo)",
+          "solucion": "Me pruebo la chaqueta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "You try on the jacket",
+          "pista_es": "probarse (tú)",
+          "solucion": "Te pruebas la chaqueta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "We try on the jacket",
+          "pista_es": "probarse (nosotros)",
+          "solucion": "Nos probamos la chaqueta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They try on the jacket",
+          "pista_es": "probarse (ellos)",
+          "solucion": "Se prueban la chaqueta.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are shopping in a clothing store, asking for a size, trying on a jacket, and paying.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Ask to try on a red jacket.",
+        "keywords": [
+          "probarse",
+          "chaqueta",
+          "roja"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask where the fitting room is.",
+        "keywords": [
+          "probador",
+          "dónde"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "State that you want to pay with a card.",
+        "keywords": [
+          "pagar",
+          "tarjeta"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! ¿Busca alguna prenda en especial hoy?",
+    "turnos_locales": [
+      "Claro, el probador está al fondo a la derecha.",
+      "¿Qué tal le queda la chaqueta?",
+      "Perfecto, puede pagar en la caja principal."
+    ],
+    "ejemplo_nativo": "Hola, busco una chaqueta roja y quiero probármela.",
+    "ejemplo_nativo_es": "Hello, I am looking for a red jacket and I want to try it on."
+  },
+  "nodos": [
+    {
+      "id": "es-u19-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u19-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u19-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u19-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u19-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are shopping in a clothing store, asking for a size, trying on a jacket, and paying.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Ask to try on a red jacket.",
+            "keywords": [
+              "probarse",
+              "chaqueta",
+              "roja"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask where the fitting room is.",
+            "keywords": [
+              "probador",
+              "dónde"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "State that you want to pay with a card.",
+            "keywords": [
+              "pagar",
+              "tarjeta"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! ¿Busca alguna prenda en especial hoy?",
+        "turnos_locales": [
+          "Claro, el probador está al fondo a la derecha.",
+          "¿Qué tal le queda la chaqueta?",
+          "Perfecto, puede pagar en la caja principal."
+        ],
+        "ejemplo_nativo": "Hola, busco una chaqueta roja y quiero probármela.",
+        "ejemplo_nativo_es": "Hello, I am looking for a red jacket and I want to try it on."
+      }
+    }
+  ]
+}

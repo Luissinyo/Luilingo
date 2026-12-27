@@ -1,0 +1,784 @@
+{
+  "id": "es-u15",
+  "etapa_num": 2,
+  "etapa_titulo": "Phase 2: Vocabulary Expansion & Real World",
+  "etapa_titulo_i18n": {
+    "es": "Fase 2: Expansión de Vocabulario y Mundo Real",
+    "en": "Phase 2: Vocabulary Expansion & Real World",
+    "fr": "Phase 2 : Vocabulaire et monde réel",
+    "cs": "Fáze 2: Rozšíření slovní zásoby a reálný svět"
+  },
+  "titulo": "Unit 15: Food, Cooking & Supermarket Shopping",
+  "titulo_i18n": {
+    "en": "Unit 15: Food, Cooking & Supermarket Shopping",
+    "es": "Unidad 15: Comida, Cocina y Compras en el Supermercado",
+    "fr": "Unité 15 : Alimentation, cuisine et courses",
+    "cs": "Jednotka 15: Jídlo, vaření a nákupy"
+  },
+  "descripcion": "Master supermarket aisles, ingredients, and ordering delicious meals at restaurants.",
+  "descripcion_i18n": {
+    "en": "Master supermarket aisles, ingredients, and ordering delicious meals at restaurants.",
+    "es": "Domina los pasillos del supermercado, ingredientes y cómo pedir deliciosas comidas en restaurantes.",
+    "fr": "Maîtrisez les rayons des supermarchés, les ingrédients et commandez des repas au restaurant.",
+    "cs": "Zvládněte uličky supermarketu, ingredience a objednávání jídla v restauraci."
+  },
+  "color": "#10b981",
+  "teoria": {
+    "regla_clave": "When discussing recipes, ingredients, and dining out, precise nouns and quantity markers are essential. Use direct object pronouns correctly when ordering food.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Supermarket Aisles & Quantities",
+        "formula": "un kilo de + [noun] / una bolsa de + [noun]",
+        "ejemplos": [
+          "Necesito comprar un kilo de harina blanca. (I need to buy a kilo of white flour.)",
+          "Voy a buscar una bolsa de arroz fresco. (I am going to look for a bag of fresh rice.)"
+        ],
+        "excepcion": "Always match the gender of the modifier to the specific food noun."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Kitchen Preparation & Cooking Verbs",
+        "formula": "[modal verb] + cocinar / probar / picar",
+        "ejemplos": [
+          "Me gusta cocinar con aceite de oliva virgen. (I like to cook with virgin olive oil.)",
+          "Debes probar esta salsa picante ahora mismo. (You must taste this spicy sauce right now.)"
+        ],
+        "excepcion": "Stem-changing verbs like probar change 'o' to 'ue' in present tense."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Restaurant Ordering & Menu Preferences",
+        "formula": "pedir + [dish] / traer + [drink]",
+        "ejemplos": [
+          "Quiero pedir un filete jugoso con patatas fritas. (I want to order a juicy steak with french fries.)",
+          "¿Puede traer un vaso de vino tinto, por favor? (Can you bring a glass of red wine, please?)"
+        ],
+        "excepcion": "Pedir changes 'e' to 'i' in stem forms (pide, piden)."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "además",
+        "funcion": "furthermore / in addition",
+        "uso": "Además, necesito comprar un poco de pimienta negra."
+      },
+      {
+        "palabra": "luego",
+        "funcion": "then / afterwards",
+        "uso": "Vamos a picar las verduras y luego vamos a cocinar."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "cocinar",
+      "traduccion": "to cook",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "cocino",
+          "ejemplo": "Yo cocino una cena rica para mis amigos.",
+          "ejemplo_es": "I cook a delicious dinner for my friends."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "cocinas",
+          "ejemplo": "Tú cocinas muy bien con especias frescas.",
+          "ejemplo_es": "You cook very well with fresh spices."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "cocina",
+          "ejemplo": "Ella cocina sopa caliente en invierno.",
+          "ejemplo_es": "She cooks hot soup in winter."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "cocinamos",
+          "ejemplo": "Nosotros cocinamos juntos los domingos.",
+          "ejemplo_es": "We cook together on Sundays."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "cocinan",
+          "ejemplo": "Ellos cocinan pescado fresco para la cena.",
+          "ejemplo_es": "They cook fresh fish for dinner."
+        }
+      ]
+    },
+    {
+      "infinitivo": "probar",
+      "traduccion": "to taste / to try",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "pruebo",
+          "ejemplo": "Yo pruebo la salsa antes de servirla.",
+          "ejemplo_es": "I taste the sauce before serving it."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "pruebas",
+          "ejemplo": "Tú pruebas un trozo de tarta dulce.",
+          "ejemplo_es": "You taste a piece of sweet cake."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "prueban",
+          "ejemplo": "Él prueba el vino tinto de la bodega.",
+          "ejemplo_es": "He tastes the red wine from the cellar."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "probamos",
+          "ejemplo": "Nosotros probamos nuevos platos exóticos.",
+          "ejemplo_es": "We try new exotic dishes."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "prueban",
+          "ejemplo": "Ellos prueban las frutas del mercado.",
+          "ejemplo_es": "They taste the fruits from the market."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "harina",
+      "traduccion": "flour",
+      "ipa": "/aˈɾina/",
+      "aprox": "ah-REE-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "harinas",
+      "ejemplo": "Necesito comprar un paquete de harina blanca.",
+      "ejemplo_es": "I need to buy a packet of white flour."
+    },
+    {
+      "palabra": "aceite",
+      "traduccion": "oil",
+      "ipa": "/aˈθejte/",
+      "aprox": "ah-SAY-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "aceites",
+      "ejemplo": "Voy a buscar una botella de aceite de oliva.",
+      "ejemplo_es": "I am going to look for a bottle of olive oil."
+    },
+    {
+      "palabra": "pimienta",
+      "traduccion": "pepper",
+      "ipa": "/piˈmjenta/",
+      "aprox": "pee-MYEN-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pimientas",
+      "ejemplo": "Añade un poco de pimienta negra al caldo.",
+      "ejemplo_es": "Add a little bit of black pepper to the broth."
+    },
+    {
+      "palabra": "cebolla",
+      "traduccion": "onion",
+      "ipa": "/θeˈboʎa/",
+      "aprox": "theh-BO-lyah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cebollas",
+      "ejemplo": "Voy a picar una cebolla blanca para la sopa.",
+      "ejemplo_es": "I am going to chop a white onion for the soup."
+    },
+    {
+      "palabra": "ajo",
+      "traduccion": "garlic",
+      "ipa": "/ˈaxo/",
+      "aprox": "AH-kho",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "ajos",
+      "ejemplo": "El ajo da un sabor increíble a la carne.",
+      "ejemplo_es": "Garlic gives an incredible flavor to the meat."
+    },
+    {
+      "palabra": "sal",
+      "traduccion": "salt",
+      "ipa": "/sal/",
+      "aprox": "sahl",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sales",
+      "ejemplo": "La sopa necesita un poco más de sal fina.",
+      "ejemplo_es": "The soup needs a little more fine salt."
+    },
+    {
+      "palabra": "sartén",
+      "traduccion": "frying pan",
+      "ipa": "/saɾˈten/",
+      "aprox": "sar-TEN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "sartenes",
+      "ejemplo": "Pon la sartén caliente sobre el fuego.",
+      "ejemplo_es": "Put the hot frying pan on the stove."
+    },
+    {
+      "palabra": "receta",
+      "traduccion": "recipe",
+      "ipa": "/reˈseta/",
+      "aprox": "reh-SEH-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "recetas",
+      "ejemplo": "Esta receta tradicional lleva muchas especias.",
+      "ejemplo_es": "This traditional recipe takes many spices."
+    },
+    {
+      "palabra": "horno",
+      "traduccion": "oven",
+      "ipa": "/ˈoɾno/",
+      "aprox": "OR-noh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "hornos",
+      "ejemplo": "Voy a encender el horno para hornear el pan.",
+      "ejemplo_es": "I am going to turn on the oven to bake the bread."
+    },
+    {
+      "palabra": "fuego",
+      "traduccion": "fire / heat / stove",
+      "ipa": "/ˈfweɣo/",
+      "aprox": "FWEH-goh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "fuegos",
+      "ejemplo": "Baja el fuego para que la salsa no se queme.",
+      "ejemplo_es": "Lower the heat so the sauce does not burn."
+    },
+    {
+      "palabra": "cortar",
+      "traduccion": "to cut",
+      "ipa": "/koɾˈtaɾ/",
+      "aprox": "kor-TAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito cortar las verduras con cuidado.",
+      "ejemplo_es": "I need to cut the vegetables carefully."
+    },
+    {
+      "palabra": "mezclar",
+      "traduccion": "to mix",
+      "ipa": "/meθˈklaɾ/",
+      "aprox": "meth-KLAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes mezclar bien todos los ingredientes.",
+      "ejemplo_es": "You must mix all the ingredients well."
+    },
+    {
+      "palabra": "hervir",
+      "traduccion": "to boil",
+      "ipa": "/eɾˈβiɾ/",
+      "aprox": "er-VEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a poner a hervir el agua en la olla.",
+      "ejemplo_es": "I am going to boil the water in the pot."
+    },
+    {
+      "palabra": "menú",
+      "traduccion": "menu",
+      "ipa": "/meˈnu/",
+      "aprox": "meh-NOO",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "menús",
+      "ejemplo": "Vamos a mirar el menú del día.",
+      "ejemplo_es": "Let's look at the daily menu."
+    },
+    {
+      "palabra": "plato",
+      "traduccion": "dish / plate",
+      "ipa": "/ˈplato/",
+      "aprox": "PLAH-toh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "platos",
+      "ejemplo": "Este plato principal tiene marisco fresco.",
+      "ejemplo_es": "This main dish has fresh seafood."
+    },
+    {
+      "palabra": "propina",
+      "traduccion": "tip",
+      "ipa": "/pɾoˈpina/",
+      "aprox": "pro-PEE-nah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "propinas",
+      "ejemplo": "Dejamos una buena propina para el servicio.",
+      "ejemplo_es": "We leave a good tip for the service."
+    },
+    {
+      "palabra": "reserva",
+      "traduccion": "reservation",
+      "ipa": "/reˈseɾβa/",
+      "aprox": "reh-SER-vah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "reservas",
+      "ejemplo": "Tenemos una reserva para dos personas a las nueve.",
+      "ejemplo_es": "We have a reservation for two people at nine."
+    }
+  ],
+  "glosario_extra": {
+    "caldo": {
+      "traduccion": "broth",
+      "ipa": "/ˈkaldo/",
+      "aprox": "KAHL-doh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Necesito comprar un kilo de harina blanca.",
+      "es": "I need to buy a kilo of white flour.",
+      "es_alt": [
+        "I need to purchase one kilo of white flour."
+      ],
+      "nota": "Expressing grocery shopping needs.",
+      "nativa": "Tengo que comprar un kilo de harina blanca.",
+      "nativa_es": "I have to buy a kilo of white flour."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Voy a buscar una botella de aceite.",
+      "es": "I am going to look for a bottle of oil.",
+      "es_alt": [
+        "I'll search for a bottle of oil."
+      ],
+      "nota": "Using ir a + infinitive for immediate future plans.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Añade un poco de pimienta y sal.",
+      "es": "Add a little bit of pepper and salt.",
+      "es_alt": [
+        "Add some pepper and salt."
+      ],
+      "nota": "Imperative form for cooking instructions.",
+      "nativa": "Échale un poco de pimienta y sal.",
+      "nativa_es": "Throw in a bit of pepper and salt."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Voy a picar una cebolla y un ajo.",
+      "es": "I am going to chop an onion and a garlic clove.",
+      "es_alt": [
+        "I will chop an onion and garlic."
+      ],
+      "nota": "Combining fresh ingredients.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No quiero añadir más azúcar.",
+      "es": "I do not want to add more sugar.",
+      "es_alt": [
+        "I don't wish to add more sugar."
+      ],
+      "nota": "Expressing preference with ingredients.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Pon la sartén caliente sobre el fuego.",
+      "es": "Put the hot frying pan on the stove.",
+      "es_alt": [
+        "Place the hot pan over the heat."
+      ],
+      "nota": "Kitchen setup instruction.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Esta receta tradicional lleva muchas especias.",
+      "es": "This traditional recipe takes many spices.",
+      "es_alt": [
+        "This traditional recipe features many spices."
+      ],
+      "nota": "Describing culinary characteristics.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a encender el horno ahora mismo.",
+      "es": "I am going to turn on the oven right now.",
+      "es_alt": [
+        "I'll switch on the oven right away."
+      ],
+      "nota": "Preparing kitchen appliances.",
+      "nativa": "Voy a prender el horno ya mismo.",
+      "nativa_es": "I'm turning on the oven right now."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Debes mezclar bien todos los ingredientes.",
+      "es": "You must mix all the ingredients well.",
+      "es_alt": [
+        "You need to blend all the ingredients thoroughly."
+      ],
+      "nota": "Modal verb debe for obligation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Voy a poner a hervir el agua.",
+      "es": "I am going to boil the water.",
+      "es_alt": [
+        "I'll set the water to boil."
+      ],
+      "nota": "Cooking preparation phrase.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El camarero trae la carta con una sonrisa.",
+      "es": "The waiter brings the menu with a smile.",
+      "es_alt": [
+        "The server brings the menu smilingly."
+      ],
+      "nota": "Restaurant scene introduction.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Puede traer la cuenta, por favor?",
+      "es": "Can you bring the bill, please?",
+      "es_alt": [
+        "Could you bring the check, please?"
+      ],
+      "nota": "Polite restaurant request.",
+      "nativa": "¿Me cobra, por favor?",
+      "nativa_es": "Could you charge me, please?"
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Vamos a mirar el menú del día.",
+      "es": "Let's look at the daily menu.",
+      "es_alt": [
+        "We are going to check the daily menu."
+      ],
+      "nota": "Reviewing dining options.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Este plato principal tiene marisco fresco.",
+      "es": "This main dish has fresh seafood.",
+      "es_alt": [
+        "This main course features fresh seafood."
+      ],
+      "nota": "Describing restaurant dishes.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dejamos una buena propina para el servicio.",
+      "es": "We leave a good tip for the service.",
+      "es_alt": [
+        "We're leaving a nice tip for the service."
+      ],
+      "nota": "Tipping customs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tenemos una reserva para dos personas a las nueve.",
+      "es": "We have a reservation for two people at nine.",
+      "es_alt": [
+        "We have a table booked for two at nine o'clock."
+      ],
+      "nota": "Arriving at a restaurant.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I cook')",
+      "frase_con_hueco": "Yo ___ una cena rica para mis amigos.",
+      "infinitivo": "cocinar",
+      "palabra_objetivo": "cocino",
+      "solucion": "Yo cocino una cena rica para mis amigos.",
+      "solucion_es": "I cook a delicious dinner for my friends.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for 'yo'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you cook')",
+      "frase_con_hueco": "Tú ___ muy bien con especias frescas.",
+      "infinitivo": "cocinar",
+      "palabra_objetivo": "cocinas",
+      "solucion": "Tú cocinas muy bien con especias frescas.",
+      "solucion_es": "You cook very well with fresh spices.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for 'tú'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we cook')",
+      "frase_con_hueco": "Nosotros ___ juntos los domingos.",
+      "infinitivo": "cocinar",
+      "palabra_objetivo": "cocinamos",
+      "solucion": "Nosotros cocinamos juntos los domingos.",
+      "solucion_es": "We cook together on Sundays.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb ending for 'nosotros'."
+    },
+    {
+      "prompt": "Conjuga para yo ('I taste')",
+      "frase_con_hueco": "Yo ___ la salsa antes de servirla.",
+      "infinitivo": "probar",
+      "palabra_objetivo": "pruebo",
+      "solucion": "Yo pruebo la salsa antes de servirla.",
+      "solucion_es": "I taste the sauce before serving it.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem-changing o -> ue verb in present tense."
+    },
+    {
+      "prompt": "Conjuga para tú ('you taste')",
+      "frase_con_hueco": "Tú ___ un trozo de tarta dulce.",
+      "infinitivo": "probar",
+      "palabra_objetivo": "pruebas",
+      "solucion": "Tú pruebas un trozo de tarta dulce.",
+      "solucion_es": "You taste a piece of sweet cake.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Stem-changing o -> ue verb for 'tú'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Yo cocino una cena rica para mis amigos.",
+      "orden": "Change from 'yo' to 'nosotros'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Nosotros cocinamos una cena rica para nuestros amigos.",
+      "solucion_es": "We cook a delicious dinner for our friends.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Subject and verb shift to first person plural.",
+      "version_nativa": "Nosotros cocinamos una cena rica para nuestros amigos.",
+      "version_nativa_es": "We cook a delicious dinner for our friends."
+    },
+    {
+      "base": "Tú pruebas la salsa antes de servirla.",
+      "orden": "Change from affirmative to negative",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Tú no pruebas la salsa antes de servirla.",
+      "solucion_es": "You do not taste the sauce before serving it.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Place 'no' before the conjugated verb.",
+      "version_nativa": "Tú no pruebas la salsa antes de servirla.",
+      "version_nativa_es": "You do not taste the sauce before serving it."
+    },
+    {
+      "base": "Necesito comprar un kilo de harina blanca.",
+      "orden": "Change from 'yo' to 'nosotros'",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Necesitamos comprar un kilo de harina blanca.",
+      "solucion_es": "We need to buy a kilo of white flour.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate 'necesitar' for nosotros.",
+      "version_nativa": "Necesitamos comprar un kilo de harina blanca.",
+      "version_nativa_es": "We need to buy a kilo of white flour."
+    },
+    {
+      "base": "¿Puede traer la cuenta, por favor?",
+      "orden": "Change formal 'puede' to informal 'puedes'",
+      "etiqueta": "Formal → Informal",
+      "solucion": "¿Puedes traer la cuenta, por favor?",
+      "solucion_es": "Can you bring the bill, please?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switch from usted to tú form.",
+      "version_nativa": "¿Traes la cuenta, por favor?",
+      "version_nativa_es": "Bring the bill, please?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Say 'I cook' with ingredients",
+          "pista_es": "Use cocinar (yo)",
+          "solucion": "Yo cocino",
+          "soluciones_alternativas": [
+            "Cocino"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'we cook'",
+          "pista_es": "Use cocinar (nosotros)",
+          "solucion": "Nosotros cocinamos",
+          "soluciones_alternativas": [
+            "Cocinamos"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'I taste the food'",
+          "pista_es": "Use probar (yo)",
+          "solucion": "Yo pruebo",
+          "soluciones_alternativas": [
+            "Pruebo"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'you taste the food'",
+          "pista_es": "Use probar (tú)",
+          "solucion": "Tú pruebas",
+          "soluciones_alternativas": [
+            "Pruebas"
+          ],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are at a local restaurant. You have a reservation, you order a dish, and you ask for the check.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Mention your reservation for two people.",
+        "keywords": [
+          "reserva",
+          "personas"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Order a main dish from the menu.",
+        "keywords": [
+          "plato principal",
+          "menú"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Ask for the bill at the end of the meal.",
+        "keywords": [
+          "cuenta",
+          "por favor"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Buenas noches! ¿Tiene una reserva para cenar?",
+    "turnos_locales": [
+      "Buenas noches, sí, tenemos una reserva para dos personas a las nueve.",
+      "Perfecto, aquí tienen el menú del día. ¿Qué van a pedir?",
+      "Vamos a pedir un plato principal con marisco fresco y luego la cuenta, por favor."
+    ],
+    "ejemplo_nativo": "Buenas noches, tenemos una reserva para dos personas, vamos a mirar el menú y pedir la cuenta al terminar.",
+    "ejemplo_nativo_es": "Good evening, we have a reservation for two people, we are going to look at the menu and ask for the check when finishing."
+  },
+  "nodos": [
+    {
+      "id": "es-u15-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u15-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u15-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u15-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u15-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are at a local restaurant. You have a reservation, you order a dish, and you ask for the check.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Mention your reservation for two people.",
+            "keywords": [
+              "reserva",
+              "personas"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Order a main dish from the menu.",
+            "keywords": [
+              "plato principal",
+              "menú"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Ask for the bill at the end of the meal.",
+            "keywords": [
+              "cuenta",
+              "por favor"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Buenas noches! ¿Tiene una reserva para cenar?",
+        "turnos_locales": [
+          "Buenas noches, sí, tenemos una reserva para dos personas a las nueve.",
+          "Perfecto, aquí tienen el menú del día. ¿Qué van a pedir?",
+          "Vamos a pedir un plato principal con marisco fresco y luego la cuenta, por favor."
+        ],
+        "ejemplo_nativo": "Buenas noches, tenemos una reserva para dos personas, vamos a mirar el menú y pedir la cuenta al terminar.",
+        "ejemplo_nativo_es": "Good evening, we have a reservation for two people, we are going to look at the menu and ask for the check when finishing."
+      }
+    }
+  ]
+}

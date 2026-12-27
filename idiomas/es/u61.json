@@ -1,0 +1,819 @@
+{
+  "id": "es-u61",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 61: Debate, Persuasion & Nuanced Opinions",
+  "titulo_i18n": {
+    "en": "Unit 61: Debate, Persuasion & Nuanced Opinions",
+    "es": "Unidad 61: Debate, Persuasión y Opiniones Matizadas",
+    "fr": "Unité 61 : Débat, persuasion et opinions nuancées",
+    "cs": "Jednotka 61: Debata, přesvědčování a diferencované názory"
+  },
+  "descripcion": "Master diplomatic disagreement, defend positions, and hedge claims naturally.",
+  "descripcion_i18n": {
+    "en": "Master diplomatic disagreement, defend positions, and hedge claims naturally.",
+    "es": "Domina el desacuerdo diplomático, defiende posturas y modera afirmaciones con naturalidad.",
+    "fr": "Maîtrisez le désaccord diplomatique, défendez vos positions et nuancez vos propos.",
+    "cs": "Zvládněte diplomatický nesouhlas, obhajujte pozice a přirozeně zmírňujte tvrzení."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Use specialized conversational formulas to structure arguments gracefully. Combine connectors like 'por un lado' and 'por otro' to contrast ideas, and employ expressions like 'en mi opinión' or 'conviene que' to hedge claims and sound thoroughly professional.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Expressing Personal Perspective and Contrast",
+        "formula": "En mi opinión + argument // Por un lado... por otro...",
+        "ejemplos": [
+          "En mi opinión, el proyecto es viable. (In my opinion, the project is viable.)",
+          "Por un lado, el coste es alto; por otro, los beneficios son claros. (On the one hand, the cost is high; on the other, the benefits are clear.)"
+        ],
+        "excepcion": ""
+      },
+      {
+        "bloque": 2,
+        "titulo": "Impersonal Recommendations and Necessity",
+        "formula": "Conviene que + Subjunctive // Resulta evidente que + Indicative",
+        "ejemplos": [
+          "Conviene que revisemos el contrato antes de firmar. (It is advisable that we review the contract before signing.)",
+          "Resulta evidente que la situación ha mejorado. (It is evident that the situation has improved.)"
+        ],
+        "excepcion": "Requires the subjunctive mood in the subordinate clause when advising or requesting via impersonal structures."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Nuancing Claims and Diplomatic Concession",
+        "formula": "Dudo que... // Cierto es que... pero...",
+        "ejemplos": [
+          "Dudo que alcancemos la meta este mes. (I doubt that we will reach the goal this month.)",
+          "Cierto es que existen riesgos, pero podemos mitigarlos. (It is true that risks exist, but we can mitigate them.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "por un lado",
+        "funcion": "on the one hand",
+        "uso": "Por un lado, entiendo tu postura."
+      },
+      {
+        "palabra": "por otro",
+        "funcion": "on the other hand",
+        "uso": "Por otro, debemos considerar el plazo."
+      },
+      {
+        "palabra": "en realidad",
+        "funcion": "actually / in reality",
+        "uso": "En realidad, los datos dicen otra cosa."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "convener",
+      "traduccion": "to be advisable / to suit",
+      "tiempo": "Present Subjunctive / Impersonal",
+      "formas": [
+        {
+          "persona": "él / ella / usted (it is advisable)",
+          "forma": "conviene",
+          "ejemplo": "Conviene que analicemos todos los datos.",
+          "ejemplo_es": "It is advisable that we analyze all the data."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (it is advisable)",
+          "forma": "convienen",
+          "ejemplo": "No convienen las prisas en este asunto.",
+          "ejemplo_es": "Rushing is not advisable in this matter."
+        }
+      ]
+    },
+    {
+      "infinitivo": "resultar",
+      "traduccion": "to turn out / to prove to be",
+      "tiempo": "Present Indicative",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "resulto",
+          "ejemplo": "Resulto convincente cuando preparo mis argumentos.",
+          "ejemplo_es": "I turn out convincing when I prepare my arguments."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "resultas",
+          "ejemplo": "Resultas muy elocuente en los debates.",
+          "ejemplo_es": "You prove to be very eloquent in debates."
+        },
+        {
+          "persona": "él / ella / usted (he/she/it)",
+          "forma": "resulta",
+          "ejemplo": "Resulta complejo llegar a un acuerdo rápido.",
+          "ejemplo_es": "It proves complex to reach a quick agreement."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "resultamos",
+          "ejemplo": "Resultamos perjudicados por el retraso.",
+          "ejemplo_es": "We turn out disadvantaged by the delay."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they)",
+          "forma": "resultan",
+          "ejemplo": "Sus explicaciones resultan sumamente claras.",
+          "ejemplo_es": "Their explanations turn out extremely clear."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "perspectiva",
+      "traduccion": "perspective",
+      "ipa": "/peɾs.pekˈti.βa/",
+      "aprox": "pers-pek-TEE-vah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "perspectivas",
+      "ejemplo": "Cada cual aporta una perspectiva diferente al debate.",
+      "ejemplo_es": "Everyone brings a different perspective to the debate."
+    },
+    {
+      "palabra": "criterio",
+      "traduccion": "criterion / judgment",
+      "ipa": "/kɾiˈte.ɾjo/",
+      "aprox": "kree-TEH-ryoh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "criterios",
+      "ejemplo": "Actuamos bajo un criterio estrictamente profesional.",
+      "ejemplo_es": "We act under a strictly professional criterion."
+    },
+    {
+      "palabra": "matiz",
+      "traduccion": "nuance",
+      "ipa": "/maˈtis/",
+      "aprox": "mah-TEES",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "matices",
+      "ejemplo": "Debemos apreciar el matiz de sus palabras.",
+      "ejemplo_es": "We must appreciate the nuance of their words."
+    },
+    {
+      "palabra": "discrepancia",
+      "traduccion": "discrepancy / disagreement",
+      "ipa": "/dis.kɾeˈpan.sja/",
+      "aprox": "dees-kreh-PAHN-syah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "discrepancias",
+      "ejemplo": "Existe una discrepancia evidente entre ambos informes.",
+      "ejemplo_es": "There is an evident discrepancy between both reports."
+    },
+    {
+      "palabra": "conviene",
+      "traduccion": "it is advisable",
+      "ipa": "/komˈbje.ne/",
+      "aprox": "kom-BYEH-neh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Conviene que revisemos esto con calma.",
+      "ejemplo_es": "It is advisable that we review this calmly."
+    },
+    {
+      "palabra": "cuestionable",
+      "traduccion": "questionable",
+      "ipa": "/kwes.tjoˈna.βle/",
+      "aprox": "kwes-tyoh-NAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "neutro",
+      "plural": "cuestionables",
+      "ejemplo": "Esa afirmación resulta bastante cuestionable.",
+      "ejemplo_es": "That assertion turns out quite questionable."
+    },
+    {
+      "palabra": "validar",
+      "traduccion": "to validate",
+      "ipa": "/ba.liˈðaɾ/",
+      "aprox": "bah-lee-DAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito validar estos datos antes de continuar.",
+      "ejemplo_es": "I need to validate these data before continuing."
+    },
+    {
+      "palabra": "consenso",
+      "traduccion": "consensus",
+      "ipa": "/konˈsen.so/",
+      "aprox": "kohn-SEN-soh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "consensos",
+      "ejemplo": "Alcanzar un consenso requiere paciencia y diálogo.",
+      "ejemplo_es": "Reaching a consensus requires patience and dialogue."
+    },
+    {
+      "palabra": "ponderar",
+      "traduccion": "to weigh / to ponder",
+      "ipa": "/pon.deˈɾaɾ/",
+      "aprox": "pohn-deh-RAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debemos ponderar las consecuencias de esta decisión.",
+      "ejemplo_es": "We must weigh the consequences of this decision."
+    },
+    {
+      "palabra": "cautela",
+      "traduccion": "caution",
+      "ipa": "/kawˈte.la/",
+      "aprox": "kow-TEH-lah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "cautelas",
+      "ejemplo": "Actuemos con cautela ante este escenario.",
+      "ejemplo_es": "Let us act with caution given this scenario."
+    },
+    {
+      "palabra": "objetividad",
+      "traduccion": "objectivity",
+      "ipa": "/ob.xe.ti.βiˈðað/",
+      "aprox": "ob-heh-tee-vee-DAHD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "objetividades",
+      "ejemplo": "Mantener la objetividad es clave en el análisis.",
+      "ejemplo_es": "Maintaining objectivity is key in the analysis."
+    },
+    {
+      "palabra": "atestiguar",
+      "traduccion": "to attest / to bear witness",
+      "ipa": "/ates.tiˈɣwaɾ/",
+      "aprox": "ates-tig-HUAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debemos atestiguar los hechos con pruebas irrefutables durante el debate.",
+      "ejemplo_es": "Debemos atestiguar los hechos con pruebas irrefutables durante el debate."
+    },
+    {
+      "palabra": "ataque ad hominem",
+      "traduccion": "ad hominem attack",
+      "ipa": "/aˈtake að oˈmi.nem/",
+      "aprox": "a-TA-ke ad O-mi-nem",
+      "categoria": "Expresión",
+      "genero": "masculino",
+      "plural": "ataques ad hominem",
+      "ejemplo": "El uso de un ataque ad hominem invalida cualquier argumento racional en la discusión.",
+      "ejemplo_es": "El uso de un ataque ad hominem invalida cualquier argumento racional en la discusión."
+    },
+    {
+      "palabra": "refutación",
+      "traduccion": "refutation",
+      "ipa": "/re.fu.taˈsjon/",
+      "aprox": "re-fu-ta-SYON",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "refutaciones",
+      "ejemplo": "Presentó una refutación contundente que desmanteló la tesis principal del opositor.",
+      "ejemplo_es": "Presentó una refutación contundente que desmanteló la tesis principal del opositor."
+    },
+    {
+      "palabra": "corroborar",
+      "traduccion": "to corroborate",
+      "ipa": "/ko.ro.βoˈɾaɾ/",
+      "aprox": "ko-ro-bo-RAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Es necesario corroborar cada estadística antes de utilizarla para persuadir al público.",
+      "ejemplo_es": "Es necesario corroborar cada estadística antes de utilizarla para persuadir al público."
+    },
+    {
+      "palabra": "retórica",
+      "traduccion": "rhetoric",
+      "ipa": "/reˈto.ɾi.ka/",
+      "aprox": "re-TO-ri-ka",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "retóricas",
+      "ejemplo": "Su brillante retórica logró convencer a los indecisos en el último minuto.",
+      "ejemplo_es": "Su brillante retórica logró convencer a los indecisos en el último minuto."
+    },
+    {
+      "palabra": "arbitrariedad",
+      "traduccion": "arbitrariness",
+      "ipa": "/ar.βi.tɾa.ɾjeˈðað/",
+      "aprox": "ar-bi-tra-rye-DAD",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "arbitrariedades",
+      "ejemplo": "Señaló la arbitrariedad de la norma impuesta sin previo consenso.",
+      "ejemplo_es": "Señaló la arbitrariedad de la norma impuesta sin previo consenso."
+    },
+    {
+      "palabra": "concomitante",
+      "traduccion": "concomitant",
+      "ipa": "/koŋ.ko.miˈtan.te/",
+      "aprox": "kong-ko-mi-TAN-te",
+      "categoria": "Adjetivo",
+      "genero": "masculino y femenino",
+      "plural": "concomitantes",
+      "ejemplo": "Existe un factor concomitante que influye directamente en esta opinión matizada.",
+      "ejemplo_es": "Existe un factor concomitante que influye directamente en esta opinión matizada."
+    },
+    {
+      "palabra": "subrepticiamente",
+      "traduccion": "stealthily / surreptitiously",
+      "ipa": "/suβ.ɾep.tiˈθja.men.te/",
+      "aprox": "sub-rep-ti-THYA-men-te",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Introdujo una falacia subrepticiamente para desviar la atención del tema central.",
+      "ejemplo_es": "Introdujo una falacia subrepticiamente para desviar la atención del tema central."
+    },
+    {
+      "palabra": "conjeturar",
+      "traduccion": "to conjecture / to surmise",
+      "ipa": "/koŋ.xe.tuˈɾaɾ/",
+      "aprox": "kong-he-tu-RAR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Podemos conjeturar sobre el resultado del debate basándonos en las tendencias actuales.",
+      "ejemplo_es": "Podemos conjeturar sobre el resultado del debate basándonos en las tendencias actuales."
+    },
+    {
+      "palabra": "paralelismo",
+      "traduccion": "parallelism",
+      "ipa": "/pa.ɾa.leˈliz.mo/",
+      "aprox": "pa-ra-le-LIZ-mo",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "paralelismos",
+      "ejemplo": "Estableció un paralelismo histórico muy acertado para defender su postura.",
+      "ejemplo_es": "Estableció un paralelismo histórico muy acertado para defender su postura."
+    }
+  ],
+  "glosario_extra": {
+    "estrategia": {
+      "traduccion": "strategy",
+      "ipa": "/es.tɾaˈte.xja/",
+      "aprox": "es-tra-TEH-hyah"
+    },
+    "fundamento": {
+      "traduccion": "foundation / basis",
+      "ipa": "/fun.daˈmen.to/",
+      "aprox": "foon-dah-MEN-toh"
+    },
+    "informes": {
+      "traduccion": "reports",
+      "ipa": "/inˈfoɾ.mes/",
+      "aprox": "een-FOR-mes"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "En mi opinión, tu perspectiva aporta un matiz muy valioso al debate.",
+      "es": "In my opinion, your perspective brings a very valuable nuance to the debate.",
+      "es_alt": [
+        "To my mind, your perspective adds a very valuable nuance to the discussion."
+      ],
+      "nota": "Using 'en mi opinión' sets up a formal, respectful personal claim.",
+      "nativa": "Para mí, tu punto de vista enriquece mogollón el debate.",
+      "nativa_es": "To me, your viewpoint enriches the debate a lot."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Por un lado defiendo esta postura, pero por otro entiendo tus discrepancias.",
+      "es": "On the one hand I defend this stance, but on the other I understand your discrepancies.",
+      "es_alt": [
+        "On the one hand I uphold this position, but on the other hand I grasp your disagreements."
+      ],
+      "nota": "Classic contrast structure: 'por un lado... por otro...'",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Cada argumento requiere un criterio sólido y coherente.",
+      "es": "Every argument requires a solid and coherent criterion.",
+      "es_alt": [
+        "Each argument demands a solid and coherent standard."
+      ],
+      "nota": "Adjectives 'sólido' and 'coherente' match masculine nouns.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No comparto esa opinión porque carece de base.",
+      "es": "I do not share that opinion because it lacks a basis.",
+      "es_alt": [
+        "I don't share that view because it lacks grounds."
+      ],
+      "nota": "Expressing gentle disagreement.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Tu argumento resulta muy interesante.",
+      "es": "Your argument turns out very interesting.",
+      "es_alt": [
+        "Your argument proves to be very interesting."
+      ],
+      "nota": "Using 'resultar' instead of 'ser' for evaluative claims.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Conviene que analicemos si esta propuesta es plausible.",
+      "es": "It is advisable that we analyze whether this proposal is plausible.",
+      "es_alt": [
+        "It is fitting that we examine whether this proposal is feasible."
+      ],
+      "nota": "Impersonal 'conviene que' triggers the subjunctive 'analicemos'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Resulta evidente que algunas afirmaciones son cuestionables.",
+      "es": "It is evident that some statements are questionable.",
+      "es_alt": [
+        "It turns out obvious that certain assertions are questionable."
+      ],
+      "nota": "Combining 'resulta evidente' with subjunctive/indicative nuances.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Necesito validar los datos antes de refutar su teoría.",
+      "es": "I need to validate the data before refuting their theory.",
+      "es_alt": [
+        "I need to verify the data prior to refuting his theory."
+      ],
+      "nota": "Infinitives follow prepositions like 'antes de'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Conviene que mantengamos una postura constructiva.",
+      "es": "It is advisable that we maintain a constructive stance.",
+      "es_alt": [
+        "It's fitting for us to keep a constructive posture."
+      ],
+      "nota": "Expressing diplomatic advice.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "La discrepancia en el equipo resulta evidente.",
+      "es": "The discrepancy in the team turns out evident.",
+      "es_alt": [
+        "The disagreement within the team is evident."
+      ],
+      "nota": "Feminine agreement on 'discrepancia'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Alcanzar un consenso requiere ponderar cada premisa con cautela.",
+      "es": "Reaching a consensus requires weighing each premise with caution.",
+      "es_alt": [
+        "Achieving a consensus demands pondering each premise carefully."
+      ],
+      "nota": "Advanced phrasing combining abstract nouns and infinitive verbs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Partimos de una suposición, pero la objetividad exige pruebas.",
+      "es": "We start from a supposition, but objectivity demands proof.",
+      "es_alt": [
+        "We begin from a supposition, but objectivity requires evidence."
+      ],
+      "nota": "Balancing two clauses with a strong contrast.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dudo que esta estrategia sea coherente a largo plazo.",
+      "es": "I doubt that this strategy is coherent in the long run.",
+      "es_alt": [
+        "I doubt this strategy is consistent in the long term."
+      ],
+      "nota": "'Dudo que' requires the subjunctive 'sea'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Cierto es que existen riesgos, pero conviene actuar con cautela.",
+      "es": "It is true that risks exist, but it is advisable to act with caution.",
+      "es_alt": [
+        "It is true there are risks, but it is fitting to act cautiously."
+      ],
+      "nota": "Conceding a point diplomatically before advising.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Logré refutar su premisa principal con datos objetivos.",
+      "es": "I managed to refute their main premise with objective data.",
+      "es_alt": [
+        "I succeeded in refuting his main premise with objective facts."
+      ],
+      "nota": "Past tense narrative within a debate context.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Conviene que ponderemos todas las perspectivas antes del consenso.",
+      "es": "It is advisable that we weigh all perspectives before consensus.",
+      "es_alt": [
+        "It is fitting that we ponder all perspectives prior to consensus."
+      ],
+      "nota": "Subjunctive trigger 'conviene que' combined with 'ponderemos'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para él/ella/usted ('it is advisable')",
+      "frase_con_hueco": "___ que analicemos los matices del contrato.",
+      "infinitivo": "convener",
+      "palabra_objetivo": "conviene",
+      "solucion": "Conviene que analicemos los matices del contrato.",
+      "solucion_es": "It is advisable that we analyze the nuances of the contract.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Impersonal expression taking the third-person singular."
+    },
+    {
+      "prompt": "Conjuga para yo ('I turn out')",
+      "frase_con_hueco": "___ muy convincente cuando defiendo mi postura.",
+      "infinitivo": "resultar",
+      "palabra_objetivo": "resulto",
+      "solucion": "Resulto muy convincente cuando defiendo mi postura.",
+      "solucion_es": "I turn out very convincing when I defend my stance.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First-person singular of 'resultar'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you turn out')",
+      "frase_con_hueco": "___ elocuente al exponer tus argumentos.",
+      "infinitivo": "resultar",
+      "palabra_objetivo": "resultas",
+      "solucion": "Resultas elocuente al exponer tus argumentos.",
+      "solucion_es": "You prove to be eloquent when explaining your arguments.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second-person singular of 'resultar'."
+    },
+    {
+      "prompt": "Conjuga para él/ella/usted ('it turns out')",
+      "frase_con_hueco": "___ evidente que hay discrepancias.",
+      "infinitivo": "resultar",
+      "palabra_objetivo": "resulta",
+      "solucion": "Resulta evidente que hay discrepancias.",
+      "solucion_es": "It turns out evident that there are discrepancies.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Third-person singular for impersonal evaluations."
+    },
+    {
+      "prompt": "Conjuga para nosotros/nosotras ('we turn out')",
+      "frase_con_hueco": "___ perjudicados si no alcanzamos un consenso.",
+      "infinitivo": "resultar",
+      "palabra_objetivo": "resultamos",
+      "solucion": "Resultamos perjudicados si no alcanzamos un consenso.",
+      "solucion_es": "We turn out disadvantaged if we don't reach a consensus.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First-person plural of 'resultar'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "En mi opinión, esta propuesta resulta plausible.",
+      "orden": "Change from affirmative opinion to doubtful claim using 'dudo que'.",
+      "etiqueta": "Affirmative → Doubtful",
+      "solucion": "Dudo que esta propuesta resulte plausible.",
+      "solucion_es": "I doubt that this proposal turns out plausible.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Dudar que triggers the present subjunctive (resulte).",
+      "version_nativa": "No veo nada claro que esta propuesta sea plausible.",
+      "version_nativa_es": "I don't see at all clear that this proposal is plausible."
+    },
+    {
+      "base": "Conviene que analicemos los datos con cautela.",
+      "orden": "Change from plural 'analicemos' to singular 'analices'.",
+      "etiqueta": "We → You (singular)",
+      "solucion": "Conviene que analices los datos con cautela.",
+      "solucion_es": "It is advisable that you analyze the data with caution.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Subjunctive verb changes from first-person plural to second-person singular.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Resulta evidente que tu argumento es sólido.",
+      "orden": "Change from affirmative to negative claim.",
+      "etiqueta": "Affirmative → Negative",
+      "solucion": "No resulta evidente que tu argumento sea sólido.",
+      "solucion_es": "It does not turn out evident that your argument is solid.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Negating the main clause often triggers subjunctive in the subordinate.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Defiendo mi postura con un criterio coherente.",
+      "orden": "Change subject from 'yo' to 'nosotros'.",
+      "etiqueta": "I → We",
+      "solucion": "Defendemos nuestra postura con un criterio coherente.",
+      "solucion_es": "We defend our stance with a coherent criterion.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Verb changes to first-person plural and possessive adjective matches.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "Change to 'I turn out'",
+          "pista_es": "Use 'resultar' for yo",
+          "solucion": "Resulto convincente.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'you turn out'",
+          "pista_es": "Use 'resultar' for tú",
+          "solucion": "Resultas convincente.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'it is advisable'",
+          "pista_es": "Use impersonal 'convener'",
+          "solucion": "Conviene ser convincente.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "Change to 'we turn out'",
+          "pista_es": "Use 'resultar' for nosotros",
+          "solucion": "Resultamos convincentes.",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "A professional committee meeting discussing a contentious strategy proposal.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State your personal opinion using contrasting connectors.",
+        "keywords": [
+          "opinión",
+          "por un lado",
+          "por otro"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Recommend an action using impersonal advice.",
+        "keywords": [
+          "conviene",
+          "cautela"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Address a potential discrepancy diplomatically.",
+        "keywords": [
+          "discrepancia",
+          "consenso"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Cuál es tu opinión sobre la nueva estrategia propuesta?",
+    "turnos_locales": [
+      "Por un lado entiendo las ventajas, pero por otro tengo dudas.",
+      "Conviene que analicemos cada premisa con cautela.",
+      "Busquemos un consenso que satisfaga a todo el equipo."
+    ],
+    "ejemplo_nativo": "En mi opinión, la propuesta resulta plausible, aunque conviene que revisemos las discrepancias antes de buscar un consenso definitivo.",
+    "ejemplo_nativo_es": "In my opinion, the proposal turns out plausible, although it is advisable that we review the discrepancies before seeking a definitive consensus."
+  },
+  "nodos": [
+    {
+      "id": "es-u61-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u61-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u61-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u61-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u61-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "A professional committee meeting discussing a contentious strategy proposal.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State your personal opinion using contrasting connectors.",
+            "keywords": [
+              "opinión",
+              "por un lado",
+              "por otro"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Recommend an action using impersonal advice.",
+            "keywords": [
+              "conviene",
+              "cautela"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Address a potential discrepancy diplomatically.",
+            "keywords": [
+              "discrepancia",
+              "consenso"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Cuál es tu opinión sobre la nueva estrategia propuesta?",
+        "turnos_locales": [
+          "Por un lado entiendo las ventajas, pero por otro tengo dudas.",
+          "Conviene que analicemos cada premisa con cautela.",
+          "Busquemos un consenso que satisfaga a todo el equipo."
+        ],
+        "ejemplo_nativo": "En mi opinión, la propuesta resulta plausible, aunque conviene que revisemos las discrepancias antes de buscar un consenso definitivo.",
+        "ejemplo_nativo_es": "In my opinion, the proposal turns out plausible, although it is advisable that we review the discrepancies before seeking a definitive consensus."
+      }
+    }
+  ]
+}

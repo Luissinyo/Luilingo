@@ -1,0 +1,815 @@
+{
+  "id": "es-u64",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 64: Essential Spanish Idioms & Discourse Markers",
+  "titulo_i18n": {
+    "en": "Unit 64: Essential Spanish Idioms & Discourse Markers",
+    "es": "Unidad 64: Modismos Esenciales y Marcadores de Discurso en Español",
+    "fr": "Unité 64 : Idiomatismes essentiels et marqueurs discursifs",
+    "cs": "Jednotka 64: Základní španělské idiomy a diskurzní markery"
+  },
+  "descripcion": "Master high-frequency conversational idioms, discourse markers, and natural fillers.",
+  "descripcion_i18n": {
+    "en": "Master high-frequency conversational idioms, discourse markers, and natural fillers.",
+    "es": "Domina modismos conversacionales de alta frecuencia, marcadores discursivos y muletillas naturales.",
+    "fr": "Maîtrisez les idiomatismes conversationnels, les marqueurs discursifs et les tics de langage.",
+    "cs": "Zvládněte vysoce frekventované konverzační idiomy, diskurzní markery a přirozené vycpávky."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Native Spanish relies heavily on conversational fillers and idioms like 'o sea', 'en fin', and 'no pasa nada' to smooth transitions and manage tone. Using these accurately shifts your speech from textbook-sounding to genuinely fluent.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Mastering Conversational Relief and Reassurance",
+        "formula": "no pasa nada / echar una mano + context",
+        "ejemplos": [
+          "No pasa nada por llegar tarde. (It's okay to arrive late.)",
+          "Siempre me gusta echar una mano. (I always like to lend a hand.)"
+        ],
+        "excepcion": "Idiomatic expressions often do not translate literally word-for-word."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Structuring Discourse with Fillers",
+        "formula": "en fin / o sea + explanatory clause",
+        "ejemplos": [
+          "En fin, tenemos que terminar hoy. (Anyway, we have to finish today.)",
+          "O sea, no quieres venir. (I mean, you don't want to come.)"
+        ],
+        "excepcion": "Discourse markers usually sit at the very beginning of the sentence or clause."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Expressing Absolute Certainty",
+        "formula": "por supuesto + confirmed fact",
+        "ejemplos": [
+          "Por supuesto, acepto la propuesta. (Of course, I accept the proposal.)",
+          "Por supuesto que voy contigo. (Of course I'm going with you.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "o sea",
+        "funcion": "clarification or reformulating what was just said",
+        "uso": "O sea, el proyecto está listo."
+      },
+      {
+        "palabra": "en fin",
+        "funcion": "summarizing or changing the subject to wrap up",
+        "uso": "En fin, es hora de marchar nos."
+      },
+      {
+        "palabra": "por supuesto",
+        "funcion": "expressing total agreement or certainty",
+        "uso": "Por supuesto, tienes toda la razón."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "echar una mano",
+      "traduccion": "to lend a hand",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "echo una mano",
+          "ejemplo": "Siempre echo una mano en casa.",
+          "ejemplo_es": "I always lend a hand at home."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "echas una mano",
+          "ejemplo": "Tú echas una mano cuando puedes.",
+          "ejemplo_es": "You lend a hand when you can."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "echa una mano",
+          "ejemplo": "Ella echa una mano en el evento.",
+          "ejemplo_es": "She lends a hand at the event."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "echamos una mano",
+          "ejemplo": "Nosotros echamos una mano al vecino.",
+          "ejemplo_es": "We lend a hand to the neighbor."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "echáis una mano",
+          "ejemplo": "Vosotros echáis una mano al equipo.",
+          "ejemplo_es": "You all lend a hand to the team."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "echan una mano",
+          "ejemplo": "Ellos echan una mano en la cocina.",
+          "ejemplo_es": "They lend a hand in the kitchen."
+        }
+      ]
+    },
+    {
+      "infinitivo": "pasar",
+      "traduccion": "to happen / to pass",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "paso",
+          "ejemplo": "Yo paso por tu oficina hoy.",
+          "ejemplo_es": "I drop by your office today."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "pasas",
+          "ejemplo": "Tú pasas mucho tiempo aquí.",
+          "ejemplo_es": "You spend a lot of time here."
+        },
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "pasa",
+          "ejemplo": "Aquí no pasa nada malo.",
+          "ejemplo_es": "Nothing bad happens here."
+        },
+        {
+          "persona": "nosotros (we)",
+          "forma": "pasamos",
+          "ejemplo": "Nosotros pasamos por la plaza.",
+          "ejemplo_es": "We pass through the square."
+        },
+        {
+          "persona": "vosotros (you all)",
+          "forma": "pasáis",
+          "ejemplo": "Vosotros pasáis un buen rato.",
+          "ejemplo_es": "You all have a good time."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "pasan",
+          "ejemplo": "Ellos pasan por alto el error.",
+          "ejemplo_es": "They overlook the mistake."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "echar",
+      "traduccion": "to throw / to cast",
+      "ipa": "/eˈtʃaɾ/",
+      "aprox": "eh-char",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero echar una carta al buzón.",
+      "ejemplo_es": "I want to mail a letter in the mailbox."
+    },
+    {
+      "palabra": "mano",
+      "traduccion": "hand",
+      "ipa": "/ˈmano/",
+      "aprox": "mah-no",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "manos",
+      "ejemplo": "Tengo una mano ocupada ahora.",
+      "ejemplo_es": "I have one hand busy right now."
+    },
+    {
+      "palabra": "pasa",
+      "traduccion": "happens / passes",
+      "ipa": "/ˈpasa/",
+      "aprox": "pah-sah",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Siempre pasa algo inesperado.",
+      "ejemplo_es": "Something unexpected always happens."
+    },
+    {
+      "palabra": "fin",
+      "traduccion": "end",
+      "ipa": "/fin/",
+      "aprox": "feen",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "fines",
+      "ejemplo": "Este es el fin del camino.",
+      "ejemplo_es": "This is the end of the road."
+    },
+    {
+      "palabra": "o sea",
+      "traduccion": "I mean / in other words",
+      "ipa": "/o ˈsea/",
+      "aprox": "oh say-ah",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "O sea, prefieres quedarte en casa.",
+      "ejemplo_es": "I mean, you prefer to stay home."
+    },
+    {
+      "palabra": "detalle",
+      "traduccion": "detail",
+      "ipa": "/deˈtaʎe/",
+      "aprox": "deh-tah-yeh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "detalles",
+      "ejemplo": "Cada detalle importa mucho aquí.",
+      "ejemplo_es": "Every detail matters a lot here."
+    },
+    {
+      "palabra": "disculpa",
+      "traduccion": "apology / excuse",
+      "ipa": "/disˈkulpa/",
+      "aprox": "dees-kool-pah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "disculpas",
+      "ejemplo": "Acepto tu sincera disculpa hoy.",
+      "ejemplo_es": "I accept your sincere apology today."
+    },
+    {
+      "palabra": "sentido",
+      "traduccion": "sense / meaning",
+      "ipa": "/senˈtiðo/",
+      "aprox": "sen-tee-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "sentidos",
+      "ejemplo": "Esto no tiene ningún sentido lógico.",
+      "ejemplo_es": "This makes no logical sense."
+    },
+    {
+      "palabra": "resumen",
+      "traduccion": "summary",
+      "ipa": "/reˈsumen/",
+      "aprox": "reh-soo-men",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "resúmenes",
+      "ejemplo": "Leo el resumen del informe largo.",
+      "ejemplo_es": "I read the summary of the long report."
+    },
+    {
+      "palabra": "sacacorchos",
+      "traduccion": "corkscrew",
+      "ipa": "/sakaˈkoɾtʃos/",
+      "aprox": "sah-kah-KOR-chohs",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "los sacacorchos",
+      "ejemplo": "Voy a buscar un sacacorchos para abrir esta botella de vino antes de que lleguen los invitados.",
+      "ejemplo_es": "Voy a buscar un sacacorchos para abrir esta botella de vino antes de que lleguen los invitados."
+    },
+    {
+      "palabra": "pedernal",
+      "traduccion": "flint",
+      "ipa": "/peðeɾˈnal/",
+      "aprox": "peh-dehr-NAHL",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "pedernales",
+      "ejemplo": "El superviviente usó un trozo de pedernal para encender la hoguera rápidamente.",
+      "ejemplo_es": "El superviviente usó un trozo de pedernal para encender la hoguera rápidamente."
+    },
+    {
+      "palabra": "retorcer",
+      "traduccion": "to twist / to wring",
+      "ipa": "/retoɾˈθeɾ/",
+      "aprox": "reh-tohr-SEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Tienes que retorcer la ropa mojada con fuerza para eliminar el exceso de agua.",
+      "ejemplo_es": "Tienes que retorcer la ropa mojada con fuerza para eliminar el exceso de agua."
+    },
+    {
+      "palabra": "esparcir",
+      "traduccion": "to scatter / to spread",
+      "ipa": "/espaɾˈθiɾ/",
+      "aprox": "eh-spahr-SEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El jardinero debe esparcir el abono de manera uniforme sobre todo el césped.",
+      "ejemplo_es": "El jardinero debe esparcir el abono de manera uniforme sobre todo el césped."
+    },
+    {
+      "palabra": "perentorio",
+      "traduccion": "urgent / peremptory",
+      "ipa": "/peɾenˈtoɾjo/",
+      "aprox": "peh-ren-TOH-ryoh",
+      "categoria": "Adjetivo",
+      "genero": "masculino",
+      "plural": "perentorios",
+      "ejemplo": "Estamos ante un plazo perentorio y no podemos permitirnos ninguna demora adicional.",
+      "ejemplo_es": "Estamos ante un plazo perentorio y no podemos permitirnos ninguna demora adicional."
+    },
+    {
+      "palabra": "impenetrable",
+      "traduccion": "impenetrable",
+      "ipa": "/impeneˈtɾable/",
+      "aprox": "eem-peh-neh-TRAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "común",
+      "plural": "impenetrables",
+      "ejemplo": "La densa niebla matutina hizo que el bosque fuera completamente impenetrable.",
+      "ejemplo_es": "La densa niebla matutina hizo que el bosque fuera completamente impenetrable."
+    },
+    {
+      "palabra": "entretanto",
+      "traduccion": "meanwhile",
+      "ipa": "/entɾeˈtanto/",
+      "aprox": "en-treh-TAHN-toh",
+      "categoria": "Adverbio",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Los técnicos están reparando el servidor principal; entretanto, utilizaremos el sistema de respaldo.",
+      "ejemplo_es": "Los técnicos están reparando el servidor principal; entretanto, utilizaremos el sistema de respaldo."
+    },
+    {
+      "palabra": "a duras penas",
+      "traduccion": "barely / with great difficulty",
+      "ipa": "/a ˈduɾas ˈpenas/",
+      "aprox": "ah DOO-rahs PEH-nahs",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "A duras penas logró terminar el informe antes de la medianoche debido al cansancio.",
+      "ejemplo_es": "A duras penas logró terminar el informe antes de la medianoche debido al cansancio."
+    },
+    {
+      "palabra": "a ciencia cierta",
+      "traduccion": "for a fact / for certain",
+      "ipa": "/a ˈθjensja ˈsjeɾta/",
+      "aprox": "ah SYEN-syah SYEHR-tah",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Nadie sabe a ciencia cierta qué causó la interrupción repentina del suministro eléctrico.",
+      "ejemplo_es": "Nadie sabe a ciencia cierta qué causó la interrupción repentina del suministro eléctrico."
+    }
+  ],
+  "glosario_extra": {
+    "buzón": {
+      "traduccion": "mailbox",
+      "ipa": "/buˈson/",
+      "aprox": "boo-zohn"
+    },
+    "informe": {
+      "traduccion": "report",
+      "ipa": "/inˈfoɾme/",
+      "aprox": "een-for-meh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "No pasa nada por llegar un poco tarde.",
+      "es": "It is no big deal to arrive a little late.",
+      "es_alt": [
+        "It's fine to arrive slightly late."
+      ],
+      "nota": "Using 'no pasa nada' is the most natural way to brush off a minor inconvenience.",
+      "nativa": "Tranquilo, no pasa nada.",
+      "nativa_es": "Don't worry, it's all good."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Siempre me gusta echar una mano a los amigos.",
+      "es": "I always like to lend a hand to friends.",
+      "es_alt": [
+        "I always enjoy helping out friends."
+      ],
+      "nota": "‘Echar una mano’ is the standard native idiom for helping someone.",
+      "nativa": "Te echo una mano en un segundo.",
+      "nativa_es": "I'll give you a hand in a second."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "No tengo nada pendiente en la oficina hoy.",
+      "es": "I have nothing pending at the office today.",
+      "es_alt": [
+        "I don't have anything pending at work today."
+      ],
+      "nota": "Combining 'nada' with 'pendiente' creates precise professional phrasing.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Cada detalle importa para encontrar la solución.",
+      "es": "Every detail matters to find the solution.",
+      "es_alt": [
+        "Every detail counts in finding the solution."
+      ],
+      "nota": "Notice how 'importa' governs singular concepts smoothly.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Acepto tu disculpa, no pasa nada.",
+      "es": "I accept your apology, it is no problem.",
+      "es_alt": [
+        "I accept your apology, don't worry about it."
+      ],
+      "nota": "Pairing an apology with reassurance.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "En fin, tenemos que terminar este informe.",
+      "es": "Anyway, we have to finish this report.",
+      "es_alt": [
+        "Anyhow, we need to finish this report."
+      ],
+      "nota": "'En fin' serves as a classic conversational wrap-up connector.",
+      "nativa": "En fin, ya da igual.",
+      "nativa_es": "Anyway, it doesn't matter anymore."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "O sea, prefieres un enfoque más directo.",
+      "es": "I mean, you prefer a more direct approach.",
+      "es_alt": [
+        "In other words, you prefer a more direct approach."
+      ],
+      "nota": "'O sea' is extremely common for clarification mid-sentence.",
+      "nativa": "O sea, que no vienes.",
+      "nativa_es": "So you're not coming."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Es una costumbre constante en esta empresa.",
+      "es": "It is a constant habit in this company.",
+      "es_alt": [
+        "It's a persistent habit in this firm."
+      ],
+      "nota": "Adjective placement after nouns for professional description.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Esto no tiene ningún sentido para mí.",
+      "es": "This makes no sense to me at all.",
+      "es_alt": [
+        "This has no sense whatsoever for me."
+      ],
+      "nota": "'Ningún sentido' emphasizes total lack of logic.",
+      "nativa": "Esto no tiene sentido.",
+      "nativa_es": "This makes no sense."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "En fin, o sea, buscamos algo más eficaz.",
+      "es": "Anyway, I mean, we are looking for something more effective.",
+      "es_alt": [
+        "Anyhow, basically, we are looking for something more efficient."
+      ],
+      "nota": "Stacking discourse markers naturally when gathering thoughts.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por supuesto, acepto tu propuesta.",
+      "es": "Of course, I accept your proposal.",
+      "es_alt": [
+        "Certainly, I accept your proposal."
+      ],
+      "nota": "'Por supuesto' signals immediate, polite agreement.",
+      "nativa": "Por supuesto que sí.",
+      "nativa_es": "Of course."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "El error es evidente en este resumen.",
+      "es": "The mistake is evident in this summary.",
+      "es_alt": [
+        "The error is obvious in this summary."
+      ],
+      "nota": "'Evidente' requires no gender shift when ending in 'e'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Tu actitud positiva cambia la situación.",
+      "es": "Your positive attitude changes the situation.",
+      "es_alt": [
+        "Your positive mindset changes the situation."
+      ],
+      "nota": "Agreement between feminine noun 'actitud' and adjective 'positiva'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por supuesto, buscaremos una solución eficaz.",
+      "es": "Of course, we will look for an effective solution.",
+      "es_alt": [
+        "Certainly, we'll look for an efficient solution."
+      ],
+      "nota": "Combining certainty with future planning.",
+      "nativa": "Claro, encontramos una solución ya.",
+      "nativa_es": "Sure, we'll find a solution right away."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "En fin, por supuesto que te echo una mano.",
+      "es": "Anyway, of course I'll lend you a hand.",
+      "es_alt": [
+        "Anyhow, of course I'll help you out."
+      ],
+      "nota": "Merging markers, idioms, and verbs for high-level fluency.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "O sea, por supuesto que no pasa nada.",
+      "es": "I mean, of course it's no big deal.",
+      "es_alt": [
+        "In other words, of course nothing is wrong."
+      ],
+      "nota": "Ultimate native blend of fillers and idioms.",
+      "nativa": "Vamos, que no pasa nada.",
+      "nativa_es": "Come on, don't sweat it."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para yo ('I lend a hand')",
+      "frase_con_hueco": "Siempre ___ una mano a mis compañeros.",
+      "infinitivo": "echar una mano",
+      "palabra_objetivo": "echo",
+      "solucion": "Siempre echo una mano a mis compañeros.",
+      "solucion_es": "I always lend a hand to my colleagues.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense 1st person singular of 'echar'."
+    },
+    {
+      "prompt": "Conjuga para él/ella ('it happens')",
+      "frase_con_hueco": "Aquí no ___ nada malo nunca.",
+      "infinitivo": "pasar",
+      "palabra_objetivo": "pasa",
+      "solucion": "Aquí no pasa nada malo nunca.",
+      "solucion_es": "Nothing bad ever happens here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense 3rd person singular of 'pasar'."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we lend a hand')",
+      "frase_con_hueco": "Nosotros siempre ___ una mano en el proyecto.",
+      "infinitivo": "echar una mano",
+      "palabra_objetivo": "echamos",
+      "solucion": "Nosotros siempre echamos una mano en el proyecto.",
+      "solucion_es": "We always lend a hand on the project.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense 1st person plural of 'echar'."
+    },
+    {
+      "prompt": "Conjuga para tú ('you happen / pass')",
+      "frase_con_hueco": "Tú siempre ___ por aquí por la tarde.",
+      "infinitivo": "pasar",
+      "palabra_objetivo": "pasas",
+      "solucion": "Tú siempre pasas por aquí por la tarde.",
+      "solucion_es": "You always pass by here in the afternoon.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense 2nd person singular of 'pasar'."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they lend a hand')",
+      "frase_con_hueco": "Ellos siempre ___ una mano cuando hace falta.",
+      "infinitivo": "echar una mano",
+      "palabra_objetivo": "echan",
+      "solucion": "Ellos siempre echan una mano cuando hace falta.",
+      "solucion_es": "They always lend a hand when needed.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Present tense 3rd person plural of 'echar'."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "No pasa nada por llegar tarde.",
+      "orden": "Change to 1st person plural ('nosotros')",
+      "etiqueta": "Singular → Plural",
+      "solucion": "No pasa nada por llegar tarde nosotros.",
+      "solucion_es": "It is no big deal for us to arrive late.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Adapting impersonal structure with context.",
+      "version_nativa": "A nosotros no nos pasa nada por llegar tarde.",
+      "version_nativa_es": "It's no big deal for us to arrive late."
+    },
+    {
+      "base": "Por supuesto, te echo una mano.",
+      "orden": "Change to negative ('I don't lend a hand')",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "Por supuesto, no te echo una mano.",
+      "solucion_es": "Of course, I don't lend you a hand.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Placing 'no' right before the conjugated verb.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "O sea, prefieres un enfoque directo.",
+      "orden": "Change to 3rd person singular ('él')",
+      "etiqueta": "Tú → Él",
+      "solucion": "O sea, prefiere un enfoque directo.",
+      "solucion_es": "I mean, he prefers a direct approach.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Shifting verb ending from -es to -e.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "En fin, tengo un tema pendiente.",
+      "orden": "Change to plural ('we have')",
+      "etiqueta": "Singular → Plural",
+      "solucion": "En fin, tenemos un tema pendiente.",
+      "solucion_es": "Anyway, we have a pending issue.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Shifting 'tengo' to 'tenemos'.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I lend a hand",
+          "pista_es": "echar una mano (yo)",
+          "solucion": "echo una mano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "you lend a hand",
+          "pista_es": "echar una mano (tú)",
+          "solucion": "echas una mano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "we lend a hand",
+          "pista_es": "echar una mano (nosotros)",
+          "solucion": "echamos una mano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "they lend a hand",
+          "pista_es": "echar una mano (ellos)",
+          "solucion": "echan una mano",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are talking to a colleague at the office about a pending project issue, using discourse markers and idioms.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Reassure your colleague that nothing is wrong.",
+        "keywords": [
+          "no",
+          "pasa",
+          "nada"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Offer to lend a hand with the report.",
+        "keywords": [
+          "echo",
+          "mano",
+          "informe"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Wrap up the conversation using a discourse marker.",
+        "keywords": [
+          "en",
+          "fin",
+          "solución"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué tal va todo con el proyecto pendiente?",
+    "turnos_locales": [
+      "No te preocupes, no pasa nada por un pequeño retraso.",
+      "O sea, te echo una mano ahora mismo.",
+      "En fin, por supuesto que encontraremos una solución eficaz."
+    ],
+    "ejemplo_nativo": "No pasa nada, en fin, te echo una mano y listo.",
+    "ejemplo_nativo_es": "Don't worry, anyway, I'll lend you a hand and that's it."
+  },
+  "nodos": [
+    {
+      "id": "es-u64-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u64-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u64-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u64-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u64-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are talking to a colleague at the office about a pending project issue, using discourse markers and idioms.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Reassure your colleague that nothing is wrong.",
+            "keywords": [
+              "no",
+              "pasa",
+              "nada"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Offer to lend a hand with the report.",
+            "keywords": [
+              "echo",
+              "mano",
+              "informe"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Wrap up the conversation using a discourse marker.",
+            "keywords": [
+              "en",
+              "fin",
+              "solución"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué tal va todo con el proyecto pendiente?",
+        "turnos_locales": [
+          "No te preocupes, no pasa nada por un pequeño retraso.",
+          "O sea, te echo una mano ahora mismo.",
+          "En fin, por supuesto que encontraremos una solución eficaz."
+        ],
+        "ejemplo_nativo": "No pasa nada, en fin, te echo una mano y listo.",
+        "ejemplo_nativo_es": "Don't worry, anyway, I'll lend you a hand and that's it."
+      }
+    }
+  ]
+}

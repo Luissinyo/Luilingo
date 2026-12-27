@@ -1,0 +1,707 @@
+{
+  "id": "es-u57",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 57: Reported Speech: Estilo Indirecto",
+  "titulo_i18n": {
+    "en": "Unit 57: Reported Speech: Estilo Indirecto",
+    "es": "Unidad 57: Estilo Indirecto",
+    "fr": "Unité 57 : Discours indirect",
+    "cs": "Jednotka 57: Nepřímá řeč"
+  },
+  "descripcion": "Master reported speech, tense backshifting, and precise referencing in statements and questions.",
+  "descripcion_i18n": {
+    "en": "Master reported speech, tense backshifting, and precise referencing in statements and questions.",
+    "es": "Domina el estilo indirecto, el cambio de tiempos y las referencias precisas.",
+    "fr": "Maîtrisez le discours indirect, le recul des temps et les repères précis.",
+    "cs": "Zvládněte nepřímou řeč, posun časů a přesné odkazy ve výpovědích."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Report what others said by shifting verbs into past or conditional forms and adjusting pronouns and time expressions to match the new perspective.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Reporting statements with me dijo que",
+        "formula": "subject + dijo que + past/conditional verb",
+        "ejemplos": [
+          "Me dijo que vendría mañana. (He told me he would come tomorrow.)",
+          "Aseguró que ya había terminado. (He claimed he had already finished.)"
+        ],
+        "excepcion": "Present tense can remain if the statement is still universally true."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Reporting questions with preguntó si",
+        "formula": "subject + preguntó si + clause",
+        "ejemplos": [
+          "Preguntó si había llegado el paquete. (She asked if the package had arrived.)",
+          "Quiso saber si teníamos tiempo. (He wanted to know if we had time.)"
+        ],
+        "excepcion": "Use interrogative words (dónde, cuándo, cuánto) for wh-questions instead of si."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Shifting time and place markers",
+        "formula": "hoy → aquel día / aquí → allí",
+        "ejemplos": [
+          "Comentó que trabajaría allí. (He mentioned he would work there.)",
+          "Explicó que lo vio el día anterior. (She explained she saw it the day before.)"
+        ],
+        "excepcion": "If the time frame hasn't changed, temporal words can remain unchanged."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "supuestamente",
+        "funcion": "supposedly / allegedly",
+        "uso": "Supuestamente, él me dijo que vendría."
+      },
+      {
+        "palabra": "en cuanto",
+        "funcion": "as soon as",
+        "uso": "Me avisó en cuanto llegó."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "decir",
+      "traduccion": "to say / to tell",
+      "tiempo": "Past / Conditional",
+      "formas": [
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "dijo",
+          "ejemplo": "Me dijo que vendría pronto.",
+          "ejemplo_es": "He told me he would come soon."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "dijeron",
+          "ejemplo": "Dijeron que no sabían nada.",
+          "ejemplo_es": "They said they didn't know anything."
+        }
+      ]
+    },
+    {
+      "infinitivo": "preguntar",
+      "traduccion": "to ask",
+      "tiempo": "Past",
+      "formas": [
+        {
+          "persona": "él / ella (he / she)",
+          "forma": "preguntó",
+          "ejemplo": "Preguntó si había llegado el correo.",
+          "ejemplo_es": "He asked if the mail had arrived."
+        },
+        {
+          "persona": "ellos / ellas (they)",
+          "forma": "preguntaron",
+          "ejemplo": "Preguntaron cuánto costaba el billete.",
+          "ejemplo_es": "They asked how much the ticket cost."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "asegurar",
+      "traduccion": "to assure / to claim",
+      "ipa": "/aseɡuˈɾaɾ/",
+      "aprox": "ah-seh-goo-RAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito asegurar la reserva hoy.",
+      "ejemplo_es": "I need to secure the reservation today."
+    },
+    {
+      "palabra": "comentar",
+      "traduccion": "to comment / to mention",
+      "ipa": "/komeɡˈtaɾ/",
+      "aprox": "koh-men-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero comentar este detalle después.",
+      "ejemplo_es": "I prefer to comment on this detail later."
+    },
+    {
+      "palabra": "afirmar",
+      "traduccion": "to affirm / to state",
+      "ipa": "/afiɾˈmaɾ/",
+      "aprox": "ah-feer-MAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Pueden afirmar los datos oficiales.",
+      "ejemplo_es": "They can affirm the official data."
+    },
+    {
+      "palabra": "añadir",
+      "traduccion": "to add",
+      "ipa": "/aɲaˈdiɾ/",
+      "aprox": "ah-nyah-DEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes añadir más sal al caldo.",
+      "ejemplo_es": "You must add more salt to the broth."
+    },
+    {
+      "palabra": "testigo",
+      "traduccion": "witness",
+      "ipa": "/tesˈtiɣo/",
+      "aprox": "tes-TEE-goh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "testigos",
+      "ejemplo": "El testigo declaró ante el juez.",
+      "ejemplo_es": "The witness testified before the judge."
+    },
+    {
+      "palabra": "rumor",
+      "traduccion": "rumor",
+      "ipa": "/ruˈmoɾ/",
+      "aprox": "roo-MOHR",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "rumores",
+      "ejemplo": "Ese rumor causó gran revuelo.",
+      "ejemplo_es": "That rumor caused a great stir."
+    },
+    {
+      "palabra": "indagar",
+      "traduccion": "to inquire / to probe",
+      "ipa": "/indaˈɣaɾ/",
+      "aprox": "een-dah-GAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Van a indagar sobre el asunto.",
+      "ejemplo_es": "They are going to inquire into the matter."
+    },
+    {
+      "palabra": "postura",
+      "traduccion": "stance / posture",
+      "ipa": "/posˈtu.ɾa/",
+      "aprox": "pos-TOO-rah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "posturas",
+      "ejemplo": "Su postura política es muy clara.",
+      "ejemplo_es": "His political stance is very clear."
+    },
+    {
+      "palabra": "declaración",
+      "traduccion": "statement / declaration",
+      "ipa": "/deklaɾaˈsjon/",
+      "aprox": "deh-klah-rah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "declaraciones",
+      "ejemplo": "La declaración duró dos horas.",
+      "ejemplo_es": "The statement lasted two hours."
+    },
+    {
+      "palabra": "enunciado",
+      "traduccion": "statement / wording",
+      "ipa": "/enunˈsja.ðo/",
+      "aprox": "eh-noon-SYAH-doh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "enunciados",
+      "ejemplo": "Lee el enunciado con atención.",
+      "ejemplo_es": "Read the statement carefully."
+    },
+    {
+      "palabra": "antecedente",
+      "traduccion": "antecedente / background",
+      "ipa": "/an.te.seˈðen.te/",
+      "aprox": "ahn-teh-seh-DEN-teh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "antecedentes",
+      "ejemplo": "No hay ningún antecedente penal.",
+      "ejemplo_es": "There is no criminal background."
+    },
+    {
+      "palabra": "cotidiano",
+      "traduccion": "daily / everyday",
+      "ipa": "/ko.tiˈðja.no/",
+      "aprox": "koh-tee-DYAH-noh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Es un problema cotidiano en la oficina.",
+      "ejemplo_es": "It is a daily problem in the office."
+    },
+    {
+      "palabra": "vago",
+      "traduccion": "vague / lazy",
+      "ipa": "/ˈba.ɣo/",
+      "aprox": "BAH-goh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "El tiempo está un poco vago hoy.",
+      "ejemplo_es": "The weather is a bit vague today."
+    },
+    {
+      "palabra": "preciso",
+      "traduccion": "precise",
+      "ipa": "/pɾeˈsi.so/",
+      "aprox": "preh-SEE-soh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Necesito un dato más preciso.",
+      "ejemplo_es": "I need a more precise piece of data."
+    },
+    {
+      "palabra": "implícito",
+      "traduccion": "implicit",
+      "ipa": "/imˈpli.si.to/",
+      "aprox": "eem-PLEE-see-toh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Había un acuerdo implícito entre ellos.",
+      "ejemplo_es": "There was an implicit agreement between them."
+    }
+  ],
+  "glosario_extra": {
+    "paquete": {
+      "traduccion": "package",
+      "ipa": "/paˈke.te/",
+      "aprox": "pah-KEH-teh"
+    },
+    "juez": {
+      "traduccion": "judge",
+      "ipa": "/xwes/",
+      "aprox": "hwes"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Me dijo que vendría mañana.",
+      "es": "He told me he would come tomorrow.",
+      "es_alt": [
+        "She told me she was coming tomorrow."
+      ],
+      "nota": "Use 'dijo' for past reporting and 'vendría' for future-in-the-past.",
+      "nativa": "Me soltó que venía mañana.",
+      "nativa_es": "He dropped it on me that he's coming tomorrow."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Aseguró que ya había terminado.",
+      "es": "He assured that he had already finished.",
+      "es_alt": [
+        "She claimed she had already finished."
+      ],
+      "nota": "Past perfect 'había terminado' reflects an action completed prior to the past speech.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Comentó que el testigo tenía dudas.",
+      "es": "He mentioned that the witness had doubts.",
+      "es_alt": [
+        "She commented that the witness had doubts."
+      ],
+      "nota": "Use 'comentó' followed by 'que' for indirect statements.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Afirmó que era un rumor falso.",
+      "es": "She stated that it was a false rumor.",
+      "es_alt": [
+        "He affirmed that it was a false rumor."
+      ],
+      "nota": "Imperfect 'era' describes states in reported speech.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Añadió que la postura era vaga.",
+      "es": "He added that the stance was vague.",
+      "es_alt": [
+        "She added that the position was vague."
+      ],
+      "nota": "Use 'añadió' to introduce supplementary reported information.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Preguntó si había llegado el paquete.",
+      "es": "She asked if the package had arrived.",
+      "es_alt": [
+        "He asked whether the package had arrived."
+      ],
+      "nota": "Use 'si' for yes/no questions in reported speech.",
+      "nativa": "Preguntó si ya había caído el paquete.",
+      "nativa_es": "She asked if the package had dropped already."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Quiso saber cuánto costaba.",
+      "es": "He wanted to know how much it cost.",
+      "es_alt": [
+        "She wanted to know how much it cost."
+      ],
+      "nota": "Retain interrogative pronouns like 'cuánto' in reported questions.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Indagó si teníamos certeza.",
+      "es": "He inquired whether we had certainty.",
+      "es_alt": [
+        "She probed whether we had certainty."
+      ],
+      "nota": "'Indagó' combines well with 'si' for indirect inquiries.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Cuestionaron si el juez era imparcial.",
+      "es": "They questioned whether the judge was impartial.",
+      "es_alt": [
+        "They doubted if the judge was impartial."
+      ],
+      "nota": "Plural subject requires plural verb 'cuestionaron'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Preguntaron por qué había tanta duda.",
+      "es": "They asked why there was so much doubt.",
+      "es_alt": [
+        "They asked why there was such doubt."
+      ],
+      "nota": "Use 'por qué' for 'why' questions in reported speech.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Explicó que lo vio el día anterior.",
+      "es": "He explained that he saw it the day before.",
+      "es_alt": [
+        "She explained that she saw it the previous day."
+      ],
+      "nota": "Time shift: 'ayer' changes to 'el día anterior' in reported speech.",
+      "nativa": "Explicó que lo vio ayer mismo.",
+      "nativa_es": "He explained that he saw it just yesterday."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Dijeron que trabajarían allí.",
+      "es": "They said that they would work there.",
+      "es_alt": [
+        "They mentioned they would work there."
+      ],
+      "nota": "Place shift: 'aquí' becomes 'allí' when reported.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Comentó que el asunto era cotidiano.",
+      "es": "He commented that the matter was everyday.",
+      "es_alt": [
+        "She mentioned that the issue was routine."
+      ],
+      "nota": "Adjectives agree in gender and number with the noun.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Aseguró que el acuerdo era implícito.",
+      "es": "She assured that the agreement was implicit.",
+      "es_alt": [
+        "He claimed the agreement was implicit."
+      ],
+      "nota": "Use past tense for reporting verbs followed by imperfect states.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Añadió que el antecedente era claro.",
+      "es": "He added that the background was clear.",
+      "es_alt": [
+        "She added that the precedent was clear."
+      ],
+      "nota": "'Antecedente' is masculine singular.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Preguntó si harían la declaración allí.",
+      "es": "She asked if they would make the statement there.",
+      "es_alt": [
+        "He asked whether they would make the declaration there."
+      ],
+      "nota": "Combines indirect question ('si'), conditional future ('harían'), and place shift ('allí').",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para él ('he told')",
+      "frase_con_hueco": "Él me ___ que vendría.",
+      "infinitivo": "decir",
+      "palabra_objetivo": "dijo",
+      "solucion": "Él me dijo que vendría.",
+      "solucion_es": "He told me he would come.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Preterite third person singular of decir."
+    },
+    {
+      "prompt": "Conjuga para ella ('she asked')",
+      "frase_con_hueco": "Ella ___ si habíamos llegado.",
+      "infinitivo": "preguntar",
+      "palabra_objetivo": "preguntó",
+      "solucion": "Ella preguntó si habíamos llegado.",
+      "solucion_es": "She asked if we had arrived.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Preterite third person singular of preguntar."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they assured')",
+      "frase_con_hueco": "Ellos nos ___ que terminarían.",
+      "infinitivo": "asegurar",
+      "palabra_objetivo": "aseguraron",
+      "solucion": "Ellos nos aseguraron que terminarían.",
+      "solucion_es": "They assured us they would finish.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Preterite third person plural of asegurar."
+    },
+    {
+      "prompt": "Conjuga para él ('he explained')",
+      "frase_con_hueco": "Él ___ que era un error.",
+      "infinitivo": "explicar",
+      "palabra_objetivo": "explicó",
+      "solucion": "Él explicó que era un error.",
+      "solucion_es": "He explained that it was a mistake.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Preterite third person singular of explicar."
+    },
+    {
+      "prompt": "Conjuga para ellos ('they questioned')",
+      "frase_con_hueco": "Ellos ___ la decisión.",
+      "infinitivo": "cuestionar",
+      "palabra_objetivo": "cuestionaron",
+      "solucion": "Ellos cuestionaron la decisión.",
+      "solucion_es": "They questioned the decision.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Preterite third person plural of cuestionar."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Me dijo que vendría mañana.",
+      "orden": "Change to plural subject ('Me dijeron que...')",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Me dijeron que vendrían mañana.",
+      "solucion_es": "They told me they would come tomorrow.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change dijo to dijeron and vendría to vendrían.",
+      "version_nativa": "Me soltaron que venían mañana.",
+      "version_nativa_es": "They dropped it on me that they're coming tomorrow."
+    },
+    {
+      "base": "Preguntó si había llegado.",
+      "orden": "Change to first person plural ('Preguntamos si...')",
+      "etiqueta": "Pronoun Shift",
+      "solucion": "Preguntamos si habíamos llegado.",
+      "solucion_es": "We asked if we had arrived.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Match subject pronoun in the reported clause.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Aseguró que era verdad.",
+      "orden": "Change to negative ('Aseguró que no era...')",
+      "etiqueta": "Affirmative → Negative",
+      "solucion": "Aseguró que no era verdad.",
+      "solucion_es": "He assured that it wasn't true.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Insert 'no' before the verb in the reported clause.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    },
+    {
+      "base": "Explicó que lo vio allí.",
+      "orden": "Change place reference to here ('aquí')",
+      "etiqueta": "Place Shift",
+      "solucion": "Explicó que lo vio aquí.",
+      "solucion_es": "He explained that he saw it here.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change allí to aquí when context demands.",
+      "version_nativa": "",
+      "version_nativa_es": ""
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "He told me",
+          "pista_es": "decir (él)",
+          "solucion": "Me dijo",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They told me",
+          "pista_es": "decir (ellos)",
+          "solucion": "Me dijeron",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "They asked",
+          "pista_es": "preguntar (ellos)",
+          "solucion": "Preguntaron",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        },
+        {
+          "prompt_es": "She asked",
+          "pista_es": "preguntar (ella)",
+          "solucion": "Preguntó",
+          "soluciones_alternativas": [],
+          "version_nativa": "",
+          "version_nativa_es": ""
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Discussing what someone reported about a recent meeting.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Report what someone told you about the schedule.",
+        "keywords": [
+          "dijo",
+          "vendría"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Ask if they inquired about the details.",
+        "keywords": [
+          "preguntó",
+          "si"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Qué te dijo el testigo sobre la reunión?",
+    "turnos_locales": [
+      "Me dijo que vendría tarde.",
+      "¿Preguntó si teníamos toda la documentación?",
+      "Sí, aseguró que todo estaba claro."
+    ],
+    "ejemplo_nativo": "Me dijo que vendría tarde y preguntó si teníamos la documentación.",
+    "ejemplo_nativo_es": "He told me he would come late and asked if we had the documentation."
+  },
+  "nodos": [
+    {
+      "id": "es-u57-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u57-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u57-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u57-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u57-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "Discussing what someone reported about a recent meeting.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "Report what someone told you about the schedule.",
+            "keywords": [
+              "dijo",
+              "vendría"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Ask if they inquired about the details.",
+            "keywords": [
+              "preguntó",
+              "si"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Qué te dijo el testigo sobre la reunión?",
+        "turnos_locales": [
+          "Me dijo que vendría tarde.",
+          "¿Preguntó si teníamos toda la documentación?",
+          "Sí, aseguró que todo estaba claro."
+        ],
+        "ejemplo_nativo": "Me dijo que vendría tarde y preguntó si teníamos la documentación.",
+        "ejemplo_nativo_es": "He told me he would come late and asked if we had the documentation."
+      }
+    }
+  ]
+}

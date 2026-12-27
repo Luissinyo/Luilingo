@@ -1,0 +1,772 @@
+{
+  "id": "es-u58",
+  "etapa_num": 4,
+  "etapa_titulo": "Phase 4: Cohesion & Native Register",
+  "etapa_titulo_i18n": {
+    "es": "Fase 4: Cohesión y Registro Nativo",
+    "en": "Phase 4: Cohesion & Native Register",
+    "fr": "Phase 4 : Cohésion et registre natif",
+    "cs": "Fáze 4: Soudržnost a přirozený styl"
+  },
+  "titulo": "Unit 58: Colloquial vs. Formal Spanish Registers",
+  "titulo_i18n": {
+    "en": "Unit 58: Colloquial vs. Formal Spanish Registers",
+    "es": "Unidad 58: Registros coloquiales y formales en español",
+    "fr": "Unité 58 : Registres familiers et formels en espagnol",
+    "cs": "Jednotka 58: Hovorová vs. formální španělština"
+  },
+  "descripcion": "Master the shift between casual everyday speech and polished professional registers.",
+  "descripcion_i18n": {
+    "en": "Master the shift between casual everyday speech and polished professional registers.",
+    "es": "Domina el cambio entre el habla cotidiana informal y los registros profesionales pulidos.",
+    "fr": "Maîtrisez le passage entre la parole quotidienne informelle et les registres professionnels soignés.",
+    "cs": "Zvládněte přechod mezi neformální každodenní mluvou a kultivovaným profesním stylem."
+  },
+  "color": "#f59e0b",
+  "teoria": {
+    "regla_clave": "Spanish register depends heavily on pronoun choice (tú vs. usted) and idiomatic vocabulary. Knowing when to swap informal slang like 'molar' for formal verbs like 'estimar' ensures native appropriateness in any setting.",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Navigating Informal Pronouns and Slang",
+        "formula": "tú + verb + everyday idiom (e.g., molar)",
+        "ejemplos": [
+          "¿Te mola este plan?",
+          "Quiero quedar contigo mañana."
+        ],
+        "excepcion": "Always match the informal register with close friends or peers."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Expressing Indifference and Spontaneity",
+        "formula": "a + pronoun + da igual + infinitive / clause",
+        "ejemplos": [
+          "Me da igual lo que pienses.",
+          "¿Te da igual la hora?"
+        ],
+        "excepcion": "The indirect object pronoun changes with the person (me, te, le, nos, os, les)."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Shifting to Formal Business Register",
+        "formula": "usted + formal verb (estimar, valorar) + polite object",
+        "ejemplos": [
+          "Estimamos su pronta respuesta.",
+          "¿Podría usted confirmarlo?"
+        ],
+        "excepcion": "Never mix 'tú' verb endings with 'usted' forms in the same formal sentence."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "en cuanto a",
+        "funcion": "regarding / as for",
+        "uso": "En cuanto a tu propuesta, me parece excelente."
+      },
+      {
+        "palabra": "por lo tanto",
+        "funcion": "therefore / consequently",
+        "uso": "Por lo tanto, debemos estimar los costes."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "quedar",
+      "traduccion": "to meet up / to remain",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "quedo",
+          "ejemplo": "Siempre quedo con mis amigos los viernes.",
+          "ejemplo_es": "I always meet up with my friends on Fridays."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "quedas",
+          "ejemplo": "¿A qué hora quedas con ellos?",
+          "ejemplo_es": "What time do you meet up with them?"
+        },
+        {
+          "persona": "él / ella / usted (he/she/you formal)",
+          "forma": "queda",
+          "ejemplo": "Usted queda invitado al evento oficial.",
+          "ejemplo_es": "You are formally invited to the official event."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "quedamos",
+          "ejemplo": "Mañana quedamos en el centro comercial.",
+          "ejemplo_es": "Tomorrow we are meeting up at the shopping mall."
+        },
+        {
+          "persona": "vosotros / vosotras (you pl.)",
+          "forma": "quedáis",
+          "ejemplo": "¿Dónde quedáis para estudiar?",
+          "ejemplo_es": "Where do you guys meet up to study?"
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they/you pl. formal)",
+          "forma": "quedan",
+          "ejemplo": "Ellos quedan siempre en la misma cafetería.",
+          "ejemplo_es": "They always meet up at the same café."
+        }
+      ]
+    },
+    {
+      "infinitivo": "estimar",
+      "traduccion": "to estimate / to esteem / to value",
+      "tiempo": "Present",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "estimo",
+          "ejemplo": "Estimo que el proyecto estará listo pronto.",
+          "ejemplo_es": "I estimate that the project will be ready soon."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "estimas",
+          "ejemplo": "¿Estimas necesario cambiar el enfoque?",
+          "ejemplo_es": "Do you consider it necessary to change the approach?"
+        },
+        {
+          "persona": "él / ella / usted (he/she/you formal)",
+          "forma": "estima",
+          "ejemplo": "La dirección estima oportuno este retraso.",
+          "ejemplo_es": "Management deems this delay appropriate."
+        },
+        {
+          "persona": "nosotros / nosotras (we)",
+          "forma": "estimamos",
+          "ejemplo": "Estimamos su valiosa colaboración.",
+          "ejemplo_es": "We appreciate your valuable collaboration."
+        },
+        {
+          "persona": "vosotros / vosotras (you pl.)",
+          "forma": "estimáis",
+          "ejemplo": "Vosotros estimáis los riesgos demasiado tarde.",
+          "ejemplo_es": "You guys estimate the risks too late."
+        },
+        {
+          "persona": "ellos / ellas / ustedes (they/you pl. formal)",
+          "forma": "estiman",
+          "ejemplo": "Ustedes estiman los precios con precisión.",
+          "ejemplo_es": "You accurately estimate the prices."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "molar",
+      "traduccion": "to be cool / to rock",
+      "ipa": "/moˈlaɾ/",
+      "aprox": "moh-LAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "A mí me gusta ver cómo va a molar esta fiesta.",
+      "ejemplo_es": "I like seeing how cool this party is going to be."
+    },
+    {
+      "palabra": "dar igual",
+      "traduccion": "to not matter / to not care",
+      "ipa": "/ˈdaɾ iˈɣwal/",
+      "aprox": "DAHR ee-GWAHL",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero que sepas que me va a dar igual tu opinión.",
+      "ejemplo_es": "I prefer that you know your opinion is going to not matter to me."
+    },
+    {
+      "palabra": "coincidir",
+      "traduccion": "to coincide / to agree",
+      "ipa": "/koinθiˈdiɾ/",
+      "aprox": "koyn-thee-DEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Solemos coincidir en los puntos clave del debate.",
+      "ejemplo_es": "We tend to agree on the key points of the debate."
+    },
+    {
+      "palabra": "entorno",
+      "traduccion": "environment / surroundings",
+      "ipa": "/enˈtoɾno/",
+      "aprox": "en-TOR-noh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "entornos",
+      "ejemplo": "Busco un entorno tranquilo para trabajar.",
+      "ejemplo_es": "I am looking for a calm environment to work in."
+    },
+    {
+      "palabra": "desplazarse",
+      "traduccion": "to travel / to get around",
+      "ipa": "/desplaˈθaɾse/",
+      "aprox": "des-plah-THAHR-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero desplazarse en transporte público.",
+      "ejemplo_es": "I prefer to get around by public transport."
+    },
+    {
+      "palabra": "subestimar",
+      "traduccion": "to underestimate",
+      "ipa": "/subestiˈmaɾ/",
+      "aprox": "soo-behs-tee-MAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "No debes subestimar la dificultad de la prueba.",
+      "ejemplo_es": "You must not underestimate the difficulty of the test."
+    },
+    {
+      "palabra": "pauta",
+      "traduccion": "guideline / pattern",
+      "ipa": "/ˈpawta/",
+      "aprox": "POW-tah",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "pautas",
+      "ejemplo": "Debemos seguir cada pauta establecida por el jefe.",
+      "ejemplo_es": "We must follow every guideline established by the boss."
+    },
+    {
+      "palabra": "fomentar",
+      "traduccion": "to encourage / to foster",
+      "ipa": "/fomenˈtaɾ/",
+      "aprox": "foh-men-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Queremos fomentar el diálogo abierto entre equipos.",
+      "ejemplo_es": "We want to encourage open dialogue between teams."
+    },
+    {
+      "palabra": "solventar",
+      "traduccion": "to resolve / to settle",
+      "ipa": "/solβenˈtaɾ/",
+      "aprox": "sol-ven-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Logramos solventar el problema con rapidez.",
+      "ejemplo_es": "We managed to resolve the problem quickly."
+    },
+    {
+      "palabra": "aportación",
+      "traduccion": "contribution",
+      "ipa": "/apoɾtaˈsjon/",
+      "aprox": "ah-por-tah-SYOHN",
+      "categoria": "Sustantivo",
+      "genero": "femenino",
+      "plural": "aportaciones",
+      "ejemplo": "Agradezco tu valiosa aportación al proyecto.",
+      "ejemplo_es": "I appreciate your valuable contribution to the project."
+    },
+    {
+      "palabra": "protocolo",
+      "traduccion": "protocol",
+      "ipa": "/pɾotoˈkolo/",
+      "aprox": "proh-toh-KOH-loh",
+      "categoria": "Sustantivo",
+      "genero": "masculino",
+      "plural": "protocolos",
+      "ejemplo": "El protocolo formal exige puntualidad estricta.",
+      "ejemplo_es": "Formal protocol demands strict punctuality."
+    },
+    {
+      "palabra": "cerciorarse",
+      "traduccion": "to make sure / to ascertain",
+      "ipa": "/seɾsjoˈɾaɾse/",
+      "aprox": "sehr-syoh-RAHR-seh",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debes cerciorarse de firmar todos los documentos.",
+      "ejemplo_es": "You must make sure to sign all documents."
+    },
+    {
+      "palabra": "indispensable",
+      "traduccion": "indispensable",
+      "ipa": "/indispenˈsable/",
+      "aprox": "in-dees-pen-SAH-bleh",
+      "categoria": "Adjetivo",
+      "genero": "",
+      "plural": "indispensables",
+      "ejemplo": "Su presencia es indispensable para la reunión.",
+      "ejemplo_es": "His presence is indispensable for the meeting."
+    },
+    {
+      "palabra": "adjuntar",
+      "traduccion": "to attach",
+      "ipa": "/adxunˈtaɾ/",
+      "aprox": "ad-hoon-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Voy a adjuntar el informe actualizado en el correo.",
+      "ejemplo_es": "I am going to attach the updated report in the email."
+    },
+    {
+      "palabra": "resaltar",
+      "traduccion": "to highlight / to stand out",
+      "ipa": "/resalˈtaɾ/",
+      "aprox": "reh-sahl-TAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Es importante resaltar los puntos clave del acuerdo.",
+      "ejemplo_es": "It is important to highlight the key points of the agreement."
+    }
+  ],
+  "glosario_extra": {
+    "propuesta": {
+      "traduccion": "proposal",
+      "ipa": "/pɾoˈpuesta/",
+      "aprox": "proh-PWEHS-tah"
+    },
+    "costes": {
+      "traduccion": "costs",
+      "ipa": "/ˈkostes/",
+      "aprox": "KOHS-tehs"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "¿Te mola quedar en este entorno cotidiano?",
+      "es": "Do you fancy meeting up in this everyday environment?",
+      "es_alt": [
+        "Do you like meeting in this daily setting?"
+      ],
+      "nota": "Informal peer conversation style.",
+      "nativa": "¿Te apuntas a quedar por aquí?",
+      "nativa_es": "Fancy hanging out around here?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Suelo aprovechar para desplazarme con mis amigos.",
+      "es": "I usually make the most of it to get around with my friends.",
+      "es_alt": [
+        "I tend to take the opportunity to travel with my friends."
+      ],
+      "nota": "Using 'aprovechar' and 'desplazarse'.",
+      "nativa": "Aprovecho siempre para moverme con los colegas.",
+      "nativa_es": "I always use the chance to move around with the mates."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "A mis compañeros les mola bastante este plan.",
+      "es": "My peers quite like this plan.",
+      "es_alt": [
+        "My colleagues think this plan is pretty cool."
+      ],
+      "nota": "Colloquial verb 'molar' with indirect object.",
+      "nativa": "A los chicos les mola un montón este plan.",
+      "nativa_es": "The guys love this plan loads."
+    },
+    {
+      "bloque": 1,
+      "objetivo": "¿Podemos coincidir en el mismo entorno?",
+      "es": "Can we coincide in the same environment?",
+      "es_alt": [
+        "Can we meet in the same setting?"
+      ],
+      "nota": "Standard verb 'coincidir'.",
+      "nativa": "¿Nos vemos por el mismo sitio?",
+      "nativa_es": "Shall we meet at the same spot?"
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Quiero aprovechar este momento cotidiano.",
+      "es": "I want to make the most of this everyday moment.",
+      "es_alt": [
+        "I want to seize this daily moment."
+      ],
+      "nota": "Combining modal quiero with vocabulary.",
+      "nativa": "Quiero exprimir este ratito del día.",
+      "nativa_es": "I want to squeeze this little moment of the day."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Me da igual lo que pienses sobre esta pauta.",
+      "es": "I don't care what you think about this guideline.",
+      "es_alt": [
+        "It doesn't matter to me what you think about this guideline."
+      ],
+      "nota": "Expression 'dar igual' followed by subjunctive.",
+      "nativa": "Me importa un bledo lo que pienses de la pauta.",
+      "nativa_es": "I couldn't give a damn what you think of the guideline."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "No debes subestimar las pautas de este entorno.",
+      "es": "You must not underestimate the guidelines of this environment.",
+      "es_alt": [
+        "You shouldn't underestimate the rules of this setting."
+      ],
+      "nota": "Negative modal advice.",
+      "nativa": "No pases por alto las pautas de aquí.",
+      "nativa_es": "Don't overlook the guidelines here."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Queremos fomentar un debate riguroso y abierto.",
+      "es": "We want to encourage a rigorous and open debate.",
+      "es_alt": [
+        "We aim to foster a strict and open debate."
+      ],
+      "nota": "Professional yet approachable register.",
+      "nativa": "Buscamos impulsar un debate serio y abierto.",
+      "nativa_es": "We seek to push a serious and open debate."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Logramos solventar el problema con un control riguroso.",
+      "es": "We managed to resolve the problem with rigorous control.",
+      "es_alt": [
+        "We succeeded in settling the issue with strict control."
+      ],
+      "nota": "Past achievement with 'solventar'.",
+      "nativa": "Pudimos apañar el problema con mano firme.",
+      "nativa_es": "We managed to fix the problem with a firm hand."
+    },
+    {
+      "bloque": 2,
+      "objetivo": "A mí me da igual si decides fomentar este proyecto.",
+      "es": "I don't care if you decide to foster this project.",
+      "es_alt": [
+        "It's all the same to me if you decide to encourage this project."
+      ],
+      "nota": "Conditional stance expressing indifference.",
+      "nativa": "Me da lo mismo que tires palante con el proyecto.",
+      "nativa_es": "It's all one to me if you push ahead with the project."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Estimamos que su aportación será indispensable.",
+      "es": "We estimate that your contribution will be indispensable.",
+      "es_alt": [
+        "We consider that your input will be essential."
+      ],
+      "nota": "Formal business register with 'estimar'.",
+      "nativa": "Calculamos que vuestro aporte va a ser clave.",
+      "nativa_es": "We figure your input is gonna be key."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Usted debe seguir el protocolo en cada reunión.",
+      "es": "You must follow the protocol in every meeting.",
+      "es_alt": [
+        "You are required to follow the protocol in each meeting."
+      ],
+      "nota": "Formal 'usted' command/obligation.",
+      "nativa": "Conviene que cumpla el protocolo en todas las juntas.",
+      "nativa_es": "It is fitting that you fulfill the protocol in all gatherings."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Le ruego cerciorarse de adjuntar todos los documentos.",
+      "es": "I beg you to make sure to attach all documents.",
+      "es_alt": [
+        "Please ensure that you attach all documents."
+      ],
+      "nota": "Polite formal request formula.",
+      "nativa": "Por favor, asegúrese de meter todos los papeles.",
+      "nativa_es": "Please make sure to include all the paperwork."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Es fundamental resaltar su excelente aportación.",
+      "es": "It is fundamental to highlight your excellent contribution.",
+      "es_alt": [
+        "It is crucial to emphasize your outstanding contribution."
+      ],
+      "nota": "Professional praise register.",
+      "nativa": "Hay que destacar su buenísima aportación.",
+      "nativa_es": "We must point out your very good contribution."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Estimamos oportuno convocar una nueva reunión formal.",
+      "es": "We deem it appropriate to call a new formal meeting.",
+      "es_alt": [
+        "We consider it fitting to schedule a new formal meeting."
+      ],
+      "nota": "Advanced corporate collocation.",
+      "nativa": "Vemos bien convocar otra junta formal.",
+      "nativa_es": "We see fit to call another formal meeting."
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por lo tanto, usted debe adjuntar el informe riguroso.",
+      "es": "Therefore, you must attach the rigorous report.",
+      "es_alt": [
+        "Consequently, you are required to attach the strict report."
+      ],
+      "nota": "Formal connector and imperative.",
+      "nativa": "Así que tiene que adjuntar el informe serio.",
+      "nativa_es": "So you have to attach the serious report."
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjuga para tú ('you meet')",
+      "frase_con_hueco": "Tú ___ siempre en la plaza central.",
+      "infinitivo": "quedar",
+      "palabra_objetivo": "quedas",
+      "solucion": "Tú quedas siempre en la plaza central.",
+      "solucion_es": "You always meet in the central square.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in second person singular."
+    },
+    {
+      "prompt": "Conjuga para nosotros ('we estimate')",
+      "frase_con_hueco": "Nosotros ___ que el coste será bajo.",
+      "infinitivo": "estimar",
+      "palabra_objetivo": "estimamos",
+      "solucion": "Nosotros estimamos que el coste será bajo.",
+      "solucion_es": "We estimate that the cost will be low.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verb in first person plural."
+    },
+    {
+      "prompt": "Conjuga para usted ('you formal estimate')",
+      "frase_con_hueco": "Usted ___ la situación con acierto.",
+      "infinitivo": "estimar",
+      "palabra_objetivo": "estima",
+      "solucion": "Usted estima la situación con acierto.",
+      "solucion_es": "You accurately estimate the situation.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Formal third person singular."
+    },
+    {
+      "prompt": "Conjuga para vosotros ('you plural meet')",
+      "frase_con_hueco": "Vosotros ___ tarde a la cita.",
+      "infinitivo": "quedar",
+      "palabra_objetivo": "quedáis",
+      "solucion": "Vosotros quedáis tarde a la cita.",
+      "solucion_es": "You guys meet late for the appointment.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Second person plural with accent mark on áis."
+    },
+    {
+      "prompt": "Conjuga para yo ('I meet')",
+      "frase_con_hueco": "Yo siempre ___ con mis colegas.",
+      "infinitivo": "quedar",
+      "palabra_objetivo": "quedo",
+      "solucion": "Yo siempre quedo con mis colegas.",
+      "solucion_es": "I always meet with my colleagues.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "First person singular present indicative."
+    }
+  ],
+  "transformations": [
+    {
+      "base": "Tú quedas con tus amigos.",
+      "orden": "Change from informal tú to formal usted",
+      "etiqueta": "Tú → Usted",
+      "solucion": "Usted queda con sus amigos.",
+      "solucion_es": "You (formal) meet with your friends.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Switch verb ending from -as to -a and possessive from tus to sus.",
+      "version_nativa": "Usted se reúne con sus conocidos.",
+      "version_nativa_es": "You (formal) meet with your acquaintances."
+    },
+    {
+      "base": "A mí me da igual tu opinión.",
+      "orden": "Change the pronoun from mí (yo) to ti (tú)",
+      "etiqueta": "Yo → Tú",
+      "solucion": "A ti te da igual mi opinión.",
+      "solucion_es": "You don't care about my opinion.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Indirect object pronoun changes from me to te.",
+      "version_nativa": "A ti te importa un bledo mi opinión.",
+      "version_nativa_es": "You couldn't care less about my opinion."
+    },
+    {
+      "base": "Estimamos que el proyecto avanza.",
+      "orden": "Change from nosotros to yo",
+      "etiqueta": "Nosotros → Yo",
+      "solucion": "Estimo que el proyecto avanza.",
+      "solucion_es": "I estimate that the project is advancing.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Conjugate estimamos to estimo.",
+      "version_nativa": "Calculo que el proyecto avanza.",
+      "version_nativa_es": "I figure the project is advancing."
+    },
+    {
+      "base": "Debes aprovechar esta pauta.",
+      "orden": "Change from singular tú to plural vosotros",
+      "etiqueta": "Singular → Plural",
+      "solucion": "Debéis aprovechar esta pauta.",
+      "solucion_es": "You guys must make the most of this guideline.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Change debes to debéis.",
+      "version_nativa": "Tenéis que exprimir esta pauta.",
+      "version_nativa_es": "You guys have to squeeze this guideline."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the form each time:",
+      "pasos": [
+        {
+          "prompt_es": "I meet up with my friends.",
+          "pista_es": "quedar (yo)",
+          "solucion": "Quedo con mis amigos.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Me veo con mis colegas.",
+          "version_nativa_es": "I hang out with my mates."
+        },
+        {
+          "prompt_es": "You (informal) meet up with your friends.",
+          "pista_es": "quedar (tú)",
+          "solucion": "Quedas con tus amigos.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Te ves con tus colegas.",
+          "version_nativa_es": "You hang out with your mates."
+        },
+        {
+          "prompt_es": "You (formal) meet up with your friends.",
+          "pista_es": "quedar (usted)",
+          "solucion": "Usted queda con sus amigos.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Usted se reúne con sus conocidos.",
+          "version_nativa_es": "You meet with your acquaintances."
+        },
+        {
+          "prompt_es": "We meet up with our friends.",
+          "pista_es": "quedar (nosotros)",
+          "solucion": "Quedamos con nuestros amigos.",
+          "soluciones_alternativas": [],
+          "version_nativa": "Nos vemos con nuestros colegas.",
+          "version_nativa_es": "We hang out with our mates."
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are discussing a professional project with a colleague, balancing formal corporate terms with relaxed everyday expressions.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State that you estimate the report will be ready.",
+        "keywords": [
+          "estimo",
+          "informe"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that you don't care about minor delays.",
+        "keywords": [
+          "da igual",
+          "retrasos"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Propose meeting up tomorrow to finalize details.",
+        "keywords": [
+          "quedar",
+          "mañana"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¿Cómo ves el progreso del informe formal para la dirección?",
+    "turnos_locales": [
+      "Estimamos que todo marcha según el protocolo.",
+      "A mí me da igual si hay pequeños cambios de última hora.",
+      "¿Te viene bien quedar mañana para revisarlo juntos?"
+    ],
+    "ejemplo_nativo": "Estimo que el informe va genial y me da igual corregir pequeños detalles mañana al quedar.",
+    "ejemplo_nativo_es": "I figure the report is going great and I don't mind fixing small details tomorrow when we meet up."
+  },
+  "nodos": [
+    {
+      "id": "es-u58-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u58-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u58-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u58-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u58-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are discussing a professional project with a colleague, balancing formal corporate terms with relaxed everyday expressions.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State that you estimate the report will be ready.",
+            "keywords": [
+              "estimo",
+              "informe"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that you don't care about minor delays.",
+            "keywords": [
+              "da igual",
+              "retrasos"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Propose meeting up tomorrow to finalize details.",
+            "keywords": [
+              "quedar",
+              "mañana"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¿Cómo ves el progreso del informe formal para la dirección?",
+        "turnos_locales": [
+          "Estimamos que todo marcha según el protocolo.",
+          "A mí me da igual si hay pequeños cambios de última hora.",
+          "¿Te viene bien quedar mañana para revisarlo juntos?"
+        ],
+        "ejemplo_nativo": "Estimo que el informe va genial y me da igual corregir pequeños detalles mañana al quedar.",
+        "ejemplo_nativo_es": "I figure the report is going great and I don't mind fixing small details tomorrow when we meet up."
+      }
+    }
+  ],
+  "transformaciones": []
+}

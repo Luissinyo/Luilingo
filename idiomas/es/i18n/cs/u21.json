@@ -1,0 +1,409 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Lekce 21: Zdraví, části těla a v lékárně",
+  "descripcion": "Mluvte o fyzických příznacích, bolestech těla a vyžádejte si základní položky v lékárně.",
+  "teoria": {
+    "regla_clave": "Používejte sloveso 'doler' s nepřímými zájmeny (me, te, le) k vyjádření lokalizované bolesti. Podstatné jméno, které bolest pociťuje, určuje, zda je jednotného čísla ('duele') nebo množného čísla ('duelen'). K popisu celkového fyzického stavu používejte zvratná slovesa jako 'sentirse'.",
+    "reglas_bloque": [
+      {
+        "titulo": "Vyjádření bolesti pomocí 'doler'",
+        "formula": "Zájmeno (me/te/le) + duele/duelen + část těla",
+        "ejemplos": [
+          "Me duele la cabeza. (Bolí mě hlava.)",
+          "Me duelen los ojos. (Bolí mě oči.)"
+        ],
+        "excepcion": "Použijte 'duele' pro podstatná jména v jednotném čísle a 'duelen' pro množné číslo."
+      },
+      {
+        "titulo": "Popis pocitů pomocí 'sentirse'",
+        "formula": "Zvratné zájmeno (me/te/se) + siento/sientes/siente + přídavné jméno",
+        "ejemplos": [
+          "Me siento muy mal hoy. (Dnes se cítím velmi špatně.)",
+          "Te sientes cansado. (Cítíš se unavený.)"
+        ],
+        "excepcion": "Sloveso s kmenovou změnou: e -> ie v přítomných tvarech kromě nosotros/vosotros."
+      },
+      {
+        "titulo": "Požadavky v lékárně a zotavení",
+        "formula": "Necesito / Quiero + podstatné jméno nebo infinitiv + para descansar",
+        "ejemplos": [
+          "Necesito una receta para esto. (Potřebuji na to předpis.)",
+          "Debes descansar en casa. (Musíš odpočívat doma.)"
+        ],
+        "excepcion": ""
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "Označuje aktuální časové období"
+      },
+      {
+        "funcion": "Přidává odpovídající informace"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "bolest / bolet",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "My back hurts when lifting weight."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Your head hurts because of the noise."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "His stomach hurts after eating."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "Our whole body hurts today."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "The children's throats hurt."
+        }
+      ]
+    },
+    {
+      "traduccion": "cítit se",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "I feel dizzy in the morning."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "You feel weak without eating breakfast."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "She feels better with this medicine."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "We feel tired after the trip."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "They feel bad because of the flu."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "hlava",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My head hurts a lot.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "krk / hrdlo",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "My throat is dry.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "žaludek",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I feel a pain in my stomach.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "horečka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I have a high fever tonight.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "kašel",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "A dry cough bothers me.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "závratě / omámený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "I am dizzy from the heat.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "pilulka / tableta",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I take a pill for the pain.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "/hæˈræ.bi/ sirup",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I drink this cough syrup.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "lék na bolest",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I buy a mild painkiller.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "vitamin",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I take vitamin for energy.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "obvaz",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I use an elastic bandage.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "krabička na léky",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I organize my pills in the pill box.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "příznak",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "I describe each symptom calmly.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "zotavit se",
+      "categoria": "Sloveso",
+      "ejemplo_es": "I want to recover my health."
+    }
+  ],
+  "glosario_extra": {
+    "dolor": {
+      "traduccion": "bolest"
+    },
+    "médico": {
+      "traduccion": "lékař"
+    }
+  },
+  "frases": [
+    {
+      "es": "My head hurts a lot today.",
+      "es_alt": [
+        "I have a severe headache today."
+      ],
+      "nota": "Vyjádření bolesti hlavy",
+      "nativa_es": "I have a terrible headache."
+    },
+    {
+      "es": "My throat hurts as well.",
+      "es_alt": [
+        "My throat hurts too."
+      ],
+      "nota": "Přidání dalšího příznaku"
+    },
+    {
+      "es": "I feel a fever and I have a cough.",
+      "es_alt": [
+        "I have a fever and a cough."
+      ],
+      "nota": "Kombinování příznaků"
+    },
+    {
+      "es": "I am very tired and dizzy.",
+      "es_alt": [
+        "I feel very tired and dizzy."
+      ],
+      "nota": "Popis fyzického stavu",
+      "nativa_es": "I feel super dizzy."
+    },
+    {
+      "es": "My stomach hurts now.",
+      "es_alt": [
+        "My stomach aches now."
+      ],
+      "nota": "Vyjádření bolesti žaludku"
+    },
+    {
+      "es": "I am looking for a pharmacy near here.",
+      "es_alt": [
+        "I'm looking for a pharmacy nearby."
+      ],
+      "nota": "Hledání lékárny",
+      "nativa_es": "I'm looking for a pharmacy around here."
+    },
+    {
+      "es": "I need a pill for the pain.",
+      "es_alt": [
+        "I need a painkiller."
+      ],
+      "nota": "Žádost o léky"
+    },
+    {
+      "es": "This syrup is for the cough.",
+      "es_alt": [
+        "This is cough syrup."
+      ],
+      "nota": "Určení účelu léků"
+    },
+    {
+      "es": "I don't have a medical prescription for this.",
+      "es_alt": [
+        "I lack a prescription for this."
+      ],
+      "nota": "Vysvětlení absence předpisu"
+    },
+    {
+      "es": "I buy a painkiller and a bandage.",
+      "es_alt": [
+        "I'm buying a painkiller and a bandage."
+      ],
+      "nota": "Nákup základních potřeb"
+    },
+    {
+      "es": "You must rest at home today.",
+      "es_alt": [
+        "You should rest at home today."
+      ],
+      "nota": "Udílení zdravotních rad",
+      "nativa_es": "Stay home resting."
+    },
+    {
+      "es": "I organize my pills in the pill box.",
+      "es_alt": [
+        "I arrange my pills in the pill organizer."
+      ],
+      "nota": "Denní rutina s léky"
+    },
+    {
+      "es": "Each symptom is very important.",
+      "es_alt": [
+        "Every symptom matters a lot."
+      ],
+      "nota": "Mluvení o příznacích"
+    },
+    {
+      "es": "It is an urgent case for the doctor.",
+      "es_alt": [
+        "This is an urgent case for the doctor."
+      ],
+      "nota": "Urgentní lékařský odkaz"
+    },
+    {
+      "es": "I feel sick but I want to recover.",
+      "es_alt": [
+        "I feel ill but I want to get better."
+      ],
+      "nota": "Vyjádření naděje na zotavení",
+      "nativa_es": "I'm a bit sick but I want to heal."
+    },
+    {
+      "es": "I take this vitamin for energy.",
+      "es_alt": [
+        "I'm taking this vitamin for energy."
+      ],
+      "nota": "Udržování zdraví"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časujte pro 'yo' ('já')",
+      "solucion_es": "My head hurts today.",
+      "nota_gramatical": "Použijte nepřímé zájmeno 'me' se slovesem 'duele'."
+    },
+    {
+      "prompt": "Časujte pro 'tú' ('ty')",
+      "solucion_es": "Your stomach hurts.",
+      "nota_gramatical": "Použijte nepřímé zájmeno 'te' se slovesem 'duele'."
+    },
+    {
+      "prompt": "Časujte pro 'yo' ('já')",
+      "solucion_es": "I feel very tired.",
+      "nota_gramatical": "Zvratné sloveso 'sentirse' přibírá 'me' pro yo."
+    },
+    {
+      "prompt": "Časujte pro 'tú' ('ty')",
+      "solucion_es": "You feel dizzy.",
+      "nota_gramatical": "Zvratné sloveso 'sentirse' přibírá 'te' pro tú."
+    },
+    {
+      "prompt": "Časujte v infinitivu pro 'descansar' ('odpočívat')",
+      "solucion_es": "You must rest at home.",
+      "nota_gramatical": "Modální slovesa jsou následována v infinitivním tvaru."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte na množné číslo části těla: cabeza -> cabezas (množné číslo)",
+      "solucion_es": "My heads hurt.",
+      "nota_gramatical": "Když je podstatné jméno v podmětu v množném čísle, 'duele' se změní na 'duelen'.",
+      "version_nativa_es": "My heads hurt."
+    },
+    {
+      "etiqueta": "Jednotné číslo → Množné číslo",
+      "orden": "Změňte zájmeno v podmětu na množné číslo: yo -> nosotros",
+      "solucion_es": "We feel tired.",
+      "nota_gramatical": "Zvratné zájmeno 'nos' a tvar slovesa 'sentimos' pro nosotros.",
+      "version_nativa_es": "We feel tired."
+    },
+    {
+      "etiqueta": "Kladná věta → Záporná věta",
+      "orden": "Udělejte větu zápornou",
+      "solucion_es": "I don't have a fever.",
+      "nota_gramatical": "Umístěte 'no' před časované sloveso.",
+      "version_nativa_es": "I don't have any fever at all."
+    },
+    {
+      "etiqueta": "1. osoba → 2. osoba",
+      "orden": "Změňte na 2. osobu jednotného čísla (tú)",
+      "solucion_es": "You look for a pharmacy.",
+      "nota_gramatical": "Koncovka slovesa na -ar pro tú je -as.",
+      "version_nativa_es": "You look for a pharmacy."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "My head hurts",
+          "pista_es": "Použijte 'duele' (jednotná hlava)"
+        },
+        {
+          "prompt_es": "Your head hurts",
+          "pista_es": "Změňte zájmeno na 'te'"
+        },
+        {
+          "prompt_es": "I feel tired",
+          "pista_es": "Použijte 'sentirse' -> 'me siento'"
+        },
+        {
+          "prompt_es": "You feel tired",
+          "pista_es": "Změňte na 'te sientes'"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You visit a pharmacy to buy medication for a headache and a cold.",
+    "ejemplo_nativo_es": "Good morning, my head hurts and I have a cough. I need a pill and a syrup, please.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Pozdravte lékárníka a uveďte svůj příznak."
+      },
+      {
+        "id": "m2",
+        "texto": "Požádejte o pilulku nebo sirup proti kašli."
+      },
+      {
+        "id": "m3",
+        "texto": "Poděkujte lékárníkovi a zmiňte se o odpočinku."
+      }
+    ]
+  }
+}

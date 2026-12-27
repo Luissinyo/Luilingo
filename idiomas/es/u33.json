@@ -1,0 +1,787 @@
+{
+  "id": "es-u33",
+  "etapa_num": 3,
+  "etapa_titulo": "Phase 3: Verb Tenses & Storytelling",
+  "etapa_titulo_i18n": {
+    "es": "Fase 3: Tiempos Verbales y Relatos",
+    "en": "Phase 3: Verb Tenses & Storytelling",
+    "fr": "Phase 3 : Temps verbaux et récits",
+    "cs": "Fáze 3: Slovesné časy a vyprávění"
+  },
+  "titulo": "Unit 33: Simple Past: Pretérito Indefinido (Regular)",
+  "titulo_i18n": {
+    "en": "Unit 33: Simple Past: Pretérito Indefinido (Regular)",
+    "es": "Unidad 33: Pasado Simple: Pretérito Indefinido (Regular)",
+    "fr": "Unité 33 : Passé simple : Pretérito Indefinido (Régulier)",
+    "cs": "Jednotka 33: Minulý čas: Pretérito Indefinido (Pravidelná slovesa)"
+  },
+  "descripcion": "Master regular Spanish past tense endings and narrate completed past events.",
+  "descripcion_i18n": {
+    "en": "Master regular Spanish past tense endings and narrate completed past events.",
+    "es": "Domina las terminaciones regulares del pasado y narra eventos completados.",
+    "fr": "Maîtrisez les terminaisons régulières du passé pour raconter des actions finies.",
+    "cs": "Osvojte si koncovky pravidelného minulého času a vyprávějte o minulých událostech."
+  },
+  "color": "#3b82f6",
+  "teoria": {
+    "regla_clave": "The pretérito indefinido narrates actions completed at a specific point in the past. Regular -ar verbs take endings with written accents on 'yo' (-é) and 'él/ella' (-ó), while regular -er and -ir verbs share identical endings (-í, -iste, -ió, -imos, -isteis, -ieron).",
+    "reglas_bloque": [
+      {
+        "bloque": 1,
+        "titulo": "Regular -AR Pretérito Endings",
+        "formula": "Stem + -é / -aste / -ó / -amos / -asteis / -aron",
+        "ejemplos": [
+          "Ayer hablé con María. (Yesterday I spoke with María.)",
+          "¿Visitaste el museo? (Did you visit the museum?)"
+        ],
+        "excepcion": "Notice the mandatory written accent marks on 'yo' (-é) and 'él/ella' (-ó)."
+      },
+      {
+        "bloque": 2,
+        "titulo": "Regular -ER and -IR Past Endings",
+        "formula": "Stem + -í / -iste / -ió / -imos / -isteis / -ieron",
+        "ejemplos": [
+          "Ayer comí pescado. (Yesterday I ate fish.)",
+          "Ella respondió al mensaje. (She answered the message.)"
+        ],
+        "excepcion": "Both -er and -ir verbs use the exact same set of endings in this tense."
+      },
+      {
+        "bloque": 3,
+        "titulo": "Past Time Anchors & Storytelling",
+        "formula": "Time Anchor (Ayer / Anoche / Por fin) + Verb (Indefinido)",
+        "ejemplos": [
+          "Por fin escribí el informe. (Finally I wrote the report.)",
+          "Hace dos días recibí el paquete. (Two days ago I received the package.)"
+        ],
+        "excepcion": "Time markers can be placed naturally at the start or the end of the sentence."
+      }
+    ],
+    "conectores": [
+      {
+        "palabra": "ayer",
+        "funcion": "marks an action completed yesterday",
+        "uso": "Ayer hablé con mi jefe."
+      },
+      {
+        "palabra": "anoche",
+        "funcion": "marks an action completed last night",
+        "uso": "Anoche cené con unos amigos."
+      },
+      {
+        "palabra": "por fin",
+        "funcion": "expresses culmination or final completion",
+        "uso": "Por fin terminé la tarea."
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "infinitivo": "hablar",
+      "traduccion": "to speak / to talk",
+      "tiempo": "Pretérito Indefinido",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "hablé",
+          "ejemplo": "Hablé con el cliente.",
+          "ejemplo_es": "I spoke with the client."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "hablaste",
+          "ejemplo": "Hablaste con el cliente.",
+          "ejemplo_es": "You spoke with the client."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "habló",
+          "ejemplo": "Habló con el cliente.",
+          "ejemplo_es": "He/she spoke with the client."
+        },
+        {
+          "persona": "nosotros/nosotras (we)",
+          "forma": "hablamos",
+          "ejemplo": "Hablamos con el cliente.",
+          "ejemplo_es": "We spoke with the client."
+        },
+        {
+          "persona": "vosotros/vosotras (you all)",
+          "forma": "hablasteis",
+          "ejemplo": "Hablasteis con el cliente.",
+          "ejemplo_es": "You all spoke with the client."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "hablaron",
+          "ejemplo": "Hablaron con el cliente.",
+          "ejemplo_es": "They spoke with the client."
+        }
+      ]
+    },
+    {
+      "infinitivo": "comer",
+      "traduccion": "to eat",
+      "tiempo": "Pretérito Indefinido",
+      "formas": [
+        {
+          "persona": "yo (I)",
+          "forma": "comí",
+          "ejemplo": "Comí en el restaurante.",
+          "ejemplo_es": "I ate at the restaurant."
+        },
+        {
+          "persona": "tú (you)",
+          "forma": "comiste",
+          "ejemplo": "Comiste en el restaurante.",
+          "ejemplo_es": "You ate at the restaurant."
+        },
+        {
+          "persona": "él/ella (he/she)",
+          "forma": "comió",
+          "ejemplo": "Comió en el restaurante.",
+          "ejemplo_es": "He/she ate at the restaurant."
+        },
+        {
+          "persona": "nosotros/nosotras (we)",
+          "forma": "comimos",
+          "ejemplo": "Comimos en el restaurante.",
+          "ejemplo_es": "We ate at the restaurant."
+        },
+        {
+          "persona": "vosotros/vosotras (you all)",
+          "forma": "comisteis",
+          "ejemplo": "Comisteis en el restaurante.",
+          "ejemplo_es": "You all ate at the restaurant."
+        },
+        {
+          "persona": "ellos/ellas (they)",
+          "forma": "comieron",
+          "ejemplo": "Comieron en el restaurante.",
+          "ejemplo_es": "They ate at the restaurant."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "palabra": "anoche",
+      "traduccion": "last night",
+      "ipa": "/aˈno.tʃe/",
+      "aprox": "ah-NOH-cheh",
+      "categoria": "Conector",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Anoche dormí ocho horas.",
+      "ejemplo_es": "Last night I slept eight hours."
+    },
+    {
+      "palabra": "la semana pasada",
+      "traduccion": "last week",
+      "ipa": "/la seˈma.na paˈsa.ða/",
+      "aprox": "lah seh-MAH-nah pah-SAH-thah",
+      "categoria": "Expresión",
+      "genero": "f",
+      "plural": "",
+      "ejemplo": "Estuve ocupado la semana pasada.",
+      "ejemplo_es": "I was busy last week."
+    },
+    {
+      "palabra": "cenar",
+      "traduccion": "to have dinner",
+      "ipa": "/θeˈnaɾ/",
+      "aprox": "theh-NAHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Prefiero cenar temprano hoy.",
+      "ejemplo_es": "I prefer to have dinner early today."
+    },
+    {
+      "palabra": "el descanso",
+      "traduccion": "the break / rest",
+      "ipa": "/el desˈkan.so/",
+      "aprox": "ehl dehs-KAHN-soh",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "los descansos",
+      "ejemplo": "El descanso fue muy corto.",
+      "ejemplo_es": "The break was very short."
+    },
+    {
+      "palabra": "hace dos días",
+      "traduccion": "two days ago",
+      "ipa": "/ˈa.θe ðoz ˈði.as/",
+      "aprox": "AH-theh thohz THEE-ahs",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Llegó un paquete hace dos días.",
+      "ejemplo_es": "A parcel arrived two days ago."
+    },
+    {
+      "palabra": "el mes pasado",
+      "traduccion": "last month",
+      "ipa": "/el mes paˈsa.ðo/",
+      "aprox": "ehl mehs pah-SAH-thoh",
+      "categoria": "Expresión",
+      "genero": "m",
+      "plural": "",
+      "ejemplo": "Empecé el curso el mes pasado.",
+      "ejemplo_es": "I started the course last month."
+    },
+    {
+      "palabra": "aprender",
+      "traduccion": "to learn",
+      "ipa": "/a.pɾenˈdeɾ/",
+      "aprox": "ah-prehn-DEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Quiero aprender nuevas palabras.",
+      "ejemplo_es": "I want to learn new words."
+    },
+    {
+      "palabra": "responder",
+      "traduccion": "to answer / to reply",
+      "ipa": "/res.ponˈdeɾ/",
+      "aprox": "rrehs-pohn-DEHR",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Debo responder a todos los mensajes.",
+      "ejemplo_es": "I must answer all the messages."
+    },
+    {
+      "palabra": "el correo",
+      "traduccion": "the email / mail",
+      "ipa": "/el koˈre.o/",
+      "aprox": "ehl koh-RREH-oh",
+      "categoria": "Sustantivo",
+      "genero": "m",
+      "plural": "los correos",
+      "ejemplo": "Revisé el correo por la mañana.",
+      "ejemplo_es": "I checked the email in the morning."
+    },
+    {
+      "palabra": "la receta",
+      "traduccion": "the recipe",
+      "ipa": "/la reˈθe.ta/",
+      "aprox": "lah rreh-THEH-tah",
+      "categoria": "Sustantivo",
+      "genero": "f",
+      "plural": "las recetas",
+      "ejemplo": "Esta es la receta de mi madre.",
+      "ejemplo_es": "This is my mother's recipe."
+    },
+    {
+      "palabra": "completo",
+      "traduccion": "complete / full",
+      "ipa": "/komˈple.to/",
+      "aprox": "kohm-PLEH-toh",
+      "categoria": "Adjetivo",
+      "genero": "m",
+      "plural": "completos",
+      "ejemplo": "Leí el artículo completo.",
+      "ejemplo_es": "I read the complete article."
+    },
+    {
+      "palabra": "por fin",
+      "traduccion": "finally / at last",
+      "ipa": "/poɾ ˈfin/",
+      "aprox": "pohr FEEN",
+      "categoria": "Expresión",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Por fin terminé todo el trabajo.",
+      "ejemplo_es": "Finally I finished all the work."
+    },
+    {
+      "palabra": "recibir",
+      "traduccion": "to receive",
+      "ipa": "/re.θiˈβiɾ/",
+      "aprox": "rreh-thee-BEER",
+      "categoria": "Verbo",
+      "genero": "",
+      "plural": "",
+      "ejemplo": "Espero recibir una llamada hoy.",
+      "ejemplo_es": "I hope to receive a call today."
+    }
+  ],
+  "glosario_extra": {
+    "durante": {
+      "traduccion": "during",
+      "ipa": "/duˈɾan.te/",
+      "aprox": "doo-RAHN-teh"
+    },
+    "preparar": {
+      "traduccion": "to prepare / to make",
+      "ipa": "/pɾe.paˈɾaɾ/",
+      "aprox": "preh-pah-RAHR"
+    },
+    "carta": {
+      "traduccion": "letter",
+      "ipa": "/ˈkaɾ.ta/",
+      "aprox": "KAHR-tah"
+    },
+    "oficial": {
+      "traduccion": "official",
+      "ipa": "/o.fiˈθjal/",
+      "aprox": "oh-fee-THYAHL"
+    },
+    "jefe": {
+      "traduccion": "boss",
+      "ipa": "/ˈxe.fe/",
+      "aprox": "KHEH-feh"
+    }
+  },
+  "frases": [
+    {
+      "bloque": 1,
+      "objetivo": "Ayer visité el museo con Laura.",
+      "es": "Yesterday I visited the museum with Laura.",
+      "es_alt": [
+        "I visited the museum yesterday with Laura."
+      ],
+      "nota": "Regular -ar verb 'visitar' takes '-é' for 'yo' in pretérito indefinido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Anoche cené en casa.",
+      "es": "Last night I had dinner at home.",
+      "es_alt": [
+        "I had dinner at home last night."
+      ],
+      "nota": "The subject pronoun 'yo' is naturally omitted.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "¿Visitaste el museo la semana pasada?",
+      "es": "Did you visit the museum last week?",
+      "es_alt": [
+        "Did you go to the museum last week?"
+      ],
+      "nota": "Questions in Spanish often invert word order or simply raise intonation.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "Ayer hablé con María durante el descanso.",
+      "es": "Yesterday I spoke with María during the break.",
+      "es_alt": [
+        "I talked to María yesterday during the break."
+      ],
+      "nota": "'Hablé' bears a written accent on the final 'e'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 1,
+      "objetivo": "La semana pasada visitamos a unos amigos.",
+      "es": "Last week we visited some friends.",
+      "es_alt": [
+        "We visited some friends last week."
+      ],
+      "nota": "'Visitamos' looks identical in present and indefinido; context provides the tense.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hace dos días aprendí una palabra nueva.",
+      "es": "Two days ago I learned a new word.",
+      "es_alt": [
+        "I learned a new word two days ago."
+      ],
+      "nota": "'Hace dos días' functions as a completed past time marker.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "El mes pasado respondiste al correo.",
+      "es": "Last month you replied to the email.",
+      "es_alt": [
+        "You answered the email last month."
+      ],
+      "nota": "Regular -er verb 'responder' takes '-iste' for 'tú'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Ayer comí el menú completo.",
+      "es": "Yesterday I ate the full menu.",
+      "es_alt": [
+        "I ate the complete set menu yesterday."
+      ],
+      "nota": "'Comí' ends with accented '-í' for the 'yo' form.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Hace dos días preparé una receta nueva.",
+      "es": "Two days ago I prepared a new recipe.",
+      "es_alt": [
+        "I cooked a new recipe two days ago."
+      ],
+      "nota": "Adjectives like 'nueva' follow the noun and match gender.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 2,
+      "objetivo": "Anoche respondí a tu correo.",
+      "es": "Last night I answered your email.",
+      "es_alt": [
+        "I replied to your email last night."
+      ],
+      "nota": "In Spain, 'responder al correo' commonly uses the preposition 'a'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por fin escribí el informe ayer.",
+      "es": "At last I wrote the report yesterday.",
+      "es_alt": [
+        "Finally I wrote the report yesterday."
+      ],
+      "nota": "Regular -ir verbs also take '-í' in the 'yo' indefinido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Ayer recibí una carta importante.",
+      "es": "Yesterday I received an important letter.",
+      "es_alt": [
+        "I got an important letter yesterday."
+      ],
+      "nota": "'Recibí' is regular in the pretérito indefinido.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "¿Abriste la ventana durante la reunión?",
+      "es": "Did you open the window during the meeting?",
+      "es_alt": [
+        "Did you open the window in the meeting?"
+      ],
+      "nota": "Notice the '-iste' ending for 'tú' with -ir verbs.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "La semana pasada escribimos un informe completo.",
+      "es": "Last week we wrote a complete report.",
+      "es_alt": [
+        "We wrote a full report last week."
+      ],
+      "nota": "'Escribimos' takes the '-imos' ending for 'nosotros'.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Por fin recibimos el correo oficial.",
+      "es": "Finally we received the official email.",
+      "es_alt": [
+        "At last we got the official email."
+      ],
+      "nota": "'Por fin' adds expressive completion to the narration.",
+      "nativa": "",
+      "nativa_es": ""
+    },
+    {
+      "bloque": 3,
+      "objetivo": "Anoche los jefes abrieron la reunión.",
+      "es": "Last night the bosses opened the meeting.",
+      "es_alt": [
+        "Last night the managers opened the meeting."
+      ],
+      "nota": "Third-person plural ending for -ir verbs is '-ieron'.",
+      "nativa": "",
+      "nativa_es": ""
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Conjugate 'hablar' for 'yo' ('I spoke')",
+      "frase_con_hueco": "Ayer yo ___ con el director.",
+      "infinitivo": "hablar",
+      "palabra_objetivo": "hablé",
+      "solucion": "Ayer yo hablé con el director.",
+      "solucion_es": "Yesterday I spoke with the director.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -ar verbs take '-é' for the first person singular in the indefinido."
+    },
+    {
+      "prompt": "Conjugate 'comer' for 'tú' ('you ate')",
+      "frase_con_hueco": "Anoche tú ___ en un buen restaurante.",
+      "infinitivo": "comer",
+      "palabra_objetivo": "comiste",
+      "solucion": "Anoche tú comiste en un buen restaurante.",
+      "solucion_es": "Last night you ate at a good restaurant.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Regular -er verbs take '-iste' for 'tú' without written accents."
+    },
+    {
+      "prompt": "Conjugate 'visitar' for 'nosotros' ('we visited')",
+      "frase_con_hueco": "La semana pasada nosotros ___ el museo.",
+      "infinitivo": "visitar",
+      "palabra_objetivo": "visitamos",
+      "solucion": "La semana pasada nosotros visitamos el museo.",
+      "solucion_es": "Last week we visited the museum.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "The 'nosotros' form for -ar verbs matches the present tense form."
+    },
+    {
+      "prompt": "Conjugate 'escribir' for 'él' ('he wrote')",
+      "frase_con_hueco": "Hace dos días él ___ un mensaje.",
+      "infinitivo": "escribir",
+      "palabra_objetivo": "escribió",
+      "solucion": "Hace dos días él escribió un mensaje.",
+      "solucion_es": "Two days ago he wrote a message.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "The third-person singular of regular -ir verbs ends in '-ió' with an accent."
+    },
+    {
+      "prompt": "Conjugate 'abrir' for 'vosotros' ('you all opened')",
+      "frase_con_hueco": "Ayer vosotros ___ la tienda.",
+      "infinitivo": "abrir",
+      "palabra_objetivo": "abristeis",
+      "solucion": "Ayer vosotros abristeis la tienda.",
+      "solucion_es": "Yesterday you all opened the shop.",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Peninsular Spanish 'vosotros' takes '-isteis' for -ir verbs."
+    }
+  ],
+  "transformaciones": [
+    {
+      "base": "Hoy hablo con mi hermano.",
+      "orden": "Change to simple past using 'Ayer'",
+      "etiqueta": "Presente → Indefinido",
+      "solucion": "Ayer hablé con mi hermano.",
+      "solucion_es": "Yesterday I spoke with my brother.",
+      "soluciones_alternativas": [
+        "Hablé con mi hermano ayer."
+      ],
+      "nota_gramatical": "Change the present 'hablo' to the pretérito indefinido 'hablé'.",
+      "version_nativa": "Ayer hablé con mi hermano.",
+      "version_nativa_es": "Yesterday I spoke with my brother."
+    },
+    {
+      "base": "Comemos en este restaurante.",
+      "orden": "Change to simple past using 'Anoche'",
+      "etiqueta": "Presente → Indefinido",
+      "solucion": "Anoche comimos en este restaurante.",
+      "solucion_es": "Last night we ate in this restaurant.",
+      "soluciones_alternativas": [
+        "Comimos en este restaurante anoche."
+      ],
+      "nota_gramatical": "For regular -er verbs, 'comemos' in present becomes 'comimos' in the past.",
+      "version_nativa": "Anoche comimos en este restaurante.",
+      "version_nativa_es": "Last night we ate in this restaurant."
+    },
+    {
+      "base": "Recibí el correo ayer.",
+      "orden": "Make the sentence negative",
+      "etiqueta": "Afirmativo → Negativo",
+      "solucion": "No recibí el correo ayer.",
+      "solucion_es": "I did not receive the email yesterday.",
+      "soluciones_alternativas": [
+        "Ayer no recibí el correo."
+      ],
+      "nota_gramatical": "Place 'no' directly before the conjugated past verb.",
+      "version_nativa": "No recibí el correo ayer.",
+      "version_nativa_es": "I did not receive the email yesterday."
+    },
+    {
+      "base": "Escribiste el informe la semana pasada.",
+      "orden": "Turn into a question",
+      "etiqueta": "Declarativa → Interrogativa",
+      "solucion": "¿Escribiste el informe la semana pasada?",
+      "solucion_es": "Did you write the report last week?",
+      "soluciones_alternativas": [],
+      "nota_gramatical": "Add inverted and standard question marks (¿ ?).",
+      "version_nativa": "¿Escribiste el informe la semana pasada?",
+      "version_nativa_es": "Did you write the report last week?"
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Verb sprint — change the person in pretérito indefinido (escribir):",
+      "pasos": [
+        {
+          "prompt_es": "I wrote",
+          "pista_es": "yo form (-í)",
+          "solucion": "Escribí",
+          "soluciones_alternativas": [
+            "Yo escribí"
+          ],
+          "version_nativa": "Escribí",
+          "version_nativa_es": "I wrote"
+        },
+        {
+          "prompt_es": "You wrote",
+          "pista_es": "tú form (-iste)",
+          "solucion": "Escribiste",
+          "soluciones_alternativas": [
+            "Tú escribiste"
+          ],
+          "version_nativa": "Escribiste",
+          "version_nativa_es": "You wrote"
+        },
+        {
+          "prompt_es": "He wrote",
+          "pista_es": "él form (-ió)",
+          "solucion": "Escribió",
+          "soluciones_alternativas": [
+            "Él escribió"
+          ],
+          "version_nativa": "Escribió",
+          "version_nativa_es": "He wrote"
+        },
+        {
+          "prompt_es": "We wrote",
+          "pista_es": "nosotros form (-imos)",
+          "solucion": "Escribimos",
+          "soluciones_alternativas": [
+            "Nosotros escribimos"
+          ],
+          "version_nativa": "Escribimos",
+          "version_nativa_es": "We wrote"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "You are catching up with a colleague on Monday morning about what you completed recently.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "State what you visited or did yesterday using past tense",
+        "keywords": [
+          "ayer",
+          "visité",
+          "museo"
+        ]
+      },
+      {
+        "id": "m2",
+        "texto": "Mention that you replied to or received an email",
+        "keywords": [
+          "respondí",
+          "recibí",
+          "correo"
+        ]
+      },
+      {
+        "id": "m3",
+        "texto": "Ask what they did or if they wrote the report",
+        "keywords": [
+          "escribiste",
+          "informe"
+        ]
+      }
+    ],
+    "pregunta_inicial": "¡Hola! ¿Qué hiciste ayer por la tarde?",
+    "turnos_locales": [
+      "¡Qué bien! Y en cuanto al trabajo, ¿recibiste el correo del director?",
+      "Perfecto. Yo también escribí mi parte anoche durante el descanso.",
+      "¡Genial, trabajo terminado! Que tengas un buen día."
+    ],
+    "ejemplo_nativo": "Ayer visité el museo y luego respondí al correo del director.",
+    "ejemplo_nativo_es": "Yesterday I visited the museum and then I replied to the director's email."
+  },
+  "nodos": [
+    {
+      "id": "es-u33-n1",
+      "titulo": "Bloque 1 · Base",
+      "icono": "🌱",
+      "tipo": "ejercicios",
+      "rol": "bloque_1",
+      "rondas": 3
+    },
+    {
+      "id": "es-u33-n2",
+      "titulo": "Bloque 2 · Estructuras",
+      "icono": "🧩",
+      "tipo": "ejercicios",
+      "rol": "bloque_2",
+      "rondas": 3
+    },
+    {
+      "id": "es-u33-n3",
+      "titulo": "Bloque 3 · Conexión",
+      "icono": "⚡",
+      "tipo": "ejercicios",
+      "rol": "bloque_3",
+      "rondas": 3
+    },
+    {
+      "id": "es-u33-n4",
+      "titulo": "Fluidez y Voz",
+      "icono": "🎧",
+      "tipo": "ejercicios",
+      "rol": "contexto",
+      "rondas": 3
+    },
+    {
+      "id": "es-u33-n5",
+      "titulo": "Charla práctica",
+      "icono": "💬",
+      "tipo": "conversacion",
+      "rol": "conversacion",
+      "rondas": 1,
+      "conversacion": {
+        "contexto_es": "You are catching up with a colleague on Monday morning about what you completed recently.",
+        "misiones": [
+          {
+            "id": "m1",
+            "texto": "State what you visited or did yesterday using past tense",
+            "keywords": [
+              "ayer",
+              "visité",
+              "museo"
+            ]
+          },
+          {
+            "id": "m2",
+            "texto": "Mention that you replied to or received an email",
+            "keywords": [
+              "respondí",
+              "recibí",
+              "correo"
+            ]
+          },
+          {
+            "id": "m3",
+            "texto": "Ask what they did or if they wrote the report",
+            "keywords": [
+              "escribiste",
+              "informe"
+            ]
+          }
+        ],
+        "pregunta_inicial": "¡Hola! ¿Qué hiciste ayer por la tarde?",
+        "turnos_locales": [
+          "¡Qué bien! Y en cuanto al trabajo, ¿recibiste el correo del director?",
+          "Perfecto. Yo también escribí mi parte anoche durante el descanso.",
+          "¡Genial, trabajo terminado! Que tengas un buen día."
+        ],
+        "ejemplo_nativo": "Ayer visité el museo y luego respondí al correo del director.",
+        "ejemplo_nativo_es": "Yesterday I visited the museum and then I replied to the director's email."
+      }
+    }
+  ]
+}
