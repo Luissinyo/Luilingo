@@ -1,0 +1,446 @@
+{
+  "etapa_titulo": "Fáze 2: Rozšíření slovní zásoby a reálný svět",
+  "titulo": "Jednotka 19: Oblečení, barvy a nakupování v obchodech",
+  "descripcion": "Zvládněte kousky oblečení, zářivé barvy, velikosti a přirozené dialekty v obchodě.",
+  "teoria": {
+    "regla_clave": "Při nakupování používejte zvratná slovesa jako 'probarse' (vyzkoušet si) pro zkoušení zboží a dbejte na shodnost barev a podstatných jmen.",
+    "reglas_bloque": [
+      {
+        "titulo": "Oblečení a shoda barev",
+        "formula": "Podstatné jméno + Barevné přídavné jméno (shoda v rodě a čísle)",
+        "ejemplos": [
+          "Quiero comprar una chaqueta roja. (Chci si koupit červenou bundu.)",
+          "Busco unos pantalones azules. (Hledám modré kalhoty.)"
+        ],
+        "excepcion": "Nezměnitelné barvy jako 'rosa' (růžová) nebo 'gris' (šedá) se pro ženský rod nemění."
+      },
+      {
+        "titulo": "Zvratná slovesa pro zkoušení",
+        "formula": "Zájmeno + probarse (změna kmenu e->ie)",
+        "ejemplos": [
+          "Quiero probarme esta chaqueta. (Chci si vyzkoušet tuto bundu.)",
+          "Puedes probarte los zapatos. (Můžeš si vyzkoušet boty.)"
+        ],
+        "excepcion": "Slovesa s kmenovou změnou se v tvaru nosotros/vosotros nemění."
+      },
+      {
+        "titulo": "Transakce v obchodě a slušné dotazy",
+        "formula": "Slovesa jako pagar, cambiar, quedar se pojí s nepřímými předměty",
+        "ejemplos": [
+          "¿Puedo pagar con tarjeta? (Můžu platit kartou?)",
+          "Este vestido me queda bien. (Tyhle šaty mi dobře sedí.)"
+        ],
+        "excepcion": "Používejte 'quedar' se zájmeny nepřímého předmětu (me, te, le, nos)."
+      }
+    ],
+    "conectores": [
+      {
+        "funcion": "značka pro zdvořilou žádost"
+      },
+      {
+        "funcion": "přidání položek"
+      }
+    ]
+  },
+  "verbos": [
+    {
+      "traduccion": "vyzkoušet si",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Zkouším si bundu."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Zkoušíš si bundu."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "Zkouší si bundu."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "Zkoušíme si bundu."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "Zkouší si bundu."
+        }
+      ]
+    },
+    {
+      "traduccion": "platit",
+      "tiempo": "Přítomný čas",
+      "formas": [
+        {
+          "persona": "yo (já)",
+          "ejemplo_es": "Platím u pokladny."
+        },
+        {
+          "persona": "tú (ty)",
+          "ejemplo_es": "Platíš u pokladny."
+        },
+        {
+          "persona": "él/ella (on/ona)",
+          "ejemplo_es": "Platí u pokladny."
+        },
+        {
+          "persona": "nosotros (my)",
+          "ejemplo_es": "Platíme u pokladny."
+        },
+        {
+          "persona": "ellos (oni)",
+          "ejemplo_es": "Platí u pokladny."
+        }
+      ]
+    }
+  ],
+  "vocabulario": [
+    {
+      "traduccion": "bunda",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kupuji si černou bundu.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "šaty",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Mít na sobě elegantní šaty.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "šála",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Potřebuji měkkou šálu.",
+      "genero": "ženský"
+    },
+    {
+      "traduccion": "svetr",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Hledám vlněný svetr.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "červený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Klobouk je červený.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "modrý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kupuji si modrou sukně.",
+      "genero": "neměnný"
+    },
+    {
+      "traduccion": "vyzkoušet si",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chci si vyzkoušet nový kabát."
+    },
+    {
+      "traduccion": "dobře sedět",
+      "categoria": "Výraz",
+      "ejemplo_es": "Kalhoty by měly dobře sedět."
+    },
+    {
+      "traduccion": "vyměnit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Chystám se vyměnit tuto košili."
+    },
+    {
+      "traduccion": "platit",
+      "categoria": "Sloveso",
+      "ejemplo_es": "Raději platím kartou."
+    },
+    {
+      "traduccion": "hotovost",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Platím v hotovosti.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "sleva",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Dnes je sleva.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "zkušební kabinka",
+      "categoria": "Podstatné jméno",
+      "ejemplo_es": "Kde je zkušební kabinka?",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "zelený",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Zelená blůza je hezká.",
+      "genero": "neměnný"
+    },
+    {
+      "traduccion": "žlutý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Kapesník je žlutý.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "černý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Černá kočka spí na pohovce.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "bílý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Sníh je bílý.",
+      "genero": "mužský"
+    },
+    {
+      "traduccion": "velký",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Tento kabát je velmi velký.",
+      "genero": "neměnný"
+    },
+    {
+      "traduccion": "malý",
+      "categoria": "Přídavné jméno",
+      "ejemplo_es": "Hledám malou velikost.",
+      "genero": "mužský"
+    }
+  ],
+  "glosario_extra": {
+    "sombrero": {
+      "traduccion": "klobouk"
+    },
+    "bolso": {
+      "traduccion": "taška"
+    }
+  },
+  "frases": [
+    {
+      "es": "Kupuji si červenou bundu.",
+      "es_alt": [
+        "Kupuji červenou bundu."
+      ],
+      "nota": "Základní shoda přídavného jména se ženským podstatným jménem.",
+      "nativa_es": "Vezmu si tu červenou bundu."
+    },
+    {
+      "es": "Modré šaty jsou elegantní.",
+      "es_alt": [
+        "Modré šaty vypadají elegantně."
+      ],
+      "nota": "Slovo 'azul' nemění tvar podle rodu.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Hledám černé boty.",
+      "es_alt": [
+        "Hledám černé boty."
+      ],
+      "nota": "Množné číslo u slov 'zapatos' a 'negros'.",
+      "nativa_es": "Poohlížím se po černých botách."
+    },
+    {
+      "es": "Potřebuji měkkou šálu.",
+      "es_alt": [
+        "Vyžaduji měkkou šálu."
+      ],
+      "nota": "Shoda v jednotném čísle ženského rodu.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Žlutý svetr je hezký.",
+      "es_alt": [
+        "Žlutý svetr je pěkný."
+      ],
+      "nota": "Shoda v jednotném čísle mužského rodu.",
+      "nativa_es": ""
+    },
+    {
+      "es": "Chci si vyzkoušet tuto bundu.",
+      "es_alt": [
+        "Chtěl(a) bych si vyzkoušet tuto bundu."
+      ],
+      "nota": "Zvratné zájmeno připojené k infinitivu.",
+      "nativa_es": "Můžu si vyzkoušet tuto bundu?"
+    },
+    {
+      "es": "Kde je zkušební kabinka?",
+      "es_alt": [
+        "Kde se nachází zkušební kabinka?"
+      ],
+      "nota": "Přímý dotaz na místo v obchodech.",
+      "nativa_es": "Mohl(a) byste mi říct, kde je zkušební kabinka?"
+    },
+    {
+      "es": "Tento kabát je velmi velký.",
+      "es_alt": [
+        "Tento kabát je až moc velký."
+      ],
+      "nota": "Ukazovací zájmeno 'este' s podstatným jménem mužského rodu.",
+      "nativa_es": "Tento kabát na mně působí obrovsky."
+    },
+    {
+      "es": "Hledám malou velikost.",
+      "es_alt": [
+        "Hledám malou velikost."
+      ],
+      "nota": "Použití členu 'un' před podstatným jménem mužského rodu v jednotném čísle.",
+      "nativa_es": "Hledám menší velikost."
+    },
+    {
+      "es": "Zelené šaty mi dobře sedí.",
+      "es_alt": [
+        "Zelené šaty mi moc sluší."
+      ],
+      "nota": "Zájmeno nepřímého předmětu 'me' se slovesem 'quedar'.",
+      "nativa_es": "Zelené šaty na mně vypadají skvěle."
+    },
+    {
+      "es": "Chystám se vyměnit tuto košili.",
+      "es_alt": [
+        "Vyměním tuto košili."
+      ],
+      "nota": "Blízká budoucnost pomocí 'ir a + infinitiv'.",
+      "nativa_es": "Přišel/přišla jsem vyměnit tuto košili."
+    },
+    {
+      "es": "Můžu platit kartou?",
+      "es_alt": [
+        "Smím platit kartou?"
+      ],
+      "nota": "Dotaz na způsoby platby.",
+      "nativa_es": "Berete karty?"
+    },
+    {
+      "es": "Dnes raději platím v hotovosti.",
+      "es_alt": [
+        "Dnes bych raději platil(a) v hotovosti."
+      ],
+      "nota": "Vyjádření osobní preference.",
+      "nativa_es": "Platím v hotovosti."
+    },
+    {
+      "es": "Dnes je skvělá sleva.",
+      "es_alt": [
+        "Dnes je tu parádní sleva."
+      ],
+      "nota": "Použití neosobního tvaru 'hay'.",
+      "nativa_es": "Dnes mají slevy."
+    },
+    {
+      "es": "Chci si koupit černé boty.",
+      "es_alt": [
+        "Chtěl(a) bych si koupit černé boty."
+      ],
+      "nota": "Určitý člen s podstatným jménem mužského rodu v množném čísle.",
+      "nativa_es": "Vezmu si ty černé boty."
+    },
+    {
+      "es": "Máte tuto bílou bundu?",
+      "es_alt": [
+        "Sehnal(a) byste tuto bílou bundu?"
+      ],
+      "nota": "Formální zdvořilá otázka pomocí 'tiene'.",
+      "nativa_es": "Neměli byste náhodou tuto bundu v bílé barvě?"
+    }
+  ],
+  "ejercicios_verbo": [
+    {
+      "prompt": "Časuj pro yo ('já zkouším')",
+      "solucion_es": "Zkouším si v obchodě červenou bundu.",
+      "nota_gramatical": "Zvratné zájmeno 'me' předchází časovanému slovesu s kmenovou změnou."
+    },
+    {
+      "prompt": "Časuj pro tú ('ty zkoušíš')",
+      "solucion_es": "Zkoušíš si tento žlutý svetr?",
+      "nota_gramatical": "Zvratné zájmeno 'te' se slovesem 'pruebas'."
+    },
+    {
+      "prompt": "Časuj pro nosotros ('my platíme')",
+      "solucion_es": "Platíme u pokladny v hotovosti.",
+      "nota_gramatical": "Koncovka sloves končících na -ar pro nosotros je -amos."
+    },
+    {
+      "prompt": "Časuj pro él ('on platí')",
+      "solucion_es": "Platí kreditní kartou.",
+      "nota_gramatical": "Koncovka třetí osoby jednotného čísla pro slovesa na -ar je -a."
+    },
+    {
+      "prompt": "Časuj pro yo ('já platím')",
+      "solucion_es": "Platím účet právě teď.",
+      "nota_gramatical": "Koncovka první osoby jednotného čísla pro slovesa na -ar je -o."
+    }
+  ],
+  "transformaciones": [
+    {
+      "etiqueta": "Změna zájmena",
+      "orden": "Změňte z první osoby jednotného čísla na druhou osobu jednotného čísla (tú).",
+      "solucion_es": "Chceš si vyzkoušet tuto bundu.",
+      "nota_gramatical": "Vyčasujte querer na 'quieres' a změňte zvratné zájmeno 'me' na 'te'.",
+      "version_nativa_es": "Chceš si vyzkoušet tuto bundu?"
+    },
+    {
+      "etiqueta": "Jednotné → Množné číslo",
+      "orden": "Převeďte větu do množného čísla (kupujeme červené bundy).",
+      "solucion_es": "Kupujeme nějaké červené bundy.",
+      "nota_gramatical": "Změňte sloveso na 'compramos', člen na 'unas' a podstatná/přídavná jména dejte do množného čísla.",
+      "version_nativa_es": "Bereme si nějaké červené bundy."
+    },
+    {
+      "etiqueta": "Jednotné → Množné číslo",
+      "orden": "Převeďte větu do množného čísla.",
+      "solucion_es": "Modré šaty jsou elegantní.",
+      "nota_gramatical": "Převeďte člen, podstatné jméno, přídavné jméno a sloveso do množného čísla (es -> son)."
+    },
+    {
+      "etiqueta": "Přítomný čas → Blízká budoucnost",
+      "orden": "Změňte na budoucí úmysl pomocí 'ir a + infinitiv' pro yo.",
+      "solucion_es": "Chystám se platit v hotovosti.",
+      "nota_gramatical": "Použijte 'voy a' následované infinitivem 'pagar'.",
+      "version_nativa_es": "Teď hned zaplatím v hotovosti."
+    }
+  ],
+  "rafagas": [
+    {
+      "titulo_rafaga": "Slovesný sprint — pokaždé změňte tvar:",
+      "pasos": [
+        {
+          "prompt_es": "Zkouším si bundu",
+          "pista_es": "probarse (yo)"
+        },
+        {
+          "prompt_es": "Zkoušíš si bundu",
+          "pista_es": "probarse (tú)"
+        },
+        {
+          "prompt_es": "Zkoušíme si bundu",
+          "pista_es": "probarse (nosotros)"
+        },
+        {
+          "prompt_es": "Zkoušejí si bundu",
+          "pista_es": "probarse (ellos)"
+        }
+      ]
+    }
+  ],
+  "conversacion": {
+    "contexto_es": "Nakupujete v obchodě s oblečením, ptáte se na velikost, zkoušíte si bundu a platíte.",
+    "ejemplo_nativo_es": "Dobrý den, hledám červenou bundu a chci si ji vyzkoušet.",
+    "misiones": [
+      {
+        "id": "m1",
+        "texto": "Požádejte o vyzkoušení červené bundy."
+      },
+      {
+        "id": "m2",
+        "texto": "Zeptejte se, kde je zkušební kabinka."
+      },
+      {
+        "id": "m3",
+        "texto": "Uveďte, že chcete platit kartou."
+      }
+    ]
+  }
+}
