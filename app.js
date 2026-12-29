@@ -303,6 +303,13 @@ const UI_STRINGS = {
     talk_action_translating: "Traduciendo...",
     talk_action_notebook: "+ Cuaderno",
     talk_action_srs: "+ Repaso",
+    more_options: "Más opciones",
+    talk_correct_on: "Correcciones: ON",
+    talk_correct_off: "Correcciones: OFF",
+    talk_correction_pill: "Sugerencia",
+    talk_saved_nb_label: "✓ Guardado en Cuaderno",
+    talk_saved_srs_label: "✓ Ya en Repaso",
+    talk_stt_perm_err: "Permiso de micrófono denegado",
     talk_toast_cleared: "Conversación reiniciada",
     talk_toast_notebook_ok: "Frase guardada en Cuaderno",
     talk_toast_notebook_dup: "Ya estaba en tu Cuaderno",
@@ -620,6 +627,13 @@ const UI_STRINGS = {
     talk_action_translating: "Translating...",
     talk_action_notebook: "+ Notebook",
     talk_action_srs: "+ Review",
+    more_options: "More options",
+    talk_correct_on: "Corrections: ON",
+    talk_correct_off: "Corrections: OFF",
+    talk_correction_pill: "Suggestion",
+    talk_saved_nb_label: "✓ Saved in Notebook",
+    talk_saved_srs_label: "✓ Already in Review",
+    talk_stt_perm_err: "Microphone permission denied",
     talk_toast_cleared: "Conversation cleared",
     talk_toast_notebook_ok: "Phrase saved to Notebook",
     talk_toast_notebook_dup: "Already in your Notebook",
@@ -938,6 +952,13 @@ const UI_STRINGS = {
     talk_action_translating: "Překládám...",
     talk_action_notebook: "+ Zápisník",
     talk_action_srs: "+ Opakování",
+    more_options: "Další možnosti",
+    talk_correct_on: "Opravy: ZAP",
+    talk_correct_off: "Opravy: VYP",
+    talk_correction_pill: "Tip k opravě",
+    talk_saved_nb_label: "✓ Uloženo v Zápisníku",
+    talk_saved_srs_label: "✓ Již v Opakování",
+    talk_stt_perm_err: "Přístup k mikrofonu odepřen",
     talk_toast_cleared: "Konverzace vymazána",
     talk_toast_notebook_ok: "Věta uložena do Zápisníku",
     talk_toast_notebook_dup: "Už je v tvém Zápisníku",
@@ -1255,6 +1276,13 @@ const UI_STRINGS = {
     talk_action_translating: "Traduction...",
     talk_action_notebook: "+ Carnet",
     talk_action_srs: "+ Révision",
+    more_options: "Plus d'options",
+    talk_correct_on: "Corrections : ON",
+    talk_correct_off: "Corrections : OFF",
+    talk_correction_pill: "Suggestion",
+    talk_saved_nb_label: "✓ Dans le Carnet",
+    talk_saved_srs_label: "✓ Déjà en Révision",
+    talk_stt_perm_err: "Accès au micro refusé",
     talk_toast_cleared: "Conversation réinitialisée",
     talk_toast_notebook_ok: "Phrase enregistrée dans le Carnet",
     talk_toast_notebook_dup: "Déjà dans votre Carnet",
@@ -1628,8 +1656,13 @@ const state = {
     scenario: "free",
     level: "auto",
     micMode: "target",
+    correctionsEnabled: localStorage.getItem("lc_talk_corrections") !== "0",
     isLoading: false,
     isRecording: false,
+    manualMicStop: false,
+    micFatalError: false,
+    micRestartAttempts: 0,
+    micRestartTimer: null,
     recognition: null,
     translatingIdx: -1,
     loadedCourseLang: "",
@@ -1772,6 +1805,7 @@ const el = {
   btnImmersionLangTalk: document.getElementById("btn-immersion-lang-talk"),
   talkTargetPill: document.getElementById("talk-target-pill"),
   btnTalkClear: document.getElementById("btn-talk-clear"),
+  btnTalkCorrectToggle: document.getElementById("btn-talk-correct-toggle"),
   talkScenarioSelect: document.getElementById("talk-scenario-select"),
   talkLevelSelect: document.getElementById("talk-level-select"),
   talkMessages: document.getElementById("talk-messages"),
@@ -3629,18 +3663,47 @@ function populateVoiceSelector() {
 }
 
 const TTS_SLOW_RATE = 0.52;
+let activeSpeechBtn = null;
+let activeSpeechToken = 0;
 
-function speakCustom(text, langCode, rate = 0.92) {
+function clearActiveSpeechBtn() {
+  if (activeSpeechBtn) {
+    activeSpeechBtn.classList.remove("is-speaking");
+    activeSpeechBtn.setAttribute("aria-pressed", "false");
+    activeSpeechBtn = null;
+  }
+}
+
+function speakCustom(text, langCode, rate = 0.92, triggerBtn = null) {
   if (!("speechSynthesis" in window) || !text) return;
+  if (triggerBtn && triggerBtn === activeSpeechBtn) {
+    stopAllSpeech();
+    return;
+  }
+  stopAllSpeech();
+  const myToken = ++activeSpeechToken;
+  if (triggerBtn) {
+    activeSpeechBtn = triggerBtn;
+    triggerBtn.classList.add("is-speaking");
+    triggerBtn.setAttribute("aria-pressed", "true");
+  }
   const targetLang = langCode || (state.course ? state.course.idioma_codigo : "en-GB");
   const runSpeak = () => {
+    if (myToken !== activeSpeechToken) return;
     window.speechSynthesis.cancel();
     setTimeout(() => {
+      if (myToken !== activeSpeechToken) return;
       const u = new SpeechSynthesisUtterance(text);
       u.lang = targetLang;
       const voice = getBestVoice(targetLang);
       if (voice) u.voice = voice;
       u.rate = rate;
+      u.onend = () => {
+        if (myToken === activeSpeechToken) clearActiveSpeechBtn();
+      };
+      u.onerror = () => {
+        if (myToken === activeSpeechToken) clearActiveSpeechBtn();
+      };
       window.speechSynthesis.speak(u);
     }, 55);
   };
@@ -3648,15 +3711,43 @@ function speakCustom(text, langCode, rate = 0.92) {
   else runSpeak();
 }
 
-function speakText(text, rate = 1.0) {
+function speakText(text, rate = 1.0, triggerBtn = null) {
   if (state.cantListenMode) return;
-  speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate);
+  speakCustom(text, state.course ? state.course.idioma_codigo : "en-GB", rate, triggerBtn);
 }
 
 function stopAllSpeech() {
+  activeSpeechToken++;
+  clearActiveSpeechBtn();
   try {
     if ("speechSynthesis" in window) window.speechSynthesis.cancel();
   } catch {}
+}
+
+function closeAllActionMenus(exceptMenu = null) {
+  document.querySelectorAll(".action-overflow-menu:not(.hidden)").forEach(menu => {
+    if (menu === exceptMenu) return;
+    menu.classList.add("hidden");
+    const btn = menu.closest(".action-overflow-wrap")?.querySelector(".action-overflow-btn");
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  });
+}
+
+function toggleActionOverflowMenu(btn) {
+  const wrap = btn?.closest(".action-overflow-wrap");
+  const menu = wrap?.querySelector(".action-overflow-menu");
+  if (!menu) return;
+  const willOpen = menu.classList.contains("hidden");
+  closeAllActionMenus(willOpen ? menu : null);
+  menu.classList.toggle("hidden", !willOpen);
+  btn.setAttribute("aria-expanded", willOpen ? "true" : "false");
+  if (willOpen) {
+    menu.classList.remove("align-right");
+    const rect = menu.getBoundingClientRect();
+    if (rect.right > window.innerWidth - 12) {
+      menu.classList.add("align-right");
+    }
+  }
 }
 
 // === NAVEGACIÓN ===
@@ -9151,13 +9242,26 @@ function setupEventListeners() {
   });
 
   document.addEventListener("click", (e) => {
+    const overflowBtn = e.target.closest(".action-overflow-btn");
+    if (overflowBtn) {
+      e.stopPropagation();
+      toggleActionOverflowMenu(overflowBtn);
+      return;
+    }
+    if (!e.target.closest(".action-overflow-wrap")) {
+      closeAllActionMenus();
+    }
     const speakBtn = e.target.closest("[data-speak]");
-    if (speakBtn) { e.stopPropagation(); speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.94); return; }
+    if (speakBtn) { e.stopPropagation(); speakCustom(speakBtn.dataset.speak, speakBtn.dataset.lang, 0.94, speakBtn); return; }
     const speakSlowBtn = e.target.closest("[data-speak-slow]");
-    if (speakSlowBtn) { e.stopPropagation(); speakCustom(speakSlowBtn.dataset.speakSlow, speakSlowBtn.dataset.lang, TTS_SLOW_RATE); return; }
+    if (speakSlowBtn) { e.stopPropagation(); speakCustom(speakSlowBtn.dataset.speakSlow, speakSlowBtn.dataset.lang, TTS_SLOW_RATE, speakSlowBtn); return; }
     const accHeader = e.target.closest(".acc-header");
     if (accHeader) { accHeader.closest(".acc-item")?.classList.toggle("open"); return; }
     hideWordTooltip();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeAllActionMenus();
   });
 
   window.addEventListener("popstate", () => {
@@ -9400,7 +9504,7 @@ function setupEventListeners() {
   el.btnCheckAnswer.addEventListener("click", checkAnswer);
   el.btnPlacementDontKnow?.addEventListener("click", skipInitialPlacementQuestion);
   el.btnNextExercise.addEventListener("click", nextExercise);
-  el.btnPlayNative?.addEventListener("click", () => speakText(el.nativeText.textContent, 0.95));
+  el.btnPlayNative?.addEventListener("click", (e) => speakText(el.nativeText.textContent, 0.95, e.currentTarget));
   el.btnChatMic?.addEventListener("click", toggleChatMic);
   el.btnSendChat.addEventListener("click", handleChatSubmit);
   el.btnFinishNode.addEventListener("click", completeCurrentSession);
@@ -10821,21 +10925,26 @@ function renderWritingResult(resData) {
         </div>
         <p class="write-polished-text" lang="${escapeHtml(courseCode)}">${escapeHtml(resData.polished_version)}</p>
         <div class="write-polished-actions">
-          <button type="button" class="pill-btn" data-write-speak="normal">
+          <button type="button" class="pill-btn" data-write-speak="normal" aria-pressed="false">
             ${icon("speaker", "ui-icon-xs")}<span>${escapeHtml(t("btn_listen"))}</span>
           </button>
-          <button type="button" class="pill-btn" data-write-speak="slow">
+          <button type="button" class="pill-btn" data-write-speak="slow" aria-pressed="false">
             ${icon("slow", "ui-icon-xs")}<span>${escapeHtml(t("btn_slow"))}</span>
           </button>
-          <button type="button" class="pill-btn" data-write-copy="1">
-            ${icon("copy", "ui-icon-xs")}<span>${escapeHtml(t("write_btn_copy"))}</span>
-          </button>
-          <button type="button" class="write-corr-action-btn ${polishedInNb ? "is-saved" : ""}" data-write-polished-nb="1">
-            ${icon(polishedInNb ? "check" : "book", "ui-icon-xs")}<span>${escapeHtml(polishedInNb ? t("write_saved_notebook_badge") : t("write_save_notebook"))}</span>
-          </button>
-          <button type="button" class="write-corr-action-btn ${polishedInSrs ? "is-saved" : ""}" data-write-polished-srs="1">
-            ${icon(polishedInSrs ? "check" : "layers", "ui-icon-xs")}<span>${escapeHtml(polishedInSrs ? t("write_saved_srs_badge") : t("write_send_srs"))}</span>
-          </button>
+          <div class="action-overflow-wrap">
+            <button type="button" class="action-overflow-btn" aria-haspopup="menu" aria-expanded="false" aria-label="${escapeHtml(t("more_options"))}" title="${escapeHtml(t("more_options"))}">⋯</button>
+            <div class="action-overflow-menu hidden" role="menu">
+              <button type="button" class="action-overflow-item" role="menuitem" data-write-copy="1">
+                ${icon("copy", "ui-icon-xs")}<span>${escapeHtml(t("write_btn_copy"))}</span>
+              </button>
+              <button type="button" class="action-overflow-item ${polishedInNb ? "is-saved" : ""}" role="menuitem" data-write-polished-nb="1">
+                ${icon(polishedInNb ? "check" : "book", "ui-icon-xs")}<span>${escapeHtml(polishedInNb ? t("talk_saved_nb_label") : t("write_save_notebook"))}</span>
+              </button>
+              <button type="button" class="action-overflow-item ${polishedInSrs ? "is-saved" : ""}" role="menuitem" data-write-polished-srs="1">
+                ${icon(polishedInSrs ? "check" : "layers", "ui-icon-xs")}<span>${escapeHtml(polishedInSrs ? t("talk_saved_srs_label") : t("write_send_srs"))}</span>
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     `
@@ -10887,23 +10996,26 @@ function renderWritingResult(resData) {
     const btn = e.currentTarget;
     saveWritingCorrectionToNotebook(polishedCorrObj);
     btn.classList.add("is-saved");
-    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_notebook_badge"))}</span>`;
+    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("talk_saved_nb_label"))}</span>`;
+    closeAllActionMenus();
   });
 
   el.writeResultArea.querySelector("[data-write-polished-srs='1']")?.addEventListener("click", (e) => {
     const btn = e.currentTarget;
     sendWritingCorrectionToSRS(polishedCorrObj);
     btn.classList.add("is-saved");
-    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("write_saved_srs_badge"))}</span>`;
+    btn.innerHTML = `${icon("check", "ui-icon-xs")}<span>${escapeHtml(t("talk_saved_srs_label"))}</span>`;
+    closeAllActionMenus();
   });
 
-  el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", () => {
-    speakCustom(resData.polished_version, courseCode, 0.96);
+  el.writeResultArea.querySelector("[data-write-speak='normal']")?.addEventListener("click", (e) => {
+    speakCustom(resData.polished_version, courseCode, 0.96, e.currentTarget);
   });
-  el.writeResultArea.querySelector("[data-write-speak='slow']")?.addEventListener("click", () => {
-    speakCustom(resData.polished_version, courseCode, TTS_SLOW_RATE);
+  el.writeResultArea.querySelector("[data-write-speak='slow']")?.addEventListener("click", (e) => {
+    speakCustom(resData.polished_version, courseCode, TTS_SLOW_RATE, e.currentTarget);
   });
   el.writeResultArea.querySelector("[data-write-copy='1']")?.addEventListener("click", async () => {
+    closeAllActionMenus();
     try {
       await navigator.clipboard.writeText(resData.polished_version);
       showToast(t("write_copied"), "ok", 1600);
@@ -11114,6 +11226,12 @@ function loadTalkHistory(courseLang = getActiveCourseLang()) {
             text: m.text.trim().slice(0, 2000),
             translation: typeof m.translation === "string" ? m.translation.slice(0, 2000) : "",
             showTranslation: Boolean(m.showTranslation && m.translation),
+            correction: (m.correction && typeof m.correction === "object" && (m.correction.corrected || m.correction.tip))
+              ? {
+                  corrected: String(m.correction.corrected || "").trim().slice(0, 600),
+                  tip: String(m.correction.tip || "").trim().slice(0, 400)
+                }
+              : null,
             ts: Number(m.ts) || Date.now()
           }))
       : [];
@@ -11132,6 +11250,12 @@ function saveTalkHistory(courseLang = getActiveCourseLang()) {
       text: String(m.text || "").trim().slice(0, 2000),
       translation: String(m.translation || "").slice(0, 2000),
       showTranslation: Boolean(m.showTranslation && m.translation),
+      correction: (m.correction && typeof m.correction === "object" && (m.correction.corrected || m.correction.tip))
+        ? {
+            corrected: String(m.correction.corrected || "").trim().slice(0, 600),
+            tip: String(m.correction.tip || "").trim().slice(0, 400)
+          }
+        : null,
       ts: Number(m.ts) || Date.now()
     }));
   state.talk.messages = trimmed;
@@ -11239,10 +11363,22 @@ function getTalkMicLangMeta() {
   return { code, bcp47, isSupport: useSupport };
 }
 
-function stopTalkRecognition() {
+function stopTalkRecognition(isManual = true) {
+  if (isManual) state.talk.manualMicStop = true;
+  if (state.talk.micRestartTimer) {
+    clearTimeout(state.talk.micRestartTimer);
+    state.talk.micRestartTimer = null;
+  }
+  state.talk.micRestartAttempts = 0;
   if (state.talk.recognition) {
-    try { state.talk.recognition.abort(); } catch {}
+    const rec = state.talk.recognition;
     state.talk.recognition = null;
+    rec.onend = null;
+    rec.onerror = null;
+    rec.onresult = null;
+    try { rec.stop(); } catch {
+      try { rec.abort(); } catch {}
+    }
   }
   state.talk.isRecording = false;
   if (el.btnTalkMic) {
@@ -11250,7 +11386,103 @@ function stopTalkRecognition() {
     el.btnTalkMic.setAttribute("aria-pressed", "false");
   }
   if (el.talkMicLabel) el.talkMicLabel.textContent = t("talk_mic_start");
-  if (el.talkSttStatus && isTalkSttSupported()) el.talkSttStatus.textContent = "";
+  if (el.talkSttStatus && isTalkSttSupported() && !state.talk.micFatalError) {
+    el.talkSttStatus.textContent = "";
+  }
+}
+
+function startTalkRecognitionSession() {
+  if (state.talk.manualMicStop || state.talk.micFatalError) return;
+  if (document.body.dataset.activeTab !== "talk-view") {
+    stopTalkRecognition(true);
+    return;
+  }
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    stopTalkRecognition(true);
+    return;
+  }
+  try {
+    const rec = new SR();
+    const micMeta = getTalkMicLangMeta();
+    state.talk.recognition = rec;
+    rec.lang = micMeta.bcp47;
+    rec.interimResults = true;
+    rec.continuous = true;
+
+    let committedText = (el.talkInput?.value || "").trim();
+
+    rec.onstart = () => {
+      state.talk.isRecording = true;
+      el.btnTalkMic?.classList.add("recording");
+      el.btnTalkMic?.setAttribute("aria-pressed", "true");
+      if (el.talkMicLabel) el.talkMicLabel.textContent = t("talk_mic_stop");
+      if (el.talkSttStatus) el.talkSttStatus.textContent = `${t("talk_stt_listening")} (${micMeta.code.toUpperCase()})`;
+    };
+
+    rec.onresult = (e) => {
+      let finals = "";
+      let interim = "";
+      for (let i = e.resultIndex; i < e.results.length; i++) {
+        const piece = e.results[i][0]?.transcript || "";
+        if (e.results[i].isFinal) finals += piece;
+        else interim += piece;
+      }
+      if (finals.trim()) {
+        state.talk.micRestartAttempts = 0;
+        committedText = committedText ? `${committedText} ${finals.trim()}` : finals.trim();
+      }
+      const combined = interim.trim()
+        ? (committedText ? `${committedText} ${interim.trim()}` : interim.trim())
+        : committedText;
+      if (el.talkInput) el.talkInput.value = combined.trim();
+    };
+
+    rec.onerror = (e) => {
+      const errCode = String(e?.error || "");
+      const fatalErrors = new Set(["not-allowed", "service-not-allowed", "audio-capture", "network"]);
+      if (fatalErrors.has(errCode)) {
+        state.talk.micFatalError = true;
+        state.talk.manualMicStop = true;
+        stopTalkRecognition(true);
+        if (el.talkSttStatus) {
+          el.talkSttStatus.textContent = (errCode === "not-allowed" || errCode === "service-not-allowed")
+            ? t("talk_stt_perm_err")
+            : `(${errCode})`;
+        }
+        return;
+      }
+      if (errCode && errCode !== "aborted" && errCode !== "no-speech") {
+        if (el.talkSttStatus) el.talkSttStatus.textContent = `(${errCode})`;
+      }
+    };
+
+    rec.onend = () => {
+      if (state.talk.recognition === rec) state.talk.recognition = null;
+      const canAutoRestart =
+        !state.talk.manualMicStop &&
+        !state.talk.micFatalError &&
+        state.talk.isRecording &&
+        document.body.dataset.activeTab === "talk-view" &&
+        state.talk.micRestartAttempts < 6;
+
+      if (canAutoRestart) {
+        const attempt = state.talk.micRestartAttempts++;
+        const backoffMs = attempt === 0 ? 250 : (attempt === 1 ? 500 : 900);
+        state.talk.micRestartTimer = setTimeout(() => {
+          state.talk.micRestartTimer = null;
+          startTalkRecognitionSession();
+        }, backoffMs);
+        return;
+      }
+      stopTalkRecognition(true);
+      el.talkInput?.focus();
+    };
+
+    rec.start();
+  } catch {
+    stopTalkRecognition(true);
+  }
 }
 
 function toggleTalkMic() {
@@ -11260,51 +11492,17 @@ function toggleTalkMic() {
     return;
   }
   if (state.talk.isRecording) {
-    stopTalkRecognition();
+    stopTalkRecognition(true);
     return;
   }
   stopAllSpeech();
   stopSpeechRecognition();
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  try {
-    const rec = new SR();
-    const micMeta = getTalkMicLangMeta();
-    state.talk.recognition = rec;
-    rec.lang = micMeta.bcp47;
-    rec.interimResults = true;
-    rec.continuous = false;
-
-    const baseVal = (el.talkInput?.value || "").trim();
-    const prefix = baseVal ? `${baseVal} ` : "";
-
-    rec.onstart = () => {
-      state.talk.isRecording = true;
-      el.btnTalkMic?.classList.add("recording");
-      el.btnTalkMic?.setAttribute("aria-pressed", "true");
-      if (el.talkMicLabel) el.talkMicLabel.textContent = t("talk_mic_stop");
-      if (el.talkSttStatus) el.talkSttStatus.textContent = `${t("talk_stt_listening")} (${micMeta.code.toUpperCase()})`;
-    };
-    rec.onresult = (e) => {
-      let transcript = "";
-      for (let i = e.resultIndex; i < e.results.length; i++) {
-        transcript += e.results[i][0].transcript;
-      }
-      if (el.talkInput) el.talkInput.value = `${prefix}${transcript.trim()}`.trim();
-    };
-    rec.onerror = (e) => {
-      stopTalkRecognition();
-      if (el.talkSttStatus && e?.error && e.error !== "aborted" && e.error !== "no-speech") {
-        el.talkSttStatus.textContent = `(${e.error})`;
-      }
-    };
-    rec.onend = () => {
-      stopTalkRecognition();
-      el.talkInput?.focus();
-    };
-    rec.start();
-  } catch {
-    stopTalkRecognition();
-  }
+  state.talk.manualMicStop = false;
+  state.talk.micFatalError = false;
+  state.talk.micRestartAttempts = 0;
+  state.talk.isRecording = true;
+  if (el.talkSttStatus) el.talkSttStatus.textContent = "";
+  startTalkRecognitionSession();
 }
 
 function clearTalkError() {
@@ -11340,9 +11538,22 @@ function renderTalkMessages() {
 
   el.talkMessages.innerHTML = msgs.map((m, idx) => {
     if (m.role === "user") {
+      const corr = m.correction && (m.correction.corrected || m.correction.tip) ? m.correction : null;
+      const corrHtml = corr
+        ? `
+          <details class="talk-user-correction">
+            <summary>✏️ ${escapeHtml(t("talk_correction_pill"))}${corr.corrected ? `: ${escapeHtml(corr.corrected)}` : ""}</summary>
+            <div class="talk-user-correction-body">
+              ${corr.corrected ? `<div class="talk-user-correction-fixed">${escapeHtml(corr.corrected)}</div>` : ""}
+              ${corr.tip ? `<div class="talk-user-correction-tip">${escapeHtml(corr.tip)}</div>` : ""}
+            </div>
+          </details>
+        `
+        : "";
       return `
         <div class="talk-msg is-user">
           <div class="talk-msg-body">${escapeHtml(m.text)}</div>
+          ${corrHtml}
         </div>
       `;
     }
@@ -11359,11 +11570,16 @@ function renderTalkMessages() {
         <div class="talk-msg-body">${renderFollowupMarkdown(m.text)}</div>
         ${m.showTranslation && m.translation ? `<div class="talk-msg-translation">${renderFollowupMarkdown(m.translation)}</div>` : ""}
         <div class="talk-msg-actions">
-          <button class="talk-action-btn" type="button" data-talk-act="listen" data-idx="${idx}">${escapeHtml(t("talk_action_listen"))}</button>
-          <button class="talk-action-btn" type="button" data-talk-act="slow" data-idx="${idx}">${escapeHtml(t("talk_action_slow"))}</button>
-          <button class="talk-action-btn" type="button" data-talk-act="translate" data-idx="${idx}" ${isTranslating ? "disabled" : ""}>${escapeHtml(trLabel)}</button>
-          <button class="talk-action-btn ${inNb ? "is-saved" : ""}" type="button" data-talk-act="notebook" data-idx="${idx}">${escapeHtml(inNb ? t("write_btn_saved_ok") : t("talk_action_notebook"))}</button>
-          <button class="talk-action-btn ${inSrs ? "is-saved" : ""}" type="button" data-talk-act="srs" data-idx="${idx}">${escapeHtml(inSrs ? t("write_btn_saved_ok") : t("talk_action_srs"))}</button>
+          <button class="talk-action-btn" type="button" data-talk-act="listen" data-idx="${idx}" aria-pressed="false">${escapeHtml(t("talk_action_listen"))}</button>
+          <button class="talk-action-btn" type="button" data-talk-act="slow" data-idx="${idx}" aria-pressed="false">${escapeHtml(t("talk_action_slow"))}</button>
+          <div class="action-overflow-wrap">
+            <button type="button" class="action-overflow-btn" aria-haspopup="menu" aria-expanded="false" aria-label="${escapeHtml(t("more_options"))}" title="${escapeHtml(t("more_options"))}">⋯</button>
+            <div class="action-overflow-menu hidden" role="menu">
+              <button class="action-overflow-item" type="button" role="menuitem" data-talk-act="translate" data-idx="${idx}" ${isTranslating ? "disabled" : ""}>${escapeHtml(trLabel)}</button>
+              <button class="action-overflow-item ${inNb ? "is-saved" : ""}" type="button" role="menuitem" data-talk-act="notebook" data-idx="${idx}">${escapeHtml(inNb ? t("talk_saved_nb_label") : t("talk_action_notebook"))}</button>
+              <button class="action-overflow-item ${inSrs ? "is-saved" : ""}" type="button" role="menuitem" data-talk-act="srs" data-idx="${idx}">${escapeHtml(inSrs ? t("talk_saved_srs_label") : t("talk_action_srs"))}</button>
+            </div>
+          </div>
         </div>
       </div>
     `;
@@ -11379,7 +11595,7 @@ function syncTalkViewUI() {
   const courseName = getLocalizedCourseName(courseLang, state.course?.idioma_nombre || courseLang.toUpperCase());
 
   if (state.talk.loadedCourseLang !== courseLang) {
-    stopTalkRecognition();
+    stopTalkRecognition(true);
     stopAllSpeech();
     const loaded = loadTalkHistory(courseLang);
     state.talk.scenario = loaded.scenario;
@@ -11393,6 +11609,12 @@ function syncTalkViewUI() {
   if (el.talkTargetPill) el.talkTargetPill.textContent = `${courseLang.toUpperCase()} · ${courseName}`;
   if (el.talkScenarioSelect) el.talkScenarioSelect.value = state.talk.scenario || "free";
   if (el.talkLevelSelect) el.talkLevelSelect.value = state.talk.level || "auto";
+  if (el.btnTalkCorrectToggle) {
+    const isOn = state.talk.correctionsEnabled !== false;
+    el.btnTalkCorrectToggle.classList.toggle("is-on", isOn);
+    el.btnTalkCorrectToggle.setAttribute("aria-pressed", isOn ? "true" : "false");
+    el.btnTalkCorrectToggle.textContent = isOn ? t("talk_correct_on") : t("talk_correct_off");
+  }
   if (el.talkInput) el.talkInput.placeholder = t("talk_placeholder", { lang: courseName });
   syncDiacriticsBar(el.talkDiacriticsBar, el.talkInput, courseCode);
 
@@ -11403,7 +11625,7 @@ function syncTalkViewUI() {
     el.btnTalkMicLang.disabled = !sttOk;
     el.btnTalkMicLang.textContent = `${t("talk_mic_lang_prefix")}: ${micMeta.code.toUpperCase()}`;
   }
-  if (el.talkSttStatus && !state.talk.isRecording) {
+  if (el.talkSttStatus && !state.talk.isRecording && !state.talk.micFatalError) {
     el.talkSttStatus.textContent = sttOk ? "" : t("talk_stt_unsupported");
   }
 
@@ -11411,7 +11633,7 @@ function syncTalkViewUI() {
   renderTalkMessages();
 }
 
-function buildTalkSystemInstruction() {
+function buildTalkSystemInstruction(includeCorrectionJson = false) {
   const courseLang = getActiveCourseLang();
   const supportLang = getEffectiveContentLang();
   const targetName = COURSE_LANG_NAMES[courseLang]?.en || state.course?.idioma_nombre || courseLang;
@@ -11420,6 +11642,22 @@ function buildTalkSystemInstruction() {
   const levelRule = state.talk.level && state.talk.level !== "auto"
     ? `Target CEFR level: ${state.talk.level}. Adapt vocabulary and sentence complexity strictly to ${state.talk.level}.`
     : "Adapt your vocabulary and sentence complexity naturally to match the student's level.";
+
+  if (includeCorrectionJson) {
+    return `You are a warm, natural conversation partner and gentle coach in Luilingo practicing ${targetName} (${courseLang}).
+Scenario: ${scenDesc}
+${levelRule}
+Return ONLY valid JSON with this exact schema (no markdown fences, no extra prose):
+{
+  "reply": "Your natural conversational reply ONLY in ${targetName} (2 to 4 concise sentences, ending with a natural follow-up question).",
+  "correction": null OR { "corrected": "More natural/correct version of the student's last message in ${targetName}", "tip": "1 very short, clear explanation in ${supportName} (max 18 words)" }
+}
+Strict rules for "correction":
+- Set "correction" to null if the student's last message is already natural and grammatically fine.
+- Set "correction" to null if the ONLY differences are missing punctuation, capitalization, or minor dictation accent marks (the student may be using voice dictation).
+- Only include "correction" for genuine word choice, verb tense/conjugation, preposition, gender/agreement, or unnatural phrasing mistakes.
+- Never put grammar explanations inside "reply"; keep "reply" 100% natural and conversational in ${targetName}.`;
+  }
 
   return `You are a warm, natural conversation partner in Luilingo practicing ${targetName} (${courseLang}).
 Scenario: ${scenDesc}
@@ -11430,18 +11668,53 @@ Rules:
 3. Do not output JSON, markdown headings, or long grammar lectures. Be conversational and natural.`;
 }
 
+function parseTalkModelPayload(rawText, expectJson = false, originalUserText = "") {
+  const cleaned = String(rawText || "").trim();
+  if (!expectJson || !cleaned) {
+    return { reply: cleaned, correction: null };
+  }
+  try {
+    const stripped = cleaned.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
+    const start = stripped.indexOf("{");
+    const end = stripped.lastIndexOf("}");
+    const jsonSlice = (start >= 0 && end > start) ? stripped.slice(start, end + 1) : stripped;
+    const parsed = JSON.parse(jsonSlice);
+    const reply = String(parsed?.reply || "").trim();
+    if (!reply) return { reply: cleaned, correction: null };
+
+    let correction = null;
+    if (parsed.correction && typeof parsed.correction === "object") {
+      const fixed = String(parsed.correction.corrected || "").trim();
+      const tip = String(parsed.correction.tip || "").trim();
+      // Ignorar correcciones vacías o que solo difieren en puntuación/mayúsculas/tildes de dictado
+      const sameLoose = fixed && originalUserText &&
+        normalize(fixed, getActiveCourseLang()) === normalize(originalUserText, getActiveCourseLang());
+      if ((fixed || tip) && !sameLoose) {
+        correction = { corrected: fixed, tip };
+      }
+    }
+    return { reply, correction };
+  } catch {
+    // Fallback limpio: si falla el parseo JSON, mostramos el texto como reply sin perder el turno
+    return { reply: cleaned, correction: null };
+  }
+}
+
 async function sendTalkMessage(rawText = "", isStarter = false) {
   if (state.talk.isLoading) return;
   const text = String(rawText || "").trim();
   if (!isStarter && !text) return;
 
-  stopTalkRecognition();
+  stopTalkRecognition(true);
   stopAllSpeech();
+  closeAllActionMenus();
   clearTalkError();
 
   const courseLang = getActiveCourseLang();
+  let userMsgRef = null;
   if (!isStarter) {
-    state.talk.messages.push({ role: "user", text, translation: "", showTranslation: false, ts: Date.now() });
+    userMsgRef = { role: "user", text, translation: "", showTranslation: false, correction: null, ts: Date.now() };
+    state.talk.messages.push(userMsgRef);
     if (el.talkInput) el.talkInput.value = "";
     saveTalkHistory(courseLang);
   }
@@ -11451,7 +11724,8 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
   renderTalkMessages();
 
   try {
-    const sysInstruction = buildTalkSystemInstruction();
+    const wantCorrection = !isStarter && state.talk.correctionsEnabled !== false;
+    const sysInstruction = buildTalkSystemInstruction(wantCorrection);
     const recent = state.talk.messages.slice(-14);
     const contents = [
       { role: "user", parts: [{ text: `${sysInstruction}\n\n${isStarter ? "Start the conversation now with a natural greeting and opening question." : "Continue the conversation below."}` }] }
@@ -11464,20 +11738,24 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
       });
     }
 
-    const reply = await callWritingGemini({
+    const rawReply = await callWritingGemini({
       contents,
-      temperature: 0.65,
-      expectJson: false,
+      temperature: wantCorrection ? 0.5 : 0.65,
+      expectJson: wantCorrection,
       maxOutputTokens: 1024
     });
 
-    const cleanReply = String(reply || "").trim();
+    const { reply: cleanReply, correction } = parseTalkModelPayload(rawReply, wantCorrection, text);
+    if (userMsgRef && correction) {
+      userMsgRef.correction = correction;
+    }
     if (cleanReply) {
       state.talk.messages.push({
         role: "model",
         text: cleanReply,
         translation: "",
         showTranslation: false,
+        correction: null,
         ts: Date.now()
       });
       saveTalkHistory(courseLang);
@@ -11544,9 +11822,16 @@ function setupTalkPractice() {
     saveTalkHistory(getActiveCourseLang());
   });
 
+  el.btnTalkCorrectToggle?.addEventListener("click", () => {
+    state.talk.correctionsEnabled = !(state.talk.correctionsEnabled !== false);
+    localStorage.setItem("lc_talk_corrections", state.talk.correctionsEnabled ? "1" : "0");
+    syncTalkViewUI();
+  });
+
   el.btnTalkClear?.addEventListener("click", () => {
-    stopTalkRecognition();
+    stopTalkRecognition(true);
     stopAllSpeech();
+    closeAllActionMenus();
     clearTalkError();
     state.talk.messages = [];
     state.talk.translatingIdx = -1;
@@ -11558,7 +11843,7 @@ function setupTalkPractice() {
   el.btnTalkMic?.addEventListener("click", toggleTalkMic);
 
   el.btnTalkMicLang?.addEventListener("click", () => {
-    stopTalkRecognition();
+    stopTalkRecognition(true);
     state.talk.micMode = state.talk.micMode === "support" ? "target" : "support";
     syncTalkViewUI();
   });
@@ -11585,17 +11870,18 @@ function setupTalkPractice() {
     const courseCode = state.course?.idioma_codigo || UI_LANG_META[courseLang]?.tts || "en-GB";
 
     if (act === "listen") {
-      stopAllSpeech();
-      speakCustom(turn.text, courseCode, 0.94);
+      speakCustom(turn.text, courseCode, 0.94, btn);
     } else if (act === "slow") {
-      stopAllSpeech();
-      speakCustom(turn.text, courseCode, TTS_SLOW_RATE);
+      speakCustom(turn.text, courseCode, TTS_SLOW_RATE, btn);
     } else if (act === "translate") {
+      closeAllActionMenus();
       translateTalkTurn(idx);
     } else if (act === "notebook") {
+      closeAllActionMenus();
       saveTalkPhraseToNotebook(turn);
       renderTalkMessages();
     } else if (act === "srs") {
+      closeAllActionMenus();
       sendTalkPhraseToSRS(turn);
       renderTalkMessages();
     }

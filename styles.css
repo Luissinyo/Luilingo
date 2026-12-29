@@ -5015,6 +5015,197 @@ body {
   opacity: 0.85;
 }
 
+/* === GLOBAL TTS PLAY/STOP ACTIVE STATE === */
+.btn-audio-mini.is-speaking,
+.pill-btn.is-speaking,
+.talk-action-btn.is-speaking {
+  color: var(--accent-2, #38bdf8) !important;
+  border-color: var(--accent-2, #38bdf8) !important;
+  background: rgba(56, 189, 248, 0.16) !important;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.22);
+}
+
+:root[data-theme="light"] .btn-audio-mini.is-speaking,
+:root[data-theme="light"] .pill-btn.is-speaking,
+:root[data-theme="light"] .talk-action-btn.is-speaking {
+  color: #0284c7 !important;
+  border-color: #0284c7 !important;
+  background: rgba(2, 132, 199, 0.12) !important;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.18);
+}
+
+/* === ACTION OVERFLOW MENU (⋯) IN TALK & WRITE === */
+.talk-msg,
+.write-polished-card {
+  overflow: visible;
+}
+
+.action-overflow-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.action-overflow-btn {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.action-overflow-btn[aria-expanded="true"],
+.action-overflow-btn:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+
+.action-overflow-menu {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 0;
+  z-index: 45;
+  min-width: 200px;
+  max-width: min(260px, calc(100vw - 2.5rem));
+  padding: 0.35rem;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface, #151921);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.42);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.action-overflow-menu.align-right {
+  left: auto;
+  right: 0;
+}
+
+:root[data-theme="light"] .action-overflow-menu {
+  background: #ffffff;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+}
+
+.action-overflow-item {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.action-overflow-item:hover,
+.action-overflow-item:focus-visible {
+  background: var(--surface-2, rgba(255, 255, 255, 0.07));
+}
+
+:root[data-theme="light"] .action-overflow-item:hover,
+:root[data-theme="light"] .action-overflow-item:focus-visible {
+  background: rgba(15, 23, 42, 0.06);
+}
+
+.action-overflow-item.is-saved {
+  color: var(--success, #10b981);
+}
+
+.action-overflow-item:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* === TALK CORRECTIONS TOGGLE & USER CORRECTION PILL === */
+.talk-correct-toggle {
+  min-height: 44px;
+  padding: 0.45rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.talk-correct-toggle.is-on {
+  border-color: var(--success, #10b981);
+  color: var(--success, #10b981);
+  background: rgba(16, 185, 129, 0.12);
+}
+
+.talk-user-correction {
+  margin-top: 0.45rem;
+  border-radius: 11px;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  background: rgba(245, 158, 11, 0.09);
+  padding: 0.35rem 0.65rem;
+  font-size: 0.82rem;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+:root[data-theme="light"] .talk-user-correction {
+  background: rgba(245, 158, 11, 0.11);
+  border-color: rgba(217, 119, 6, 0.35);
+}
+
+.talk-user-correction summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--warning, #f59e0b);
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 30px;
+}
+
+:root[data-theme="light"] .talk-user-correction summary {
+  color: #b45309;
+}
+
+.talk-user-correction summary::-webkit-details-marker {
+  display: none;
+}
+
+.talk-user-correction-body {
+  margin-top: 0.4rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid rgba(245, 158, 11, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.talk-user-correction-fixed {
+  font-weight: 700;
+  color: var(--success, #10b981);
+}
+
+:root[data-theme="light"] .talk-user-correction-fixed {
+  color: #047857;
+}
+
+.talk-user-correction-tip {
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
