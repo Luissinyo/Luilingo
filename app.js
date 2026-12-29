@@ -9900,7 +9900,8 @@ function getWritingProxyUrl(model, forceProxy = false) {
   return getGeminiUrl(model);
 }
 
-async function callWritingGemini({ contents, temperature = 0.35, expectJson = false, maxOutputTokens = 4096 }) {
+async function callWritingGemini({ contents, temperature = 0.35, expectJson = false, rawJson = false, maxOutputTokens = 4096 }) {
+  const wantJsonMime = Boolean(expectJson || rawJson);
   const attemptCall = async (model, useMimeType, forceProxy) => {
     const url = getWritingProxyUrl(model, forceProxy);
     const generationConfig = { temperature, maxOutputTokens };
@@ -9952,7 +9953,7 @@ async function callWritingGemini({ contents, temperature = 0.35, expectJson = fa
   let lastErr = null;
   for (const model of WRITING_MODELS_ORDER) {
     try {
-      return await attemptCall(model, expectJson, false);
+      return await attemptCall(model, wantJsonMime, false);
     } catch (err) {
       lastErr = err;
       const hadCustomKey = Boolean((state.aiKey || "").trim());
@@ -9964,7 +9965,7 @@ async function callWritingGemini({ contents, temperature = 0.35, expectJson = fa
         if (el.aiApiKeyInput) el.aiApiKeyInput.value = "";
         updateAiButtonUI();
         try {
-          return await attemptCall(model, expectJson, true);
+          return await attemptCall(model, wantJsonMime, true);
         } catch (proxyErr) {
           lastErr = proxyErr;
           err = proxyErr;
@@ -9972,7 +9973,7 @@ async function callWritingGemini({ contents, temperature = 0.35, expectJson = fa
       }
 
       // Fallback sin responseMimeType si el endpoint/proxy devuelve 400
-      if (expectJson && err?.status === 400) {
+      if (wantJsonMime && err?.status === 400) {
         try {
           return await attemptCall(model, false, true);
         } catch (err2) {
@@ -11747,8 +11748,9 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
 
     const rawReply = await callWritingGemini({
       contents,
-      temperature: wantCorrection ? 0.5 : 0.65,
+      temperature: wantCorrection ? 0.45 : 0.65,
       expectJson: false,
+      rawJson: wantCorrection,
       maxOutputTokens: 1024
     });
 
