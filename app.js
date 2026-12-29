@@ -9907,11 +9907,27 @@ async function callWritingGemini({ contents, temperature = 0.35, expectJson = fa
     const generationConfig = { temperature, maxOutputTokens };
     if (useMimeType) generationConfig.responseMimeType = "application/json";
 
-    const res = await fetch(url, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ contents, generationConfig })
-    });
+    const controller = typeof AbortController === "function" ? new AbortController() : null;
+    const timeoutId = controller ? setTimeout(() => controller.abort(), 22000) : null;
+    let res;
+    try {
+      res = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contents, generationConfig }),
+        ...(controller ? { signal: controller.signal } : {})
+      });
+    } catch (fetchErr) {
+      if (fetchErr?.name === "AbortError") {
+        const err = new Error("Request timeout (22s)");
+        err.status = 504;
+        err.detail = "TIMEOUT";
+        throw err;
+      }
+      throw fetchErr;
+    } finally {
+      if (timeoutId) clearTimeout(timeoutId);
+    }
     if (!res.ok) {
       let bodySnippet = "";
       try {
@@ -11735,20 +11751,48 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
     const wantCorrection = !isStarter && state.talk.correctionsEnabled !== false;
     const sysInstruction = buildTalkSystemInstruction(wantCorrection);
     const recent = state.talk.messages.slice(-14);
-    const contents = [
-      { role: "user", parts: [{ text: `${sysInstruction}\n\n${isStarter ? "Start the conversation now with a natural greeting and opening question." : "Continue the conversation below."}` }] }
-    ];
+    let contents;
 
-    if (!isStarter) {
-      contents.push({ role: "model", parts: [{ text: "Understood." }] });
+    if (wantCorrection) {
+      const priorTurns = recent.slice(0, -1);
+      const transcript = priorTurns.length
+        ? priorTurns.map(m => `${m.role === "model" ? "Partner" : "Student"}: ${m.text}`).join("\n")
+        : "(Start of conversation)";
+      const prompt = `${sysInstruction}
+
+Conversation so far:
+${transcript}
+
+Student's latest message (reply to this AND evaluate it for "correction"):
+"""
+${text}
+"""
+
+Respond now with ONLY the JSON object { "reply": "...", "correction": ... }.`;
+      contents = [{ role: "user", parts: [{ text: prompt }] }];
+    } else if (isStarter) {
+      contents = [
+        { role: "user", parts: [{ text: `${sysInstruction}\n\nStart the conversation now with a natural greeting and opening question.` }] }
+      ];
+    } else {
+      contents = [
+        { role: "user", parts: [{ text: `${sysInstruction}\n\nContinue the conversation below.` }] },
+        { role: "model", parts: [{ text: "Understood." }] }
+      ];
       recent.forEach(m => {
-        contents.push({ role: m.role === "model" ? "model" : "user", parts: [{ text: m.text }] });
+        const role = m.role === "model" ? "model" : "user";
+        const last = contents[contents.length - 1];
+        if (last && last.role === role) {
+          last.parts[0].text += `\n${m.text}`;
+        } else {
+          contents.push({ role, parts: [{ text: m.text }] });
+        }
       });
     }
 
     const rawReply = await callWritingGemini({
       contents,
-      temperature: wantCorrection ? 0.45 : 0.65,
+      temperature: wantCorrection ? 0.4 : 0.65,
       expectJson: false,
       rawJson: wantCorrection,
       maxOutputTokens: 1024
