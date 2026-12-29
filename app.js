@@ -11672,7 +11672,7 @@ function parseTalkModelPayload(rawPayload, expectJson = false, originalUserText 
   if (rawPayload == null) return { reply: "", correction: null };
 
   const extractStructured = (parsed, fallbackText = "") => {
-    const reply = String(parsed?.reply || "").trim();
+    const reply = String(parsed?.reply || parsed?.response || parsed?.message || "").trim();
     if (!reply) return { reply: fallbackText, correction: null };
 
     let correction = null;
@@ -11748,7 +11748,7 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
     const rawReply = await callWritingGemini({
       contents,
       temperature: wantCorrection ? 0.5 : 0.65,
-      expectJson: wantCorrection,
+      expectJson: false,
       maxOutputTokens: 1024
     });
 
