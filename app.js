@@ -11219,7 +11219,7 @@ function loadTalkHistory(courseLang = getActiveCourseLang()) {
     const level = ["auto", "A1", "A2", "B1", "B2", "C1"].includes(raw.level) ? raw.level : "auto";
     const msgs = Array.isArray(raw.messages)
       ? raw.messages
-          .filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string" && m.text.trim())
+          .filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string" && m.text.trim() && m.text.trim() !== "[object Object]")
           .slice(-TALK_HISTORY_LIMIT)
           .map(m => ({
             role: m.role,
@@ -11668,8 +11668,31 @@ Rules:
 3. Do not output JSON, markdown headings, or long grammar lectures. Be conversational and natural.`;
 }
 
-function parseTalkModelPayload(rawText, expectJson = false, originalUserText = "") {
-  const cleaned = String(rawText || "").trim();
+function parseTalkModelPayload(rawPayload, expectJson = false, originalUserText = "") {
+  if (rawPayload == null) return { reply: "", correction: null };
+
+  const extractStructured = (parsed, fallbackText = "") => {
+    const reply = String(parsed?.reply || "").trim();
+    if (!reply) return { reply: fallbackText, correction: null };
+
+    let correction = null;
+    if (parsed.correction && typeof parsed.correction === "object") {
+      const fixed = String(parsed.correction.corrected || "").trim();
+      const tip = String(parsed.correction.tip || "").trim();
+      const sameLoose = fixed && originalUserText &&
+        normalize(fixed, getActiveCourseLang()) === normalize(originalUserText, getActiveCourseLang());
+      if ((fixed || tip) && !sameLoose) {
+        correction = { corrected: fixed, tip };
+      }
+    }
+    return { reply, correction };
+  };
+
+  if (typeof rawPayload === "object") {
+    return extractStructured(rawPayload, "");
+  }
+
+  const cleaned = String(rawPayload || "").trim();
   if (!expectJson || !cleaned) {
     return { reply: cleaned, correction: null };
   }
@@ -11678,24 +11701,8 @@ function parseTalkModelPayload(rawText, expectJson = false, originalUserText = "
     const start = stripped.indexOf("{");
     const end = stripped.lastIndexOf("}");
     const jsonSlice = (start >= 0 && end > start) ? stripped.slice(start, end + 1) : stripped;
-    const parsed = JSON.parse(jsonSlice);
-    const reply = String(parsed?.reply || "").trim();
-    if (!reply) return { reply: cleaned, correction: null };
-
-    let correction = null;
-    if (parsed.correction && typeof parsed.correction === "object") {
-      const fixed = String(parsed.correction.corrected || "").trim();
-      const tip = String(parsed.correction.tip || "").trim();
-      // Ignorar correcciones vacías o que solo difieren en puntuación/mayúsculas/tildes de dictado
-      const sameLoose = fixed && originalUserText &&
-        normalize(fixed, getActiveCourseLang()) === normalize(originalUserText, getActiveCourseLang());
-      if ((fixed || tip) && !sameLoose) {
-        correction = { corrected: fixed, tip };
-      }
-    }
-    return { reply, correction };
+    return extractStructured(JSON.parse(jsonSlice), cleaned);
   } catch {
-    // Fallback limpio: si falla el parseo JSON, mostramos el texto como reply sin perder el turno
     return { reply: cleaned, correction: null };
   }
 }
