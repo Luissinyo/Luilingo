@@ -11799,8 +11799,13 @@ Respond now with ONLY the JSON object { "reply": "...", "correction": ... }.`;
     });
 
     const { reply: cleanReply, correction } = parseTalkModelPayload(rawReply, wantCorrection, text);
-    if (userMsgRef && correction) {
-      userMsgRef.correction = correction;
+    if (!isStarter && correction) {
+      for (let i = state.talk.messages.length - 1; i >= 0; i--) {
+        if (state.talk.messages[i]?.role === "user") {
+          state.talk.messages[i].correction = correction;
+          break;
+        }
+      }
     }
     if (cleanReply) {
       state.talk.messages.push({
@@ -11811,6 +11816,8 @@ Respond now with ONLY the JSON object { "reply": "...", "correction": ... }.`;
         correction: null,
         ts: Date.now()
       });
+    }
+    if (cleanReply || correction) {
       saveTalkHistory(courseLang);
     }
   } catch (err) {
