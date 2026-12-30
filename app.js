@@ -9352,6 +9352,35 @@ function setupEventListeners() {
     if (e.target.id === "streak-modal") closeStreakModal();
   });
 
+  async function updateSettingsVersionInfo() {
+    const infoEl = document.getElementById("app-version-info");
+    if (!infoEl) return;
+    let appVer = "local";
+    try {
+      const scripts = Array.from(document.querySelectorAll("script[src]"));
+      const appScript = scripts.find(s => /(?:^|\/)app\.js(?:\?|$)/i.test(s.getAttribute("src") || ""));
+      const m = appScript && (appScript.getAttribute("src") || "").match(/[?&]v=([^&]+)/i);
+      if (m && m[1]) appVer = `v=${m[1]}`;
+    } catch { /* ignore */ }
+
+    let swCache = "—";
+    try {
+      if ("caches" in window) {
+        const keys = await caches.keys();
+        const appCaches = keys
+          .filter(k => /^Luilingo-offline-v\d+/i.test(k))
+          .sort((a, b) => {
+            const na = Number((a.match(/v(\d+)/i) || [])[1] || 0);
+            const nb = Number((b.match(/v(\d+)/i) || [])[1] || 0);
+            return nb - na;
+          });
+        if (appCaches.length) swCache = appCaches[0];
+      }
+    } catch { /* ignore */ }
+
+    infoEl.textContent = `app.js ${appVer} · SW ${swCache}`;
+  }
+
   el.btnAiSettings?.addEventListener("click", () => {
     populateVoiceSelector();
     syncOfflineButtonInSettings();
@@ -9362,6 +9391,7 @@ function setupEventListeners() {
     el.aiApiKeyInput.value = state.aiKey;
     el.aiModelSelect.value = state.aiModel;
     el.aiStatusMsg.textContent = hasAI() ? "IA" : t("local_mode");
+    updateSettingsVersionInfo();
     el.aiModal.classList.remove("hidden");
   });
 

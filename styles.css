@@ -5206,6 +5206,16 @@ body {
   line-height: 1.4;
 }
 
+.settings-version-info {
+  margin: 0.75rem 0 0;
+  text-align: center;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  opacity: 0.8;
+  overflow-wrap: anywhere;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
