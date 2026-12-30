@@ -11225,6 +11225,24 @@ function getTalkStorageKey(courseLang = getActiveCourseLang()) {
   return `lc_talk_history_${lang}`;
 }
 
+function makeTalkMsgId() {
+  return `tm_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
+}
+
+function normalizeTalkCorrection(rawCorr) {
+  if (!rawCorr) return null;
+  if (typeof rawCorr === "string") {
+    const fixed = rawCorr.trim().slice(0, 600);
+    return fixed ? { corrected: fixed, tip: "" } : null;
+  }
+  if (typeof rawCorr === "object") {
+    const fixed = String(rawCorr.corrected || rawCorr.fixed || rawCorr.suggestion || "").trim().slice(0, 600);
+    const tip = String(rawCorr.tip || rawCorr.explanation || rawCorr.note || "").trim().slice(0, 400);
+    if (fixed || tip) return { corrected: fixed, tip };
+  }
+  return null;
+}
+
 function loadTalkHistory(courseLang = getActiveCourseLang()) {
   const key = getTalkStorageKey(courseLang);
   try {
@@ -11238,17 +11256,13 @@ function loadTalkHistory(courseLang = getActiveCourseLang()) {
       ? raw.messages
           .filter(m => m && (m.role === "user" || m.role === "model") && typeof m.text === "string" && m.text.trim() && m.text.trim() !== "[object Object]")
           .slice(-TALK_HISTORY_LIMIT)
-          .map(m => ({
+          .map((m, idx) => ({
+            id: (typeof m.id === "string" && m.id.trim()) ? m.id.trim() : `tm_legacy_${idx}_${Number(m.ts) || 0}`,
             role: m.role,
             text: m.text.trim().slice(0, 2000),
             translation: typeof m.translation === "string" ? m.translation.slice(0, 2000) : "",
             showTranslation: Boolean(m.showTranslation && m.translation),
-            correction: (m.correction && typeof m.correction === "object" && (m.correction.corrected || m.correction.tip))
-              ? {
-                  corrected: String(m.correction.corrected || "").trim().slice(0, 600),
-                  tip: String(m.correction.tip || "").trim().slice(0, 400)
-                }
-              : null,
+            correction: normalizeTalkCorrection(m.correction),
             ts: Number(m.ts) || Date.now()
           }))
       : [];
@@ -11263,16 +11277,12 @@ function saveTalkHistory(courseLang = getActiveCourseLang()) {
   const trimmed = (state.talk.messages || [])
     .slice(-TALK_HISTORY_LIMIT)
     .map(m => ({
+      id: (typeof m.id === "string" && m.id.trim()) ? m.id.trim() : makeTalkMsgId(),
       role: m.role,
       text: String(m.text || "").trim().slice(0, 2000),
       translation: String(m.translation || "").slice(0, 2000),
       showTranslation: Boolean(m.showTranslation && m.translation),
-      correction: (m.correction && typeof m.correction === "object" && (m.correction.corrected || m.correction.tip))
-        ? {
-            corrected: String(m.correction.corrected || "").trim().slice(0, 600),
-            tip: String(m.correction.tip || "").trim().slice(0, 400)
-          }
-        : null,
+      correction: normalizeTalkCorrection(m.correction),
       ts: Number(m.ts) || Date.now()
     }));
   state.talk.messages = trimmed;
@@ -11555,7 +11565,7 @@ function renderTalkMessages() {
 
   el.talkMessages.innerHTML = msgs.map((m, idx) => {
     if (m.role === "user") {
-      const corr = m.correction && (m.correction.corrected || m.correction.tip) ? m.correction : null;
+      const corr = normalizeTalkCorrection(m.correction);
       const corrHtml = corr
         ? `
           <details class="talk-user-correction">
@@ -11685,24 +11695,38 @@ Rules:
 3. Do not output JSON, markdown headings, or long grammar lectures. Be conversational and natural.`;
 }
 
+function isOnlyPunctuationOrCaseDiff(a = "", b = "") {
+  const stripPunctCase = (s) => String(s || "")
+    .toLowerCase()
+    .replace(/[’‘`´]/g, "'")
+    .replace(/[¿?¡!.,;:'"«»()\-—–]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const na = stripPunctCase(a);
+  const nb = stripPunctCase(b);
+  return Boolean(na && na === nb);
+}
+
 function parseTalkModelPayload(rawPayload, expectJson = false, originalUserText = "") {
-  if (rawPayload == null) return { reply: "", correction: null };
+  if (rawPayload == null) return { reply: "", correction: null, diagReason: "empty_payload" };
 
   const extractStructured = (parsed, fallbackText = "") => {
     const reply = String(parsed?.reply || parsed?.response || parsed?.message || "").trim();
-    if (!reply) return { reply: fallbackText, correction: null };
+    if (!reply) return { reply: fallbackText, correction: null, diagReason: "missing_reply_field" };
 
-    let correction = null;
-    if (parsed.correction && typeof parsed.correction === "object") {
-      const fixed = String(parsed.correction.corrected || "").trim();
-      const tip = String(parsed.correction.tip || "").trim();
-      const sameLoose = fixed && originalUserText &&
-        normalize(fixed, getActiveCourseLang()) === normalize(originalUserText, getActiveCourseLang());
-      if ((fixed || tip) && !sameLoose) {
-        correction = { corrected: fixed, tip };
-      }
+    const normalizedCorr = normalizeTalkCorrection(parsed.correction);
+    if (!normalizedCorr) {
+      return { reply, correction: null, diagReason: "no_correction_from_model" };
     }
-    return { reply, correction };
+    // Solo descartamos si la corrección es idéntica salvo puntuación/mayúsculas triviales (nunca errores reales como though/thought o taht/that)
+    if (
+      normalizedCorr.corrected &&
+      originalUserText &&
+      isOnlyPunctuationOrCaseDiff(normalizedCorr.corrected, originalUserText)
+    ) {
+      return { reply, correction: null, diagReason: "filtered_punct_only" };
+    }
+    return { reply, correction: normalizedCorr, diagReason: "ok" };
   };
 
   if (typeof rawPayload === "object") {
@@ -11711,7 +11735,7 @@ function parseTalkModelPayload(rawPayload, expectJson = false, originalUserText 
 
   const cleaned = String(rawPayload || "").trim();
   if (!expectJson || !cleaned) {
-    return { reply: cleaned, correction: null };
+    return { reply: cleaned, correction: null, diagReason: expectJson ? "empty_text" : "plain_mode" };
   }
   try {
     const stripped = cleaned.replace(/^```(?:json)?\s*/i, "").replace(/\s*```$/i, "").trim();
@@ -11720,7 +11744,7 @@ function parseTalkModelPayload(rawPayload, expectJson = false, originalUserText 
     const jsonSlice = (start >= 0 && end > start) ? stripped.slice(start, end + 1) : stripped;
     return extractStructured(JSON.parse(jsonSlice), cleaned);
   } catch {
-    return { reply: cleaned, correction: null };
+    return { reply: cleaned, correction: null, diagReason: "json_parse_fallback" };
   }
 }
 
@@ -11735,10 +11759,18 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
   clearTalkError();
 
   const courseLang = getActiveCourseLang();
-  let userMsgRef = null;
+  let userMsgId = "";
   if (!isStarter) {
-    userMsgRef = { role: "user", text, translation: "", showTranslation: false, correction: null, ts: Date.now() };
-    state.talk.messages.push(userMsgRef);
+    userMsgId = makeTalkMsgId();
+    state.talk.messages.push({
+      id: userMsgId,
+      role: "user",
+      text,
+      translation: "",
+      showTranslation: false,
+      correction: null,
+      ts: Date.now()
+    });
     if (el.talkInput) el.talkInput.value = "";
     saveTalkHistory(courseLang);
   }
@@ -11754,7 +11786,7 @@ async function sendTalkMessage(rawText = "", isStarter = false) {
     let contents;
 
     if (wantCorrection) {
-      const priorTurns = recent.slice(0, -1);
+      const priorTurns = recent.filter(m => m.id !== userMsgId);
       const transcript = priorTurns.length
         ? priorTurns.map(m => `${m.role === "model" ? "Partner" : "Student"}: ${m.text}`).join("\n")
         : "(Start of conversation)";
@@ -11798,17 +11830,25 @@ Respond now with ONLY the JSON object { "reply": "...", "correction": ... }.`;
       maxOutputTokens: 1024
     });
 
-    const { reply: cleanReply, correction } = parseTalkModelPayload(rawReply, wantCorrection, text);
-    if (!isStarter && correction) {
-      for (let i = state.talk.messages.length - 1; i >= 0; i--) {
-        if (state.talk.messages[i]?.role === "user") {
-          state.talk.messages[i].correction = correction;
-          break;
-        }
+    const { reply: cleanReply, correction, diagReason } = parseTalkModelPayload(rawReply, wantCorrection, text);
+    if (wantCorrection && !correction) {
+      console.info("[Luilingo Talk] Sin corrección aplicada:", {
+        diagReason,
+        userMsgId,
+        rawSnippet: typeof rawReply === "string" ? rawReply.slice(0, 180) : rawReply
+      });
+    }
+    if (userMsgId && correction) {
+      const targetMsg = state.talk.messages.find(m => m && m.id === userMsgId);
+      if (targetMsg) {
+        targetMsg.correction = correction;
+      } else {
+        console.warn("[Luilingo Talk] No se encontró userMsgId para asociar corrección:", userMsgId);
       }
     }
     if (cleanReply) {
       state.talk.messages.push({
+        id: makeTalkMsgId(),
         role: "model",
         text: cleanReply,
         translation: "",
