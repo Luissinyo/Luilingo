@@ -307,6 +307,7 @@ const UI_STRINGS = {
     talk_correct_on: "Correcciones: ON",
     talk_correct_off: "Correcciones: OFF",
     talk_correction_pill: "Sugerencia",
+    talk_action_deep_write: "Analizar a fondo en Escribir",
     talk_saved_nb_label: "✓ Guardado en Cuaderno",
     talk_saved_srs_label: "✓ Ya en Repaso",
     talk_stt_perm_err: "Permiso de micrófono denegado",
@@ -631,6 +632,7 @@ const UI_STRINGS = {
     talk_correct_on: "Corrections: ON",
     talk_correct_off: "Corrections: OFF",
     talk_correction_pill: "Suggestion",
+    talk_action_deep_write: "Analyze in depth in Write",
     talk_saved_nb_label: "✓ Saved in Notebook",
     talk_saved_srs_label: "✓ Already in Review",
     talk_stt_perm_err: "Microphone permission denied",
@@ -956,6 +958,7 @@ const UI_STRINGS = {
     talk_correct_on: "Opravy: ZAP",
     talk_correct_off: "Opravy: VYP",
     talk_correction_pill: "Tip k opravě",
+    talk_action_deep_write: "Podrobně rozebrat v Psaní",
     talk_saved_nb_label: "✓ Uloženo v Zápisníku",
     talk_saved_srs_label: "✓ Již v Opakování",
     talk_stt_perm_err: "Přístup k mikrofonu odepřen",
@@ -1280,6 +1283,7 @@ const UI_STRINGS = {
     talk_correct_on: "Corrections : ON",
     talk_correct_off: "Corrections : OFF",
     talk_correction_pill: "Suggestion",
+    talk_action_deep_write: "Analyser en détail dans Écrire",
     talk_saved_nb_label: "✓ Dans le Carnet",
     talk_saved_srs_label: "✓ Déjà en Révision",
     talk_stt_perm_err: "Accès au micro refusé",
@@ -11599,10 +11603,17 @@ function renderTalkMessages() {
       const corrHtml = corr
         ? `
           <details class="talk-user-correction">
-            <summary>✏️ ${escapeHtml(t("talk_correction_pill"))}${corr.corrected ? `: ${escapeHtml(corr.corrected)}` : ""}</summary>
+            <summary>
+              <span class="talk-user-correction-label">✏️ ${escapeHtml(t("talk_correction_pill"))}</span>
+              ${corr.corrected ? `<span class="talk-user-correction-preview">${escapeHtml(corr.corrected)}</span>` : ""}
+              <span class="talk-user-correction-chevron" aria-hidden="true">▾</span>
+            </summary>
             <div class="talk-user-correction-body">
               ${corr.corrected ? `<div class="talk-user-correction-fixed">${escapeHtml(corr.corrected)}</div>` : ""}
               ${corr.tip ? `<div class="talk-user-correction-tip">${escapeHtml(corr.tip)}</div>` : ""}
+              <div class="talk-user-correction-footer">
+                <button class="talk-deep-analyze-btn" type="button" data-talk-act="deep-write" data-idx="${idx}">🔎 ${escapeHtml(t("talk_action_deep_write"))}</button>
+              </div>
             </div>
           </details>
         `
@@ -11690,6 +11701,23 @@ function syncTalkViewUI() {
   renderTalkMessages();
 }
 
+function getTalkCorrectionDepthRule(level = "auto") {
+  const norm = String(level || "auto").toUpperCase();
+  if (norm === "A1" || norm === "A2") {
+    return "Correction rigor (A1–A2): Focus ONLY on clear, blocking mistakes (wrong core verb/tense, basic word order, or wrong word that hurts meaning). Keep the corrected version simple and do not nitpick style or advanced phrasing.";
+  }
+  if (norm === "B1") {
+    return "Correction rigor (B1): Correct clear grammar, verb tenses, prepositions, agreement, and obvious direct translations (calques), keeping the corrected version natural and accessible.";
+  }
+  if (norm === "B2") {
+    return "Correction rigor (B2): Correct grammar, verb tenses, prepositions, calques, and noticeably stiff or translated phrasing; suggest a smoother, more natural wording.";
+  }
+  if (norm === "C1" || norm === "C2") {
+    return "Correction rigor (C1): Be thorough on naturalness, idiomatic collocations, register, precision, and cohesion—not only basic grammar. Even if grammatically acceptable, suggest a sharper, more native-sounding wording when a phrase feels flat, imprecise, or calqued.";
+  }
+  return "Correction rigor (Auto): Match your rigor to the student's apparent level—focus on core mistakes for beginners, and on naturalness/collocations for advanced learners.";
+}
+
 function buildTalkSystemInstruction(includeCorrectionJson = false) {
   const courseLang = getActiveCourseLang();
   const supportLang = getEffectiveContentLang();
@@ -11701,6 +11729,7 @@ function buildTalkSystemInstruction(includeCorrectionJson = false) {
     : "Adapt your vocabulary and sentence complexity naturally to match the student's level.";
 
   if (includeCorrectionJson) {
+    const depthRule = getTalkCorrectionDepthRule(state.talk.level);
     return `You are a warm, natural conversation partner and gentle coach in Luilingo practicing ${targetName} (${courseLang}).
 Scenario: ${scenDesc}
 ${levelRule}
@@ -11710,9 +11739,10 @@ Return ONLY valid JSON with this exact schema (no markdown fences, no extra pros
   "correction": null OR { "corrected": "More natural/correct version of the student's last message in ${targetName}", "tip": "1 very short, clear explanation in ${supportName} (max 18 words)" }
 }
 Strict rules for "correction":
-- Set "correction" to null if the student's last message is already natural and grammatically fine.
+- ${depthRule}
+- Set "correction" to null if the student's last message already meets that level naturally and accurately.
 - Set "correction" to null if the ONLY differences are missing punctuation, capitalization, or minor dictation accent marks (the student may be using voice dictation).
-- Only include "correction" for genuine word choice, verb tense/conjugation, preposition, gender/agreement, or unnatural phrasing mistakes.
+- Only include "correction" for genuine word choice, verb tense/conjugation, preposition, gender/agreement, collocation, register, or unnatural phrasing improvements aligned with the rigor above.
 - Never put grammar explanations inside "reply"; keep "reply" 100% natural and conversational in ${targetName}.`;
   }
 
@@ -12014,8 +12044,34 @@ function setupTalkPractice() {
       closeAllActionMenus();
       sendTalkPhraseToSRS(turn);
       renderTalkMessages();
+    } else if (act === "deep-write") {
+      closeAllActionMenus();
+      sendTalkTurnToWrite(turn);
     }
   });
 
   syncTalkViewUI();
+}
+
+function sendTalkTurnToWrite(turn) {
+  const sourceText = String(turn?.text || "").trim();
+  if (!sourceText) return;
+  activateMainTab("write-view");
+  clearWritingAttachment();
+  clearWritingResultArea();
+  clearWritingError();
+  if (el.writeLevelSelect) {
+    const desiredLevel = state.talk.level || "auto";
+    const hasOpt = Array.from(el.writeLevelSelect.options || []).some(o => o.value === desiredLevel);
+    el.writeLevelSelect.value = hasOpt ? desiredLevel : "auto";
+  }
+  if (el.writeInput) {
+    el.writeInput.value = sourceText;
+    updateWritingWordCountUI();
+    el.writeInput.focus();
+  }
+  const writeView = document.getElementById("write-view");
+  if (writeView && typeof writeView.scrollIntoView === "function") {
+    writeView.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
